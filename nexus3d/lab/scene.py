@@ -28,10 +28,10 @@ ENGINES = {"CYCLES": "CYCLES", "EEVEE": "BLENDER_EEVEE_NEXT", "WORKBENCH": "BLEN
 
 # Kameraeinstellungen: (erstes Bild, Name, Position, Ziel, Brennweite mm)
 SHOTS = [
-    (0, "totale", (0.0, -4.6, 2.1), (0.0, 0.6, 1.0), 18.0),
-    (90, "halbnah_mensch", (1.3, -5.1, 1.7), (1.9, -1.9, 1.25), 28.0),
-    (165, "nah_katze", (-0.8, -4.3, 1.0), (-1.2, -2.0, 0.55), 32.0),
-    (235, "zweier", (0.35, -6.0, 1.5), (0.35, -2.0, 0.95), 22.0),
+    (0, "totale", (0.0, -4.8, 1.3), (0.0, 0.4, 1.55), 24.0),
+    (90, "halbnah_mensch", (0.95, -4.6, 1.35), (0.7, -2.2, 1.2), 30.0),
+    (165, "nah_katze", (-0.45, -3.9, 0.75), (-0.6, -2.2, 0.6), 32.0),
+    (235, "zweier", (0.05, -5.2, 1.3), (0.05, -2.2, 1.05), 24.0),
 ]
 
 LOG = []
@@ -262,15 +262,17 @@ def load_human(A: Path):
             o.hide_render = o.hide_viewport = True
             hidden.append(o.name)
     pool = [a for a in bpy.data.actions if a not in before_actions]
-    plan_names = [("Walking_A", 0, 90), ("Interact", 90, 150), ("Cheer", 150, 210), ("Unarmed_Idle", 210, 300)]
+    plan_names = [("Walking_A", 0, 110), ("Interact", 110, 160), ("Cheer", 160, 220), ("Unarmed_Idle", 220, 300)]
     plan = [(find_action(n, pool), f0, f1) for n, f0, f1 in plan_names]
     for (n, _, _), (a, _, _) in zip(plan_names, plan):
         if a is None:
             log("Animation fehlt beim Menschen:", n)
     used = nla_sequence(arm, plan, pool)
-    start, end = (2.4, 1.2), (1.9, -1.9)
-    walk_yaw = yaw_to(end[0] - start[0], end[1] - start[1])
-    key_motion(arm, [(0, (*start, 0), walk_yaw), (84, (*end, 0), walk_yaw), (96, (*end, 0), 0.0), (300, (*end, 0), 0.0)])
+    # Weg um den Stuhl herum: erst nach vorn, dann zur Mitte vor den Tisch
+    a, b, c = (2.0, 1.2), (2.0, -1.9), (0.7, -2.2)
+    y1, y2 = yaw_to(b[0] - a[0], b[1] - a[1]), yaw_to(c[0] - b[0], c[1] - b[1])
+    key_motion(arm, [(0, (*a, 0), y1), (70, (*b, 0), y1), (76, (*b, 0), y2), (104, (*c, 0), y2),
+                     (114, (*c, 0), 0.0), (300, (*c, 0), 0.0)])
     return {"asset": "kaykit_adventurers/gltf/Rogue.glb", "armature": arm.name, "animations_used": used,
             "animations_available": len(pool), "hidden_props": hidden}
 
@@ -358,9 +360,10 @@ def _animate_cat(arm, pool, mover, info):
     plan = [(walk or longest, 0, 150), (cheer or longest, 150, 300)]
     info["actions_available"] = [f"{a.name} ({a.frame_range[0]:.0f}-{a.frame_range[1]:.0f})" for a in pool][:30]
     info["animations_used"] = nla_sequence(arm, plan, pool) if arm and pool else []
-    start, end = (-1.8, 1.2), (-1.2, -2.0)
-    wy = yaw_to(end[0] - start[0], end[1] - start[1])
-    key_motion(mover, [(0, (*start, 0), wy), (140, (*end, 0), wy), (155, (*end, 0), 0.0), (300, (*end, 0), 0.0)])
+    a, b, c = (-2.3, 1.0), (-2.2, -1.9), (-0.6, -2.2)
+    y1, y2 = yaw_to(b[0] - a[0], b[1] - a[1]), yaw_to(c[0] - b[0], c[1] - b[1])
+    key_motion(mover, [(0, (*a, 0), y1), (90, (*b, 0), y1), (96, (*b, 0), y2), (140, (*c, 0), y2),
+                       (152, (*c, 0), 0.0), (300, (*c, 0), 0.0)])
 
 
 def load_cat_pilot(A: Path):
@@ -474,7 +477,7 @@ def setup_render(engine, res, samples):
         d = sc.display
         d.render_aa = "8"
         s = d.shading
-        s.light = "STUDIO"
+        s.light = "FLAT"
         s.color_type = "TEXTURE"
         s.show_shadows = True
         s.show_cavity = True
