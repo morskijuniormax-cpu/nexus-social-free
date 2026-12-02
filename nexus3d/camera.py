@@ -129,29 +129,32 @@ class CameraPlanner:
             tgt1 = tgt0
             lens0 = lens1 = 34.0
         elif kind in ("close", "extreme_close", "medium"):
-            other = self.other(on)
-            h = self.head(on, f0)
-            po = self.pos(other, f0)
-            d = _norm([po[0] - h[0], po[1] - h[1], 0])
-            if _dot(d, [0, -1, 0]) < -0.2:   # Blick nach hinten → von vorn filmen
-                d = [0, -1, 0]
-            side = 22 if kind != "medium" else 15
-            dd = _rot2(d, side if d[0] >= 0 else -side)
-            dist = {"close": 1.15, "extreme_close": 0.62, "medium": 2.1}[kind]
+            # Kamera vor das Gesicht der Figur (ihre Blickrichtung), leicht seitlich versetzt
+            fm = (f0 + f1) // 2
+            h = self.head(on, fm)
+            yaw = math.radians(self.yaw(on, fm)) if self.yaw else 0.0
+            fwd = [math.sin(yaw), -math.cos(yaw)]
+            po = self.pos(self.other(on), fm)
+            rel = [po[0] - h[0], po[1] - h[1]]
+            side = 1 if (fwd[0] * rel[1] - fwd[1] * rel[0]) < 0 else -1   # zur Seite des Gegenübers
+            ang = {"close": 24, "extreme_close": 12, "medium": 28}[kind] * side
+            dd = _rot2(fwd, ang)
+            dist = {"close": 1.25, "extreme_close": 0.95, "medium": 2.2}[kind]
             s = self.chars[on]["height"]
-            zoff = {"close": 0.0, "extreme_close": -0.05 * s, "medium": -0.22 * s}[kind]
-            loc0 = [h[0] + dd[0] * dist, h[1] + dd[1] * dist, h[2] + 0.06]
+            zoff = {"close": 0.0, "extreme_close": -0.03 * s, "medium": -0.2 * s}[kind]
+            loc0 = [h[0] + dd[0] * dist, h[1] + dd[1] * dist, h[2] + 0.05]
             tgt0 = [h[0], h[1], h[2] + zoff]
             loc1, tgt1 = list(loc0), list(tgt0)
-            lens0 = lens1 = {"close": 42.0, "extreme_close": 55.0, "medium": 34.0}[kind]
+            lens0 = lens1 = {"close": 42.0, "extreme_close": 62.0, "medium": 34.0}[kind]
         elif kind == "insert_bowl":
             bowl = self.room["props"]["bowl"]
             h = self.head(on, f0)
             # Blick über den Napf hinweg ins Gesicht der Figur
-            tgt0 = [(bowl[0] * 0.5 + h[0] * 0.5), (bowl[1] * 0.5 + h[1] * 0.5), 0.45]
-            loc0 = [bowl[0] + 0.75, bowl[1] + 0.85, 0.95]
-            loc1, tgt1 = _add(loc0, [-0.1, -0.1, -0.06]), tgt0
-            lens0 = lens1 = 26.0
+            # seitlich auf Napf und Gesicht (Kamera frei im Raum, nicht in der Arbeitsplatte)
+            tgt0 = [(bowl[0] * 0.5 + h[0] * 0.5), (bowl[1] * 0.5 + h[1] * 0.5), 0.42]
+            loc0 = [bowl[0] + 1.25, bowl[1] - 0.15, 0.85]
+            loc1, tgt1 = _add(loc0, [-0.15, 0.0, -0.05]), tgt0
+            lens0 = lens1 = 30.0
         else:
             raise ValueError(f"Unbekannte Einstellung: {kind}")
 

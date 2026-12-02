@@ -81,7 +81,8 @@ def mat(name, color, rough=0.6, metal=0.0, emit=None, strength=1.0, sheen=0.0):
     return m
 
 
-def ramp_mat(name, c1, c2, kind="wave", scale=6.0, rough=0.7, detail=2.0, stops=(0.45, 0.55), coords="Object"):
+def ramp_mat(name, c1, c2, kind="wave", scale=6.0, rough=0.7, detail=2.0, stops=(0.45, 0.55), coords="Object",
+             distortion=4.0):
     """Muster-Material: Wellen (Tigerstreifen/Holz) oder Schachbrett (Fliesen) über ColorRamp."""
     m = bpy.data.materials.new(name)
     m.use_nodes = True
@@ -94,7 +95,7 @@ def ramp_mat(name, c1, c2, kind="wave", scale=6.0, rough=0.7, detail=2.0, stops=
         tx.wave_type = "BANDS"
         tx.bands_direction = "Z"
         tx.inputs["Scale"].default_value = scale
-        tx.inputs["Distortion"].default_value = 4.0
+        tx.inputs["Distortion"].default_value = distortion
         tx.inputs["Detail"].default_value = detail
         out_socket = tx.outputs["Fac"]
     else:
@@ -235,22 +236,27 @@ def point_light(name, loc, energy, color="#FFD9A0", radius=0.1):
 
 # ------------------------------------------------------------------ Kulissen
 def room_shell(ox, size, wall_mat, floor_mat, ceil_color="#F4F1EA", door=True):
+    """Raum mit Rückwand, Seitenwänden, Boden und Decke – zur Kamera hin offen, aber lang genug,
+    dass auch Totalen komplett im Raum stehen (kein Blick ins Leere)."""
     w, d = size
     H = 3.2
     back = 2.6
-    front = -1.6
-    box("floor", (ox, 0.5, -0.025), (w + 6, 8, 0.05), floor_mat)
-    box("ceiling", (ox, 0.5, H + 0.025), (w + 0.4, back - front + 0.6, 0.05), mat("ceil", ceil_color, 0.9))
+    front = -11.0
+    box("floor", (ox, (back + front) / 2, -0.025), (w + 10, back - front + 2, 0.05), floor_mat)
+    box("ceiling", (ox, (back + front) / 2, H + 0.025), (w + 0.4, back - front, 0.05), mat("ceil", ceil_color, 0.9))
     box("wall_back", (ox, back + 0.05, H / 2), (w + 0.2, 0.1, H), wall_mat)
+    box("wall_front", (ox, front - 0.05, H / 2), (w + 0.2, 0.1, H), wall_mat)
     box("baseboard_b", (ox, back - 0.01, 0.06), (w, 0.03, 0.12), mat("base", "#FFFFFF", 0.5))
-    # rechte Wand voll, linke Wand mit Türöffnung (y −1.3…0.6)
     box("wall_right", (ox + w / 2 + 0.05, (back + front) / 2, H / 2), (0.1, back - front, H), wall_mat)
     if door:
         box("wall_left_a", (ox - w / 2 - 0.05, (back + 0.6) / 2, H / 2), (0.1, back - 0.6, H), wall_mat)
-        box("wall_left_lintel", (ox - w / 2 - 0.05, (0.6 + front) / 2, 2.6), (0.1, 0.6 - front, 1.2), wall_mat)
+        box("wall_left_lintel", (ox - w / 2 - 0.05, (0.6 - 1.3) / 2, 2.6), (0.1, 1.9, 1.2), wall_mat)
+        box("wall_left_b", (ox - w / 2 - 0.05, (-1.3 + front) / 2, H / 2), (0.1, -1.3 - front, H), wall_mat)
         box("door_frame_a", (ox - w / 2, 0.62, 1.1), (0.14, 0.06, 2.2), mat("frame", "#FFFFFF", 0.4))
         box("door_frame_b", (ox - w / 2, -1.32, 1.1), (0.14, 0.06, 2.2), mat("frame", "#FFFFFF", 0.4))
-        box("hall_wall", (ox - w / 2 - 2.2, 0.0, H / 2), (0.1, 4, H), mat("hall", "#CFC8BC", 0.9))
+        box("hall_wall", (ox - w / 2 - 2.2, -0.35, H / 2), (0.1, 3, H), mat("hall", "#CFC8BC", 0.9))
+        box("hall_ceiling", (ox - w / 2 - 1.1, -0.35, H + 0.025), (2.3, 3, 0.05), mat("ceil", ceil_color, 0.9))
+        area_light("hall_light", (ox - w / 2 - 1.1, -0.35, 3.0), (ox - w / 2 - 1.1, -0.35, 0), 120, 1.2, "#FFF1DC")
     else:
         box("wall_left", (ox - w / 2 - 0.05, (back + front) / 2, H / 2), (0.1, back - front, H), wall_mat)
 
@@ -445,8 +451,8 @@ def build_cat(cdef):
     ts = cdef["body"]["tail"]
     fur = cdef["fur"]
     if fur["pattern"] == "tabby_stripes":
-        furm = ramp_mat(cid + "_fur", fur["base"], fur["pattern_color"], kind="wave", scale=7.0, rough=0.75,
-                        stops=(0.62, 0.78))
+        furm = ramp_mat(cid + "_fur", fur["base"], fur["pattern_color"], kind="wave", scale=1.6, rough=0.75,
+                        detail=0.0, stops=(0.68, 0.74), distortion=1.2)
     else:
         furm = mat(cid + "_fur", fur["base"], 0.75, sheen=0.4)
     plain = mat(cid + "_furplain", fur["base"], 0.75, sheen=0.4)
@@ -488,9 +494,9 @@ def build_cat(cdef):
     # Augen
     for side, jn in ((1, "L"), (-1, "R")):
         sphere(f"{cid}_eyewhite{jn}", (0, 0, 0), (0.06 * s, 0.045 * s, 0.07 * s), white, J["eye_" + jn])
-        sphere(f"{cid}_iris{jn}", (0, 0.004 * s, 0), (0.044 * s, 0.012 * s, 0.054 * s), iris, J["pupil_" + jn])
-        sphere(f"{cid}_pupil{jn}", (0, -0.004 * s, 0), (0.018 * s, 0.01 * s, 0.038 * s), black, J["pupil_" + jn])
-        sphere(f"{cid}_shine{jn}", (0.013 * s, -0.012 * s, 0.018 * s), 0.009 * s, shine, J["pupil_" + jn], seg=12)
+        sphere(f"{cid}_iris{jn}", (0, 0.012 * s, 0), (0.042 * s, 0.012 * s, 0.05 * s), iris, J["pupil_" + jn])
+        sphere(f"{cid}_pupil{jn}", (0, 0.004 * s, 0), (0.018 * s, 0.01 * s, 0.036 * s), black, J["pupil_" + jn])
+        sphere(f"{cid}_shine{jn}", (0.013 * s, -0.004 * s, 0.018 * s), 0.009 * s, shine, J["pupil_" + jn], seg=12)
         cyl(f"{cid}_brow{jn}", (0, 0, 0), 0.011 * s, 0.075 * s, dark, J["brow_" + jn], rot=(0, 90, 0), verts=10)
     # Ohren
     for side, jn in ((1, "ear_L"), (-1, "ear_R")):

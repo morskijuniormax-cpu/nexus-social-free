@@ -190,6 +190,9 @@ def plan(story_name: str, out_dir: Path, models_dir: Path, engine: str = "auto")
         fr = max(0, min(total - 1, fr))
         return [anim[cid]["x"][fr], anim[cid]["y"][fr]]
 
+    def yaw_fn(cid, fr):
+        return anim[cid]["yaw"][max(0, min(total - 1, fr))]
+
     for cid in cast:
         hz = anim[cid]["hips_z"]
         chars_cam[cid]["sit_drop"] = (lambda hz: (lambda fr: -hz[max(0, min(total - 1, fr))]))(hz)
@@ -199,7 +202,7 @@ def plan(story_name: str, out_dir: Path, models_dir: Path, engine: str = "auto")
         nxt = shots_spec[i + 1][0] if i + 1 < len(shots_spec) else total
         scene_end = next(s["f1"] for s in scenes if s["f0"] <= s0 < s["f1"])
         s1 = min(nxt, scene_end)
-        cp = CameraPlanner(chars_cam, pos_fn, None, room_for_camera(loc))
+        cp = CameraPlanner(chars_cam, pos_fn, yaw_fn, room_for_camera(loc))
         sh = cp.shot(spec, s0, s1, scast)
         shots.append(sh)
         subjects = [c for c in (spec.get("on"), spec.get("to")) if c] if sh["kind"] not in ("establish", "wide", "two") else scast
