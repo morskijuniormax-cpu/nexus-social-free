@@ -127,12 +127,12 @@ def pruefe(d: dict, quelle: str) -> list[str]:
 
 def schreibe(thema: str, kategorie: str, rech: dict, versuche: int = 2, mehr_woerter: int = 0) -> dict:
     zusatz, letzte = "", None
-    wmin, wmax = WOERTER[0] + mehr_woerter, WOERTER[1] + mehr_woerter
+    wmin, wmax = WOERTER[0] + 30 + mehr_woerter, WOERTER[1] + mehr_woerter  # Ziel im Prompt etwas höher als die Untergrenze
     t0 = time.time()
     for i in range(versuche):
         prompt = AUFGABE.format(thema=thema, kategorie=kategorie, quelle=rech["text"], wmin=wmin, wmax=wmax, zusatz=zusatz,
                                 figuren=FIGUREN)
-        raw = _chat([{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}], max_tokens=2200)
+        raw = _chat([{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}], max_tokens=1500)
         try:
             d = json.loads(raw)
         except json.JSONDecodeError:

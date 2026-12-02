@@ -14,7 +14,7 @@ LLM_URL = os.environ.get("NEXUS_LLM_URL", "http://127.0.0.1:8080")
 W, H, FPS = 1080, 1920, 30
 MIN_SEK = 61.0            # harte Untergrenze: kürzere Videos werden abgelehnt
 ZIEL_SEK = (70.0, 90.0)   # Standardlänge
-WOERTER = (175, 240)      # Skriptlänge (gemessen: ~2,4 Wörter/s gesprochen)
+WOERTER = (140, 210)      # Skriptlänge (gemessen Qwen3-Hörproben: 2,0–2,2 Wörter/s + Satzpausen → 140 Wörter ≈ 70 s)
 SATZ_PAUSE = 0.28         # Pause zwischen Sätzen (s)
 
 

@@ -113,7 +113,7 @@ def phase_skript(jd: Path, mehr_woerter: int = 0) -> dict:
     j = st.job
     if not (jd / "recherche.json").exists():
         st.stufe("recherche")
-        rech = recherche(j["thema"])
+        rech = recherche(j["thema"], max_zeichen=3500)  # kürzerer Prompt → schnelleres lokales LLM
         (jd / "recherche.json").write_text(json.dumps(rech, ensure_ascii=False))
         st.ende("recherche", artikel=rech["artikel"], url=rech["url"])
     rech = json.loads((jd / "recherche.json").read_text())

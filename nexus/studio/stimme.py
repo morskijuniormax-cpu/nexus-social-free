@@ -80,7 +80,12 @@ def referenz_holen(cfg: dict) -> Path:
             raise RuntimeError("Referenzaufnahme hat falsche Prüfsumme – Stimme wird nicht verwendet")
         tmp = ref.with_suffix(".mp3")
         tmp.write_bytes(mp3)
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-ac", "1", "-ar", "24000", str(ref)], check=True)
+        if shutil.which("ffmpeg"):
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-ac", "1", "-ar", "24000", str(ref)], check=True)
+        else:  # Runner ohne ffmpeg: MP3 direkt mit libsndfile (soundfile) dekodieren
+            import soundfile as sf
+            x, sr = sf.read(str(tmp), dtype="float32", always_2d=True)
+            _write(ref, x.mean(axis=1), sr)
         tmp.unlink()
     return ref
 
