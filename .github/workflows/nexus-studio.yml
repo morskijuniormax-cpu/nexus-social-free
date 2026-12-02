@@ -17,7 +17,7 @@ on:
         default: ""
       stimm_teile:
         description: "Runner je Video für die Stimme (Qwen3 auf CPU ist langsam → verteilt)"
-        default: "4"
+        default: "6"
 
 permissions:
   contents: read
@@ -62,7 +62,7 @@ jobs:
           print("aktiv=" + ("true" if n else "false"))
           if not n:
               raise SystemExit(0)
-          k = max(1, min(8, int("${{ inputs.stimm_teile }}" or 4)))
+          k = max(1, min(8, int("${{ inputs.stimm_teile }}" or 6)))
           fest = [t.strip() for t in "${{ inputs.themen }}".split(";") if t.strip()]
           res, belegt = [], set()
           for i in range(n):
