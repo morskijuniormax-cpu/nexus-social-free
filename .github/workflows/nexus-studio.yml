@@ -1,0 +1,271 @@
+name: NEXUS Studio – Videos produzieren
+
+# Vollautomatisch: Thema → Recherche (Wikipedia) → Skript (lokales LLM Qwen3-4B, llama.cpp) → feste Stimme (Qwen3-TTS)
+# → Schnitt aus der Clip-Bibliothek → Untertitel → Musik → Export 1080×1920 → Qualitätskontrolle (10 Prüfungen).
+# Je Video: 1 Skript-Runner, N Stimm-Runner parallel, 1 Schnitt-Runner. Ergebnisse: Artefakt + Branch "nexus-studio". Nichts wird veröffentlicht.
+
+on:
+  workflow_dispatch:
+    inputs:
+      anzahl:
+        description: "Anzahl Videos (parallel, max. 20)"
+        default: "1"
+      themen:
+        description: "Feste Themen, durch ; getrennt (leer = automatische Themenwahl ohne Wiederholung)"
+        default: ""
+      stimm_teile:
+        description: "Runner je Video für die Stimme (Qwen3 auf CPU ist langsam → verteilt)"
+        default: "4"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-studio
+  cancel-in-progress: false
+
+env:
+  LLM_REPO: lmstudio-community/Qwen3-4B-Instruct-2507-GGUF
+  LLM_FILE: Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+  NEXUS_STUDIO_DATA: ${{ github.workspace }}/studio_data
+  NEXUS_CLIPS: ${{ github.workspace }}/clips
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      videos: ${{ steps.m.outputs.videos }}
+      teile: ${{ steps.m.outputs.teile }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Historie (bereits produzierte Themen) laden
+        run: |
+          mkdir -p studio_data
+          git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > studio_data/historie.json || echo "keine Historie"
+      - id: m
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from nexus.studio.produktion import thema_waehlen, kategorie_von
+          n = max(1, min(20, int("${{ inputs.anzahl }}" or 1)))
+          k = max(1, min(8, int("${{ inputs.stimm_teile }}" or 4)))
+          fest = [t.strip() for t in "${{ inputs.themen }}".split(";") if t.strip()]
+          res, belegt = [], set()
+          for i in range(n):
+              t, kat = (fest[i], kategorie_von(fest[i])) if i < len(fest) else thema_waehlen(belegt)
+              belegt.add(t)
+              res.append({"nr": i, "thema": t, "kategorie": kat})
+          print("videos=" + json.dumps({"include": res}, ensure_ascii=False))
+          print("teile=" + json.dumps({"include": [{"nr": v["nr"], "teil": t, "von": k} for v in res for t in range(k)]}))
+          PY
+
+  # Phase 1: Recherche + Skript (lokales LLM)
+  skript:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.videos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Cache LLM
+        uses: actions/cache@v4
+        with:
+          path: llm
+          key: llm-${{ env.LLM_FILE }}-v1
+      - name: llama.cpp + Qwen3-4B-Instruct (Apache 2.0)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T0=$(date +%s)
+          mkdir -p llm
+          if [ ! -x llm/bin/llama-server ]; then
+            gh release download --repo ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.zip' --pattern '*bin-ubuntu-x64.tar.gz' -D /tmp/lc
+            f=$(ls /tmp/lc | head -1); mkdir -p /tmp/lcx
+            case "$f" in *.zip) unzip -q "/tmp/lc/$f" -d /tmp/lcx ;; *) tar -xzf "/tmp/lc/$f" -C /tmp/lcx ;; esac
+            d=$(dirname "$(find /tmp/lcx -name llama-server -type f | head -1)")
+            mkdir -p llm/bin && cp -a "$d"/. llm/bin/
+            echo "$f" > llm/version.txt
+          fi
+          [ -f "llm/$LLM_FILE" ] || curl -fsSL --retry 3 -o "llm/$LLM_FILE" "https://huggingface.co/$LLM_REPO/resolve/main/$LLM_FILE"
+          cat llm/version.txt || true
+          LD_LIBRARY_PATH=$PWD/llm/bin nohup llm/bin/llama-server -m "llm/$LLM_FILE" -c 8192 -t 4 --host 127.0.0.1 --port 8080 > llm.log 2>&1 &
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:8080/health >/dev/null && break; sleep 2; done
+          curl -sf http://127.0.0.1:8080/health && echo " LLM bereit nach $(( $(date +%s) - T0 )) s"
+      - name: Skript – ${{ matrix.thema }}
+        run: |
+          JD=$(python -m nexus.studio job-neu --thema "${{ matrix.thema }}" --kategorie "${{ matrix.kategorie }}")
+          python -m nexus.studio skript --job "$JD" || (tail -n 30 llm.log; exit 1)
+          mkdir -p out && cp -r "$JD" out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-skript-${{ matrix.nr }}
+          path: out/
+          retention-days: 7
+
+  # Phase 2: feste Stimme, auf mehrere Runner verteilt (gleiche Referenz + feste Seeds je Satz → identische Stimme)
+  stimme:
+    needs: [plan, skript]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.teile) }}
+    steps:
+      - name: Speicherplatz
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Cache Python-Umgebung + Stimmmodell
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/venv
+            ~/.cache/huggingface
+          key: tts-venv-${{ hashFiles('nexus/studio/stimme.json') }}-v1
+      - name: Python-Umgebung (CPU-PyTorch, Qwen3-TTS)
+        run: |
+          T0=$(date +%s)
+          if [ ! -x ~/venv/bin/python ]; then
+            python -m venv ~/venv
+            ~/venv/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            ~/venv/bin/pip install -q qwen-tts soundfile huggingface_hub numpy
+          fi
+          sudo apt-get install -y -qq sox >/dev/null 2>&1 || true
+          echo "Einrichtung $(( $(date +%s) - T0 )) s"
+      - uses: actions/download-artifact@v4
+        with:
+          name: studio-skript-${{ matrix.nr }}
+          path: studio_data/jobs
+      - name: Stimme Teil ${{ matrix.teil }}/${{ matrix.von }}
+        run: |
+          JD=$(ls -d studio_data/jobs/*/ | head -1)
+          ~/venv/bin/python -m nexus.studio stimme --job "$JD" --teil ${{ matrix.teil }} --von ${{ matrix.von }}
+          mkdir -p out/$(basename "$JD") && cp "$JD"/stimme_teil_* out/$(basename "$JD")/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-stimme-${{ matrix.nr }}-${{ matrix.teil }}
+          path: out/
+          retention-days: 7
+
+  # Phase 3: Schnitt, Untertitel, Musik, Export, Qualitätskontrolle
+  video:
+    needs: [plan, skript, stimme]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.videos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete + Clip-Bibliothek
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          pip install -q numpy
+          git clone -q --depth 1 -b nexus-clips "https://github.com/${{ github.repository }}" clips
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: studio-skript-${{ matrix.nr }}
+          path: studio_data/jobs
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: studio-stimme-${{ matrix.nr }}-*
+          path: studio_data/jobs
+          merge-multiple: true
+      - name: Fertigstellen – ${{ matrix.thema }}
+        run: |
+          mkdir -p studio_data
+          git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > studio_data/historie.json || true
+          JD=$(ls -d studio_data/jobs/*/ 2>/dev/null | head -1)
+          if [ -z "$JD" ]; then echo '{"thema":"${{ matrix.thema }}","zustand":"fehler","fehler":"Skript-Phase fehlgeschlagen"}' > ergebnis.json; else
+            python -m nexus.studio fertig --job "$JD" > ergebnis.json || true; fi
+          head -c 3000 ergebnis.json
+      - name: Bericht
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os, glob
+          j = json.load(open("ergebnis.json")) if os.path.exists("ergebnis.json") and os.path.getsize("ergebnis.json") else {}
+          st = j.get("stufen", {})
+          teile = [json.load(open(p)) for p in glob.glob("studio_data/jobs/*/stimme_teil_*.json")]
+          j["stimme_teile"] = [{k: t[k] for k in ("teil", "audio_s", "synth_s", "modell_laden_s")} for t in teile]
+          zeilen = ["| Stufe | Dauer |", "|---|---|"] + [f"| {k} | {v.get('dauer_s','–')} s |" for k, v in st.items()]
+          zeilen += [f"| stimme Teil {t['teil']} | {t['synth_s']} s Synthese für {t['audio_s']} s Audio |" for t in sorted(teile, key=lambda t: t["teil"])]
+          txt = (f"## {j.get('thema','?')} → **{j.get('zustand','?')}**\n\nVideolänge: {j.get('dauer_video_s')} s\n\n" + "\n".join(zeilen) + "\n")
+          if j.get("fehler"):
+              txt += f"\nFehler: `{j['fehler']}`\n"
+          qc = glob.glob("studio_data/jobs/*/qualitaet.json")
+          if qc:
+              q = json.load(open(qc[0]))
+              txt += "\n| QC | ok | Wert |\n|---|---|---|\n" + "\n".join(f"| {k} | {'✅' if v['ok'] else '❌'} | {v['wert']} |" for k, v in q["checks"].items()) + "\n"
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(txt)
+          json.dump(j, open("ergebnis.json", "w"), ensure_ascii=False, indent=1)
+          PY
+          mkdir -p out && cp ergebnis.json "out/ergebnis_${{ matrix.nr }}.json"
+          cp studio_data/fertig/* out/ 2>/dev/null || true
+          mkdir -p out/abgelehnt && cp studio_data/abgelehnt/* out/abgelehnt/ 2>/dev/null || true
+          for d in studio_data/jobs/*/; do n=$(basename "$d"); mkdir -p "out/protokoll/$n"; cp "$d"/*.json "$d"/*.ass "out/protokoll/$n/" 2>/dev/null || true; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: studio-video-${{ matrix.nr }}
+          path: out/
+          retention-days: 30
+
+  sammeln:
+    needs: video
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: studio-video-*
+          path: neu
+          merge-multiple: true
+      - name: Branch nexus-studio aktualisieren (Videos, Historie, Übersicht)
+        run: |
+          git config user.name "nexus-bot"; git config user.email "nexus-bot"
+          if git fetch -q origin nexus-studio; then git switch -q -c nexus-studio FETCH_HEAD; else
+            git switch -q --orphan nexus-studio; git rm -rq --cached . ; find . -mindepth 1 -maxdepth 1 ! -name .git ! -name neu -exec rm -rf {} + ; fi
+          mkdir -p videos abgelehnt protokoll
+          cp neu/*.mp4 neu/*.json videos/ 2>/dev/null || true
+          mv videos/ergebnis_*.json protokoll/ 2>/dev/null || true
+          for f in protokoll/ergebnis_*.json; do [ -f "$f" ] && mv "$f" "protokoll/lauf${{ github.run_number }}_$(basename "$f")"; done
+          cp neu/abgelehnt/* abgelehnt/ 2>/dev/null || true
+          cp -r neu/protokoll/. protokoll/ 2>/dev/null || true
+          rm -rf neu
+          python3 - <<'PY'
+          import json, glob, os
+          h = json.load(open("historie.json")) if os.path.exists("historie.json") else {"themen": [], "letzte_kategorien": []}
+          rows = []
+          for p in sorted(glob.glob("protokoll/lauf*_ergebnis_*.json")):
+              j = json.load(open(p))
+              if j.get("zustand") == "fertig" and j["thema"].lower() not in h["themen"]:
+                  h["themen"].append(j["thema"].lower()); h["letzte_kategorien"] = (h["letzte_kategorien"] + [j.get("kategorie")])[-3:]
+              datei = os.path.basename(j.get("datei", "") or "")
+              rows.append(f"| {p.split('/')[-1].split('_')[0]} | {j.get('thema')} | {j.get('zustand')} | {j.get('dauer_video_s','')} | "
+                          f"{j.get('gesamt_s','')} | {', '.join(str(t['synth_s']) for t in j.get('stimme_teile', []))} | " + (f"[{datei}](videos/{datei})" if j.get('zustand')=='fertig' else (j.get('fehler') or '')[:80]) + " |")
+          json.dump(h, open("historie.json", "w"), ensure_ascii=False, indent=1)
+          open("README.md", "w").write("# NEXUS Studio – produzierte Videos\n\nNichts davon wird automatisch veröffentlicht.\n\n"
+              "| Lauf | Thema | Zustand | Länge (s) | Gesamtzeit (s) | Stimme je Runner (s) | Video / Fehler |\n|---|---|---|---|---|---|---|\n" + "\n".join(reversed(rows)) + "\n")
+          PY
+          git add -A videos abgelehnt protokoll historie.json README.md
+          git commit -qm "Studio-Lauf ${{ github.run_number }}" || echo "nichts Neues"
+          git push -q origin nexus-studio
