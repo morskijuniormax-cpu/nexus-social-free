@@ -33,5 +33,5 @@ def world(loc_id: str, p):
 
 def room_for_camera(loc_id: str) -> dict:
     L = LOCATIONS[loc_id]
-    return {"origin": L["origin"], "front_y": L["front_y"],
+    return {"origin": L["origin"], "front_y": L["front_y"], "size": L["size"],
             "props": {k: world(loc_id, v) for k, v in L["props"].items()}}

@@ -101,6 +101,10 @@ class CameraPlanner:
             tgt1 = [c1[0], c1[1] + 0.3, 0.6]
             if kind == "establish":
                 loc1 = [loc1[0] + 0.2, loc1[1] + 0.8, z - 0.2]
+            ox = self.room["origin"][0]
+            half = self.room.get("size", [7, 5])[0] / 2 - 0.7
+            for L in (loc0, loc1):
+                L[0] = max(ox - half, min(ox + half, L[0]))
             lens0 = lens1 = 24.0
         elif kind == "two":
             a, b = cast[0], cast[1] if len(cast) > 1 else cast[0]
@@ -134,18 +138,29 @@ class CameraPlanner:
             h = self.head(on, fm)
             yaw = math.radians(self.yaw(on, fm)) if self.yaw else 0.0
             fwd = [math.sin(yaw), -math.cos(yaw)]
-            po = self.pos(self.other(on), fm)
-            rel = [po[0] - h[0], po[1] - h[1]]
-            side = 1 if (fwd[0] * rel[1] - fwd[1] * rel[0]) < 0 else -1   # zur Seite des Gegenübers
-            ang = {"close": 24, "extreme_close": 12, "medium": 28}[kind] * side
-            dd = _rot2(fwd, ang)
-            dist = {"close": 1.25, "extreme_close": 0.95, "medium": 2.2}[kind]
+            dist = {"close": 1.25, "extreme_close": 0.72, "medium": 1.9}[kind]
+            base = {"close": 24, "extreme_close": 30, "medium": 26}[kind]
+            # Seite: zur offenen Raumseite (vorne, −Y), weg von Möbeln an der Rückwand.
+            # Zusätzlich Abstand zu allen anderen Figuren halten (Kamera nie in einem Kopf).
+            others = [self.pos(c, fm) for c in self.chars if c != on]
+            best = None
+            for extra in (0, 15, 30, 45, 60):
+                for sgn in (1, -1):
+                    d2 = _rot2(fwd, sgn * (base + extra))
+                    cam = [h[0] + d2[0] * dist, h[1] + d2[1] * dist]
+                    clear = min([math.dist(cam, o) for o in others] or [9])
+                    score = (clear >= 0.6, -extra, -cam[1])
+                    if best is None or score > best[0]:
+                        best = (score, d2)
+                if best and best[0][0]:
+                    break
+            dd = best[1]
             s = self.chars[on]["height"]
             zoff = {"close": 0.0, "extreme_close": -0.03 * s, "medium": -0.2 * s}[kind]
             loc0 = [h[0] + dd[0] * dist, h[1] + dd[1] * dist, h[2] + 0.05]
             tgt0 = [h[0], h[1], h[2] + zoff]
             loc1, tgt1 = list(loc0), list(tgt0)
-            lens0 = lens1 = {"close": 42.0, "extreme_close": 62.0, "medium": 34.0}[kind]
+            lens0 = lens1 = {"close": 42.0, "extreme_close": 50.0, "medium": 34.0}[kind]
         elif kind == "insert_bowl":
             bowl = self.room["props"]["bowl"]
             h = self.head(on, f0)
