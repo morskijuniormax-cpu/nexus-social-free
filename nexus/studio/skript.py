@@ -71,6 +71,7 @@ def _normalisiere(d: dict) -> dict:
 
 def _chat(messages, max_tokens=1400, temperature=0.7, timeout=600) -> str:
     body = json.dumps({"messages": messages, "temperature": temperature, "top_p": 0.9, "max_tokens": max_tokens,
+                       "cache_prompt": True,
                        "response_format": {"type": "json_object"}}).encode()
     req = urllib.request.Request(LLM_URL + "/v1/chat/completions", data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -125,20 +126,62 @@ def pruefe(d: dict, quelle: str) -> list[str]:
     return fehler
 
 
+ERWEITERN = """Das Drehbuch ist mit {w} Wörtern zu kurz für 70 Sekunden. Schreibe {n} ZUSÄTZLICHE Dialogzeilen
+(Robin und Kiki abwechselnd, gern ein weiterer überraschender Fakt aus dem Quelltext und eine witzige Pointe),
+die VOR der letzten Erzähler-Zeile eingefügt werden. Gleiche Regeln wie oben, keine neuen Zahlen ohne Quelle.
+Antworte nur als JSON: {{"zeilen": [{{"sprecher": "robin", "ort": "wohnzimmer", "text": "..."}}]}}"""
+
+CTA = re.compile(r"folg\w*\s+nexus", re.I)
+
+
+def _cta_aufraeumen(d: dict) -> dict:
+    """Aufruf nur einmal ganz am Ende (vom Erzähler)."""
+    idx = [i for i, t in enumerate(d["saetze"]) if CTA.search(t)]
+    weg = set(idx[:-1]) if idx else set()
+    for k in ("saetze", "sprecher", "orte"):
+        d[k] = [x for i, x in enumerate(d.get(k) or []) if i not in weg]
+    if not d["saetze"] or not CTA.search(d["saetze"][-1]):
+        d["saetze"].append("Folg NEXUS für mehr solche Geschichten.")
+        d["sprecher"].append("erzaehler")
+        d["orte"].append(d["orte"][-1] if d.get("orte") else None)
+    else:
+        d["sprecher"][-1] = "erzaehler"
+    return d
+
+
+def _parse(raw: str) -> dict:
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", raw, re.S)
+        return json.loads(m.group(0)) if m else {}
+
+
 def schreibe(thema: str, kategorie: str, rech: dict, versuche: int = 2, mehr_woerter: int = 0) -> dict:
+    """Ein Hauptaufruf; ist das Ergebnis nur zu kurz, wird es per Folgeaufruf ERWEITERT (llama.cpp nutzt den
+    Prompt-Cache, daher viel schneller als ein kompletter Neuversuch). Andere Fehler → ein Neuversuch."""
     zusatz, letzte = "", None
-    wmin, wmax = WOERTER[0] + 30 + mehr_woerter, WOERTER[1] + mehr_woerter  # Ziel im Prompt etwas höher als die Untergrenze
-    t0 = time.time()
+    wmin, wmax = WOERTER[0] + 20 + mehr_woerter, WOERTER[1] + mehr_woerter
+    t0, aufrufe = time.time(), 0
     for i in range(versuche):
         prompt = AUFGABE.format(thema=thema, kategorie=kategorie, quelle=rech["text"], wmin=wmin, wmax=wmax, zusatz=zusatz,
                                 figuren=FIGUREN)
-        raw = _chat([{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}], max_tokens=1500)
-        try:
-            d = json.loads(raw)
-        except json.JSONDecodeError:
-            m = re.search(r"\{.*\}", raw, re.S)
-            d = json.loads(m.group(0)) if m else {}
-        d = _normalisiere(d)
+        msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]
+        raw = _chat(msgs, max_tokens=1600)
+        aufrufe += 1
+        d = _cta_aufraeumen(_normalisiere(_parse(raw)))
+        for _ in range(2):  # Erweitern statt neu schreiben
+            w = sum(len(x.split()) for x in d["saetze"])
+            if w >= WOERTER[0] or not d["saetze"]:
+                break
+            n = max(4, min(12, round((WOERTER[0] + 15 - w) / 11)))
+            extra = _normalisiere(_parse(_chat(msgs + [{"role": "assistant", "content": raw},
+                                                      {"role": "user", "content": ERWEITERN.format(w=w, n=n)}],
+                                                     max_tokens=900)))
+            aufrufe += 1
+            for k in ("saetze", "sprecher", "orte"):
+                d[k] = d[k][:-1] + extra[k] + d[k][-1:]
+            d = _cta_aufraeumen(d)
         fehler = pruefe(d, rech["text"])
         letzte = d
         d["versuch"] = i + 1
@@ -156,6 +199,7 @@ def schreibe(thema: str, kategorie: str, rech: dict, versuche: int = 2, mehr_woe
         letzte["entfernt_wegen_zahlen"] = sorted(falsch)
     letzte["pruef_fehler"] = pruefe(letzte, rech["text"])
     letzte["woerter"] = sum(len(s.split()) for s in letzte["saetze"])
+    letzte["llm_aufrufe"] = aufrufe
     letzte["dauer_s"] = round(time.time() - t0, 1)
     letzte["quelle"] = {"artikel": rech["artikel"], "url": rech["url"], "lizenz": rech["lizenz"]}
     return letzte

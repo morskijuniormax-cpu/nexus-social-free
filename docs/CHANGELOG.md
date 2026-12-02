@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## 0.5.2 – 2026-12-03
+- Gemessen in Lauf 3: Dialog spricht etwa 3,0 Wörter/s. Deshalb Skript-Ziel 190–260 Wörter.
+- Ist das Skript zu kurz, wird es mit einem schnellen Folgeaufruf erweitert (llama.cpp-Prompt-Cache) statt komplett neu geschrieben.
+- Der Aufruf „Folg NEXUS“ steht nur noch einmal am Ende.
+- Natürliche Pausen: 0,6 s bei Sprecherwechsel.
+- Die Stimme läuft standardmäßig auf 6 Runnern.
+- Behoben (gemessen): Stimm-Runner hatte kein ffmpeg; Referenz wird jetzt mit soundfile dekodiert.
+
 ## 0.5.0 – 2026-12-03 (Story-Produktion)
 - Geschichten mit festen Figuren: Erzähler, Robin (Mensch, KayKit) und Kiki (Katzen-Pilotin, Cat Pilot). Das LLM schreibt Dialog-Zeilen mit Sprecher und Schauplatz. Zeilen mit unbelegten Zahlen werden automatisch entfernt.
 - Feste Stimmen je Rolle (Qwen3-TTS-Base, Klon fester Referenzen aus Branch `nexus-stimme`, mit Prüfsumme gesichert). Die Hauptstimme (Erzähler) ist weiter ein Kandidat und braucht die Freigabe des Nutzers.

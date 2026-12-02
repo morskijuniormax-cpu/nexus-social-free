@@ -16,7 +16,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .config import ROOT, SATZ_PAUSE, stimme
+from .config import ROOT, SATZ_PAUSE, WECHSEL_PAUSE, stimme
 
 SR = 44100
 
@@ -213,13 +213,13 @@ def _plausibel(s: str, x: np.ndarray) -> bool:
 
 def zusammensetzen(saetze: list[str], res: list[np.ndarray], out: Path, sprecher: list[str] | None = None) -> dict:
     """Sätze mit fester Pause zu sprache.wav; liefert Satz-Zeitstempel für Schnitt und Untertitel."""
-    pause = np.zeros(int(SATZ_PAUSE * SR), dtype=np.float32)
     teile, zeiten, t = [np.zeros(int(0.15 * SR), dtype=np.float32)], [], 0.15
     sprecher = sprecher or ["erzaehler"] * len(saetze)
-    for s, x, r in zip(saetze, res, sprecher):
+    for i, (s, x, r) in enumerate(zip(saetze, res, sprecher)):
         zeiten.append({"text": s, "sprecher": r, "t0": round(t, 3), "t1": round(t + len(x) / SR, 3), "ok": _plausibel(s, x)})
-        teile += [x, pause]
-        t += len(x) / SR + SATZ_PAUSE
+        p = WECHSEL_PAUSE if i + 1 < len(sprecher) and sprecher[i + 1] != r else SATZ_PAUSE
+        teile += [x, np.zeros(int(p * SR), dtype=np.float32)]
+        t += len(x) / SR + p
     sprache = np.concatenate(teile)
     _write(out / "sprache.wav", sprache)
     return {"saetze": zeiten, "dauer_s": round(len(sprache) / SR, 2)}
