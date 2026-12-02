@@ -1,4 +1,6 @@
-"""Generator für originale deutsche Kurzgeschichten (ohne KI-API).
+"""Kurzfassung (ca. 25–30 s) – der ursprüngliche Story-Generator aus Version 0.1.
+
+Wird mit `--laenge kurz` genutzt. Standard ist der lange Generator in story.py.
 
 Jede Story wird aus eigenen, handgeschriebenen Bausteinen kombiniert.
 Der Zufall ist über einen Seed steuerbar (Standard: Datum + Index),
@@ -7,8 +9,7 @@ damit jeder Tag neue, aber reproduzierbare Storys liefert.
 from __future__ import annotations
 
 import random
-import re
-from dataclasses import dataclass, field
+from .story import Story
 
 # Getrennte Listen, damit Pronomen (sie/er) in den Texten immer stimmen.
 FEMALE = ["Lena", "Mira", "Hanna", "Clara", "Ida", "Paula", "Greta", "Frieda"]
@@ -24,23 +25,8 @@ TIMES = ["kurz nach Mitternacht", "an einem verregneten Dienstag",
          "in der Nacht vor ihrem Geburtstag", "mitten im ersten Schnee"]
 
 
-@dataclass
-class Story:
-    title: str
-    genre: str
-    sentences: list[str]
-    hashtags: list[str] = field(default_factory=list)
-
-    @property
-    def text(self) -> str:
-        return " ".join(self.sentences)
-
-    @property
-    def slug(self) -> str:
-        s = self.title.lower()
-        for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
-            s = s.replace(a, b)
-        return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:40]
+def _story(title, genre, sentences, hashtags):
+    return Story.from_sentences(title, genre, sentences, hashtags)
 
 
 def _mystery(r: random.Random) -> Story:
@@ -66,7 +52,7 @@ def _mystery(r: random.Random) -> Story:
          "Niemand sonst schien es zu bemerken.",
          "Sie nahm es mit nach Hause und konnte die ganze Nacht nicht schlafen.",
          twist, end]
-    return Story(title, "Mystery", s, ["#mystery", "#kurzgeschichte", "#gänsehaut"])
+    return _story(title, "Mystery", s, ["#mystery", "#kurzgeschichte", "#gänsehaut"])
 
 
 def _motivation(r: random.Random) -> Story:
@@ -91,7 +77,7 @@ def _motivation(r: random.Random) -> Story:
          f"Doch {n} machte etwas anderes: {habit}.",
          "Niemand sah die kleinen Fortschritte. Wochen wurden zu Monaten.",
          f"Ein Jahr später hat {n} es geschafft.", end]
-    return Story(title, "Motivation", s, ["#motivation", "#mindset", "#dranbleiben"])
+    return _story(title, "Motivation", s, ["#motivation", "#mindset", "#dranbleiben"])
 
 
 def _scifi(r: random.Random) -> Story:
@@ -114,7 +100,7 @@ def _scifi(r: random.Random) -> Story:
          "Es ist so normal geworden wie Zähneputzen.", rule,
          "Niemand durfte die Verbindung nach Mitternacht öffnen.",
          f"{n} hatte sich immer daran gehalten. Bis heute.", twist, end]
-    return Story(title, "Sci-Fi", s, ["#scifi", "#zukunft", "#kurzgeschichte"])
+    return _story(title, "Sci-Fi", s, ["#scifi", "#zukunft", "#kurzgeschichte"])
 
 
 def _alltag(r: random.Random) -> Story:
@@ -134,12 +120,12 @@ def _alltag(r: random.Random) -> Story:
          f"Doch {n} {act}.", "Ohne Namen. Ohne etwas zu erwarten.",
          "Jahrelang passierte nichts.", reveal,
          "Manchmal verändern die kleinsten Dinge am meisten."]
-    return Story(title, "Alltag", s, ["#geschichte", "#menschlichkeit", "#gutetat"])
+    return _story(title, "Alltag", s, ["#geschichte", "#menschlichkeit", "#gutetat"])
 
 
 GENRES = [_mystery, _motivation, _scifi, _alltag]
 
 
-def generate_story(seed: str) -> Story:
+def generate_short_story(seed: str) -> Story:
     r = random.Random(seed)
     return r.choice(GENRES)(r)

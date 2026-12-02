@@ -1,0 +1,33 @@
+# Änderungsprotokoll
+
+## 0.2 – 2026-12-02
+**Repository-Struktur**
+- Der Inhalt von `nexus-social-free/` liegt jetzt im Hauptverzeichnis. Alle Python-Dateien, Tests, Dokumentationen und `requirements.txt` sind erhalten.
+- `__pycache__`-Ordner und `.pyc`-Dateien wurden aus dem Repository entfernt.
+- Eine neue `.gitignore` deckt Python-Cache, Ausgaben, Stimmmodelle und Systemdateien ab.
+- Die Pfade in `.github/workflows/nexus-video.yml` zeigen aufs Hauptverzeichnis, `working-directory` entfällt.
+
+**Storys (`nexus/story.py`)**
+- Ein neuer Generator liefert Storys mit 60–90 Sekunden in fünf Akten: Hook, Aufbau, Spannung, Wendung und Abschluss.
+- Es gibt 5 Genres mit je 2 Plots. Jeder Plot hat 2 Hooks, 2 Spannungsbögen, 2 Wendungen mit passendem Ende und 2 Schlussgedanken. Namen, Städte, Berufe und Details wechseln.
+- Pronomen passen immer zur Figur (getrennte Namenslisten).
+- Der alte Kurz-Generator bleibt als `nexus/story_kurz.py` erhalten und ist mit `--laenge kurz` nutzbar.
+
+**Video (`nexus/video.py`)**
+- Jeder Abschnitt bekommt eine eigene Szene (Verlaufstyp, Tempo, Textur, Helligkeitspuls). Die Szenen gehen über abwechslungsreiche Übergänge ineinander über, vor der Wendung kommt ein Weißblitz.
+- Karaoke-Untertitel heben Wort für Wort hervor, mit Pop-Animation und größerer Schrift in der Wendung.
+- Neu sind ein Intro-Titel, ein Fortschrittsbalken und Filmkorn.
+- Sounddesign: Übergangsrauschen und ein tiefer Schlag zur Wendung.
+- `render()` bleibt kompatibel. Neu sind `synthesize()` und `compose()`, damit die Länge vor dem Rendern geprüft werden kann.
+
+**Steuerung (`nexus/main.py`)**
+- Neue Optionen: `--laenge`, `--genre`, `--min-sek`, `--max-sek`.
+- Längenkontrolle mit bis zu 8 Versuchen. Die Genres werden über den Tag verteilt.
+- In den Metadaten stehen jetzt auch Abschnitte, Wortzahl, Szenen-Zeiten und Version.
+
+**Workflow**
+- Neue Eingaben: Länge und Genre.
+- Die MP4-Prüfung umfasst Format, AAC-Tonspur, Mindestlänge und Sprachpegel. Liegt ein Video außerhalb von 60–90 s, gibt es eine Warnung.
+
+## 0.1 – 2026-12-02
+- Erste Version mit täglichem Workflow, Kurz-Storys, Piper-Stimme, 1080×1920 und Artefakt-Upload.
