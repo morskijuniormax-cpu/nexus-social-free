@@ -1,0 +1,158 @@
+name: NEXUS Clips – Clip-Bibliothek einmalig rendern
+
+# Rendert die wiederverwendbare Clip-Bibliothek (2 Sets × 4 Kameras, nur nutzbare Bildbereiche) EINMAL.
+# Danach braucht kein Video mehr 3D-Rendering. Ergebnis: Branch "nexus-clips" (MP4 + clips.json + Lizenzen).
+
+on:
+  workflow_dispatch:
+    inputs:
+      engine:
+        description: "WORKBENCH (schnell, gemessen 1,6 s/Bild) | EEVEE (schöner, deutlich langsamer)"
+        default: "WORKBENCH"
+      bilder_pro_job:
+        description: "Bilder je paralleler Job"
+        default: "45"
+      res:
+        description: "Auflösung"
+        default: "1080x1920"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-clips
+  cancel-in-progress: true
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy pillow
+      - name: CC0-Assets (feste Versionen, Lizenznachweise)
+        run: python -m nexus3d.lab prepare --out assets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips-assets
+          path: assets/
+          retention-days: 2
+      - id: m
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from nexus3d.clips.library import render_jobs
+          print("matrix=" + json.dumps({"include": render_jobs(int("${{ inputs.bilder_pro_job }}"))}))
+          PY
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6 \
+            xvfb libgl1-mesa-dri libglx-mesa0 libegl-mesa0 >/dev/null
+      - id: bcache
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - if: steps.bcache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p blender
+          curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - uses: actions/download-artifact@v4
+        with:
+          name: clips-assets
+          path: assets
+      - name: Rendern ${{ matrix.take }}/${{ matrix.cam }} Teil ${{ matrix.shard }}
+        run: |
+          export LIBGL_ALWAYS_SOFTWARE=1
+          xvfb-run -a -s "-screen 0 1280x1024x24" ./blender/blender -b --factory-startup -noaudio \
+            -P nexus3d/clips/render_take.py -- --assets assets --out frames --take ${{ matrix.take }} --cam ${{ matrix.cam }} \
+            --frames ${{ matrix.frames }} --engine ${{ inputs.engine }} --res ${{ inputs.res }} --shard ${{ matrix.shard }} \
+            2>&1 | grep -E "^\[clip\]|Error|error|Traceback" || true
+          test -f frames/report_${{ matrix.take }}_${{ matrix.cam }}_${{ matrix.shard }}.json
+          python3 -c "import json,sys; r=json.load(open('frames/report_${{ matrix.take }}_${{ matrix.cam }}_${{ matrix.shard }}.json')); print({k:r.get(k) for k in ('ok','setup_s','total_s','error')}); sys.exit(0 if r['ok'] else 1)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips-frames-${{ matrix.take }}-${{ matrix.cam }}-${{ matrix.shard }}
+          path: frames/
+          retention-days: 2
+
+  pack:
+    needs: [prepare, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q numpy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: clips-frames-*
+          path: frames
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: clips-assets
+          path: assets
+      - name: Clips packen
+        run: python -m nexus3d.clips.pack --frames frames --out clips
+      - name: Renderzeiten + Kontaktbogen
+        run: |
+          python - <<'PY'
+          import json, glob, statistics
+          from pathlib import Path
+          reps = [json.load(open(p)) for p in glob.glob("frames/report_*.json")]
+          per = [v for r in reps for v in r["frames"].values()]
+          s = {"engine": "${{ inputs.engine }}", "res": "${{ inputs.res }}", "jobs": len(reps), "bilder": len(per),
+               "s_pro_bild_median": round(statistics.median(per), 2), "setup_s_median": round(statistics.median(r["setup_s"] for r in reps), 1),
+               "job_s_max": max(r["total_s"] for r in reps)}
+          Path("clips/render_zeiten.json").write_text(json.dumps(s, indent=1))
+          print(s)
+          PY
+          for f in clips/*.mp4; do ffmpeg -v error -y -ss 3 -i "$f" -frames:v 1 -vf scale=270:-1 "${f%.mp4}.jpg"; done
+          ffmpeg -v error -y -pattern_type glob -i 'clips/*.jpg' -vf tile=4x2 clips/kontaktbogen.jpg
+          rm -f clips/kitchen_*.jpg clips/living_*.jpg
+          mkdir -p clips/lizenzen && cp assets/assets.json assets/lizenznachweise/* clips/lizenzen/
+          printf "# Clip-Bibliothek\n\nRenderer ${{ inputs.engine }}, ${{ inputs.res }}, Commit ${{ github.sha }}\n\nAlle Figuren/Sets: CC0 (siehe lizenzen/). Renderings: eigene Werke, frei verwendbar.\n\n![Kontaktbogen](kontaktbogen.jpg)\n" > clips/LIZENZEN.md
+          cp clips/LIZENZEN.md clips/README.md
+          du -sh clips
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nexus-clips-${{ github.run_number }}
+          path: clips/
+          retention-days: 30
+      - name: Branch nexus-clips
+        run: |
+          git config user.name "nexus-bot"; git config user.email "nexus-bot"
+          cp -r clips /tmp/clips
+          git switch -q --orphan nexus-clips
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/clips/. .
+          git add -A
+          git commit -qm "Clip-Bibliothek ${{ inputs.engine }} (Lauf ${{ github.run_number }})"
+          git push -f -q origin nexus-clips
