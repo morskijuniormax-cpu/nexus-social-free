@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 0.3.1 – 2026-12-02 (Test)
+- Neu: `nexus3d/lab/` und Workflow `nexus-lab.yml` für Renderer-Benchmark (Cycles, EEVEE, Workbench), Asset-Nachweis mit fertigen CC0-Assets (KayKit, Cat Pilot) und Qwen3-TTS-Hörprobe. Siehe `docs/LAB.md`.
+- Kamera: Totalen näher und zur Raummitte versetzt (Türen und Abgänge bleiben sichtbar), Groß-Einstellung mit ganzem Gesicht statt nur einem Auge.
+- Tests: `tests/test_lab.py` (5 Tests).
+
 ## 0.2 – 2026-12-02
 **Repository-Struktur**
 - Der Inhalt von `nexus-social-free/` liegt jetzt im Hauptverzeichnis. Alle Python-Dateien, Tests, Dokumentationen und `requirements.txt` sind erhalten.

@@ -92,7 +92,8 @@ class CameraPlanner:
                 xs = [self.pos(c, ff)[0] for c in cast]
                 return (max(xs) - min(xs)) if len(xs) > 1 else 0.8
             c0, c1 = self.mid(cast, f0), self.mid(cast, f1)
-            dist = max(4.4, 1.2 + max(spread(f0), spread(f1)) * 1.45)
+            # begrenzt, damit die Figuren im Hochformat nicht winzig werden
+            dist = min(6.2, max(4.4, 1.2 + max(spread(f0), spread(f1)) * 1.45))
             room_y = self.room.get("front_y", -0.4)
             z = 1.45 if kind == "establish" else 1.3
             loc0 = [c0[0], room_y - dist, z]
@@ -104,6 +105,8 @@ class CameraPlanner:
             ox = self.room["origin"][0]
             half = self.room.get("size", [7, 5])[0] / 2 - 0.7
             for L in (loc0, loc1):
+                # zur Raummitte hin versetzt: so verdeckt keine Seitenwand Türen und Abgänge
+                L[0] = ox + (L[0] - ox) * 0.45
                 L[0] = max(ox - half, min(ox + half, L[0]))
             lens0 = lens1 = 24.0
         elif kind == "two":
@@ -138,7 +141,7 @@ class CameraPlanner:
             h = self.head(on, fm)
             yaw = math.radians(self.yaw(on, fm)) if self.yaw else 0.0
             fwd = [math.sin(yaw), -math.cos(yaw)]
-            dist = {"close": 1.25, "extreme_close": 0.72, "medium": 1.9}[kind]
+            dist = {"close": 1.25, "extreme_close": 0.95, "medium": 1.9}[kind]
             base = {"close": 24, "extreme_close": 30, "medium": 26}[kind]
             # Seite: zur offenen Raumseite (vorne, −Y), weg von Möbeln an der Rückwand.
             # Zusätzlich Abstand zu allen anderen Figuren halten (Kamera nie in einem Kopf).
@@ -160,7 +163,7 @@ class CameraPlanner:
             loc0 = [h[0] + dd[0] * dist, h[1] + dd[1] * dist, h[2] + 0.05]
             tgt0 = [h[0], h[1], h[2] + zoff]
             loc1, tgt1 = list(loc0), list(tgt0)
-            lens0 = lens1 = {"close": 42.0, "extreme_close": 50.0, "medium": 34.0}[kind]
+            lens0 = lens1 = {"close": 42.0, "extreme_close": 40.0, "medium": 34.0}[kind]
         elif kind == "insert_bowl":
             bowl = self.room["props"]["bowl"]
             h = self.head(on, f0)
@@ -178,7 +181,8 @@ class CameraPlanner:
         if move == "push_in":
             loc1 = _add(loc0, _mul(_sub(tgt0, loc0), 0.22))
         elif move == "punch_in":
-            lens1 = lens0 * 1.55
+            # Groß-Einstellungen nur leicht nachziehen, sonst bleibt nur ein Auge im Bild
+            lens1 = lens0 * (1.3 if kind == "extreme_close" else 1.55)
             ease = "punch"
         return dict(kind=kind, on=on, f0=f0, f1=f1, loc0=loc0, loc1=loc1, tgt0=tgt0, tgt1=tgt1,
                     lens0=lens0, lens1=lens1, ease=ease)
