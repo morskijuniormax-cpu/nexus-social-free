@@ -96,7 +96,7 @@ class Stimme:
         self.cfg = cfg or stimme()
         self.engine = self.cfg["engine"]
         self.model = None
-        self.prompt = None
+        self.prompts = {}
         self.load_s = 0.0
         if self.engine == "qwen3-tts":
             self._load_qwen()
@@ -105,6 +105,22 @@ class Stimme:
                 raise RuntimeError("Test-Stimme braucht espeak-ng")
         else:
             raise RuntimeError(f"Unbekannte Stimm-Engine: {self.engine}")
+
+    def rolle_cfg(self, rolle: str) -> dict:
+        r = self.cfg.get("rollen", {}).get(rolle)
+        if r is None:
+            if rolle != "erzaehler":
+                raise RuntimeError(f"Unbekannte Sprecherrolle: {rolle}")
+            return self.cfg
+        return r
+
+    def _prompt(self, rolle: str):
+        """Clone-Prompt je Rolle, einmal pro Prozess aus der festen Referenz berechnet."""
+        if rolle not in self.prompts:
+            r = self.rolle_cfg(rolle)
+            self.prompts[rolle] = self.model.create_voice_clone_prompt(ref_audio=str(referenz_holen(r)),
+                                                                       ref_text=r["referenz_text"])
+        return self.prompts[rolle]
 
     def _load_qwen(self):
         import torch
@@ -116,11 +132,10 @@ class Stimme:
         self.revision = Path(path).name
         self.model = Qwen3TTSModel.from_pretrained(path, device_map="cpu", dtype=torch.float32)
         if self.cfg["modus"] == "clone":
-            ref = referenz_holen(self.cfg)
-            self.prompt = self.model.create_voice_clone_prompt(ref_audio=str(ref), ref_text=self.cfg["referenz_text"])
+            self._prompt("erzaehler")
         self.load_s = round(time.time() - t, 1)
 
-    def _gen(self, texts: list[str], seed: int):
+    def _gen(self, texts: list[str], seed: int, rolle: str = "erzaehler"):
         c = self.cfg
         gen_kw = c.get("generierung", {})
         if self.engine == "test":
@@ -134,32 +149,38 @@ class Stimme:
         torch.manual_seed(seed)
         if c["modus"] == "clone":
             wavs, sr = self.model.generate_voice_clone(text=texts, language=[c["sprache"]] * len(texts),
-                                                      voice_clone_prompt=self.prompt * len(texts), **gen_kw)
+                                                      voice_clone_prompt=self._prompt(rolle) * len(texts), **gen_kw)
         else:
             wavs, sr = self.model.generate_custom_voice(text=texts, language=[c["sprache"]] * len(texts),
                                                        speaker=[c["sprecher"]] * len(texts),
                                                        instruct=[c.get("anweisung", "")] * len(texts), **gen_kw)
         return [(np.asarray(w, dtype=np.float32), sr) for w in wavs]
 
-    def saetze_erzeugen(self, saetze: list[str], seed_offset: int = 0, fortschritt=None) -> tuple[list[np.ndarray], list[int]]:
-        """Erzeugt jeden Satz (gebündelt), prüft Plausibilität, generiert Ausreißer gezielt neu. seed_offset = Index
-        des ersten Satzes im Gesamtskript → derselbe Satz bekommt immer denselben Seed, egal wie aufgeteilt wird."""
+    def saetze_erzeugen(self, saetze: list[str], seed_offset: int = 0, fortschritt=None,
+                        sprecher: list[str] | None = None) -> tuple[list[np.ndarray], list[int]]:
+        """Erzeugt jeden Satz mit der Stimme seiner Rolle (gebündelt je Rolle), prüft Plausibilität und erzeugt
+        Ausreißer gezielt neu. Seed je Satz = seed + globaler Satzindex → unabhängig von der Aufteilung."""
         seed0 = int(self.cfg.get("seed", 1)) + seed_offset
         batch = int(self.cfg.get("batch", 8))
         rms = self.cfg.get("rms_db", -20.0)
+        sprecher = sprecher or ["erzaehler"] * len(saetze)
         res = [None] * len(saetze)
-        for i in range(0, len(saetze), batch):
-            part = saetze[i:i + batch]
-            for j, (x, sr) in enumerate(self._gen(part, seed0 + i)):
-                res[i + j] = nachbearbeiten(x, sr, rms)
-            if fortschritt:
-                fortschritt(min(len(saetze), i + batch), len(saetze))
+        fertig = 0
+        for rolle in dict.fromkeys(sprecher):
+            idx = [i for i, r in enumerate(sprecher) if r == rolle]
+            for k in range(0, len(idx), batch):
+                teil = idx[k:k + batch]
+                for i, (x, sr) in zip(teil, self._gen([saetze[i] for i in teil], seed0 + teil[0], rolle)):
+                    res[i] = nachbearbeiten(x, sr, rms)
+                fertig += len(teil)
+                if fortschritt:
+                    fortschritt(fertig, len(saetze))
         neu = []
         for k, (s, x) in enumerate(zip(saetze, res)):
             for versuch in range(2):
                 if _plausibel(s, x):
                     break
-                y, sr = self._gen([s], seed0 + 1000 * (versuch + 1) + k)[0]
+                y, sr = self._gen([s], seed0 + 1000 * (versuch + 1) + k, sprecher[k])[0]
                 x = nachbearbeiten(y, sr, rms)
                 neu.append(seed_offset + k)
             res[k] = x
@@ -185,12 +206,13 @@ def _plausibel(s: str, x: np.ndarray) -> bool:
     return 0.45 * e <= len(x) / SR <= 2.4 * e
 
 
-def zusammensetzen(saetze: list[str], res: list[np.ndarray], out: Path) -> dict:
+def zusammensetzen(saetze: list[str], res: list[np.ndarray], out: Path, sprecher: list[str] | None = None) -> dict:
     """Sätze mit fester Pause zu sprache.wav; liefert Satz-Zeitstempel für Schnitt und Untertitel."""
     pause = np.zeros(int(SATZ_PAUSE * SR), dtype=np.float32)
     teile, zeiten, t = [np.zeros(int(0.15 * SR), dtype=np.float32)], [], 0.15
-    for s, x in zip(saetze, res):
-        zeiten.append({"text": s, "t0": round(t, 3), "t1": round(t + len(x) / SR, 3), "ok": _plausibel(s, x)})
+    sprecher = sprecher or ["erzaehler"] * len(saetze)
+    for s, x, r in zip(saetze, res, sprecher):
+        zeiten.append({"text": s, "sprecher": r, "t0": round(t, 3), "t1": round(t + len(x) / SR, 3), "ok": _plausibel(s, x)})
         teile += [x, pause]
         t += len(x) / SR + SATZ_PAUSE
     sprache = np.concatenate(teile)

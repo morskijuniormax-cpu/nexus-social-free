@@ -1,4 +1,13 @@
-# NEXUS Studio 0.4 – automatische Produktion
+# NEXUS Studio 0.5 – automatische Story-Produktion
+
+**Neu in 0.5:**
+- Jedes Video ist eine kleine Geschichte mit festen Figuren:
+  - **Erzähler**: Hauptstimme, noch nicht freigegeben
+  - **Robin**: Mensch, KayKit-Figur
+  - **Kiki**: Katzen-Pilotin, Cat Pilot
+- Jede Rolle hat eine konstante Stimme. In `stimme.json` steht unter `rollen` je eine feste Referenz mit Prüfsumme.
+- Die Kamera zeigt, wer spricht.
+- Der tägliche Lauf erzeugt so viele Videos, wie `tagesplan.json` vorgibt (Standard 3).
 
 Ablauf pro Video (keine 3D-Berechnung mehr pro Video):
 

@@ -27,6 +27,15 @@ def themen() -> dict:
     return json.loads((PKG / "themen.json").read_text())
 
 
+def tagesplan() -> dict:
+    """Automatische Tagesplanung (tagesplan.json): wie viele Videos der tägliche Lauf erzeugt."""
+    p = PKG / "tagesplan.json"
+    d = json.loads(p.read_text()) if p.exists() else {}
+    d.setdefault("aktiv", False)
+    d["videos_pro_tag"] = max(0, min(20, int(d.get("videos_pro_tag", 3))))
+    return d
+
+
 def ensure_dirs():
     for d in ("warteschlange", "jobs", "fertig", "abgelehnt"):
         (DATA / d).mkdir(parents=True, exist_ok=True)

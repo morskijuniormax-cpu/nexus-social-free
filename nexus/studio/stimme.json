@@ -1,12 +1,12 @@
 {
  "name": "NEXUS-Erzähler (Qwen3, fest)",
- "freigabe": "ausstehend – Hörprobe stimme/C_voicedesign_erzaehler.mp3 (Branch nexus-lab) muss vom Nutzer bestätigt werden",
+ "freigabe": "ausstehend – Hauptstimme (Erzähler) erst nach Freigabe durch den Nutzer endgültig. Hörprobe: Branch nexus-stimme, stimme/C_voicedesign_erzaehler.mp3",
  "engine": "qwen3-tts",
  "lizenz": "Apache-2.0 (Modell); Referenzaufnahme selbst mit Qwen3-TTS-VoiceDesign erzeugt, keine fremde oder geschützte Stimme",
  "modus": "clone",
  "modell": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
  "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
- "referenz_audio": "studio_data/stimme_referenz.wav",
+ "referenz_audio": "studio_data/stimme_erzaehler.wav",
  "referenz_text": "Hallo und willkommen bei NEXUS. Heute erzähle ich euch, was passiert, wenn zwei Katzen sich um das letzte Stück Pizza streiten. Kleiner Spoiler: Am Ende gewinnt keiner. Außer der Pizza.",
  "referenz_entstehung": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign @5ecdb673, Anweisung: Deutscher Erzähler, männlich, etwa 35 Jahre, tiefe, resonante und entspannte Stimme, locker und leicht ironisch, klare hochdeutsche Aussprache, mittleres Tempo. Seed 20261202.",
  "sprache": "German",
@@ -20,5 +20,42 @@
   "datei": "stimme/C_voicedesign_erzaehler.mp3",
   "sha256": "0984bf9846d5f1966860b292ca2ec291b7818d0d8dc18a415e956cf5087e3a42",
   "commit": "a1fc001bd6092f1bdc7c2a041bfba600f374701e"
+ },
+ "rollen": {
+  "erzaehler": {
+   "name": "Erzähler (Hauptstimme, Kandidat C)",
+   "referenz_audio": "studio_data/stimme_erzaehler.wav",
+   "referenz_text": "Hallo und willkommen bei NEXUS. Heute erzähle ich euch, was passiert, wenn zwei Katzen sich um das letzte Stück Pizza streiten. Kleiner Spoiler: Am Ende gewinnt keiner. Außer der Pizza.",
+   "referenz_quelle": {
+    "branch": "nexus-stimme",
+    "datei": "stimme/C_voicedesign_erzaehler.mp3",
+    "sha256": "0984bf9846d5f1966860b292ca2ec291b7818d0d8dc18a415e956cf5087e3a42",
+    "commit": "a1fc001bd6092f1bdc7c2a041bfba600f374701e"
+   }
+  },
+  "robin": {
+   "name": "Robin (Mensch-Figur)",
+   "referenz_audio": "studio_data/stimme_robin.wav",
+   "referenz_text": "Hallo und willkommen bei NEXUS. Heute erzähle ich euch, was passiert, wenn zwei Katzen sich um das letzte Stück Pizza streiten. Kleiner Spoiler: Am Ende gewinnt keiner. Außer der Pizza.",
+   "referenz_entstehung": "Qwen3-TTS-1.7B-CustomVoice, eingebauter Sprecher Ryan (Apache 2.0), Hörprobe A",
+   "referenz_quelle": {
+    "branch": "nexus-stimme",
+    "datei": "stimme/A_customvoice_ryan.mp3",
+    "sha256": "e792e035050fd49af659c02539a29b5dfb757647a3f4beb68ad75e07b337d046",
+    "commit": "a1fc001bd6092f1bdc7c2a041bfba600f374701e"
+   }
+  },
+  "kiki": {
+   "name": "Kiki (Katzen-Pilotin)",
+   "referenz_audio": "studio_data/stimme_kiki.wav",
+   "referenz_text": "Hallo und willkommen bei NEXUS. Heute erzähle ich euch, was passiert, wenn zwei Katzen sich um das letzte Stück Pizza streiten. Kleiner Spoiler: Am Ende gewinnt keiner. Außer der Pizza.",
+   "referenz_entstehung": "Qwen3-TTS-1.7B-CustomVoice, eingebauter Sprecher Aiden (Apache 2.0), Hörprobe A",
+   "referenz_quelle": {
+    "branch": "nexus-stimme",
+    "datei": "stimme/A_customvoice_aiden.mp3",
+    "sha256": "3ad428277adbee79efddcee07f142f71f8c289bc26be108caf26629661225e26",
+    "commit": "a1fc001bd6092f1bdc7c2a041bfba600f374701e"
+   }
+  }
  }
 }

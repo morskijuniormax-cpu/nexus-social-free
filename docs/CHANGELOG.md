@@ -1,5 +1,15 @@
 # Änderungsprotokoll
 
+## 0.5.0 – 2026-12-03 (Story-Produktion)
+- Geschichten mit festen Figuren: Erzähler, Robin (Mensch, KayKit) und Kiki (Katzen-Pilotin, Cat Pilot). Das LLM schreibt Dialog-Zeilen mit Sprecher und Schauplatz. Zeilen mit unbelegten Zahlen werden automatisch entfernt.
+- Feste Stimmen je Rolle (Qwen3-TTS-Base, Klon fester Referenzen aus Branch `nexus-stimme`, mit Prüfsumme gesichert). Die Hauptstimme (Erzähler) ist weiter ein Kandidat und braucht die Freigabe des Nutzers.
+- Kamera folgt dem Sprecher (Robin → Mensch, Kiki → Katze, Erzähler → Totale/Zweier). Ortswechsel laut Handlung. Namens-Einblendung in den Untertiteln.
+- Tagesplanung: täglicher Lauf (cron 04:41 UTC) mit Anzahl aus `nexus/studio/tagesplan.json`.
+- Workflow-Fehler behoben:
+  - llama.cpp-Build wird über die Releases-API gesucht, und `llama-server` wird geprüft.
+  - Die vorhandene Clip-Bibliothek wird nur geprüft (`clips-pruefen`), nicht neu gerendert.
+  - Der erste Ergebnis-Branch `nexus-studio` wird auch bei leerem Index angelegt.
+
 ## 0.4.0 – 2026-12-02 (Produktionssystem)
 - Neu: `nexus/studio/` mit Themenwahl, Recherche, LLM-Skript, fester Qwen3-Stimme, Szenenplan aus Clip-Bibliothek, Untertitel, Musik, Export, 10-Punkte-QC, Warteschlange und lokaler Weboberfläche. Siehe `docs/STUDIO.md`.
 - Neu: `nexus3d/clips/` mit einmalig gerenderter Clip-Bibliothek, sodass Videos nicht mehr pro Video in 3D gerendert werden.

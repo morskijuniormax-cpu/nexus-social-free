@@ -134,7 +134,8 @@ def phase_stimme_teil(jd: Path, teil: int, von: int, stimme_obj=None) -> dict:
     a, b = grenzen[teil], grenzen[teil + 1]
     t0 = time.time()
     s = stimme_obj or Stimme()
-    res, neu = s.saetze_erzeugen(sk["saetze"][a:b], seed_offset=a)
+    sprecher = sk.get("sprecher") or ["erzaehler"] * n
+    res, neu = s.saetze_erzeugen(sk["saetze"][a:b], seed_offset=a, sprecher=sprecher[a:b])
     np.savez(jd / f"stimme_teil_{teil}.npz", *res)
     info = {"teil": teil, "von": von, "saetze": [a, b], "neu_generiert": neu, "audio_s": round(sum(len(x) for x in res) / 44100, 1),
             "synth_s": round(time.time() - t0, 1), "modell_laden_s": getattr(s, "load_s", 0), "stimme": s.cfg.get("name")}
@@ -166,7 +167,9 @@ def phase_fertig(jd: Path, stopp=None) -> dict:
         res += [z[f"arr_{k}"] for k in range(len(z.files))]
     if len(res) != len(sk["saetze"]):
         raise RuntimeError(f"Stimme unvollständig: {len(res)} von {len(sk['saetze'])} Sätzen")
-    sp = zusammensetzen(sk["saetze"], res, jd)
+    sp = zusammensetzen(sk["saetze"], res, jd, sk.get("sprecher"))
+    for z, o in zip(sp["saetze"], sk.get("orte") or []):
+        z["ort"] = o
     sp["stimme"] = infos[0].get("stimme") if infos else None
     sp["neu_generiert"] = sum((i["neu_generiert"] for i in infos), [])
     (jd / "sprache.json").write_text(json.dumps(sp, ensure_ascii=False, indent=1))

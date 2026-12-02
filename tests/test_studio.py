@@ -32,6 +32,28 @@ class StudioTest(unittest.TestCase):
             self.assertNotEqual(a["clip"], b["clip"])
         self.assertGreater(len({s["ort"] for s in shots}), 1)
 
+    def test_dialog_skript_und_kamera_folgt_sprecher(self):
+        from nexus.studio.skript import _normalisiere, pruefe
+        from nexus.studio.szenen import plane
+        rollen = ["erzaehler"] + ["robin", "kiki"] * 6 + ["erzaehler"]
+        d = _normalisiere({"titel": "T", "zeilen": [{"sprecher": r, "ort": "kueche" if i < 7 else "wohnzimmer",
+                                                      "text": "Ein Satz mit genau zwölf Wörtern über das Thema heute hier und dort."}
+                                                     for i, r in enumerate(rollen)]})
+        self.assertEqual(d["sprecher"], rollen)
+        self.assertFalse([f for f in pruefe(d, "") if "spricht nur" in f or "erzaehler" in f])
+        zeiten, t = [], 0.15
+        for txt, r, o in zip(d["saetze"], d["sprecher"], d["orte"]):
+            zeiten.append({"text": txt, "sprecher": r, "ort": o, "t0": t, "t1": t + 4.0})
+            t += 4.3
+        shots = plane(zeiten, t + 0.5, _lib(), 3)
+        for s in shots[1:]:
+            if s["sprecher"] == "robin" and s["art"] not in ("mensch", "zweier", "totale"):
+                self.fail(s)
+            if s["sprecher"] == "kiki" and s["art"] not in ("katze", "zweier", "totale"):
+                self.fail(s)
+        self.assertEqual(shots[0]["ort"], "Küche")
+        self.assertEqual(shots[-1]["ort"], "Wohnzimmer")
+
     def test_untertitel(self):
         from nexus.studio.untertitel import baue
         ass, n = baue([{"text": "Der Emu-Krieg begann im Jahr 1932 in Australien.", "t0": 0.2, "t1": 3.0}], "Titel", ["Emu-Krieg"])

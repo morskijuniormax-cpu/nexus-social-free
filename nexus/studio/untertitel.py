@@ -38,6 +38,9 @@ def _gruppen(worte, max_w=4, max_z=22):
     return out
 
 
+NAMEN = {"robin": ("ROBIN", "&H0064D250&"), "kiki": ("KIKI", "&H0000A5FF&")}
+
+
 def baue(zeiten: list[dict], titel: str, schluessel: list[str]) -> tuple[str, int]:
     key = {_norm(k) for k in schluessel if k}
     head = f"""[Script Info]
@@ -50,6 +53,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Sub,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,0,0,1,6,3,2,80,80,430,1
+Style: Name,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,1,0,1,5,2,2,80,80,560,1
 Style: Titel,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00141414,&HB4000000,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,200,1
 
 [Events]
@@ -61,6 +65,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         worte = z["text"].split()
         if not worte:
             continue
+        rolle = z.get("sprecher", "erzaehler")
+        if rolle in NAMEN:
+            name, farbe = NAMEN[rolle]
+            ev.append(f"Dialogue: 1,{_ts(z['t0'])},{_ts(z['t1'])},Name,,0,0,0,,{{\\fad(60,60)\\1c{farbe}}}{name}")
         dauer = z["t1"] - z["t0"]
         gesamt = sum(len(w) + 1 for w in worte)
         t = z["t0"]

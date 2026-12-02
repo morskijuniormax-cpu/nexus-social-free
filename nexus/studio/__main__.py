@@ -24,6 +24,8 @@ def main(argv=None):
     r = sub.add_parser("run"); r.add_argument("--anzahl", type=int, default=0); r.add_argument("--arbeiter", type=int)
     p = sub.add_parser("produce"); p.add_argument("--thema"); p.add_argument("--kategorie")
     sub.add_parser("status")
+    cp = sub.add_parser("clips-pruefen"); cp.add_argument("--clips")
+    tp = sub.add_parser("tagesplan")
     jn = sub.add_parser("job-neu"); jn.add_argument("--thema"); jn.add_argument("--kategorie")
     js = sub.add_parser("skript"); js.add_argument("--job", required=True)
     jv = sub.add_parser("stimme"); jv.add_argument("--job", required=True); jv.add_argument("--teil", type=int, default=0); jv.add_argument("--von", type=int, default=1)
@@ -74,6 +76,14 @@ def main(argv=None):
         except Exception as e:  # noqa: BLE001
             print(json.dumps(P._fehler(jd, e), ensure_ascii=False, indent=1))
             return 1
+    elif x.cmd == "clips-pruefen":
+        from pathlib import Path
+        from .szenen import pruefe_bibliothek
+        r = pruefe_bibliothek(Path(x.clips) if x.clips else config.CLIPS)
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 0 if r["ok"] else 1
+    elif x.cmd == "tagesplan":
+        print(json.dumps(config.tagesplan(), ensure_ascii=False))
     elif x.cmd == "status":
         from .warteschlange import status
         print(json.dumps(status(), ensure_ascii=False, indent=1))

@@ -1,0 +1,6 @@
+{
+ "aktiv": true,
+ "videos_pro_tag": 3,
+ "uhrzeit_utc": "04:41 (siehe cron in .github/workflows/nexus-studio.yml)",
+ "hinweis": "Erzeugt nur Videos im Branch nexus-studio. Es wird nichts veröffentlicht. Zum Pausieren aktiv auf false setzen."
+}
