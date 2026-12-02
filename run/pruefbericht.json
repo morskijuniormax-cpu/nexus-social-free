@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "video": "prototyp_001_die_sosse_am_mund.mp4",
+  "duration_s": 38.83,
+  "frames": 1165,
+  "shots": 20,
+  "scenes": [
+    "Küche, Tag",
+    "Wohnzimmer, Abend"
+  ],
+  "dialogue_lines": 8,
+  "voices": {
+    "max_v1": "piper:de_DE-thorsten_emotional-medium:angry",
+    "luna_v1": "piper:de_DE-kerstin-low:neutral"
+  },
+  "mean_volume_db": -16.1,
+  "checks": [
+    {
+      "check": "Alle Frames gerendert",
+      "ok": true,
+      "detail": "1165/1165 vorhanden"
+    },
+    {
+      "check": "Format 1080×1920 (9:16)",
+      "ok": true,
+      "detail": "1080×1920"
+    },
+    {
+      "check": "H.264",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "check": "30 fps",
+      "ok": true,
+      "detail": "30/1"
+    },
+    {
+      "check": "Dauer = Zeitachse (±0,2 s)",
+      "ok": true,
+      "detail": "38.83 s vs. 38.83 s"
+    },
+    {
+      "check": "Tonspur vorhanden (AAC)",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "check": "Ton hörbar (mittlere Lautstärke > −35 dB)",
+      "ok": true,
+      "detail": "-16.1 dB"
+    },
+    {
+      "check": "Keine schwarzen Bilder",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Video vollständig dekodierbar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Unterschiedliche Stimmen je Figur",
+      "ok": true,
+      "detail": "{'max_v1': 'piper:de_DE-thorsten_emotional-medium:angry', 'luna_v1': 'piper:de_DE-kerstin-low:neutral'}"
+    },
+    {
+      "check": "Keine Bildausschnitt-Warnungen des Kameraplaners",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "render": {
+    "shards": 20,
+    "frames": 1165,
+    "render_s_sum": 38763.3,
+    "render_s_max_shard": 2857.5,
+    "avg_frame_s": 33.27,
+    "blender": "4.2.23 LTS",
+    "res": "720x1280",
+    "samples": 12
+  },
+  "status": "ENTWURF – nicht veröffentlicht, wartet auf manuelle Freigabe"
+}
