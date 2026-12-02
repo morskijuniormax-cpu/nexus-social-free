@@ -1,0 +1,26 @@
+{
+ "id": "20261202-232222-d-j-vu",
+ "thema": "Déjà-vu",
+ "kategorie": "Psychologie",
+ "start": 1796253742.903653,
+ "zustand": "fehler",
+ "stufen": {
+  "recherche": {
+   "start": 1796253742.9617898,
+   "dauer_s": 0.4,
+   "artikel": "Déjà-vu",
+   "url": "https://de.wikipedia.org/wiki/D%C3%A9j%C3%A0-vu"
+  },
+  "skript": {
+   "start": 1796253743.3311908,
+   "dauer_s": 316.7,
+   "woerter": 162,
+   "versuche": 2,
+   "pruef_fehler": []
+  }
+ },
+ "fortschritt": {},
+ "stufe": "skript",
+ "fehler": "RuntimeError: Sprechtext zu kurz (58.4 s < 61.0 s) – Video wird nicht exportiert",
+ "gesamt_s": 708.2
+}
