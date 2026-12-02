@@ -1,0 +1,118 @@
+{
+ "fps": 30,
+ "clips": {
+  "kitchen_totale": {
+   "datei": "kitchen_totale.mp4",
+   "take": "kitchen",
+   "cam": "totale",
+   "art": "totale",
+   "ort": "Küche",
+   "start": 0,
+   "nutzbar": [
+    0,
+    300
+   ],
+   "bilder": 300,
+   "mb": 6.57
+  },
+  "kitchen_mensch": {
+   "datei": "kitchen_mensch.mp4",
+   "take": "kitchen",
+   "cam": "mensch",
+   "art": "mensch",
+   "ort": "Küche",
+   "start": 110,
+   "nutzbar": [
+    110,
+    300
+   ],
+   "bilder": 190,
+   "mb": 6.31
+  },
+  "kitchen_katze": {
+   "datei": "kitchen_katze.mp4",
+   "take": "kitchen",
+   "cam": "katze",
+   "art": "katze",
+   "ort": "Küche",
+   "start": 150,
+   "nutzbar": [
+    150,
+    300
+   ],
+   "bilder": 150,
+   "mb": 4.51
+  },
+  "kitchen_zweier": {
+   "datei": "kitchen_zweier.mp4",
+   "take": "kitchen",
+   "cam": "zweier",
+   "art": "zweier",
+   "ort": "Küche",
+   "start": 150,
+   "nutzbar": [
+    150,
+    300
+   ],
+   "bilder": 150,
+   "mb": 3.9
+  },
+  "living_totale": {
+   "datei": "living_totale.mp4",
+   "take": "living",
+   "cam": "totale",
+   "art": "totale",
+   "ort": "Wohnzimmer",
+   "start": 0,
+   "nutzbar": [
+    0,
+    300
+   ],
+   "bilder": 300,
+   "mb": 5.01
+  },
+  "living_mensch": {
+   "datei": "living_mensch.mp4",
+   "take": "living",
+   "cam": "mensch",
+   "art": "mensch",
+   "ort": "Wohnzimmer",
+   "start": 95,
+   "nutzbar": [
+    95,
+    300
+   ],
+   "bilder": 205,
+   "mb": 6.82
+  },
+  "living_katze": {
+   "datei": "living_katze.mp4",
+   "take": "living",
+   "cam": "katze",
+   "art": "katze",
+   "ort": "Wohnzimmer",
+   "start": 125,
+   "nutzbar": [
+    125,
+    300
+   ],
+   "bilder": 175,
+   "mb": 4.95
+  },
+  "living_zweier": {
+   "datei": "living_zweier.mp4",
+   "take": "living",
+   "cam": "zweier",
+   "art": "zweier",
+   "ort": "Wohnzimmer",
+   "start": 125,
+   "nutzbar": [
+    125,
+    300
+   ],
+   "bilder": 175,
+   "mb": 4.29
+  }
+ },
+ "fehlt": []
+}
