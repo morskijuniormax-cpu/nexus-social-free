@@ -1,0 +1,53 @@
+name: NEXUS Inbox – Code einspielen
+
+# Spielt ein geprüftes Code-Paket aus .nexus-inbox/payload.b64 ein (nur erlaubte Pfade),
+# entfernt die Inbox wieder und startet optional das 3D-Rendering.
+
+on:
+  push:
+    branches: [main]
+    paths: [".nexus-inbox/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paket prüfen und einspielen
+        id: apply
+        run: |
+          set -euo pipefail
+          f=.nexus-inbox/payload.b64
+          if [ ! -f "$f" ]; then echo "Kein Paket."; exit 0; fi
+          base64 -d "$f" > /tmp/pk.txz
+          sha256sum /tmp/pk.txz
+          if [ -f .nexus-inbox/payload.sha256 ]; then
+            echo "$(cat .nexus-inbox/payload.sha256)  /tmp/pk.txz" | sha256sum -c -
+          fi
+          tar -tJf /tmp/pk.txz > /tmp/list.txt
+          if grep -E '(^/|\.\./)' /tmp/list.txt; then echo "::error::Unerlaubter Pfad"; exit 1; fi
+          if grep -vE '^(\./)?$|^(\./)?(nexus3d|nexus|tests|docs|_nexus)(/|$)|^(\./)?(README\.md|requirements\.txt|\.gitignore)$' /tmp/list.txt; then
+            echo "::error::Paket enthält Pfade außerhalb der erlaubten Bereiche"; exit 1
+          fi
+          mkdir -p /tmp/pk && tar -xJf /tmp/pk.txz -C /tmp/pk
+          msg="$(cat /tmp/pk/_nexus/message 2>/dev/null || echo 'NEXUS: Code-Update')"
+          mode="$(cat /tmp/pk/_nexus/run 2>/dev/null || true)"
+          rm -rf /tmp/pk/_nexus
+          cp -a /tmp/pk/. .
+          git rm -q -r .nexus-inbox
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git add -A
+          git diff --cached --stat
+          git commit -q -m "$msg"
+          git push -q
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: 3D-Rendering starten
+        if: steps.apply.outputs.mode != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run nexus-3d.yml --ref main -f mode="${{ steps.apply.outputs.mode }}"
