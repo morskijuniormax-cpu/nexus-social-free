@@ -1,0 +1,108 @@
+{
+ "engine": "qwen3-tts",
+ "license": "Apache-2.0",
+ "device": "cpu",
+ "seed": 20261202,
+ "texts": {
+  "A": "Hallo und willkommen bei NEXUS. Heute erzähle ich euch, was passiert, wenn zwei Katzen sich um das letzte Stück Pizza streiten. Kleiner Spoiler: Am Ende gewinnt keiner. Außer der Pizza.",
+  "B": "Und genau in diesem Moment wurde allen klar: Das hier wird kein gewöhnlicher Montag. Bleibt dran, denn die Wendung kommt schneller, als ihr denkt."
+ },
+ "kandidaten": [
+  {
+   "wav": "A_customvoice_ryan.wav",
+   "mp3": "A_customvoice_ryan.mp3",
+   "sr": 24000,
+   "duration_s": 14.88,
+   "id": "qwen3-customvoice-ryan",
+   "model": {
+    "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+    "load_s": 16.7
+   },
+   "speaker": "Ryan",
+   "instruct": "Calm, relaxed and resonant male narrator voice, casual and slightly ironic, warm, clear standard German pronunciation, medium pace.",
+   "text": "A",
+   "synth_s": 126.9,
+   "echtzeitfaktor": 8.53,
+   "ok": true
+  },
+  {
+   "wav": "A_customvoice_aiden.wav",
+   "mp3": "A_customvoice_aiden.mp3",
+   "sr": 24000,
+   "duration_s": 12.96,
+   "id": "qwen3-customvoice-aiden",
+   "model": {
+    "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+    "load_s": 16.7
+   },
+   "speaker": "Aiden",
+   "instruct": "Calm, relaxed and resonant male narrator voice, casual and slightly ironic, warm, clear standard German pronunciation, medium pace.",
+   "text": "A",
+   "synth_s": 112.3,
+   "echtzeitfaktor": 8.67,
+   "ok": true
+  },
+  {
+   "wav": "C_voicedesign_erzaehler.wav",
+   "mp3": "C_voicedesign_erzaehler.mp3",
+   "sr": 24000,
+   "duration_s": 16.8,
+   "id": "qwen3-voicedesign-erzaehler",
+   "model": {
+    "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "revision": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+    "load_s": 15.0
+   },
+   "instruct": "Deutscher Erzähler, männlich, etwa 35 Jahre, tiefe, resonante und entspannte Stimme, locker und leicht ironisch, klare hochdeutsche Aussprache, mittleres Tempo.",
+   "text": "A",
+   "synth_s": 145.2,
+   "echtzeitfaktor": 8.64,
+   "ok": true
+  },
+  {
+   "wav": "D_feste_stimme_aus_C.wav",
+   "mp3": "D_feste_stimme_aus_C.mp3",
+   "sr": 24000,
+   "duration_s": 9.52,
+   "id": "qwen3-base-fixiert-aus-C",
+   "model": {
+    "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "load_s": 15.0
+   },
+   "reference": "C_voicedesign_erzaehler.wav",
+   "text": "B",
+   "erklaerung": "Stimme C als feste Referenz; so entsteht jedes spätere Video mit derselben Stimme.",
+   "synth_s": 117.4,
+   "echtzeitfaktor": 12.33,
+   "ok": true
+  }
+ ],
+ "hinweis": "Hörprobe, nichts ist als Hauptstimme festgelegt, bis du sie freigibst.",
+ "speakers": [
+  "aiden",
+  "dylan",
+  "eric",
+  "ono_anna",
+  "ryan",
+  "serena",
+  "sohee",
+  "uncle_fu",
+  "vivian"
+ ],
+ "languages": [
+  "auto",
+  "chinese",
+  "english",
+  "french",
+  "german",
+  "italian",
+  "japanese",
+  "korean",
+  "portuguese",
+  "russian",
+  "spanish"
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "engines": {
+  "CYCLES": {
+   "ok": false,
+   "error": "keine Berichte"
+  },
+  "EEVEE": {
+   "ok": false,
+   "error": "keine Berichte"
+  },
+  "WORKBENCH": {
+   "ok": true,
+   "frames_rendered": 300,
+   "res": "1080x1920",
+   "samples": 16,
+   "blender": "4.2.23 LTS",
+   "s_per_frame_all": {
+    "n": 300,
+    "mean": 1.74,
+    "median": 1.74,
+    "p90": 2.04,
+    "min": 1.35,
+    "max": 4.61
+   },
+   "s_per_frame_steady": {
+    "n": 298,
+    "mean": 1.72,
+    "median": 1.74,
+    "p90": 2.04,
+    "min": 1.35,
+    "max": 2.27
+   },
+   "first_frame_per_job": {
+    "n": 2,
+    "mean": 4.03,
+    "median": 4.03,
+    "p90": 4.61,
+    "min": 3.45,
+    "max": 4.61
+   },
+   "setup_s_median": 1.2,
+   "jobs": 2,
+   "job_wall_s_max": 295.1,
+   "cpu_s_total": 523.2,
+   "gpu": {
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 21.1.8, 256 bits)",
+    "version": "4.5 (Core Profile) Mesa 26.0.8-1ubuntu0.3"
+   },
+   "errors": [],
+   "hochrechnung_min_bei_20_runnern": {
+    "61s": 2.7,
+    "75s": 3.3
+   },
+   "mp4": {
+    "ok": true,
+    "codec": "h264",
+    "size": "1080x1920",
+    "fps": "30/1",
+    "frames": 300,
+    "duration_s": 10.0,
+    "bytes": 3861468,
+    "decodes_cleanly": true
+   },
+   "kontaktbogen": "lab_out/kontaktbogen_workbench.jpg",
+   "bildpruefung": {
+    "0": {
+     "mean_luma": 144.3,
+     "black_frac": 0.0,
+     "white_frac": 0.0,
+     "contrast_std": 47.4
+    },
+    "37": {
+     "mean_luma": 144.5,
+     "black_frac": 0.0,
+     "white_frac": 0.0,
+     "contrast_std": 47.3
+    },
+    "74": {
+     "mean_luma": 145.5,
+     "black_frac": 0.0,
+     "white_frac": 0.0,
+     "contrast_std": 46.8
+    },
+    "111": {
+     "mean_luma": 125.7,
+     "black_frac": 0.0,
+     "white_frac": 0.0,
+     "contrast_std": 50.1
+    },
+    "148": {
+     "mean_luma": 126.0,
+     "black_frac": 0.0,
+     "white_frac": 0.0,
+     "contrast_std": 50.4
+    },
+    "185": {
+     "mean_luma": 141.7,
+     "black_frac": 0.005,
+     "white_frac": 0.002,
+     "contrast_std": 58.1
+    },
+    "222": {
+     "mean_luma": 142.2,
+     "black_frac": 0.005,
+     "white_frac": 0.002,
+     "contrast_std": 58.3
+    },
+    "259": {
+     "mean_luma": 133.7,
+     "black_frac": 0.001,
+     "white_frac": 0.0,
+     "contrast_std": 56.9
+    }
+   }
+  }
+ },
+ "vergleich": {
+  "bild": "lab_out/vergleich_renderer.jpg"
+ },
+ "status": "LAB-TEST – nicht veröffentlicht",
+ "human": {
+  "asset": "kaykit_adventurers/gltf/Rogue.glb",
+  "armature": "Rig",
+  "animations_used": [
+   {
+    "action": "Walking_A_Rig",
+    "start": 0,
+    "end": 110,
+    "clip_frames": 32.0
+   },
+   {
+    "action": "Interact_Rig",
+    "start": 110,
+    "end": 160,
+    "clip_frames": 39.0
+   },
+   {
+    "action": "Cheer_Rig",
+    "start": 160,
+    "end": 220,
+    "clip_frames": 50.0
+   },
+   {
+    "action": "Unarmed_Idle_Rig",
+    "start": 220,
+    "end": 300,
+    "clip_frames": 32.0
+   }
+  ],
+  "animations_available": 76,
+  "hidden_props": [
+   "1H_Crossbow",
+   "2H_Crossbow",
+   "Knife",
+   "Knife_Offhand",
+   "Throwable"
+  ]
+ },
+ "cat": {
+  "original_height": 2.543,
+  "scale": 0.4129,
+  "bbox_original": [
+   -0.624,
+   -0.546,
+   0.01,
+   0.624,
+   0.572,
+   2.553
+  ],
+  "asset": "cat_pilot/CatPilot.blend",
+  "objects": [
+   "CatPilot",
+   "Armature"
+  ],
+  "dropped_objects": [
+   "Hemi",
+   "Camera"
+  ],
+  "textures_fixed": 1,
+  "actions_available": [
+   "Cheer (0-60)",
+   "Default (0-80)",
+   "DefaultAnim (0-0)",
+   "FlyingPlane (0-40)",
+   "GogglesOn (0-0)",
+   "PutOnGoggles (0-76)",
+   "PutOnGogglesBlink (0-90)",
+   "Run (0-55)",
+   "Walk (0-80)",
+   "WalkBlink (0-80)"
+  ],
+  "animations_used": [
+   {
+    "action": "Walk",
+    "start": 0,
+    "end": 150,
+    "clip_frames": 80.0
+   },
+   {
+    "action": "Cheer",
+    "start": 150,
+    "end": 300,
+    "clip_frames": 60.0
+   }
+  ]
+ },
+ "kitchen_parts": [
+  "kaykit_furniture/cactus_medium_A",
+  "kaykit_furniture/lamp_standing",
+  "kaykit_furniture/rug_rectangle_stripes_A",
+  "kaykit_restaurant/chair_A",
+  "kaykit_restaurant/extractorhood",
+  "kaykit_restaurant/floor_kitchen",
+  "kaykit_restaurant/food_dinner",
+  "kaykit_restaurant/kitchencabinet",
+  "kaykit_restaurant/kitchencounter_sink",
+  "kaykit_restaurant/kitchencounter_straight_A_backsplash",
+  "kaykit_restaurant/kitchencounter_straight_B_backsplash",
+  "kaykit_restaurant/kitchentable_A",
+  "kaykit_restaurant/plate",
+  "kaykit_restaurant/stove_multi_countertop",
+  "kaykit_restaurant/wall",
+  "kaykit_restaurant/wall_doorway",
+  "kaykit_restaurant/wall_window_closed"
+ ],
+ "assets": {
+  "kaykit_adventurers": {
+   "source": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+   "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+   "license": "CC0 1.0 (LICENSE.txt im Paket)",
+   "author": "Kay Lousberg (KayKit)",
+   "ok": true,
+   "error": null,
+   "urls": null,
+   "license_on_page": null,
+   "license_text_cc0": true,
+   "files": 9
+  },
+  "kaykit_restaurant": {
+   "source": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0",
+   "commit": "153c8a7535b48237854cb54ff6890679f8c574d1",
+   "license": "CC0 1.0 (LICENSE.txt im Paket)",
+   "author": "Kay Lousberg (KayKit)",
+   "ok": true,
+   "error": null,
+   "urls": null,
+   "license_on_page": null,
+   "license_text_cc0": true,
+   "files": 289
+  },
+  "kaykit_furniture": {
+   "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "commit": "96d5930a8dbdb363409bbc2d3341718b00e17c9c",
+   "license": "CC0 1.0 (LICENSE.txt im Paket)",
+   "author": "Kay Lousberg (KayKit)",
+   "ok": true,
+   "error": null,
+   "urls": null,
+   "license_on_page": null,
+   "license_text_cc0": true,
+   "files": 107
+  },
+  "cat_pilot": {
+   "source": "https://opengameart.org/content/cat-pilot-rigged-animated",
+   "commit": null,
+   "license": "CC0 (laut OpenGameArt-Seite, 'Released under the public domain')",
+   "author": "Tomcat94",
+   "ok": true,
+   "error": null,
+   "urls": {
+    "CatPilot.blend": "https://opengameart.org/sites/default/files/CatPilot.blend",
+    "catPilotTex.png": "https://opengameart.org/sites/default/files/catPilotTex.png"
+   },
+   "license_on_page": [
+    "CC0"
+   ],
+   "license_text_cc0": null,
+   "files": 2
+  },
+  "quaternius_animals_vol2": {
+   "source": "https://opengameart.org/node/78596",
+   "commit": null,
+   "license": "CC0 (laut OpenGameArt-Seite)",
+   "author": "Quaternius",
+   "ok": true,
+   "error": null,
+   "urls": {
+    "Animal Pack Vol.2 by @Quaternius.zip": "https://opengameart.org/sites/default/files/Animal%20Pack%20Vol.2%20by%20%40Quaternius.zip"
+   },
+   "license_on_page": [
+    "CC0"
+   ],
+   "license_text_cc0": null,
+   "files": 1
+  }
+ },
+ "stimme": {
+  "engine": "qwen3-tts",
+  "license": "Apache-2.0",
+  "device": "cpu",
+  "seed": 20261202,
+  "texts": {
+   "A": "Hallo und willkommen bei NEXUS. Heute erzähle ich euch, was passiert, wenn zwei Katzen sich um das letzte Stück Pizza streiten. Kleiner Spoiler: Am Ende gewinnt keiner. Außer der Pizza.",
+   "B": "Und genau in diesem Moment wurde allen klar: Das hier wird kein gewöhnlicher Montag. Bleibt dran, denn die Wendung kommt schneller, als ihr denkt."
+  },
+  "kandidaten": [
+   {
+    "wav": "A_customvoice_ryan.wav",
+    "mp3": "A_customvoice_ryan.mp3",
+    "sr": 24000,
+    "duration_s": 14.88,
+    "id": "qwen3-customvoice-ryan",
+    "model": {
+     "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+     "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+     "load_s": 16.7
+    },
+    "speaker": "Ryan",
+    "instruct": "Calm, relaxed and resonant male narrator voice, casual and slightly ironic, warm, clear standard German pronunciation, medium pace.",
+    "text": "A",
+    "synth_s": 126.9,
+    "echtzeitfaktor": 8.53,
+    "ok": true
+   },
+   {
+    "wav": "A_customvoice_aiden.wav",
+    "mp3": "A_customvoice_aiden.mp3",
+    "sr": 24000,
+    "duration_s": 12.96,
+    "id": "qwen3-customvoice-aiden",
+    "model": {
+     "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+     "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+     "load_s": 16.7
+    },
+    "speaker": "Aiden",
+    "instruct": "Calm, relaxed and resonant male narrator voice, casual and slightly ironic, warm, clear standard German pronunciation, medium pace.",
+    "text": "A",
+    "synth_s": 112.3,
+    "echtzeitfaktor": 8.67,
+    "ok": true
+   },
+   {
+    "wav": "C_voicedesign_erzaehler.wav",
+    "mp3": "C_voicedesign_erzaehler.mp3",
+    "sr": 24000,
+    "duration_s": 16.8,
+    "id": "qwen3-voicedesign-erzaehler",
+    "model": {
+     "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+     "revision": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+     "load_s": 15.0
+    },
+    "instruct": "Deutscher Erzähler, männlich, etwa 35 Jahre, tiefe, resonante und entspannte Stimme, locker und leicht ironisch, klare hochdeutsche Aussprache, mittleres Tempo.",
+    "text": "A",
+    "synth_s": 145.2,
+    "echtzeitfaktor": 8.64,
+    "ok": true
+   },
+   {
+    "wav": "D_feste_stimme_aus_C.wav",
+    "mp3": "D_feste_stimme_aus_C.mp3",
+    "sr": 24000,
+    "duration_s": 9.52,
+    "id": "qwen3-base-fixiert-aus-C",
+    "model": {
+     "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+     "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+     "load_s": 15.0
+    },
+    "reference": "C_voicedesign_erzaehler.wav",
+    "text": "B",
+    "erklaerung": "Stimme C als feste Referenz; so entsteht jedes spätere Video mit derselben Stimme.",
+    "synth_s": 117.4,
+    "echtzeitfaktor": 12.33,
+    "ok": true
+   }
+  ],
+  "hinweis": "Hörprobe, nichts ist als Hauptstimme festgelegt, bis du sie freigibst.",
+  "speakers": [
+   "aiden",
+   "dylan",
+   "eric",
+   "ono_anna",
+   "ryan",
+   "serena",
+   "sohee",
+   "uncle_fu",
+   "vivian"
+  ],
+  "languages": [
+   "auto",
+   "chinese",
+   "english",
+   "french",
+   "german",
+   "italian",
+   "japanese",
+   "korean",
+   "portuguese",
+   "russian",
+   "spanish"
+  ]
+ }
+}
