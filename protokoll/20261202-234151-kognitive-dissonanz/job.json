@@ -1,0 +1,55 @@
+{
+ "id": "20261202-234151-kognitive-dissonanz",
+ "thema": "Kognitive Dissonanz",
+ "kategorie": "Psychologie",
+ "start": 1796254911.8533807,
+ "zustand": "fertig",
+ "stufen": {
+  "recherche": {
+   "start": 1796254911.9008672,
+   "dauer_s": 0.3,
+   "artikel": "Kognitive Dissonanz",
+   "url": "https://de.wikipedia.org/wiki/Kognitive_Dissonanz"
+  },
+  "skript": {
+   "start": 1796254912.2001903,
+   "dauer_s": 147.8,
+   "woerter": 213,
+   "versuche": 1,
+   "pruef_fehler": []
+  },
+  "szenen": {
+   "start": 1796255350.4387994,
+   "dauer_s": 0.0,
+   "einstellungen": 22
+  },
+  "untertitel": {
+   "start": 1796255350.4399846,
+   "dauer_s": 0.0,
+   "einblendungen": 79
+  },
+  "audio": {
+   "start": 1796255350.441549,
+   "dauer_s": 6.4
+  },
+  "render": {
+   "start": 1796255356.8842063,
+   "dauer_s": 36.6,
+   "render_s": 36.6,
+   "einstellungen": 22,
+   "preset": "veryfast"
+  },
+  "qualitaet": {
+   "start": 1796255393.453062,
+   "dauer_s": 4.5,
+   "bestanden": true,
+   "versuch": 1
+  }
+ },
+ "fortschritt": {
+  "render": 100
+ },
+ "datei": "/home/runner/work/nexus-social-free/nexus-social-free/studio_data/fertig/20261202-234151-kognitive-dissonanz.mp4",
+ "gesamt_s": 486.1,
+ "dauer_video_s": 87.5
+}

@@ -1,0 +1,114 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,0,0,1,6,3,2,80,80,430,1
+Style: Name,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,1,0,1,5,2,2,80,80,560,1
+Style: Titel,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00141414,&HB4000000,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.10,0:00:03.20,Titel,,0,0,0,,{\fad(200,300)}Warum du dich plötzlich anders verhältst
+Dialogue: 2,0:00:00.15,0:00:00.81,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k15}Du {\k26}hast {\k26}eine
+Dialogue: 2,0:00:00.81,0:00:01.99,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k66\1c&H0000E1FF&\fs90}Entscheidung{\1c&H00FFFFFF&\fs78} {\k51}getroffen
+Dialogue: 2,0:00:01.99,0:00:03.16,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k10}– {\k20}und {\k51}plötzlich {\k36}fühlst
+Dialogue: 2,0:00:03.16,0:00:03.98,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k15}du {\k26}dich {\k41}falsch.
+Dialogue: 1,0:00:04.58,0:00:08.23,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:04.58,0:00:05.72,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}Wieso? {\k24}Ich {\k48}dachte,
+Dialogue: 2,0:00:05.72,0:00:06.91,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k90}Entscheidungen {\k30}sind
+Dialogue: 2,0:00:06.91,0:00:07.39,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}nur {\k24}so,
+Dialogue: 2,0:00:07.39,0:00:08.23,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}wie {\k24}sie {\k36}sind.
+Dialogue: 1,0:00:08.51,0:00:10.65,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:08.51,0:00:09.43,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Was, {\k22}wenn {\k17}ich {\k31}falsch
+Dialogue: 2,0:00:09.43,0:00:10.13,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k17}lag {\k17}und {\k13}es {\k22}doch
+Dialogue: 2,0:00:10.13,0:00:10.65,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}besser {\k22}war?
+Dialogue: 1,0:00:10.93,0:00:13.63,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:10.93,0:00:11.37,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Oder {\k22}was,
+Dialogue: 2,0:00:11.37,0:00:11.98,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}wenn {\k17}ich {\k22}mich
+Dialogue: 2,0:00:11.98,0:00:12.67,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44\1c&H0000E1FF&\fs90}verhalten{\1c&H00FFFFFF&\fs78} {\k26}habe,
+Dialogue: 2,0:00:12.67,0:00:13.63,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k17}was {\k17}ich {\k26}nicht {\k35}wollte?
+Dialogue: 1,0:00:14.23,0:00:18.27,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:14.23,0:00:15.37,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}Das {\k25}ist {\k63}kognitive
+Dialogue: 2,0:00:15.37,0:00:16.38,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k63}Dissonanz {\k13}– {\k25}ein
+Dialogue: 2,0:00:16.38,0:00:17.20,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k82}unangenehmer
+Dialogue: 2,0:00:17.20,0:00:18.27,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k107}Spannungsgefühl.
+Dialogue: 1,0:00:18.56,0:00:23.58,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:18.56,0:00:20.49,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}Leon {\k88}Festinger {\k62}nannte
+Dialogue: 2,0:00:20.49,0:00:21.73,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}es {\k44}1957 {\k18}– {\k35}ein
+Dialogue: 2,0:00:21.73,0:00:23.58,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k97}kognitiver {\k88}Konflikt.
+Dialogue: 1,0:00:23.86,0:00:27.54,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:23.86,0:00:24.60,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Wenn {\k17}du {\k28}dich
+Dialogue: 2,0:00:24.60,0:00:25.62,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k62}verhältst, {\k23}was {\k17}du
+Dialogue: 2,0:00:25.62,0:00:26.47,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k34}nicht {\k51}glaubst,
+Dialogue: 2,0:00:26.47,0:00:27.55,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k51}entsteht {\k57}Spannung.
+Dialogue: 1,0:00:27.82,0:00:31.78,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:27.82,0:00:29.01,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}Der {\k40}Mensch {\k28}will {\k28}dann
+Dialogue: 2,0:00:29.01,0:00:30.31,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k40}wieder {\k62\1c&H0000E1FF&\fs90}Konsistenz{\1c&H00FFFFFF&\fs78} {\k11}– {\k17}er
+Dialogue: 2,0:00:30.31,0:00:31.27,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k57}verändert {\k40}seinen
+Dialogue: 2,0:00:31.27,0:00:31.78,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k51}Glauben.
+Dialogue: 1,0:00:32.38,0:00:36.66,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:32.38,0:00:33.81,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}Aha! {\k36}Also {\k43}nicht {\k28}nur
+Dialogue: 2,0:00:33.81,0:00:34.66,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}das {\k57\1c&H0000E1FF&\fs90}Gefühl,{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:34.66,0:00:35.87,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k57}sondern {\k36}auch {\k28}das
+Dialogue: 2,0:00:35.87,0:00:36.66,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k78\1c&H0000E1FF&\fs90}Verhalten?{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:37.26,0:00:40.80,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:37.26,0:00:38.22,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}Genau {\k12}– {\k24}und {\k24}das
+Dialogue: 2,0:00:38.22,0:00:39.54,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}kann {\k36}sogar {\k66}dauerhafte
+Dialogue: 2,0:00:39.54,0:00:40.80,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k66}Änderungen {\k60}erzeugen.
+Dialogue: 1,0:00:41.40,0:00:44.65,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:41.40,0:00:42.17,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k32}Aber {\k45}warum?
+Dialogue: 2,0:00:42.17,0:00:43.50,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k38}Warum {\k38}fühlt {\k32}sich {\k25}das
+Dialogue: 2,0:00:43.50,0:00:44.65,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k19}so {\k70}unangenehm {\k25}an?
+Dialogue: 1,0:00:45.25,0:00:47.82,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:45.25,0:00:45.86,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Weil {\k15}es {\k21}ein
+Dialogue: 2,0:00:45.86,0:00:46.84,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k82}Ungleichgewicht {\k15}im
+Dialogue: 2,0:00:46.84,0:00:47.81,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k72\1c&H0000E1FF&\fs90}Selbstkonzept{\1c&H00FFFFFF&\fs78} {\k26}ist.
+Dialogue: 2,0:00:48.42,0:00:48.96,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}Ein {\k37\1c&H0000E1FF&\fs90}Gefühl,{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:48.96,0:00:49.56,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}das {\k14}du {\k27}nicht
+Dialogue: 2,0:00:49.56,0:00:50.61,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k64}kontrollieren {\k32}kannst {\k9}–
+Dialogue: 2,0:00:50.61,0:00:51.21,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}und {\k18}das {\k23}dich
+Dialogue: 2,0:00:51.21,0:00:51.71,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k50}verändert.
+Dialogue: 1,0:00:52.31,0:00:54.78,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:52.31,0:00:53.25,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}Das {\k35}klingt {\k20}wie {\k20}ein
+Dialogue: 2,0:00:53.25,0:00:54.04,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k79}psychologischer
+Dialogue: 2,0:00:54.04,0:00:54.78,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k74}Ausrutscher...
+Dialogue: 1,0:00:55.38,0:00:58.13,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:55.38,0:00:56.32,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Nein {\k12}– {\k25}das {\k25}ist
+Dialogue: 2,0:00:56.32,0:00:57.13,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}eine {\k50}gesunde
+Dialogue: 2,0:00:57.13,0:00:58.13,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k100}Abwehrmechanik.
+Dialogue: 1,0:00:58.73,0:01:02.10,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:58.73,0:00:59.81,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Warum {\k36}fühlen {\k21}wir {\k21}uns
+Dialogue: 2,0:00:59.81,0:01:00.85,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}dann {\k16}so {\k62}unangenehm,
+Dialogue: 2,0:01:00.85,0:01:01.52,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}wenn {\k21}wir {\k21}uns
+Dialogue: 2,0:01:01.52,0:01:02.10,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k57\1c&H0000E1FF&\fs90}verhalten?{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:01:02.70,0:01:07.59,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:01:02.70,0:01:03.44,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k29}Weil {\k23}wir {\k23}uns
+Dialogue: 2,0:01:03.44,0:01:04.54,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k63\1c&H0000E1FF&\fs90}verhalten,{\1c&H00FFFFFF&\fs78} {\k23}was {\k23}wir
+Dialogue: 2,0:01:04.54,0:01:05.69,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}nicht {\k46}glauben {\k12}– {\k23}und
+Dialogue: 2,0:01:05.69,0:01:06.72,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}das {\k35}fühlt {\k29}sich {\k17}an
+Dialogue: 2,0:01:06.72,0:01:07.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}wie {\k29}eine {\k35}Lüge.
+Dialogue: 1,0:01:08.19,0:01:10.92,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:01:08.19,0:01:09.37,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k21}Und {\k27}wenn {\k21}das {\k48}Ergebnis
+Dialogue: 2,0:01:09.37,0:01:10.38,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k59}schlechter {\k21}ist {\k21}als
+Dialogue: 2,0:01:10.38,0:01:10.92,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k54}erwartet?
+Dialogue: 1,0:01:11.52,0:01:15.67,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:01:11.52,0:01:12.40,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Dann {\k57}entsteht
+Dialogue: 2,0:01:12.40,0:01:13.66,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k63}Dissonanz {\k13}– {\k25}und {\k25}der
+Dialogue: 2,0:01:13.66,0:01:15.10,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}Mensch {\k63}verändert {\k38}seine
+Dialogue: 2,0:01:15.10,0:01:15.67,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k57}Meinung.
+Dialogue: 1,0:01:16.27,0:01:19.35,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:01:16.27,0:01:17.65,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Wie? {\k19}Er {\k31}sagt {\k56}einfach:
+Dialogue: 2,0:01:17.65,0:01:18.72,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}Das {\k25}war {\k38}nicht {\k19}so
+Dialogue: 2,0:01:18.72,0:01:19.35,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k63}schlecht!
+Dialogue: 1,0:01:19.95,0:01:23.80,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:01:19.95,0:01:21.08,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k38}Genau {\k13}– {\k25}mit {\k38}einer
+Dialogue: 2,0:01:21.08,0:01:21.97,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k51}kleinen {\k38}Lüge,
+Dialogue: 2,0:01:21.97,0:01:23.36,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}die {\k32}sich {\k25}als {\k57}Wahrheit
+Dialogue: 2,0:01:23.36,0:01:23.80,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}fühlt.
+Dialogue: 2,0:01:24.40,0:01:25.39,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}Folg {\k30}NEXUS {\k20}für {\k25}mehr
+Dialogue: 2,0:01:25.39,0:01:26.38,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}solche {\k65}Geschichten.
