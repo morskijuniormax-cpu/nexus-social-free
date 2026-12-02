@@ -1,0 +1,154 @@
+{
+ "titel": "Blitze schicken Röntgenstrahlung aus der Luft?",
+ "titel_varianten": [
+  "Blitze produzieren Röntgenstrahlung?",
+  "Warum Blitze Gammastrahlung erzeugen",
+  "Blitze: Geheimnis der Lichtbögen"
+ ],
+ "zeilen": [
+  {
+   "sprecher": "erzaehler",
+   "ort": "kueche",
+   "text": "Ein Blitz gibt nicht nur Licht – er schickt Röntgen- und Gammastrahlung aus."
+  },
+  {
+   "sprecher": "robin",
+   "ort": "kueche",
+   "text": "Aha! Also sind Blitze wie kleine Atomkraftwerke in der Wolke?"
+  },
+  {
+   "sprecher": "robin",
+   "ort": "kueche",
+   "text": "Und das hat was mit C14-Datierung zu tun?"
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "kueche",
+   "text": "Nein, das ist kein Atomkraftwerk – das ist ein photonuklearer Prozess."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "kueche",
+   "text": "2017 haben Wissenschaftler in Tokio das bestätigt: Blitze erzeugen Positronen."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "kueche",
+   "text": "Ein Photon schlägt ein Stickstoff-14-Kern – dann entsteht ein Positron."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "kueche",
+   "text": "Dadurch wird Kohlenstoff-13 gebildet – das beeinflusst C14-Datierungen."
+  },
+  {
+   "sprecher": "robin",
+   "ort": "kueche",
+   "text": "Aber das heißt, ein Blitz kann Daten verfälschen?"
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "kueche",
+   "text": "Nur bei extremen Stärken – und nicht im Alltag."
+  },
+  {
+   "sprecher": "robin",
+   "ort": "wohnzimmer",
+   "text": "Aber warum macht das NASA und DLR mit Flugzeugen und Satelliten?"
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "wohnzimmer",
+   "text": "Weil früher dachten, Blitze seien nur Funken – aber 1994 zeigte BATSE: Gammastrahlung im Gewitter."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "wohnzimmer",
+   "text": "2001 wurde Röntgenstrahlung in Gewittern nachgewiesen – mit Energien über 1 MeV."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "wohnzimmer",
+   "text": "Und das ist nicht nur Theorie – es wurde mit RHESSI und Fermi bestätigt."
+  },
+  {
+   "sprecher": "erzaehler",
+   "ort": "wohnzimmer",
+   "text": "Folg NEXUS für mehr solche Geschichten."
+  }
+ ],
+ "schluesselwoerter": [
+  "Röntgenstrahlung",
+  "Gammastrahlung",
+  "Photonukleare Reaktionen",
+  "Positronen",
+  "C14-Datierung",
+  "Blitzentladung"
+ ],
+ "beschreibung": "Blitze erzeugen Röntgen- und Gammastrahlung – und das beeinflusst sogar Datierungen. Wissenschaftler haben es 2017 mit Tokios Experimenten nachgewiesen.",
+ "hashtags": [
+  "#Blitzwissenschaft",
+  "#Röntgenstrahlung",
+  "#Gammastrahlung",
+  "#C14Datierung"
+ ],
+ "saetze": [
+  "Ein Blitz gibt nicht nur Licht – er schickt Röntgen- und Gammastrahlung aus.",
+  "Aha! Also sind Blitze wie kleine Atomkraftwerke in der Wolke?",
+  "Und das hat was mit C14-Datierung zu tun?",
+  "Nein, das ist kein Atomkraftwerk – das ist ein photonuklearer Prozess.",
+  "2017 haben Wissenschaftler in Tokio das bestätigt: Blitze erzeugen Positronen.",
+  "Ein Photon schlägt ein Stickstoff-14-Kern – dann entsteht ein Positron.",
+  "Dadurch wird Kohlenstoff-13 gebildet – das beeinflusst C14-Datierungen.",
+  "Aber das heißt, ein Blitz kann Daten verfälschen?",
+  "Nur bei extremen Stärken – und nicht im Alltag.",
+  "Aber warum macht das NASA und DLR mit Flugzeugen und Satelliten?",
+  "Weil früher dachten, Blitze seien nur Funken – aber 1994 zeigte BATSE: Gammastrahlung im Gewitter.",
+  "2001 wurde Röntgenstrahlung in Gewittern nachgewiesen – mit Energien über 1 MeV.",
+  "Und das ist nicht nur Theorie – es wurde mit RHESSI und Fermi bestätigt.",
+  "Folg NEXUS für mehr solche Geschichten."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "robin",
+  "kiki",
+  "kiki",
+  "kiki",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "kiki",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "versuch": 2,
+ "pruef_fehler": [
+  "zu kurz: 145 Wörter, nötig mindestens 175"
+ ],
+ "woerter": 145,
+ "dauer_s": 528.6,
+ "quelle": {
+  "artikel": "Blitz",
+  "url": "https://de.wikipedia.org/wiki/Blitz",
+  "lizenz": "CC BY-SA 4.0 (Wikipedia, nur als Faktenquelle)"
+ }
+}

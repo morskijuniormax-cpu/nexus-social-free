@@ -1,0 +1,28 @@
+{
+ "id": "20261202-230228-blitz",
+ "thema": "Blitz",
+ "kategorie": "Wissenschaft",
+ "start": 1796252548.5919485,
+ "zustand": "fehler",
+ "stufen": {
+  "recherche": {
+   "start": 1796252548.6701336,
+   "dauer_s": 0.5,
+   "artikel": "Blitz",
+   "url": "https://de.wikipedia.org/wiki/Blitz"
+  },
+  "skript": {
+   "start": 1796252549.2123082,
+   "dauer_s": 528.7,
+   "woerter": 145,
+   "versuche": 2,
+   "pruef_fehler": [
+    "zu kurz: 145 Wörter, nötig mindestens 175"
+   ]
+  }
+ },
+ "fortschritt": {},
+ "stufe": "skript",
+ "fehler": "RuntimeError: Stimme unvollständig: 0 von 14 Sätzen",
+ "gesamt_s": 908.3
+}
