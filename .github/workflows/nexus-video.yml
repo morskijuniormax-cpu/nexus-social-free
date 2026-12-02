@@ -16,6 +16,140 @@ on:
         description: "Stimme: auto | piper | espeak"
         default: "auto"
         required: false
+      laenge:
+        description: "Länge: lang (60–90 s) | kurz (ca. 25 s)"
+        default: "lang"
+        required: false
+      genre:
+        description: "Genre (leer = automatisch): Mystery, Sci-Fi, Motivation, Alltag, Grusel"
+        default: ""
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-video
+  cancel-in-progress: false
+
+env:
+  PIPER_VOICE: de_DE-thorsten-medium
+  PIPER_URL: https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/medium
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Systempakete (FFmpeg, espeak-ng, Schrift)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
+          ffmpeg -hide_banner -version | head -1
+
+      - name: Python-Pakete (Piper TTS)
+        continue-on-error: true
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          which piper
+
+      - name: Stimmmodell aus Cache
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: piper-${{ env.PIPER_VOICE }}-v1
+
+      - name: Stimmmodell laden (kostenlos, Hugging Face)
+        continue-on-error: true
+        run: |
+          mkdir -p voices
+          for f in "$PIPER_VOICE.onnx" "$PIPER_VOICE.onnx.json"; do
+            [ -s "voices/$f" ] || curl -fsSL --retry 3 -o "voices/$f" "$PIPER_URL/$f"
+          done
+          ls -lh voices
+
+      - name: Selbsttest
+        run: python -m unittest discover -s tests -v
+
+      - name: Videos erzeugen
+        env:
+          COUNT: ${{ github.event.inputs.count || '2' }}
+          ENGINE: ${{ github.event.inputs.engine || 'auto' }}
+          LAENGE: ${{ github.event.inputs.laenge || 'lang' }}
+          GENRE: ${{ github.event.inputs.genre || '' }}
+        run: |
+          args=(--count "$COUNT" --laenge "$LAENGE" --piper-model "voices/$PIPER_VOICE.onnx" --out output)
+          [ -n "$GENRE" ] && args+=(--genre "$GENRE")
+          python -m nexus.main --engine "$ENGINE" "${args[@]}" \
+          || { [ "$ENGINE" = "auto" ] \
+               && echo "::warning::Piper fehlgeschlagen – zweiter Versuch mit espeak-ng" \
+               && rm -rf output && python -m nexus.main --engine espeak "${args[@]}"; }
+
+      - name: MP4-Dateien prüfen
+        run: |
+          set -e
+          n=0
+          for f in output/*.mp4; do
+            n=$((n+1))
+            wh=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$f")
+            ac=$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$f")
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+            vol=$(ffmpeg -hide_banner -i "$f" -af volumedetect -vn -f null - 2>&1 | sed -n 's/.*mean_volume: \(.*\) dB/\1/p')
+            echo "$f -> ${wh} | Audio: ${ac} | ${dur}s | mittlere Lautstärke ${vol} dB"
+            [ "$wh" = "1080,1920" ] || { echo "::error::$f hat falsches Format $wh"; exit 1; }
+            [ "$ac" = "aac" ] || { echo "::error::$f ohne AAC-Tonspur"; exit 1; }
+            python -c "import sys; d=float('$dur'); v=float('$vol'); sys.exit(0 if d>10 and v>-35 else 1)" \
+              || { echo "::error::$f zu kurz oder zu leise (keine Stimme?)"; exit 1; }
+            if [ "${{ github.event.inputs.laenge || 'lang' }}" = "lang" ]; then
+              python -c "import sys; d=float('$dur'); sys.exit(0 if 60<=d<=90 else 1)" \
+                || echo "::warning::$f ist ${dur}s lang (Ziel 60–90 s)"
+            fi
+            ffmpeg -v error -y -ss 4 -i "$f" -frames:v 1 -vf scale=270:480 "${f%.mp4}_vorschau.jpg"
+          done
+          [ "$n" -ge 1 ] || { echo "::error::Kein Video erzeugt"; exit 1; }
+          {
+            echo "## NEXUS SOCIAL FREE – $n Video(s) erzeugt"
+            echo "Status: **Entwurf – nicht veröffentlicht, wartet auf deine Freigabe.**"
+            echo
+            echo "| Datei | Titel | Genre | Dauer | Stimme |"
+            echo "|---|---|---|---|---|"
+            python -c "import json;[print(f\"| {m['file']} | {m['title']} | {m['genre']} | {m['duration_s']} s | {m['voice']} |\") for m in json.load(open('output/uebersicht.json'))]"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Als Artefakt speichern
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-videos-${{ github.run_number }}
+          path: output/
+          retention-days: 14
+          if-no-files-found: error
+name: NEXUS SOCIAL FREE – tägliche Videos
+
+# Erzeugt täglich Hochformat-Storyvideos (1080x1920) und speichert sie NUR als Artefakt.
+# Es wird nichts veröffentlicht – Upload auf Social Media erfolgt erst nach deiner Freigabe.
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Anzahl Videos (1-10)"
+        default: "2"
+        required: false
+      engine:
+        description: "Stimme: auto | piper | espeak"
+        default: "auto"
+        required: false
 
 permissions:
   contents: read
