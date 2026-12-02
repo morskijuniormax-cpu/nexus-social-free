@@ -5,6 +5,8 @@ name: NEXUS Studio – Videos produzieren
 # Je Video: 1 Skript-Runner, N Stimm-Runner parallel, 1 Schnitt-Runner. Ergebnisse: Artefakt + Branch "nexus-studio". Nichts wird veröffentlicht.
 
 on:
+  schedule:
+    - cron: "41 4 * * *"   # automatische Tagesplanung (Anzahl aus nexus/studio/tagesplan.json)
   workflow_dispatch:
     inputs:
       anzahl:
@@ -35,10 +37,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
+      aktiv: ${{ steps.m.outputs.aktiv }}
       videos: ${{ steps.m.outputs.videos }}
       teile: ${{ steps.m.outputs.teile }}
     steps:
       - uses: actions/checkout@v4
+      - name: Clip-Bibliothek vorhanden? (wird nicht neu gerendert)
+        run: git ls-remote --exit-code --heads origin nexus-clips
       - name: Historie (bereits produzierte Themen) laden
         run: |
           mkdir -p studio_data
@@ -48,7 +53,15 @@ jobs:
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json
           from nexus.studio.produktion import thema_waehlen, kategorie_von
-          n = max(1, min(20, int("${{ inputs.anzahl }}" or 1)))
+          from nexus.studio.config import tagesplan
+          if "${{ github.event_name }}" == "schedule":
+              tp = tagesplan()
+              n = tp["videos_pro_tag"] if tp["aktiv"] else 0
+          else:
+              n = max(1, min(20, int("${{ inputs.anzahl }}" or 1)))
+          print("aktiv=" + ("true" if n else "false"))
+          if not n:
+              raise SystemExit(0)
           k = max(1, min(8, int("${{ inputs.stimm_teile }}" or 4)))
           fest = [t.strip() for t in "${{ inputs.themen }}".split(";") if t.strip()]
           res, belegt = [], set()
@@ -63,6 +76,7 @@ jobs:
   # Phase 1: Recherche + Skript (lokales LLM)
   skript:
     needs: plan
+    if: needs.plan.outputs.aktiv == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
@@ -77,7 +91,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: llm
-          key: llm-${{ env.LLM_FILE }}-v1
+          key: llm-ubuntu-x64-${{ env.LLM_FILE }}-v2
       - name: llama.cpp + Qwen3-4B-Instruct (Apache 2.0)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -85,13 +99,29 @@ jobs:
           T0=$(date +%s)
           mkdir -p llm
           if [ ! -x llm/bin/llama-server ]; then
-            gh release download --repo ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.zip' --pattern '*bin-ubuntu-x64.tar.gz' -D /tmp/lc
-            f=$(ls /tmp/lc | head -1); mkdir -p /tmp/lcx
+            # Ubuntu-x64-CPU-Build über die Releases-API ermitteln (nicht "latest": die Builds sind Pre-Releases)
+            URL=$(python3 - <<'PY'
+          import json, os, re, urllib.request
+          req = urllib.request.Request("https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=30",
+                                       headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
+          for rel in json.load(urllib.request.urlopen(req)):
+              for a in rel.get("assets", []):
+                  if re.fullmatch(r"llama-b\d+-bin-ubuntu-x64\.(tar\.gz|zip)", a["name"]):
+                      print(a["browser_download_url"]); raise SystemExit(0)
+          raise SystemExit("kein Ubuntu-x64-CPU-Build von llama.cpp gefunden")
+          PY
+            )
+            echo "llama.cpp: $URL"
+            rm -rf /tmp/lc /tmp/lcx && mkdir -p /tmp/lc /tmp/lcx
+            curl -fsSL --retry 3 -o "/tmp/lc/$(basename "$URL")" "$URL"
+            f=$(ls /tmp/lc | head -1)
             case "$f" in *.zip) unzip -q "/tmp/lc/$f" -d /tmp/lcx ;; *) tar -xzf "/tmp/lc/$f" -C /tmp/lcx ;; esac
-            d=$(dirname "$(find /tmp/lcx -name llama-server -type f | head -1)")
-            mkdir -p llm/bin && cp -a "$d"/. llm/bin/
+            srv=$(find /tmp/lcx -name llama-server -type f | head -1)
+            [ -n "$srv" ] || { echo "llama-server fehlt im Archiv $f"; find /tmp/lcx | head -30; exit 1; }
+            mkdir -p llm/bin && cp -a "$(dirname "$srv")"/. llm/bin/ && chmod +x llm/bin/llama-server
             echo "$f" > llm/version.txt
           fi
+          LD_LIBRARY_PATH=$PWD/llm/bin llm/bin/llama-server --version || { echo "llama-server startet nicht"; exit 1; }
           [ -f "llm/$LLM_FILE" ] || curl -fsSL --retry 3 -o "llm/$LLM_FILE" "https://huggingface.co/$LLM_REPO/resolve/main/$LLM_FILE"
           cat llm/version.txt || true
           LD_LIBRARY_PATH=$PWD/llm/bin nohup llm/bin/llama-server -m "llm/$LLM_FILE" -c 8192 -t 4 --host 127.0.0.1 --port 8080 > llm.log 2>&1 &
@@ -111,6 +141,7 @@ jobs:
   # Phase 2: feste Stimme, auf mehrere Runner verteilt (gleiche Referenz + feste Seeds je Satz → identische Stimme)
   stimme:
     needs: [plan, skript]
+    if: needs.plan.outputs.aktiv == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -158,7 +189,7 @@ jobs:
   # Phase 3: Schnitt, Untertitel, Musik, Export, Qualitätskontrolle
   video:
     needs: [plan, skript, stimme]
-    if: always() && needs.plan.result == 'success'
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.aktiv == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
@@ -174,6 +205,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
           pip install -q numpy
           git clone -q --depth 1 -b nexus-clips "https://github.com/${{ github.repository }}" clips
+          python -m nexus.studio clips-pruefen
       - uses: actions/download-artifact@v4
         continue-on-error: true
         with:
@@ -226,8 +258,8 @@ jobs:
           retention-days: 30
 
   sammeln:
-    needs: video
-    if: always()
+    needs: [plan, video]
+    if: always() && needs.plan.outputs.aktiv == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -242,8 +274,14 @@ jobs:
       - name: Branch nexus-studio aktualisieren (Videos, Historie, Übersicht)
         run: |
           git config user.name "nexus-bot"; git config user.email "nexus-bot"
-          if git fetch -q origin nexus-studio; then git switch -q -c nexus-studio FETCH_HEAD; else
-            git switch -q --orphan nexus-studio; git rm -rq --cached . ; find . -mindepth 1 -maxdepth 1 ! -name .git ! -name neu -exec rm -rf {} + ; fi
+          if git ls-remote --exit-code --heads origin nexus-studio >/dev/null 2>&1; then
+            git fetch -q origin nexus-studio && git switch -q -c nexus-studio FETCH_HEAD
+          else
+            # erster Lauf: leeren Ergebnis-Branch anlegen (leerer Index ist kein Fehler)
+            git switch -q --orphan nexus-studio
+            git rm -rfq --cached . >/dev/null 2>&1 || true
+            find . -mindepth 1 -maxdepth 1 ! -name .git ! -name neu -exec rm -rf {} +
+          fi
           mkdir -p videos abgelehnt protokoll
           cp neu/*.mp4 neu/*.json videos/ 2>/dev/null || true
           mv videos/ergebnis_*.json protokoll/ 2>/dev/null || true
