@@ -1,0 +1,88 @@
+{
+  "id": "prototyp_001_die_sosse_am_mund",
+  "title": "Die Soße am Mund",
+  "format": "comedy",
+  "logline": "Max findet seinen Napf leer. Luna hat noch Soße am Mund – und eine Entschuldigung, die alles schlimmer macht.",
+  "cast": ["cat_max", "cat_luna"],
+  "scenes": [
+    {
+      "id": "kueche",
+      "location": "kitchen_day",
+      "start": {
+        "cat_max":  {"pos": [-3.4, 0.3], "face": [0, 0.3], "pose": "stand"},
+        "cat_luna": {"pos": [0.95, 0.15], "face": [-1.0, 0.6], "pose": "stand"}
+      },
+      "props": {"sauce": true},
+      "beats": [
+        {"do": "walk", "who": "cat_max", "to": [-1.05, 0.55], "face": [-1.05, 1.4], "camera": {"shot": "establish"}, "sfx": "footsteps"},
+        {"do": "gesture", "who": "cat_max", "gesture": "look_down", "dur": 1.1, "camera": {"shot": "insert_bowl"}},
+        {"do": "emote", "who": "cat_max", "emotion": "shock", "gesture": "jump", "dur": 1.0, "sfx": "boing", "camera": {"shot": "close", "on": "cat_max"}},
+        {"do": "turn", "who": "cat_max", "face": "cat_luna", "dur": 0.5,
+         "also": [{"who": "cat_luna", "emotion": "innocent", "gesture": "behind_back"}]},
+        {"say": "cat_max", "text": "Luna! Hast du schon wieder mein Essen gegessen?", "style": "angry",
+         "emotion": "angry", "gesture": "point", "look": "cat_luna",
+         "listener": {"cat_luna": {"emotion": "innocent", "gesture": "behind_back", "look": "up"}},
+         "camera": {"shot": "ots", "from": "cat_luna", "to": "cat_max"}},
+        {"say": "cat_luna", "text": "Ich? Ich weiß gar nicht, wovon du redest.",
+         "emotion": "innocent", "gesture": "behind_back", "look": "up",
+         "listener": {"cat_max": {"emotion": "angry", "gesture": "hands_on_hips"}},
+         "camera": {"shot": "close", "on": "cat_luna", "move": "push_in"}},
+        {"do": "walk", "who": "cat_max", "to": [0.05, 0.3], "face": "cat_luna", "camera": {"shot": "two"}},
+        {"say": "cat_max", "text": "Du hast noch die Soße am Mund.", "style": "angry",
+         "emotion": "angry", "gesture": "point_face", "look": "cat_luna",
+         "listener": {"cat_luna": {"emotion": "caught"}},
+         "camera": {"shot": "extreme_close", "on": "cat_luna", "move": "punch_in"}},
+        {"do": "gesture", "who": "cat_luna", "gesture": "lick_paw", "dur": 1.4, "emotion": "smug",
+         "events": [{"at": 0.9, "prop": "sauce", "visible": false}],
+         "camera": {"shot": "close", "on": "cat_luna"}},
+        {"say": "cat_luna", "text": "Das ist ein Schönheitsfleck.",
+         "emotion": "smug", "gesture": "hair_flip", "look": "cat_max",
+         "listener": {"cat_max": {"emotion": "annoyed"}},
+         "camera": {"shot": "medium", "on": "cat_luna"}, "sfx_after": "rimshot"},
+        {"do": "gesture", "who": "cat_max", "gesture": "facepalm", "emotion": "annoyed", "dur": 1.5,
+         "sfx": "sad_trombone", "camera": {"shot": "medium", "on": "cat_max"}}
+      ]
+    },
+    {
+      "id": "wohnzimmer",
+      "location": "living_evening",
+      "start": {
+        "cat_max":  {"pos": [-0.35, 1.15], "face": [-0.35, -2.0], "pose": "sit"},
+        "cat_luna": {"pos": [3.6, 0.0], "face": [0.5, 0.2], "pose": "stand"}
+      },
+      "props": {"plate_hand": true, "plate_table": false},
+      "transition_sfx": "whoosh",
+      "beats": [
+        {"do": "emote", "who": "cat_max", "emotion": "grumpy", "gesture": "arms_crossed", "dur": 1.2,
+         "camera": {"shot": "establish"}},
+        {"do": "walk", "who": "cat_luna", "to": [0.75, 0.05], "face": "cat_max", "gesture": "carry_plate",
+         "camera": {"shot": "wide"}, "sfx": "footsteps",
+         "also": [{"who": "cat_max", "emotion": "grumpy", "gesture": "arms_crossed", "look": "cat_luna"}]},
+        {"say": "cat_luna", "text": "Okay, okay. Ich hab dir was gekocht. Als Entschuldigung.",
+         "emotion": "sweet", "gesture": "present_plate", "look": "cat_max",
+         "listener": {"cat_max": {"emotion": "grumpy", "gesture": "arms_crossed"}},
+         "camera": {"shot": "ots", "from": "cat_max", "to": "cat_luna"}},
+        {"say": "cat_max", "text": "Für mich? Echt jetzt?", "style": "surprised",
+         "emotion": "delighted", "gesture": "paws_up", "look": "cat_luna",
+         "listener": {"cat_luna": {"emotion": "sweet", "gesture": "present_plate"}},
+         "camera": {"shot": "close", "on": "cat_max", "move": "push_in"}},
+        {"do": "gesture", "who": "cat_luna", "gesture": "put_down_plate", "dur": 1.2, "emotion": "smug",
+         "events": [{"at": 0.8, "prop": "plate_hand", "visible": false}, {"at": 0.8, "prop": "plate_table", "visible": true}],
+         "camera": {"shot": "two"}},
+        {"say": "cat_luna", "text": "Na klar. Ist ja auch dein Essen von gestern.",
+         "emotion": "smug", "gesture": "shrug", "look": "cat_max",
+         "listener": {"cat_max": {"emotion": "delighted", "gesture": "paws_up"}},
+         "camera": {"shot": "close", "on": "cat_luna"}},
+        {"do": "emote", "who": "cat_max", "emotion": "shock", "gesture": "jump", "pose": "stand", "dur": 1.1,
+         "sfx": "record_scratch", "camera": {"shot": "close", "on": "cat_max", "move": "punch_in"}},
+        {"do": "walk", "who": "cat_luna", "to": [-4.6, -0.4], "speed": "run", "emotion": "laugh",
+         "camera": {"shot": "wide"}, "sfx": "laugh_run",
+         "also": [{"who": "cat_max", "emotion": "furious", "look": "cat_luna"}]},
+        {"say": "cat_max", "text": "LUNA!", "style": "angry", "emotion": "furious", "gesture": "fists",
+         "camera": {"shot": "medium", "on": "cat_max"}},
+        {"do": "walk", "who": "cat_max", "to": [-4.6, -0.2], "speed": "run", "emotion": "furious",
+         "camera": {"shot": "wide", "hold": 0.8}}
+      ]
+    }
+  ]
+}

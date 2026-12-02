@@ -1,0 +1,48 @@
+{
+  "id": "cat_luna",
+  "name": "Luna",
+  "species": "Katze",
+  "fur": {
+    "base": "#7D8491",
+    "pattern": "bicolor",
+    "pattern_color": "#F3F1EC",
+    "belly": "#F3F1EC"
+  },
+  "body": {
+    "height": 0.94,
+    "girth": 0.92,
+    "head": 1.0,
+    "ear": 1.12,
+    "tail": 1.15
+  },
+  "eyes": {
+    "color": "#E9B23B"
+  },
+  "accessories": [
+    "pink_bow"
+  ],
+  "personality": "frech, schlagfertig, spielt die Unschuldige, liebt Chaos",
+  "voice": {
+    "voice_id": "luna_v1",
+    "engine": "piper",
+    "model": "de_DE-kerstin-low",
+    "default_style": "neutral",
+    "styles": [
+      "neutral"
+    ],
+    "pitch_semitones": 2.5,
+    "tempo": 1.06
+  },
+  "movement": {
+    "walk_speed": 1.25,
+    "bounce": 1.0,
+    "tail_energy": 1.0
+  },
+  "expressions": [
+    "unschuldig",
+    "selbstgefällig",
+    "lachend",
+    "frech"
+  ],
+  "ui_color": "#C9A2FF"
+}

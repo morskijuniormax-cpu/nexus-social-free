@@ -1,0 +1,56 @@
+{
+  "id": "cat_max",
+  "name": "Max",
+  "species": "Katze",
+  "fur": {
+    "base": "#E07A26",
+    "pattern": "tabby_stripes",
+    "pattern_color": "#A9520F",
+    "belly": "#F7D9AE"
+  },
+  "body": {
+    "height": 1.0,
+    "girth": 1.15,
+    "head": 1.05,
+    "ear": 1.0,
+    "tail": 1.0
+  },
+  "eyes": {
+    "color": "#57B847"
+  },
+  "accessories": [
+    "red_bandana"
+  ],
+  "personality": "grummelig, verfressen, schnell beleidigt, gutmütig im Kern",
+  "voice": {
+    "voice_id": "max_v1",
+    "engine": "piper",
+    "model": "de_DE-thorsten_emotional-medium",
+    "default_style": "neutral",
+    "styles": [
+      "neutral",
+      "angry",
+      "surprised",
+      "amused",
+      "disgusted",
+      "sleepy",
+      "whisper",
+      "drunk"
+    ],
+    "pitch_semitones": 1.0,
+    "tempo": 1.0
+  },
+  "movement": {
+    "walk_speed": 1.1,
+    "bounce": 0.6,
+    "tail_energy": 0.7
+  },
+  "expressions": [
+    "grummelig",
+    "wütend",
+    "schockiert",
+    "freudig überrascht",
+    "genervt"
+  ],
+  "ui_color": "#FF9F43"
+}
