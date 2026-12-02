@@ -1,0 +1,206 @@
+name: NEXUS 3D – Rendering
+
+# 3D-Produktion: Planung (Stimmen, Timing, Kamera) → paralleles Blender-Rendering → Zusammenbau + Prüfung.
+# Ergebnis nur als Artefakt und im Branch "nexus-previews" (Kontaktbogen). Keine Veröffentlichung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview = Stichproben-Bilder | full = komplettes Video"
+        default: "preview"
+      story:
+        description: "Story-ID aus nexus3d/library/stories"
+        default: "die_sosse_am_mund"
+      shards:
+        description: "Parallele Render-Jobs (full)"
+        default: "12"
+      samples:
+        description: "Cycles-Samples (full)"
+        default: "16"
+      res:
+        description: "Renderauflösung (full), wird auf 1080x1920 skaliert"
+        default: "720x1280"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-3d
+  cancel-in-progress: true
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+  VOICES_URL: https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Systempakete
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core >/dev/null
+      - name: Python-Pakete
+        run: pip install numpy pillow piper-tts
+      - name: Stimmen aus Cache
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: piper-3d-thorsten_emotional-kerstin-v1
+      - name: Stimmen laden (CC0, Hugging Face)
+        run: |
+          mkdir -p voices
+          for v in "thorsten_emotional/medium/de_DE-thorsten_emotional-medium" "kerstin/low/de_DE-kerstin-low"; do
+            for ext in onnx onnx.json; do
+              f="voices/$(basename "$v").$ext"
+              [ -s "$f" ] || curl -fsSL --retry 3 -o "$f" "$VOICES_URL/$v.$ext"
+            done
+          done
+          ls -lh voices
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+      - name: Planung (Story → Zeitachse, Stimmen, Ton, Untertitel)
+        run: python -m nexus3d plan --story "${{ inputs.story }}" --out build --models voices --engine piper
+      - name: Render-Aufteilung
+        id: matrix
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          tl = json.load(open("build/timeline.json"))
+          n = tl["frames"]
+          mode = "${{ inputs.mode }}"
+          if mode == "full":
+              k = max(1, min(20, int("${{ inputs.shards }}")))
+              step = -(-n // k)
+              m = [{"id": i, "start": i * step, "end": min(n, (i + 1) * step) - 1, "frames": "",
+                    "res": "${{ inputs.res }}", "samples": "${{ inputs.samples }}"} for i in range(k) if i * step < n]
+          else:
+              fr = sorted({(s["f0"] + s["f1"]) // 2 for s in tl["shots"]})
+              half = (len(fr) + 1) // 2
+              m = [{"id": i, "start": 0, "end": -1, "frames": ",".join(map(str, part)), "res": "540x960", "samples": "12"}
+                   for i, part in enumerate([fr[:half], fr[half:]]) if part]
+          print("matrix=" + json.dumps({"include": m}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nexus3d-plan
+          path: build/
+          retention-days: 3
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bibliotheken für Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6 >/dev/null
+      - name: Blender aus Cache
+        id: bcache
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden (offizielles Release, GPL)
+        if: steps.bcache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p blender
+          curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: Blender-Version
+        run: ./blender/blender -b --factory-startup --version | head -3
+      - uses: actions/download-artifact@v4
+        with:
+          name: nexus3d-plan
+          path: build
+      - name: Rendern (Teil ${{ matrix.id }})
+        run: |
+          ./blender/blender -b --factory-startup -noaudio -P nexus3d/blender/render_scene.py -- \
+            --timeline build/timeline.json --out frames \
+            --start ${{ matrix.start }} --end ${{ matrix.end }} \
+            --res ${{ matrix.res }} --samples ${{ matrix.samples }} --frames "${{ matrix.frames }}" 2>&1 | tail -n 60
+          ls frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nexus3d-frames-${{ matrix.id }}
+          path: frames/
+          retention-days: 2
+
+  assemble:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Systempakete
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          pip install numpy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: nexus3d-plan
+          path: build
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: nexus3d-frames-*
+          path: frames
+          merge-multiple: true
+      - name: Zusammenbau und Prüfung
+        run: |
+          if [ "${{ inputs.mode }}" = "full" ]; then
+            python -m nexus3d assemble --build build --frames frames --out output
+          else
+            python -m nexus3d assemble --build build --frames frames --out output --preview
+          fi
+      - name: Zusammenfassung
+        if: always()
+        run: |
+          {
+            echo "## NEXUS 3D – ${{ inputs.mode }} (${{ inputs.story }})"
+            echo "Status: **Entwurf – nicht veröffentlicht.** Kontaktbogen im Branch \`nexus-previews\`."
+            echo '```json'
+            cat output/pruefbericht*.json 2>/dev/null | head -c 6000
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nexus3d-video-${{ github.run_number }}
+          path: output/
+          retention-days: 14
+      - name: Kontaktbogen in Branch nexus-previews (ohne Herunterladen ansehbar)
+        if: always()
+        run: |
+          mkdir -p /tmp/pv/run
+          cp output/*.jpg output/*.json /tmp/pv/run/ 2>/dev/null || true
+          cp output/vorschau_540x960.mp4 /tmp/pv/run/ 2>/dev/null || true
+          for f in output/*.mp4; do
+            [ -f "$f" ] && [ "$(stat -c%s "$f")" -lt 90000000 ] && cp "$f" /tmp/pv/run/ || true
+          done
+          cp build/timeline.json /tmp/pv/run/timeline.json 2>/dev/null || true
+          printf "# NEXUS 3D Vorschau\n\nLauf ${{ github.run_number }} (${{ inputs.mode }}), Commit ${{ github.sha }}\n\n![Kontaktbogen](run/kontaktbogen.jpg)\n![Vorschau](run/kontaktbogen_vorschau.jpg)\n" > /tmp/pv/README.md
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-previews
+          cp -r /tmp/pv/. .
+          git add README.md run
+          git commit -qm "Vorschau Lauf ${{ github.run_number }} (${{ inputs.mode }})"
+          git push -f -q origin nexus-previews
