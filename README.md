@@ -1,4 +1,8 @@
-# NEXUS SOCIAL FREE 0.2
+# NEXUS SOCIAL FREE 0.4
+
+> **Neu: NEXUS Studio**, eine automatische Produktion von 70–90-s-Wissensvideos (Thema → Skript → feste Stimme → Schnitt → QC).
+> Anleitung: [`docs/STUDIO.md`](docs/STUDIO.md). Der bisherige Story-Workflow unten bleibt unverändert.
+
 
 Kostenlose Videoautomatisierung, die komplett in der Cloud auf GitHub Actions läuft.
 Jeden Tag entstehen deutsche Storyvideos im Hochformat. **Es wird nichts automatisch veröffentlicht.** Jedes Video ist ein Entwurf und wartet auf deine Freigabe.

@@ -1,0 +1,24 @@
+{
+ "name": "NEXUS-Erzähler (Qwen3, fest)",
+ "freigabe": "ausstehend – Hörprobe stimme/C_voicedesign_erzaehler.mp3 (Branch nexus-lab) muss vom Nutzer bestätigt werden",
+ "engine": "qwen3-tts",
+ "lizenz": "Apache-2.0 (Modell); Referenzaufnahme selbst mit Qwen3-TTS-VoiceDesign erzeugt, keine fremde oder geschützte Stimme",
+ "modus": "clone",
+ "modell": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+ "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+ "referenz_audio": "studio_data/stimme_referenz.wav",
+ "referenz_text": "Hallo und willkommen bei NEXUS. Heute erzähle ich euch, was passiert, wenn zwei Katzen sich um das letzte Stück Pizza streiten. Kleiner Spoiler: Am Ende gewinnt keiner. Außer der Pizza.",
+ "referenz_entstehung": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign @5ecdb673, Anweisung: Deutscher Erzähler, männlich, etwa 35 Jahre, tiefe, resonante und entspannte Stimme, locker und leicht ironisch, klare hochdeutsche Aussprache, mittleres Tempo. Seed 20261202.",
+ "sprache": "German",
+ "seed": 20261202,
+ "batch": 8,
+ "tempo": 1.0,
+ "rms_db": -20.0,
+ "generierung": {},
+ "referenz_quelle": {
+  "branch": "nexus-stimme",
+  "datei": "stimme/C_voicedesign_erzaehler.mp3",
+  "sha256": "0984bf9846d5f1966860b292ca2ec291b7818d0d8dc18a415e956cf5087e3a42",
+  "commit": "a1fc001bd6092f1bdc7c2a041bfba600f374701e"
+ }
+}

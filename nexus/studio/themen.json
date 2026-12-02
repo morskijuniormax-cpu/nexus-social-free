@@ -1,0 +1,11 @@
+{
+ "hinweis": "Startliste für die automatische Themenwahl. Jedes Thema wird nur einmal verwendet (Historie). Eigene Themen jederzeit ergänzbar.",
+ "kategorien": {
+  "Geschichte": ["Tanzwut von 1518", "Emu-Krieg", "Weihnachtsfrieden 1914", "Große Melassenflut", "Untergang der Vasa", "Tunguska-Ereignis", "Bernsteinzimmer", "Pest in Europa", "Rosetta-Stein", "Mauerfall"],
+  "Wissenschaft": ["Bärtierchen", "Schwarzes Loch", "Placebo-Effekt", "Blitz", "Polarlicht", "Tiefsee", "Photosynthese", "Neutronenstern", "Mikroplastik", "Gähnen"],
+  "Technik": ["Voyager 1", "Internationale Raumstation", "Lithium-Ionen-Akkumulator", "Glasfaserkabel", "Enigma (Maschine)", "Zuse Z3", "QR-Code", "GPS", "Mikrowellenherd", "Tiefseekabel"],
+  "Psychologie": ["Dunning-Kruger-Effekt", "Mandela-Effekt", "Prokrastination", "Bystander-Effekt", "Déjà-vu", "Halo-Effekt", "Gruppendenken", "Kognitive Dissonanz", "Ankereffekt", "Flow (Psychologie)"],
+  "Ungewöhnliche Fakten": ["Oktopus", "Honig", "Krähen", "Faultiere", "Axolotl", "Pistolenkrebse", "Riesenkalmar", "Bananen", "Seegurken", "Zitteraal"],
+  "Rätsel und Geheimnisse": ["Voynich-Manuskript", "Dyatlov-Pass-Unglück", "Mary Celeste", "Bermudadreieck", "Nazca-Linien", "Stonehenge", "Baghdad-Batterie", "Wow!-Signal", "Kryptos", "Oak Island"]
+ }
+}

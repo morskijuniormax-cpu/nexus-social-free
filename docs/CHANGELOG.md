@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## 0.4.0 – 2026-12-02 (Produktionssystem)
+- Neu: `nexus/studio/` mit Themenwahl, Recherche, LLM-Skript, fester Qwen3-Stimme, Szenenplan aus Clip-Bibliothek, Untertitel, Musik, Export, 10-Punkte-QC, Warteschlange und lokaler Weboberfläche. Siehe `docs/STUDIO.md`.
+- Neu: `nexus3d/clips/` mit einmalig gerenderter Clip-Bibliothek, sodass Videos nicht mehr pro Video in 3D gerendert werden.
+- Neue Workflows: `nexus-clips.yml` (Bibliothek) und `nexus-studio.yml` (Produktion, verteilt auf mehrere Runner).
+- Lab: Wohnzimmer-Set, wiederverwendbare Figuren-Spezifikationen.
+- Tests: `tests/test_studio.py`, inklusive eines Ende-zu-Ende-Tests mit Testclips.
+
 ## 0.3.1 – 2026-12-02 (Test)
 - Neu: `nexus3d/lab/` und Workflow `nexus-lab.yml` für Renderer-Benchmark (Cycles, EEVEE, Workbench), Asset-Nachweis mit fertigen CC0-Assets (KayKit, Cat Pilot) und Qwen3-TTS-Hörprobe. Siehe `docs/LAB.md`.
 - Kamera: Totalen näher und zur Raummitte versetzt (Türen und Abgänge bleiben sichtbar), Groß-Einstellung mit ganzem Gesicht statt nur einem Auge.

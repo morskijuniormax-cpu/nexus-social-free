@@ -171,6 +171,48 @@ def build_kitchen(A: Path):
     return sorted(used)
 
 
+def build_living(A: Path):
+    """Wohnzimmer aus KayKit Furniture Bits + Wände aus Restaurant Bits (fertige Module, nur angeordnet)."""
+    R = A / "kaykit_restaurant" / "gltf"
+    F = A / "kaykit_furniture" / "gltf"
+    used = set()
+
+    def put(base, name, *a, **k):
+        p = base / f"{name}.gltf"
+        if not p.exists():
+            log("fehlt:", p)
+            return None
+        used.add(f"{base.parent.name}/{name}")
+        return place(p, *a, **k)
+
+    bpy.ops.mesh.primitive_plane_add(size=1, location=(0, -2.0, 0.0))
+    fl = bpy.context.object
+    fl.scale = (8.0, 12.0, 1)
+    fl.data.materials.append(material("holzboden", (0.55, 0.36, 0.22), 0.6))
+    put(R, "wall_window_closed", -2, 4)
+    put(R, "wall", 2, 4)
+    put(R, "wall", -4, 2, rot=90)
+    put(R, "wall_window_closed", -4, -2, rot=90)
+    put(R, "wall", 4, 2, rot=90)
+    put(R, "wall_doorway", 4, -2, rot=90)
+    put(F, "rug_rectangle_A", 0.0, 1.0, s=1.8)
+    put(F, "couch_pillows", 0.0, 2.9)
+    put(F, "table_low", 0.0, 1.2)
+    put(F, "book_set", 0.35, 1.2, 0.5)
+    put(F, "armchair_pillows", 2.6, 1.0)
+    put(F, "cabinet_medium_decorated", -2.7, 3.2)
+    put(F, "shelf_B_large_decorated", -2.6, 3.75, 2.2)
+    put(F, "pictureframe_large_A", 0.0, 3.75, 2.3)
+    put(F, "lamp_standing", 2.0, 3.1)
+    put(F, "cactus_medium_A", -3.3, -0.5)
+    bpy.ops.mesh.primitive_plane_add(size=1, location=(0, -2.5, 4.0))
+    ceil = bpy.context.object
+    ceil.scale = (9, 14, 1)
+    ceil.rotation_euler = (math.pi, 0, 0)
+    ceil.data.materials.append(material("decke", (0.92, 0.9, 0.86)))
+    return sorted(used)
+
+
 def lights():
     sc = bpy.context.scene
     w = bpy.data.worlds.new("welt")
@@ -251,7 +293,27 @@ def yaw_to(dx, dy):
 
 
 # ---------------------------------------------------------------- Mensch
-def load_human(A: Path):
+HUMAN_KITCHEN = {"plan": [("Walking_A", 0, 110), ("Interact", 110, 160), ("Cheer", 160, 220), ("Unarmed_Idle", 220, 300)],
+                 "path": [(2.0, 1.2), (2.0, -1.9), (0.7, -2.2)], "keys": [0, 70, 76, 104, 114]}
+HUMAN_LIVING = {"plan": [("Walking_A", 0, 90), ("Unarmed_Idle", 90, 150), ("Interact", 150, 210), ("PickUp", 210, 255),
+                         ("Unarmed_Idle", 255, 300)],
+                "path": [(3.3, -2.0), (2.2, -1.2), (0.8, -0.8)], "keys": [0, 40, 46, 84, 94]}
+CAT_KITCHEN = {"plan": [("walk", 0, 150), ("cheer", 150, 300)],
+               "path": [(-2.3, 1.0), (-2.2, -1.9), (-0.6, -2.2)], "keys": [0, 90, 96, 140, 152]}
+CAT_LIVING = {"plan": [("walk", 0, 120), ("goggle", 120, 210), ("cheer", 210, 300)],
+              "path": [(-3.0, -1.6), (-2.0, -1.4), (-0.8, -1.0)], "keys": [0, 50, 56, 112, 122]}
+
+
+def path_keys(spec):
+    """Wegpunkte a→b→c mit Drehungen, danach Blick zur Kamera (Gier 0)."""
+    (a, b, c), (k0, k1, k2, k3, k4) = spec["path"], spec["keys"]
+    y1, y2 = yaw_to(b[0] - a[0], b[1] - a[1]), yaw_to(c[0] - b[0], c[1] - b[1])
+    return [(k0, (*a, 0), y1), (k1, (*b, 0), y1), (k2, (*b, 0), y2), (k3, (*c, 0), y2), (k4, (*c, 0), 0.0),
+            (NFRAMES, (*c, 0), 0.0)]
+
+
+def load_human(A: Path, spec=None):
+    spec = spec or HUMAN_KITCHEN
     path = A / "kaykit_adventurers" / "gltf" / "Rogue.glb"
     before_actions = set(bpy.data.actions)
     objs = import_gltf(path)
@@ -262,17 +324,13 @@ def load_human(A: Path):
             o.hide_render = o.hide_viewport = True
             hidden.append(o.name)
     pool = [a for a in bpy.data.actions if a not in before_actions]
-    plan_names = [("Walking_A", 0, 110), ("Interact", 110, 160), ("Cheer", 160, 220), ("Unarmed_Idle", 220, 300)]
+    plan_names = spec["plan"]
     plan = [(find_action(n, pool), f0, f1) for n, f0, f1 in plan_names]
     for (n, _, _), (a, _, _) in zip(plan_names, plan):
         if a is None:
             log("Animation fehlt beim Menschen:", n)
     used = nla_sequence(arm, plan, pool)
-    # Weg um den Stuhl herum: erst nach vorn, dann zur Mitte vor den Tisch
-    a, b, c = (2.0, 1.2), (2.0, -1.9), (0.7, -2.2)
-    y1, y2 = yaw_to(b[0] - a[0], b[1] - a[1]), yaw_to(c[0] - b[0], c[1] - b[1])
-    key_motion(arm, [(0, (*a, 0), y1), (70, (*b, 0), y1), (76, (*b, 0), y2), (104, (*c, 0), y2),
-                     (114, (*c, 0), 0.0), (300, (*c, 0), 0.0)])
+    key_motion(arm, path_keys(spec))
     return {"asset": "kaykit_adventurers/gltf/Rogue.glb", "armature": arm.name, "animations_used": used,
             "animations_available": len(pool), "hidden_props": hidden}
 
@@ -353,20 +411,19 @@ def _pick(pool, *words):
     return None
 
 
-def _animate_cat(arm, pool, mover, info):
-    walk = _pick(pool, "walk", "run")
-    cheer = _pick(pool, "cheer", "happy", "jump", "goggle", "idle")
+CAT_WORDS = {"walk": ("walk", "run"), "cheer": ("cheer", "happy", "jump", "idle"), "goggle": ("putongoggles", "goggle", "idle")}
+
+
+def _animate_cat(arm, pool, mover, info, spec=None):
+    spec = spec or CAT_KITCHEN
     longest = max(pool, key=lambda a: a.frame_range[1] - a.frame_range[0]) if pool else None
-    plan = [(walk or longest, 0, 150), (cheer or longest, 150, 300)]
+    plan = [(_pick(pool, *CAT_WORDS.get(w, (w,))) or longest, f0, f1) for w, f0, f1 in spec["plan"]]
     info["actions_available"] = [f"{a.name} ({a.frame_range[0]:.0f}-{a.frame_range[1]:.0f})" for a in pool][:30]
     info["animations_used"] = nla_sequence(arm, plan, pool) if arm and pool else []
-    a, b, c = (-2.3, 1.0), (-2.2, -1.9), (-0.6, -2.2)
-    y1, y2 = yaw_to(b[0] - a[0], b[1] - a[1]), yaw_to(c[0] - b[0], c[1] - b[1])
-    key_motion(mover, [(0, (*a, 0), y1), (90, (*b, 0), y1), (96, (*b, 0), y2), (140, (*c, 0), y2),
-                       (152, (*c, 0), 0.0), (300, (*c, 0), 0.0)])
+    key_motion(mover, path_keys(spec))
 
 
-def load_cat_pilot(A: Path):
+def load_cat_pilot(A: Path, spec=None):
     d = A / "cat_pilot"
     blend = d / "CatPilot.blend"
     before_actions = set(bpy.data.actions)
@@ -388,11 +445,11 @@ def load_cat_pilot(A: Path):
     mover, info = _normalize(keep, 1.05, "katze")
     info.update({"asset": "cat_pilot/CatPilot.blend", "objects": [o.name for o in keep][:20],
                  "dropped_objects": [o.name for o in objs if o not in keep][:20], "textures_fixed": fixed})
-    _animate_cat(arm, pool, mover, info)
+    _animate_cat(arm, pool, mover, info, spec)
     return info
 
 
-def load_cat_quaternius(A: Path):
+def load_cat_quaternius(A: Path, spec=None):
     root = A / "quaternius_animals_vol2" / "unzip"
     cands = sorted(p for p in root.rglob("*") if p.suffix.lower() in (".fbx", ".glb", ".gltf") and "cat" in p.name.lower())
     if not cands:
@@ -409,7 +466,7 @@ def load_cat_quaternius(A: Path):
     pool = [a for a in bpy.data.actions if a not in before_actions]
     mover, info = _normalize(objs, 0.7, "katze")
     info.update({"asset": str(path.relative_to(A)), "objects": [o.name for o in objs][:20]})
-    _animate_cat(arm, pool, mover, info)
+    _animate_cat(arm, pool, mover, info, spec)
     return info
 
 
@@ -542,4 +599,5 @@ def main():
         sys.exit(1)
 
 
-main()
+if __name__ == "__main__":
+    main()

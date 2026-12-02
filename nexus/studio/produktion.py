@@ -1,0 +1,250 @@
+"""Ein Video von Thema bis geprüfter MP4. Jede Stufe wird mit echter Dauer protokolliert (job.json).
+
+Stufen: thema → recherche → skript → stimme → szenen → untertitel → audio → render → qualitaet → fertig/abgelehnt
+Automatische Korrekturen:
+- Sprechdauer < 61 s → Skript einmal mit mehr Wörtern neu schreiben und neu vertonen.
+- QC-Fehler beim Render (z. B. Lautheit) → einmal neu rendern.
+Ein Video, das die QC nicht besteht, landet in abgelehnt/ und gilt nie als fertig.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import random
+import re
+import shutil
+import time
+from pathlib import Path
+
+from . import config
+from .config import CLIPS, DATA, MIN_SEK
+
+
+class Status:
+    def __init__(self, job_dir: Path, job: dict):
+        self.dir, self.job = job_dir, job
+        self.job.setdefault("stufen", {})
+        self.job.setdefault("fortschritt", {})
+        self._save()
+
+    def _save(self):
+        tmp = self.dir / "job.json.tmp"
+        tmp.write_text(json.dumps(self.job, ensure_ascii=False, indent=1))
+        tmp.replace(self.dir / "job.json")
+
+    def stufe(self, name):
+        self.job["stufe"] = name
+        self.job["stufen"][name] = {"start": time.time()}
+        self._save()
+
+    def ende(self, name, **info):
+        st = self.job["stufen"][name]
+        st["dauer_s"] = round(time.time() - st["start"], 1)
+        st.update(info)
+        self._save()
+
+    def prozent(self, name, wert):
+        self.job["fortschritt"][name] = round(100 * wert)
+        self._save()
+
+
+# ---------- Themenwahl ohne Wiederholung ----------
+
+def _historie() -> dict:
+    p = DATA / "historie.json"
+    return json.loads(p.read_text()) if p.exists() else {"themen": [], "letzte_kategorien": []}
+
+
+def historie_eintragen(thema: str, kategorie: str):
+    h = _historie()
+    h["themen"].append(thema.lower())
+    h["letzte_kategorien"] = (h["letzte_kategorien"] + [kategorie])[-3:]
+    (DATA / "historie.json").write_text(json.dumps(h, ensure_ascii=False, indent=1))
+
+
+def thema_waehlen(reserviert: set[str] | None = None, seed: int | None = None) -> tuple[str, str]:
+    h = _historie()
+    belegt = set(h["themen"]) | {r.lower() for r in (reserviert or set())}
+    for q in (DATA / "warteschlange").glob("*.json"):
+        belegt.add(json.loads(q.read_text()).get("thema", "").lower())
+    rnd = random.Random(seed)
+    kats = config.themen()["kategorien"]
+    reihenfolge = sorted(kats, key=lambda k: (k in h["letzte_kategorien"], rnd.random()))
+    for k in reihenfolge:
+        frei = [t for t in kats[k] if t.lower() not in belegt]
+        if frei:
+            return rnd.choice(frei), k
+    raise RuntimeError("Alle Themen der Liste sind verbraucht – bitte themen.json ergänzen")
+
+
+def kategorie_von(thema: str) -> str:
+    for k, ts in config.themen()["kategorien"].items():
+        if thema.lower() in (t.lower() for t in ts):
+            return k
+    return "Allgemeinwissen"
+
+
+def _slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip("-")[:40]
+
+
+# ---------- Produktion (in Phasen; lokal nacheinander, in der Cloud auf mehrere Runner verteilt) ----------
+
+def job_anlegen(thema: str | None = None, kategorie: str | None = None) -> Path:
+    config.ensure_dirs()
+    if not thema:
+        thema, kategorie = thema_waehlen()
+    kategorie = kategorie or kategorie_von(thema)
+    jid = time.strftime("%Y%m%d-%H%M%S") + "-" + _slug(thema)
+    jd = DATA / "jobs" / jid
+    jd.mkdir(parents=True)
+    Status(jd, {"id": jid, "thema": thema, "kategorie": kategorie, "start": time.time(), "zustand": "läuft"})
+    return jd
+
+
+def _status(jd: Path) -> Status:
+    return Status(jd, json.loads((jd / "job.json").read_text()))
+
+
+def phase_skript(jd: Path, mehr_woerter: int = 0) -> dict:
+    from .recherche import recherche
+    from .skript import schreibe
+    st = _status(jd)
+    j = st.job
+    if not (jd / "recherche.json").exists():
+        st.stufe("recherche")
+        rech = recherche(j["thema"])
+        (jd / "recherche.json").write_text(json.dumps(rech, ensure_ascii=False))
+        st.ende("recherche", artikel=rech["artikel"], url=rech["url"])
+    rech = json.loads((jd / "recherche.json").read_text())
+    st.stufe("skript")
+    sk = schreibe(j["thema"], j["kategorie"], rech, mehr_woerter=mehr_woerter)
+    (jd / "skript.json").write_text(json.dumps(sk, ensure_ascii=False, indent=1))
+    st.ende("skript", woerter=sk["woerter"], versuche=sk["versuch"], pruef_fehler=sk["pruef_fehler"])
+    return sk
+
+
+def phase_stimme_teil(jd: Path, teil: int, von: int, stimme_obj=None) -> dict:
+    """Vertont den Anteil `teil` (0..von-1) der Sätze → stimme_teil_<teil>.npz. Feste Seeds je Satz."""
+    import numpy as np
+    from .stimme import Stimme
+    sk = json.loads((jd / "skript.json").read_text())
+    n = len(sk["saetze"])
+    grenzen = [round(i * n / von) for i in range(von + 1)]
+    a, b = grenzen[teil], grenzen[teil + 1]
+    t0 = time.time()
+    s = stimme_obj or Stimme()
+    res, neu = s.saetze_erzeugen(sk["saetze"][a:b], seed_offset=a)
+    np.savez(jd / f"stimme_teil_{teil}.npz", *res)
+    info = {"teil": teil, "von": von, "saetze": [a, b], "neu_generiert": neu, "audio_s": round(sum(len(x) for x in res) / 44100, 1),
+            "synth_s": round(time.time() - t0, 1), "modell_laden_s": getattr(s, "load_s", 0), "stimme": s.cfg.get("name")}
+    (jd / f"stimme_teil_{teil}.json").write_text(json.dumps(info, ensure_ascii=False))
+    return info
+
+
+def phase_fertig(jd: Path, stopp=None) -> dict:
+    """Stimme zusammensetzen → Szenen → Untertitel → Audio → Render → QC → fertig/ oder abgelehnt/."""
+    import numpy as np
+    from .qualitaet import pruefe
+    from .schnitt import audio_mischen, render
+    from .stimme import zusammensetzen
+    from .szenen import bibliothek, plane
+    from .untertitel import baue
+
+    def check():
+        if stopp and stopp():
+            raise InterruptedError("gestoppt")
+
+    st = _status(jd)
+    j = st.job
+    sk = json.loads((jd / "skript.json").read_text())
+    teile = sorted(jd.glob("stimme_teil_*.json"), key=lambda p: int(p.stem.rsplit("_", 1)[1]))
+    infos = [json.loads(p.read_text()) for p in teile]
+    res = []
+    for p in teile:
+        z = np.load(p.with_suffix(".npz"))
+        res += [z[f"arr_{k}"] for k in range(len(z.files))]
+    if len(res) != len(sk["saetze"]):
+        raise RuntimeError(f"Stimme unvollständig: {len(res)} von {len(sk['saetze'])} Sätzen")
+    sp = zusammensetzen(sk["saetze"], res, jd)
+    sp["stimme"] = infos[0].get("stimme") if infos else None
+    sp["neu_generiert"] = sum((i["neu_generiert"] for i in infos), [])
+    (jd / "sprache.json").write_text(json.dumps(sp, ensure_ascii=False, indent=1))
+    if sp["dauer_s"] + 0.8 < MIN_SEK:
+        raise RuntimeError(f"Sprechtext zu kurz ({sp['dauer_s']} s < {MIN_SEK} s) – Video wird nicht exportiert")
+    dauer = round(round((sp["dauer_s"] + 0.8) * 30) / 30, 3)
+    check()
+    lib = bibliothek(CLIPS)
+    st.stufe("szenen")
+    seed = int(hashlib.sha1(j["id"].encode()).hexdigest()[:8], 16)
+    shots = plane(sp["saetze"], dauer, lib, seed)
+    (jd / "szenen.json").write_text(json.dumps(shots, ensure_ascii=False, indent=1))
+    st.ende("szenen", einstellungen=len(shots))
+    st.stufe("untertitel")
+    ass_text, n = baue(sp["saetze"], sk.get("titel", j["thema"]), sk.get("schluesselwoerter", []))
+    ass = jd / "untertitel.ass"
+    ass.write_text(ass_text)
+    st.ende("untertitel", einblendungen=n)
+    st.stufe("audio")
+    mix = jd / "mix.wav"
+    audio_mischen(jd / "sprache.wav", dauer, mix)
+    st.ende("audio")
+    check()
+    video = jd / "video.mp4"
+    for versuch in range(2):
+        st.stufe("render")
+        r = render(shots, CLIPS, mix, ass, video, dauer, fortschritt=lambda f: st.prozent("render", f))
+        st.ende("render", **r)
+        st.stufe("qualitaet")
+        qc = pruefe(video, sp, ass, shots, CLIPS)
+        (jd / "qualitaet.json").write_text(json.dumps(qc, ensure_ascii=False, indent=1))
+        st.ende("qualitaet", bestanden=qc["bestanden"], versuch=versuch + 1)
+        if qc["bestanden"]:
+            break
+    ziel = DATA / ("fertig" if qc["bestanden"] else "abgelehnt")
+    ziel.mkdir(parents=True, exist_ok=True)
+    name = f"{j['id']}.mp4"
+    shutil.copy2(video, ziel / name)
+    meta = {"thema": j["thema"], "kategorie": j["kategorie"], "titel": sk.get("titel"), "titel_varianten": sk.get("titel_varianten"),
+            "beschreibung": sk.get("beschreibung"), "hashtags": sk.get("hashtags"), "quelle": sk.get("quelle"),
+            "dauer_s": qc.get("dauer_s"), "stimme": sp.get("stimme"), "qc_bestanden": qc["bestanden"],
+            "musik": "selbst synthetisiert (nexus3d.sound), lizenzfrei",
+            "bild": "eigene Renderings aus CC0-Assets (KayKit, Cat Pilot) – siehe Branch nexus-clips/lizenzen"}
+    (ziel / f"{j['id']}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+    if qc["bestanden"]:
+        historie_eintragen(j["thema"], j["kategorie"])
+    st.job.update(zustand="fertig" if qc["bestanden"] else "abgelehnt", datei=str(ziel / name),
+                  gesamt_s=round(time.time() - j["start"], 1), dauer_video_s=qc.get("dauer_s"))
+    st.job.pop("stufe", None)
+    st._save()
+    return st.job
+
+
+def _fehler(jd: Path, e: BaseException) -> dict:
+    st = _status(jd)
+    if isinstance(e, InterruptedError):
+        st.job.update(zustand="gestoppt")
+    else:
+        st.job.update(zustand="fehler", fehler=f"{type(e).__name__}: {e}"[:800])
+    st.job["gesamt_s"] = round(time.time() - st.job["start"], 1)
+    st._save()
+    return st.job
+
+
+def produziere(thema: str | None = None, kategorie: str | None = None, stimme_obj=None, stopp=None) -> dict:
+    """Komplettes Video auf EINEM Rechner (lokal / UI). stimme_obj: bereits geladene Stimme."""
+    jd = job_anlegen(thema, kategorie)
+    try:
+        phase_skript(jd)
+        if stopp and stopp():
+            raise InterruptedError("gestoppt")
+        st = _status(jd)
+        st.stufe("stimme")
+        info = phase_stimme_teil(jd, 0, 1, stimme_obj)
+        st = _status(jd)
+        st.ende("stimme", audio_s=info["audio_s"], neu_generiert=len(info["neu_generiert"]))
+        return phase_fertig(jd, stopp)
+    except BaseException as e:  # noqa: BLE001 – protokollieren, Video gilt nicht als fertig
+        if isinstance(e, KeyboardInterrupt):
+            raise
+        return _fehler(jd, e)

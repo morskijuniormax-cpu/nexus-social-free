@@ -15,3 +15,7 @@ voices/
 # System
 .DS_Store
 Thumbs.db
+
+# NEXUS Studio (lokale Daten)
+studio_data/
+/clips/
