@@ -1,0 +1,217 @@
+name: NEXUS Lab – Renderer-Benchmark, Assets, Stimmprobe
+
+# Test mit fertigen CC0-Assets: Cycles vs. EEVEE vs. Workbench, Mensch + Katze in fertiger Küche,
+# Qwen3-TTS-Hörprobe. Ergebnisse nur als Artefakt und im Branch "nexus-lab". Keine Veröffentlichung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "smoke = 4 Bilder je Renderer (540x960) | full = 10-s-Clip 1080x1920 je Renderer"
+        default: "smoke"
+      voice:
+        description: "Qwen3-TTS-Hörprobe erzeugen (true/false)"
+        default: "false"
+      samples:
+        description: "Samples für Cycles und EEVEE"
+        default: "16"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-lab
+  cancel-in-progress: true
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          pip install numpy pillow
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+      - name: CC0-Assets laden (feste Versionen, Prüfsummen, Lizenznachweise)
+        run: python -m nexus3d.lab prepare --out assets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lab-assets
+          path: assets/
+          retention-days: 3
+      - name: Render-Aufteilung
+        id: matrix
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          mode, samples = "${{ inputs.mode }}", "${{ inputs.samples }}"
+          m = []
+          if mode == "full":
+              for eng, k in (("CYCLES", 12), ("EEVEE", 5), ("WORKBENCH", 2)):
+                  m += [{"engine": eng, "shard": str(i), "frames": f"{i}:300:{k}", "res": "1080x1920", "samples": samples}
+                        for i in range(k)]
+          else:
+              m = [{"engine": e, "shard": "0", "frames": "0,100,180,260", "res": "540x960", "samples": samples}
+                   for e in ("CYCLES", "EEVEE", "WORKBENCH")]
+          print("matrix=" + json.dumps({"include": m}))
+          PY
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bibliotheken für Blender (+ Software-OpenGL für EEVEE/Workbench)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6 \
+            xvfb mesa-utils libgl1-mesa-dri libglx-mesa0 libegl-mesa0 >/dev/null
+      - name: Blender aus Cache
+        id: bcache
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden (offizielles Release, GPL)
+        if: steps.bcache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p blender
+          curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - uses: actions/download-artifact@v4
+        with:
+          name: lab-assets
+          path: assets
+      - name: Rendern ${{ matrix.engine }} (Teil ${{ matrix.shard }})
+        run: |
+          nproc; free -g | head -2
+          ARGS="-b --factory-startup -noaudio -P nexus3d/lab/scene.py -- --assets assets --out frames \
+            --engine ${{ matrix.engine }} --frames ${{ matrix.frames }} --res ${{ matrix.res }} \
+            --samples ${{ matrix.samples }} --shard ${{ matrix.shard }}"
+          if [ "${{ matrix.engine }}" = "CYCLES" ]; then
+            ./blender/blender $ARGS 2>&1 | grep -v "^Fra:" | tail -n 80
+          else
+            export LIBGL_ALWAYS_SOFTWARE=1
+            xvfb-run -a -s "-screen 0 1280x1024x24" glxinfo -B | head -20 || true
+            xvfb-run -a -s "-screen 0 1280x1024x24" ./blender/blender $ARGS 2>&1 | grep -v "^Fra:" | tail -n 80
+          fi
+          ls frames/*/ | wc -l
+          cat frames/report_*.json | head -c 3000
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab-frames-${{ matrix.engine }}-${{ matrix.shard }}
+          path: frames/
+          retention-days: 3
+
+  voice:
+    if: inputs.voice == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - name: Speicherplatz schaffen (vorinstallierte SDKs entfernen)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h / | tail -1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete (CPU-PyTorch, Qwen3-TTS, Apache 2.0)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg sox >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile huggingface_hub
+          pip show qwen-tts torch | grep -E "^(Name|Version)"
+      - name: Hörprobe erzeugen
+        run: python -m nexus3d.lab voice --out voice
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab-voice
+          path: voice/
+          retention-days: 14
+
+  evaluate:
+    needs: [prepare, render, voice]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          pip install numpy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: lab-assets
+          path: assets
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: lab-frames-*
+          path: frames
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: lab-voice
+          path: voice
+      - name: Auswertung (Zeiten, MP4, Kontaktbögen, Vergleich)
+        run: python -m nexus3d.lab evaluate --frames frames --out lab_out --assets assets --voice voice
+      - name: Zusammenfassung
+        if: always()
+        run: cat lab_out/LAB_BERICHT.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nexus-lab-${{ github.run_number }}
+          path: |
+            lab_out/
+            voice/
+            assets/assets.json
+            assets/lizenznachweise/
+          retention-days: 14
+      - name: Ergebnisse in Branch nexus-lab (ohne Herunterladen ansehbar)
+        if: always()
+        run: |
+          mkdir -p /tmp/pl/lab /tmp/pl/stimme /tmp/pl/lizenzen
+          cp lab_out/*.jpg lab_out/*.json lab_out/*.md /tmp/pl/lab/ 2>/dev/null || true
+          for f in lab_out/*.mp4; do
+            [ -f "$f" ] && [ "$(stat -c%s "$f")" -lt 90000000 ] && cp "$f" /tmp/pl/lab/ || true
+          done
+          cp voice/*.mp3 voice/*.json /tmp/pl/stimme/ 2>/dev/null || true
+          cp assets/assets.json /tmp/pl/lizenzen/ 2>/dev/null || true
+          cp assets/lizenznachweise/* /tmp/pl/lizenzen/ 2>/dev/null || true
+          printf "# NEXUS Lab\n\nLauf ${{ github.run_number }} (${{ inputs.mode }}), Commit ${{ github.sha }}\n\n![Vergleich](lab/vergleich_renderer.jpg)\n\nBericht: lab/LAB_BERICHT.md\n" > /tmp/pl/README.md
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-lab
+          git rm -rq --cached . 2>/dev/null || true
+          cp -r /tmp/pl/. .
+          git add README.md lab stimme lizenzen
+          git commit -qm "Lab-Lauf ${{ github.run_number }} (${{ inputs.mode }})"
+          git push -f -q origin nexus-lab
