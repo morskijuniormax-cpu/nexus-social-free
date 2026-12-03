@@ -1,0 +1,65 @@
+{
+ "id": "20261203-052929-jemand-bekommt-jeden-morgen-einen-anonym",
+ "thema": "Jemand bekommt jeden Morgen einen anonymen Zettel im Spind. Der letzte Zettel sagt: Heute erfährst du, wer ich bin.",
+ "kategorie": "Geheimnis",
+ "modus": "story",
+ "besetzung": [
+  "mia",
+  "can",
+  "lea"
+ ],
+ "start": 1796275769.2856207,
+ "zustand": "fertig",
+ "drehbuch_id": "b6f0cf953f",
+ "stufen": {
+  "skript": {
+   "start": 1796275769.5128968,
+   "dauer_s": 0.0,
+   "woerter": 215,
+   "quelle": "werkstatt",
+   "drehbuch_id": "b6f0cf953f",
+   "werkstatt": {
+    "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
+    "plan_s": 59.1,
+    "dialog_s": 196.4,
+    "lektorat_s": 188.2
+   },
+   "pruef_fehler": []
+  },
+  "szenen": {
+   "start": 1796276120.0074782,
+   "dauer_s": 0.0,
+   "einstellungen": 35,
+   "bildquelle": "welt",
+   "verlaengert": 0
+  },
+  "untertitel": {
+   "start": 1796276120.009226,
+   "dauer_s": 0.0,
+   "einblendungen": 74
+  },
+  "audio": {
+   "start": 1796276120.0112686,
+   "dauer_s": 6.2
+  },
+  "render": {
+   "start": 1796276126.23773,
+   "dauer_s": 34.0,
+   "render_s": 34.0,
+   "einstellungen": 35,
+   "preset": "veryfast"
+  },
+  "qualitaet": {
+   "start": 1796276160.2781713,
+   "dauer_s": 4.1,
+   "bestanden": true,
+   "versuch": 1
+  }
+ },
+ "fortschritt": {
+  "render": 100
+ },
+ "datei": "/home/runner/work/nexus-social-free/nexus-social-free/studio_data/fertig/20261203-052929-jemand-bekommt-jeden-morgen-einen-anonym.mp4",
+ "gesamt_s": 395.1,
+ "dauer_video_s": 76.83
+}

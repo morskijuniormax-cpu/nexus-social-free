@@ -1,0 +1,968 @@
+[
+ {
+  "i": 0,
+  "text": "Mia findet jeden Morgen einen Zettel in ihrem Spind.",
+  "sprecher": "erzaehler",
+  "ort": "klassenzimmer",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    1.8796307249487985,
+    "fahrt",
+    0.6380259928836021
+   ],
+   [
+    1.8796307249487985,
+    4.362,
+    "vogel",
+    0.2249736025877085
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 1,
+  "text": "Heute stand da nur: „Du bist nicht allein.",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    1.9699807443612432,
+    "nah",
+    0.7953508500221579
+   ],
+   [
+    1.9699807443612432,
+    3.9770000000000003,
+    "halbnah",
+    0.6457252941886626
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 2,
+  "text": "Was? Das ist so wild! Wer schreibt das?!",
+  "sprecher": "lea",
+  "ort": "klassenzimmer",
+  "dauer": 3.977,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.257635940317478,
+    "nah",
+    0.8361330313702403
+   ],
+   [
+    2.257635940317478,
+    3.977,
+    "halbnah",
+    0.10695597738431073
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 3,
+  "text": "Keine Ahnung. Aber irgendwer hat was gegen uns.",
+  "sprecher": "can",
+  "ort": "klassenzimmer",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.655989373402785,
+    "schulter",
+    0.5669337790009791
+   ],
+   [
+    2.655989373402785,
+    3.977,
+    "halbnah",
+    0.48642162568707237
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 4,
+  "text": "Ich will wissen, wer es ist.",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 3.208,
+  "emotion": "nervoes",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.179242605529221,
+    "unten",
+    0.21222154563286866
+   ],
+   [
+    2.179242605529221,
+    3.208,
+    "zweier",
+    0.2990964498363511
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 5,
+  "text": "Ich sag euch, das ist bestimmt jemand aus der Klasse!",
+  "sprecher": "lea",
+  "ort": "klassenzimmer",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.989949221381206,
+    "nah",
+    0.6426888705819307
+   ],
+   [
+    1.989949221381206,
+    3.8250339061010945,
+    "halbnah",
+    0.9936452922210313
+   ],
+   [
+    3.8250339061010945,
+    4.746,
+    "schulter",
+    0.4536280722641143
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 6,
+  "text": "Oder jemand, der uns beobachtet.",
+  "sprecher": "can",
+  "ort": "klassenzimmer",
+  "dauer": 2.823,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.823,
+    "zweier",
+    0.5079194474752394
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 7,
+  "text": "Warum schreibt er nicht einfach zu mir?",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 3.592,
+  "emotion": "traurig",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.5631568107884326,
+    "zweier",
+    0.2038914062084266
+   ],
+   [
+    2.5631568107884326,
+    3.592,
+    "nah",
+    0.8432159728595648
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 8,
+  "text": "Vielleicht ist er in der Schule, aber niemand sieht ihn.",
+  "sprecher": "lea",
+  "ort": "klassenzimmer",
+  "dauer": 4.746,
+  "emotion": "nervoes",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.928583197058105,
+    "nah",
+    0.8521183790372363
+   ],
+   [
+    1.928583197058105,
+    4.746,
+    "unten",
+    0.24263960197264667
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 9,
+  "text": "Der letzte Zettel sagte: „Heute erfährst du, wer ich bin.",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.324613238489806,
+    "unten",
+    0.5986183591126277
+   ],
+   [
+    2.324613238489806,
+    4.746,
+    "halbnah",
+    0.9109227901013184
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 10,
+  "text": "Oh mein Gott! Das ist jetzt wichtig!",
+  "sprecher": "lea",
+  "ort": "klassenzimmer",
+  "dauer": 3.592,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.218393263115443,
+    "zweier",
+    0.9919159344075249
+   ],
+   [
+    2.218393263115443,
+    3.592,
+    "unten",
+    0.5038714533184717
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 11,
+  "text": "Du solltest vorsichtig sein, Mia.",
+  "sprecher": "can",
+  "ort": "klassenzimmer",
+  "dauer": 2.823,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    1.6943428747935283,
+    "schulter",
+    0.8998760316969099
+   ],
+   [
+    1.6943428747935283,
+    2.823,
+    "unten",
+    0.08213743078319602
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 12,
+  "text": "Ich will nur die Wahrheit.",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 2.823,
+  "emotion": "traurig",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.823,
+    "schulter",
+    0.18514639739257033
+   ]
+  ],
+  "welt_seed": 48324
+ },
+ {
+  "i": 13,
+  "text": "Bruder, hör zu.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 2.054,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.054,
+    "nah",
+    0.491723341721347
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 14,
+  "text": "Was? Du bist es?",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 2.438,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    2.438,
+    "schulter",
+    0.7052204075801919
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 15,
+  "text": "Ja.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 1.6,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6,
+    "unten",
+    0.6949842200907458
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 16,
+  "text": "Warum hast du nie etwas gesagt?",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 3.208,
+  "emotion": "traurig",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    3.208,
+    "zweier",
+    0.9369410976864333
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 17,
+  "text": "Ich war da. Nur niemand sah mich.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 3.592,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.2610256074194286,
+    "zweier",
+    0.9678444125578608
+   ],
+   [
+    2.2610256074194286,
+    3.592,
+    "unten",
+    0.6220046180011284
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 18,
+  "text": "Ich mein ja nur...",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 2.438,
+  "emotion": "traurig",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.438,
+    "nah",
+    0.13646195530551652
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 19,
+  "text": "Du hast mich gefunden.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 2.438,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.438,
+    "halbnah",
+    0.8508405077817107
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 20,
+  "text": "Ich bin mir sicher, jemand ist hier.",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 3.592,
+  "emotion": "nervoes",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.180910764451888,
+    "nah",
+    0.7629819209455292
+   ],
+   [
+    2.180910764451888,
+    3.592,
+    "unten",
+    0.18788948688589424
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 21,
+  "text": "Das ist so krank! Wer ist das?!",
+  "sprecher": "lea",
+  "ort": "schulhof",
+  "dauer": 3.592,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.0336996666995852,
+    "zweier",
+    0.29996062050535355
+   ],
+   [
+    2.0336996666995852,
+    3.592,
+    "schulter",
+    0.33391136596515525
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 22,
+  "text": "Niemand.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 1.6,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6,
+    "halbnah",
+    0.09661932445023047
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 23,
+  "text": "Was? Du sagst, niemand?",
+  "sprecher": "lea",
+  "ort": "schulhof",
+  "dauer": 2.438,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.438,
+    "unten",
+    0.718753019230832
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 24,
+  "text": "Ich war immer da. Nur niemand sah mich.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6873826037720352,
+    "nah",
+    0.7523627313537319
+   ],
+   [
+    1.6873826037720352,
+    3.9770000000000003,
+    "unten",
+    0.6219696465006931
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 25,
+  "text": "Warum hast du das gemacht?",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 2.823,
+  "emotion": "traurig",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.823,
+    "unten",
+    0.8050726905177569
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 26,
+  "text": "Mia, das ist so wild!",
+  "sprecher": "lea",
+  "ort": "schulhof",
+  "dauer": 2.823,
+  "emotion": "nervoes",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.823,
+    "unten",
+    0.991594554018728
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 27,
+  "text": "Ich wollte, dass du merkst, dass du nicht allein bist.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.7104378925762833,
+    "nah",
+    0.47471131001546707
+   ],
+   [
+    2.7104378925762833,
+    4.746,
+    "halbnah",
+    0.3712461388286401
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 28,
+  "text": "Aber warum nicht einfach zu mir sprechen?",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 3.592,
+  "emotion": "traurig",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.230323685163259,
+    "halbnah",
+    0.6388474868363688
+   ],
+   [
+    2.230323685163259,
+    3.592,
+    "zweier",
+    0.03967122759590336
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 29,
+  "text": "Weil er vielleicht nicht sprechen konnte!",
+  "sprecher": "lea",
+  "ort": "schulhof",
+  "dauer": 3.208,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.7219708072041078,
+    "nah",
+    0.09266687499685433
+   ],
+   [
+    1.7219708072041078,
+    3.208,
+    "schulter",
+    0.9694595648450893
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 30,
+  "text": "Oder weil er niemanden vertraute.",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 2.823,
+  "emotion": "nervoes",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.823,
+    "unten",
+    0.3912094365835278
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 31,
+  "text": "Sicher.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 1.6,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6,
+    "halbnah",
+    0.23897435963361613
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 32,
+  "text": "Das ist so krank! Wie lange warst du schon da?",
+  "sprecher": "lea",
+  "ort": "schulhof",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    2.2030286666088226,
+    "unten",
+    0.022001659869047785
+   ],
+   [
+    2.2030286666088226,
+    4.746,
+    "nah",
+    0.9014228213299557
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 33,
+  "text": "Seit dem ersten Tag.",
+  "sprecher": "can",
+  "ort": "schulhof",
+  "dauer": 2.438,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.438,
+    "unten",
+    0.2705127550484754
+   ]
+  ],
+  "welt_seed": 47771
+ },
+ {
+  "i": 34,
+  "text": "Wer war es? Folg NEXUS für mehr Storys.",
+  "sprecher": "erzaehler",
+  "ort": "schulhof",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "mia",
+   "can",
+   "lea"
+  ],
+  "stimmung": "spannung",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    2.5556006772106374,
+    "zweier",
+    0.5391073726289505
+   ],
+   [
+    2.5556006772106374,
+    3.977,
+    "totale",
+    0.23003498910232645
+   ]
+  ],
+  "welt_seed": 47771
+ }
+]

@@ -1,0 +1,367 @@
+{
+ "saetze": [
+  {
+   "text": "Mia findet jeden Morgen einen Zettel in ihrem Spind.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 0,
+   "t0": 0.15,
+   "t1": 2.965,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Heute stand da nur: „Du bist nicht allein.",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 1,
+   "t0": 3.285,
+   "t1": 5.93,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Was? Das ist so wild! Wer schreibt das?!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 2,
+   "t0": 6.25,
+   "t1": 9.559,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Keine Ahnung. Aber irgendwer hat was gegen uns.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 3,
+   "t0": 9.879,
+   "t1": 13.147,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Ich will wissen, wer es ist.",
+   "sprecher": "mia",
+   "emotion": "nervoes",
+   "beitrag": 4,
+   "t0": 13.467,
+   "t1": 14.654,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Ich sag euch, das ist bestimmt jemand aus der Klasse!",
+   "sprecher": "lea",
+   "emotion": "neutral",
+   "beitrag": 5,
+   "t0": 14.974,
+   "t1": 17.575,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Oder jemand, der uns beobachtet.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 6,
+   "t0": 17.895,
+   "t1": 19.388,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Warum schreibt er nicht einfach zu mir?",
+   "sprecher": "mia",
+   "emotion": "traurig",
+   "beitrag": 7,
+   "t0": 19.708,
+   "t1": 21.416,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Vielleicht ist er in der Schule, aber niemand sieht ihn.",
+   "sprecher": "lea",
+   "emotion": "nervoes",
+   "beitrag": 8,
+   "t0": 21.736,
+   "t1": 23.906,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Der letzte Zettel sagte: „Heute erfährst du, wer ich bin.",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 9,
+   "t0": 24.226,
+   "t1": 27.317,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Oh mein Gott! Das ist jetzt wichtig!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 10,
+   "t0": 27.637,
+   "t1": 30.307,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Du solltest vorsichtig sein, Mia.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 11,
+   "t0": 30.627,
+   "t1": 32.124,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Ich will nur die Wahrheit.",
+   "sprecher": "mia",
+   "emotion": "traurig",
+   "beitrag": 12,
+   "t0": 32.444,
+   "t1": 33.795,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Bruder, hör zu.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 13,
+   "t0": 34.115,
+   "t1": 35.053,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Was? Du bist es?",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 14,
+   "t0": 35.373,
+   "t1": 37.11,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Ja.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 15,
+   "t0": 37.43,
+   "t1": 37.928,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Warum hast du nie etwas gesagt?",
+   "sprecher": "mia",
+   "emotion": "traurig",
+   "beitrag": 16,
+   "t0": 38.248,
+   "t1": 39.635,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Ich war da. Nur niemand sah mich.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 17,
+   "t0": 39.955,
+   "t1": 42.598,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Ich mein ja nur...",
+   "sprecher": "mia",
+   "emotion": "traurig",
+   "beitrag": 18,
+   "t0": 42.918,
+   "t1": 43.688,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Du hast mich gefunden.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 19,
+   "t0": 44.008,
+   "t1": 45.018,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Ich bin mir sicher, jemand ist hier.",
+   "sprecher": "mia",
+   "emotion": "nervoes",
+   "beitrag": 20,
+   "t0": 45.338,
+   "t1": 46.973,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Das ist so krank! Wer ist das?!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 21,
+   "t0": 47.293,
+   "t1": 49.755,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Niemand.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 22,
+   "t0": 50.075,
+   "t1": 50.49,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Was? Du sagst, niemand?",
+   "sprecher": "lea",
+   "emotion": "neutral",
+   "beitrag": 23,
+   "t0": 50.81,
+   "t1": 52.388,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich war immer da. Nur niemand sah mich.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 24,
+   "t0": 52.708,
+   "t1": 55.227,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Warum hast du das gemacht?",
+   "sprecher": "mia",
+   "emotion": "traurig",
+   "beitrag": 25,
+   "t0": 55.547,
+   "t1": 56.638,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Mia, das ist so wild!",
+   "sprecher": "lea",
+   "emotion": "nervoes",
+   "beitrag": 26,
+   "t0": 56.958,
+   "t1": 58.382,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich wollte, dass du merkst, dass du nicht allein bist.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 27,
+   "t0": 58.702,
+   "t1": 60.865,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Aber warum nicht einfach zu mir sprechen?",
+   "sprecher": "mia",
+   "emotion": "traurig",
+   "beitrag": 28,
+   "t0": 61.185,
+   "t1": 63.103,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Weil er vielleicht nicht sprechen konnte!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 29,
+   "t0": 63.423,
+   "t1": 65.158,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Oder weil er niemanden vertraute.",
+   "sprecher": "mia",
+   "emotion": "nervoes",
+   "beitrag": 30,
+   "t0": 65.478,
+   "t1": 67.188,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Sicher.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 31,
+   "t0": 67.508,
+   "t1": 67.887,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Das ist so krank! Wie lange warst du schon da?",
+   "sprecher": "lea",
+   "emotion": "neutral",
+   "beitrag": 32,
+   "t0": 68.207,
+   "t1": 70.916,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Seit dem ersten Tag.",
+   "sprecher": "can",
+   "emotion": "neutral",
+   "beitrag": 33,
+   "t0": 71.236,
+   "t1": 72.279,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Wer war es? Folg NEXUS für mehr Storys.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 34,
+   "t0": 72.599,
+   "t1": 76.027,
+   "ok": true,
+   "ort": "schulhof"
+  }
+ ],
+ "dauer_s": 76.03,
+ "stimme": "NEXUS-Erzähler (Qwen3, fest)",
+ "neu_generiert": [],
+ "referenzen": {
+  "erzaehler/neutral": "fest:stimme/C_voicedesign_erzaehler.mp3",
+  "mia/neutral": "bank:mia_neutral@b5e34cb",
+  "lea/aufgeregt": "bank:lea_aufgeregt@b5e34cb",
+  "can/neutral": "bank:can_neutral@b5e34cb",
+  "mia/nervoes": "bank:mia_nervoes@b5e34cb",
+  "lea/neutral": "bank:lea_neutral@b5e34cb",
+  "mia/traurig": "bank:mia_traurig@b5e34cb",
+  "lea/nervoes": "bank:lea_nervoes@b5e34cb"
+ }
+}

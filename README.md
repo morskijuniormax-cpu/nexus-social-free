@@ -4,6 +4,7 @@ Nichts davon wird automatisch veröffentlicht.
 
 | Lauf | Thema | Zustand | Länge (s) | Gesamtzeit (s) | Stimme je Runner (s) | Video / Fehler |
 |---|---|---|---|---|---|---|
+| lauf8 | Jemand bekommt jeden Morgen einen anonymen Zettel im Spind. Der letzte Zettel sagt: Heute erfährst du, wer ich bin. | fertig | 76.83 | 395.1 | 206.2, 201.1, 145.0, 118.2, 129.6, 201.4, 126.9, 121.4 | [20261203-052929-jemand-bekommt-jeden-morgen-einen-anonym.mp4](videos/20261203-052929-jemand-bekommt-jeden-morgen-einen-anonym.mp4) |
 | lauf7 | Zwei beste Freunde, von denen einer den anderen hintergeht | fertig | 89.9 | 706.9 | 144.8, 168.9, 170.0, 127.0, 110.9, 160.1, 172.1, 159.4 | [20261203-051608-zwei-beste-freunde-von-denen-einer.mp4](videos/20261203-051608-zwei-beste-freunde-von-denen-einer.mp4) |
 | lauf6 | Zwei beste Freunde, von denen einer den anderen hintergeht. | abgelehnt | 78.23 | 584.3 | 170.4, 187.6, 128.1, 131.8, 279.8, 176.2 |  |
 | lauf5 | Nazca-Linien | fertig | 83.93 | 604.4 | 147.3, 153.4, 200.5, 156.6, 182.7, 204.4 | [20261203-010232-nazca-linien.mp4](videos/20261203-010232-nazca-linien.mp4) |
