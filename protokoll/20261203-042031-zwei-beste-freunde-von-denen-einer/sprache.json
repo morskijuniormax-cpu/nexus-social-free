@@ -1,0 +1,301 @@
+{
+ "saetze": [
+  {
+   "text": "Lea hat den besten Kuss von Jonas gehört.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 0,
+   "t0": 0.15,
+   "t1": 2.403,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Was?! Ich hab ihn gerade beim Küssen gesehen! Komplett lost!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 1,
+   "t0": 2.723,
+   "t1": 6.778,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Nein, Lea, das war nur ein Test. Ich hab dir das Foto gesendet.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 2,
+   "t0": 7.098,
+   "t1": 10.317,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Fotos? Woher weißt du, was ich tue?",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 3,
+   "t0": 10.637,
+   "t1": 12.944,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich habe dein letztes Profilbild gesehen. Und das ist wild.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 4,
+   "t0": 13.264,
+   "t1": 16.44,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich dachte, du wärst mein Bestes.",
+   "sprecher": "lea",
+   "emotion": "traurig",
+   "beitrag": 5,
+   "t0": 16.76,
+   "t1": 18.101,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich bin doch nur der, der dich rettet.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 6,
+   "t0": 18.421,
+   "t1": 20.096,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich lass das jetzt raus! Ich sag die ganze Schule!",
+   "sprecher": "lea",
+   "emotion": "neutral",
+   "beitrag": 7,
+   "t0": 20.416,
+   "t1": 23.264,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Nein, Lea! Du hältst mich jetzt für einen Typ!",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 8,
+   "t0": 23.584,
+   "t1": 26.81,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Du hast mich verarscht!",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 9,
+   "t0": 27.13,
+   "t1": 28.355,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich gehe jetzt. Ich gehe einfach.",
+   "sprecher": "lea",
+   "emotion": "nervoes",
+   "beitrag": 10,
+   "t0": 28.555,
+   "t1": 30.768,
+   "ok": true,
+   "ort": "park"
+  },
+  {
+   "text": "Warte… ich hab was…",
+   "sprecher": "jonas",
+   "emotion": "traurig",
+   "beitrag": 11,
+   "t0": 31.088,
+   "t1": 32.97,
+   "ok": true,
+   "ort": "park"
+  },
+  {
+   "text": "Was?",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 12,
+   "t0": 33.29,
+   "t1": 33.63,
+   "ok": false,
+   "ort": "park"
+  },
+  {
+   "text": "Ich hab ein neues Foto… von dir… in einer Schule.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 13,
+   "t0": 33.95,
+   "t1": 37.5,
+   "ok": true,
+   "ort": "park"
+  },
+  {
+   "text": "Was?!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 14,
+   "t0": 37.82,
+   "t1": 38.201,
+   "ok": true,
+   "ort": "park"
+  },
+  {
+   "text": "Ich hab’s nur für den Fall, dass du mich vertraust.",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 15,
+   "t0": 38.521,
+   "t1": 40.771,
+   "ok": true,
+   "ort": "park"
+  },
+  {
+   "text": "Das war kein „Fall“ – das war ein Streich!",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 16,
+   "t0": 41.091,
+   "t1": 43.699,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Und du hast mich nie vertraut.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 17,
+   "t0": 44.019,
+   "t1": 45.232,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich hab dich gesehen – beim Küssen! Mit einer anderen!",
+   "sprecher": "lea",
+   "emotion": "neutral",
+   "beitrag": 18,
+   "t0": 45.552,
+   "t1": 48.333,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Das war nur ein Test. Mit einem Mädchen aus der 5.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 19,
+   "t0": 48.653,
+   "t1": 51.816,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ein Test? In der 5.? Du hast mich ausgenutzt!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 20,
+   "t0": 52.136,
+   "t1": 55.925,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich hab nur gemeint, du sollst lernen, was Freundschaft ist.",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 21,
+   "t0": 56.245,
+   "t1": 59.497,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Freundschaft? Ich hab mich komplett vertraut!",
+   "sprecher": "lea",
+   "emotion": "traurig",
+   "beitrag": 22,
+   "t0": 59.817,
+   "t1": 62.488,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich hab dir nur ein Foto geschickt… weil du es brauchst.",
+   "sprecher": "jonas",
+   "emotion": "traurig",
+   "beitrag": 23,
+   "t0": 62.808,
+   "t1": 65.857,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Und ich hab’s so falsch gedeutet!",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 24,
+   "t0": 66.177,
+   "t1": 67.933,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Das war nicht gemeint – ich hab nur Angst vor dir.",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 25,
+   "t0": 68.253,
+   "t1": 70.48,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Und jetzt weißt du… warum er nicht kommt.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 26,
+   "t0": 70.8,
+   "t1": 73.697,
+   "ok": true,
+   "ort": "park"
+  },
+  {
+   "text": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 26,
+   "t0": 73.697,
+   "t1": 77.433,
+   "ok": true,
+   "ort": "park"
+  }
+ ],
+ "dauer_s": 77.43,
+ "stimme": "NEXUS-Erzähler (Qwen3, fest)",
+ "neu_generiert": [
+  12,
+  12
+ ],
+ "referenzen": {
+  "erzaehler/neutral": "fest:stimme/C_voicedesign_erzaehler.mp3",
+  "lea/aufgeregt": "bank:lea_aufgeregt@b5e34cb",
+  "jonas/neutral": "bank:jonas_neutral@b5e34cb",
+  "lea/wuetend": "bank:lea_wuetend@b5e34cb",
+  "lea/traurig": "bank:lea_traurig@b5e34cb",
+  "lea/neutral": "bank:lea_neutral@b5e34cb",
+  "jonas/nervoes": "bank:jonas_nervoes@b5e34cb",
+  "lea/nervoes": "bank:lea_nervoes@b5e34cb",
+  "jonas/traurig": "bank:jonas_traurig@b5e34cb"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "bestanden": false,
+ "checks": {
+  "1_dauer_min_61s": {
+   "ok": true,
+   "wert": 78.23
+  },
+  "2_aufloesung_1080x1920_h264": {
+   "ok": true,
+   "wert": "1080x1920 h264 30/1"
+  },
+  "3_audio_vorhanden": {
+   "ok": true,
+   "wert": "aac"
+  },
+  "4_stimme_vollstaendig": {
+   "ok": false,
+   "wert": [
+    "Was?"
+   ]
+  },
+  "5_untertitel_vorhanden": {
+   "ok": true,
+   "wert": 99
+  },
+  "6_bild_ton_synchron": {
+   "ok": true,
+   "wert": 0.0
+  },
+  "7_keine_schwarzen_oder_leeren_szenen": {
+   "ok": true,
+   "wert": {
+    "schwarz_s": 0,
+    "standbilder": 0
+   }
+  },
+  "8_keine_fehlenden_assets": {
+   "ok": true,
+   "wert": 28
+  },
+  "9_abspielbar_ohne_fehler": {
+   "ok": true,
+   "wert": "ok"
+  },
+  "10_lautheit_-14_LUFS": {
+   "ok": true,
+   "wert": {
+    "lufs": -15.5,
+    "true_peak": -1.2,
+    "laengste_stille_s": 0
+   }
+  }
+ },
+ "dauer_s": 78.23,
+ "groesse_mb": 24.3
+}

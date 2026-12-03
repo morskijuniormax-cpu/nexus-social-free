@@ -1,0 +1,808 @@
+[
+ {
+  "i": 0,
+  "text": "Lea hat den besten Kuss von Jonas gehört.",
+  "sprecher": "erzaehler",
+  "ort": "park",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    2.382363973819419,
+    "totale",
+    0.5997152128048314
+   ],
+   [
+    2.382363973819419,
+    3.977,
+    "zweier",
+    0.2656296636503719
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 1,
+  "text": "Was?! Ich hab ihn gerade beim Küssen gesehen! Komplett lost!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 4.746,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.203327645636676,
+    "nah",
+    0.38666045318165043
+   ],
+   [
+    2.203327645636676,
+    4.746,
+    "halbnah",
+    0.5611746507092217
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 2,
+  "text": "Nein, Lea, das war nur ein Test. Ich hab dir das Foto gesendet.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 5.9,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.4532124681756504,
+    "schulter",
+    0.410510079971642
+   ],
+   [
+    2.4532124681756504,
+    4.7701757338801665,
+    "zweier",
+    0.09149229587255125
+   ],
+   [
+    4.7701757338801665,
+    5.9,
+    "unten",
+    0.3578122753916625
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 3,
+  "text": "Fotos? Woher weißt du, was ich tue?",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 3.592,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    1.9456956311271332,
+    "unten",
+    0.9240883085749061
+   ],
+   [
+    1.9456956311271332,
+    3.592,
+    "nah",
+    0.04542007000317372
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 4,
+  "text": "Ich habe dein letztes Profilbild gesehen. Und das ist wild.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.6073591545962187,
+    "unten",
+    0.5807028803711746
+   ],
+   [
+    2.6073591545962187,
+    4.746,
+    "zweier",
+    0.07125895182278497
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 5,
+  "text": "Ich dachte, du wärst mein Bestes.",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 3.208,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.0448078589272316,
+    "halbnah",
+    0.9058077749557323
+   ],
+   [
+    2.0448078589272316,
+    3.208,
+    "zweier",
+    0.017551044461926013
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 6,
+  "text": "Ich bin doch nur der, der dich rettet.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.075004922548978,
+    "unten",
+    0.8127257621608289
+   ],
+   [
+    2.075004922548978,
+    3.977,
+    "nah",
+    0.41252530141015586
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 7,
+  "text": "Ich lass das jetzt raus! Ich sag die ganze Schule!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    1.6985373558302521,
+    "nah",
+    0.6556904018212164
+   ],
+   [
+    1.6985373558302521,
+    3.4725227505307585,
+    "halbnah",
+    0.02834525682590705
+   ],
+   [
+    3.4725227505307585,
+    4.746,
+    "unten",
+    0.17797071277430854
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 8,
+  "text": "Nein, Lea! Du hältst mich jetzt für einen Typ!",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 4.362,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.4668345996845353,
+    "schulter",
+    0.9136719086162151
+   ],
+   [
+    2.4668345996845353,
+    4.362,
+    "zweier",
+    0.6606156016034966
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 9,
+  "text": "Du hast mich verarscht!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 2.438,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "haende_hueften",
+  "einstellungen": [
+   [
+    0.0,
+    2.438,
+    "zweier",
+    0.2381197293003262
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 10,
+  "text": "Ich gehe jetzt. Ich gehe einfach.",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 3.208,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    3.208,
+    "halbnah",
+    0.5520732848271607
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 11,
+  "text": "Warte… ich hab was…",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 2.438,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.438,
+    "nah",
+    0.77434446600932
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 12,
+  "text": "Was?",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 1.6,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    1.6,
+    "nah",
+    0.44466189697311354
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 13,
+  "text": "Ich hab ein neues Foto… von dir… in einer Schule.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    1.710890518266895,
+    "unten",
+    0.5329032405873559
+   ],
+   [
+    1.710890518266895,
+    3.49202789601871,
+    "halbnah",
+    0.5525378257125108
+   ],
+   [
+    3.49202789601871,
+    4.746,
+    "unten",
+    0.795601432400895
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 14,
+  "text": "Was?!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 1.6,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "staunen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6,
+    "zweier",
+    0.9463675518406971
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 15,
+  "text": "Ich hab’s nur für den Fall, dass du mich vertraust.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 4.746,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.830455968649161,
+    "halbnah",
+    0.6055679537698192
+   ],
+   [
+    1.830455968649161,
+    3.7360926551194638,
+    "zweier",
+    0.849714297432217
+   ],
+   [
+    3.7360926551194638,
+    4.746,
+    "nah",
+    0.8687028939692053
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 16,
+  "text": "Das war kein „Fall“ – das war ein Streich!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 4.362,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    1.768833638631727,
+    "nah",
+    0.682221791990703
+   ],
+   [
+    1.768833638631727,
+    4.362,
+    "halbnah",
+    0.4096595570928462
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 17,
+  "text": "Und du hast mich nie vertraut.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 3.208,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6294064306552765,
+    "nah",
+    0.8537888729625981
+   ],
+   [
+    1.6294064306552765,
+    3.208,
+    "halbnah",
+    0.9763751732173253
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 18,
+  "text": "Ich hab dich gesehen – beim Küssen! Mit einer anderen!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.908574746842999,
+    "zweier",
+    0.15194077591536892
+   ],
+   [
+    1.908574746842999,
+    4.746,
+    "nah",
+    0.4515132789195062
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 19,
+  "text": "Das war nur ein Test. Mit einem Mädchen aus der 5.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 5.131,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.6310055446141902,
+    "unten",
+    0.8612930641545813
+   ],
+   [
+    2.6310055446141902,
+    5.131,
+    "schulter",
+    0.7691287725163312
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 20,
+  "text": "Ein Test? In der 5.? Du hast mich ausgenutzt!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 4.362,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    1.9392663140845707,
+    "halbnah",
+    0.6192842405475463
+   ],
+   [
+    1.9392663140845707,
+    4.362,
+    "zweier",
+    0.778053030306228
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 21,
+  "text": "Ich hab nur gemeint, du sollst lernen, was Freundschaft ist.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 4.746,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.9190011022603175,
+    "halbnah",
+    0.7930939772601833
+   ],
+   [
+    1.9190011022603175,
+    4.746,
+    "unten",
+    0.5135853245604043
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 22,
+  "text": "Freundschaft? Ich hab mich komplett vertraut!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 3.208,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    3.208,
+    "schulter",
+    0.6518287333490227
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 23,
+  "text": "Ich hab dir nur ein Foto geschickt… weil du es brauchst.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 5.131,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    1.933065470512542,
+    "zweier",
+    0.6816199165312098
+   ],
+   [
+    1.933065470512542,
+    3.683401201097226,
+    "halbnah",
+    0.3222996190178592
+   ],
+   [
+    3.683401201097226,
+    5.131,
+    "nah",
+    0.5465765707728389
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 24,
+  "text": "Und ich hab’s so falsch gedeutet!",
+  "sprecher": "lea",
+  "ort": "park",
+  "dauer": 3.208,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    1.6297441765491025,
+    "zweier",
+    0.3068652175626646
+   ],
+   [
+    1.6297441765491025,
+    3.208,
+    "unten",
+    0.39607900028524434
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 25,
+  "text": "Das war nicht gemeint – ich hab nur Angst vor dir.",
+  "sprecher": "jonas",
+  "ort": "park",
+  "dauer": 5.131,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.095000214607143,
+    "unten",
+    0.6705666053337758
+   ],
+   [
+    2.095000214607143,
+    5.131,
+    "zweier",
+    0.9873086297118543
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 26,
+  "text": "Und jetzt weißt du… warum er nicht kommt.",
+  "sprecher": "erzaehler",
+  "ort": "park",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    2.0383650620319433,
+    "vogel",
+    0.9965026720108705
+   ],
+   [
+    2.0383650620319433,
+    3.977,
+    "totale",
+    0.1807557882366263
+   ]
+  ],
+  "welt_seed": 56525
+ },
+ {
+  "i": 27,
+  "text": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+  "sprecher": "erzaehler",
+  "ort": "park",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "emotional",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    2.750481048387393,
+    "zweier",
+    0.3080230560103745
+   ],
+   [
+    2.750481048387393,
+    4.362,
+    "vogel",
+    0.42198837974526093
+   ]
+  ],
+  "welt_seed": 56525
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "id": "20261203-042031-zwei-beste-freunde-von-denen-einer",
+ "thema": "Zwei beste Freunde, von denen einer den anderen hintergeht.",
+ "kategorie": "Eigene Idee",
+ "modus": "story",
+ "besetzung": [
+  "lea",
+  "jonas"
+ ],
+ "start": 1796271631.958562,
+ "zustand": "abgelehnt",
+ "stufen": {
+  "skript": {
+   "start": 1796271632.02925,
+   "dauer_s": 132.6,
+   "woerter": 223,
+   "versuche": 1,
+   "pruef_fehler": [],
+   "llm_s": 132.6,
+   "llm_aufrufe": 2
+  },
+  "szenen": {
+   "start": 1796272124.0667794,
+   "dauer_s": 0.0,
+   "einstellungen": 28,
+   "bildquelle": "welt",
+   "verlaengert": 0
+  },
+  "untertitel": {
+   "start": 1796272124.0682974,
+   "dauer_s": 0.0,
+   "einblendungen": 73
+  },
+  "audio": {
+   "start": 1796272124.0701542,
+   "dauer_s": 7.6
+  },
+  "render": {
+   "start": 1796272174.014396,
+   "dauer_s": 37.7,
+   "render_s": 37.7,
+   "einstellungen": 28,
+   "preset": "veryfast"
+  },
+  "qualitaet": {
+   "start": 1796272211.7598474,
+   "dauer_s": 4.5,
+   "bestanden": false,
+   "versuch": 2
+  }
+ },
+ "fortschritt": {
+  "render": 100
+ },
+ "datei": "/home/runner/work/nexus-social-free/nexus-social-free/studio_data/abgelehnt/20261203-042031-zwei-beste-freunde-von-denen-einer.mp4",
+ "gesamt_s": 584.3,
+ "dauer_video_s": 78.23
+}
