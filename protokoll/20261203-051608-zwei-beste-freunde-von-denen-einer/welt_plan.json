@@ -1,0 +1,827 @@
+[
+ {
+  "i": 0,
+  "text": "Lea und Jonas – beste Freunde, doch heute ist alles anders.",
+  "sprecher": "erzaehler",
+  "ort": "jugendzimmer",
+  "dauer": 5.131,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6843479852645593,
+    "zweier",
+    0.5084588630309954
+   ],
+   [
+    1.6843479852645593,
+    3.747872225016396,
+    "vogel",
+    0.3051224933689335
+   ],
+   [
+    3.747872225016396,
+    5.131,
+    "zweier",
+    0.48058012746578227
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 1,
+  "text": "Was geht ab, Jonas? Du hast mir doch gesagt, du würdest mir nie was verheimlichen!",
+  "sprecher": "lea",
+  "ort": "jugendzimmer",
+  "dauer": 6.669,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.563434052196496,
+    "unten",
+    0.2014032241592657
+   ],
+   [
+    2.563434052196496,
+    5.298144929985507,
+    "nah",
+    0.9572540676283794
+   ],
+   [
+    5.298144929985507,
+    6.669,
+    "zweier",
+    0.05099913674555334
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 2,
+  "text": "Lea, ich schwöre, ich hab nix gemacht!",
+  "sprecher": "jonas",
+  "ort": "jugendzimmer",
+  "dauer": 3.592,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.6184395164861523,
+    "zweier",
+    0.014089888045725862
+   ],
+   [
+    1.6184395164861523,
+    3.592,
+    "schulter",
+    0.4005890976265094
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 3,
+  "text": "Aber du hast mir eine Nachricht geschickt! Eine, die ich nie geschrieben hab!",
+  "sprecher": "lea",
+  "ort": "jugendzimmer",
+  "dauer": 5.9,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.5449795729031823,
+    "halbnah",
+    0.22991052878801665
+   ],
+   [
+    2.5449795729031823,
+    4.721883624897398,
+    "schulter",
+    0.448438106399796
+   ],
+   [
+    4.721883624897398,
+    5.9,
+    "unten",
+    0.8529289658784784
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 4,
+  "text": "Was? Du hast mir doch gesagt, du würdest das nie tun!",
+  "sprecher": "jonas",
+  "ort": "jugendzimmer",
+  "dauer": 5.131,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "haende_hueften",
+  "einstellungen": [
+   [
+    0.0,
+    1.601778303852302,
+    "zweier",
+    0.7779163147605066
+   ],
+   [
+    1.601778303852302,
+    3.8990696508230434,
+    "schulter",
+    0.498684291662973
+   ],
+   [
+    3.8990696508230434,
+    5.131,
+    "zweier",
+    0.3332489107486638
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 5,
+  "text": "Ich hab gar nichts getan! Das ist doch... das ist doch total krank!",
+  "sprecher": "lea",
+  "ort": "jugendzimmer",
+  "dauer": 5.9,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.6306093769043792,
+    "unten",
+    0.6834835382245797
+   ],
+   [
+    1.6306093769043792,
+    3.6330593051025213,
+    "nah",
+    0.7011275628849283
+   ],
+   [
+    3.6330593051025213,
+    5.9,
+    "schulter",
+    0.33103032046783476
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 6,
+  "text": "Lea, ich hab nur... ich hab nur gespielt.",
+  "sprecher": "jonas",
+  "ort": "jugendzimmer",
+  "dauer": 3.977,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.4215253417821203,
+    "nah",
+    0.43304883484367507
+   ],
+   [
+    2.4215253417821203,
+    3.977,
+    "halbnah",
+    0.08173383359076836
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 7,
+  "text": "Du hast gespielt? Du hast mich betrogen!",
+  "sprecher": "lea",
+  "ort": "jugendzimmer",
+  "dauer": 3.592,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "staunen",
+  "einstellungen": [
+   [
+    0.0,
+    2.245750344871407,
+    "halbnah",
+    0.42109224975722614
+   ],
+   [
+    2.245750344871407,
+    3.592,
+    "nah",
+    0.6644875624214623
+   ]
+  ],
+  "welt_seed": 40593
+ },
+ {
+  "i": 8,
+  "text": "Lea, ich schwöre, ich hab nicht...",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 3.208,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.7376229449392429,
+    "zweier",
+    0.6962393821929022
+   ],
+   [
+    1.7376229449392429,
+    3.208,
+    "schulter",
+    0.5776095150067911
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 9,
+  "text": "Du hast es gewusst! Du hast es gewusst und hast mir nicht gesagt, dass ich es selbst geschrieben hab!",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 8.208,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    2.273863126695476,
+    "schulter",
+    0.14608570533980592
+   ],
+   [
+    2.273863126695476,
+    3.877959615574006,
+    "unten",
+    0.14171748252635274
+   ],
+   [
+    3.877959615574006,
+    6.559452737014782,
+    "schulter",
+    0.9124815994827697
+   ],
+   [
+    6.559452737014782,
+    8.208,
+    "unten",
+    0.28184110684092134
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 10,
+  "text": "Ich... ich hab nur gedacht, es wäre ein Scherz.",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 4.362,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    1.821000753739885,
+    "unten",
+    0.19759359576756963
+   ],
+   [
+    1.821000753739885,
+    4.362,
+    "nah",
+    0.8453751687338189
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 11,
+  "text": "Ein Scherz? Das war kein Scherz, Jonas!",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 3.592,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.173263959002269,
+    "zweier",
+    0.03188721278191686
+   ],
+   [
+    2.173263959002269,
+    3.592,
+    "schulter",
+    0.33821482407563963
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 12,
+  "text": "Lea... ich hab nur gedacht, du würdest lachen.",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 3.977,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.8672596269136912,
+    "nah",
+    0.19139743642406448
+   ],
+   [
+    1.8672596269136912,
+    3.9770000000000003,
+    "schulter",
+    0.18927623924276804
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 13,
+  "text": "Aber du hast nicht gelacht.",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 2.823,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    1.914401433681873,
+    "halbnah",
+    0.361282141663002
+   ],
+   [
+    1.914401433681873,
+    2.823,
+    "nah",
+    0.969415471365687
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 14,
+  "text": "Nein.",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 1.6,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6,
+    "zweier",
+    0.7197552071663521
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 15,
+  "text": "Du hast mir nie vertraut, Jonas! Nie!",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 3.592,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    2.579759861287358,
+    "halbnah",
+    0.699162852900406
+   ],
+   [
+    2.579759861287358,
+    3.592,
+    "nah",
+    0.7184049902550506
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 16,
+  "text": "Ich hab dir vertraut, Lea. Ich schwöre!",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 3.592,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.7767926705781596,
+    "unten",
+    0.6122430633300602
+   ],
+   [
+    1.7767926705781596,
+    3.592,
+    "nah",
+    0.534162244212285
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 17,
+  "text": "Aber du hast es mir nicht gesagt! Das ist doch... das ist doch total wild!",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 6.669,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.222448357583369,
+    "schulter",
+    0.6265954907112693
+   ],
+   [
+    2.222448357583369,
+    4.177993125053176,
+    "zweier",
+    0.36908106975598165
+   ],
+   [
+    4.177993125053176,
+    6.669,
+    "nah",
+    0.9940091167557086
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 18,
+  "text": "Ich dachte, du würdest es verstehen.",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 3.208,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    3.208,
+    "unten",
+    0.12364883500250479
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 19,
+  "text": "Verstehen? Du hast mir meine eigene Nachricht geschickt!",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 3.977,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    1.753713857635462,
+    "schulter",
+    0.33005739987701765
+   ],
+   [
+    1.753713857635462,
+    3.977,
+    "nah",
+    0.5935161991210535
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 20,
+  "text": "Ich hab dir eine Nachricht geschickt, die du nicht verstanden hast!",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 5.131,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    2.095818229288391,
+    "zweier",
+    0.687818878182682
+   ],
+   [
+    2.095818229288391,
+    4.022343424151594,
+    "halbnah",
+    0.8695060817291761
+   ],
+   [
+    4.022343424151594,
+    5.131,
+    "schulter",
+    0.44932743382064755
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 21,
+  "text": "Ich hab sie doch gelesen! Die Wörter, sie waren meine!",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 4.746,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    1.8571854457390398,
+    "halbnah",
+    0.3233639819713019
+   ],
+   [
+    1.8571854457390398,
+    4.746,
+    "nah",
+    0.6213175302064755
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 22,
+  "text": "Ja. Aber du hast sie nicht geschrieben.",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 3.592,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.5742299779732534,
+    "halbnah",
+    0.27842911187814845
+   ],
+   [
+    2.5742299779732534,
+    3.592,
+    "nah",
+    0.0713249982772387
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 23,
+  "text": "Wie soll ich das nicht geschrieben haben, wenn sie meine Wörter sind?",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 5.515,
+  "emotion": "wuetend",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.19632848821281,
+    "unten",
+    0.8111737160499685
+   ],
+   [
+    2.19632848821281,
+    5.515,
+    "schulter",
+    0.37861333055996504
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 24,
+  "text": "Weil du sie selbst geschrieben hast, Lea.",
+  "sprecher": "jonas",
+  "ort": "kueche",
+  "dauer": 3.592,
+  "emotion": "nervoes",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.0350664274130343,
+    "schulter",
+    0.8208779879503438
+   ],
+   [
+    2.0350664274130343,
+    3.592,
+    "unten",
+    0.38476133373026566
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 25,
+  "text": "Ich... ich verstehe nicht mehr, wer ich bin.",
+  "sprecher": "lea",
+  "ort": "kueche",
+  "dauer": 3.977,
+  "emotion": "traurig",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    2.1261914738899925,
+    "unten",
+    0.008053029186851801
+   ],
+   [
+    2.1261914738899925,
+    3.977,
+    "zweier",
+    0.26203388287357043
+   ]
+  ],
+  "welt_seed": 39925
+ },
+ {
+  "i": 26,
+  "text": "Wer hat Lea betrogen? Folg NEXUS für mehr Storys.",
+  "sprecher": "erzaehler",
+  "ort": "kueche",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "lea",
+   "jonas"
+  ],
+  "stimmung": "spannung",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6924302502835027,
+    "vogel",
+    0.6313329696499849
+   ],
+   [
+    1.6924302502835027,
+    4.362,
+    "totale",
+    0.5672724967953343
+   ]
+  ],
+  "welt_seed": 39925
+ }
+]

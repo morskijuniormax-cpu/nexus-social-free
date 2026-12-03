@@ -1,0 +1,288 @@
+{
+ "saetze": [
+  {
+   "text": "Lea und Jonas – beste Freunde, doch heute ist alles anders.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 0,
+   "t0": 0.15,
+   "t1": 4.597,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Was geht ab, Jonas? Du hast mir doch gesagt, du würdest mir nie was verheimlichen!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 1,
+   "t0": 4.917,
+   "t1": 9.233,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Lea, ich schwöre, ich hab nix gemacht!",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 2,
+   "t0": 9.553,
+   "t1": 12.271,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Aber du hast mir eine Nachricht geschickt! Eine, die ich nie geschrieben hab!",
+   "sprecher": "lea",
+   "emotion": "traurig",
+   "beitrag": 3,
+   "t0": 12.591,
+   "t1": 16.393,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Was? Du hast mir doch gesagt, du würdest das nie tun!",
+   "sprecher": "jonas",
+   "emotion": "wuetend",
+   "beitrag": 4,
+   "t0": 16.713,
+   "t1": 19.882,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Ich hab gar nichts getan! Das ist doch... das ist doch total krank!",
+   "sprecher": "lea",
+   "emotion": "nervoes",
+   "beitrag": 5,
+   "t0": 20.202,
+   "t1": 24.018,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Lea, ich hab nur... ich hab nur gespielt.",
+   "sprecher": "jonas",
+   "emotion": "traurig",
+   "beitrag": 6,
+   "t0": 24.338,
+   "t1": 27.621,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Du hast gespielt? Du hast mich betrogen!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 7,
+   "t0": 27.941,
+   "t1": 30.65,
+   "ok": true,
+   "ort": "jugendzimmer"
+  },
+  {
+   "text": "Lea, ich schwöre, ich hab nicht...",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 8,
+   "t0": 30.97,
+   "t1": 33.108,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Du hast es gewusst! Du hast es gewusst und hast mir nicht gesagt, dass ich es selbst geschrieben hab!",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 9,
+   "t0": 33.428,
+   "t1": 38.585,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Ich... ich hab nur gedacht, es wäre ein Scherz.",
+   "sprecher": "jonas",
+   "emotion": "traurig",
+   "beitrag": 10,
+   "t0": 38.905,
+   "t1": 41.921,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Ein Scherz? Das war kein Scherz, Jonas!",
+   "sprecher": "lea",
+   "emotion": "nervoes",
+   "beitrag": 11,
+   "t0": 42.241,
+   "t1": 44.793,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Lea... ich hab nur gedacht, du würdest lachen.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 12,
+   "t0": 45.113,
+   "t1": 47.702,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Aber du hast nicht gelacht.",
+   "sprecher": "lea",
+   "emotion": "traurig",
+   "beitrag": 13,
+   "t0": 48.022,
+   "t1": 49.203,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Nein.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 14,
+   "t0": 49.523,
+   "t1": 49.924,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Du hast mir nie vertraut, Jonas! Nie!",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 15,
+   "t0": 50.244,
+   "t1": 53.031,
+   "ok": true,
+   "ort": "kueche"
+  },
+  {
+   "text": "Ich hab dir vertraut, Lea. Ich schwöre!",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 16,
+   "t0": 53.351,
+   "t1": 56.107,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Aber du hast es mir nicht gesagt! Das ist doch... das ist doch total wild!",
+   "sprecher": "lea",
+   "emotion": "aufgeregt",
+   "beitrag": 17,
+   "t0": 56.427,
+   "t1": 61.171,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich dachte, du würdest es verstehen.",
+   "sprecher": "jonas",
+   "emotion": "traurig",
+   "beitrag": 18,
+   "t0": 61.491,
+   "t1": 63.201,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Verstehen? Du hast mir meine eigene Nachricht geschickt!",
+   "sprecher": "lea",
+   "emotion": "nervoes",
+   "beitrag": 19,
+   "t0": 63.521,
+   "t1": 66.864,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich hab dir eine Nachricht geschickt, die du nicht verstanden hast!",
+   "sprecher": "jonas",
+   "emotion": "wuetend",
+   "beitrag": 20,
+   "t0": 67.184,
+   "t1": 70.159,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich hab sie doch gelesen! Die Wörter, sie waren meine!",
+   "sprecher": "lea",
+   "emotion": "traurig",
+   "beitrag": 21,
+   "t0": 70.479,
+   "t1": 73.886,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ja. Aber du hast sie nicht geschrieben.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 22,
+   "t0": 74.206,
+   "t1": 76.433,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Wie soll ich das nicht geschrieben haben, wenn sie meine Wörter sind?",
+   "sprecher": "lea",
+   "emotion": "wuetend",
+   "beitrag": 23,
+   "t0": 76.753,
+   "t1": 79.471,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Weil du sie selbst geschrieben hast, Lea.",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 24,
+   "t0": 79.791,
+   "t1": 81.761,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Ich... ich verstehe nicht mehr, wer ich bin.",
+   "sprecher": "lea",
+   "emotion": "traurig",
+   "beitrag": 25,
+   "t0": 82.081,
+   "t1": 84.993,
+   "ok": true,
+   "ort": null
+  },
+  {
+   "text": "Wer hat Lea betrogen? Folg NEXUS für mehr Storys.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 26,
+   "t0": 85.313,
+   "t1": 89.048,
+   "ok": true,
+   "ort": "kueche"
+  }
+ ],
+ "dauer_s": 89.05,
+ "stimme": "NEXUS-Erzähler (Qwen3, fest)",
+ "neu_generiert": [],
+ "referenzen": {
+  "erzaehler/neutral": "fest:stimme/C_voicedesign_erzaehler.mp3",
+  "lea/aufgeregt": "bank:lea_aufgeregt@b5e34cb",
+  "jonas/nervoes": "bank:jonas_nervoes@b5e34cb",
+  "lea/traurig": "bank:lea_traurig@b5e34cb",
+  "jonas/wuetend": "bank:jonas_wuetend@b5e34cb",
+  "lea/nervoes": "bank:lea_nervoes@b5e34cb",
+  "jonas/traurig": "bank:jonas_traurig@b5e34cb",
+  "lea/wuetend": "bank:lea_wuetend@b5e34cb",
+  "jonas/neutral": "bank:jonas_neutral@b5e34cb"
+ }
+}

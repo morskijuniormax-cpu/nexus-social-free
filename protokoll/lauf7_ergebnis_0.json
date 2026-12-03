@@ -1,0 +1,137 @@
+{
+ "id": "20261203-051608-zwei-beste-freunde-von-denen-einer",
+ "thema": "Zwei beste Freunde, von denen einer den anderen hintergeht",
+ "kategorie": "Eigene Idee",
+ "modus": "story",
+ "besetzung": [
+  "lea",
+  "jonas"
+ ],
+ "start": 1796274968.1562905,
+ "zustand": "fertig",
+ "drehbuch_id": "4cc89de2ce",
+ "stufen": {
+  "skript": {
+   "start": 1796274968.2388034,
+   "dauer_s": 0.0,
+   "woerter": 247,
+   "quelle": "werkstatt",
+   "drehbuch_id": "4cc89de2ce",
+   "werkstatt": {
+    "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
+    "plan_s": 84.5,
+    "dialog_s": 286.5,
+    "lektorat_s": 279.2
+   },
+   "pruef_fehler": []
+  },
+  "szenen": {
+   "start": 1796275631.0236642,
+   "dauer_s": 0.0,
+   "einstellungen": 27,
+   "bildquelle": "bibliothek (Fallback)",
+   "verlaengert": null
+  },
+  "untertitel": {
+   "start": 1796275631.0251625,
+   "dauer_s": 0.0,
+   "einblendungen": 86
+  },
+  "audio": {
+   "start": 1796275631.0268834,
+   "dauer_s": 6.8
+  },
+  "render": {
+   "start": 1796275637.860784,
+   "dauer_s": 33.2,
+   "render_s": 33.1,
+   "einstellungen": 27,
+   "preset": "veryfast"
+  },
+  "qualitaet": {
+   "start": 1796275671.0117269,
+   "dauer_s": 4.0,
+   "bestanden": true,
+   "versuch": 1
+  }
+ },
+ "fortschritt": {
+  "render": 100
+ },
+ "datei": "/home/runner/work/nexus-social-free/nexus-social-free/studio_data/fertig/20261203-051608-zwei-beste-freunde-von-denen-einer.mp4",
+ "gesamt_s": 706.9,
+ "dauer_video_s": 89.9,
+ "stimme_teile": [
+  {
+   "teil": 3,
+   "audio_s": 10.7,
+   "synth_s": 144.8,
+   "modell_laden_s": 7.9
+  },
+  {
+   "teil": 7,
+   "audio_s": 11.3,
+   "synth_s": 168.9,
+   "modell_laden_s": 7.0
+  },
+  {
+   "teil": 4,
+   "audio_s": 9.7,
+   "synth_s": 170.0,
+   "modell_laden_s": 6.5
+  },
+  {
+   "teil": 1,
+   "audio_s": 7.0,
+   "synth_s": 127.0,
+   "modell_laden_s": 20.0
+  },
+  {
+   "teil": 6,
+   "audio_s": 8.6,
+   "synth_s": 110.9,
+   "modell_laden_s": 16.0
+  },
+  {
+   "teil": 5,
+   "audio_s": 9.8,
+   "synth_s": 160.1,
+   "modell_laden_s": 18.4
+  },
+  {
+   "teil": 2,
+   "audio_s": 11.9,
+   "synth_s": 172.1,
+   "modell_laden_s": 7.9
+  },
+  {
+   "teil": 0,
+   "audio_s": 11.5,
+   "synth_s": 159.4,
+   "modell_laden_s": 7.8
+  }
+ ],
+ "bild_teile": [
+  {
+   "teil": 3,
+   "bilder": 916,
+   "render_s": 190.1,
+   "s_pro_bild_wand": 0.208,
+   "prozesse": 4
+  },
+  {
+   "teil": 2,
+   "bilder": 891,
+   "render_s": 154.6,
+   "s_pro_bild_wand": 0.174,
+   "prozesse": 4
+  },
+  {
+   "teil": 0,
+   "bilder": 854,
+   "render_s": 172.2,
+   "s_pro_bild_wand": 0.202,
+   "prozesse": 4
+  }
+ ]
+}

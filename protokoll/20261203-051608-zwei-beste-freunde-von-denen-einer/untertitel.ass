@@ -1,0 +1,127 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,0,0,1,6,3,2,80,80,430,1
+Style: Name,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,1,0,1,5,2,2,80,80,560,1
+Style: Titel,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00141414,&HB4000000,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.10,0:00:03.20,Titel,,0,0,0,,{\fad(200,300)}Wer hat Lea betrogen?
+Dialogue: 2,0:00:00.15,0:00:01.34,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}Lea {\k30}und {\k44}Jonas {\k15}–
+Dialogue: 2,0:00:01.34,0:00:02.45,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}beste {\k67}Freunde,
+Dialogue: 2,0:00:02.45,0:00:04.00,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k37}doch {\k44}heute {\k30}ist {\k44}alles
+Dialogue: 2,0:00:04.00,0:00:04.60,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k59}anders.
+Dialogue: 1,0:00:04.92,0:00:09.23,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:04.92,0:00:05.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k21}Was {\k26}geht {\k21}ab,
+Dialogue: 2,0:00:05.59,0:00:06.58,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}Jonas? {\k16}Du {\k26}hast {\k21}mir
+Dialogue: 2,0:00:06.58,0:00:07.26,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}doch {\k42}gesagt,
+Dialogue: 2,0:00:07.26,0:00:08.25,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k16}du {\k42}würdest {\k21}mir {\k21}nie
+Dialogue: 2,0:00:08.25,0:00:09.23,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k21}was {\k78}verheimlichen!
+Dialogue: 1,0:00:09.55,0:00:12.27,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:09.55,0:00:10.81,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}Lea, {\k28}ich {\k63}schwöre,
+Dialogue: 2,0:00:10.81,0:00:12.27,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}ich {\k28}hab {\k28}nix {\k63}gemacht!
+Dialogue: 1,0:00:12.59,0:00:16.39,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:12.59,0:00:13.42,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}Aber {\k15}du {\k24}hast {\k19}mir
+Dialogue: 2,0:00:13.42,0:00:14.15,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}eine {\k49\1c&H0000E1FF&\fs90}Nachricht{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:14.15,0:00:14.98,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k54}geschickt! {\k29}Eine,
+Dialogue: 2,0:00:14.98,0:00:15.56,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k19}die {\k19}ich {\k19}nie
+Dialogue: 2,0:00:15.56,0:00:16.39,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k58}geschrieben {\k24}hab!
+Dialogue: 1,0:00:16.71,0:00:19.88,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:16.71,0:00:17.71,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k29}Was? {\k18}Du {\k29}hast {\k23}mir
+Dialogue: 2,0:00:17.71,0:00:18.47,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k29}doch {\k47}gesagt,
+Dialogue: 2,0:00:18.47,0:00:19.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}du {\k47}würdest {\k23}das {\k23}nie
+Dialogue: 2,0:00:19.59,0:00:19.88,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k29}tun!
+Dialogue: 1,0:00:20.20,0:00:24.02,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:20.20,0:00:21.27,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Ich {\k22}hab {\k22}gar {\k39}nichts
+Dialogue: 2,0:00:21.27,0:00:22.56,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k39}getan! {\k22}Das {\k22}ist {\k45}doch...
+Dialogue: 2,0:00:22.56,0:00:23.63,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}das {\k22}ist {\k28}doch {\k34}total
+Dialogue: 2,0:00:23.63,0:00:24.02,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k39}krank!
+Dialogue: 1,0:00:24.34,0:00:27.62,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:24.34,0:00:25.90,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k39}Lea, {\k31}ich {\k31}hab {\k55}nur...
+Dialogue: 2,0:00:25.90,0:00:27.62,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}ich {\k31}hab {\k31}nur {\k78}gespielt.
+Dialogue: 1,0:00:27.94,0:00:30.65,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:27.94,0:00:29.13,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}Du {\k33}hast {\k66}gespielt?
+Dialogue: 2,0:00:29.13,0:00:30.65,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}Du {\k33}hast {\k33}mich {\k66\1c&H0000E1FF&\fs90}betrogen!{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:30.97,0:00:33.11,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:30.97,0:00:32.07,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Lea, {\k24}ich {\k55}schwöre,
+Dialogue: 2,0:00:32.07,0:00:33.11,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}ich {\k24}hab {\k55}nicht...
+Dialogue: 1,0:00:33.43,0:00:38.58,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:33.43,0:00:34.44,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k15}Du {\k25}hast {\k15}es {\k46}gewusst!
+Dialogue: 2,0:00:34.44,0:00:35.40,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k15}Du {\k25}hast {\k15}es {\k40}gewusst
+Dialogue: 2,0:00:35.40,0:00:36.36,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}und {\k25}hast {\k20}mir {\k30}nicht
+Dialogue: 2,0:00:36.36,0:00:37.37,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k40}gesagt, {\k25}dass {\k20}ich {\k15}es
+Dialogue: 2,0:00:37.37,0:00:38.33,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}selbst {\k61}geschrieben
+Dialogue: 2,0:00:38.33,0:00:38.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}hab!
+Dialogue: 1,0:00:38.90,0:00:41.92,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:38.90,0:00:40.10,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}Ich... {\k25}ich {\k25}hab {\k25}nur
+Dialogue: 2,0:00:40.10,0:00:41.42,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k57}gedacht, {\k19}es {\k31}wäre {\k25}ein
+Dialogue: 2,0:00:41.42,0:00:41.92,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k50\1c&H0000E1FF&\fs90}Scherz.{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:42.24,0:00:44.79,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:42.24,0:00:43.01,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Ein {\k51\1c&H0000E1FF&\fs90}Scherz?{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:43.01,0:00:44.35,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Das {\k26}war {\k32}kein {\k51\1c&H0000E1FF&\fs90}Scherz,{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:44.35,0:00:44.79,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k45}Jonas!
+Dialogue: 1,0:00:45.11,0:00:47.70,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:45.11,0:00:46.16,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k39}Lea... {\k22}ich {\k22}hab {\k22}nur
+Dialogue: 2,0:00:46.16,0:00:47.26,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k50}gedacht, {\k17}du {\k44}würdest
+Dialogue: 2,0:00:47.26,0:00:47.70,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44\1c&H0000E1FF&\fs90}lachen.{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:48.02,0:00:49.20,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:48.02,0:00:48.82,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k21}Aber {\k13}du {\k21}hast {\k25}nicht
+Dialogue: 2,0:00:48.82,0:00:49.20,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k38}gelacht.
+Dialogue: 1,0:00:49.52,0:00:49.92,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:49.52,0:00:49.92,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k40}Nein.
+Dialogue: 1,0:00:50.24,0:00:53.03,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:50.24,0:00:51.42,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Du {\k37}hast {\k29}mir {\k29}nie
+Dialogue: 2,0:00:51.42,0:00:52.66,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k73}vertraut, {\k51}Jonas!
+Dialogue: 2,0:00:52.66,0:00:53.03,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k37}Nie!
+Dialogue: 1,0:00:53.35,0:00:56.11,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:53.35,0:00:54.87,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Ich {\k28}hab {\k28}dir {\k69}vertraut,
+Dialogue: 2,0:00:54.87,0:00:56.11,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k34}Lea. {\k28}Ich {\k62}schwöre!
+Dialogue: 1,0:00:56.43,0:01:01.17,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:00:56.43,0:00:57.44,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k32}Aber {\k19}du {\k32}hast {\k19}es
+Dialogue: 2,0:00:57.44,0:00:58.58,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}mir {\k38}nicht {\k51}gesagt!
+Dialogue: 2,0:00:58.58,0:00:59.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}Das {\k25}ist {\k51}doch...
+Dialogue: 2,0:00:59.59,0:01:00.79,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}das {\k25}ist {\k32}doch {\k38}total
+Dialogue: 2,0:01:00.79,0:01:01.17,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k38}wild!
+Dialogue: 1,0:01:01.49,0:01:03.20,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:01:01.49,0:01:02.05,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}Ich {\k37}dachte,
+Dialogue: 2,0:01:02.05,0:01:02.69,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k14}du {\k37}würdest {\k14}es
+Dialogue: 2,0:01:02.69,0:01:03.20,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k51}verstehen.
+Dialogue: 1,0:01:03.52,0:01:06.86,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:01:03.52,0:01:04.87,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k65}Verstehen? {\k18}Du {\k29}hast {\k23}mir
+Dialogue: 2,0:01:04.87,0:01:06.22,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}meine {\k41}eigene {\k59\1c&H0000E1FF&\fs90}Nachricht{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:01:06.22,0:01:06.86,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k65}geschickt!
+Dialogue: 1,0:01:07.18,0:01:10.16,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:01:07.18,0:01:07.93,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}Ich {\k18}hab {\k18}dir {\k22}eine
+Dialogue: 2,0:01:07.93,0:01:08.85,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44\1c&H0000E1FF&\fs90}Nachricht{\1c&H00FFFFFF&\fs78} {\k48}geschickt,
+Dialogue: 2,0:01:08.85,0:01:09.42,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}die {\k13}du {\k26}nicht
+Dialogue: 2,0:01:09.42,0:01:10.16,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k48}verstanden {\k26}hast!
+Dialogue: 1,0:01:10.48,0:01:13.89,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:01:10.48,0:01:11.53,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}Ich {\k25}hab {\k25}sie {\k31}doch
+Dialogue: 2,0:01:11.53,0:01:12.83,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}gelesen! {\k25}Die {\k50}Wörter,
+Dialogue: 2,0:01:12.83,0:01:13.89,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}sie {\k37}waren {\k43}meine!
+Dialogue: 1,0:01:14.21,0:01:16.43,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:01:14.21,0:01:15.15,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Ja. {\k28}Aber {\k17}du {\k28}hast
+Dialogue: 2,0:01:15.15,0:01:16.43,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}sie {\k33}nicht {\k72}geschrieben.
+Dialogue: 1,0:01:16.75,0:01:19.47,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:01:16.75,0:01:17.41,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k16}Wie {\k19}soll {\k16}ich {\k16}das
+Dialogue: 2,0:01:17.41,0:01:18.11,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}nicht {\k47}geschrieben
+Dialogue: 2,0:01:18.11,0:01:18.97,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k27}haben, {\k19}wenn {\k16}sie {\k23}meine
+Dialogue: 2,0:01:18.97,0:01:19.47,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k27}Wörter {\k23}sind?
+Dialogue: 1,0:01:19.79,0:01:21.76,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:01:19.79,0:01:20.68,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}Weil {\k14}du {\k19}sie {\k33}selbst
+Dialogue: 2,0:01:20.68,0:01:21.53,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}geschrieben {\k28}hast,
+Dialogue: 2,0:01:21.53,0:01:21.76,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}Lea.
+Dialogue: 1,0:01:22.08,0:01:24.99,Name,,0,0,0,,{\fad(60,60)\1c&H0000D7FF&}LEA
+Dialogue: 2,0:01:22.08,0:01:23.38,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k45}Ich... {\k26}ich {\k58}verstehe
+Dialogue: 2,0:01:23.38,0:01:24.15,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k39}nicht {\k39}mehr,
+Dialogue: 2,0:01:24.15,0:01:24.99,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}wer {\k26}ich {\k32}bin.
+Dialogue: 2,0:01:25.31,0:01:26.96,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}Wer {\k30}hat {\k30}Lea {\k75\1c&H0000E1FF&\fs90}betrogen?{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:01:26.96,0:01:28.45,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k37}Folg {\k45}NEXUS {\k30}für {\k37}mehr
+Dialogue: 2,0:01:28.45,0:01:29.05,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k60}Storys.
