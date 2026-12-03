@@ -1,8 +1,8 @@
 name: NEXUS Studio – Videos produzieren
 
 # Vollautomatisch: Thema → Recherche (Wikipedia) → Skript (lokales LLM Qwen3-4B, llama.cpp) → feste Stimme (Qwen3-TTS)
-# → Schnitt aus der Clip-Bibliothek → Untertitel → Musik → Export 1080×1920 → Qualitätskontrolle (10 Prüfungen).
-# Je Video: 1 Skript-Runner, N Stimm-Runner parallel, 1 Schnitt-Runner. Ergebnisse: Artefakt + Branch "nexus-studio". Nichts wird veröffentlicht.
+# → 3D-Bild (eigene Blockfiguren-Welt, parallel zur Stimme) → Schnitt → Untertitel → Musik → Export 1080×1920 → Qualitätskontrolle (10 Prüfungen).
+# Je Video: 1 Skript-Runner, N Stimm-Runner + M Bild-Runner parallel, 1 Schnitt-Runner. Ergebnisse: Artefakt + Branch "nexus-studio". Nichts wird veröffentlicht.
 
 on:
   schedule:
@@ -18,6 +18,9 @@ on:
       stimm_teile:
         description: "Runner je Video für die Stimme (Qwen3 auf CPU ist langsam → verteilt)"
         default: "6"
+      bild_teile:
+        description: "Runner je Video für das 3D-Bild (Blockfiguren-Welt, parallel zur Stimme)"
+        default: "3"
 
 permissions:
   contents: read
@@ -40,6 +43,7 @@ jobs:
       aktiv: ${{ steps.m.outputs.aktiv }}
       videos: ${{ steps.m.outputs.videos }}
       teile: ${{ steps.m.outputs.teile }}
+      welt: ${{ steps.m.outputs.welt }}
     steps:
       - uses: actions/checkout@v4
       - name: Clip-Bibliothek vorhanden? (wird nicht neu gerendert)
@@ -71,6 +75,8 @@ jobs:
               res.append({"nr": i, "thema": t, "kategorie": kat})
           print("videos=" + json.dumps({"include": res}, ensure_ascii=False))
           print("teile=" + json.dumps({"include": [{"nr": v["nr"], "teil": t, "von": k} for v in res for t in range(k)]}))
+          b = max(1, min(6, int("${{ inputs.bild_teile }}" or 3)))
+          print("welt=" + json.dumps({"include": [{"nr": v["nr"], "teil": t, "von": b} for v in res for t in range(b)]}))
           PY
 
   # Phase 1: Recherche + Skript (lokales LLM)
@@ -184,9 +190,44 @@ jobs:
           path: out/
           retention-days: 7
 
+  # Phase 2b: 3D-Bild je Dialogzeile (nexus.welt), gleichzeitig mit der Stimme
+  welt:
+    needs: [plan, skript]
+    if: needs.plan.outputs.aktiv == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.welt) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete
+        run: |
+          T0=$(date +%s)
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          pip install -q numpy pillow
+          echo "Einrichtung $(( $(date +%s) - T0 )) s, CPUs: $(nproc)"
+      - uses: actions/download-artifact@v4
+        with:
+          name: studio-skript-${{ matrix.nr }}
+          path: studio_data/jobs
+      - name: 3D-Bild Teil ${{ matrix.teil }}/${{ matrix.von }}
+        run: |
+          JD=$(ls -d studio_data/jobs/*/ | head -1)
+          python -m nexus.studio welt --job "$JD" --teil ${{ matrix.teil }} --von ${{ matrix.von }}
+          n=$(basename "$JD"); mkdir -p "out/$n" && cp -r "$JD"/welt "$JD"/welt_plan.json "$JD"/welt_teil_* "out/$n/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-welt-${{ matrix.nr }}-${{ matrix.teil }}
+          path: out/
+          retention-days: 7
+
   # Phase 3: Schnitt, Untertitel, Musik, Export, Qualitätskontrolle
   video:
-    needs: [plan, skript, stimme]
+    needs: [plan, skript, stimme, welt]
     if: always() && needs.plan.result == 'success' && needs.plan.outputs.aktiv == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -215,6 +256,12 @@ jobs:
           pattern: studio-stimme-${{ matrix.nr }}-*
           path: studio_data/jobs
           merge-multiple: true
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: studio-welt-${{ matrix.nr }}-*
+          path: studio_data/jobs
+          merge-multiple: true
       - name: Fertigstellen – ${{ matrix.thema }}
         run: |
           mkdir -p studio_data
@@ -232,8 +279,11 @@ jobs:
           st = j.get("stufen", {})
           teile = [json.load(open(p)) for p in glob.glob("studio_data/jobs/*/stimme_teil_*.json")]
           j["stimme_teile"] = [{k: t[k] for k in ("teil", "audio_s", "synth_s", "modell_laden_s")} for t in teile]
+          welt = [json.load(open(p)) for p in glob.glob("studio_data/jobs/*/welt_teil_*.json")]
+          j["bild_teile"] = [{k: t.get(k) for k in ("teil", "bilder", "render_s", "s_pro_bild_wand", "prozesse")} for t in welt]
           zeilen = ["| Stufe | Dauer |", "|---|---|"] + [f"| {k} | {v.get('dauer_s','–')} s |" for k, v in st.items()]
           zeilen += [f"| stimme Teil {t['teil']} | {t['synth_s']} s Synthese für {t['audio_s']} s Audio |" for t in sorted(teile, key=lambda t: t["teil"])]
+          zeilen += [f"| 3D-Bild Teil {t['teil']} | {t['render_s']} s für {t['bilder']} Bilder ({t['s_pro_bild_wand']} s/Bild, {t['prozesse']} Prozesse) |" for t in sorted(j["bild_teile"], key=lambda t: t["teil"])]
           txt = (f"## {j.get('thema','?')} → **{j.get('zustand','?')}**\n\nVideolänge: {j.get('dauer_video_s')} s\n\n" + "\n".join(zeilen) + "\n")
           if j.get("fehler"):
               txt += f"\nFehler: `{j['fehler']}`\n"
