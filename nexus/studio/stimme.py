@@ -17,6 +17,8 @@ from pathlib import Path
 import numpy as np
 
 from .config import ROOT, SATZ_PAUSE, WECHSEL_PAUSE, stimme
+from .stimmbank import norm_emotion
+from .stimmbank import referenz as referenz_bank
 
 SR = 44100
 
@@ -102,6 +104,7 @@ class Stimme:
         self.engine = self.cfg["engine"]
         self.model = None
         self.prompts = {}
+        self.quellen = {}
         self.load_s = 0.0
         if self.engine == "qwen3-tts":
             self._load_qwen()
@@ -114,18 +117,26 @@ class Stimme:
     def rolle_cfg(self, rolle: str) -> dict:
         r = self.cfg.get("rollen", {}).get(rolle)
         if r is None:
-            if rolle != "erzaehler":
-                raise RuntimeError(f"Unbekannte Sprecherrolle: {rolle}")
+            if rolle != "erzaehler" and not referenz_bank(ROOT, rolle, "neutral"):
+                raise RuntimeError(f"Unbekannte Sprecherrolle ohne Stimmbank-Eintrag: {rolle}")
             return self.cfg
         return r
 
-    def _prompt(self, rolle: str):
-        """Clone-Prompt je Rolle, einmal pro Prozess aus der festen Referenz berechnet."""
-        if rolle not in self.prompts:
-            r = self.rolle_cfg(rolle)
-            self.prompts[rolle] = self.model.create_voice_clone_prompt(ref_audio=str(referenz_holen(r)),
-                                                                       ref_text=r["referenz_text"])
-        return self.prompts[rolle]
+    def _prompt(self, rolle: str, emotion: str = "neutral"):
+        """Clone-Prompt je (Rolle, Emotion), einmal pro Prozess berechnet. Quelle: Stimmbank (Branch nexus-stimme,
+        stimme/bank/) – sonst die feste Referenz der Rolle aus stimme.json (Erzähler immer daraus)."""
+        key = (rolle, emotion)
+        if key not in self.prompts:
+            ref = None if rolle == "erzaehler" else referenz_bank(ROOT, rolle, emotion)
+            if ref:
+                pfad, text, e = ref
+                self.quellen[f"{rolle}/{emotion}"] = f"bank:{e['rolle']}_{e['emotion']}@{e['commit'][:7]}"
+            else:
+                r = self.rolle_cfg(rolle)
+                pfad, text = referenz_holen(r), r["referenz_text"]
+                self.quellen[f"{rolle}/{emotion}"] = "fest:" + r.get("referenz_quelle", {}).get("datei", "?")
+            self.prompts[key] = self.model.create_voice_clone_prompt(ref_audio=str(pfad), ref_text=text)
+        return self.prompts[key]
 
     def _load_qwen(self):
         import torch
@@ -140,7 +151,7 @@ class Stimme:
             self._prompt("erzaehler")
         self.load_s = round(time.time() - t, 1)
 
-    def _gen(self, texts: list[str], seed: int, rolle: str = "erzaehler"):
+    def _gen(self, texts: list[str], seed: int, rolle: str = "erzaehler", emotion: str = "neutral"):
         c = self.cfg
         gen_kw = c.get("generierung", {})
         if self.engine == "test":
@@ -154,7 +165,7 @@ class Stimme:
         torch.manual_seed(seed)
         if c["modus"] == "clone":
             wavs, sr = self.model.generate_voice_clone(text=texts, language=[c["sprache"]] * len(texts),
-                                                      voice_clone_prompt=self._prompt(rolle) * len(texts), **gen_kw)
+                                                      voice_clone_prompt=self._prompt(rolle, emotion) * len(texts), **gen_kw)
         else:
             wavs, sr = self.model.generate_custom_voice(text=texts, language=[c["sprache"]] * len(texts),
                                                        speaker=[c["sprecher"]] * len(texts),
@@ -162,36 +173,50 @@ class Stimme:
         return [(np.asarray(w, dtype=np.float32), sr) for w in wavs]
 
     def saetze_erzeugen(self, saetze: list[str], seed_offset: int = 0, fortschritt=None,
-                        sprecher: list[str] | None = None) -> tuple[list[np.ndarray], list[int]]:
-        """Erzeugt jeden Satz mit der Stimme seiner Rolle (gebündelt je Rolle), prüft Plausibilität und erzeugt
-        Ausreißer gezielt neu. Seed je Satz = seed + globaler Satzindex → unabhängig von der Aufteilung."""
+                        sprecher: list[str] | None = None, emotionen: list[str] | None = None) -> tuple[list[np.ndarray], list[int]]:
+        """Erzeugt die Sprache je SPRECHERBEITRAG (aufeinanderfolgende Sätze derselben Figur in derselben Stimmung)
+        in EINEM Durchgang → natürliche Satzmelodie und Übergänge statt aneinandergeklebter Einzelsätze.
+        Danach wird der Beitrag an den leisesten Stellen nahe den Satzgrenzen wieder in Sätze geteilt
+        (für Untertitel und Schnitt). Seed je Beitrag = seed + globaler Index des ersten Satzes."""
         seed0 = int(self.cfg.get("seed", 1)) + seed_offset
         batch = int(self.cfg.get("batch", 8))
         rms = self.cfg.get("rms_db", -20.0)
-        sprecher = sprecher or ["erzaehler"] * len(saetze)
-        res = [None] * len(saetze)
+        n = len(saetze)
+        sprecher = sprecher or ["erzaehler"] * n
+        emotionen = [norm_emotion(e) for e in (emotionen or ["neutral"] * n)]
+        ids = beitraege(saetze, sprecher, emotionen)
+        gruppen = {}
+        for i, t in enumerate(ids):
+            gruppen.setdefault(t, []).append(i)
+        beitr = [gruppen[t] for t in sorted(gruppen)]
+        audio = [None] * len(beitr)
         fertig = 0
-        for rolle in dict.fromkeys(sprecher):
-            idx = [i for i, r in enumerate(sprecher) if r == rolle]
-            for k in range(0, len(idx), batch):
-                teil = idx[k:k + batch]
-                for i, (x, sr) in zip(teil, self._gen([saetze[i] for i in teil], seed0 + teil[0], rolle)):
-                    res[i] = nachbearbeiten(x, sr, rms)
-                fertig += len(teil)
+        for key in dict.fromkeys((sprecher[g[0]], emotionen[g[0]]) for g in beitr):
+            sel = [k for k, g in enumerate(beitr) if (sprecher[g[0]], emotionen[g[0]]) == key]
+            for j in range(0, len(sel), batch):
+                teil = sel[j:j + batch]
+                texte = [" ".join(saetze[i] for i in beitr[k]) for k in teil]
+                for k, (x, sr) in zip(teil, self._gen(texte, seed0 + beitr[teil[0]][0], *key)):
+                    audio[k] = nachbearbeiten(x, sr, rms)
+                fertig += sum(len(beitr[k]) for k in teil)
                 if fortschritt:
-                    fortschritt(fertig, len(saetze))
+                    fortschritt(fertig, n)
         neu = []
-        for k, (s, x) in enumerate(zip(saetze, res)):
+        for k, g in enumerate(beitr):
+            text = " ".join(saetze[i] for i in g)
             for versuch in range(2):
-                if _plausibel(s, x):
+                if _plausibel(text, audio[k]):
                     break
-                y, sr = self._gen([s], seed0 + 1000 * (versuch + 1) + k, sprecher[k])[0]
-                x = nachbearbeiten(y, sr, rms)
-                neu.append(seed_offset + k)
-            res[k] = x
+                y, sr = self._gen([text], seed0 + 1000 * (versuch + 1) + g[0], sprecher[g[0]], emotionen[g[0]])[0]
+                audio[k] = nachbearbeiten(y, sr, rms)
+                neu.append(seed_offset + g[0])
         tempo = float(self.cfg.get("tempo", 1.0))
         if tempo != 1.0:
-            res = [_tempo(x, tempo) for x in res]
+            audio = [_tempo(x, tempo) for x in audio]
+        res = [None] * n
+        for k, g in enumerate(beitr):
+            for i, x in zip(g, teilen(audio[k], [saetze[i] for i in g])):
+                res[i] = x
         return res, neu
 
     def sprich(self, saetze: list[str], out: Path, fortschritt=None) -> dict:
@@ -211,13 +236,67 @@ def _plausibel(s: str, x: np.ndarray) -> bool:
     return 0.45 * e <= len(x) / SR <= 2.4 * e
 
 
-def zusammensetzen(saetze: list[str], res: list[np.ndarray], out: Path, sprecher: list[str] | None = None) -> dict:
-    """Sätze mit fester Pause zu sprache.wav; liefert Satz-Zeitstempel für Schnitt und Untertitel."""
+def beitraege(saetze: list[str], sprecher: list[str], emotionen: list[str] | None = None, max_woerter: int = 48) -> list[int]:
+    """Beitrags-Nummer je Satz: gleiche Figur + gleiche Stimmung hintereinander = ein Beitrag (höchstens ~48 Wörter,
+    damit das Modell stabil bleibt). Deterministisch → Stimme, Aufteilung und Zusammensetzen sind sich einig."""
+    emotionen = [norm_emotion(e) for e in (emotionen or ["neutral"] * len(saetze))]
+    ids, t, w = [], -1, 0
+    for i, s in enumerate(saetze):
+        n = len(s.split())
+        if i == 0 or sprecher[i] != sprecher[i - 1] or emotionen[i] != emotionen[i - 1] or w + n > max_woerter:
+            t, w = t + 1, 0
+        ids.append(t)
+        w += n
+    return ids
+
+
+def teilen(x: np.ndarray, texte: list[str]) -> list[np.ndarray]:
+    """Beitrag an den leisesten Stellen nahe den (nach Zeichenanteil geschätzten) Satzgrenzen teilen."""
+    if len(texte) == 1:
+        return [x]
+    win = int(0.025 * SR)
+    env = np.convolve(np.abs(x), np.ones(win) / win, mode="same")
+    anteile = np.cumsum([len(t) + 2 for t in texte])[:-1] / sum(len(t) + 2 for t in texte)
+    grenzen, start = [], int(0.3 * SR)
+    for a in anteile:
+        ziel = int(a * len(x))
+        lo, hi = max(start, ziel - int(0.6 * SR)), min(len(x) - int(0.3 * SR), ziel + int(0.6 * SR))
+        if hi <= lo:
+            g = ziel
+        else:   # Mitte der leisesten Stelle (nicht deren Anfang), damit beide Sätze etwas Atem behalten
+            seg = env[lo:hi]
+            leise = np.where(seg <= seg.min() + 0.15 * (np.median(seg) - seg.min()))[0]
+            lauf = np.split(leise, np.where(np.diff(leise) > 1)[0] + 1)
+            best = max(lauf, key=len)
+            g = lo + int(best[len(best) // 2])
+        grenzen.append(g)
+        start = g + int(0.3 * SR)
+    teile, a = [], 0
+    for g in grenzen + [len(x)]:
+        teile.append(x[a:g])
+        a = g
+    return teile
+
+
+def zusammensetzen(saetze: list[str], res: list[np.ndarray], out: Path, sprecher: list[str] | None = None,
+                   emotionen: list[str] | None = None) -> dict:
+    """Sätze zu sprache.wav. Innerhalb eines Beitrags keine Zusatzpause (die natürliche Pause steckt schon im Audio),
+    kurze Pause bei Stimmungswechsel derselben Figur, etwas längere bei Sprecherwechsel."""
     teile, zeiten, t = [np.zeros(int(0.15 * SR), dtype=np.float32)], [], 0.15
     sprecher = sprecher or ["erzaehler"] * len(saetze)
+    ids = beitraege(saetze, sprecher, emotionen)
     for i, (s, x, r) in enumerate(zip(saetze, res, sprecher)):
-        zeiten.append({"text": s, "sprecher": r, "t0": round(t, 3), "t1": round(t + len(x) / SR, 3), "ok": _plausibel(s, x)})
-        p = WECHSEL_PAUSE if i + 1 < len(sprecher) and sprecher[i + 1] != r else SATZ_PAUSE
+        zeiten.append({"text": s, "sprecher": r, "emotion": norm_emotion((emotionen or [None] * len(saetze))[i]),
+                       "beitrag": ids[i], "t0": round(t, 3), "t1": round(t + len(x) / SR, 3),
+                       "ok": _plausibel(s, x) if ids.count(ids[i]) == 1 else 0.3 <= len(x) / SR / erwartete_dauer(s) <= 3.0})
+        if i + 1 >= len(saetze):
+            p = 0.0
+        elif ids[i + 1] == ids[i]:
+            p = 0.0
+        elif sprecher[i + 1] != r:
+            p = WECHSEL_PAUSE
+        else:
+            p = SATZ_PAUSE
         teile += [x, np.zeros(int(p * SR), dtype=np.float32)]
         t += len(x) / SR + p
     sprache = np.concatenate(teile)

@@ -18,13 +18,25 @@ def _hex(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
-# ---------- feste Hauptfiguren + Generator für Nebenfiguren ----------
-HAUPTFIGUREN = {
+# ---------- feste Hauptfiguren (aus nexus/studio/figuren.json) + Generator für Nebenfiguren ----------
+def _lade_hauptfiguren():
+    import json
+    from pathlib import Path
+    p = Path(__file__).resolve().parents[1] / "studio" / "figuren.json"
+    try:
+        figs = json.loads(p.read_text())["figuren"]
+        return {k: dict(v["look"], name=v["name"], haar=tuple(v["look"]["haar"])) for k, v in figs.items()}
+    except Exception:  # noqa: BLE001
+        return None
+
+
+_ALT = {
     "robin": {"name": "Robin", "haut": "#e8b98f", "haar": ("lang", "#7a4a2a"), "shirt": "#2f9e5b", "hose": "#3b4f7a",
               "schuhe": "#5a3a22", "extras": ["guertel"], "augen": "#3a2a1a"},
     "kiki": {"name": "Kiki", "haut": "#9aa3ad", "haar": ("keins", "#000000"), "shirt": "#8a5a32", "hose": "#2c3e8c",
              "schuhe": "#3a2a1a", "extras": ["katzenohren", "fliegerbrille", "schal"], "augen": "#1d2b3a", "schnurrhaare": True},
 }
+HAUPTFIGUREN = _lade_hauptfiguren() or _ALT
 
 HAUT = ["#f1c9a5", "#e8b98f", "#d39b6a", "#b97a4c", "#8d5a37", "#6b4226"]
 HAARFARBEN = ["#2b1d14", "#5a3a22", "#7a4a2a", "#c58b3c", "#e3c16f", "#1a1a1a", "#8b2e1e", "#6a6a6a"]
@@ -42,52 +54,92 @@ def zufallsfigur(rnd: random.Random, rolle=None):
 
 
 # ---------- Gesichter ----------
-AUSDRUECKE = ["normal", "sprechen", "staunen", "lachen", "blinzeln"]
+# Ein Gesicht = Emotion (Brauen/Mundform) × Mund offen/zu × Augenzustand × Blickrichtung. Texturen werden bei Bedarf
+# erzeugt und zwischengespeichert (wiederverwendbar über alle Bilder einer Welt).
+EMOTIONEN = ("neutral", "aufgeregt", "wuetend", "traurig", "nervoes", "staunen", "lachen")
+AUSDRUECKE = ["normal", "sprechen", "staunen", "lachen", "blinzeln"]   # alte Namen bleiben gültig
 
 
-def gesicht(spec, ausdruck, px=128):
+def gesicht(spec, ausdruck="normal", px=128, emotion=None, mund_offen=None, augen="offen", blick=(0, 0)):
+    """ausdruck: alter Kurzname; sonst emotion + mund_offen + augen (offen/zu/lachen) + blick (dx, dy in -1..1)."""
+    if emotion is None:   # Rückwärtskompatibel
+        emotion = {"staunen": "staunen", "lachen": "lachen"}.get(ausdruck, "neutral")
+        mund_offen = ausdruck in ("sprechen", "staunen")
+        augen = {"blinzeln": "zu", "lachen": "lachen"}.get(ausdruck, "offen")
     haut = _hex(spec["haut"])
     im = Image.new("RGB", (px, px), haut)
     d = ImageDraw.Draw(im)
     s = px / 128
     def e(box, fill, **k):
         d.ellipse([b * s for b in box], fill=fill, **k)
-    # Wangen
-    e((18, 74, 36, 84), (240, 140, 150))
-    e((92, 74, 110, 84), (240, 140, 150))
+    def l(pts, fill, w):
+        d.line([p * s for p in pts], fill=fill, width=max(1, int(w * s)))
+    dunkel = (30, 30, 30)
+    # Wangen (bei Wut/Aufregung kräftiger)
+    wange = (235, 95, 105) if emotion in ("wuetend", "aufgeregt", "lachen") else (240, 140, 150)
+    e((18, 74, 36, 84), wange)
+    e((92, 74, 110, 84), wange)
     # Augen
-    if ausdruck == "blinzeln":
-        d.line([28 * s, 56 * s, 52 * s, 56 * s], fill=(30, 30, 30), width=int(4 * s))
-        d.line([76 * s, 56 * s, 100 * s, 56 * s], fill=(30, 30, 30), width=int(4 * s))
-    elif ausdruck == "lachen":
-        d.arc([28 * s, 46 * s, 52 * s, 66 * s], 200, 340, fill=(30, 30, 30), width=int(5 * s))
-        d.arc([76 * s, 46 * s, 100 * s, 66 * s], 200, 340, fill=(30, 30, 30), width=int(5 * s))
+    if augen == "zu":
+        l([28, 56, 52, 56], dunkel, 4); l([76, 56, 100, 56], dunkel, 4)
+    elif augen == "lachen" or emotion == "lachen":
+        d.arc([28 * s, 46 * s, 52 * s, 66 * s], 200, 340, fill=dunkel, width=int(5 * s))
+        d.arc([76 * s, 46 * s, 100 * s, 66 * s], 200, 340, fill=dunkel, width=int(5 * s))
     else:
-        gross = 1.15 if ausdruck == "staunen" else 1.0
+        gross = {"staunen": 1.18, "aufgeregt": 1.08, "nervoes": 1.05, "wuetend": 0.92}.get(emotion, 1.0)
+        bx, by = blick[0] * 4.5, blick[1] * 3.5
         for cx in (40, 88):
-            rw, rh = 13 * gross, 15 * gross
-            e((cx - rw, 56 - rh, cx + rw, 56 + rh), (255, 255, 255), outline=(30, 30, 30), width=int(2 * s))
-            e((cx - 7, 52, cx + 7, 68), _hex(spec.get("augen", "#222222")))
-            e((cx - 4, 53, cx + 1, 58), (255, 255, 255))
-    # Brauen
-    by = 30 if ausdruck == "staunen" else 35
-    d.line([28 * s, by * s, 50 * s, (by - 2) * s], fill=(50, 35, 25), width=int(4 * s))
-    d.line([78 * s, (by - 2) * s, 100 * s, by * s], fill=(50, 35, 25), width=int(4 * s))
-    # Mund
-    if ausdruck == "sprechen":
-        e((52, 86, 76, 106), (120, 30, 40))
-        e((57, 96, 71, 106), (230, 110, 120))
-    elif ausdruck == "staunen":
-        e((56, 88, 72, 108), (90, 25, 30))
-    elif ausdruck == "lachen":
-        d.chord([46 * s, 80 * s, 82 * s, 108 * s], 0, 180, fill=(120, 30, 40))
-        d.rectangle([50 * s, 94 * s, 78 * s, 97 * s], fill=(255, 255, 255))
+            rw, rh = 13 * gross, 15 * gross * (0.82 if emotion == "wuetend" else 1.0)
+            e((cx - rw, 56 - rh, cx + rw, 56 + rh), (255, 255, 255), outline=dunkel, width=int(2 * s))
+            pr = 7 if emotion != "nervoes" else 5.5
+            e((cx - pr + bx, 60 - pr - 2 + by, cx + pr + bx, 60 + pr + by), _hex(spec.get("augen", "#222222")))
+            e((cx - 4 + bx, 53 + by, cx + 1 + bx, 58 + by), (255, 255, 255))
+            if emotion == "traurig":      # obere Lidkante hängt
+                d.chord([(cx - rw) * s, (56 - rh) * s, (cx + rw) * s, (56 + rh) * s], 200, 340, fill=haut)
+                d.arc([(cx - rw) * s, (56 - rh) * s, (cx + rw) * s, (56 + rh) * s], 200, 340, fill=dunkel, width=int(2 * s))
+    # Brauen je Emotion
+    bc = (50, 35, 25)
+    if emotion == "wuetend":
+        l([26, 34, 52, 44], bc, 5); l([76, 44, 102, 34], bc, 5)
+    elif emotion == "traurig":
+        l([28, 40, 50, 32], bc, 4); l([78, 32, 100, 40], bc, 4)
+    elif emotion == "nervoes":
+        l([28, 36, 50, 31], bc, 4); l([78, 31, 100, 36], bc, 4)
+    elif emotion in ("staunen", "aufgeregt"):
+        l([28, 29, 50, 26], bc, 4); l([78, 26, 100, 29], bc, 4)
     else:
-        d.arc([50 * s, 80 * s, 78 * s, 100 * s], 20, 160, fill=(60, 25, 25), width=int(4 * s))
+        l([28, 35, 50, 33], bc, 4); l([78, 33, 100, 35], bc, 4)
+    # Mund
+    rot, zunge = (120, 30, 40), (230, 110, 120)
+    if mund_offen:
+        if emotion == "wuetend":
+            d.rectangle([50 * s, 88 * s, 78 * s, 104 * s], fill=rot)
+            d.rectangle([52 * s, 89 * s, 76 * s, 94 * s], fill=(255, 255, 255))
+        elif emotion in ("aufgeregt", "lachen"):
+            d.chord([46 * s, 80 * s, 82 * s, 110 * s], 0, 180, fill=rot)
+            d.rectangle([50 * s, 94 * s, 78 * s, 97 * s], fill=(255, 255, 255))
+            e((58, 100, 70, 108), zunge)
+        elif emotion == "staunen":
+            e((55, 86, 73, 110), (90, 25, 30))
+        else:
+            e((52, 86, 76, 106), rot); e((57, 96, 71, 106), zunge)
+    else:
+        if emotion == "wuetend":
+            d.arc([50 * s, 92 * s, 78 * s, 110 * s], 200, 340, fill=(60, 25, 25), width=int(4 * s))
+        elif emotion == "traurig":
+            d.arc([50 * s, 94 * s, 78 * s, 112 * s], 200, 340, fill=(60, 25, 25), width=int(4 * s))
+        elif emotion == "nervoes":
+            l([52, 96, 58, 93, 64, 97, 70, 93, 76, 96], (60, 25, 25), 3)
+            e((104, 22, 112, 34), (140, 200, 255))  # Schweißtropfen
+        elif emotion in ("lachen", "aufgeregt"):
+            d.chord([48 * s, 82 * s, 80 * s, 104 * s], 0, 180, fill=rot)
+        elif emotion == "staunen":
+            e((58, 90, 70, 104), (90, 25, 30))
+        else:
+            d.arc([50 * s, 80 * s, 78 * s, 100 * s], 20, 160, fill=(60, 25, 25), width=int(4 * s))
     if spec.get("schnurrhaare"):
         for y in (88, 94):
-            d.line([4 * s, y * s, 34 * s, (y - 2) * s], fill=(60, 60, 60), width=int(2 * s))
-            d.line([94 * s, (y - 2) * s, 124 * s, y * s], fill=(60, 60, 60), width=int(2 * s))
+            l([4, y, 34, y - 2], (60, 60, 60), 2); l([94, y - 2, 124, y], (60, 60, 60), 2)
         e((60, 78, 68, 84), (230, 120, 140))
     return np.asarray(im)
 
@@ -99,6 +151,7 @@ class Figur:
         self.spec = spec
         self.k = groesse
         self.tex = {}
+        self.texturen = texturen
         for a in AUSDRUECKE:
             self.tex[a] = len(texturen)
             texturen.append(gesicht(spec, a))
@@ -106,7 +159,15 @@ class Figur:
         self.c = {"haut": c(spec["haut"]), "haar": c(spec["haar"][1]), "shirt": c(spec["shirt"]), "hose": c(spec["hose"]),
                   "schuhe": c(spec["schuhe"]), "hut": c(spec.get("hutfarbe", "#c0392b"))}
 
+    def gesicht_id(self, emotion="neutral", mund_offen=False, augen="offen", blick=(0, 0)):
+        k = (emotion, bool(mund_offen), augen, round(blick[0] * 2) / 2, round(blick[1] * 2) / 2)
+        if k not in self.tex:
+            self.tex[k] = len(self.texturen)
+            self.texturen.append(gesicht(self.spec, emotion=k[0], mund_offen=k[1], augen=k[2], blick=(k[3], k[4])))
+        return self.tex[k]
+
     def quads(self, q: Quads, pos, yaw, pose: dict, ausdruck="normal"):
+        """ausdruck: alter Name (str) oder Textur-ID (int) aus gesicht_id()."""
         k = self.k
         B = rot_y(yaw) @ rot_x(pose.get("lehne", 0.0))
         p0 = np.asarray(pos, float) + np.array([0, pose.get("hoch", 0.0), 0])
@@ -123,6 +184,14 @@ class Figur:
         ex = self.spec.get("extras", [])
         if "guertel" in ex:
             q.box(W([0, 1.0, 0]), np.array([0.51, 0.06, 0.28]) * k, np.array([90, 60, 35.0]), B)
+        if "hoodie" in ex:   # Kapuze im Nacken + Bauchtasche
+            q.box(W([0, 1.98, -0.3]), np.array([0.42, 0.14, 0.12]) * k, C["shirt"] * 0.82, B)
+            q.box(W([0, 1.2, 0.28]), np.array([0.32, 0.12, 0.02]) * k, C["shirt"] * 0.85, B)
+            for sx in (-0.12, 0.12):
+                q.box(W([sx, 1.72, 0.28]), np.array([0.02, 0.14, 0.01]) * k, np.array([245, 245, 245.0]), B)
+        if "kette" in ex:
+            q.box(W([0, 1.78, 0.28]), np.array([0.2, 0.03, 0.01]) * k, np.array([235, 200, 60.0]), B)
+            q.box(W([0, 1.62, 0.285]), np.array([0.06, 0.06, 0.01]) * k, np.array([235, 200, 60.0]), B)
         if "schal" in ex:
             q.box(W([0, 1.93, 0]), np.array([0.42, 0.08, 0.3]) * k, np.array([210, 40, 40.0]), B)
             q.box(W([0.2, 1.7, 0.3]), np.array([0.1, 0.22, 0.04]) * k, np.array([210, 40, 40.0]), B)
@@ -135,11 +204,11 @@ class Figur:
         # Kopf
         H = B @ rot_y(pose.get("kopf_y", 0.0)) @ rot_x(pose.get("kopf_x", 0.0))
         hc = W([0, 1.95, 0]) + H @ (np.array([0, 0.5, 0]) * k)
-        q.box(hc, np.array([0.5, 0.5, 0.5]) * k, C["haut"], H, tex_front=self.tex[ausdruck])
+        q.box(hc, np.array([0.5, 0.5, 0.5]) * k, C["haut"], H, tex_front=ausdruck if isinstance(ausdruck, int) else self.tex[ausdruck])
         hw = lambda off: hc + H @ (np.asarray(off, float) * k)
         art = self.spec["haar"][0]
-        hut = next((x for x in ex if x in ("cap", "muetze", "zylinder", "helm")), None)
-        if art in ("kurz", "lang") and hut not in ("zylinder", "helm"):
+        hut = next((x for x in ex if x in ("cap", "cap_hinten", "muetze", "zylinder", "helm")), None)
+        if art in ("kurz", "lang", "zopf") and hut not in ("zylinder", "helm"):
             q.box(hw([0, 0.46, -0.02]), np.array([0.54, 0.12, 0.54]) * k, C["haar"], H)
             q.box(hw([0, 0.15, -0.5]), np.array([0.54, 0.36, 0.06]) * k, C["haar"], H)
             q.box(hw([0, 0.36, 0.5]), np.array([0.54, 0.12, 0.05]) * k, C["haar"], H)
@@ -147,6 +216,20 @@ class Figur:
                 for sx in (-1, 1):
                     q.box(hw([0.52 * sx, 0.05, -0.05]), np.array([0.06, 0.42, 0.5]) * k, C["haar"], H)
                 q.box(hw([0, -0.25, -0.52]), np.array([0.5, 0.4, 0.06]) * k, C["haar"], H)
+            if art == "zopf":   # Pferdeschwanz, schwingt leicht mit
+                for sx in (-1, 1):
+                    q.box(hw([0.52 * sx, 0.2, -0.1]), np.array([0.05, 0.25, 0.42]) * k, C["haar"], H)
+                q.box(hw([0, 0.3, -0.62]), np.array([0.12, 0.1, 0.1]) * k, C["haar"] * 0.8, H)
+                Z = H @ rot_x(0.35 + 0.12 * math.sin(pose.get("zeit", 0.0) * 5))
+                q.box(hc + H @ (np.array([0, 0.3, -0.62]) * k) + Z @ (np.array([0, -0.42, -0.12]) * k),
+                      np.array([0.13, 0.42, 0.12]) * k, C["haar"], Z)
+        if hut == "cap_hinten":   # Cap verkehrt herum
+            q.box(hw([0, 0.6, 0]), np.array([0.53, 0.12, 0.53]) * k, C["hut"], H)
+            q.box(hw([0, 0.52, -0.72]), np.array([0.4, 0.03, 0.25]) * k, C["hut"] * 0.85, H)
+        if "kopfhoerer" in ex:
+            q.box(hw([0, 0.62, 0]), np.array([0.5, 0.05, 0.1]) * k, C["hut"] * 0.6 + 60, H)
+            for sx in (-1, 1):
+                q.box(hw([0.56 * sx, 0.05, 0]), np.array([0.07, 0.18, 0.18]) * k, np.array([40, 40, 48.0]), H)
         if hut == "cap":
             q.box(hw([0, 0.6, 0]), np.array([0.53, 0.12, 0.53]) * k, C["hut"], H)
             q.box(hw([0, 0.52, 0.72]), np.array([0.4, 0.03, 0.25]) * k, C["hut"] * 0.85, H)
@@ -168,10 +251,15 @@ class Figur:
             q.box(hw([0, 0.36, 0.02]), np.array([0.53, 0.05, 0.53]) * k, np.array([110, 70, 40.0]), H)
             for sx in (-1, 1):
                 q.box(hw([0.22 * sx, 0.38, 0.53]), np.array([0.16, 0.1, 0.05]) * k, np.array([120, 210, 230.0]), H)
-        if "brille" in ex:
+        if "brille" in ex:   # nur Rahmen, damit die Augen sichtbar bleiben
+            schw = np.array([30, 30, 30.0])
             for sx in (-1, 1):
-                q.box(hw([0.24 * sx, 0.06, 0.52]), np.array([0.17, 0.13, 0.02]) * k, np.array([30, 30, 30.0]), H,
-                      faces=[0, 4, 5, 2, 3])
+                cx = 0.24 * sx
+                q.box(hw([cx, 0.18, 0.515]), np.array([0.18, 0.02, 0.012]) * k, schw, H)
+                q.box(hw([cx, -0.06, 0.515]), np.array([0.18, 0.02, 0.012]) * k, schw, H)
+                for ex_ in (-0.17, 0.17):
+                    q.box(hw([cx + ex_, 0.06, 0.515]), np.array([0.02, 0.13, 0.012]) * k, schw, H)
+            q.box(hw([0, 0.12, 0.515]), np.array([0.07, 0.015, 0.012]) * k, schw, H)
 
 
 # ---------- Animationen (Posen als Funktion der Zeit) ----------
@@ -179,7 +267,9 @@ def pose(art: str, t: float, seed: int = 0) -> dict:
     ph = seed * 1.7
     atm = 0.02 * math.sin(t * 2.2 + ph)
     p = {"hoch": atm, "armL": 0.05 * math.sin(t * 1.5 + ph), "armR": -0.05 * math.sin(t * 1.5 + ph), "armLz": 0.08,
-         "armRz": 0.08, "kopf_x": 0.03 * math.sin(t * 1.1 + ph), "kopf_y": 0.08 * math.sin(t * 0.7 + ph)}
+         "armRz": 0.08, "kopf_x": 0.03 * math.sin(t * 1.1 + ph), "kopf_y": 0.08 * math.sin(t * 0.7 + ph), "zeit": t,
+         # Gewicht verlagern (lebendiger Stand)
+         "lehne": 0.015 * math.sin(t * 0.9 + ph)}
     if art == "gehen":
         w = math.sin(t * 7.5 + ph)
         p.update(beinL=0.6 * w, beinR=-0.6 * w, armL=-0.6 * w, armR=0.6 * w, hoch=0.06 * abs(math.cos(t * 7.5 + ph)))
@@ -206,4 +296,22 @@ def pose(art: str, t: float, seed: int = 0) -> dict:
         p.update(armR=-1.5, armRz=0.05)
     elif art == "nicken":
         p.update(kopf_x=0.15 * max(0, math.sin(t * 4 + ph)))
+    elif art == "diskutieren":   # wütend: beide Arme hacken nach vorn, Oberkörper nach vorn
+        g = math.sin(t * 5.2 + ph)
+        p.update(armR=-1.0 - 0.45 * max(0, g), armL=-0.9 - 0.45 * max(0, -g), armRz=0.15, armLz=0.15, lehne=0.12,
+                 kopf_x=0.08 * math.sin(t * 7 + ph), kopf_y=0.1 * math.sin(t * 2.3 + ph))
+    elif art == "traurig":       # Kopf gesenkt, Schultern hängen
+        p.update(kopf_x=0.32 + 0.03 * math.sin(t * 1.2 + ph), armL=0.05, armR=0.05, armLz=0.02, armRz=0.02, lehne=0.06,
+                 hoch=atm - 0.03)
+    elif art == "nervoes":       # zappelig, Hände vor dem Bauch, Blick wechselt
+        z = math.sin(t * 9 + ph)
+        p.update(armL=-0.7 + 0.08 * z, armR=-0.7 - 0.08 * z, armLz=-0.25, armRz=-0.25, kopf_y=0.2 * math.sin(t * 2.7 + ph),
+                 hoch=atm + 0.02 * abs(z))
+    elif art == "lachen":        # schüttelt sich vor Lachen
+        b = math.sin(t * 14 + ph)
+        p.update(kopf_x=-0.18 + 0.05 * b, hoch=0.03 * abs(b), armL=-0.5, armR=-0.5, armLz=0.4, armRz=0.4, lehne=-0.05 + 0.03 * b)
+    elif art == "kopfschuetteln":
+        p.update(kopf_y=0.35 * math.sin(t * 7 + ph))
+    elif art == "haende_hueften":  # genervt / herausfordernd
+        p.update(armL=0.2, armR=0.2, armLz=0.55, armRz=0.55, kopf_x=-0.05)
     return p

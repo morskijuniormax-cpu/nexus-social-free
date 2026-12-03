@@ -11,9 +11,10 @@ from PIL import Image, ImageDraw
 from .figuren import _hex, zufallsfigur
 from .render import Quads, rot_x, rot_y, rot_z
 
-ORTE = ["stadt", "park", "hochhaus", "wohnzimmer", "kueche", "klassenzimmer", "nacht"]
-ALIAS = {"küche": "kueche", "strasse": "stadt", "straße": "stadt", "garten": "park", "schule": "klassenzimmer",
-         "labor": "klassenzimmer", "city": "hochhaus", "zimmer": "wohnzimmer"}
+ORTE = ["stadt", "park", "hochhaus", "wohnzimmer", "kueche", "klassenzimmer", "nacht", "schulhof", "jugendzimmer"]
+ALIAS = {"küche": "kueche", "strasse": "stadt", "straße": "stadt", "garten": "park", "schule": "schulhof",
+         "pausenhof": "schulhof", "labor": "klassenzimmer", "city": "hochhaus", "zimmer": "jugendzimmer",
+         "kinderzimmer": "jugendzimmer", "schlafzimmer": "jugendzimmer", "wohnung": "wohnzimmer"}
 
 
 def norm_ort(o):
@@ -83,6 +84,36 @@ def tex_buecher():
     return np.asarray(im)
 
 
+def tex_schild(text, bg="#1f4e9c", fg="#ffffff", w=256, h=64):
+    from PIL import ImageFont
+    im = Image.new("RGB", (w, h), _hex(bg)); d = ImageDraw.Draw(im)
+    try:
+        f = ImageFont.truetype("DejaVuSans-Bold.ttf", int(h * 0.62))
+    except OSError:
+        f = ImageFont.load_default(size=int(h * 0.62))
+    tw = d.textlength(text, font=f)
+    d.text(((w - tw) / 2, h * 0.14), text, fill=_hex(fg), font=f)
+    return np.asarray(im)
+
+
+def tex_poster(seed):
+    rnd = random.Random(seed)
+    im = Image.new("RGB", (48, 64), tuple(rnd.randint(40, 230) for _ in range(3))); d = ImageDraw.Draw(im)
+    for _ in range(4):
+        x, y, r = rnd.randint(4, 44), rnd.randint(4, 60), rnd.randint(4, 14)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=tuple(rnd.randint(60, 255) for _ in range(3)))
+    d.rectangle([4, 50, 44, 58], fill=(255, 255, 255))
+    return np.asarray(im)
+
+
+def tex_bildschirm():
+    im = Image.new("RGB", (64, 40), (30, 40, 70)); d = ImageDraw.Draw(im)
+    d.rectangle([3, 3, 60, 10], fill=(90, 160, 250))
+    for y in range(14, 36, 6):
+        d.rectangle([3, y, 20 + (y * 7) % 35, y + 3], fill=(180, 220, 255))
+    return np.asarray(im)
+
+
 def wolke(seed, w=220):
     rnd = random.Random(seed)
     h = w // 2
@@ -142,6 +173,50 @@ def innenraum(q, breite, tiefe, hoehe, wand, boden_tex, wand2=None):
     q.quad([breite, 0, -tiefe], [0, 0, 2 * tiefe + 4], [0, hoehe, 0], C(wand2 or wand))
     q.quad([-breite, 0, tiefe + 4], [0, 0, -2 * tiefe - 4], [0, hoehe, 0], C(wand2 or wand))
     q.box([0, 0.12, -tiefe + 0.05], [breite, 0.12, 0.06], C("#ffffff"))
+    # Decke (zeigt nach unten; von oben gesehen unsichtbar, stört also die Vogelperspektive nicht)
+    q.quad([-breite, hoehe, -tiefe], [2 * breite, 0, 0], [0, 0, 2 * tiefe + 4], C(wand2 or wand) * 0.92)
+
+
+# ---------- Bühne (2 oder 3 Hauptfiguren) ----------
+def plaetze(n: int, z0: float = 0.0) -> list[tuple]:
+    """Standplätze (x, y, z, Blickrichtung) für n Hauptfiguren, einander zugewandt, zur Kamera geöffnet."""
+    if n <= 1:
+        return [(0.0, 0.0, z0, 0.0)]
+    if n == 2:
+        return [(-1.0, 0.0, z0, 0.45), (1.0, 0.0, z0, -0.45)]
+    return [(-1.8, 0.0, z0 + 0.4, 0.6), (0.0, 0.0, z0 - 0.6, 0.0), (1.8, 0.0, z0 + 0.4, -0.6)][:n]
+
+
+# ---------- Atmosphäre je Stimmung der Geschichte ----------
+def atmosphaere(d: dict, stimmung: str | None) -> dict:
+    """lustig = hell und bunt, drama = Abendsonne, emotional = bedeckt und weich, spannung = Dämmerung/Nacht."""
+    st = (stimmung or "").lower()
+    L = d["licht"]
+    if d["ort"] == "nacht" or not st or st == "lustig":
+        if st == "lustig":
+            L["amb"] = L.get("amb", 0.5) + 0.04
+        return d
+    if d["aussen"]:
+        if st == "drama":
+            d["himmel"] = ((70, 95, 175), (255, 172, 112))
+            L.update(L=(0.85, 0.32, 0.4), amb=0.46, sonne=0.62, tint=(1.1, 0.95, 0.84), nebel=(30, 120, (250, 190, 150)))
+        elif st == "emotional":
+            d["himmel"] = ((150, 166, 188), (210, 216, 226))
+            L.update(amb=0.6, sonne=0.22, himmel=0.16, tint=(0.94, 0.97, 1.04), nebel=(25, 100, (200, 208, 220)))
+        elif st == "spannung":
+            d["himmel"] = ((40, 40, 95), (190, 110, 120))
+            L.update(L=(-0.5, 0.4, 0.5), amb=0.36, sonne=0.42, tint=(0.88, 0.86, 1.08), nebel=(25, 100, (110, 90, 130)))
+            d["wolken"] = False
+    else:
+        if st == "drama":
+            L.update(tint=(1.08, 0.97, 0.88), amb=L["amb"] - 0.04)
+        elif st == "emotional":
+            L.update(tint=(0.95, 0.98, 1.05), sonne=L["sonne"] * 0.7, amb=L["amb"] + 0.03)
+        elif st == "spannung":
+            L.update(tint=(0.82, 0.86, 1.08), amb=L["amb"] - 0.16, sonne=L["sonne"] * 0.8)
+            d["himmel"] = tuple(tuple(int(c * 0.55) for c in h) for h in d["himmel"])
+    d["stimmung"] = st
+    return d
 
 
 # ---------- Orte ----------
@@ -231,6 +306,27 @@ def baue(ort: str, seed: int, texturen: list) -> dict:
         for i in range(8):
             statisten.append({"weg": ((-14, -8 + i * 0.7), (14, -8 + i * 0.7)), "art": "gehen", "speed": rnd.uniform(0.8, 1.5)})
         licht["nebel"] = (40, 160, (205, 225, 245))
+    elif ort == "schulhof":
+        gid = tex("gitter", tex_fenstergitter("#f4e3c3", "#5aa0e6", 10, 4))
+        boden(q, "#7fc95a")
+        q.box([0, 0.03, -3], [18, 0.03, 9], C("#b9bcc2"))                      # Asphalt
+        for x in range(-12, 13, 4):
+            q.box([x, 0.07, -3], [0.9, 0.02, 0.06], C("#f5f5f5"))              # Linien
+        q.box([0, 4.5, -16], [16, 4.5, 3], C("#ffffff"), tex_all=gid)          # Schulgebäude
+        q.box([0, 9.2, -16], [16.6, 0.3, 3.4], C("#c0392b"))
+        q.box([0, 1.4, -12.9], [1.6, 1.4, 0.05], C("#5d4037"))                 # Eingang
+        q.quad([-2.4, 3.2, -12.94], [4.8, 0, 0], [0, 1.2, 0], C("#ffffff"), tex("schild", tex_schild("SCHULE")))
+        q.box([9, 1.8, -8], [0.12, 1.8, 0.12], C("#555555"))                   # Basketballkorb
+        q.box([9, 3.7, -7.8], [0.9, 0.6, 0.06], C("#ffffff")); q.box([9, 3.3, -7.4], [0.35, 0.03, 0.35], C("#e67e22"))
+        for x in (-8, -4):
+            q.box([x, 0.5, -6.5], [1.2, 0.08, 0.35], C("#2e86de")); q.box([x, 0.9, -6.8], [1.2, 0.3, 0.06], C("#2e86de"))
+        for x in (-14, 14, -16, 16):
+            baum(q, x, rnd.uniform(-11, -7), rnd, 1.0)
+        for i in range(5):
+            statisten.append({"weg": ((-14, -9 + i * 0.9), (14, -9 + i * 0.9)), "art": "gehen" if i % 2 else "rennen",
+                              "speed": rnd.uniform(0.9, 1.8)})
+        for x, z in ((-6, -9.5), (-5, -9.8), (5.5, -10), (6.5, -9.6)):
+            statisten.append({"spot": (x, 0, z), "art": rnd.choice(["nicken", "lachen", "stehen"]), "yaw": rnd.uniform(-1, 1)})
     else:  # Innenräume
         aussen = False
         wolken = False
@@ -263,6 +359,23 @@ def baue(ort: str, seed: int, texturen: list) -> dict:
                     q.box([x, 0.4, z], [0.06, 0.4, 0.06], C("#a0522d"))
             q.box([2.0, 1.9, -3.2], [0.3, 0.12, 0.3], C("#c0392b"))
             q.quad([-6.5, 1.6, -3.98], [2.2, 0, 0], [0, 1.6, 0], C("#ffffff"), fid)
+        elif ort == "jugendzimmer":
+            innenraum(q, 6, 4, 4.0, "#c7d7f5", tex("dielen", tex_dielen("#b98d63", "#a87d55")), "#b4c6ec")
+            q.quad([-1.4, 1.5, -3.98], [2.8, 0, 0], [0, 1.6, 0], C("#ffffff"), fid)
+            q.box([-4.2, 0.35, -2.2], [1.3, 0.35, 1.8], C("#8d6e63"))                    # Bett
+            q.box([-4.2, 0.78, -2.2], [1.25, 0.1, 1.75], C("#e84393"))
+            q.box([-4.2, 0.95, -3.6], [0.9, 0.12, 0.3], C("#ffffff"))
+            q.box([4.4, 0.8, -3.2], [1.4, 0.05, 0.7], C("#f5f5f5"))                      # Schreibtisch + PC
+            for x in (3.2, 5.6):
+                q.box([x, 0.4, -3.2], [0.06, 0.4, 0.6], C("#f5f5f5"))
+            q.box([4.4, 1.45, -3.6], [0.8, 0.5, 0.05], C("#111111"))
+            q.box([4.4, 1.45, -3.54], [0.74, 0.44, 0.01], C("#ffffff"), tex_front=tex("schirm", tex_bildschirm()))
+            q.box([4.4, 0.6, -1.9], [0.4, 0.06, 0.4], C("#d63031"))                     # Gaming-Stuhl
+            q.box([4.4, 1.2, -2.25], [0.4, 0.6, 0.06], C("#d63031"))
+            for i, x in enumerate((-2.8, 2.4)):
+                q.quad([x, 2.0, -3.97], [1.2, 0, 0], [0, 1.6, 0], C("#ffffff"), tex(f"poster{i}", tex_poster(seed + i)))
+            q.box([0, 3.9, -3.95], [6, 0.04, 0.03], C("#c56cf0") * 1.4)                 # LED-Leiste
+            q.box([0, 0.03, 0.2], [2.4, 0.03, 1.6], C("#6c5ce7"))                        # Teppich
         else:  # klassenzimmer
             innenraum(q, 8, 5, 4.4, "#fdf1d6", tex("dielen", tex_dielen("#d8b384", "#c9a06e")), "#f3e3bf")
             q.quad([-3.5, 1.2, -4.98], [7, 0, 0], [0, 2.2, 0], C("#ffffff"), tex("tafel", tex_tafel()))
@@ -280,4 +393,4 @@ def baue(ort: str, seed: int, texturen: list) -> dict:
     for s in statisten:
         s["spec"] = zufallsfigur(rnd2)
     return {"ort": ort, "q": q.arrays(), "himmel": himmel, "licht": licht, "wolken": wolken, "aussen": aussen,
-            "buehne": buehne, "statisten": statisten}
+            "buehne": buehne, "z0": buehne["robin"][2], "statisten": statisten}

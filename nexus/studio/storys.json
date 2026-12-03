@@ -1,0 +1,54 @@
+{
+ "hinweis": "Story-Ideen (eigene Prämissen) für den Story-Modus. Jede Idee wird nur einmal verwendet (Historie). Eigene Ideen jederzeit ergänzbar oder direkt beim Start vorgeben. Besetzung: Figuren aus figuren.json.",
+ "kategorien": {
+  "Verrat": [
+   {"idee": "Zwei beste Freunde, einer hintergeht den anderen: Er verrät ein peinliches Geheimnis an die ganze Klasse, um selbst beliebt zu werden.", "besetzung": ["jonas", "robin", "mia"]},
+   {"idee": "Beim Gruppenprojekt kassiert einer das ganze Lob, obwohl die anderen alles gemacht haben. Dann taucht der alte Chatverlauf auf.", "besetzung": ["lea", "mia", "can"]},
+   {"idee": "Jemand hat das Geld für die Klassenfahrt aus der Kasse genommen. Alle verdächtigen den Falschen.", "besetzung": ["lea", "can", "jonas"]},
+   {"idee": "Der beste Kumpel sagt das gemeinsame Konzert ab, weil er krank sei. Am Abend taucht er in einer Story mit jemand anderem auf.", "besetzung": ["robin", "jonas"]},
+   {"idee": "Eine Freundin liest heimlich das Tagebuch der anderen und erzählt etwas weiter. Die Wahrheit ist ganz anders.", "besetzung": ["mia", "lea"]}
+  ],
+  "Eifersucht": [
+   {"idee": "Die neue Mitschülerin versteht sich sofort mit dem besten Freund. Die alte Freundin dreht durch, bis rauskommt, warum die beiden so viel Zeit zusammen verbringen.", "besetzung": ["lea", "mia", "robin"]},
+   {"idee": "Zwei Freunde wollen beide in die Schulband. Nur einer kommt rein, und der andere sabotiert heimlich den Auftritt.", "besetzung": ["jonas", "can"]},
+   {"idee": "Seit Kiki einen neuen Kumpel hat, fühlt sich Robin komplett ersetzt und spioniert hinterher.", "besetzung": ["robin", "kiki", "can"]}
+  ],
+  "Geheimnis": [
+   {"idee": "Jemand bekommt jeden Morgen einen anonymen Zettel im Spind. Der letzte Zettel sagt: Heute erfährst du, wer ich bin.", "besetzung": ["mia", "can", "lea"]},
+   {"idee": "Der coolste Typ der Schule hat ein Geheimnis: Er kann nicht schwimmen. Morgen ist Schwimmunterricht.", "besetzung": ["jonas", "kiki"]},
+   {"idee": "Robin findet heraus, dass Kiki nachts heimlich irgendwo hinfliegt. Er folgt ihr.", "besetzung": ["robin", "kiki"]},
+   {"idee": "Eine Freundin lügt seit Wochen über ihren Nebenjob. Als die anderen nachsehen, ist alles anders als gedacht.", "besetzung": ["lea", "mia", "can"]}
+  ],
+  "Rache": [
+   {"idee": "Jonas hat Robin vor allen blamiert. Robin plant die perfekte Rache, aber der Plan geht komplett nach hinten los.", "besetzung": ["robin", "jonas", "kiki"]},
+   {"idee": "Eine Klassenkameradin wird ständig ausgelacht. Am Tag der Präsentation dreht sie den Spieß um.", "besetzung": ["mia", "jonas", "lea"]},
+   {"idee": "Jemand isst immer wieder das Pausenbrot aus dem Kühlschrank. Die Falle mit extra scharfer Soße überrascht den Falschen.", "besetzung": ["can", "lea", "jonas"]}
+  ],
+  "Missverständnis": [
+   {"idee": "Lea hört nur einen halben Satz über eine Party und erzählt es sofort weiter. Am Ende steht die ganze Schule vor der falschen Tür.", "besetzung": ["lea", "can", "robin"]},
+   {"idee": "Eine falsch verschickte Sprachnachricht landet im Klassenchat. Alle denken, Mia hat Schluss gemacht, dabei ging es um ihre Pflanze.", "besetzung": ["mia", "lea", "jonas"]},
+   {"idee": "Robin glaubt, seine Freunde vergessen seinen Geburtstag absichtlich. In Wahrheit planen sie etwas, das komplett schiefgeht.", "besetzung": ["robin", "kiki", "can"]}
+  ],
+  "Lustig und absurd": [
+   {"idee": "Kiki behauptet, sie kann das Wetter vorhersagen, indem sie ihre Brille putzt. Ausgerechnet heute stimmt es.", "besetzung": ["kiki", "robin"]},
+   {"idee": "Jonas wettet, dass er einen ganzen Tag lang nicht Digga sagt. Der Tag wird zur Hölle.", "besetzung": ["jonas", "can", "lea"]},
+   {"idee": "Die WLAN-Verbindung fällt in der ganzen Stadt aus. Die Clique muss zum ersten Mal eine echte Karte lesen.", "besetzung": ["lea", "robin", "kiki"]},
+   {"idee": "Can verliert eine Wette und muss einen Tag lang alles laut kommentieren, was er tut.", "besetzung": ["can", "jonas", "mia"]}
+  ],
+  "Freundschaft": [
+   {"idee": "Zwei zerstrittene Freunde werden beim Nachsitzen zusammen eingesperrt und müssen endlich reden.", "besetzung": ["jonas", "robin"]},
+   {"idee": "Can zieht in eine andere Stadt. Die anderen wollen ihm einen Abschied machen, den er nie vergisst, aber er verrät ein letztes Geheimnis.", "besetzung": ["can", "mia", "lea"]},
+   {"idee": "Mia hat Angst vor dem Vorsingen. Ausgerechnet die Person, mit der sie verstritten ist, hilft ihr.", "besetzung": ["mia", "jonas"]}
+  ],
+  "Moralische Entscheidung": [
+   {"idee": "Robin findet ein Handy mit offener Klausur-Lösung. Abgeben oder benutzen? Die Freunde sind sich überhaupt nicht einig.", "besetzung": ["robin", "jonas", "mia"]},
+   {"idee": "Lea könnte mit einem Video viral gehen, das ihre Freundin bloßstellt. Sie hat es schon hochgeladen.", "besetzung": ["lea", "mia", "can"]},
+   {"idee": "Jemand sieht, wie ein Mitschüler im Laden etwas einsteckt. Verpetzen oder schweigen?", "besetzung": ["can", "robin", "kiki"]}
+  ],
+  "Mystery": [
+   {"idee": "Auf dem Schulhof steht plötzlich eine Kiste mit dem Namen jeder Person aus der Clique. Nur eine Kiste ist leer.", "besetzung": ["lea", "can", "robin"]},
+   {"idee": "Nachts brennt im leeren Klassenzimmer Licht. Die Clique schleicht sich rein.", "besetzung": ["jonas", "mia", "kiki"]},
+   {"idee": "Jeder in der Klasse bekommt dieselbe Nachricht: Sag niemandem, was du heute gesehen hast.", "besetzung": ["mia", "can", "jonas"]}
+  ]
+ }
+}

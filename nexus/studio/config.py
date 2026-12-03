@@ -15,8 +15,8 @@ W, H, FPS = 1080, 1920, 30
 MIN_SEK = 61.0            # harte Untergrenze: kürzere Videos werden abgelehnt
 ZIEL_SEK = (70.0, 90.0)   # Standardlänge
 WOERTER = (190, 260)      # Skriptlänge. Gemessen (Lauf 3, Dialog): 162 Wörter → 53,6 s Sprache ≈ 3,0 Wörter/s
-SATZ_PAUSE = 0.28         # Pause zwischen Sätzen desselben Sprechers (s)
-WECHSEL_PAUSE = 0.6       # Pause bei Sprecherwechsel (natürlicher Dialog)
+SATZ_PAUSE = 0.2          # Pause, wenn dieselbe Figur die Stimmung wechselt (s); innerhalb eines Beitrags: keine
+WECHSEL_PAUSE = 0.32      # Pause bei Sprecherwechsel (schneller, natürlicher Dialog; vorher 0,6 s)
 
 
 def stimme() -> dict:

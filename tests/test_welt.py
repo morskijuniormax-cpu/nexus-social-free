@@ -65,3 +65,28 @@ def test_welt_shots(tmp_path: Path):
         (tmp_path / f"zeile_{i:03d}.mp4").write_bytes(b"x")
     s = welt_shots(saetze, 6.0, tmp_path, p)
     assert [x["dauer"] for x in s] == [2.1, 1.5, 2.4] and abs(sum(x["dauer"] for x in s) - 6.0) < 1e-6
+
+
+def test_story_parser_und_besetzung():
+    from nexus.studio.skript import parse_story, _cta_aufraeumen_story
+    from nexus.studio.stimmbank import figuren
+    raw = "TITEL: Test\nSTIMMUNG: lustig\nORT: schulhof\nERZAEHLER (neutral): Hook hier.\nJONAS (wuetend): Bruder, was?\nORT: jugendzimmer\nMIA (traurig): Ehrlich jetzt?"
+    d = _cta_aufraeumen_story(parse_story(raw, ["jonas", "mia"], figuren()["figuren"]))
+    assert d["sprecher"] == ["erzaehler", "jonas", "mia", "erzaehler"]
+    assert d["orte"][:3] == ["schulhof", "schulhof", "jugendzimmer"] and d["emotionen"][1] == "wuetend"
+
+
+def test_welt_mit_drei_figuren_und_stimmung():
+    for ort, st in (("schulhof", "drama"), ("jugendzimmer", "emotional")):
+        w = Welt(ort, 3, 90, 160, ["jonas", "mia", "lea"], st)
+        img = w.render(kamera(w, "nah", "mia", 0.5, 0.5), 1.0, "mia", "traurig", True, "traurig")
+        assert img.shape == (160, 90, 3) and img.std() > 10
+
+
+def test_lippensync_zeitdehnung(tmp_path: Path):
+    p = plan(SK, "job-x")
+    for i in range(3):
+        (tmp_path / f"zeile_{i:03d}.mp4").write_bytes(b"x")
+    saetze = [{"t0": 0.15, "t1": 1.5}, {"t0": 2.1, "t1": 3.0}, {"t0": 3.6, "t1": 5.0}]
+    for s in welt_shots(saetze, 6.0, tmp_path, p):
+        assert 0.6 <= s["tempo"] <= 1.7 and abs(s["quelle_s"] * s["tempo"] - s["dauer"]) < 0.01

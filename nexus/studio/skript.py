@@ -70,10 +70,11 @@ def _normalisiere(d: dict) -> dict:
     return d
 
 
-def _chat(messages, max_tokens=1400, temperature=0.7, timeout=600) -> str:
-    body = json.dumps({"messages": messages, "temperature": temperature, "top_p": 0.9, "max_tokens": max_tokens,
-                       "cache_prompt": True,
-                       "response_format": {"type": "json_object"}}).encode()
+def _chat(messages, max_tokens=1400, temperature=0.7, timeout=600, json_modus=True) -> str:
+    body = {"messages": messages, "temperature": temperature, "top_p": 0.9, "max_tokens": max_tokens, "cache_prompt": True}
+    if json_modus:
+        body["response_format"] = {"type": "json_object"}
+    body = json.dumps(body).encode()
     req = urllib.request.Request(LLM_URL + "/v1/chat/completions", data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         out = json.loads(r.read().decode())
@@ -204,3 +205,184 @@ def schreibe(thema: str, kategorie: str, rech: dict, versuche: int = 2, mehr_woe
     letzte["dauer_s"] = round(time.time() - t0, 1)
     letzte["quelle"] = {"artikel": rech["artikel"], "url": rech["url"], "lizenz": rech["lizenz"]}
     return letzte
+
+
+# =====================================================================================================
+# Story-Modus: eigene, fiktive Kurzgeschichten mit festen Figuren (Standard ab 0.7)
+# Kompaktes Textformat statt JSON → weniger Tokens → schnelleres lokales LLM; kein Recherche-Prompt.
+# =====================================================================================================
+
+STORY_SYSTEM = ("Du bist Head-Autor eines erfolgreichen deutschen TikTok-Kanals für animierte Kurzgeschichten mit festen "
+                "Figuren. Du schreibst eigene, originelle Geschichten (nie Kopien bekannter Videos), so wie Jugendliche heute "
+                "wirklich reden: locker, schnell, witzig und emotional. Kein Schulaufsatz, keine Erklärtexte, keine Moralpredigt.")
+
+STORY_ORTE = ("stadt", "park", "schulhof", "klassenzimmer", "jugendzimmer", "wohnzimmer", "kueche", "hochhaus", "nacht")
+STIMMUNGEN = ("drama", "lustig", "emotional", "spannung")
+
+STORY_AUFGABE = """Idee: {idee}
+Genre: {kategorie}
+
+Figuren in dieser Folge (nur diese, Namen nie ändern):
+{cast}
+- ERZAEHLER: Off-Stimme. Nur für den Hook am Anfang, kurze Zeitsprünge und die letzte Zeile (höchstens 20 Prozent der Wörter).
+
+Schauplätze (wähle 2, die zur Stimmung passen): {orte}
+Emotion je Zeile: neutral, aufgeregt, wuetend, traurig, nervoes
+
+Regeln:
+- Länge 70 bis 90 Sekunden: {wmin} bis {wmax} Wörter, 24 bis 36 Zeilen, keine Zeile über 20 Wörter. Kurze, schnelle Zeilen wie im echten Gespräch.
+- Zeile 1 ist der HOOK (höchstens 12 Wörter): schockierende Aussage, Streit mitten im Satz oder ein Geheimnis. Kein "Hallo", keine Vorstellung.
+- Spannungsbogen: Hook, Konflikt eskaliert, überraschende Wendung oder Enthüllung, starkes Ende (Pointe oder Cliffhanger).
+- Jede Figur klingt anders (siehe Sprachstil). Slang sparsam und passend, nie in jedem Satz, nicht übertreiben.
+- Zeigen statt erklären: Gefühle über Dialog und Reaktionen.
+- Familienfreundlich: keine Gewaltbeschreibung, nichts Sexuelles, keine Beleidigungen von Gruppen, keine echten Personen oder Marken.
+- Etwa ab der Hälfte wechselt die Handlung an den zweiten Schauplatz (neue ORT-Zeile).
+- Letzte Zeile: ERZAEHLER mit einer Frage an die Zuschauer und "Folg NEXUS für mehr Storys."
+{zusatz}
+Antworte GENAU in diesem Format, ohne weitere Zeichen:
+TITEL: <neugierig machender Titel, höchstens 8 Wörter>
+STIMMUNG: <drama|lustig|emotional|spannung>
+ORT: <schauplatz>
+ERZAEHLER (neutral): <Hook>
+NAME (emotion): <Text>
+...
+ORT: <zweiter schauplatz>
+NAME (emotion): <Text>
+...
+STICHWORTE: <4 bis 8 wichtige Wörter aus dem Text, durch Komma getrennt>
+BESCHREIBUNG: <zwei Sätze für die Videobeschreibung>
+HASHTAGS: <#... #... #...>
+
+Beispiel nur für Ton und Format (andere Geschichte, nicht übernehmen):
+ERZAEHLER (neutral): Das Geld für die Klassenfahrt ist weg. Und alle schauen Lea an.
+LEA (aufgeregt): Leute, das Kuvert ist leer! Komplett leer!
+CAN (neutral): Chill. Wer hatte es zuletzt?
+LEA (nervoes): Ähm... ich. Aber ich schwöre, ich hab nichts gemacht!"""
+
+_ZEILE = re.compile(r"^\s*\**\s*([A-Za-zÄÖÜäöüß]+)\s*(?:\(([^)]*)\))?\s*\**\s*:\s*(.+?)\s*$")
+
+
+def _cast_text(besetzung: list[str], figs: dict) -> str:
+    return "\n".join(f"- {figs[r]['name'].upper()}: {figs[r]['persoenlichkeit']}. Sprachstil: {figs[r]['sprachstil']}"
+                     for r in besetzung)
+
+
+def parse_story(raw: str, besetzung: list[str], figs: dict) -> dict:
+    namen = {f["name"].lower(): r for r, f in figs.items()}
+    namen.update({"erzaehler": "erzaehler", "erzähler": "erzaehler"})
+    d = {"saetze": [], "sprecher": [], "orte": [], "emotionen": [], "schluesselwoerter": [], "hashtags": []}
+    ort = None
+    for zeile in raw.splitlines():
+        m = _ZEILE.match(zeile)
+        if not m:
+            continue
+        kopf, emo, text = m.group(1).lower(), (m.group(2) or "").strip().lower(), m.group(3).strip()
+        if kopf == "titel":
+            d["titel"] = text.strip('"')
+        elif kopf == "stimmung":
+            d["stimmung"] = next((s for s in STIMMUNGEN if s in text.lower()), "drama")
+        elif kopf == "ort":
+            o = text.lower().replace("ü", "ue").replace("ä", "ae").strip(" .<>")
+            ort = o if o in STORY_ORTE else ort
+        elif kopf == "stichworte":
+            d["schluesselwoerter"] = [w.strip() for w in text.split(",") if w.strip()][:8]
+        elif kopf == "beschreibung":
+            d["beschreibung"] = text
+        elif kopf == "hashtags":
+            d["hashtags"] = [h for h in text.split() if h.startswith("#")][:8]
+        elif kopf in namen:
+            text = re.sub(r"\s+", " ", text.strip('"„“ '))
+            if not text or text.startswith("<"):
+                continue
+            d["saetze"].append(text)
+            d["sprecher"].append(namen[kopf])
+            d["orte"].append(ort)
+            d["emotionen"].append(emo or "neutral")
+    return d
+
+
+def pruefe_story(d: dict, besetzung: list[str], wmin: int) -> list[str]:
+    f = []
+    s = d.get("saetze") or []
+    if not s:
+        return ["keine Dialogzeilen im verlangten Format"]
+    w = sum(len(x.split()) for x in s)
+    if w < wmin:
+        f.append(f"zu kurz: {w} Wörter, nötig mindestens {wmin}")
+    if w > WOERTER_STORY[1] + 30:
+        f.append(f"zu lang: {w} Wörter")
+    if len(s[0].split()) > 16:
+        f.append("Hook (Zeile 1) zu lang, höchstens 12 Wörter")
+    sp = d["sprecher"]
+    for r in besetzung:
+        if sp.count(r) < 3:
+            f.append(f"{r} spricht nur {sp.count(r)} Zeilen, nötig mindestens 4")
+    erz = sum(len(x.split()) for x, r in zip(s, sp) if r == "erzaehler")
+    if w and erz / w > 0.3:
+        f.append("Erzähler spricht zu viel, die Figuren sollen die Geschichte tragen")
+    if not d.get("titel"):
+        f.append("TITEL fehlt")
+    return f
+
+
+STORY_ERWEITERN = """Die Geschichte ist mit {w} Wörtern zu kurz für 70 Sekunden. Schreibe {n} ZUSÄTZLICHE Dialogzeilen
+(die Figuren im Wechsel, mehr Konflikt oder eine weitere Wendung), die VOR der letzten ERZAEHLER-Zeile eingefügt werden.
+Gleiches Format: NAME (emotion): Text. Nur die neuen Zeilen ausgeben."""
+
+WOERTER_STORY = (215, 285)   # schnellere Dialoge (Beiträge am Stück, kürzere Pausen) → etwas mehr Wörter für 70–90 s
+
+
+def schreibe_story(idee: str, kategorie: str, besetzung: list[str], versuche: int = 2) -> dict:
+    from .stimmbank import figuren
+    figs = figuren()["figuren"]
+    besetzung = [r for r in besetzung if r in figs] or ["jonas", "mia"]
+    wmin, wmax = WOERTER_STORY
+    zusatz, letzte, t0, aufrufe = "", None, time.time(), 0
+    for i in range(versuche):
+        prompt = STORY_AUFGABE.format(idee=idee, kategorie=kategorie, cast=_cast_text(besetzung, figs),
+                                      orte=", ".join(STORY_ORTE), wmin=wmin + 10, wmax=wmax, zusatz=zusatz)
+        msgs = [{"role": "system", "content": STORY_SYSTEM}, {"role": "user", "content": prompt}]
+        raw = _chat(msgs, max_tokens=1300, temperature=0.85, json_modus=False)
+        aufrufe += 1
+        d = parse_story(raw, besetzung, figs)
+        w = sum(len(x.split()) for x in d["saetze"])
+        if d["saetze"] and w < wmin:   # einmal erweitern (Prompt-Cache) statt neu schreiben
+            n = max(4, min(12, round((wmin + 15 - w) / 8)))
+            extra = parse_story(_chat(msgs + [{"role": "assistant", "content": raw},
+                                              {"role": "user", "content": STORY_ERWEITERN.format(w=w, n=n)}],
+                                      max_tokens=600, temperature=0.85, json_modus=False), besetzung, figs)
+            aufrufe += 1
+            for k in ("saetze", "sprecher", "orte", "emotionen"):
+                d[k] = d[k][:-1] + extra[k] + d[k][-1:]
+            d["orte"] = [o or (d["orte"][j - 1] if j else None) for j, o in enumerate(d["orte"])]
+        d = _cta_aufraeumen_story(d)
+        fehler = pruefe_story(d, besetzung, wmin)
+        letzte, d["versuch"] = d, i + 1
+        if not fehler:
+            break
+        zusatz = "WICHTIG, beim letzten Versuch falsch: " + "; ".join(fehler) + ". Korrigiere das."
+    letzte["pruef_fehler"] = pruefe_story(letzte, besetzung, wmin)
+    letzte["woerter"] = sum(len(s.split()) for s in letzte["saetze"])
+    letzte["llm_aufrufe"] = aufrufe
+    letzte["dauer_s"] = round(time.time() - t0, 1)
+    letzte["modus"] = "story"
+    letzte["besetzung"] = besetzung
+    letzte["idee"] = idee
+    letzte.setdefault("titel", idee[:60])
+    letzte.setdefault("stimmung", "drama")
+    return letzte
+
+
+def _cta_aufraeumen_story(d: dict) -> dict:
+    idx = [i for i, t in enumerate(d["saetze"]) if CTA.search(t)]
+    weg = set(idx[:-1]) if idx else set()
+    for k in ("saetze", "sprecher", "orte", "emotionen"):
+        d[k] = [x for i, x in enumerate(d.get(k) or []) if i not in weg]
+    if not d["saetze"] or not CTA.search(d["saetze"][-1]):
+        d["saetze"].append("Was hättet ihr gemacht? Folg NEXUS für mehr Storys.")
+        d["sprecher"].append("erzaehler")
+        d["orte"].append(d["orte"][-1] if d["orte"] else None)
+        d["emotionen"].append("neutral")
+    else:
+        d["sprecher"][-1] = "erzaehler"
+    return d

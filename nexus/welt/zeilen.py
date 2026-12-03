@@ -20,13 +20,15 @@ from .orte import norm_ort
 
 FPS = 30
 RW, RH = 720, 1280           # Renderauflösung; Export skaliert auf 1080×1920
-WPS_SCHAETZUNG = 2.3
-RESERVE_S = 1.3
+WPS_SCHAETZUNG = 2.6
+RESERVE_S = 0.9
 WPS_MUND = 2.8           # gemessen (Lauf 4): Median 2,78 Wörter/s je Zeile ohne Pausen
 
 
 def geschaetzt(text: str) -> float:
-    return max(1.8, len(text.split()) / WPS_SCHAETZUNG + RESERVE_S)
+    """Geschätzte Länge eines Zeilen-Clips. Im Schnitt wird der Clip per Zeitdehnung exakt auf die echte Sprechdauer
+    gebracht (Mund beginnt und endet mit dem Ton); die Schätzung muss daher nur grob stimmen."""
+    return max(1.6, len(text.split()) / WPS_SCHAETZUNG + RESERVE_S)
 
 
 def orte_fuer(skript: dict, seed: int) -> list[str]:
@@ -57,13 +59,17 @@ def plan(skript: dict, job_id: str) -> list[dict]:
     from .regie import animation_fuer, plane_einstellungen
     seed = int(hashlib.sha1(job_id.encode()).hexdigest()[:8], 16)
     orte = orte_fuer(skript, seed)
+    from nexus.studio.stimmbank import norm_emotion
     sprecher = skript.get("sprecher") or ["erzaehler"] * len(skript["saetze"])
+    emotionen = [norm_emotion(e) for e in (skript.get("emotionen") or ["neutral"] * len(sprecher))]
+    besetzung = skript.get("besetzung") or ["robin", "kiki"]
     out = []
-    for i, (txt, spr, ort) in enumerate(zip(skript["saetze"], sprecher, orte)):
+    for i, (txt, spr, ort, emo) in enumerate(zip(skript["saetze"], sprecher, orte, emotionen)):
         rnd = random.Random(seed * 1000 + i)
         d = round(geschaetzt(txt), 3)
-        out.append({"i": i, "text": txt, "sprecher": spr, "ort": ort, "dauer": d,
-                    "anim": animation_fuer(txt, spr, rnd),
+        out.append({"i": i, "text": txt, "sprecher": spr, "ort": ort, "dauer": d, "emotion": emo,
+                    "besetzung": besetzung, "stimmung": skript.get("stimmung"),
+                    "anim": animation_fuer(txt, spr, rnd, emo),
                     "einstellungen": plane_einstellungen(d, spr, rnd),
                     "welt_seed": seed % 100000 + sum(map(ord, ort))})
     return out
@@ -73,11 +79,11 @@ def plan(skript: dict, job_id: str) -> list[dict]:
 _WELTEN: dict = {}
 
 
-def _welt(ort, seed):
+def _welt(ort, seed, besetzung=None, stimmung=None):
     from .regie import Welt
-    k = (ort, seed)
+    k = (ort, seed, tuple(besetzung or ()), stimmung)
     if k not in _WELTEN:
-        _WELTEN[k] = Welt(ort, seed, RW, RH)
+        _WELTEN[k] = Welt(ort, seed, RW, RH, besetzung, stimmung)
     return _WELTEN[k]
 
 
@@ -91,14 +97,14 @@ def _mund(t: float, dauer_sprechen: float, seed: int) -> bool:
 def _bild(args):
     z, f, t_global = args
     from .regie import kamera
-    w = _welt(z["ort"], z["welt_seed"])
+    w = _welt(z["ort"], z["welt_seed"], z.get("besetzung"), z.get("stimmung"))
     t = f / FPS
     e = next((e for e in z["einstellungen"] if e[0] <= t < e[1]), z["einstellungen"][-1])
     u = (t - e[0]) / max(0.01, e[1] - e[0])
     spr = z["sprecher"]
-    mund = spr in ("robin", "kiki") and _mund(t, len(z["text"].split()) / WPS_MUND, z["i"])
-    kam = kamera(w, e[2], spr if e[2] in ("nah", "halbnah", "unten", "schulter") else None, u, e[3])
-    return w.render(kam, t_global + t, spr, z["anim"], mund).tobytes()
+    mund = spr in w.haupt and _mund(t, z["dauer"] - 0.25, z["i"])
+    kam = kamera(w, e[2], spr if e[2] in ("nah", "halbnah", "unten", "schulter", "zweier") else None, u, e[3])
+    return w.render(kam, t_global + t, spr, z["anim"], mund, z.get("emotion", "neutral")).tobytes()
 
 
 def _init():

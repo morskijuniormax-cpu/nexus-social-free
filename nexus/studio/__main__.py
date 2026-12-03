@@ -27,6 +27,7 @@ def main(argv=None):
     cp = sub.add_parser("clips-pruefen"); cp.add_argument("--clips")
     tp = sub.add_parser("tagesplan")
     jn = sub.add_parser("job-neu"); jn.add_argument("--thema"); jn.add_argument("--kategorie")
+    jn.add_argument("--modus", default="story", choices=["story", "wissen"]); jn.add_argument("--besetzung", default="")
     js = sub.add_parser("skript"); js.add_argument("--job", required=True)
     jv = sub.add_parser("stimme"); jv.add_argument("--job", required=True); jv.add_argument("--teil", type=int, default=0); jv.add_argument("--von", type=int, default=1)
     jw = sub.add_parser("welt"); jw.add_argument("--job", required=True); jw.add_argument("--teil", type=int, default=0); jw.add_argument("--von", type=int, default=1)
@@ -61,7 +62,8 @@ def main(argv=None):
         from pathlib import Path
         from . import produktion as P
         if x.cmd == "job-neu":
-            print(P.job_anlegen(x.thema, x.kategorie))
+            print(P.job_anlegen(x.thema or None, x.kategorie or None, x.modus,
+                                [b for b in x.besetzung.split(",") if b.strip()] or None))
             return 0
         jd = Path(x.job)
         try:

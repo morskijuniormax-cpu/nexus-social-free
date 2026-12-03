@@ -38,7 +38,19 @@ def _gruppen(worte, max_w=4, max_z=22):
     return out
 
 
-NAMEN = {"robin": ("ROBIN", "&H0064D250&"), "kiki": ("KIKI", "&H0000A5FF&")}
+def _namen() -> dict:
+    """Namensschild + Farbe je Figur (aus figuren.json; Robin/Kiki wie bisher)."""
+    n = {"robin": ("ROBIN", "&H0064D250&"), "kiki": ("KIKI", "&H0000A5FF&")}
+    try:
+        from .stimmbank import figuren
+        for k, f in figuren()["figuren"].items():
+            n[k] = (f["name"].upper(), f.get("farbe", "&H00FFFFFF&"))
+    except Exception:  # noqa: BLE001
+        pass
+    return n
+
+
+NAMEN = _namen()
 
 
 def baue(zeiten: list[dict], titel: str, schluessel: list[str]) -> tuple[str, int]:

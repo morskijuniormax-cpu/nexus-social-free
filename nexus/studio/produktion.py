@@ -77,6 +77,39 @@ def thema_waehlen(reserviert: set[str] | None = None, seed: int | None = None) -
     raise RuntimeError("Alle Themen der Liste sind verbraucht – bitte themen.json ergänzen")
 
 
+def _storys() -> dict:
+    return json.loads((config.PKG / "storys.json").read_text())
+
+
+def story_waehlen(reserviert: set[str] | None = None, seed: int | None = None) -> tuple[str, str, list[str]]:
+    """Nächste unbenutzte Story-Idee; Genre rotiert (nicht dasselbe Genre wie zuletzt)."""
+    h = _historie()
+    belegt = set(h["themen"]) | {r.lower() for r in (reserviert or set())}
+    rnd = random.Random(seed)
+    kats = _storys()["kategorien"]
+    for k in sorted(kats, key=lambda k: (k in h["letzte_kategorien"], rnd.random())):
+        frei = [x for x in kats[k] if x["idee"].lower() not in belegt]
+        if frei:
+            x = rnd.choice(frei)
+            return x["idee"], k, x["besetzung"]
+    raise RuntimeError("Alle Story-Ideen sind verbraucht – bitte storys.json ergänzen oder eigene Idee vorgeben")
+
+
+def besetzung_fuer(idee: str, seed: int | None = None) -> list[str]:
+    """Eigene Vorgabe: genannte Figuren übernehmen, sonst 2–3 passende Figuren wählen."""
+    from .stimmbank import figuren
+    figs = figuren()["figuren"]
+    for x in (k for ks in _storys()["kategorien"].values() for k in ks):
+        if x["idee"].lower() == idee.lower():
+            return x["besetzung"]
+    genannt = [r for r, f in figs.items() if re.search(rf"\b{f['name']}\b", idee, re.I)]
+    rnd = random.Random(seed if seed is not None else idee)
+    rest = [r for r in figs if r not in genannt]
+    rnd.shuffle(rest)
+    n = 3 if len(idee) > 90 else 2
+    return (genannt + rest)[:max(n, len(genannt))]
+
+
 def kategorie_von(thema: str) -> str:
     for k, ts in config.themen()["kategorien"].items():
         if thema.lower() in (t.lower() for t in ts):
@@ -90,15 +123,25 @@ def _slug(s):
 
 # ---------- Produktion (in Phasen; lokal nacheinander, in der Cloud auf mehrere Runner verteilt) ----------
 
-def job_anlegen(thema: str | None = None, kategorie: str | None = None) -> Path:
+def job_anlegen(thema: str | None = None, kategorie: str | None = None, modus: str = "story",
+                besetzung: list[str] | None = None) -> Path:
+    """modus "story": eigene Kurzgeschichte mit festen Figuren (Standard). modus "wissen": Wissensvideo (bisheriger Weg)."""
     config.ensure_dirs()
-    if not thema:
-        thema, kategorie = thema_waehlen()
-    kategorie = kategorie or kategorie_von(thema)
-    jid = time.strftime("%Y%m%d-%H%M%S") + "-" + _slug(thema)
+    if modus == "story":
+        if not thema:
+            thema, kategorie, besetzung = story_waehlen()
+        besetzung = besetzung or besetzung_fuer(thema)
+        kategorie = kategorie or next((k for k, xs in _storys()["kategorien"].items()
+                                       if any(x["idee"].lower() == thema.lower() for x in xs)), "Eigene Idee")
+    else:
+        if not thema:
+            thema, kategorie = thema_waehlen()
+        kategorie = kategorie or kategorie_von(thema)
+    jid = time.strftime("%Y%m%d-%H%M%S") + "-" + _slug(" ".join(thema.split()[:6]))
     jd = DATA / "jobs" / jid
     jd.mkdir(parents=True)
-    Status(jd, {"id": jid, "thema": thema, "kategorie": kategorie, "start": time.time(), "zustand": "läuft"})
+    Status(jd, {"id": jid, "thema": thema, "kategorie": kategorie, "modus": modus, "besetzung": besetzung,
+                "start": time.time(), "zustand": "läuft"})
     return jd
 
 
@@ -108,9 +151,16 @@ def _status(jd: Path) -> Status:
 
 def phase_skript(jd: Path, mehr_woerter: int = 0) -> dict:
     from .recherche import recherche
-    from .skript import schreibe
+    from .skript import schreibe, schreibe_story
     st = _status(jd)
     j = st.job
+    if j.get("modus", "wissen") == "story":
+        st.stufe("skript")
+        sk = schreibe_story(j["thema"], j["kategorie"], j.get("besetzung") or besetzung_fuer(j["thema"]))
+        (jd / "skript.json").write_text(json.dumps(sk, ensure_ascii=False, indent=1))
+        st.ende("skript", woerter=sk["woerter"], versuche=sk["versuch"], pruef_fehler=sk["pruef_fehler"],
+                llm_s=sk["dauer_s"], llm_aufrufe=sk["llm_aufrufe"])
+        return sk
     if not (jd / "recherche.json").exists():
         st.stufe("recherche")
         rech = recherche(j["thema"], max_zeichen=3500)  # kürzerer Prompt → schnelleres lokales LLM
@@ -124,21 +174,41 @@ def phase_skript(jd: Path, mehr_woerter: int = 0) -> dict:
     return sk
 
 
+def teil_grenzen(saetze, sprecher, emotionen, von: int) -> list[tuple[int, int]]:
+    """Aufteilung der Sätze auf `von` Stimm-Runner – nur an Beitragsgrenzen (ein Sprecherbeitrag wird nie geteilt),
+    möglichst gleich viele Wörter je Runner."""
+    from .stimme import beitraege
+    ids = beitraege(saetze, sprecher, emotionen)
+    starts = [i for i in range(len(saetze)) if i == 0 or ids[i] != ids[i - 1]] + [len(saetze)]
+    w = [0]
+    for s in saetze:
+        w.append(w[-1] + len(s.split()))
+    grenzen, k = [0], 0
+    for t in range(1, von):
+        ziel = w[-1] * t / von
+        c = min(starts, key=lambda i: abs(w[i] - ziel))
+        grenzen.append(max(grenzen[-1], c))
+    grenzen.append(len(saetze))
+    return [(grenzen[t], grenzen[t + 1]) for t in range(von)]
+
+
 def phase_stimme_teil(jd: Path, teil: int, von: int, stimme_obj=None) -> dict:
     """Vertont den Anteil `teil` (0..von-1) der Sätze → stimme_teil_<teil>.npz. Feste Seeds je Satz."""
     import numpy as np
     from .stimme import Stimme
     sk = json.loads((jd / "skript.json").read_text())
     n = len(sk["saetze"])
-    grenzen = [round(i * n / von) for i in range(von + 1)]
-    a, b = grenzen[teil], grenzen[teil + 1]
+    sprecher = sk.get("sprecher") or ["erzaehler"] * n
+    emotionen = sk.get("emotionen") or ["neutral"] * n
+    a, b = teil_grenzen(sk["saetze"], sprecher, emotionen, von)[teil]
     t0 = time.time()
     s = stimme_obj or Stimme()
-    sprecher = sk.get("sprecher") or ["erzaehler"] * n
-    res, neu = s.saetze_erzeugen(sk["saetze"][a:b], seed_offset=a, sprecher=sprecher[a:b])
+    res, neu = (s.saetze_erzeugen(sk["saetze"][a:b], seed_offset=a, sprecher=sprecher[a:b], emotionen=emotionen[a:b])
+                if b > a else ([], []))
     np.savez(jd / f"stimme_teil_{teil}.npz", *res)
     info = {"teil": teil, "von": von, "saetze": [a, b], "neu_generiert": neu, "audio_s": round(sum(len(x) for x in res) / 44100, 1),
-            "synth_s": round(time.time() - t0, 1), "modell_laden_s": getattr(s, "load_s", 0), "stimme": s.cfg.get("name")}
+            "synth_s": round(time.time() - t0, 1), "modell_laden_s": getattr(s, "load_s", 0), "stimme": s.cfg.get("name"),
+            "referenzen": getattr(s, "quellen", {})}
     (jd / f"stimme_teil_{teil}.json").write_text(json.dumps(info, ensure_ascii=False))
     return info
 
@@ -171,13 +241,17 @@ def phase_fertig(jd: Path, stopp=None) -> dict:
     for p in teile:
         z = np.load(p.with_suffix(".npz"))
         res += [z[f"arr_{k}"] for k in range(len(z.files))]
+    referenzen = {}
+    for i in infos:
+        referenzen.update(i.get("referenzen") or {})
     if len(res) != len(sk["saetze"]):
         raise RuntimeError(f"Stimme unvollständig: {len(res)} von {len(sk['saetze'])} Sätzen")
-    sp = zusammensetzen(sk["saetze"], res, jd, sk.get("sprecher"))
+    sp = zusammensetzen(sk["saetze"], res, jd, sk.get("sprecher"), sk.get("emotionen"))
     for z, o in zip(sp["saetze"], sk.get("orte") or []):
         z["ort"] = o
     sp["stimme"] = infos[0].get("stimme") if infos else None
     sp["neu_generiert"] = sum((i["neu_generiert"] for i in infos), [])
+    sp["referenzen"] = referenzen
     (jd / "sprache.json").write_text(json.dumps(sp, ensure_ascii=False, indent=1))
     if sp["dauer_s"] + 0.8 < MIN_SEK:
         raise RuntimeError(f"Sprechtext zu kurz ({sp['dauer_s']} s < {MIN_SEK} s) – Video wird nicht exportiert")

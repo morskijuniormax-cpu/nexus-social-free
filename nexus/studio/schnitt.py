@@ -19,7 +19,9 @@ ZOOM = 1.10  # Reserve für den Schwenk
 
 def welt_shots(saetze: list[dict], dauer: float, welt_dir: Path, plan: list[dict]) -> list[dict] | None:
     """Je Dialogzeile ein Schnitt von ihrem Sprechbeginn bis zum Beginn der nächsten Zeile.
-    Gibt None zurück, wenn ein Zeilenclip fehlt (dann greift die Clip-Bibliothek)."""
+    Lippensynchron per Zeitdehnung: Der Clip (Mund bewegt sich bis 0,25 s vor Clipende) wird so gedehnt/gestaucht,
+    dass die Mundbewegung genau mit dem echten Ton der Zeile beginnt und endet. Faktor auf 0,6–1,7 begrenzt;
+    reicht der Clip dann nicht, wird er wiederholt. None, wenn ein Zeilenclip fehlt (dann greift die Clip-Bibliothek)."""
     if len(plan) != len(saetze):
         return None
     shots = []
@@ -30,8 +32,18 @@ def welt_shots(saetze: list[dict], dauer: float, welt_dir: Path, plan: list[dict
         a = 0.0 if i == 0 else z["t0"]
         b = saetze[i + 1]["t0"] if i + 1 < len(saetze) else dauer
         d = round(b - a, 3)
-        shots.append({"datei": f.name, "dauer": d, "in_datei_s": 0.0, "pan": None, "loop": d > plan[i]["dauer"] - 0.05,
-                      "sprecher": z.get("sprecher"), "ort": plan[i]["ort"], "clip_s": plan[i]["dauer"]})
+        clip = plan[i]["dauer"]
+        sprech = max(0.3, z["t1"] - z["t0"] + (z["t0"] if i == 0 else 0.0))
+        tempo = min(1.7, max(0.6, sprech / max(0.3, clip - 0.25)))
+        quelle = d / tempo
+        loop = False
+        if quelle > clip - 0.02:   # Pause nach der Zeile passt nicht mehr in den Clip → etwas stärker dehnen statt springen
+            if d / (clip - 0.02) <= 1.7:
+                tempo, quelle = d / (clip - 0.02), clip - 0.02
+            else:
+                loop = True
+        shots.append({"datei": f.name, "dauer": d, "in_datei_s": 0.0, "pan": None, "loop": loop, "tempo": round(tempo, 4),
+                      "quelle_s": round(quelle, 3), "sprecher": z.get("sprecher"), "ort": plan[i]["ort"], "clip_s": clip})
     return shots
 
 
@@ -56,12 +68,14 @@ def render(shots: list[dict], clips_dir: Path, audio_wav: Path, ass: Path, out: 
     for s in shots:
         if s["loop"]:
             args += ["-stream_loop", "-1"]
-        args += ["-ss", f"{max(0.0, s['in_datei_s']):.3f}", "-t", f"{s['dauer'] + 0.05:.3f}", "-i", str(clips_dir / s["datei"])]
+        quelle = s.get("quelle_s", s["dauer"] / s.get("tempo", 1.0))
+        args += ["-ss", f"{max(0.0, s['in_datei_s']):.3f}", "-t", f"{quelle + 0.05:.3f}", "-i", str(clips_dir / s["datei"])]
     args += ["-i", str(audio_wav)]
     fc = []
     for i, s in enumerate(shots):
         bewegung = _pan(s["pan"], s["dauer"]) if s.get("pan") else f"scale={W}:{H}:flags=lanczos"
-        fc.append(f"[{i}:v]setpts=PTS-STARTPTS,fps={FPS},{bewegung},trim=duration={s['dauer']:.3f},"
+        f = s.get("tempo", 1.0)
+        fc.append(f"[{i}:v]setpts={f:.4f}*(PTS-STARTPTS),fps={FPS},{bewegung},trim=duration={s['dauer']:.3f},"
                   f"setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{i}]")
     fc.append("".join(f"[v{i}]" for i in range(len(shots))) + f"concat=n={len(shots)}:v=1:a=0[cat]")
     ass_esc = str(ass).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
