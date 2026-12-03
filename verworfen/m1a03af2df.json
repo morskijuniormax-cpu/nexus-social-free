@@ -8,40 +8,38 @@
   "jonas"
  ],
  "idee": "Eine Sprachnachricht mit Mias Stimme sagt: Ich hasse Lea. Kurz vor dem gemeinsamen Talentshow-Auftritt.",
- "plan": "WAHRHEIT: Jonas hat Mias echte Sprachnachricht (Ich hasse Mathe. Lea erklärt es mir morgen.) zusammengeschnitten, weil er statt Mia mit Lea bei der Talentshow auftreten und das Preisgeld gewinnen will. HINWEISE: Jonas bietet sofort an, einzuspringen, und kennt die Choreo. Nach dem Wort hasse ändert sich das Rauschen. AUFLOESUNG: Die Originalnachricht ging nur an Jonas. ENDE: Mia hat alles im Gruppencall übertragen.",
+ "plan": "WAHRHEIT: Jonas hat Mias echte Sprachnachricht (Ich hasse Mathe. Lea erklärt es mir morgen.), die Mia nur ihm geschickt hatte, zusammengeschnitten und an die Klasse geschickt. MOTIV: Er hat das Handy seines Bruders kaputt gemacht und braucht bis Freitag Geld; mit Lea statt Mia will er die 500 Euro Preisgeld der Talentshow gewinnen. Er kennt die Choreo, weil er die Proben der Mädchen gefilmt hat. HINWEISE: Jonas will sofort einspringen; nach dem Wort hasse ändert sich das Rauschen; die Originalnachricht wurde nie weitergeleitet. WENDUNG: Lea war nie wütend. Mia hat sie morgens angerufen, beide wussten nur nicht wer. Lea spielt die Wütende, um zu sehen, wer sofort Mias Platz will. ENDE: Mias Handy war die ganze Zeit im Gruppencall mit der Klasse.",
  "saetze": [
-  "Eine Sprachnachricht in der Klassengruppe. Mias Stimme: Ich hasse Lea.",
-  "Mia. Erklär mir das. Jetzt. Vor allen.",
-  "Das bin nicht ich. So was würde ich nie über dich sagen.",
-  "Klingt aber hundertpro nach dir.",
-  "Wir üben seit drei Monaten für die Talentshow. Und du hasst mich?",
-  "Lea, bitte. Hör genau hin.",
-  "Musst du nicht. Mach den Auftritt halt mit mir, ich kann eure Schritte eh.",
-  "Seit wann kannst du unsere Choreo?",
-  "Hab euch oft zugeguckt. Egal jetzt.",
-  "Warte. Nach dem Wort hasse klingt das Rauschen plötzlich anders.",
-  "Willst du mir jetzt ernsthaft erzählen, das ist KI?",
-  "Wallah, die Ausrede bringt jeder.",
-  "In der Pause scrollt Mia durch ihre alten Chats.",
-  "Da. Letzter Dienstag. Meine Nachricht: Ich hasse Mathe. Lea erklärt es mir morgen.",
-  "Krank. Das sind exakt deine Worte. Nur zusammengeschnitten.",
-  "Rate mal, wem ich die geschickt hab. Nur einer Person.",
-  "Jonas. Du wolltest an dem Abend die Hausaufgaben.",
-  "Ey, chill. Jeder kann sich so eine Datei ziehen.",
-  "Nein. Die gab es nur in unserem Chat. Nirgendwo sonst.",
-  "Warum, Jonas? Für einen Auftritt?",
-  "Für fünfhundert Euro Preisgeld! Ihr hättet eh gewonnen.",
-  "Also wolltest du Mia rausschneiden. Im wahrsten Sinne.",
-  "Das war nur für einen Abend. Danach hätte ich alles gelöscht.",
-  "Gelöscht. Nachdem mich meine beste Freundin vor allen gehasst hätte.",
-  "Weißt du was, Jonas? Sag das nochmal. Lauter.",
-  "Wieso lauter?",
-  "Weil mein Handy die ganze Zeit im Gruppencall ist. Mit der ganzen Klasse.",
-  "Und diesmal ist nichts geschnitten.",
+  "Ich hasse Lea. Das hast du an die ganze Klasse geschickt, Mia!",
+  "Was? Nein! Ich hab heute noch gar nichts geschickt.",
+  "Ist aber deine Stimme. Hört man sofort.",
+  "Drei Monate proben wir für die Talentshow. Und hinter meinem Rücken hasst du mich?",
+  "Lea, spiel sie nochmal ab. Bitte.",
+  "Dann tanz halt ich mit dir. Die fünfhundert Euro holen wir trotzdem.",
+  "Moment. Woher kannst du bitte unsere Choreo?",
+  "Ich hab eure Proben gefilmt, schon vergessen? Ich kenn jeden Schritt.",
+  "Hört ihr das? Nach dem Wort hasse rauscht es anders. Da ist ein Schnitt.",
+  "Ernsthaft? Jetzt kommt die KI-Ausrede?",
+  "Ich schwöre, die bringt mittlerweile jeder.",
+  "Große Pause. Mia legt Jonas ihr Handy hin.",
+  "Letzter Dienstag. Meine echte Nachricht: Ich hasse Mathe. Lea erklärt es mir morgen.",
+  "Gleiche Stimme, gleiches Rauschen. Nur der Rest fehlt.",
+  "Die ging an genau eine Person. An dich, Jonas. Du wolltest die Mathe-Hausaufgaben.",
+  "Chill mal. Jeder kann sich so eine Datei ziehen.",
+  "Nein. Sie war nur in unserem Privatchat. Ich hab sie nie weitergeleitet.",
+  "Warum, Jonas? Wegen einem Auftritt?",
+  "Wegen dem Geld! Ich hab das Handy von meinem Bruder geschrottet. Er will bis Freitag Kohle.",
+  "Und dafür machst du Mia vor der ganzen Schule fertig?",
+  "Nur bis nach der Show. Danach hätte ich alles aufgeklärt.",
+  "Aufgeklärt. Nachdem mich meine beste Freundin vor allen gehasst hätte.",
+  "Hab ich nicht. Keine Sekunde lang.",
+  "Was? Du warst doch eben komplett auf hundertachtzig.",
+  "Mia hat mich um sechs angerufen. Ich hab nur geguckt, wer sofort ihren Platz will.",
+  "Du hast elf Sekunden gebraucht. Und übrigens: Mein Handy ist im Gruppencall. Die Klasse hört mit.",
+  "Diesmal ist nichts geschnitten, Jonas.",
   "Hättet ihr Jonas noch eine Chance gegeben? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
-  "erzaehler",
   "lea",
   "mia",
   "jonas",
@@ -57,7 +55,6 @@
   "mia",
   "lea",
   "mia",
-  "lea",
   "jonas",
   "mia",
   "lea",
@@ -67,12 +64,12 @@
   "mia",
   "lea",
   "jonas",
+  "lea",
   "mia",
   "lea",
   "erzaehler"
  ],
  "emotionen": [
-  "neutral",
   "wuetend",
   "nervoes",
   "neutral",
@@ -85,10 +82,9 @@
   "wuetend",
   "aufgeregt",
   "neutral",
-  "aufgeregt",
-  "nervoes",
   "neutral",
-  "wuetend",
+  "neutral",
+  "neutral",
   "nervoes",
   "neutral",
   "traurig",
@@ -98,12 +94,12 @@
   "traurig",
   "neutral",
   "nervoes",
+  "neutral",
   "neutral",
   "aufgeregt",
   "neutral"
  ],
  "orte": [
-  "schulhof",
   "schulhof",
   "schulhof",
   "schulhof",
@@ -144,31 +140,31 @@
  ],
  "autor": "Claude (im Chat geschrieben, vom unabhängigen Richter geprüft)",
  "id": "m1a03af2df",
- "woerter": 250,
+ "woerter": 279,
  "bewertungen": [
   {
    "noten": {
     "hook": 6,
-    "logik": 5,
-    "figuren": 6,
-    "konflikt": 5,
-    "dialog": 5,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 7
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 7,
+    "straffheit": 8
    },
-   "gesamt": 5.71,
+   "gesamt": 6.56,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
-    "logik": 5,
-    "figuren": 6,
-    "konflikt": 5,
-    "dialog": 5,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 7
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 7,
+    "straffheit": 8
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
@@ -178,64 +174,64 @@
     {
      "zeilen": "07-09",
      "kriterium": "logik",
-     "problem": "Die Erklärung von Jonas, dass er die Choreografie der beiden Mädchen beherrscht, ist unglaubwürdig und nicht nachvollziehbar.",
+     "problem": "Es ist unklar, wie Jonas die Choreografie der Talentshow kennen konnte.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "13-15",
+     "zeilen": "13-16",
      "kriterium": "dialog",
-     "problem": "Die Dialoge zwischen den Figuren sind stellenweise unglaubwürdig und nicht altersgerecht.",
+     "problem": "Der Dialog zwischen Mia und Jonas in diesen Zeilen ist etwas gezwungen und unnatürlich.",
      "schwere": "leicht"
     },
     {
      "zeilen": "21-23",
      "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen den Figuren wird nicht ausreichend ausgetragen und Jonas' Motivationslage bleibt unklar.",
+     "problem": "Der Konflikt zwischen Jonas und den anderen beiden Figuren wird zu schnell beigelegt und es fehlt eine gewisse Intensität.",
      "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat eine Sprachnachricht gefälscht, um Mia aus der Talentshow zu entfernen und das Preisgeld zu gewinnen.",
+    "was_ist_passiert": "Lea hat eine Nachricht von Mia erhalten, in der sie gehasst wird, was zu einem Streit zwischen Mia und Jonas führt, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat.",
     "wer_ist_verantwortlich": "Jonas",
     "motiv": "Geld",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Lea und Mia bereiten sich auf eine Talentshow vor, als eine Sprachnachricht in der Klassengruppe auftaucht, in der Mia behauptet, Lea zu hassen. Lea ist wütend und will eine Erklärung von Mia. Mia jedoch behauptet, dass die Nachricht nicht von ihr stammt und Jonas, der dritte im Bunde, vermutet, dass es sich um eine künstliche Intelligenz handelt. Mia entdeckt schließlich, dass die Nachricht aus einem alten Chat zwischen ihr und Jonas stammt, den er manipuliert hat, um sie aus der Talentshow zu entfernen und das Preisgeld zu gewinnen. Lea und Mia entdecken Jonas' Betrug und er muss sich vor der ganzen Klasse verantworten.",
+   "zusammenfassung": "Lea ist wütend, weil sie eine Nachricht von Mia erhalten hat, in der sie gehasst wird. Mia und Jonas streiten sich darüber, wer die Nachricht geschickt hat, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat, um an Geld zu kommen.",
    "anweisungen": [
-    "Bearbeiten Sie die Erklärung von Jonas in Zeile 7-9, um sie glaubwürdiger zu gestalten.",
-    "Überarbeiten Sie die Dialoge in Zeile 13-15, um sie altersgerechter und glaubwürdiger zu gestalten.",
-    "Entwickeln Sie den Konflikt zwischen den Figuren in Zeile 21-23 weiter, um Jonas' Motivationslage klarer zu machen.",
-    "Fügen Sie weitere Konfliktsituationen hinzu, um die Geschichte spannender zu gestalten.",
-    "Überarbeiten Sie das Ende der Geschichte, um eine überraschendere Wendung zu erzielen."
+    "In Zeile 7-9 sollte klarer gemacht werden, wie Jonas an die Choreografie gekommen ist.",
+    "Der Dialog zwischen Mia und Jonas in Zeile 13-16 sollte natürlicher und flüssiger gestaltet werden.",
+    "In Zeile 21-23 sollte der Konflikt zwischen Jonas und den anderen beiden Figuren intensiver und länger ausgearbeitet werden, um die Geschichte spannender zu gestalten.",
+    "Es wäre hilfreich, wenn die Motivation von Jonas für seine Tat etwas klarer herausgearbeitet würde.",
+    "Eine zusätzliche Wendung oder Überraschung am Ende der Geschichte würde die Geschichte abrunden und interessanter machen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 330.9
+   "dauer_s": 201.5
   }
  ],
  "bewertung": {
   "noten": {
    "hook": 6,
-   "logik": 5,
-   "figuren": 6,
-   "konflikt": 5,
-   "dialog": 5,
-   "wendung": 6,
-   "ende": 6,
-   "straffheit": 7
+   "logik": 6,
+   "figuren": 7,
+   "konflikt": 6,
+   "dialog": 6,
+   "wendung": 7,
+   "ende": 7,
+   "straffheit": 8
   },
-  "gesamt": 5.71,
+  "gesamt": 6.56,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
   "modell_noten": {
    "hook": 6,
-   "logik": 5,
-   "figuren": 6,
-   "konflikt": 5,
-   "dialog": 5,
-   "wendung": 6,
-   "ende": 6,
-   "straffheit": 7
+   "logik": 6,
+   "figuren": 7,
+   "konflikt": 6,
+   "dialog": 6,
+   "wendung": 7,
+   "ende": 7,
+   "straffheit": 8
   },
   "modell_urteil": "ueberarbeiten",
   "abzuege": [],
@@ -245,39 +241,39 @@
    {
     "zeilen": "07-09",
     "kriterium": "logik",
-    "problem": "Die Erklärung von Jonas, dass er die Choreografie der beiden Mädchen beherrscht, ist unglaubwürdig und nicht nachvollziehbar.",
+    "problem": "Es ist unklar, wie Jonas die Choreografie der Talentshow kennen konnte.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "13-15",
+    "zeilen": "13-16",
     "kriterium": "dialog",
-    "problem": "Die Dialoge zwischen den Figuren sind stellenweise unglaubwürdig und nicht altersgerecht.",
+    "problem": "Der Dialog zwischen Mia und Jonas in diesen Zeilen ist etwas gezwungen und unnatürlich.",
     "schwere": "leicht"
    },
    {
     "zeilen": "21-23",
     "kriterium": "konflikt",
-    "problem": "Der Konflikt zwischen den Figuren wird nicht ausreichend ausgetragen und Jonas' Motivationslage bleibt unklar.",
+    "problem": "Der Konflikt zwischen Jonas und den anderen beiden Figuren wird zu schnell beigelegt und es fehlt eine gewisse Intensität.",
     "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Jonas hat eine Sprachnachricht gefälscht, um Mia aus der Talentshow zu entfernen und das Preisgeld zu gewinnen.",
+   "was_ist_passiert": "Lea hat eine Nachricht von Mia erhalten, in der sie gehasst wird, was zu einem Streit zwischen Mia und Jonas führt, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat.",
    "wer_ist_verantwortlich": "Jonas",
    "motiv": "Geld",
    "wendung": "keine",
    "offene_fragen": []
   },
-  "zusammenfassung": "Lea und Mia bereiten sich auf eine Talentshow vor, als eine Sprachnachricht in der Klassengruppe auftaucht, in der Mia behauptet, Lea zu hassen. Lea ist wütend und will eine Erklärung von Mia. Mia jedoch behauptet, dass die Nachricht nicht von ihr stammt und Jonas, der dritte im Bunde, vermutet, dass es sich um eine künstliche Intelligenz handelt. Mia entdeckt schließlich, dass die Nachricht aus einem alten Chat zwischen ihr und Jonas stammt, den er manipuliert hat, um sie aus der Talentshow zu entfernen und das Preisgeld zu gewinnen. Lea und Mia entdecken Jonas' Betrug und er muss sich vor der ganzen Klasse verantworten.",
+  "zusammenfassung": "Lea ist wütend, weil sie eine Nachricht von Mia erhalten hat, in der sie gehasst wird. Mia und Jonas streiten sich darüber, wer die Nachricht geschickt hat, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat, um an Geld zu kommen.",
   "anweisungen": [
-   "Bearbeiten Sie die Erklärung von Jonas in Zeile 7-9, um sie glaubwürdiger zu gestalten.",
-   "Überarbeiten Sie die Dialoge in Zeile 13-15, um sie altersgerechter und glaubwürdiger zu gestalten.",
-   "Entwickeln Sie den Konflikt zwischen den Figuren in Zeile 21-23 weiter, um Jonas' Motivationslage klarer zu machen.",
-   "Fügen Sie weitere Konfliktsituationen hinzu, um die Geschichte spannender zu gestalten.",
-   "Überarbeiten Sie das Ende der Geschichte, um eine überraschendere Wendung zu erzielen."
+   "In Zeile 7-9 sollte klarer gemacht werden, wie Jonas an die Choreografie gekommen ist.",
+   "Der Dialog zwischen Mia und Jonas in Zeile 13-16 sollte natürlicher und flüssiger gestaltet werden.",
+   "In Zeile 21-23 sollte der Konflikt zwischen Jonas und den anderen beiden Figuren intensiver und länger ausgearbeitet werden, um die Geschichte spannender zu gestalten.",
+   "Es wäre hilfreich, wenn die Motivation von Jonas für seine Tat etwas klarer herausgearbeitet würde.",
+   "Eine zusätzliche Wendung oder Überraschung am Ende der Geschichte würde die Geschichte abrunden und interessanter machen."
   ],
   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 330.9
+  "dauer_s": 201.5
  },
- "werkstatt_lauf": "4"
+ "werkstatt_lauf": "6"
 }

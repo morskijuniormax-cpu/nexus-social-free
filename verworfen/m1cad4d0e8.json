@@ -148,27 +148,27 @@
  "bewertungen": [
   {
    "noten": {
-    "hook": 3,
-    "logik": 6,
+    "hook": 6,
+    "logik": 5,
     "figuren": 7,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 7,
-    "ende": 7,
-    "straffheit": 8
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
    },
-   "gesamt": 6.12,
+   "gesamt": 5.8,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 3,
-    "logik": 6,
+    "hook": 6,
+    "logik": 5,
     "figuren": 7,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 7,
-    "ende": 7,
-    "straffheit": 8
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
@@ -176,64 +176,66 @@
    "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "01-03",
-     "kriterium": "hook",
-     "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die nicht besonders interessant ist.",
-     "schwere": "leicht"
-    },
-    {
      "zeilen": "07-09",
      "kriterium": "logik",
-     "problem": "Es ist unklar, wie der Post so schnell an die ganze Schule weitergegeben wurde.",
+     "problem": "Die Art und Weise, wie Mia das Gerücht zurückverfolgt, ist nicht klar und scheint ein wenig weit hergeholt.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "15-17",
+     "zeilen": "15-16",
      "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Kiki und Mia in diesen Zeilen klingt nicht sehr natürlich.",
+     "problem": "Der Dialog zwischen Mia und Kiki in diesen Zeilen erscheint etwas gezwungen und nicht ganz natürlich.",
      "schwere": "leicht"
+    },
+    {
+     "zeilen": "23-25",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Kiki und Lea wird etwas zu schnell beigelegt und es fehlt eine gewisse Intensität.",
+     "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Kiki hat ein anonymes Posting über ihre Flugschule geschrieben und verdächtigt Lea, es verbreitet zu haben. Mia verdächtigt Kiki selbst.",
+    "was_ist_passiert": "Kiki hat ein Gerücht über ihre Flugschule gestreut und die Schuld daran Lea gegeben.",
     "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Kiki wollte nicht direkt sagen, dass sie wegzieht, und hat den Post geschrieben, um es auf ihre Weise bekannt zu geben.",
-    "wendung": "Kiki gibt zu, den Post geschrieben zu haben, und Lea und Mia verzeihen ihr.",
+    "motiv": "Kiki wollte ihren Freunden nicht von ihrem Umzug erzählen und hat das Gerücht gestreut, um ihre Abreise zu vertuschen.",
+    "wendung": "Mia findet heraus, dass Kiki die Urheberin des Gerüchts ist.",
     "offene_fragen": []
    },
-   "zusammenfassung": "Kiki muss wegziehen und erfährt, dass ein anonymes Posting über ihre Flugschule im Umlauf ist. Sie verdächtigt Lea, die Gerüchte an der Schule verbreitet. Mia verdächtigt Kiki selbst, da der Post nur von jemandem stammen kann, der sich selbst nicht vermissen würde. Kiki gibt zu, den Post selbst geschrieben zu haben, und Lea und Mia verzeihen ihr.",
+   "zusammenfassung": "Kiki erfährt, dass ein anonymes Gerücht über ihre Flugschule im Umlauf ist, und verdächtigt Lea, die Schulklatschtante. Als Mia herausfindet, dass Kiki selbst die Urheberin des Gerüchts ist, konfrontiert sie Kiki damit. Kiki gibt zu, dass sie es war, weil sie es nicht über sich brachte, ihren Freunden von ihrem Umzug zu erzählen.",
    "anweisungen": [
-    "Beginnen Sie die Geschichte mit einer interessanteren Szene, um das Interesse der Zuschauer zu wecken.",
-    "Klären Sie auf, wie der Post so schnell an die ganze Schule weitergegeben wurde, um die Logik der Geschichte zu verbessern.",
-    "Arbeiten Sie an den Dialogen, um sicherzustellen, dass sie natürlicher klingen und besser zum Alter der Figuren passen."
+    "Verfeinern Sie die Logik, wie Mia das Gerücht zurückverfolgt.",
+    "Arbeiten Sie an den Dialogen, um sie natürlicher und überzeugender zu gestalten.",
+    "Verlängern Sie den Konflikt zwischen Kiki und Lea, um mehr Intensität und Spannung zu erzeugen.",
+    "Geben Sie Kiki mehr Gelegenheit, ihre Beweggründe und Emotionen zu erklären, um mehr Sympathie für sie aufzubauen.",
+    "Fügen Sie mehr Details über Kikis Flugschule und ihre Gründe für den Umzug hinzu, um die Geschichte besser einzuordnen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 298.8
+   "dauer_s": 213.0
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 3,
-   "logik": 6,
+   "hook": 6,
+   "logik": 5,
    "figuren": 7,
-   "konflikt": 6,
-   "dialog": 6,
-   "wendung": 7,
-   "ende": 7,
-   "straffheit": 8
+   "konflikt": 5,
+   "dialog": 5,
+   "wendung": 6,
+   "ende": 6,
+   "straffheit": 7
   },
-  "gesamt": 6.12,
+  "gesamt": 5.8,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
   "modell_noten": {
-   "hook": 3,
-   "logik": 6,
+   "hook": 6,
+   "logik": 5,
    "figuren": 7,
-   "konflikt": 6,
-   "dialog": 6,
-   "wendung": 7,
-   "ende": 7,
-   "straffheit": 8
+   "konflikt": 5,
+   "dialog": 5,
+   "wendung": 6,
+   "ende": 6,
+   "straffheit": 7
   },
   "modell_urteil": "ueberarbeiten",
   "abzuege": [],
@@ -241,39 +243,41 @@
   "code_hinweise": [],
   "maengel": [
    {
-    "zeilen": "01-03",
-    "kriterium": "hook",
-    "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die nicht besonders interessant ist.",
-    "schwere": "leicht"
-   },
-   {
     "zeilen": "07-09",
     "kriterium": "logik",
-    "problem": "Es ist unklar, wie der Post so schnell an die ganze Schule weitergegeben wurde.",
+    "problem": "Die Art und Weise, wie Mia das Gerücht zurückverfolgt, ist nicht klar und scheint ein wenig weit hergeholt.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "15-17",
+    "zeilen": "15-16",
     "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Kiki und Mia in diesen Zeilen klingt nicht sehr natürlich.",
+    "problem": "Der Dialog zwischen Mia und Kiki in diesen Zeilen erscheint etwas gezwungen und nicht ganz natürlich.",
     "schwere": "leicht"
+   },
+   {
+    "zeilen": "23-25",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Kiki und Lea wird etwas zu schnell beigelegt und es fehlt eine gewisse Intensität.",
+    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Kiki hat ein anonymes Posting über ihre Flugschule geschrieben und verdächtigt Lea, es verbreitet zu haben. Mia verdächtigt Kiki selbst.",
+   "was_ist_passiert": "Kiki hat ein Gerücht über ihre Flugschule gestreut und die Schuld daran Lea gegeben.",
    "wer_ist_verantwortlich": "Kiki",
-   "motiv": "Kiki wollte nicht direkt sagen, dass sie wegzieht, und hat den Post geschrieben, um es auf ihre Weise bekannt zu geben.",
-   "wendung": "Kiki gibt zu, den Post geschrieben zu haben, und Lea und Mia verzeihen ihr.",
+   "motiv": "Kiki wollte ihren Freunden nicht von ihrem Umzug erzählen und hat das Gerücht gestreut, um ihre Abreise zu vertuschen.",
+   "wendung": "Mia findet heraus, dass Kiki die Urheberin des Gerüchts ist.",
    "offene_fragen": []
   },
-  "zusammenfassung": "Kiki muss wegziehen und erfährt, dass ein anonymes Posting über ihre Flugschule im Umlauf ist. Sie verdächtigt Lea, die Gerüchte an der Schule verbreitet. Mia verdächtigt Kiki selbst, da der Post nur von jemandem stammen kann, der sich selbst nicht vermissen würde. Kiki gibt zu, den Post selbst geschrieben zu haben, und Lea und Mia verzeihen ihr.",
+  "zusammenfassung": "Kiki erfährt, dass ein anonymes Gerücht über ihre Flugschule im Umlauf ist, und verdächtigt Lea, die Schulklatschtante. Als Mia herausfindet, dass Kiki selbst die Urheberin des Gerüchts ist, konfrontiert sie Kiki damit. Kiki gibt zu, dass sie es war, weil sie es nicht über sich brachte, ihren Freunden von ihrem Umzug zu erzählen.",
   "anweisungen": [
-   "Beginnen Sie die Geschichte mit einer interessanteren Szene, um das Interesse der Zuschauer zu wecken.",
-   "Klären Sie auf, wie der Post so schnell an die ganze Schule weitergegeben wurde, um die Logik der Geschichte zu verbessern.",
-   "Arbeiten Sie an den Dialogen, um sicherzustellen, dass sie natürlicher klingen und besser zum Alter der Figuren passen."
+   "Verfeinern Sie die Logik, wie Mia das Gerücht zurückverfolgt.",
+   "Arbeiten Sie an den Dialogen, um sie natürlicher und überzeugender zu gestalten.",
+   "Verlängern Sie den Konflikt zwischen Kiki und Lea, um mehr Intensität und Spannung zu erzeugen.",
+   "Geben Sie Kiki mehr Gelegenheit, ihre Beweggründe und Emotionen zu erklären, um mehr Sympathie für sie aufzubauen.",
+   "Fügen Sie mehr Details über Kikis Flugschule und ihre Gründe für den Umzug hinzu, um die Geschichte besser einzuordnen."
   ],
   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 298.8
+  "dauer_s": 213.0
  },
- "werkstatt_lauf": "4"
+ "werkstatt_lauf": "6"
 }

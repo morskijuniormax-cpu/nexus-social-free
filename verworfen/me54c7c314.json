@@ -146,22 +146,22 @@
    "noten": {
     "hook": 6,
     "logik": 5,
-    "figuren": 7,
-    "konflikt": 5,
-    "dialog": 6,
+    "figuren": 5,
+    "konflikt": 7,
+    "dialog": 5,
     "wendung": 6,
     "ende": 6,
     "straffheit": 7
    },
-   "gesamt": 5.9,
+   "gesamt": 5.8,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
     "logik": 5,
-    "figuren": 7,
-    "konflikt": 5,
-    "dialog": 6,
+    "figuren": 5,
+    "konflikt": 7,
+    "dialog": 5,
     "wendung": 6,
     "ende": 6,
     "straffheit": 7
@@ -174,59 +174,61 @@
     {
      "zeilen": "07-09",
      "kriterium": "logik",
-     "problem": "Die Beschwerden sind unglaubwürdig, da sie unmögliche Dinge beschweren.",
+     "problem": "Die negativen Bewertungen sind sehr spezifisch und könnten Verdacht erregen.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "13-17",
+     "zeilen": "17-21",
+     "kriterium": "figuren",
+     "problem": "Robin handelt sehr unüberlegt und egoistisch, was für sein Alter und seine Freundschaft mit Can untypisch ist.",
+     "schwere": "schwer"
+    },
+    {
+     "zeilen": "24-27",
      "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Can und Robin wirkt etwas gezwungen und nicht ganz natürlich.",
+     "problem": "Der Dialog zwischen Can und Robin in diesen Zeilen klingt nicht sehr realistisch.",
      "schwere": "leicht"
-    },
-    {
-     "zeilen": "21-24",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen Can und Robin wird zu schnell beigelegt und es fehlt eine gewisse Spannung.",
-     "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Robin hat aus Versehen negative Fake-Bewertungen für Cans Vaters Imbiss geschrieben.",
+    "was_ist_passiert": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen.",
     "wer_ist_verantwortlich": "Robin",
-    "motiv": "Er wollte eine gute Note in seinem Referat",
+    "motiv": "Robin wollte eine gute Note in seinem Referat und hat dabei nicht an die Auswirkungen seiner Handlungen gedacht.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Cans Vater erhält negative Fake-Bewertungen für seinen Imbiss, die Robin aus Versehen geschrieben hat. Can und Kiki helfen ihm, die Wahrheit herauszufinden und Robin macht es wieder gut.",
+   "zusammenfassung": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen, was zu einer Krise führt. Can und Kiki helfen Robin, die Situation zu lösen und den Schaden wiedergutzumachen.",
    "anweisungen": [
-    "Entferne die unglaubwürdigen Beschwerden in Zeile 7-9 und ersetze sie durch realistische Probleme.",
-    "Arbeite an dem Dialog in Zeile 13-17, um ihn natürlicher zu gestalten.",
-    "Verlängere den Konflikt zwischen Can und Robin in Zeile 21-24, um mehr Spannung aufzubauen."
+    "In Zeile 7-9 sollte der Konflikt zwischen den Bewertungen und der Realität klarer herausgestellt werden.",
+    "In Zeile 17-21 sollte Robins Motiv und Handeln klarer motiviert werden, um seine Entscheidungen verständlicher zu machen.",
+    "In Zeile 24-27 sollte der Dialog zwischen Can und Robin überarbeitet werden, um realistisch und überzeugender zu klingen.",
+    "Es wäre hilfreich, wenn Robin in einer früheren Szene mehr Zweifel an seinen Handlungen hätte, um seine spätere Reue glaubwürdiger zu machen.",
+    "Es könnte eine zusätzliche Szene geben, in der Can und Kiki überlegen, wie sie Robin helfen können, um die Freundschaft zwischen den Charakteren zu stärken."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 272.3
+   "dauer_s": 205.2
   }
  ],
  "bewertung": {
   "noten": {
    "hook": 6,
    "logik": 5,
-   "figuren": 7,
-   "konflikt": 5,
-   "dialog": 6,
+   "figuren": 5,
+   "konflikt": 7,
+   "dialog": 5,
    "wendung": 6,
    "ende": 6,
    "straffheit": 7
   },
-  "gesamt": 5.9,
+  "gesamt": 5.8,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
   "modell_noten": {
    "hook": 6,
    "logik": 5,
-   "figuren": 7,
-   "konflikt": 5,
-   "dialog": 6,
+   "figuren": 5,
+   "konflikt": 7,
+   "dialog": 5,
    "wendung": 6,
    "ende": 6,
    "straffheit": 7
@@ -239,37 +241,39 @@
    {
     "zeilen": "07-09",
     "kriterium": "logik",
-    "problem": "Die Beschwerden sind unglaubwürdig, da sie unmögliche Dinge beschweren.",
+    "problem": "Die negativen Bewertungen sind sehr spezifisch und könnten Verdacht erregen.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "13-17",
+    "zeilen": "17-21",
+    "kriterium": "figuren",
+    "problem": "Robin handelt sehr unüberlegt und egoistisch, was für sein Alter und seine Freundschaft mit Can untypisch ist.",
+    "schwere": "schwer"
+   },
+   {
+    "zeilen": "24-27",
     "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Can und Robin wirkt etwas gezwungen und nicht ganz natürlich.",
+    "problem": "Der Dialog zwischen Can und Robin in diesen Zeilen klingt nicht sehr realistisch.",
     "schwere": "leicht"
-   },
-   {
-    "zeilen": "21-24",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt zwischen Can und Robin wird zu schnell beigelegt und es fehlt eine gewisse Spannung.",
-    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Robin hat aus Versehen negative Fake-Bewertungen für Cans Vaters Imbiss geschrieben.",
+   "was_ist_passiert": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen.",
    "wer_ist_verantwortlich": "Robin",
-   "motiv": "Er wollte eine gute Note in seinem Referat",
+   "motiv": "Robin wollte eine gute Note in seinem Referat und hat dabei nicht an die Auswirkungen seiner Handlungen gedacht.",
    "wendung": "keine",
    "offene_fragen": []
   },
-  "zusammenfassung": "Cans Vater erhält negative Fake-Bewertungen für seinen Imbiss, die Robin aus Versehen geschrieben hat. Can und Kiki helfen ihm, die Wahrheit herauszufinden und Robin macht es wieder gut.",
+  "zusammenfassung": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen, was zu einer Krise führt. Can und Kiki helfen Robin, die Situation zu lösen und den Schaden wiedergutzumachen.",
   "anweisungen": [
-   "Entferne die unglaubwürdigen Beschwerden in Zeile 7-9 und ersetze sie durch realistische Probleme.",
-   "Arbeite an dem Dialog in Zeile 13-17, um ihn natürlicher zu gestalten.",
-   "Verlängere den Konflikt zwischen Can und Robin in Zeile 21-24, um mehr Spannung aufzubauen."
+   "In Zeile 7-9 sollte der Konflikt zwischen den Bewertungen und der Realität klarer herausgestellt werden.",
+   "In Zeile 17-21 sollte Robins Motiv und Handeln klarer motiviert werden, um seine Entscheidungen verständlicher zu machen.",
+   "In Zeile 24-27 sollte der Dialog zwischen Can und Robin überarbeitet werden, um realistisch und überzeugender zu klingen.",
+   "Es wäre hilfreich, wenn Robin in einer früheren Szene mehr Zweifel an seinen Handlungen hätte, um seine spätere Reue glaubwürdiger zu machen.",
+   "Es könnte eine zusätzliche Szene geben, in der Can und Kiki überlegen, wie sie Robin helfen können, um die Freundschaft zwischen den Charakteren zu stärken."
   ],
   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 272.3
+  "dauer_s": 205.2
  },
- "werkstatt_lauf": "4"
+ "werkstatt_lauf": "6"
 }
