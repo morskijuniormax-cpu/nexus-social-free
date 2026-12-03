@@ -1,0 +1,180 @@
+name: NEXUS Drehbuch-Werkstatt – Storys vorab schreiben
+
+# Schreibt Story-Drehbücher VOR der Produktion mit einem größeren lokalen Modell (Qwen3-14B, Apache 2.0, llama.cpp):
+# Handlung planen → Dialog schreiben → Lektorat. Ergebnis: Warteschlange im Branch nexus-drehbuch (lesbar im README).
+# Die Studio-Produktion nimmt das nächste unbenutzte Drehbuch → kein Sprachmodell im Produktionslauf nötig.
+# Kostenlos, nichts wird veröffentlicht.
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # nachts, vor dem täglichen Produktionslauf
+  workflow_dispatch:
+    inputs:
+      anzahl:
+        description: "Anzahl Drehbücher (parallel)"
+        default: "3"
+      ideen:
+        description: "Eigene Story-Ideen, durch ; getrennt (leer = nächste Ideen aus storys.json)"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-drehbuch
+  cancel-in-progress: false
+
+env:
+  LLM_REPO: Qwen/Qwen3-14B-GGUF
+  LLM_FILE: Qwen3-14B-Q4_K_M.gguf
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      liste: ${{ steps.m.outputs.liste }}
+      leer: ${{ steps.m.outputs.leer }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Historie und vorhandene Warteschlange laden
+        run: |
+          mkdir -p studio_data
+          git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > studio_data/historie.json || echo "keine Historie"
+          mkdir -p /tmp/q
+          if git fetch -q --depth 1 origin nexus-drehbuch; then
+            for f in $(git ls-tree --name-only FETCH_HEAD warteschlange/ 2>/dev/null); do git show "FETCH_HEAD:$f" > "/tmp/q/$(basename "$f")"; done
+          fi
+          ls /tmp/q | head
+      - id: m
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, glob
+          from nexus.studio.produktion import story_waehlen, besetzung_fuer
+          n = 3 if "${{ github.event_name }}" == "schedule" else max(1, min(10, int("${{ inputs.anzahl }}" or 3)))
+          fest = [t.strip() for t in "${{ inputs.ideen }}".split(";") if t.strip()]
+          belegt = {json.load(open(p)).get("idee", "").lower() for p in glob.glob("/tmp/q/*.json")}
+          res = []
+          for i in range(n):
+              if i < len(fest):
+                  idee, kat, bes = fest[i], "Eigene Idee", besetzung_fuer(fest[i], i)
+              else:
+                  try:
+                      idee, kat, bes = story_waehlen(belegt, i)
+                  except RuntimeError:
+                      break
+              belegt.add(idee.lower())
+              res.append({"nr": i, "idee": idee, "kategorie": kat, "besetzung": ",".join(bes)})
+          print("leer=" + ("true" if not res else "false"))
+          print("liste=" + json.dumps({"include": res or [{"nr": 0, "idee": "", "kategorie": "", "besetzung": ""}]}, ensure_ascii=False))
+          PY
+
+  schreiben:
+    needs: plan
+    if: needs.plan.outputs.leer == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.liste) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: llama.cpp aus dem Studio-Cache (nur lesen)
+        uses: actions/cache/restore@v4
+        with:
+          path: llm
+          key: llm-ubuntu-x64-Qwen3-4B-Instruct-2507-Q4_K_M.gguf-v2
+      - name: llama.cpp + Qwen3-14B (Apache 2.0)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T0=$(date +%s)
+          mkdir -p llm
+          if [ ! -x llm/bin/llama-server ]; then
+            URL=$(python3 - <<'PY'
+          import json, os, re, urllib.request
+          req = urllib.request.Request("https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=30",
+                                       headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
+          for rel in json.load(urllib.request.urlopen(req)):
+              for a in rel.get("assets", []):
+                  if re.fullmatch(r"llama-b\d+-bin-ubuntu-x64\.(tar\.gz|zip)", a["name"]):
+                      print(a["browser_download_url"]); raise SystemExit(0)
+          raise SystemExit("kein Ubuntu-x64-CPU-Build von llama.cpp gefunden")
+          PY
+            )
+            rm -rf /tmp/lc /tmp/lcx && mkdir -p /tmp/lc /tmp/lcx
+            curl -fsSL --retry 3 -o "/tmp/lc/$(basename "$URL")" "$URL"
+            f=$(ls /tmp/lc | head -1)
+            case "$f" in *.zip) unzip -q "/tmp/lc/$f" -d /tmp/lcx ;; *) tar -xzf "/tmp/lc/$f" -C /tmp/lcx ;; esac
+            srv=$(find /tmp/lcx -name llama-server -type f | head -1)
+            mkdir -p llm/bin && cp -a "$(dirname "$srv")"/. llm/bin/ && chmod +x llm/bin/llama-server
+          fi
+          LD_LIBRARY_PATH=$PWD/llm/bin llm/bin/llama-server --version
+          rm -f llm/*.gguf
+          curl -fsSL --retry 3 -o "llm/$LLM_FILE" "https://huggingface.co/$LLM_REPO/resolve/main/$LLM_FILE"
+          LD_LIBRARY_PATH=$PWD/llm/bin nohup llm/bin/llama-server -m "llm/$LLM_FILE" -c 12288 -t 4 --host 127.0.0.1 --port 8080 > llm.log 2>&1 &
+          for i in $(seq 1 180); do curl -sf http://127.0.0.1:8080/health >/dev/null && break; sleep 2; done
+          curl -sf http://127.0.0.1:8080/health && echo " LLM bereit nach $(( $(date +%s) - T0 )) s"
+      - name: Drehbuch – Idee ${{ matrix.nr }}
+        run: |
+          mkdir -p out
+          python -m nexus.studio werkstatt --idee "${{ matrix.idee }}" --kategorie "${{ matrix.kategorie }}" \
+            --besetzung "${{ matrix.besetzung }}" --modell "$LLM_REPO/$LLM_FILE" --out out/drehbuch_${{ matrix.nr }}.json \
+            || (tail -n 40 llm.log; exit 1)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: drehbuch-${{ matrix.nr }}
+          path: out/
+          retention-days: 14
+
+  sammeln:
+    needs: schreiben
+    if: always() && needs.schreiben.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: drehbuch-*
+          path: /tmp/neu
+          merge-multiple: true
+      - name: Warteschlange im Branch nexus-drehbuch ergänzen (nur hinzufügen)
+        run: |
+          cp -r nexus /tmp/code
+          git config user.name "nexus-bot"; git config user.email "nexus-bot"
+          if git ls-remote --exit-code --heads origin nexus-drehbuch >/dev/null 2>&1; then
+            git fetch -q origin nexus-drehbuch && git switch -q -c nexus-drehbuch FETCH_HEAD
+          else
+            git switch -q --orphan nexus-drehbuch
+            git rm -rfq --cached . >/dev/null 2>&1 || true
+            find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          fi
+          mkdir -p warteschlange
+          for f in /tmp/neu/drehbuch_*.json; do
+            [ -f "$f" ] || continue
+            id=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$f")
+            cp "$f" "warteschlange/${id}.json"
+          done
+          git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > /tmp/historie.json || echo '{}' > /tmp/historie.json
+          mkdir -p /tmp/pkg && cp -r /tmp/code /tmp/pkg/nexus
+          PYTHONPATH=/tmp/pkg python3 - <<'PY'
+          import json, glob
+          from nexus.studio.werkstatt import als_text
+          h = json.load(open("/tmp/historie.json"))
+          benutzt = set(h.get("drehbuecher", []))
+          teile = ["# NEXUS Drehbuch-Werkstatt", "",
+                   "Vorab geschriebene Story-Drehbücher (Qwen3-14B: Plan → Dialog → Lektorat). Die Studio-Produktion nimmt das",
+                   "nächste unbenutzte Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.", ""]
+          for p in sorted(glob.glob("warteschlange/*.json"), key=lambda p: -__import__("os").path.getmtime(p)):
+              d = json.load(open(p))
+              teile.append(("✅ benutzt – " if d["id"] in benutzt else "") + f"`{d['id']}`")
+              teile.append(als_text(d))
+          open("README.md", "w").write("\n".join(teile))
+          PY
+          git add warteschlange README.md
+          git commit -qm "Drehbuch-Werkstatt Lauf ${{ github.run_number }}" || echo "nichts Neues"
+          git push -q origin HEAD:nexus-drehbuch
