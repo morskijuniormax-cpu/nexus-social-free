@@ -1,0 +1,380 @@
+{
+ "saetze": [
+  "Licht in der leeren Klasse – jemand hat uns beobachtet.",
+  "Ey, das ist doch cool, oder? Hab ich die Lichterkette angeschmissen.",
+  "Jonas... warum bist du so sicher, dass niemand es gesehen hat?",
+  "Digga, du bist nicht nervös?",
+  "Nervös? Mann, ich bin der, der das gemacht hat!",
+  "Ich mein ja nur... ich hab es gesehen.",
+  "Oh. Und du sagst erst jetzt was?",
+  "Was? Du denkst, ich hab das gesehen?",
+  "Ich hab dich gesehen. In der Nacht.",
+  "Mia, du sagst doch nicht einfach so was.",
+  "Was meinst du damit?",
+  "Ich... ich war da. Und ich wusste, dass du es warst.",
+  "Ich wusste es auch.",
+  "Was? Du hast es gewusst und nichts gesagt?",
+  "Ja. Weil ich nicht wollte, dass du dich blamierst.",
+  "Und ich, weil ich nicht wollte, dass es auffliegt.",
+  "Ihr... ihr habt das gewusst und nichts gesagt?",
+  "Ja. Weil du es willst.",
+  "Was will ich?",
+  "Aufmerksamkeit.",
+  "Ja, und du hast es bekommen.",
+  "Ich... ich hab nicht damit gerechnet, dass sie es merken.",
+  "Es war nicht perfekt.",
+  "Jeder macht Fehler.",
+  "Aber ich will doch nur, dass man mich sieht!",
+  "Du siehst doch.",
+  "Aber nicht so.",
+  "Ich hab das für uns gemacht! Für die Gruppe!",
+  "Ja. Aber nicht um uns zu blamieren.",
+  "Und du denkst, das ist was anderes?",
+  "Ihr versteht das nicht! Ich will nur, dass man mich respektiert!",
+  "Du bist respektiert. Aber nicht so.",
+  "Du bist nur respektiert, wenn du nicht stolpert.",
+  "Ich stolpere nicht! Ich will nur, dass man mich sieht!",
+  "Und das tust du. Aber nicht mit diesem Licht.",
+  "Jonas, du musst damit aufhören.",
+  "Warum? Weil ihr es wisst? Weil ihr es euch erlaubt?",
+  "Weil es nicht mehr wichtig ist.",
+  "Es ist wichtig. Für dich.",
+  "Für mich? Ihr seid die, die es geheim halten!",
+  "Wir halten es geheim, weil wir dich lieben.",
+  "Ja. Und du musst das verstehen.",
+  "Würdest du die Wahrheit sagen, wenn du es könntest?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "mia",
+  "jonas",
+  "kiki",
+  "mia",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "jonas",
+  "mia",
+  "kiki",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht"
+ ],
+ "emotionen": [
+  "neutral",
+  "frech",
+  "nervoes",
+  "trocken",
+  "frech",
+  "traurig",
+  "sarkastisch",
+  "wütend",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "leise",
+  "traurig",
+  "wütend",
+  "ruhig",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "wütend",
+  "leise",
+  "sarkastisch",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "wütend",
+  "trocken",
+  "leise",
+  "wütend",
+  "traurig",
+  "sarkastisch",
+  "nervoes",
+  "neutral",
+  "trocken",
+  "wütend",
+  "leise",
+  "nervoes",
+  "aufgeregt",
+  "ruhig",
+  "traurig",
+  "wütend",
+  "leise",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Lichterkette",
+  "Prank",
+  "Wahrheit",
+  "Geheimnis",
+  "Aufmerksamkeit"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Klassenzimmer",
+  "#Geheimnis",
+  "#Prank",
+  "#NexusStory"
+ ],
+ "titel": "Licht in der leeren Klasse",
+ "stimmung": "spannung",
+ "beschreibung": "Eine geheime Prank im leeren Klassenzimmer sorgt für Spannung – doch die Wahrheit hinter dem Licht bleibt ungesagt.",
+ "pruef_fehler": [
+  "zu lang: 317 Wörter"
+ ],
+ "woerter": 317,
+ "modus": "story",
+ "besetzung": [
+  "jonas",
+  "mia",
+  "kiki"
+ ],
+ "idee": "Nachts brennt im leeren Klassenzimmer Licht. Die Clique schleicht sich rein.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Jonas hat die Lichterkette in der Klasse aktiviert, um sie zu überraschen, aber Mia hat die ganze Zeit gewusst, dass er es war, und Kiki hat es erkannt, aber sie haben es geheim gehalten.  \nMOTIVE: Jonas will die Aufmerksamkeit, Mia will die Wahrheit ans Licht bringen, Kiki will die Gruppe zusammenhalten.  \nHOOK: Licht in der leeren Klasse – jemand hat uns beobachtet.  \nKONFLIKT: Jonas will die Prank durchziehen, Mia will die Wahrheit, Kiki will verhindern, dass es auffliegt.  \nHINWEISE: Mia sagt, sie hat es gesehen, Kiki bemerkt, dass Jonas nicht nervös wirkt.  \nFALSCHE_FAEHRTE: Man verdächtigt Mia, weil sie emotional ist.  \nESKALATION: Jonas wird auffällig, Mia wird unruhig.  \nWENDUNG: Jonas gesteht, Mia hat es gesehen, Kiki wusste es.  \nAUFLOESUNG: In Zeile 50, Mia erklärt, dass sie es wusste, Jonas gesteht.  \nENDE: Jonas' Prank wird entdeckt, Mia bleibt ruhig.  \nSTIMMUNG: spannung  \nORTE: klassenzimmer, nacht",
+ "versuch": 1,
+ "dauer_s": 1720.2,
+ "werkstatt": {
+  "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
+  "plan_s": 758.2,
+  "dialog_s": 379.8,
+  "lektorat_s": 386.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "e191138d4e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.73,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur dass man“, „dass man mich“"
+   ],
+   "code_fehler": [
+    "zu lang: 317 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „nur dass man“, „dass man mich“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeilen": "01-03",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keinen Grund, weiterzuschauen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeilen": "10-13",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeilen": "24-30",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird nicht ausreichend entwickelt und eskaliert zu schnell.",
+     "schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas' Geheimnis ist aufgedeckt worden.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Aufmerksamkeit erregen",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas hat heimlich eine Lichterkette in der Klasse installiert, um Aufmerksamkeit zu erregen. Mia und Kiki wissen davon und haben es ihm verheimlicht, um ihn nicht zu blamieren. Als Jonas herausfindet, dass sie es wissen, eskaliert der Konflikt.",
+   "anweisungen": [
+    "Stelle die Einleitung so dar, dass sie den Zuschauer neugierig macht und einen Grund gibt, weiterzuschauen.",
+    "Entwickle die Dialoge weiter, um sie natürlicher und altersgerechter zu gestalten.",
+    "Entwickle den Konflikt langsamer und intensiver, um eine bessere Dynamik zwischen den Figuren zu schaffen.",
+    "Klarere Motivationen für die Figuren schaffen, um ihre Handlungen nachvollziehbarer zu machen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 294.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3,
+   "logik": 6,
+   "figuren": 6,
+   "konflikt": 5,
+   "dialog": 4,
+   "wendung": 3,
+   "ende": 6,
+   "straffheit": 5
+  },
+  "gesamt": 4.73,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "modell_noten": {
+   "hook": 3,
+   "logik": 6,
+   "figuren": 6,
+   "konflikt": 5,
+   "dialog": 4,
+   "wendung": 3,
+   "ende": 6,
+   "straffheit": 6
+  },
+  "modell_urteil": "ueberarbeiten",
+  "abzuege": [
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur dass man“, „dass man mich“"
+  ],
+  "code_fehler": [
+   "zu lang: 317 Wörter"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „nur dass man“, „dass man mich“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeilen": "01-03",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und gibt keinen Grund, weiterzuschauen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeilen": "10-13",
+    "kriterium": "dialog",
+    "problem": "Die Dialoge sind zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+    "schwere": "mittel"
+   },
+   {
+    "zeilen": "24-30",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird nicht ausreichend entwickelt und eskaliert zu schnell.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas' Geheimnis ist aufgedeckt worden.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Aufmerksamkeit erregen",
+   "wendung": "keine",
+   "offene_fragen": []
+  },
+  "zusammenfassung": "Jonas hat heimlich eine Lichterkette in der Klasse installiert, um Aufmerksamkeit zu erregen. Mia und Kiki wissen davon und haben es ihm verheimlicht, um ihn nicht zu blamieren. Als Jonas herausfindet, dass sie es wissen, eskaliert der Konflikt.",
+  "anweisungen": [
+   "Stelle die Einleitung so dar, dass sie den Zuschauer neugierig macht und einen Grund gibt, weiterzuschauen.",
+   "Entwickle die Dialoge weiter, um sie natürlicher und altersgerechter zu gestalten.",
+   "Entwickle den Konflikt langsamer und intensiver, um eine bessere Dynamik zwischen den Figuren zu schaffen.",
+   "Klarere Motivationen für die Figuren schaffen, um ihre Handlungen nachvollziehbarer zu machen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+  ],
+  "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+  "dauer_s": 294.6
+ },
+ "werkstatt_lauf": "3"
+}

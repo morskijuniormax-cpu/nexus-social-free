@@ -1,0 +1,266 @@
+{
+ "saetze": [
+  "Leas Video ist viral – und Mia ist die Hauptdarstellerin.",
+  "Oh my god, das ist der beste Clip, den ich je gemacht hab!",
+  "Lea, ich hab das nie getan. Das war ein Fehler.",
+  "Lea, du hast das Video selbst bearbeitet. Irgendwas stimmt nicht.",
+  "Was? Nein! Das war alles echt!",
+  "Ich war in der Schule. Ich hab nicht geraucht.",
+  "Lea, du musst das erklären.",
+  "Ich... ich hab es gemacht. Ich hab es inszeniert.",
+  "Du hast es selbst gemacht, Lea. Warum sagst du es nicht?",
+  "Ich... ich wollte nur, dass es vorbei ist.",
+  "Lea, du kannst nicht einfach so alles wegrationalisieren.",
+  "Du willst mir jetzt sagen, was ich getan hab?",
+  "Du hast es selbst gemacht, Lea.",
+  "Ich... ich hab es nur getan, weil ich es nicht mehr aushalten konnte.",
+  "Du bist der Grund für all das.",
+  "Du hast alles zerstört, was wir hatten.",
+  "Ich...",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "lea",
+  "mia",
+  "can",
+  "lea",
+  "mia",
+  "can",
+  "lea",
+  "mia",
+  "lea",
+  "can",
+  "lea",
+  "can",
+  "lea",
+  "can",
+  "can",
+  "lea",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "traurig",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "nervoes",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [],
+ "hashtags": [],
+ "titel": "Das Video, das niemand versteht",
+ "stimmung": "emotional",
+ "pruef_fehler": [
+  "zu kurz: 151 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 151,
+ "modus": "story",
+ "besetzung": [
+  "lea",
+  "mia",
+  "can"
+ ],
+ "idee": "Lea könnte mit einem Video viral gehen, das ihre Freundin bloßstellt. Sie hat es schon hochgeladen.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Lea hat das Video selbst inszeniert, um sich von der Schuld an einem Streit mit Mia zu befreien, den sie selbst verursacht hat.  \nMOTIVE: Lea (Popularity, Selbstschutz), Mia (Wahrheit sagen, Vertrauen gewinnen), Can (Zwischenmenschliche Harmonie, Lea schützen).  \nHOOK: Lea's Video ist viral – aber niemand weiß, dass sie die Hauptdarstellerin ist.  \nKONFLIKT: Lea will Mia bloßstellen, Mia will die Wahrheit sagen, Can will beide beruhigen.  \nHINWEISE: Mia sagt: \"Ich hab das nie getan, das war ein Fehler.\" Can murmelt: \"Lea hat das Video selbst bearbeitet, irgendwas stimmt nicht.\"  \nFALSCHE_FAEHRTE: Mia wird verdächtigt, da das Video sie zeigt, während sie in der Schule ist.  \nESKALATION: Lea's Video sorgt für eine Schule-Weit-Debatte, Mia wird von Lehrern befragt, Can versucht, Lea zu stoppen.  \nWENDUNG: Lea gibt zu, das Video selbst inszeniert zu haben, um einen Streit mit Mia zu überspielen, den sie verursacht hat.  \nAUFLOESUNG: In Zeile 58 sagt Mia: \"Du hast es selbst gemacht, Lea. Warum sagst du es nicht?\"  \nENDE: Lea weint, während Mia den Raum verlässt. Can flüstert: \"Nun bist du der Schlechteste.\"  \nSTIMMUNG: emotional  \nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 3037.6,
+ "werkstatt": {
+  "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
+  "plan_s": 648.1,
+  "dialog_s": 928.0,
+  "lektorat_s": 1222.2,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 55,
+  "erweitert": true
+ },
+ "id": "58b2051540",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu kurz: 151 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeilen": "03-05",
+     "kriterium": "logik",
+     "problem": "Die Motivation von Lea bleibt unklar und es ist unlogisch, dass sie das Video veröffentlicht hat, ohne dass es eine Erklärung dafür gibt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeilen": "10-12",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge zwischen Lea und Can wirken gezwungen und nicht authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeilen": "16-18",
+     "kriterium": "ende",
+     "problem": "Das Ende der Geschichte ist abrupt und es bleibt offen, wie es weitergeht.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl sie nie daran beteiligt war.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Lea das Video veröffentlicht? Was wollte sie damit erreichen?"
+    ]
+   },
+   "zusammenfassung": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl Mia nie daran beteiligt war. Als Mia die Wahrheit sagt, gerät Lea in Schwierigkeiten und muss die Verantwortung für ihre Handlungen übernehmen.",
+   "anweisungen": [
+    "In Zeile 3-5 sollte die Motivation von Lea klarer herausgearbeitet werden.",
+    "In Zeile 10-12 sollten die Dialoge natürlicher und authentischer gestaltet werden.",
+    "In Zeile 16-18 sollte das Ende der Geschichte klarer und weniger abrupt sein.",
+    "Es wäre hilfreich, wenn die Geschichte eine überraschende Wendung hätte, um das Interesse der Zuschauer zu halten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 343.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6,
+   "logik": 4,
+   "figuren": 5,
+   "konflikt": 6,
+   "dialog": 4,
+   "wendung": 3,
+   "ende": 4,
+   "straffheit": 6
+  },
+  "gesamt": 4.63,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "modell_noten": {
+   "hook": 6,
+   "logik": 4,
+   "figuren": 5,
+   "konflikt": 6,
+   "dialog": 5,
+   "wendung": 3,
+   "ende": 4,
+   "straffheit": 6
+  },
+  "modell_urteil": "ueberarbeiten",
+  "abzuege": [
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [
+   "zu kurz: 151 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeilen": "03-05",
+    "kriterium": "logik",
+    "problem": "Die Motivation von Lea bleibt unklar und es ist unlogisch, dass sie das Video veröffentlicht hat, ohne dass es eine Erklärung dafür gibt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeilen": "10-12",
+    "kriterium": "dialog",
+    "problem": "Die Dialoge zwischen Lea und Can wirken gezwungen und nicht authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeilen": "16-18",
+    "kriterium": "ende",
+    "problem": "Das Ende der Geschichte ist abrupt und es bleibt offen, wie es weitergeht.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl sie nie daran beteiligt war.",
+   "wer_ist_verantwortlich": "Lea",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Lea das Video veröffentlicht? Was wollte sie damit erreichen?"
+   ]
+  },
+  "zusammenfassung": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl Mia nie daran beteiligt war. Als Mia die Wahrheit sagt, gerät Lea in Schwierigkeiten und muss die Verantwortung für ihre Handlungen übernehmen.",
+  "anweisungen": [
+   "In Zeile 3-5 sollte die Motivation von Lea klarer herausgearbeitet werden.",
+   "In Zeile 10-12 sollten die Dialoge natürlicher und authentischer gestaltet werden.",
+   "In Zeile 16-18 sollte das Ende der Geschichte klarer und weniger abrupt sein.",
+   "Es wäre hilfreich, wenn die Geschichte eine überraschende Wendung hätte, um das Interesse der Zuschauer zu halten."
+  ],
+  "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+  "dauer_s": 343.6
+ },
+ "werkstatt_lauf": "3"
+}
