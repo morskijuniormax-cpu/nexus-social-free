@@ -1,0 +1,306 @@
+{
+ "freigabe": "ausstehend – Figurenstimmen erst nach Freigabe durch den Nutzer endgültig",
+ "lizenz": "Qwen3-TTS (Apache 2.0), Stimmen selbst entworfen bzw. eingebaute Modell-Sprecher, kein Fremdklon",
+ "eintraege": [
+  {
+   "rolle": "can",
+   "emotion": "neutral",
+   "datei": "stimme/bank/can_neutral.mp3",
+   "sha256": "83c05f7cba28e1b5c8f45e3e8e6ccee9146a8e02fd62aeb3593549a99b14699e",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Deutscher junger Mann, 18 Jahre, tiefe, ruhige und gelassene Stimme, cool und entspannt, mittleres Tempo, klare deutsche Aussprache. Stimmung: natürlich, locker, im Gesprächston.",
+   "dauer_s": 10.24,
+   "synth_s": 63.1
+  },
+  {
+   "rolle": "can",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/can_aufgeregt.mp3",
+   "sha256": "f1bb9e5108843c558feb8f6b4362206affbeaca648ecc32e26daf65822b265ba",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Deutscher junger Mann, 18 Jahre, tiefe, ruhige und gelassene Stimme, cool und entspannt, mittleres Tempo, klare deutsche Aussprache. Stimmung: aufgeregt, begeistert, schnell und voller Energie.",
+   "dauer_s": 11.44,
+   "synth_s": 69.5
+  },
+  {
+   "rolle": "can",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/can_wuetend.mp3",
+   "sha256": "ecda78323f04a57d977a1d247528422062ca94d47956ecf5907a46bf1550bfae",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Deutscher junger Mann, 18 Jahre, tiefe, ruhige und gelassene Stimme, cool und entspannt, mittleres Tempo, klare deutsche Aussprache. Stimmung: wütend, gereizt, laut und scharf.",
+   "dauer_s": 10.0,
+   "synth_s": 60.2
+  },
+  {
+   "rolle": "can",
+   "emotion": "traurig",
+   "datei": "stimme/bank/can_traurig.mp3",
+   "sha256": "1fae96cc8a2110141ecc67b90c8958eb04d14f27537e44706538e4722bc54af3",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Deutscher junger Mann, 18 Jahre, tiefe, ruhige und gelassene Stimme, cool und entspannt, mittleres Tempo, klare deutsche Aussprache. Stimmung: traurig, leise, enttäuscht, mit brüchiger Stimme.",
+   "dauer_s": 9.36,
+   "synth_s": 56.3
+  },
+  {
+   "rolle": "can",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/can_nervoes.mp3",
+   "sha256": "2dcc531f009975a5459b0e4ef9e055fbcd61c043d14212c0a0e04d9e64e5a8fe",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Deutscher junger Mann, 18 Jahre, tiefe, ruhige und gelassene Stimme, cool und entspannt, mittleres Tempo, klare deutsche Aussprache. Stimmung: nervös, unsicher, zögerlich und leise.",
+   "dauer_s": 8.72,
+   "synth_s": 52.3
+  },
+  {
+   "rolle": "jonas",
+   "emotion": "neutral",
+   "datei": "stimme/bank/jonas_neutral.mp3",
+   "sha256": "5c21722ae3e971bf6dc6a3bb8232fecc0539fd907891b460364748e786343d51",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, selbstbewusste, freche und lässige Stimme, leicht rau, schnelles Sprechtempo, umgangssprachlich, klare deutsche Aussprache. Stimmung: natürlich, locker, im Gesprächston.",
+   "dauer_s": 8.96,
+   "synth_s": 58.8
+  },
+  {
+   "rolle": "jonas",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/jonas_aufgeregt.mp3",
+   "sha256": "e1eb7cd6bf85801dd05c1a931edf65efa9982d393d0324ce02da5d319fd797f9",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, selbstbewusste, freche und lässige Stimme, leicht rau, schnelles Sprechtempo, umgangssprachlich, klare deutsche Aussprache. Stimmung: aufgeregt, begeistert, schnell und voller Energie.",
+   "dauer_s": 8.88,
+   "synth_s": 58.7
+  },
+  {
+   "rolle": "jonas",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/jonas_wuetend.mp3",
+   "sha256": "1bbaa78b824b2acbf484ad75e79e1b56fd763d3af809d9746ec68d9469b7773a",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, selbstbewusste, freche und lässige Stimme, leicht rau, schnelles Sprechtempo, umgangssprachlich, klare deutsche Aussprache. Stimmung: wütend, gereizt, laut und scharf.",
+   "dauer_s": 10.56,
+   "synth_s": 69.7
+  },
+  {
+   "rolle": "jonas",
+   "emotion": "traurig",
+   "datei": "stimme/bank/jonas_traurig.mp3",
+   "sha256": "1d37c31d8922bd8afb29885ac638d91098725c3b3dfec89f0a18889efa8f0127",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, selbstbewusste, freche und lässige Stimme, leicht rau, schnelles Sprechtempo, umgangssprachlich, klare deutsche Aussprache. Stimmung: traurig, leise, enttäuscht, mit brüchiger Stimme.",
+   "dauer_s": 10.0,
+   "synth_s": 66.0
+  },
+  {
+   "rolle": "jonas",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/jonas_nervoes.mp3",
+   "sha256": "5e4c42d088b6f060f9146b4986f73c6ee542ce8327fbe7acb6bc5d0680ab3279",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, selbstbewusste, freche und lässige Stimme, leicht rau, schnelles Sprechtempo, umgangssprachlich, klare deutsche Aussprache. Stimmung: nervös, unsicher, zögerlich und leise.",
+   "dauer_s": 9.92,
+   "synth_s": 67.9
+  },
+  {
+   "rolle": "kiki",
+   "emotion": "neutral",
+   "datei": "stimme/bank/kiki_neutral.mp3",
+   "sha256": "a2e9a8d166798abeee19d2a6f579cc3e5d78eb98671508282cdf6f2929da3306",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Dry, sarcastic and witty young voice, relaxed, slightly cheeky, casual German conversation. Emotion: natural, relaxed, conversational.",
+   "dauer_s": 10.08,
+   "synth_s": 95.4
+  },
+  {
+   "rolle": "kiki",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/kiki_aufgeregt.mp3",
+   "sha256": "2602f40ea3caec689b9e60b46ebfa82fd103192bf2e47ed32232a633961c2e60",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Dry, sarcastic and witty young voice, relaxed, slightly cheeky, casual German conversation. Emotion: excited, thrilled, fast and full of energy.",
+   "dauer_s": 8.16,
+   "synth_s": 76.2
+  },
+  {
+   "rolle": "kiki",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/kiki_wuetend.mp3",
+   "sha256": "d5944fd233a6d230bed629833a24838690315448fc0ea91d7d82dc1280291d2b",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Dry, sarcastic and witty young voice, relaxed, slightly cheeky, casual German conversation. Emotion: angry, irritated, loud and sharp.",
+   "dauer_s": 7.6,
+   "synth_s": 70.9
+  },
+  {
+   "rolle": "kiki",
+   "emotion": "traurig",
+   "datei": "stimme/bank/kiki_traurig.mp3",
+   "sha256": "c9af4adbaa78cdac5e877cc71026969b0054bf69f142a18a7e814613a0a675f1",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Dry, sarcastic and witty young voice, relaxed, slightly cheeky, casual German conversation. Emotion: sad, quiet, disappointed, voice slightly breaking.",
+   "dauer_s": 9.12,
+   "synth_s": 85.1
+  },
+  {
+   "rolle": "kiki",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/kiki_nervoes.mp3",
+   "sha256": "506db12d7740cd3d78839fae2be8306bde664c24904231a3fdff44217d23178f",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Dry, sarcastic and witty young voice, relaxed, slightly cheeky, casual German conversation. Emotion: nervous, unsure, hesitant and quiet.",
+   "dauer_s": 9.04,
+   "synth_s": 84.0
+  },
+  {
+   "rolle": "lea",
+   "emotion": "neutral",
+   "datei": "stimme/bank/lea_neutral.mp3",
+   "sha256": "adf834af4a0639b4c94e1f74a98585f1555bd806447971318cfe313e526a99ce",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Deutsche Jugendliche, weiblich, 17 Jahre, laute, energiegeladene und dramatische Stimme, lebhaft und lustig, schnelles Tempo, ausdrucksstark, klare deutsche Aussprache. Stimmung: natürlich, locker, im Gesprächston.",
+   "dauer_s": 9.52,
+   "synth_s": 66.7
+  },
+  {
+   "rolle": "lea",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/lea_aufgeregt.mp3",
+   "sha256": "c1b267fd8edb1ba75ab46bdd300e39cd8c8b33fe3457d68a0dc55e0a9dd7e6bc",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Deutsche Jugendliche, weiblich, 17 Jahre, laute, energiegeladene und dramatische Stimme, lebhaft und lustig, schnelles Tempo, ausdrucksstark, klare deutsche Aussprache. Stimmung: aufgeregt, begeistert, schnell und voller Energie.",
+   "dauer_s": 11.52,
+   "synth_s": 79.6
+  },
+  {
+   "rolle": "lea",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/lea_wuetend.mp3",
+   "sha256": "9d6e31c05917c3791963984321d0bf42fd253213fdbe85eb918cbe7895761bc1",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Deutsche Jugendliche, weiblich, 17 Jahre, laute, energiegeladene und dramatische Stimme, lebhaft und lustig, schnelles Tempo, ausdrucksstark, klare deutsche Aussprache. Stimmung: wütend, gereizt, laut und scharf.",
+   "dauer_s": 10.16,
+   "synth_s": 69.9
+  },
+  {
+   "rolle": "lea",
+   "emotion": "traurig",
+   "datei": "stimme/bank/lea_traurig.mp3",
+   "sha256": "dd0768b68a1330cc5665958df3aaa71ad040f4ca97d61a0688055194c49ae261",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Deutsche Jugendliche, weiblich, 17 Jahre, laute, energiegeladene und dramatische Stimme, lebhaft und lustig, schnelles Tempo, ausdrucksstark, klare deutsche Aussprache. Stimmung: traurig, leise, enttäuscht, mit brüchiger Stimme.",
+   "dauer_s": 10.08,
+   "synth_s": 69.4
+  },
+  {
+   "rolle": "lea",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/lea_nervoes.mp3",
+   "sha256": "29bb100302efd3f48efa0be693c00010204db6ff4338983027e1f07b23728810",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Deutsche Jugendliche, weiblich, 17 Jahre, laute, energiegeladene und dramatische Stimme, lebhaft und lustig, schnelles Tempo, ausdrucksstark, klare deutsche Aussprache. Stimmung: nervös, unsicher, zögerlich und leise.",
+   "dauer_s": 8.48,
+   "synth_s": 58.1
+  },
+  {
+   "rolle": "mia",
+   "emotion": "neutral",
+   "datei": "stimme/bank/mia_neutral.mp3",
+   "sha256": "e562664f63a7a1e033117a93f4d8b388399af71dd18b845a2b52129171c7a860",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Deutsche Jugendliche, weiblich, 16 Jahre, sanfte, warme und ruhige Stimme, nachdenklich und emotional, mittleres Tempo, klare deutsche Aussprache. Stimmung: natürlich, locker, im Gesprächston.",
+   "dauer_s": 10.56,
+   "synth_s": 95.8
+  },
+  {
+   "rolle": "mia",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/mia_aufgeregt.mp3",
+   "sha256": "e76c6250ed0e41185af293a84e3ad6a6986381b024922c5f6b2f117d88bb045f",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Deutsche Jugendliche, weiblich, 16 Jahre, sanfte, warme und ruhige Stimme, nachdenklich und emotional, mittleres Tempo, klare deutsche Aussprache. Stimmung: aufgeregt, begeistert, schnell und voller Energie.",
+   "dauer_s": 10.56,
+   "synth_s": 92.6
+  },
+  {
+   "rolle": "mia",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/mia_wuetend.mp3",
+   "sha256": "7368093cf14656f483e1bedd5d10fbc79e54b1d5960564d3583967dc0d83586c",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Deutsche Jugendliche, weiblich, 16 Jahre, sanfte, warme und ruhige Stimme, nachdenklich und emotional, mittleres Tempo, klare deutsche Aussprache. Stimmung: wütend, gereizt, laut und scharf.",
+   "dauer_s": 10.56,
+   "synth_s": 91.5
+  },
+  {
+   "rolle": "mia",
+   "emotion": "traurig",
+   "datei": "stimme/bank/mia_traurig.mp3",
+   "sha256": "cca0055503b8cf902a8579461fe6c5beb570158c8b657704429fb5cb9d91323d",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Deutsche Jugendliche, weiblich, 16 Jahre, sanfte, warme und ruhige Stimme, nachdenklich und emotional, mittleres Tempo, klare deutsche Aussprache. Stimmung: traurig, leise, enttäuscht, mit brüchiger Stimme.",
+   "dauer_s": 10.72,
+   "synth_s": 95.9
+  },
+  {
+   "rolle": "mia",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/mia_nervoes.mp3",
+   "sha256": "f222db8a1ab626c281eb196651877b4a71194c87c1c22cd62716377e3a837ed7",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Deutsche Jugendliche, weiblich, 16 Jahre, sanfte, warme und ruhige Stimme, nachdenklich und emotional, mittleres Tempo, klare deutsche Aussprache. Stimmung: nervös, unsicher, zögerlich und leise.",
+   "dauer_s": 7.68,
+   "synth_s": 67.7
+  },
+  {
+   "rolle": "robin",
+   "emotion": "neutral",
+   "datei": "stimme/bank/robin_neutral.mp3",
+   "sha256": "4db777880a8281b84260d84db41885f827269f4652b21fef0ee42c3faef65028",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Young friendly German teenager, curious and enthusiastic, natural casual conversation. Emotion: natural, relaxed, conversational.",
+   "dauer_s": 13.6,
+   "synth_s": 106.7
+  },
+  {
+   "rolle": "robin",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/robin_aufgeregt.mp3",
+   "sha256": "677324398529679b531fb522c548c3b0121ed6bfa67fc0221f1555cb4c0d458f",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Young friendly German teenager, curious and enthusiastic, natural casual conversation. Emotion: excited, thrilled, fast and full of energy.",
+   "dauer_s": 9.68,
+   "synth_s": 73.9
+  },
+  {
+   "rolle": "robin",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/robin_wuetend.mp3",
+   "sha256": "8988885ca82ec1a2585ff0bc887327238fc5f87871032b99b4806481ec450636",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Young friendly German teenager, curious and enthusiastic, natural casual conversation. Emotion: angry, irritated, loud and sharp.",
+   "dauer_s": 9.04,
+   "synth_s": 70.0
+  },
+  {
+   "rolle": "robin",
+   "emotion": "traurig",
+   "datei": "stimme/bank/robin_traurig.mp3",
+   "sha256": "b6a0f7a339e78bf612a820c35685340701985c66e7b3255f63082d4ca7a38bc4",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Young friendly German teenager, curious and enthusiastic, natural casual conversation. Emotion: sad, quiet, disappointed, voice slightly breaking.",
+   "dauer_s": 11.76,
+   "synth_s": 89.7
+  },
+  {
+   "rolle": "robin",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/robin_nervoes.mp3",
+   "sha256": "ce144a47e023c7411ff8d08bcba6029adf84b0559c41b7ff9295812ca2d6f5bf",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Young friendly German teenager, curious and enthusiastic, natural casual conversation. Emotion: nervous, unsure, hesitant and quiet.",
+   "dauer_s": 9.76,
+   "synth_s": 74.9
+  }
+ ]
+}
