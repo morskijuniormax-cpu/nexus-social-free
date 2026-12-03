@@ -58,8 +58,8 @@ jobs:
           from nexus.studio.produktion import _storys, besetzung_fuer
           n = 8 if "${{ github.event_name }}" == "schedule" else max(1, min(12, int("${{ inputs.anzahl }}" or 8)))
           fest = [t.strip() for t in "${{ inputs.ideen }}".split(";") if t.strip()]
-          h = json.load(open("studio_data/historie.json")) if os.path.exists("studio_data/historie.json") else {}
-          versuche = json.load(open("/tmp/v/versuche.json")) if os.path.exists("/tmp/v/versuche.json") else {}
+          h = json.load(open("studio_data/historie.json")) if os.path.exists("studio_data/historie.json") and os.path.getsize("studio_data/historie.json") else {}
+          versuche = json.load(open("/tmp/v/versuche.json")) if os.path.exists("/tmp/v/versuche.json") and os.path.getsize("/tmp/v/versuche.json") else {}
           belegt = {t.lower() for t in h.get("themen", [])} | {json.load(open(p)).get("idee", "").lower() for p in glob.glob("/tmp/q/*.json")}
           kats = _storys()["kategorien"]
           rnd = random.Random()
@@ -250,7 +250,7 @@ jobs:
           import json, glob, os
           from nexus.studio.werkstatt import als_text
           lauf = "${{ github.run_number }}"
-          versuche = json.load(open("versuche.json")) if os.path.exists("versuche.json") else {}
+          versuche = json.load(open("versuche.json")) if os.path.exists("versuche.json") and os.path.getsize("versuche.json") else {}
           neu_ok, neu_weg = [], []
           for p in sorted(glob.glob("/tmp/neu/kandidat_*.json")):
               d = json.load(open(p))
