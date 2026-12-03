@@ -1,0 +1,171 @@
+{
+ "titel": "Warum fliegen Piloten in die Wüste?",
+ "titel_varianten": [
+  "Warum sehen sich die Nazca-Linien nur aus der Luft?",
+  "Die Geheimnisse der Wüste, die nur aus der Luft sichtbar sind",
+  "Was sind die Nazca-Linien – und warum sind sie so groß?"
+ ],
+ "zeilen": [
+  {
+   "sprecher": "erzaehler",
+   "ort": "kueche",
+   "text": "Die Nazca-Linien sind nur aus der Luft sichtbar – und das, weil sie 20 km lang sind."
+  },
+  {
+   "sprecher": "robin",
+   "ort": "kueche",
+   "text": "Aber warum genau? War das ein Weg, ein Rätsel oder ein Geheimnis?"
+  },
+  {
+   "sprecher": "robin",
+   "ort": "kueche",
+   "text": "Sind das einfach Malereien auf der Erde?"
+  },
+  {
+   "sprecher": "robin",
+   "ort": "kueche",
+   "text": "Oder haben die Menschen aus der Zeit von 800 v. Chr. eine ganz andere Absicht?"
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "park",
+   "text": "Die Linien sind über 1500 Meter lang – das sind riesige Scharrbilder."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "park",
+   "text": "Sie wurden zwischen 800 v. Chr. und 600 n. Chr. angelegt."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "park",
+   "text": "Die Menschen haben Steine aufgestapft oder Gestein abgegraben."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "park",
+   "text": "Das war kein Zufall – es war ein Fruchtbarkeitsritual."
+  },
+  {
+   "sprecher": "robin",
+   "ort": "park",
+   "text": "Aber warum? Warum nicht einfach ein Bild malen?"
+  },
+  {
+   "sprecher": "erzaehler",
+   "ort": "park",
+   "text": "Weil nur aus der Luft erkennbar – und das war ihre Absicht."
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "park",
+   "text": "Die Figuren zeigen Menschen, Affen, Vögel und Walen."
+  },
+  {
+   "sprecher": "robin",
+   "ort": "park",
+   "text": "Und das alles nur aus Wüstenlack?"
+  },
+  {
+   "sprecher": "kiki",
+   "ort": "park",
+   "text": "Ja – das rote Sediment zeigt sich, wenn man es abträgt."
+  },
+  {
+   "sprecher": "erzaehler",
+   "ort": "park",
+   "text": "Folg NEXUS für mehr solche Geschichten."
+  },
+  {
+   "sprecher": "robin",
+   "ort": "park",
+   "text": "Aber warum haben die Menschen das getan? Und warum nur aus der Luft sichtbar?"
+  }
+ ],
+ "schluesselwoerter": [
+  "800 v. Chr.",
+  "600 n. Chr.",
+  "20 km",
+  "Fruchtbarkeitsritual",
+  "Wüstenlack"
+ ],
+ "beschreibung": "Die riesigen Nazca-Linien wurden als Fruchtbarkeitsrituale geschaffen. Nur aus der Luft sichtbar – ein Rätsel der Wüste.",
+ "hashtags": [
+  "#NazcaLinien",
+  "#Geheimnisse",
+  "#RätselWüste"
+ ],
+ "saetze": [
+  "Die Nazca-Linien sind nur aus der Luft sichtbar – und das, weil sie 20 km lang sind.",
+  "Aber warum genau? War das ein Weg, ein Rätsel oder ein Geheimnis?",
+  "Sind das einfach Malereien auf der Erde?",
+  "Oder haben die Menschen aus der Zeit von 800 v. Chr. eine ganz andere Absicht?",
+  "Die Linien sind über 1500 Meter lang – das sind riesige Scharrbilder.",
+  "Sie wurden zwischen 800 v. Chr. und 600 n. Chr. angelegt.",
+  "Die Menschen haben Steine aufgestapft oder Gestein abgegraben.",
+  "Das war kein Zufall – es war ein Fruchtbarkeitsritual.",
+  "Aber warum? Warum nicht einfach ein Bild malen?",
+  "Weil nur aus der Luft erkennbar – und das war ihre Absicht.",
+  "Die Figuren zeigen Menschen, Affen, Vögel und Walen.",
+  "Und das alles nur aus Wüstenlack?",
+  "Ja – das rote Sediment zeigt sich, wenn man es abträgt.",
+  "Aber warum haben die Menschen das getan? Und warum nur aus der Luft sichtbar?",
+  "Aber warum nur aus der Luft? Kein Mensch kann sie vom Boden sehen!",
+  "Weil sie über 500 km² auf einer Wüste liegen – und nur aus der Luft sichtbar sind.",
+  "Und die Pyramidenstadt Cahuáchi? Wurde das ein religiöses Zentrum?",
+  "Genau – und die Menschen nutzten unterirdische Wasserkanäle (puquios) für Bewässerung.",
+  "Folg NEXUS für mehr solche Geschichten."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "robin",
+  "robin",
+  "kiki",
+  "kiki",
+  "kiki",
+  "kiki",
+  "robin",
+  "erzaehler",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "park"
+ ],
+ "versuch": 1,
+ "pruef_fehler": [],
+ "woerter": 206,
+ "llm_aufrufe": 2,
+ "dauer_s": 234.3,
+ "quelle": {
+  "artikel": "Nazca-Linien",
+  "url": "https://de.wikipedia.org/wiki/Nazca-Linien",
+  "lizenz": "CC BY-SA 4.0 (Wikipedia, nur als Faktenquelle)"
+ }
+}

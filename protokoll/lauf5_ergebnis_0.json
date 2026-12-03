@@ -1,0 +1,118 @@
+{
+ "id": "20261203-010232-nazca-linien",
+ "thema": "Nazca-Linien",
+ "kategorie": "Rätsel und Geheimnisse",
+ "start": 1796259752.8880355,
+ "zustand": "fertig",
+ "stufen": {
+  "recherche": {
+   "start": 1796259753.1234007,
+   "dauer_s": 0.4,
+   "artikel": "Nazca-Linien",
+   "url": "https://de.wikipedia.org/wiki/Nazca-Linien"
+  },
+  "skript": {
+   "start": 1796259753.5476615,
+   "dauer_s": 234.3,
+   "woerter": 206,
+   "versuche": 1,
+   "pruef_fehler": []
+  },
+  "szenen": {
+   "start": 1796260308.8855534,
+   "dauer_s": 0.0,
+   "einstellungen": 19,
+   "bildquelle": "welt",
+   "verlaengert": 1
+  },
+  "untertitel": {
+   "start": 1796260308.8872354,
+   "dauer_s": 0.0,
+   "einblendungen": 70
+  },
+  "audio": {
+   "start": 1796260308.8892949,
+   "dauer_s": 8.7
+  },
+  "render": {
+   "start": 1796260317.59485,
+   "dauer_s": 35.0,
+   "render_s": 35.0,
+   "einstellungen": 19,
+   "preset": "veryfast"
+  },
+  "qualitaet": {
+   "start": 1796260352.6153698,
+   "dauer_s": 4.6,
+   "bestanden": true,
+   "versuch": 1
+  }
+ },
+ "fortschritt": {
+  "render": 100
+ },
+ "datei": "/home/runner/work/nexus-social-free/nexus-social-free/studio_data/fertig/20261203-010232-nazca-linien.mp4",
+ "gesamt_s": 604.4,
+ "dauer_video_s": 83.93,
+ "stimme_teile": [
+  {
+   "teil": 3,
+   "audio_s": 8.7,
+   "synth_s": 147.3,
+   "modell_laden_s": 18.4
+  },
+  {
+   "teil": 4,
+   "audio_s": 13.5,
+   "synth_s": 153.4,
+   "modell_laden_s": 15.4
+  },
+  {
+   "teil": 1,
+   "audio_s": 14.1,
+   "synth_s": 200.5,
+   "modell_laden_s": 18.4
+  },
+  {
+   "teil": 5,
+   "audio_s": 12.2,
+   "synth_s": 156.6,
+   "modell_laden_s": 17.0
+  },
+  {
+   "teil": 2,
+   "audio_s": 13.1,
+   "synth_s": 182.7,
+   "modell_laden_s": 8.2
+  },
+  {
+   "teil": 0,
+   "audio_s": 12.2,
+   "synth_s": 204.4,
+   "modell_laden_s": 18.7
+  }
+ ],
+ "bild_teile": [
+  {
+   "teil": 2,
+   "bilder": 1108,
+   "render_s": 199.3,
+   "s_pro_bild_wand": 0.18,
+   "prozesse": 4
+  },
+  {
+   "teil": 1,
+   "bilder": 1108,
+   "render_s": 222.0,
+   "s_pro_bild_wand": 0.2,
+   "prozesse": 4
+  },
+  {
+   "teil": 0,
+   "bilder": 1211,
+   "render_s": 215.6,
+   "s_pro_bild_wand": 0.178,
+   "prozesse": 4
+  }
+ ]
+}

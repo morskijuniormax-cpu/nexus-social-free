@@ -1,0 +1,102 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,0,0,1,6,3,2,80,80,430,1
+Style: Name,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,1,0,1,5,2,2,80,80,560,1
+Style: Titel,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00141414,&HB4000000,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.10,0:00:03.20,Titel,,0,0,0,,{\fad(200,300)}Warum fliegen Piloten in die Wüste?
+Dialogue: 2,0:00:00.15,0:00:01.56,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Die {\k83}Nazca-Linien {\k32}sind
+Dialogue: 2,0:00:01.56,0:00:02.65,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}nur {\k26}aus {\k26}der {\k32}Luft
+Dialogue: 2,0:00:02.65,0:00:03.94,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k58}sichtbar {\k13}– {\k26}und {\k32}das,
+Dialogue: 2,0:00:03.94,0:00:04.90,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k32}weil {\k26}sie {\k19}20 {\k19}km
+Dialogue: 2,0:00:04.90,0:00:05.61,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k32}lang {\k39}sind.
+Dialogue: 1,0:00:06.21,0:00:10.76,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:06.21,0:00:07.45,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k34}Aber {\k41}warum {\k48}genau?
+Dialogue: 2,0:00:07.45,0:00:08.62,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}War {\k28}das {\k28}ein {\k34}Weg,
+Dialogue: 2,0:00:08.62,0:00:10.00,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}ein {\k48}Rätsel {\k34}oder {\k28}ein
+Dialogue: 2,0:00:10.00,0:00:10.76,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k76}Geheimnis?
+Dialogue: 1,0:00:11.04,0:00:13.20,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:11.04,0:00:11.94,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Sind {\k21}das {\k42}einfach
+Dialogue: 2,0:00:11.94,0:00:12.89,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k53}Malereien {\k21}auf {\k21}der
+Dialogue: 2,0:00:12.89,0:00:13.20,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k32}Erde?
+Dialogue: 1,0:00:13.48,0:00:18.41,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:13.48,0:00:14.42,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Oder {\k37}haben {\k25}die
+Dialogue: 2,0:00:14.42,0:00:15.79,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}Menschen {\k25}aus {\k25}der {\k31}Zeit
+Dialogue: 2,0:00:15.79,0:00:16.48,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}von {\k25}800 {\k19}v.
+Dialogue: 2,0:00:16.48,0:00:17.85,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Chr. {\k31}eine {\k31}ganz {\k44}andere
+Dialogue: 2,0:00:17.85,0:00:18.41,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}Absicht?
+Dialogue: 1,0:00:19.01,0:00:23.90,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:19.01,0:00:20.48,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Die {\k49}Linien {\k35}sind {\k35}über
+Dialogue: 2,0:00:20.48,0:00:21.74,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}1500 {\k42}Meter {\k35}lang {\k14}–
+Dialogue: 2,0:00:21.74,0:00:22.92,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}das {\k35}sind {\k56}riesige
+Dialogue: 2,0:00:22.92,0:00:23.90,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k98}Scharrbilder.
+Dialogue: 1,0:00:24.18,0:00:28.46,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:24.18,0:00:25.66,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}Sie {\k52}wurden {\k66}zwischen
+Dialogue: 2,0:00:25.66,0:00:26.18,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}800 {\k22}v.
+Dialogue: 2,0:00:26.18,0:00:27.36,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k37}Chr. {\k30}und {\k30}600 {\k22}n.
+Dialogue: 2,0:00:27.36,0:00:28.46,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k37}Chr. {\k74}angelegt.
+Dialogue: 1,0:00:28.74,0:00:31.91,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:28.74,0:00:29.70,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}Die {\k45}Menschen {\k30}haben
+Dialogue: 2,0:00:29.70,0:00:30.65,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}Steine {\k60}aufgestapft
+Dialogue: 2,0:00:30.65,0:00:31.31,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}oder {\k40}Gestein
+Dialogue: 2,0:00:31.31,0:00:31.91,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k60}abgegraben.
+Dialogue: 1,0:00:32.19,0:00:35.45,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:32.19,0:00:33.38,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}Das {\k24}war {\k30}kein {\k41}Zufall
+Dialogue: 2,0:00:33.38,0:00:34.15,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k12}– {\k18}es {\k24}war {\k24}ein
+Dialogue: 2,0:00:34.15,0:00:35.45,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k130\1c&H0000E1FF&\fs90}Fruchtbarkeitsritual.{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:36.05,0:00:39.38,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:36.05,0:00:36.88,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}Aber {\k49}warum?
+Dialogue: 2,0:00:36.88,0:00:38.27,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}Warum {\k42}nicht {\k56}einfach
+Dialogue: 2,0:00:38.27,0:00:39.38,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}ein {\k35}Bild {\k49}malen?
+Dialogue: 2,0:00:39.98,0:00:40.92,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Weil {\k22}nur {\k22}aus {\k22}der
+Dialogue: 2,0:00:40.92,0:00:42.07,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Luft {\k55}erkennbar {\k11}– {\k22}und
+Dialogue: 2,0:00:42.07,0:00:43.28,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}das {\k22}war {\k28}ihre {\k50}Absicht.
+Dialogue: 1,0:00:43.88,0:00:47.26,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:43.88,0:00:45.09,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}Die {\k51}Figuren {\k45}zeigen
+Dialogue: 2,0:00:45.09,0:00:46.18,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k64}Menschen, {\k45}Affen,
+Dialogue: 2,0:00:46.18,0:00:47.26,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k38}Vögel {\k25}und {\k45}Walen.
+Dialogue: 1,0:00:47.86,0:00:50.05,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:47.86,0:00:49.02,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Und {\k26}das {\k39}alles {\k26}nur
+Dialogue: 2,0:00:49.02,0:00:50.05,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}aus {\k77\1c&H0000E1FF&\fs90}Wüstenlack?{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:50.65,0:00:53.80,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:00:50.65,0:00:51.44,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k17}Ja {\k11}– {\k22}das {\k28}rote
+Dialogue: 2,0:00:51.44,0:00:52.62,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k51}Sediment {\k34}zeigt {\k34}sich,
+Dialogue: 2,0:00:52.62,0:00:53.80,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}wenn {\k22}man {\k17}es {\k51}abträgt.
+Dialogue: 1,0:00:54.40,0:00:58.80,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:54.40,0:00:55.58,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Aber {\k34}warum {\k34}haben {\k23}die
+Dialogue: 2,0:00:55.58,0:00:56.71,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k51}Menschen {\k23}das {\k40}getan?
+Dialogue: 2,0:00:56.71,0:00:57.73,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}Und {\k34}warum {\k23}nur {\k23}aus
+Dialogue: 2,0:00:57.73,0:00:58.80,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}der {\k28}Luft {\k56}sichtbar?
+Dialogue: 1,0:00:59.08,0:01:03.06,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:59.08,0:01:00.21,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}Aber {\k36}warum {\k24}nur {\k24}aus
+Dialogue: 2,0:01:00.21,0:01:00.80,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}der {\k36}Luft?
+Dialogue: 2,0:01:00.80,0:01:02.05,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}Kein {\k42}Mensch {\k30}kann {\k24}sie
+Dialogue: 2,0:01:02.05,0:01:03.06,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}vom {\k36}Boden {\k42}sehen!
+Dialogue: 1,0:01:03.66,0:01:08.82,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:01:03.66,0:01:04.78,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Weil {\k25}sie {\k31}über {\k25}500
+Dialogue: 2,0:01:04.78,0:01:06.02,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}km² {\k25}auf {\k37}einer {\k37}Wüste
+Dialogue: 2,0:01:06.02,0:01:07.08,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}liegen {\k12}– {\k25}und {\k25}nur
+Dialogue: 2,0:01:07.08,0:01:08.45,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}aus {\k25}der {\k31}Luft {\k56}sichtbar
+Dialogue: 2,0:01:08.45,0:01:08.82,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k37}sind.
+Dialogue: 1,0:01:09.42,0:01:14.19,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:01:09.42,0:01:11.06,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Und {\k28}die {\k107}Pyramidenstadt
+Dialogue: 2,0:01:11.06,0:01:12.48,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k71}Cahuáchi? {\k43}Wurde {\k28}das
+Dialogue: 2,0:01:12.48,0:01:13.55,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}ein {\k78}religiöses
+Dialogue: 2,0:01:13.55,0:01:14.19,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k64}Zentrum?
+Dialogue: 1,0:01:14.79,0:01:20.18,Name,,0,0,0,,{\fad(60,60)\1c&H0000A5FF&}KIKI
+Dialogue: 2,0:01:14.79,0:01:15.78,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k37}Genau {\k12}– {\k25}und {\k25}die
+Dialogue: 2,0:01:15.78,0:01:16.83,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}Menschen {\k50}nutzten
+Dialogue: 2,0:01:16.83,0:01:17.70,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k87}unterirdische
+Dialogue: 2,0:01:17.70,0:01:19.13,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k81}Wasserkanäle {\k62}(puquios)
+Dialogue: 2,0:01:19.13,0:01:20.18,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}für {\k81}Bewässerung.
+Dialogue: 2,0:01:20.78,0:01:21.82,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Folg {\k31}NEXUS {\k21}für {\k26}mehr
+Dialogue: 2,0:01:21.82,0:01:22.86,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}solche {\k68}Geschichten.

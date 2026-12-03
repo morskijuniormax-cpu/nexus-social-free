@@ -1,0 +1,541 @@
+[
+ {
+  "i": 0,
+  "text": "Die Nazca-Linien sind nur aus der Luft sichtbar – und das, weil sie 20 km lang sind.",
+  "sprecher": "erzaehler",
+  "ort": "kueche",
+  "dauer": 8.691,
+  "anim": "winken",
+  "einstellungen": [
+   [
+    0.0,
+    2.402078517967687,
+    "zweier",
+    0.23198112709949215
+   ],
+   [
+    2.402078517967687,
+    4.539509855908607,
+    "totale",
+    0.6547682751887368
+   ],
+   [
+    4.539509855908607,
+    6.728706060211027,
+    "zweier",
+    0.3044638591744252
+   ],
+   [
+    6.728706060211027,
+    8.691,
+    "totale",
+    0.2151916182508371
+   ]
+  ],
+  "welt_seed": 58447
+ },
+ {
+  "i": 1,
+  "text": "Aber warum genau? War das ein Weg, ein Rätsel oder ein Geheimnis?",
+  "sprecher": "robin",
+  "ort": "kueche",
+  "dauer": 6.517,
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.9372164948811634,
+    "schulter",
+    0.6740313671149329
+   ],
+   [
+    1.9372164948811634,
+    4.710390972578814,
+    "halbnah",
+    0.4379432051876131
+   ],
+   [
+    4.710390972578814,
+    6.517,
+    "nah",
+    0.37371111088726405
+   ]
+  ],
+  "welt_seed": 58447
+ },
+ {
+  "i": 2,
+  "text": "Sind das einfach Malereien auf der Erde?",
+  "sprecher": "robin",
+  "ort": "kueche",
+  "dauer": 4.343,
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.298702578430806,
+    "halbnah",
+    0.3125930433882137
+   ],
+   [
+    2.298702578430806,
+    4.343,
+    "zweier",
+    0.11078715724502175
+   ]
+  ],
+  "welt_seed": 58447
+ },
+ {
+  "i": 3,
+  "text": "Oder haben die Menschen aus der Zeit von 800 v. Chr. eine ganz andere Absicht?",
+  "sprecher": "robin",
+  "ort": "kueche",
+  "dauer": 7.822,
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    1.825232092778541,
+    "zweier",
+    0.3264284359671358
+   ],
+   [
+    1.825232092778541,
+    3.7664473514561987,
+    "nah",
+    0.472989333318788
+   ],
+   [
+    3.7664473514561987,
+    6.361227195925741,
+    "zweier",
+    0.1116057037498217
+   ],
+   [
+    6.361227195925741,
+    7.822,
+    "schulter",
+    0.7387625616165311
+   ]
+  ],
+  "welt_seed": 58447
+ },
+ {
+  "i": 4,
+  "text": "Die Linien sind über 1500 Meter lang – das sind riesige Scharrbilder.",
+  "sprecher": "kiki",
+  "ort": "park",
+  "dauer": 6.517,
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.600457906234162,
+    "unten",
+    0.15684728558224736
+   ],
+   [
+    2.600457906234162,
+    5.27456480745413,
+    "halbnah",
+    0.9123702111877727
+   ],
+   [
+    5.27456480745413,
+    6.517,
+    "unten",
+    0.39554648969237927
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 5,
+  "text": "Sie wurden zwischen 800 v. Chr. und 600 n. Chr. angelegt.",
+  "sprecher": "kiki",
+  "ort": "park",
+  "dauer": 6.083,
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.0230115067408843,
+    "halbnah",
+    0.7249683128028777
+   ],
+   [
+    2.0230115067408843,
+    3.8043404555882177,
+    "zweier",
+    0.3571664882824913
+   ],
+   [
+    3.8043404555882177,
+    6.083,
+    "nah",
+    0.6036228488182462
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 6,
+  "text": "Die Menschen haben Steine aufgestapft oder Gestein abgegraben.",
+  "sprecher": "kiki",
+  "ort": "park",
+  "dauer": 4.778,
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.7757029995585807,
+    "nah",
+    0.17227441355572048
+   ],
+   [
+    2.7757029995585807,
+    4.778,
+    "unten",
+    0.9419355717574475
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 7,
+  "text": "Das war kein Zufall – es war ein Fruchtbarkeitsritual.",
+  "sprecher": "kiki",
+  "ort": "park",
+  "dauer": 5.213,
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6036027675025084,
+    "halbnah",
+    0.42230414997754995
+   ],
+   [
+    1.6036027675025084,
+    4.22438206340393,
+    "unten",
+    0.10128875863052555
+   ],
+   [
+    4.22438206340393,
+    5.213,
+    "halbnah",
+    0.9205398247556794
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 8,
+  "text": "Aber warum? Warum nicht einfach ein Bild malen?",
+  "sprecher": "robin",
+  "ort": "park",
+  "dauer": 4.778,
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    2.330090805592338,
+    "nah",
+    0.4259371592211605
+   ],
+   [
+    2.330090805592338,
+    4.778,
+    "schulter",
+    0.44003264570710265
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 9,
+  "text": "Weil nur aus der Luft erkennbar – und das war ihre Absicht.",
+  "sprecher": "erzaehler",
+  "ort": "park",
+  "dauer": 6.517,
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6218390841752253,
+    "vogel",
+    0.8483228320187112
+   ],
+   [
+    1.6218390841752253,
+    3.964342939877823,
+    "fahrt",
+    0.7772331752641057
+   ],
+   [
+    3.964342939877823,
+    6.517,
+    "totale",
+    0.5839269033748222
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 10,
+  "text": "Die Figuren zeigen Menschen, Affen, Vögel und Walen.",
+  "sprecher": "kiki",
+  "ort": "park",
+  "dauer": 4.778,
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.358543968068024,
+    "unten",
+    0.06812318153902541
+   ],
+   [
+    2.358543968068024,
+    4.778,
+    "halbnah",
+    0.53140330741303
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 11,
+  "text": "Und das alles nur aus Wüstenlack?",
+  "sprecher": "robin",
+  "ort": "park",
+  "dauer": 3.909,
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.7585850828364935,
+    "halbnah",
+    0.6228783136887597
+   ],
+   [
+    1.7585850828364935,
+    3.909,
+    "schulter",
+    0.25099846219433364
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 12,
+  "text": "Ja – das rote Sediment zeigt sich, wenn man es abträgt.",
+  "sprecher": "kiki",
+  "ort": "park",
+  "dauer": 6.083,
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.7196113945010747,
+    "nah",
+    0.7299382717195405
+   ],
+   [
+    1.7196113945010747,
+    4.267793451584496,
+    "halbnah",
+    0.786450796851218
+   ],
+   [
+    4.267793451584496,
+    6.083,
+    "schulter",
+    0.3790626207107318
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 13,
+  "text": "Aber warum haben die Menschen das getan? Und warum nur aus der Luft sichtbar?",
+  "sprecher": "robin",
+  "ort": "park",
+  "dauer": 7.387,
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.6623394838547525,
+    "zweier",
+    0.21723026182565053
+   ],
+   [
+    1.6623394838547525,
+    3.3382446988648757,
+    "unten",
+    0.8544604684939325
+   ],
+   [
+    3.3382446988648757,
+    5.089427600553518,
+    "zweier",
+    0.859477004025766
+   ],
+   [
+    5.089427600553518,
+    7.387,
+    "schulter",
+    0.5244365659897531
+   ]
+  ],
+  "welt_seed": 58248
+ },
+ {
+  "i": 14,
+  "text": "Aber warum nur aus der Luft? Kein Mensch kann sie vom Boden sehen!",
+  "sprecher": "robin",
+  "ort": "wohnzimmer",
+  "dauer": 6.952,
+  "anim": "staunen",
+  "einstellungen": [
+   [
+    0.0,
+    1.8403384756826688,
+    "unten",
+    0.39354985128111264
+   ],
+   [
+    1.8403384756826688,
+    4.20514098237037,
+    "halbnah",
+    0.48132146264511777
+   ],
+   [
+    4.20514098237037,
+    5.917302926081638,
+    "zweier",
+    0.9411081765781725
+   ],
+   [
+    5.917302926081638,
+    6.952,
+    "unten",
+    0.45364767594135413
+   ]
+  ],
+  "welt_seed": 58922
+ },
+ {
+  "i": 15,
+  "text": "Weil sie über 500 km² auf einer Wüste liegen – und nur aus der Luft sichtbar sind.",
+  "sprecher": "kiki",
+  "ort": "wohnzimmer",
+  "dauer": 8.691,
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.3570926521515645,
+    "unten",
+    0.45988212537289874
+   ],
+   [
+    2.3570926521515645,
+    3.9728719367863166,
+    "schulter",
+    0.41622710629598514
+   ],
+   [
+    3.9728719367863166,
+    6.572131169743718,
+    "nah",
+    0.24053042314420692
+   ],
+   [
+    6.572131169743718,
+    8.691,
+    "zweier",
+    0.7006663115749162
+   ]
+  ],
+  "welt_seed": 58922
+ },
+ {
+  "i": 16,
+  "text": "Und die Pyramidenstadt Cahuáchi? Wurde das ein religiöses Zentrum?",
+  "sprecher": "robin",
+  "ort": "wohnzimmer",
+  "dauer": 5.213,
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    2.6026058512943835,
+    "halbnah",
+    0.14385306873990356
+   ],
+   [
+    2.6026058512943835,
+    5.213,
+    "schulter",
+    0.6620814630317965
+   ]
+  ],
+  "welt_seed": 58922
+ },
+ {
+  "i": 17,
+  "text": "Genau – und die Menschen nutzten unterirdische Wasserkanäle (puquios) für Bewässerung.",
+  "sprecher": "kiki",
+  "ort": "wohnzimmer",
+  "dauer": 6.083,
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.618926675238132,
+    "zweier",
+    0.5204963890069153
+   ],
+   [
+    1.618926675238132,
+    3.7000981153191175,
+    "schulter",
+    0.8656286894170453
+   ],
+   [
+    3.7000981153191175,
+    6.083,
+    "unten",
+    0.32859767616859814
+   ]
+  ],
+  "welt_seed": 58922
+ },
+ {
+  "i": 18,
+  "text": "Folg NEXUS für mehr solche Geschichten.",
+  "sprecher": "erzaehler",
+  "ort": "park",
+  "dauer": 3.909,
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    2.7176272097286196,
+    "fahrt",
+    0.20325350006017928
+   ],
+   [
+    2.7176272097286196,
+    3.909,
+    "vogel",
+    0.1748096052127247
+   ]
+  ],
+  "welt_seed": 58248
+ }
+]

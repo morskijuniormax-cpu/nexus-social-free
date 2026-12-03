@@ -1,0 +1,57 @@
+{
+ "id": "20261203-010232-nazca-linien",
+ "thema": "Nazca-Linien",
+ "kategorie": "Rätsel und Geheimnisse",
+ "start": 1796259752.8880355,
+ "zustand": "fertig",
+ "stufen": {
+  "recherche": {
+   "start": 1796259753.1234007,
+   "dauer_s": 0.4,
+   "artikel": "Nazca-Linien",
+   "url": "https://de.wikipedia.org/wiki/Nazca-Linien"
+  },
+  "skript": {
+   "start": 1796259753.5476615,
+   "dauer_s": 234.3,
+   "woerter": 206,
+   "versuche": 1,
+   "pruef_fehler": []
+  },
+  "szenen": {
+   "start": 1796260308.8855534,
+   "dauer_s": 0.0,
+   "einstellungen": 19,
+   "bildquelle": "welt",
+   "verlaengert": 1
+  },
+  "untertitel": {
+   "start": 1796260308.8872354,
+   "dauer_s": 0.0,
+   "einblendungen": 70
+  },
+  "audio": {
+   "start": 1796260308.8892949,
+   "dauer_s": 8.7
+  },
+  "render": {
+   "start": 1796260317.59485,
+   "dauer_s": 35.0,
+   "render_s": 35.0,
+   "einstellungen": 19,
+   "preset": "veryfast"
+  },
+  "qualitaet": {
+   "start": 1796260352.6153698,
+   "dauer_s": 4.6,
+   "bestanden": true,
+   "versuch": 1
+  }
+ },
+ "fortschritt": {
+  "render": 100
+ },
+ "datei": "/home/runner/work/nexus-social-free/nexus-social-free/studio_data/fertig/20261203-010232-nazca-linien.mp4",
+ "gesamt_s": 604.4,
+ "dauer_video_s": 83.93
+}
