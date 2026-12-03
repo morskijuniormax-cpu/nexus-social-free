@@ -20,10 +20,10 @@ on:
         default: ""
       stimm_teile:
         description: "Runner je Video für die Stimme (Qwen3 auf CPU ist langsam → verteilt)"
-        default: "6"
+        default: "8"
       bild_teile:
         description: "Runner je Video für das 3D-Bild (Blockfiguren-Welt, parallel zur Stimme)"
-        default: "3"
+        default: "4"
 
 permissions:
   contents: read
@@ -55,10 +55,17 @@ jobs:
         run: |
           mkdir -p studio_data
           git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > studio_data/historie.json || echo "keine Historie"
+      - name: Fertige Drehbücher aus der Werkstatt (Branch nexus-drehbuch)
+        run: |
+          mkdir -p /tmp/q
+          if git fetch -q --depth 1 origin nexus-drehbuch; then
+            for f in $(git ls-tree --name-only FETCH_HEAD warteschlange/ 2>/dev/null); do git show "FETCH_HEAD:$f" > "/tmp/q/$(basename "$f")"; done
+          fi
+          ls /tmp/q | wc -l
       - id: m
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
+          import json, glob, os
           from nexus.studio.produktion import thema_waehlen, kategorie_von, story_waehlen, besetzung_fuer
           from nexus.studio.config import tagesplan
           if "${{ github.event_name }}" == "schedule":
@@ -71,20 +78,28 @@ jobs:
           print("aktiv=" + ("true" if n else "false"))
           if not n:
               raise SystemExit(0)
-          k = max(1, min(8, int("${{ inputs.stimm_teile }}" or 6)))
+          k = max(1, min(10, int("${{ inputs.stimm_teile }}" or 8)))
           fest = [t.strip() for t in "${{ inputs.themen }}".split(";") if t.strip()]
           res, belegt = [], set()
+          h = json.load(open("studio_data/historie.json")) if os.path.exists("studio_data/historie.json") else {}
+          benutzt = set(h.get("drehbuecher", []))
+          queue = [json.load(open(p)) for p in sorted(glob.glob("/tmp/q/*.json"), key=os.path.getmtime)]
+          queue = [d for d in queue if d.get("id") not in benutzt and not d.get("pruef_fehler") and d.get("saetze")]
           for i in range(n):
-              if modus == "story":
+              db = ""
+              if modus == "story" and i >= len(fest) and queue:   # bevorzugt: fertiges, lektoriertes Drehbuch
+                  d = queue.pop(0)
+                  t, kat, bes, db = d["idee"], d.get("kategorie", "Story"), d.get("besetzung", []), d["id"]
+              elif modus == "story":
                   t, kat, bes = (fest[i], "Eigene Idee", besetzung_fuer(fest[i], i)) if i < len(fest) else story_waehlen(belegt, i)
               else:
                   (t, kat), bes = ((fest[i], kategorie_von(fest[i])) if i < len(fest) else thema_waehlen(belegt)), []
               belegt.add(t)
               res.append({"nr": i, "thema": t, "kategorie": kat, "modus": modus, "besetzung": ",".join(bes),
-                          "kurz": " ".join(t.split()[:6])})
+                          "kurz": " ".join(t.split()[:6]), "drehbuch": db})
           print("videos=" + json.dumps({"include": res}, ensure_ascii=False))
           print("teile=" + json.dumps({"include": [{"nr": v["nr"], "teil": t, "von": k} for v in res for t in range(k)]}))
-          b = max(1, min(6, int("${{ inputs.bild_teile }}" or 3)))
+          b = max(1, min(8, int("${{ inputs.bild_teile }}" or 4)))
           print("welt=" + json.dumps({"include": [{"nr": v["nr"], "teil": t, "von": b} for v in res for t in range(b)]}))
           PY
 
@@ -103,11 +118,13 @@ jobs:
         with:
           python-version: "3.11"
       - name: Cache LLM
+        if: matrix.drehbuch == ''
         uses: actions/cache@v4
         with:
           path: llm
           key: llm-ubuntu-x64-${{ env.LLM_FILE }}-v2
       - name: llama.cpp + Qwen3-4B-Instruct (Apache 2.0)
+        if: matrix.drehbuch == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -144,8 +161,13 @@ jobs:
           curl -sf http://127.0.0.1:8080/health && echo " LLM bereit nach $(( $(date +%s) - T0 )) s"
       - name: Skript – ${{ matrix.kurz }}
         run: |
-          JD=$(python -m nexus.studio job-neu --thema "${{ matrix.thema }}" --kategorie "${{ matrix.kategorie }}" --modus "${{ matrix.modus }}" --besetzung "${{ matrix.besetzung }}")
-          python -m nexus.studio skript --job "$JD" || (tail -n 30 llm.log; exit 1)
+          DB=""
+          if [ -n "${{ matrix.drehbuch }}" ]; then
+            git fetch -q --depth 1 origin nexus-drehbuch && git show "FETCH_HEAD:warteschlange/${{ matrix.drehbuch }}.json" > /tmp/drehbuch.json && DB=/tmp/drehbuch.json
+            echo "Drehbuch aus der Werkstatt: ${{ matrix.drehbuch }}"
+          fi
+          JD=$(python -m nexus.studio job-neu --thema "${{ matrix.thema }}" --kategorie "${{ matrix.kategorie }}" --modus "${{ matrix.modus }}" --besetzung "${{ matrix.besetzung }}" --drehbuch "$DB")
+          python -m nexus.studio skript --job "$JD" || (tail -n 30 llm.log 2>/dev/null; exit 1)
           mkdir -p out && cp -r "$JD" out/
       - uses: actions/upload-artifact@v4
         with:
@@ -352,6 +374,10 @@ jobs:
           rows = []
           for p in sorted(glob.glob("protokoll/lauf*_ergebnis_*.json")):
               j = json.load(open(p))
+              if j.get("drehbuch_id") and j.get("zustand") in ("fertig", "abgelehnt"):
+                  h.setdefault("drehbuecher", [])
+                  if j["drehbuch_id"] not in h["drehbuecher"]:
+                      h["drehbuecher"].append(j["drehbuch_id"])
               if j.get("zustand") == "fertig" and j["thema"].lower() not in h["themen"]:
                   h["themen"].append(j["thema"].lower()); h["letzte_kategorien"] = (h["letzte_kategorien"] + [j.get("kategorie")])[-3:]
               datei = os.path.basename(j.get("datei", "") or "")
