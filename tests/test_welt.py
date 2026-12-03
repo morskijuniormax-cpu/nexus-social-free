@@ -134,6 +134,30 @@ def test_bewertung_modell_kann_sich_nicht_selbst_freigeben():
     assert auswerten({"noten": {"hook": "x"}}, [], [])["entscheidung"] == "verworfen"
 
 
+def test_bewertung_streicht_maengel_ohne_woertliches_zitat_und_kombiniert_zwei_richter():
+    from nexus.studio.bewertung import auswerten, kombiniere
+    d = _story([("lea", "Woher kannst du bitte unsere Choreo?"), ("can", "Ich hab eure Proben gefilmt, schon vergessen?")])
+    alle8 = {k: 8 for k in ("hook", "logik", "figuren", "konflikt", "dialog", "wendung", "ende", "straffheit")}
+    v = {"was_ist_passiert": "x", "wer_ist_verantwortlich": "Can", "motiv": "Geld", "offene_fragen": []}
+    erfunden = {"zeilen": "07-09", "kriterium": "logik", "problem": "unklar, woher er die Choreo kennt", "schwere": "schwer"}
+    belegt = {"zeile": 2, "zitat": "eure Proben gefilmt", "kriterium": "dialog", "problem": "etwas steif", "schwere": "mittel"}
+    b = auswerten({"noten": alle8, "urteil": "freigeben", "maengel": [erfunden, belegt], "verstaendnis": v}, [], [], d)
+    assert b["maengel_unbelegt"] == [erfunden] and b["maengel"] == [belegt]
+    assert b["noten"]["logik"] == 8 and b["noten"]["dialog"] == 7 and b["bestanden"]
+    # Zitat muss wörtlich im Text stehen und mind. 3 Wörter haben
+    for z in ("Proben", "Ich hab eure Videos gefilmt"):
+        b = auswerten({"noten": alle8, "urteil": "x", "maengel": [{**erfunden, "zitat": z}], "verstaendnis": v}, [], [], d)
+        assert b["noten"]["logik"] == 8
+    # zwei Richter: Mittelwert, gleiche Schwelle; ein strenger Richter kann die Freigabe verhindern
+    gut = auswerten({"noten": alle8, "urteil": "freigeben", "maengel": [], "verstaendnis": v}, [], [], d)
+    streng = auswerten({"noten": {**alle8, "logik": 5}, "urteil": "ueberarbeiten", "maengel": [], "verstaendnis": v}, [], [], d)
+    k = kombiniere(gut, streng, [])
+    assert k["noten"]["logik"] == 6.5 and not k["bestanden"] and k["kombiniert"]
+    assert kombiniere(gut, gut, [])["bestanden"]
+    assert not kombiniere(gut, {**gut, "modell_urteil": "verwerfen"}, [])["bestanden"]
+    assert not kombiniere(gut, gut, ["zu kurz"])["bestanden"]
+
+
 def test_harte_pruefungen_finden_fuellzeilen_slang_und_fastwiederholungen():
     from nexus.studio.bewertung import harte_pruefungen
     z = [("erzaehler", "Der Zettel war wieder da.")] + [("lea", "Das ist so wild, Digga!"), ("can", "Ja."), ("lea", "Wild, Digga, echt wild!"),

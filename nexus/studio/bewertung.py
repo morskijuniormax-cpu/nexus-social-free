@@ -108,8 +108,11 @@ Arbeite in dieser Reihenfolge:
    - "motiv": warum
    - "wendung": die Überraschung (oder "keine")
    - "offene_fragen": Liste von Unklarheiten, die NICHT als bewusster Cliffhanger gemeint sind (leere Liste, wenn keine)
-3. "maengel": ALLE Schwächen mit Zeilennummern. Mindestens 3 – auch gute Texte haben Schwächen.
-   Jeder Mangel: {{"zeilen": "07-09", "kriterium": eines von {krit}, "problem": "...", "schwere": "leicht|mittel|schwer"}}
+3. "maengel": ALLE Schwächen. Mindestens 3 – auch gute Texte haben Schwächen.
+   Jeder Mangel: {{"zeile": <Nummer der betroffenen Zeile>, "zitat": "<3 bis 10 Wörter, WÖRTLICH aus dieser Zeile kopiert>",
+   "kriterium": eines von {krit}, "problem": "...", "schwere": "leicht|mittel|schwer"}}
+   Ein Mangel ohne wörtliches Zitat aus dem Drehbuch wird automatisch gestrichen. Bevor du behauptest, etwas sei unklar
+   oder fehle, lies das ganze Drehbuch noch einmal: Steht die Antwort in einer anderen Zeile, ist es kein Mangel.
    "schwer" = macht die Geschichte unlogisch, langweilig oder peinlich.
 4. "noten": je Kriterium eine ganze Zahl 1-10, passend zu deinen Mängeln:
    - hook: 3 = neutrale Beschreibung, 6 = interessant, aber vorhersehbar, 9 = man MUSS weiterschauen
@@ -148,7 +151,20 @@ def _json(raw: str) -> dict:
     return json.loads(m.group(0) if m else raw)
 
 
-def auswerten(urteil: dict, fehler: list[str], hinweise: list[dict]) -> dict:
+def _norm(t: str) -> str:
+    return " ".join(re.findall(r"[a-zäöüß0-9]+", str(t).lower()))
+
+
+def zitat_belegt(m: dict, d: dict) -> bool:
+    """Ein Mangel zählt nur, wenn sein Zitat (≥ 3 Wörter) wörtlich im Drehbuch steht – gegen abgeschriebene
+    Beispielzeilen und erfundene Kritik des Richters."""
+    z = _norm(m.get("zitat", ""))
+    if len(z.split()) < 3:
+        return False
+    return any(z in _norm(t) for t in d.get("saetze") or [])
+
+
+def auswerten(urteil: dict, fehler: list[str], hinweise: list[dict], d: dict | None = None) -> dict:
     """Endnote aus den Modellantworten + Code-Befunden. Das Modell kann sich die Freigabe nicht selbst geben."""
     roh = urteil.get("noten") or {}
     noten = {}
@@ -158,7 +174,16 @@ def auswerten(urteil: dict, fehler: list[str], hinweise: list[dict]) -> dict:
         except (TypeError, ValueError):
             noten[k] = 1
     gruende = []
-    maengel = [m for m in urteil.get("maengel") or [] if isinstance(m, dict)]
+    maengel, unbelegt = [], []
+    for m in urteil.get("maengel") or []:
+        if not isinstance(m, dict):
+            continue
+        if d is not None and not zitat_belegt(m, d):
+            unbelegt.append(m)
+        else:
+            maengel.append(m)
+    if unbelegt:
+        gruende.append(f"{len(unbelegt)} Mangel/Mängel ohne wörtliches Zitat gestrichen")
     for m in maengel:
         k = str(m.get("kriterium", "")).lower().strip()
         if k not in noten:
@@ -196,11 +221,12 @@ def auswerten(urteil: dict, fehler: list[str], hinweise: list[dict]) -> dict:
     return {"noten": noten, "gesamt": gesamt, "bestanden": bestanden, "entscheidung": entscheidung,
             "modell_noten": {k: roh.get(k) for k in KRITERIEN}, "modell_urteil": urteil.get("urteil"),
             "abzuege": gruende, "code_fehler": fehler, "code_hinweise": hinweise, "maengel": maengel,
+            "maengel_unbelegt": unbelegt,
             "verstaendnis": v, "zusammenfassung": urteil.get("zusammenfassung"),
             "anweisungen": [a for a in urteil.get("anweisungen") or [] if isinstance(a, str)]}
 
 
-def bewerte(d: dict, modell: str = "", versuche: int = 2) -> dict:
+def bewerte(d: dict, modell: str = "", versuche: int = 2, zweit: bool = False) -> dict:
     """Vollständige Bewertung (Code + fremdes Modell am LLM-Server). Ergebnis in d['bewertung']."""
     import time
     from .skript import WOERTER_STORY, _chat
@@ -221,11 +247,41 @@ def bewerte(d: dict, modell: str = "", versuche: int = 2) -> dict:
     if not urteil:
         urteil = {"noten": {}, "urteil": "verwerfen", "maengel": [], "zusammenfassung": "Bewertung fehlgeschlagen"}
         fehler = fehler + ["Bewertung fehlgeschlagen (kein gültiges JSON)"]
-    b = auswerten(urteil, fehler, hinweise)
+    b = auswerten(urteil, fehler, hinweise, d)
     b.update(modell=modell, dauer_s=round(time.time() - t0, 1))
     d.setdefault("bewertungen", []).append(b)
+    if zweit and d.get("bewertung") and not d["bewertung"].get("kombiniert"):
+        b = kombiniere(d["bewertung"], b, fehler)
     d["bewertung"] = b
     return d
+
+
+def kombiniere(b1: dict, b2: dict, fehler: list[str]) -> dict:
+    """Zwei unabhängige Richter aus verschiedenen Modellfamilien: Noten gemittelt, dieselben Freigaberegeln
+    (≥ 7,5 gesamt, keine Note < 6, Logik ≥ 7) – zusätzlich darf keiner der beiden einen belegten schweren Mangel
+    finden oder „verwerfen“ sagen."""
+    noten = {k: round((b1["noten"][k] + b2["noten"][k]) / 2, 1) for k in KRITERIEN}
+    gesamt = round(sum(noten[k] * w for k, (_, w) in KRITERIEN.items()) / sum(w for _, w in KRITERIEN.values()), 2)
+    maengel = (b1.get("maengel") or []) + (b2.get("maengel") or [])
+    schwer = [m for m in maengel if str(m.get("schwere", "")).lower().startswith("schwer")]
+    veto = [b.get("modell") or f"Richter {i}" for i, b in enumerate((b1, b2), 1) if b.get("modell_urteil") == "verwerfen"]
+    bestanden = (not fehler and gesamt >= FREIGABE_GESAMT and min(noten.values()) >= FREIGABE_MIN
+                 and noten["logik"] >= FREIGABE_LOGIK and not schwer and not veto)
+    if bestanden:
+        entscheidung = "freigegeben"
+    elif gesamt >= UEBERARBEITEN_AB and not any("keine Dialogzeilen" in f for f in fehler):
+        entscheidung = "ueberarbeiten"
+    else:
+        entscheidung = "verworfen"
+    abz = [f"Richter 1 ({b1.get('modell', '').split('/')[-1]}): {b1['gesamt']}",
+           f"Richter 2 ({b2.get('modell', '').split('/')[-1]}): {b2['gesamt']}"] + (b1.get("abzuege") or []) + (b2.get("abzuege") or [])
+    if veto:
+        abz.append("Veto: " + ", ".join(veto) + " sagt verwerfen")
+    return {"noten": noten, "gesamt": gesamt, "bestanden": bestanden, "entscheidung": entscheidung, "kombiniert": True,
+            "modell": f"{b1.get('modell', '').split('/')[-1]} + {b2.get('modell', '').split('/')[-1]}",
+            "einzeln": [b1, b2], "abzuege": abz, "code_fehler": fehler, "code_hinweise": b2.get("code_hinweise"),
+            "maengel": maengel, "verstaendnis": b2.get("verstaendnis"), "zusammenfassung": b2.get("zusammenfassung"),
+            "anweisungen": (b1.get("anweisungen") or []) + (b2.get("anweisungen") or [])}
 
 
 def als_text(b: dict) -> str:
@@ -236,7 +292,7 @@ def als_text(b: dict) -> str:
     if b.get("code_fehler"):
         z.append("*Code-Prüfung:* " + "; ".join(b["code_fehler"]) + "  ")
     for m in (b.get("maengel") or [])[:5]:
-        z.append(f"- Z. {m.get('zeilen')} ({m.get('schwere')}, {m.get('kriterium')}): {m.get('problem')}")
+        z.append(f"- Z. {m.get('zeile', m.get('zeilen'))} ({m.get('schwere')}, {m.get('kriterium')}): {m.get('problem')}")
     for a in (b.get("abzuege") or [])[:6]:
         z.append(f"- Abzug: {a}")
     return "\n".join(z)

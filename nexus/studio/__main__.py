@@ -34,6 +34,7 @@ def main(argv=None):
     ww.add_argument("--belegt", default="", help="Datei mit bereits verwendeten Ideen (eine je Zeile), für neue Ideen")
     wb = sub.add_parser("bewerten"); wb.add_argument("--ein", required=True); wb.add_argument("--out", required=True)
     wb.add_argument("--modell", default="")
+    wb.add_argument("--zweit", action="store_true", help="zweiter Richter: mit der vorherigen Bewertung dieses Laufs kombinieren")
     wu = sub.add_parser("ueberarbeiten"); wu.add_argument("--ein", required=True); wu.add_argument("--out", required=True)
     wu.add_argument("--modell", default="")
     js = sub.add_parser("skript"); js.add_argument("--job", required=True)
@@ -64,7 +65,7 @@ def main(argv=None):
         d = json.loads(Path(x.ein).read_text())
         if x.cmd == "bewerten":
             from .bewertung import bewerte
-            d = bewerte(d, x.modell)
+            d = bewerte(d, x.modell, zweit=x.zweit)
             b = d["bewertung"]
             print(json.dumps({k: b.get(k) for k in ("gesamt", "entscheidung", "noten", "modell_noten", "abzuege", "code_fehler",
                                                      "verstaendnis", "dauer_s")}, ensure_ascii=False, indent=1))
