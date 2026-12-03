@@ -12,8 +12,11 @@ on:
       anzahl:
         description: "Anzahl Videos (parallel, max. 20)"
         default: "1"
+      modus:
+        description: "story = eigene Kurzgeschichten mit festen Figuren, wissen = Wissensvideos (bisheriger Modus)"
+        default: "story"
       themen:
-        description: "Feste Themen, durch ; getrennt (leer = automatische Themenwahl ohne Wiederholung)"
+        description: "Eigene Story-Ideen bzw. Themen, durch ; getrennt (leer = automatische Wahl ohne Wiederholung)"
         default: ""
       stimm_teile:
         description: "Runner je Video für die Stimme (Qwen3 auf CPU ist langsam → verteilt)"
@@ -56,13 +59,15 @@ jobs:
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json
-          from nexus.studio.produktion import thema_waehlen, kategorie_von
+          from nexus.studio.produktion import thema_waehlen, kategorie_von, story_waehlen, besetzung_fuer
           from nexus.studio.config import tagesplan
           if "${{ github.event_name }}" == "schedule":
               tp = tagesplan()
               n = tp["videos_pro_tag"] if tp["aktiv"] else 0
+              modus = tp.get("modus", "story")
           else:
               n = max(1, min(20, int("${{ inputs.anzahl }}" or 1)))
+              modus = "${{ inputs.modus }}" or "story"
           print("aktiv=" + ("true" if n else "false"))
           if not n:
               raise SystemExit(0)
@@ -70,9 +75,13 @@ jobs:
           fest = [t.strip() for t in "${{ inputs.themen }}".split(";") if t.strip()]
           res, belegt = [], set()
           for i in range(n):
-              t, kat = (fest[i], kategorie_von(fest[i])) if i < len(fest) else thema_waehlen(belegt)
+              if modus == "story":
+                  t, kat, bes = (fest[i], "Eigene Idee", besetzung_fuer(fest[i], i)) if i < len(fest) else story_waehlen(belegt, i)
+              else:
+                  (t, kat), bes = ((fest[i], kategorie_von(fest[i])) if i < len(fest) else thema_waehlen(belegt)), []
               belegt.add(t)
-              res.append({"nr": i, "thema": t, "kategorie": kat})
+              res.append({"nr": i, "thema": t, "kategorie": kat, "modus": modus, "besetzung": ",".join(bes),
+                          "kurz": " ".join(t.split()[:6])})
           print("videos=" + json.dumps({"include": res}, ensure_ascii=False))
           print("teile=" + json.dumps({"include": [{"nr": v["nr"], "teil": t, "von": k} for v in res for t in range(k)]}))
           b = max(1, min(6, int("${{ inputs.bild_teile }}" or 3)))
@@ -133,9 +142,9 @@ jobs:
           LD_LIBRARY_PATH=$PWD/llm/bin nohup llm/bin/llama-server -m "llm/$LLM_FILE" -c 8192 -t 4 --host 127.0.0.1 --port 8080 > llm.log 2>&1 &
           for i in $(seq 1 90); do curl -sf http://127.0.0.1:8080/health >/dev/null && break; sleep 2; done
           curl -sf http://127.0.0.1:8080/health && echo " LLM bereit nach $(( $(date +%s) - T0 )) s"
-      - name: Skript – ${{ matrix.thema }}
+      - name: Skript – ${{ matrix.kurz }}
         run: |
-          JD=$(python -m nexus.studio job-neu --thema "${{ matrix.thema }}" --kategorie "${{ matrix.kategorie }}")
+          JD=$(python -m nexus.studio job-neu --thema "${{ matrix.thema }}" --kategorie "${{ matrix.kategorie }}" --modus "${{ matrix.modus }}" --besetzung "${{ matrix.besetzung }}")
           python -m nexus.studio skript --job "$JD" || (tail -n 30 llm.log; exit 1)
           mkdir -p out && cp -r "$JD" out/
       - uses: actions/upload-artifact@v4
@@ -262,7 +271,7 @@ jobs:
           pattern: studio-welt-${{ matrix.nr }}-*
           path: studio_data/jobs
           merge-multiple: true
-      - name: Fertigstellen – ${{ matrix.thema }}
+      - name: Fertigstellen – ${{ matrix.kurz }}
         run: |
           mkdir -p studio_data
           git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > studio_data/historie.json || true
