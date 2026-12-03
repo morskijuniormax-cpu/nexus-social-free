@@ -1,5 +1,9 @@
 """Schnitt und Export mit FFmpeg: Clip-Segmente + Kamerafahrt (Pan), Untertitel (ASS), Musik mit Ducking,
-Lautheit −14 LUFS, H.264 1080×1920 30 fps. Kein 3D-Rendering pro Video."""
+Lautheit −14 LUFS, H.264 1080×1920 30 fps.
+
+Zwei Bildquellen: (a) 3D-Zeilenclips der Welt-Phase (nexus.welt, Blockfiguren je Dialogzeile, ohne Pan, nur skaliert),
+(b) Fallback: die vorgerenderte Clip-Bibliothek (Branch nexus-clips) mit Kameraschwenk."""
+
 from __future__ import annotations
 
 import json
@@ -11,6 +15,24 @@ from pathlib import Path
 from .config import FPS, H, W
 
 ZOOM = 1.10  # Reserve für den Schwenk
+
+
+def welt_shots(saetze: list[dict], dauer: float, welt_dir: Path, plan: list[dict]) -> list[dict] | None:
+    """Je Dialogzeile ein Schnitt von ihrem Sprechbeginn bis zum Beginn der nächsten Zeile.
+    Gibt None zurück, wenn ein Zeilenclip fehlt (dann greift die Clip-Bibliothek)."""
+    if len(plan) != len(saetze):
+        return None
+    shots = []
+    for i, z in enumerate(saetze):
+        f = welt_dir / f"zeile_{i:03d}.mp4"
+        if not f.exists():
+            return None
+        a = 0.0 if i == 0 else z["t0"]
+        b = saetze[i + 1]["t0"] if i + 1 < len(saetze) else dauer
+        d = round(b - a, 3)
+        shots.append({"datei": f.name, "dauer": d, "in_datei_s": 0.0, "pan": None, "loop": d > plan[i]["dauer"] - 0.05,
+                      "sprecher": z.get("sprecher"), "ort": plan[i]["ort"], "clip_s": plan[i]["dauer"]})
+    return shots
 
 
 def _pan(p: str, d: float) -> str:
@@ -38,7 +60,8 @@ def render(shots: list[dict], clips_dir: Path, audio_wav: Path, ass: Path, out: 
     args += ["-i", str(audio_wav)]
     fc = []
     for i, s in enumerate(shots):
-        fc.append(f"[{i}:v]setpts=PTS-STARTPTS,fps={FPS},{_pan(s['pan'], s['dauer'])},trim=duration={s['dauer']:.3f},"
+        bewegung = _pan(s["pan"], s["dauer"]) if s.get("pan") else f"scale={W}:{H}:flags=lanczos"
+        fc.append(f"[{i}:v]setpts=PTS-STARTPTS,fps={FPS},{bewegung},trim=duration={s['dauer']:.3f},"
                   f"setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{i}]")
     fc.append("".join(f"[v{i}]" for i in range(len(shots))) + f"concat=n={len(shots)}:v=1:a=0[cat]")
     ass_esc = str(ass).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")

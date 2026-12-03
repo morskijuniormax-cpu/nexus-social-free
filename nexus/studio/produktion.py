@@ -143,11 +143,17 @@ def phase_stimme_teil(jd: Path, teil: int, von: int, stimme_obj=None) -> dict:
     return info
 
 
+def phase_welt_teil(jd: Path, teil: int, von: int) -> dict:
+    """3D-Bild: die diesem Runner zugeteilten Dialogzeilen als Clips rendern (läuft parallel zur Stimme)."""
+    from nexus.welt.zeilen import rendern
+    return rendern(jd, teil, von)
+
+
 def phase_fertig(jd: Path, stopp=None) -> dict:
     """Stimme zusammensetzen → Szenen → Untertitel → Audio → Render → QC → fertig/ oder abgelehnt/."""
     import numpy as np
     from .qualitaet import pruefe
-    from .schnitt import audio_mischen, render
+    from .schnitt import audio_mischen, render, welt_shots
     from .stimme import zusammensetzen
     from .szenen import bibliothek, plane
     from .untertitel import baue
@@ -177,12 +183,17 @@ def phase_fertig(jd: Path, stopp=None) -> dict:
         raise RuntimeError(f"Sprechtext zu kurz ({sp['dauer_s']} s < {MIN_SEK} s) – Video wird nicht exportiert")
     dauer = round(round((sp["dauer_s"] + 0.8) * 30) / 30, 3)
     check()
-    lib = bibliothek(CLIPS)
     st.stufe("szenen")
-    seed = int(hashlib.sha1(j["id"].encode()).hexdigest()[:8], 16)
-    shots = plane(sp["saetze"], dauer, lib, seed)
+    shots, bildquelle, clips = None, "welt", jd / "welt"
+    if (jd / "welt_plan.json").exists():
+        shots = welt_shots(sp["saetze"], dauer, clips, json.loads((jd / "welt_plan.json").read_text()))
+    if shots is None:  # Fallback, damit ein ausgefallener Render-Runner nicht das ganze Video kostet
+        bildquelle, clips = "bibliothek (Fallback)", CLIPS
+        seed = int(hashlib.sha1(j["id"].encode()).hexdigest()[:8], 16)
+        shots = plane(sp["saetze"], dauer, bibliothek(CLIPS), seed)
     (jd / "szenen.json").write_text(json.dumps(shots, ensure_ascii=False, indent=1))
-    st.ende("szenen", einstellungen=len(shots))
+    st.ende("szenen", einstellungen=len(shots), bildquelle=bildquelle,
+            verlaengert=sum(1 for s in shots if s.get("loop")) if bildquelle == "welt" else None)
     st.stufe("untertitel")
     ass_text, n = baue(sp["saetze"], sk.get("titel", j["thema"]), sk.get("schluesselwoerter", []))
     ass = jd / "untertitel.ass"
@@ -196,10 +207,10 @@ def phase_fertig(jd: Path, stopp=None) -> dict:
     video = jd / "video.mp4"
     for versuch in range(2):
         st.stufe("render")
-        r = render(shots, CLIPS, mix, ass, video, dauer, fortschritt=lambda f: st.prozent("render", f))
+        r = render(shots, clips, mix, ass, video, dauer, fortschritt=lambda f: st.prozent("render", f))
         st.ende("render", **r)
         st.stufe("qualitaet")
-        qc = pruefe(video, sp, ass, shots, CLIPS)
+        qc = pruefe(video, sp, ass, shots, clips)
         (jd / "qualitaet.json").write_text(json.dumps(qc, ensure_ascii=False, indent=1))
         st.ende("qualitaet", bestanden=qc["bestanden"], versuch=versuch + 1)
         if qc["bestanden"]:
@@ -212,7 +223,8 @@ def phase_fertig(jd: Path, stopp=None) -> dict:
             "beschreibung": sk.get("beschreibung"), "hashtags": sk.get("hashtags"), "quelle": sk.get("quelle"),
             "dauer_s": qc.get("dauer_s"), "stimme": sp.get("stimme"), "qc_bestanden": qc["bestanden"],
             "musik": "selbst synthetisiert (nexus3d.sound), lizenzfrei",
-            "bild": "eigene Renderings aus CC0-Assets (KayKit, Cat Pilot) – siehe Branch nexus-clips/lizenzen"}
+            "bild": ("eigene 3D-Welt (nexus.welt): Blockfiguren und Schauplätze vollständig im Code erzeugt, keine fremden Assets"
+                     if bildquelle == "welt" else "Fallback: eigene Renderings aus CC0-Assets (KayKit, Cat Pilot) – siehe Branch nexus-clips/lizenzen")}
     (ziel / f"{j['id']}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     if qc["bestanden"]:
         historie_eintragen(j["thema"], j["kategorie"])
@@ -246,6 +258,7 @@ def produziere(thema: str | None = None, kategorie: str | None = None, stimme_ob
         info = phase_stimme_teil(jd, 0, 1, stimme_obj)
         st = _status(jd)
         st.ende("stimme", audio_s=info["audio_s"], neu_generiert=len(info["neu_generiert"]))
+        phase_welt_teil(jd, 0, 1)
         return phase_fertig(jd, stopp)
     except BaseException as e:  # noqa: BLE001 – protokollieren, Video gilt nicht als fertig
         if isinstance(e, KeyboardInterrupt):

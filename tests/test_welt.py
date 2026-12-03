@@ -1,0 +1,67 @@
+"""Tests der 3D-Welt (Blockfiguren): Planung, Verteilung, Rendern eines Bildes, Schnittliste."""
+import json
+import random
+from pathlib import Path
+
+import numpy as np
+
+from nexus.welt.orte import ORTE, norm_ort
+from nexus.welt.regie import Welt, kamera, plane_einstellungen
+from nexus.welt.zeilen import geschaetzt, orte_fuer, plan, verteilen
+from nexus.studio.schnitt import welt_shots
+
+SK = {"saetze": ["Wusstest du das schon?", "Nein, erzähl!", "Es ist ganz einfach so."],
+      "sprecher": ["erzaehler", "robin", "kiki"], "orte": ["kueche", None, "Garten"]}
+
+
+def test_orte_und_alias():
+    assert norm_ort("Küche") == "kueche" and norm_ort("garten") == "park" and norm_ort("mond") is None
+    assert orte_fuer(SK, 1) == ["kueche", "kueche", "park"]
+
+
+def test_plan_deckt_jede_zeile_ab():
+    p = plan(SK, "job-x")
+    assert [z["i"] for z in p] == [0, 1, 2]
+    for z in p:
+        assert z["dauer"] == round(geschaetzt(z["text"]), 3)
+        e = z["einstellungen"]
+        assert abs(e[0][0]) < 1e-9 and abs(e[-1][1] - z["dauer"]) < 1e-6
+        assert all(b[0] == pytest_approx(a[1]) for a, b in zip(e, e[1:]))
+
+
+def pytest_approx(x):
+    class A:
+        def __eq__(self, o):
+            return abs(o - x) < 1e-9
+    return A()
+
+
+def test_verteilen_vollstaendig_und_ausgeglichen():
+    d = [random.Random(i).uniform(2, 9) for i in range(23)]
+    f = verteilen(d, 3)
+    assert sorted(sum(f, [])) == list(range(23))
+    last = [sum(d[i] for i in x) for x in f]
+    assert max(last) - min(last) < max(d)
+
+
+def test_einstellungen_schnell_geschnitten():
+    e = plane_einstellungen(9.0, "robin", random.Random(3))
+    assert all(b - a <= 3.7 for a, b, *_ in e) and len(e) >= 3
+
+
+def test_bild_rendert_alle_orte():
+    for o in ORTE:
+        w = Welt(o, 5, 90, 160)
+        img = w.render(kamera(w, "zweier", None, 0.5, 0.5), 1.0, "robin", "sprechen", True)
+        assert img.shape == (160, 90, 3) and img.dtype == np.uint8 and img.std() > 10, o
+
+
+def test_welt_shots(tmp_path: Path):
+    p = plan(SK, "job-x")
+    saetze = [{"t0": 0.15, "t1": 1.5, "sprecher": "erzaehler"}, {"t0": 2.1, "t1": 3.0, "sprecher": "robin"},
+              {"t0": 3.6, "t1": 5.0, "sprecher": "kiki"}]
+    assert welt_shots(saetze, 6.0, tmp_path, p) is None          # Clips fehlen → Fallback
+    for i in range(3):
+        (tmp_path / f"zeile_{i:03d}.mp4").write_bytes(b"x")
+    s = welt_shots(saetze, 6.0, tmp_path, p)
+    assert [x["dauer"] for x in s] == [2.1, 1.5, 2.4] and abs(sum(x["dauer"] for x in s) - 6.0) < 1e-6

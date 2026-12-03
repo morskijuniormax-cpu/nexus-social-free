@@ -20,7 +20,8 @@ FIGUREN = """Feste Figuren (immer gleich, nie umbenennen):
 - "erzaehler": ruhige, leicht ironische Erzählstimme. Eröffnet mit einem Haken, führt durch die Geschichte, schließt ab.
 - "robin": neugieriger Mensch, stellt Fragen, staunt, zieht falsche Schlüsse, die dann aufgeklärt werden.
 - "kiki": freche Katzen-Pilotin mit Fliegerbrille, weiß erstaunlich viel, antwortet trocken und witzig.
-Schauplätze: "kueche" und "wohnzimmer" (die Figuren reden dort über das Thema)."""
+Schauplätze (wähle die zwei, die am besten zur Geschichte passen): "stadt" (Straße mit Häusern), "park" (Wiese, Bäume, Spielplatz),
+"hochhaus" (Skyline mit Kran), "wohnzimmer", "kueche", "klassenzimmer" (Tafel, Bücher), "nacht" (Straße bei Nacht)."""
 
 AUFGABE = """Thema: {thema} (Kategorie: {kategorie})
 
@@ -47,7 +48,7 @@ Antworte als JSON-Objekt:
   "beschreibung": "zwei Sätze für die Videobeschreibung", "hashtags": ["#...", "#..."]}}"""
 
 ROLLEN = ("erzaehler", "robin", "kiki")
-ORTE = ("kueche", "wohnzimmer")
+ORTE = ("stadt", "park", "hochhaus", "wohnzimmer", "kueche", "klassenzimmer", "nacht")
 
 
 def _normalisiere(d: dict) -> dict:

@@ -29,6 +29,7 @@ def main(argv=None):
     jn = sub.add_parser("job-neu"); jn.add_argument("--thema"); jn.add_argument("--kategorie")
     js = sub.add_parser("skript"); js.add_argument("--job", required=True)
     jv = sub.add_parser("stimme"); jv.add_argument("--job", required=True); jv.add_argument("--teil", type=int, default=0); jv.add_argument("--von", type=int, default=1)
+    jw = sub.add_parser("welt"); jw.add_argument("--job", required=True); jw.add_argument("--teil", type=int, default=0); jw.add_argument("--von", type=int, default=1)
     jf = sub.add_parser("fertig"); jf.add_argument("--job", required=True)
     x = ap.parse_args(argv)
     config.ensure_dirs()
@@ -56,7 +57,7 @@ def main(argv=None):
         s = status(prod)
         print(json.dumps({k: s[k] for k in ("fertig", "fehlgeschlagen", "mittlere_zeit_s", "laufzeit_s", "ordner")}, ensure_ascii=False))
         return 0 if s["fehlgeschlagen"] == 0 else 1
-    elif x.cmd in ("job-neu", "skript", "stimme", "fertig"):
+    elif x.cmd in ("job-neu", "skript", "stimme", "welt", "fertig"):
         from pathlib import Path
         from . import produktion as P
         if x.cmd == "job-neu":
@@ -67,6 +68,10 @@ def main(argv=None):
             if x.cmd == "skript":
                 r = P.phase_skript(jd)
                 print(json.dumps({k: r.get(k) for k in ("titel", "woerter", "versuch", "pruef_fehler", "dauer_s")}, ensure_ascii=False))
+            elif x.cmd == "welt":
+                r = P.phase_welt_teil(jd, x.teil, x.von)
+                r.pop("einzeln", None)
+                print(json.dumps(r, ensure_ascii=False))
             elif x.cmd == "stimme":
                 print(json.dumps(P.phase_stimme_teil(jd, x.teil, x.von), ensure_ascii=False))
             else:
