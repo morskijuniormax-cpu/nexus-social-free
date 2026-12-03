@@ -1,9 +1,11 @@
 name: NEXUS Drehbuch-Werkstatt – Storys vorab schreiben
 
-# Schreibt Story-Drehbücher VOR der Produktion mit einem größeren lokalen Modell (Qwen3-14B, Apache 2.0, llama.cpp):
-# Handlung planen → Dialog schreiben → Lektorat. Ergebnis: Warteschlange im Branch nexus-drehbuch (lesbar im README).
-# Die Studio-Produktion nimmt das nächste unbenutzte Drehbuch → kein Sprachmodell im Produktionslauf nötig.
-# Kostenlos, nichts wird veröffentlicht.
+# Nachts mehrere unterschiedliche Story-Drehbücher schreiben und UNABHÄNGIG bewerten lassen:
+#   Autor   = Qwen3-14B (plant mit Nachdenken, schreibt, lektoriert)
+#   Richter = Mistral-Nemo-12B (andere Modellfamilie; sieht nur das Drehbuch, keinen Plan) + feste Code-Regeln
+# Knapp gescheiterte Drehbücher werden einmal anhand der Mängel überarbeitet und neu bewertet.
+# Nur FREIGEGEBENE Drehbücher kommen in die Warteschlange (Branch nexus-drehbuch), verworfene samt Begründung nach verworfen/.
+# Alle Modelle: offene Lizenzen (Apache 2.0), lokal mit llama.cpp – kostenlos. Nichts wird veröffentlicht.
 
 on:
   schedule:
@@ -11,11 +13,14 @@ on:
   workflow_dispatch:
     inputs:
       anzahl:
-        description: "Anzahl Drehbücher (parallel)"
-        default: "3"
+        description: "Anzahl Kandidaten (parallel)"
+        default: "8"
       ideen:
-        description: "Eigene Story-Ideen, durch ; getrennt (leer = nächste Ideen aus storys.json)"
+        description: "Eigene Story-Ideen, durch ; getrennt (leer = Ideen aus storys.json, danach neu erfundene)"
         default: ""
+      kalibrieren:
+        description: "ja = zusätzlich die alten Drehbücher der Warteschlange vom Richter bewerten lassen (nur Bericht)"
+        default: "nein"
 
 permissions:
   contents: read
@@ -25,8 +30,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  LLM_REPO: Qwen/Qwen3-14B-GGUF
-  LLM_FILE: Qwen3-14B-Q4_K_M.gguf
+  AUTOR_REPO: Qwen/Qwen3-14B-GGUF
+  AUTOR_FILE: Qwen3-14B-Q4_K_M.gguf
+  RICHTER_REPO: bartowski/Mistral-Nemo-Instruct-2407-GGUF
+  RICHTER_FILE: Mistral-Nemo-Instruct-2407-Q4_K_M.gguf
 
 jobs:
   plan:
@@ -36,43 +43,51 @@ jobs:
       leer: ${{ steps.m.outputs.leer }}
     steps:
       - uses: actions/checkout@v4
-      - name: Historie und vorhandene Warteschlange laden
+      - name: Historie, Warteschlange und Fehlversuche laden
         run: |
-          mkdir -p studio_data
+          mkdir -p studio_data /tmp/q /tmp/v
           git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > studio_data/historie.json || echo "keine Historie"
-          mkdir -p /tmp/q
           if git fetch -q --depth 1 origin nexus-drehbuch; then
             for f in $(git ls-tree --name-only FETCH_HEAD warteschlange/ 2>/dev/null); do git show "FETCH_HEAD:$f" > "/tmp/q/$(basename "$f")"; done
+            git show FETCH_HEAD:versuche.json > /tmp/v/versuche.json 2>/dev/null || true
           fi
-          ls /tmp/q | head
       - id: m
         run: |
           python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, glob
-          from nexus.studio.produktion import story_waehlen, besetzung_fuer
-          n = 3 if "${{ github.event_name }}" == "schedule" else max(1, min(10, int("${{ inputs.anzahl }}" or 3)))
+          import json, glob, os, random
+          from nexus.studio.produktion import _storys, besetzung_fuer
+          n = 8 if "${{ github.event_name }}" == "schedule" else max(1, min(12, int("${{ inputs.anzahl }}" or 8)))
           fest = [t.strip() for t in "${{ inputs.ideen }}".split(";") if t.strip()]
-          belegt = {json.load(open(p)).get("idee", "").lower() for p in glob.glob("/tmp/q/*.json")}
-          res = []
+          h = json.load(open("studio_data/historie.json")) if os.path.exists("studio_data/historie.json") else {}
+          versuche = json.load(open("/tmp/v/versuche.json")) if os.path.exists("/tmp/v/versuche.json") else {}
+          belegt = {t.lower() for t in h.get("themen", [])} | {json.load(open(p)).get("idee", "").lower() for p in glob.glob("/tmp/q/*.json")}
+          kats = _storys()["kategorien"]
+          rnd = random.Random()
+          frei = [(x["idee"], k, x["besetzung"]) for k, xs in kats.items() for x in xs
+                  if x["idee"].lower() not in belegt and versuche.get(x["idee"].lower(), 0) < 2]
+          rnd.shuffle(frei)
+          frei.sort(key=lambda t: versuche.get(t[0].lower(), 0))   # unversuchte zuerst
+          res, genutzt = [], set()
           for i in range(n):
               if i < len(fest):
                   idee, kat, bes = fest[i], "Eigene Idee", besetzung_fuer(fest[i], i)
               else:
-                  try:
-                      idee, kat, bes = story_waehlen(belegt, i)
-                  except RuntimeError:
-                      break
-              belegt.add(idee.lower())
+                  pick = next((f for f in frei if f[1] not in genutzt), None) or (frei[0] if frei else None)
+                  if pick:
+                      frei.remove(pick); idee, kat, bes = pick
+                  else:   # Pool erschöpft → der Autor erfindet eine neue Idee im gewählten Genre
+                      kat = sorted(kats, key=lambda k: (k in genutzt, rnd.random()))[0]; idee, bes = "", []
+              genutzt.add(kat)
               res.append({"nr": i, "idee": idee, "kategorie": kat, "besetzung": ",".join(bes)})
           print("leer=" + ("true" if not res else "false"))
-          print("liste=" + json.dumps({"include": res or [{"nr": 0, "idee": "", "kategorie": "", "besetzung": ""}]}, ensure_ascii=False))
+          print("liste=" + json.dumps({"include": res}, ensure_ascii=False))
           PY
 
   schreiben:
     needs: plan
     if: needs.plan.outputs.leer == 'false'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix: ${{ fromJson(needs.plan.outputs.liste) }}
@@ -86,11 +101,10 @@ jobs:
         with:
           path: llm
           key: llm-ubuntu-x64-Qwen3-4B-Instruct-2507-Q4_K_M.gguf-v2
-      - name: llama.cpp + Qwen3-14B (Apache 2.0)
+      - name: llama.cpp bereitstellen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          T0=$(date +%s)
           mkdir -p llm
           if [ ! -x llm/bin/llama-server ]; then
             URL=$(python3 - <<'PY'
@@ -111,27 +125,104 @@ jobs:
             srv=$(find /tmp/lcx -name llama-server -type f | head -1)
             mkdir -p llm/bin && cp -a "$(dirname "$srv")"/. llm/bin/ && chmod +x llm/bin/llama-server
           fi
-          LD_LIBRARY_PATH=$PWD/llm/bin llm/bin/llama-server --version
           rm -f llm/*.gguf
-          curl -fsSL --retry 3 -o "llm/$LLM_FILE" "https://huggingface.co/$LLM_REPO/resolve/main/$LLM_FILE"
-          LD_LIBRARY_PATH=$PWD/llm/bin nohup llm/bin/llama-server -m "llm/$LLM_FILE" -c 12288 -t 4 --host 127.0.0.1 --port 8080 > llm.log 2>&1 &
-          for i in $(seq 1 180); do curl -sf http://127.0.0.1:8080/health >/dev/null && break; sleep 2; done
-          curl -sf http://127.0.0.1:8080/health && echo " LLM bereit nach $(( $(date +%s) - T0 )) s"
-      - name: Drehbuch – Idee ${{ matrix.nr }}
+          LD_LIBRARY_PATH=$PWD/llm/bin llm/bin/llama-server --version
+          df -h / | tail -1
+      - name: Belegte Ideen (für neu erfundene Ideen)
         run: |
+          git fetch -q --depth 1 origin nexus-drehbuch 2>/dev/null && for f in $(git ls-tree --name-only FETCH_HEAD warteschlange/ verworfen/ 2>/dev/null); do
+            git show "FETCH_HEAD:$f" | python3 -c "import json,sys; print(json.load(sys.stdin).get('idee',''))"; done > /tmp/belegt.txt || true
+          python3 -c "import json; d=json.load(open('nexus/studio/storys.json')); print('\n'.join(x['idee'] for v in d['kategorien'].values() for x in v))" >> /tmp/belegt.txt
+          wc -l /tmp/belegt.txt
+      - name: Schreiben (Autor Qwen3-14B) – Kandidat ${{ matrix.nr }}
+        run: |
+          bash nexus/studio/llm.sh start "$AUTOR_REPO" "$AUTOR_FILE" 12288
           mkdir -p out
           python -m nexus.studio werkstatt --idee "${{ matrix.idee }}" --kategorie "${{ matrix.kategorie }}" \
-            --besetzung "${{ matrix.besetzung }}" --modell "$LLM_REPO/$LLM_FILE" --out out/drehbuch_${{ matrix.nr }}.json \
-            || (tail -n 40 llm.log; exit 1)
+            --besetzung "${{ matrix.besetzung }}" --belegt /tmp/belegt.txt --modell "$AUTOR_REPO/$AUTOR_FILE" --out out/kandidat_${{ matrix.nr }}.json \
+            || (tail -n 40 llm_*.log; exit 1)
+          bash nexus/studio/llm.sh stop
+      - name: Bewerten (Richter Mistral-Nemo-12B + Code-Regeln)
+        id: b1
+        run: |
+          bash nexus/studio/llm.sh start "$RICHTER_REPO" "$RICHTER_FILE" 8192
+          python -m nexus.studio bewerten --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$RICHTER_REPO/$RICHTER_FILE"
+          bash nexus/studio/llm.sh stop
+          echo "entscheidung=$(python3 -c "import json; print(json.load(open('out/kandidat_${{ matrix.nr }}.json'))['bewertung']['entscheidung'])")" >> "$GITHUB_OUTPUT"
+      - name: Überarbeiten anhand der Mängel (Autor)
+        if: steps.b1.outputs.entscheidung == 'ueberarbeiten'
+        run: |
+          bash nexus/studio/llm.sh start "$AUTOR_REPO" "$AUTOR_FILE" 12288
+          python -m nexus.studio ueberarbeiten --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$AUTOR_REPO/$AUTOR_FILE"
+          bash nexus/studio/llm.sh stop
+      - name: Neu bewerten (Richter)
+        if: steps.b1.outputs.entscheidung == 'ueberarbeiten'
+        run: |
+          bash nexus/studio/llm.sh start "$RICHTER_REPO" "$RICHTER_FILE" 8192
+          python -m nexus.studio bewerten --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$RICHTER_REPO/$RICHTER_FILE"
+          bash nexus/studio/llm.sh stop
+      - name: Ergebnis
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          p = "out/kandidat_${{ matrix.nr }}.json"
+          if os.path.exists(p):
+              d = json.load(open(p))
+              b = d.get("bewertung") or {}
+              txt = f"### {d.get('titel')} → {b.get('entscheidung')} ({b.get('gesamt')})\n\n{b.get('noten')}\n\n" + "\n".join(f"- {a}" for a in b.get("abzuege", []))
+              open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(txt + "\n")
+              print(txt)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kandidat-${{ matrix.nr }}
+          path: out/
+          retention-days: 14
+
+  kalibrierung:
+    needs: plan
+    if: github.event_name == 'workflow_dispatch' && inputs.kalibrieren == 'ja'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache/restore@v4
+        with:
+          path: llm
+          key: llm-ubuntu-x64-Qwen3-4B-Instruct-2507-Q4_K_M.gguf-v2
+      - name: Alte Drehbücher vom Richter bewerten lassen (Gegenprobe, verändert nichts)
+        run: |
+          rm -f llm/*.gguf; mkdir -p /tmp/kal
+          git fetch -q --depth 1 origin nexus-drehbuch
+          bash nexus/studio/llm.sh start "$RICHTER_REPO" "$RICHTER_FILE" 8192
+          for f in $(git ls-tree --name-only FETCH_HEAD warteschlange/); do
+            git show "FETCH_HEAD:$f" > /tmp/kal/ein.json
+            python -m nexus.studio bewerten --ein /tmp/kal/ein.json --out "/tmp/kal/$(basename "$f")" --modell "$RICHTER_REPO/$RICHTER_FILE"
+          done
+          python3 - <<'PY'
+          import glob, json, os
+          z = ["| Drehbuch | Titel | Gesamt | Entscheidung | Noten |", "|---|---|---|---|---|"]
+          for p in sorted(glob.glob("/tmp/kal/*.json")):
+              if p.endswith("ein.json"): continue
+              d = json.load(open(p)); b = d["bewertung"]
+              z.append(f"| {d.get('id')} | {d.get('titel')} | {b['gesamt']} | {b['entscheidung']} | {b['noten']} |")
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join(z) + "\n")
+          print("\n".join(z))
+          PY
       - uses: actions/upload-artifact@v4
         with:
-          name: drehbuch-${{ matrix.nr }}
-          path: out/
+          name: kalibrierung
+          path: /tmp/kal/
           retention-days: 14
 
   sammeln:
     needs: schreiben
-    if: always() && needs.schreiben.result != 'skipped'
+    if: ${{ !cancelled() && needs.schreiben.result != 'skipped' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -139,10 +230,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          pattern: drehbuch-*
+          pattern: kandidat-*
           path: /tmp/neu
           merge-multiple: true
-      - name: Warteschlange im Branch nexus-drehbuch ergänzen (nur hinzufügen)
+      - name: Freigegebene in die Warteschlange, Verworfene mit Begründung ablegen (nur hinzufügen)
         run: |
           cp -r nexus /tmp/code
           git config user.name "nexus-bot"; git config user.email "nexus-bot"
@@ -153,28 +244,47 @@ jobs:
             git rm -rfq --cached . >/dev/null 2>&1 || true
             find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           fi
-          mkdir -p warteschlange
-          for f in /tmp/neu/drehbuch_*.json; do
-            [ -f "$f" ] || continue
-            id=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$f")
-            cp "$f" "warteschlange/${id}.json"
-          done
+          mkdir -p warteschlange verworfen /tmp/pkg && cp -r /tmp/code /tmp/pkg/nexus
           git fetch -q --depth 1 origin nexus-studio && git show FETCH_HEAD:historie.json > /tmp/historie.json || echo '{}' > /tmp/historie.json
-          mkdir -p /tmp/pkg && cp -r /tmp/code /tmp/pkg/nexus
           PYTHONPATH=/tmp/pkg python3 - <<'PY'
-          import json, glob
+          import json, glob, os
           from nexus.studio.werkstatt import als_text
+          lauf = "${{ github.run_number }}"
+          versuche = json.load(open("versuche.json")) if os.path.exists("versuche.json") else {}
+          neu_ok, neu_weg = [], []
+          for p in sorted(glob.glob("/tmp/neu/kandidat_*.json")):
+              d = json.load(open(p))
+              if not d.get("id") or not d.get("saetze"):
+                  continue
+              d["werkstatt_lauf"] = lauf
+              b = d.get("bewertung") or {}
+              if b.get("bestanden"):
+                  json.dump(d, open(f"warteschlange/{d['id']}.json", "w"), ensure_ascii=False, indent=1); neu_ok.append(d)
+              else:
+                  json.dump(d, open(f"verworfen/{d['id']}.json", "w"), ensure_ascii=False, indent=1); neu_weg.append(d)
+                  k = d.get("idee", "").lower(); versuche[k] = versuche.get(k, 0) + 1
+          json.dump(versuche, open("versuche.json", "w"), ensure_ascii=False, indent=1)
           h = json.load(open("/tmp/historie.json"))
           benutzt = set(h.get("drehbuecher", []))
-          teile = ["# NEXUS Drehbuch-Werkstatt", "",
-                   "Vorab geschriebene Story-Drehbücher (Qwen3-14B: Plan → Dialog → Lektorat). Die Studio-Produktion nimmt das",
-                   "nächste unbenutzte Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.", ""]
-          for p in sorted(glob.glob("warteschlange/*.json"), key=lambda p: -__import__("os").path.getmtime(p)):
-              d = json.load(open(p))
-              teile.append(("✅ benutzt – " if d["id"] in benutzt else "") + f"`{d['id']}`")
-              teile.append(als_text(d))
-          open("README.md", "w").write("\n".join(teile))
+          q = [json.load(open(p)) for p in glob.glob("warteschlange/*.json")]
+          frei = sorted([d for d in q if (d.get("bewertung") or {}).get("bestanden") and d["id"] not in benutzt],
+                        key=lambda d: -d["bewertung"]["gesamt"])
+          alt = [d for d in q if not (d.get("bewertung") or {}).get("bestanden")]
+          t = ["# NEXUS Drehbuch-Werkstatt", "",
+               "Autor: Qwen3-14B (Plan mit Nachdenken → Dialog → Lektorat). Richter: Mistral-Nemo-12B (andere Modellfamilie) + Code-Regeln.",
+               "Freigabe nur bei Gesamtnote ≥ 7,5, keiner Einzelnote unter 6, Logik ≥ 7 und ohne schweren Mangel. Die Produktion",
+               "nimmt das beste freigegebene Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.", "",
+               f"**Letzter Lauf {lauf}:** {len(neu_ok)} freigegeben, {len(neu_weg)} verworfen · **bereit für die Produktion:** {len(frei)}", ""]
+          t += ["## Freigegeben – bereit für die Produktion", ""]
+          for d in frei:
+              t += [f"`{d['id']}` (Lauf {d.get('werkstatt_lauf', '?')})", als_text(d)]
+          t += ["## Verworfen im letzten Lauf (mit Begründung)", ""]
+          for d in neu_weg:
+              t += [f"`{d['id']}`", als_text(d)]
+          if alt:
+              t += ["## Ältere, ungeprüfte Drehbücher (werden nicht produziert)", ""] + [f"- `{d['id']}` {d.get('titel')}" for d in alt]
+          open("README.md", "w").write("\n".join(t))
           PY
-          git add warteschlange README.md
+          git add warteschlange verworfen versuche.json README.md
           git commit -qm "Drehbuch-Werkstatt Lauf ${{ github.run_number }}" || echo "nichts Neues"
           git push -q origin HEAD:nexus-drehbuch
