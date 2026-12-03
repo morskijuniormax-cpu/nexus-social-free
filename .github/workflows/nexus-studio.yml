@@ -75,16 +75,25 @@ jobs:
           else:
               n = max(1, min(20, int("${{ inputs.anzahl }}" or 1)))
               modus = "${{ inputs.modus }}" or "story"
-          print("aktiv=" + ("true" if n else "false"))
           if not n:
-              raise SystemExit(0)
+              print("aktiv=false"); raise SystemExit(0)
           k = max(1, min(10, int("${{ inputs.stimm_teile }}" or 8)))
           fest = [t.strip() for t in "${{ inputs.themen }}".split(";") if t.strip()]
           res, belegt = [], set()
           h = json.load(open("studio_data/historie.json")) if os.path.exists("studio_data/historie.json") else {}
           benutzt = set(h.get("drehbuecher", []))
-          queue = [json.load(open(p)) for p in sorted(glob.glob("/tmp/q/*.json"), key=os.path.getmtime)]
-          queue = [d for d in queue if d.get("id") not in benutzt and not d.get("pruef_fehler") and d.get("saetze")]
+          fehlversuche = {k: len(v) for k, v in (h.get("drehbuch_fehler") or {}).items()}
+          queue = [json.load(open(p)) for p in glob.glob("/tmp/q/*.json")]
+          # nur von der unabhängigen Story-Prüfung FREIGEGEBENE Drehbücher, beste Note zuerst
+          queue = [d for d in queue if d.get("id") not in benutzt and fehlversuche.get(d.get("id"), 0) < 2 and d.get("saetze")
+                   and not d.get("pruef_fehler") and (d.get("bewertung") or {}).get("bestanden")]
+          queue.sort(key=lambda d: -d["bewertung"]["gesamt"])
+          if modus == "story" and not fest and len(queue) < n:
+              # ohne freigegebenes Drehbuch kein Video: lieber weniger, als eine ungeprüfte Geschichte produzieren
+              print(f"hinweis=nur {len(queue)} freigegebene Drehbücher für {n} Videos", file=__import__("sys").stderr)
+              n = len(queue)
+              if not n:
+                  print("aktiv=false"); raise SystemExit(0)
           for i in range(n):
               db = ""
               if modus == "story" and i >= len(fest) and queue:   # bevorzugt: fertiges, lektoriertes Drehbuch
@@ -97,6 +106,7 @@ jobs:
               belegt.add(t)
               res.append({"nr": i, "thema": t, "kategorie": kat, "modus": modus, "besetzung": ",".join(bes),
                           "kurz": " ".join(t.split()[:6]), "drehbuch": db})
+          print("aktiv=true")
           print("videos=" + json.dumps({"include": res}, ensure_ascii=False))
           print("teile=" + json.dumps({"include": [{"nr": v["nr"], "teil": t, "von": k} for v in res for t in range(k)]}))
           b = max(1, min(8, int("${{ inputs.bild_teile }}" or 4)))
@@ -266,7 +276,7 @@ jobs:
   # Phase 3: Schnitt, Untertitel, Musik, Export, Qualitätskontrolle
   video:
     needs: [plan, skript, stimme, welt]
-    if: always() && needs.plan.result == 'success' && needs.plan.outputs.aktiv == 'true'
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.aktiv == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
@@ -347,7 +357,7 @@ jobs:
 
   sammeln:
     needs: [plan, video]
-    if: always() && needs.plan.outputs.aktiv == 'true'
+    if: ${{ !cancelled() && needs.plan.outputs.aktiv == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -383,10 +393,15 @@ jobs:
           rows = []
           for p in sorted(glob.glob("protokoll/lauf*_ergebnis_*.json")):
               j = json.load(open(p))
-              if j.get("drehbuch_id") and j.get("zustand") in ("fertig", "abgelehnt"):
+              # Drehbuch gilt NUR bei einem vollständigen, freigegebenen Video als verbraucht; sonst Fehlversuch (max. 2)
+              if j.get("drehbuch_id") and j.get("zustand") == "fertig":
                   h.setdefault("drehbuecher", [])
                   if j["drehbuch_id"] not in h["drehbuecher"]:
                       h["drehbuecher"].append(j["drehbuch_id"])
+              elif j.get("drehbuch_id"):
+                  fv = h.setdefault("drehbuch_fehler", {}).setdefault(j["drehbuch_id"], [])
+                  if os.path.basename(p) not in fv:
+                      fv.append(os.path.basename(p))
               if j.get("zustand") == "fertig" and j["thema"].lower() not in h["themen"]:
                   h["themen"].append(j["thema"].lower()); h["letzte_kategorien"] = (h["letzte_kategorien"] + [j.get("kategorie")])[-3:]
               datei = os.path.basename(j.get("datei", "") or "")
