@@ -25,8 +25,8 @@ on:
         description: "ja = nur die Drehbücher aus nexus/studio/drehbuecher_manuell/ vom Richter prüfen lassen (kein Schreiben)"
         default: "nein"
       autor:
-        description: "Autor-Modell: qwen (Qwen3-14B) oder mistral-small (Mistral-Small-3.2-24B, Vergleichstest)"
-        default: "qwen"
+        description: "Autor-Modell: mistral-small (Mistral-Small-3.2-24B, Standard) oder qwen (Qwen3-14B)"
+        default: "mistral-small"
 
 permissions:
   contents: read
@@ -36,9 +36,11 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  AUTOR_REPO: ${{ inputs.autor == 'mistral-small' && 'bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF' || 'Qwen/Qwen3-14B-GGUF' }}
-  AUTOR_FILE: ${{ inputs.autor == 'mistral-small' && 'mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf' || 'Qwen3-14B-Q4_K_M.gguf' }}
-  AUTOR_CTX: ${{ inputs.autor == 'mistral-small' && '8192' || '12288' }}
+  # Autor seit Vergleich Lauf 3/7 (gleiche 8 Ideen, gleicher Richter): Mistral-Small-3.2-24B (Ø 5,32 statt 4,68, in 7 von 8 Ideen besser,
+  # weniger Code-Befunde, schneller). Qwen3-14B bleibt mit autor=qwen abrufbar.
+  AUTOR_REPO: ${{ inputs.autor == 'qwen' && 'Qwen/Qwen3-14B-GGUF' || 'bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF' }}
+  AUTOR_FILE: ${{ inputs.autor == 'qwen' && 'Qwen3-14B-Q4_K_M.gguf' || 'mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf' }}
+  AUTOR_CTX: ${{ inputs.autor == 'qwen' && '12288' || '8192' }}
   RICHTER_REPO: bartowski/Mistral-Nemo-Instruct-2407-GGUF
   RICHTER_FILE: Mistral-Nemo-Instruct-2407-Q4_K_M.gguf
   # zweiter, unabhängiger Richter aus einer dritten Modellfamilie (Google Gemma 3, frei nutzbar, kostenlos von Hugging Face)
@@ -146,7 +148,7 @@ jobs:
             git show "FETCH_HEAD:$f" | python3 -c "import json,sys; print(json.load(sys.stdin).get('idee',''))"; done > /tmp/belegt.txt || true
           python3 -c "import json; d=json.load(open('nexus/studio/storys.json')); print('\n'.join(x['idee'] for v in d['kategorien'].values() for x in v))" >> /tmp/belegt.txt
           wc -l /tmp/belegt.txt
-      - name: Schreiben (Autor Qwen3-14B) – Kandidat ${{ matrix.nr }}
+      - name: Schreiben (Autor ${{ inputs.autor == 'qwen' && 'Qwen3-14B' || 'Mistral-Small-24B' }}) – Kandidat ${{ matrix.nr }}
         run: |
           bash nexus/studio/llm.sh start "$AUTOR_REPO" "$AUTOR_FILE" "$AUTOR_CTX"
           mkdir -p out
@@ -323,7 +325,7 @@ jobs:
                         key=lambda d: -d["bewertung"]["gesamt"])
           alt = [d for d in q if not (d.get("bewertung") or {}).get("bestanden")]
           t = ["# NEXUS Drehbuch-Werkstatt", "",
-               "Autor: Qwen3-14B (Plan mit Nachdenken → Dialog → Lektorat). Richter: Mistral-Nemo-12B + Gemma-3-12B (zwei andere Modellfamilien,",
+               "Autor: Mistral-Small-3.2-24B (Plan → Dialog → Lektorat). Richter: Mistral-Nemo-12B + Gemma-3-12B (Gemma aus einer anderen Familie als der Autor,",
                "Noten gemittelt; Mängel zählen nur mit wörtlichem Zitat aus dem Drehbuch) + Code-Regeln.",
                "Freigabe nur bei Gesamtnote ≥ 7,5, keiner Einzelnote unter 6, Logik ≥ 7 und ohne schweren Mangel. Die Produktion",
                "nimmt das beste freigegebene Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.", "",
