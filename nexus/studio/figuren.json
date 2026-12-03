@@ -1,0 +1,59 @@
+{
+ "hinweis": "Feste, wiederverwendbare Figuren (eigene Entwürfe, keine fremden Assets). Persönlichkeit und Sprachstil gehen ins Drehbuch, 'look' in die 3D-Welt, 'stimme' in die Stimmbank. Neue Stimmen gelten erst nach Freigabe durch den Nutzer als endgültig.",
+ "figuren": {
+  "robin": {
+   "name": "Robin", "alter": 17, "farbe": "&H0064D250&",
+   "persoenlichkeit": "neugierig, gutgläubig, etwas tollpatschig, will es allen recht machen, wird schnell aufgeregt",
+   "sprachstil": "redet schnell und viel, fragt nach ('Warte, was?', 'Ohne Spaß jetzt?'), wenig Slang",
+   "look": {"haut": "#e8b98f", "haar": ["lang", "#7a4a2a"], "shirt": "#2f9e5b", "hose": "#3b4f7a", "schuhe": "#5a3a22", "extras": ["guertel"], "augen": "#3a2a1a"},
+   "stimme": {"typ": "custom", "sprecher": "Ryan", "stil": "Young friendly German teenager, curious and enthusiastic, natural casual conversation"}
+  },
+  "kiki": {
+   "name": "Kiki", "alter": 17, "farbe": "&H0000A5FF&",
+   "persoenlichkeit": "freche Katze mit Fliegerbrille, trocken, sarkastisch, durchschaut alle, insgeheim loyal",
+   "sprachstil": "kurze, trockene Sätze, ironisch ('Cringe.', 'Digga, bitte.', 'Wild.'), nie lange Erklärungen",
+   "look": {"haut": "#9aa3ad", "haar": ["keins", "#000000"], "shirt": "#8a5a32", "hose": "#2c3e8c", "schuhe": "#3a2a1a", "extras": ["katzenohren", "fliegerbrille", "schal"], "augen": "#1d2b3a", "schnurrhaare": true},
+   "stimme": {"typ": "custom", "sprecher": "Aiden", "stil": "Dry, sarcastic and witty young voice, relaxed, slightly cheeky, casual German conversation"}
+  },
+  "jonas": {
+   "name": "Jonas", "alter": 17, "farbe": "&H003C3CE6&",
+   "persoenlichkeit": "selbstbewusst, frech, Großmaul, macht gern Sprüche, kann aber auch hinterhältig sein",
+   "sprachstil": "viel Slang, aber nicht in jedem Satz ('Bruder', 'Wallah', 'Ich schwöre', 'Digga'), provoziert gern",
+   "look": {"haut": "#d39b6a", "haar": ["kurz", "#2b1d14"], "shirt": "#d63031", "hose": "#212121", "schuhe": "#ffffff", "extras": ["cap_hinten", "hoodie"], "hutfarbe": "#1a1a1a", "augen": "#2b1d14"},
+   "stimme": {"typ": "design", "beschreibung": "Deutscher Jugendlicher, männlich, 17 Jahre, selbstbewusste, freche und lässige Stimme, leicht rau, schnelles Sprechtempo, umgangssprachlich, klare deutsche Aussprache."}
+  },
+  "mia": {
+   "name": "Mia", "alter": 16, "farbe": "&H00E08CB4&",
+   "persoenlichkeit": "ruhig, ehrlich, emotional, beobachtet viel, sagt am Ende die Wahrheit, die keiner hören will",
+   "sprachstil": "wenig Slang, sanft, direkt ('Ehrlich jetzt?', 'Ich mein ja nur.'), wird bei Enttäuschung leise",
+   "look": {"haut": "#f1c9a5", "haar": ["lang", "#5a3a22"], "shirt": "#a29bfe", "hose": "#3b4f7a", "schuhe": "#ffffff", "extras": ["kopfhoerer"], "hutfarbe": "#ffffff", "augen": "#2e6b3a"},
+   "stimme": {"typ": "design", "beschreibung": "Deutsche Jugendliche, weiblich, 16 Jahre, sanfte, warme und ruhige Stimme, nachdenklich und emotional, mittleres Tempo, klare deutsche Aussprache."}
+  },
+  "lea": {
+   "name": "Lea", "alter": 17, "farbe": "&H0000D7FF&",
+   "persoenlichkeit": "laut, dramatisch, lustig, übertreibt maßlos, liebt Klatsch und verbreitet Gerüchte",
+   "sprachstil": "übertreibt ('Komplett lost!', 'Was geht ab?', 'Krank!', 'Wild!'), lacht viel, redet schnell",
+   "look": {"haut": "#e8b98f", "haar": ["zopf", "#e3c16f"], "shirt": "#fd79a8", "hose": "#1e3a8a", "schuhe": "#ffffff", "extras": ["brille"], "augen": "#1d4e89"},
+   "stimme": {"typ": "design", "beschreibung": "Deutsche Jugendliche, weiblich, 17 Jahre, laute, energiegeladene und dramatische Stimme, lebhaft und lustig, schnelles Tempo, ausdrucksstark, klare deutsche Aussprache."}
+  },
+  "can": {
+   "name": "Can", "alter": 18, "farbe": "&H00C8C800&",
+   "persoenlichkeit": "cool, gelassen, loyal, der Vernünftige der Gruppe, schlichtet Streit, hat immer einen trockenen Rat",
+   "sprachstil": "ruhig, wenige Worte ('Chill mal.', 'Safe.', 'Bruder, hör zu.'), ein Satz reicht ihm",
+   "look": {"haut": "#8d5a37", "haar": ["kurz", "#1a1a1a"], "shirt": "#00a8a8", "hose": "#2c3e50", "schuhe": "#222222", "extras": ["muetze", "kette"], "hutfarbe": "#2d3436", "augen": "#2b1d14"},
+   "stimme": {"typ": "design", "beschreibung": "Deutscher junger Mann, 18 Jahre, tiefe, ruhige und gelassene Stimme, cool und entspannt, mittleres Tempo, klare deutsche Aussprache."}
+  }
+ },
+ "emotionen": {
+  "neutral": {"de": "natürlich, locker, im Gesprächston", "en": "natural, relaxed, conversational",
+              "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?"},
+  "aufgeregt": {"de": "aufgeregt, begeistert, schnell und voller Energie", "en": "excited, thrilled, fast and full of energy",
+                "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!"},
+  "wuetend": {"de": "wütend, gereizt, laut und scharf", "en": "angry, irritated, loud and sharp",
+              "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?"},
+  "traurig": {"de": "traurig, leise, enttäuscht, mit brüchiger Stimme", "en": "sad, quiet, disappointed, voice slightly breaking",
+              "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht."},
+  "nervoes": {"de": "nervös, unsicher, zögerlich und leise", "en": "nervous, unsure, hesitant and quiet",
+              "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht."}
+ }
+}
