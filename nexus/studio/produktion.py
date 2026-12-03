@@ -124,9 +124,12 @@ def _slug(s):
 # ---------- Produktion (in Phasen; lokal nacheinander, in der Cloud auf mehrere Runner verteilt) ----------
 
 def job_anlegen(thema: str | None = None, kategorie: str | None = None, modus: str = "story",
-                besetzung: list[str] | None = None) -> Path:
+                besetzung: list[str] | None = None, drehbuch: str | None = None) -> Path:
     """modus "story": eigene Kurzgeschichte mit festen Figuren (Standard). modus "wissen": Wissensvideo (bisheriger Weg)."""
     config.ensure_dirs()
+    db = json.loads(Path(drehbuch).read_text()) if drehbuch else None
+    if db:   # fertiges Drehbuch aus der Werkstatt
+        thema, kategorie, besetzung = db["idee"], db.get("kategorie", "Story"), db.get("besetzung")
     if modus == "story":
         if not thema:
             thema, kategorie, besetzung = story_waehlen()
@@ -141,7 +144,9 @@ def job_anlegen(thema: str | None = None, kategorie: str | None = None, modus: s
     jd = DATA / "jobs" / jid
     jd.mkdir(parents=True)
     Status(jd, {"id": jid, "thema": thema, "kategorie": kategorie, "modus": modus, "besetzung": besetzung,
-                "start": time.time(), "zustand": "läuft"})
+                "start": time.time(), "zustand": "läuft", "drehbuch_id": db.get("id") if db else None})
+    if db:
+        (jd / "skript.json").write_text(json.dumps(db, ensure_ascii=False, indent=1))
     return jd
 
 
@@ -154,6 +159,12 @@ def phase_skript(jd: Path, mehr_woerter: int = 0) -> dict:
     from .skript import schreibe, schreibe_story
     st = _status(jd)
     j = st.job
+    if j.get("drehbuch_id") and (jd / "skript.json").exists():   # Drehbuch kommt fertig aus der Werkstatt
+        st.stufe("skript")
+        sk = json.loads((jd / "skript.json").read_text())
+        st.ende("skript", woerter=sk.get("woerter"), quelle="werkstatt", drehbuch_id=j["drehbuch_id"],
+                werkstatt=sk.get("werkstatt"), pruef_fehler=sk.get("pruef_fehler"))
+        return sk
     if j.get("modus", "wissen") == "story":
         st.stufe("skript")
         sk = schreibe_story(j["thema"], j["kategorie"], j.get("besetzung") or besetzung_fuer(j["thema"]))

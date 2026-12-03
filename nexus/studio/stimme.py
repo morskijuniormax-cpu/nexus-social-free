@@ -233,7 +233,8 @@ class Stimme:
 
 def _plausibel(s: str, x: np.ndarray) -> bool:
     e = erwartete_dauer(s)
-    return 0.45 * e <= len(x) / SR <= 2.4 * e
+    kurz = len(s.split()) <= 2          # Ausrufe wie "Was?!" dürfen sehr kurz sein
+    return (0.2 if kurz else 0.45) * e <= len(x) / SR <= 2.4 * e
 
 
 def beitraege(saetze: list[str], sprecher: list[str], emotionen: list[str] | None = None, max_woerter: int = 48) -> list[int]:
@@ -285,10 +286,16 @@ def zusammensetzen(saetze: list[str], res: list[np.ndarray], out: Path, sprecher
     teile, zeiten, t = [np.zeros(int(0.15 * SR), dtype=np.float32)], [], 0.15
     sprecher = sprecher or ["erzaehler"] * len(saetze)
     ids = beitraege(saetze, sprecher, emotionen)
+    # Plausibilität je Sprecherbeitrag (Einheit der Erzeugung): Gesamttext vs. Gesamtdauer
+    btext, blen = {}, {}
+    for i, b in enumerate(ids):
+        btext[b] = (btext.get(b, "") + " " + saetze[i]).strip()
+        blen[b] = blen.get(b, 0) + len(res[i])
+    bok = {b: _plausibel(btext[b], np.zeros(blen[b], np.float32)) for b in btext}
     for i, (s, x, r) in enumerate(zip(saetze, res, sprecher)):
         zeiten.append({"text": s, "sprecher": r, "emotion": norm_emotion((emotionen or [None] * len(saetze))[i]),
                        "beitrag": ids[i], "t0": round(t, 3), "t1": round(t + len(x) / SR, 3),
-                       "ok": _plausibel(s, x) if ids.count(ids[i]) == 1 else 0.3 <= len(x) / SR / erwartete_dauer(s) <= 3.0})
+                       "ok": bok[ids[i]]})
         if i + 1 >= len(saetze):
             p = 0.0
         elif ids[i + 1] == ids[i]:

@@ -235,7 +235,8 @@ Regeln:
 - Spannungsbogen: Hook, Konflikt eskaliert, überraschende Wendung oder Enthüllung, starkes Ende (Pointe oder Cliffhanger).
 - Jede Figur klingt anders (siehe Sprachstil). Slang sparsam und passend, nie in jedem Satz, nicht übertreiben.
 - Zeigen statt erklären: Gefühle über Dialog und Reaktionen.
-- Familienfreundlich: keine Gewaltbeschreibung, nichts Sexuelles, keine Beleidigungen von Gruppen, keine echten Personen oder Marken.
+- Familienfreundlich: keine Gewaltbeschreibung, nichts Sexuelles, keine Küsse oder Romantik-Details, keine Beleidigungen von Gruppen, keine echten Personen oder Marken. Alle Figuren sind 16 bis 18 Jahre alt; keine jüngeren Kinder in der Handlung.
+- Die Geschichte muss logisch sein: Jede Zeile antwortet auf die vorige, keine Widersprüche, korrektes Deutsch (Umgangssprache ja, Grammatikfehler nein).
 - Etwa ab der Hälfte wechselt die Handlung an den zweiten Schauplatz (neue ORT-Zeile).
 - Letzte Zeile: ERZAEHLER mit einer Frage an die Zuschauer und "Folg NEXUS für mehr Storys."
 {zusatz}

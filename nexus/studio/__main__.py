@@ -28,6 +28,9 @@ def main(argv=None):
     tp = sub.add_parser("tagesplan")
     jn = sub.add_parser("job-neu"); jn.add_argument("--thema"); jn.add_argument("--kategorie")
     jn.add_argument("--modus", default="story", choices=["story", "wissen"]); jn.add_argument("--besetzung", default="")
+    jn.add_argument("--drehbuch", default="", help="fertiges Drehbuch (JSON aus der Werkstatt) statt Live-Skript")
+    ww = sub.add_parser("werkstatt"); ww.add_argument("--idee", required=True); ww.add_argument("--kategorie", default="Eigene Idee")
+    ww.add_argument("--besetzung", default=""); ww.add_argument("--out", required=True); ww.add_argument("--modell", default="")
     js = sub.add_parser("skript"); js.add_argument("--job", required=True)
     jv = sub.add_parser("stimme"); jv.add_argument("--job", required=True); jv.add_argument("--teil", type=int, default=0); jv.add_argument("--von", type=int, default=1)
     jw = sub.add_parser("welt"); jw.add_argument("--job", required=True); jw.add_argument("--teil", type=int, default=0); jw.add_argument("--von", type=int, default=1)
@@ -41,6 +44,15 @@ def main(argv=None):
     elif x.cmd == "add":
         from .warteschlange import hinzufuegen
         print(json.dumps(hinzufuegen(x.thema, x.anzahl), ensure_ascii=False))
+    elif x.cmd == "werkstatt":
+        from pathlib import Path
+        from .produktion import besetzung_fuer
+        from .werkstatt import schreibe_drehbuch
+        bes = [b for b in x.besetzung.split(",") if b.strip()] or besetzung_fuer(x.idee)
+        d = schreibe_drehbuch(x.idee, x.kategorie, bes, x.modell)
+        Path(x.out).write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        print(json.dumps({k: d.get(k) for k in ("id", "titel", "woerter", "pruef_fehler", "dauer_s", "werkstatt")}, ensure_ascii=False))
+        return 0 if d["saetze"] else 1
     elif x.cmd == "produce":
         from .produktion import produziere
         job = produziere(x.thema, x.kategorie)
@@ -63,7 +75,7 @@ def main(argv=None):
         from . import produktion as P
         if x.cmd == "job-neu":
             print(P.job_anlegen(x.thema or None, x.kategorie or None, x.modus,
-                                [b for b in x.besetzung.split(",") if b.strip()] or None))
+                                [b for b in x.besetzung.split(",") if b.strip()] or None, x.drehbuch or None))
             return 0
         jd = Path(x.job)
         try:
