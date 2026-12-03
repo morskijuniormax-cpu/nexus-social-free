@@ -15,7 +15,7 @@ import hashlib
 import json
 import time
 
-from .skript import (STORY_AUFGABE, STORY_ERWEITERN, STORY_ORTE, WOERTER_STORY, _cast_text, _chat, _cta_aufraeumen_story,
+from .skript import (STORY_AUFGABE, STORY_ERWEITERN, STORY_ORTE, WOERTER_STORY, _cast_text, _chat, _cta_aufraeumen_story, entdoppeln, orte_auffuellen, wiederholungen,
                      parse_story, pruefe_story)
 from .stimmbank import figuren
 
@@ -74,8 +74,11 @@ def schreibe_drehbuch(idee: str, kategorie: str, besetzung: list[str], modell: s
                   max_tokens=1600, temperature=0.4, json_modus=False, timeout=2400)
     zeiten["lektorat_s"] = round(time.time() - t, 1)
     d = parse_story(final, besetzung, figs)
-    if len(d["saetze"]) < 8:          # Lektorat unbrauchbar → Entwurf nehmen
-        d, zeiten["lektorat_verworfen"] = parse_story(entwurf, besetzung, figs), True
+    roh = parse_story(entwurf, besetzung, figs)
+    if len(d["saetze"]) < 8 or wiederholungen(d) > wiederholungen(roh):   # Lektorat unbrauchbar → Entwurf nehmen
+        d, zeiten["lektorat_verworfen"] = roh, True
+    zeiten["wiederholungen_entfernt"] = wiederholungen(d)
+    d = entdoppeln(d)
     w = sum(len(x.split()) for x in d["saetze"])
     if d["saetze"] and w < wmin:
         extra = parse_story(_chat(msgs + [{"role": "assistant", "content": final},
@@ -83,7 +86,8 @@ def schreibe_drehbuch(idee: str, kategorie: str, besetzung: list[str], modell: s
                                   max_tokens=600, temperature=0.8, json_modus=False, timeout=1800), besetzung, figs)
         for k in ("saetze", "sprecher", "orte", "emotionen"):
             d[k] = d[k][:-1] + extra[k] + d[k][-1:]
-        d["orte"] = [o or (d["orte"][j - 1] if j else None) for j, o in enumerate(d["orte"])]
+        d["orte"] = orte_auffuellen(d["orte"])
+        d = entdoppeln(d)
     d = _cta_aufraeumen_story(d)
     d.update(pruef_fehler=pruefe_story(d, besetzung, wmin), woerter=sum(len(s.split()) for s in d["saetze"]),
              modus="story", besetzung=besetzung, idee=idee, kategorie=kategorie, plan=plan.strip(), versuch=1,
@@ -100,7 +104,7 @@ def als_text(d: dict) -> str:
     z = [f"## {d.get('titel')}", "", f"*Idee:* {d.get('idee')}  ", f"*Genre:* {d.get('kategorie')} · *Stimmung:* {d.get('stimmung')}"
          f" · *{d.get('woerter')} Wörter* · *Prüfung:* {'ok' if not d.get('pruef_fehler') else '; '.join(d['pruef_fehler'])}", ""]
     ort = None
-    for s, r, o, e in zip(d["saetze"], d["sprecher"], d["orte"], d["emotionen"]):
+    for s, r, o, e in zip(d["saetze"], d["sprecher"], orte_auffuellen(d["orte"]), d["emotionen"]):
         if o != ort:
             z.append(f"*— {o} —*")
             ort = o

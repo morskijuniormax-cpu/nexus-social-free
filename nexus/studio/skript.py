@@ -302,11 +302,54 @@ def parse_story(raw: str, besetzung: list[str], figs: dict) -> dict:
     return d
 
 
+def orte_auffuellen(orte: list) -> list:
+    """Fehlende Orte mit dem zuletzt bekannten Ort füllen (auch mehrere hintereinander)."""
+    out, letzter = [], None
+    for o in orte:
+        letzter = o or letzter
+        out.append(letzter)
+    return out
+
+
+def _schluessel(text: str) -> str:
+    return re.sub(r"[^\wäöüß ]", "", text.lower()).strip()
+
+
+def wiederholungen(d: dict) -> int:
+    """Anzahl wörtlich wiederholter Dialogzeilen (ab 3 Wörtern) – typisches Zeichen einer LLM-Schleife."""
+    gesehen, n = set(), 0
+    for s in d.get("saetze") or []:
+        k = _schluessel(s)
+        if len(k.split()) < 3:
+            continue
+        n += k in gesehen
+        gesehen.add(k)
+    return n
+
+
+def entdoppeln(d: dict) -> dict:
+    """Wörtlich wiederholte Zeilen (ab 3 Wörtern) entfernen; die letzte Zeile (Abschluss) bleibt immer."""
+    gesehen, keep = set(), []
+    n = len(d.get("saetze") or [])
+    for i, s in enumerate(d.get("saetze") or []):
+        k = _schluessel(s)
+        if i < n - 1 and len(k.split()) >= 3 and k in gesehen:
+            continue
+        gesehen.add(k)
+        keep.append(i)
+    for key in ("saetze", "sprecher", "orte", "emotionen"):
+        if isinstance(d.get(key), list) and len(d[key]) == n:
+            d[key] = [d[key][i] for i in keep]
+    return d
+
+
 def pruefe_story(d: dict, besetzung: list[str], wmin: int) -> list[str]:
     f = []
     s = d.get("saetze") or []
     if not s:
         return ["keine Dialogzeilen im verlangten Format"]
+    if wiederholungen(d):
+        f.append(f"{wiederholungen(d)} wörtlich wiederholte Zeilen (Schleife)")
     w = sum(len(x.split()) for x in s)
     if w < wmin:
         f.append(f"zu kurz: {w} Wörter, nötig mindestens {wmin}")
@@ -355,8 +398,8 @@ def schreibe_story(idee: str, kategorie: str, besetzung: list[str], versuche: in
             aufrufe += 1
             for k in ("saetze", "sprecher", "orte", "emotionen"):
                 d[k] = d[k][:-1] + extra[k] + d[k][-1:]
-            d["orte"] = [o or (d["orte"][j - 1] if j else None) for j, o in enumerate(d["orte"])]
-        d = _cta_aufraeumen_story(d)
+            d["orte"] = orte_auffuellen(d["orte"])
+        d = _cta_aufraeumen_story(entdoppeln(d))
         fehler = pruefe_story(d, besetzung, wmin)
         letzte, d["versuch"] = d, i + 1
         if not fehler:

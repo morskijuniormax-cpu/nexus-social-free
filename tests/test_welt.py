@@ -90,3 +90,18 @@ def test_lippensync_zeitdehnung(tmp_path: Path):
     saetze = [{"t0": 0.15, "t1": 1.5}, {"t0": 2.1, "t1": 3.0}, {"t0": 3.6, "t1": 5.0}]
     for s in welt_shots(saetze, 6.0, tmp_path, p):
         assert 0.6 <= s["tempo"] <= 1.7 and abs(s["quelle_s"] * s["tempo"] - s["dauer"]) < 0.01
+
+
+def test_story_schleife_erkannt_und_entfernt():
+    from nexus.studio.skript import entdoppeln, orte_auffuellen, pruefe_story, wiederholungen
+    d = {"titel": "T", "saetze": ["Was ist hier los?", "Kommt, macht mit jetzt!", "Ich gehe vor.", "Kommt, macht mit jetzt!",
+                                  "Kommt macht mit jetzt", "Ja.", "Ja.", "Folg NEXUS für mehr Storys."],
+         "sprecher": ["lea", "lea", "can", "lea", "lea", "can", "can", "erzaehler"],
+         "orte": ["schulhof", None, None, "klassenzimmer", None, None, None, None], "emotionen": ["neutral"] * 8}
+    assert wiederholungen(d) == 2
+    assert any("Schleife" in f for f in pruefe_story(d, ["lea", "can"], 1))
+    assert orte_auffuellen(d["orte"]) == ["schulhof"] * 3 + ["klassenzimmer"] * 5
+    e = entdoppeln(dict(d))
+    assert e["saetze"] == ["Was ist hier los?", "Kommt, macht mit jetzt!", "Ich gehe vor.", "Ja.", "Ja.", "Folg NEXUS für mehr Storys."]
+    assert len(e["sprecher"]) == len(e["orte"]) == len(e["emotionen"]) == 6
+    assert wiederholungen(e) == 0
