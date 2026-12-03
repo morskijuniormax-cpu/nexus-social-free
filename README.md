@@ -4,232 +4,375 @@ Autor: Qwen3-14B (Plan mit Nachdenken → Dialog → Lektorat). Richter: Mistral
 Freigabe nur bei Gesamtnote ≥ 7,5, keiner Einzelnote unter 6, Logik ≥ 7 und ohne schweren Mangel. Die Produktion
 nimmt das beste freigegebene Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.
 
-**Letzter Lauf 6:** 0 freigegeben, 5 verworfen · **bereit für die Produktion:** 0
+**Letzter Lauf 7:** 0 freigegeben, 8 verworfen · **bereit für die Produktion:** 0
 
 ## Freigegeben – bereit für die Produktion
 
 ## Verworfen im letzten Lauf (mit Begründung)
 
-`m1a03af2df`
-## 43 Sekunden, die alles zerstören
+`08575234ed`
+## Das verschwundene Fahrgeld
 
-*Idee:* Eine Sprachnachricht mit Mias Stimme sagt: Ich hasse Lea. Kurz vor dem gemeinsamen Talentshow-Auftritt.  
-*Genre:* Verrat · *Stimmung:* drama · *279 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Jemand hat das Geld für die Klassenfahrt aus der Kasse genommen. Alle verdächtigen den Falschen.  
+*Genre:* Eigene Idee · *Stimmung:* drama · *240 Wörter* · *Prüfung:* ok · *Fassung:* 2
 
-*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **6.56** / 10 → **ueberarbeiten**  
-Spannender Einstieg 6 · Logischer Handlungsablauf 6 · Nachvollziehbare Charakterentscheidungen 7 · Interessanter Konflikt 6 · Natürliche jugendliche Dialoge 6 · Passende, überraschende Wendung 7 · Überzeugender Abschluss 7 · Keine Wiederholungen oder Füllsätze 8  
-- Z. 07-09 (mittel, logik): Es ist unklar, wie Jonas die Choreografie der Talentshow kennen konnte.
-- Z. 13-16 (leicht, dialog): Der Dialog zwischen Mia und Jonas in diesen Zeilen ist etwas gezwungen und unnatürlich.
-- Z. 21-23 (mittel, konflikt): Der Konflikt zwischen Jonas und den anderen beiden Figuren wird zu schnell beigelegt und es fehlt eine gewisse Intensität.
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **5.56** / 10 → **ueberarbeiten**  
+Spannender Einstieg 6 · Logischer Handlungsablauf 5 · Nachvollziehbare Charakterentscheidungen 6 · Interessanter Konflikt 4 · Natürliche jugendliche Dialoge 5 · Passende, überraschende Wendung 7 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 5  
+- Z. 07-09 (mittel, konflikt): Der Konflikt zwischen Lea und Jonas ist nicht glaubwürdig, da Lea ihn ohne Beweise beschuldigt.
+- Z. 13-15 (schwer, logik): Es ist unlogisch, dass Jonas das Geld nicht zurückzahlen konnte, bevor jemand es merkt.
+- Z. 23-25 (leicht, dialog): Der Dialog zwischen Lea und Can ist unnatürlich, da Lea ihre Meinung zu schnell ändert.
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nicht“, „wollte nicht dass“
 
-*— schulhof —*
-**Lea** (wuetend): Ich hasse Lea. Das hast du an die ganze Klasse geschickt, Mia!  
-**Mia** (nervoes): Was? Nein! Ich hab heute noch gar nichts geschickt.  
-**Jonas** (neutral): Ist aber deine Stimme. Hört man sofort.  
-**Lea** (traurig): Drei Monate proben wir für die Talentshow. Und hinter meinem Rücken hasst du mich?  
-**Mia** (traurig): Lea, spiel sie nochmal ab. Bitte.  
-**Jonas** (aufgeregt): Dann tanz halt ich mit dir. Die fünfhundert Euro holen wir trotzdem.  
-**Lea** (nervoes): Moment. Woher kannst du bitte unsere Choreo?  
-**Jonas** (neutral): Ich hab eure Proben gefilmt, schon vergessen? Ich kenn jeden Schritt.  
-**Mia** (nervoes): Hört ihr das? Nach dem Wort hasse rauscht es anders. Da ist ein Schnitt.  
-**Lea** (wuetend): Ernsthaft? Jetzt kommt die KI-Ausrede?  
-**Jonas** (aufgeregt): Ich schwöre, die bringt mittlerweile jeder.  
 *— klassenzimmer —*
-**Erzähler** (neutral): Große Pause. Mia legt Jonas ihr Handy hin.  
-**Mia** (neutral): Letzter Dienstag. Meine echte Nachricht: Ich hasse Mathe. Lea erklärt es mir morgen.  
-**Lea** (neutral): Gleiche Stimme, gleiches Rauschen. Nur der Rest fehlt.  
-**Mia** (neutral): Die ging an genau eine Person. An dich, Jonas. Du wolltest die Mathe-Hausaufgaben.  
-**Jonas** (nervoes): Chill mal. Jeder kann sich so eine Datei ziehen.  
-**Mia** (neutral): Nein. Sie war nur in unserem Privatchat. Ich hab sie nie weitergeleitet.  
-**Lea** (traurig): Warum, Jonas? Wegen einem Auftritt?  
-**Jonas** (wuetend): Wegen dem Geld! Ich hab das Handy von meinem Bruder geschrottet. Er will bis Freitag Kohle.  
-**Lea** (wuetend): Und dafür machst du Mia vor der ganzen Schule fertig?  
-**Jonas** (nervoes): Nur bis nach der Show. Danach hätte ich alles aufgeklärt.  
-**Mia** (traurig): Aufgeklärt. Nachdem mich meine beste Freundin vor allen gehasst hätte.  
-**Lea** (neutral): Hab ich nicht. Keine Sekunde lang.  
-**Jonas** (nervoes): Was? Du warst doch eben komplett auf hundertachtzig.  
-**Lea** (neutral): Mia hat mich um sechs angerufen. Ich hab nur geguckt, wer sofort ihren Platz will.  
-**Mia** (neutral): Du hast elf Sekunden gebraucht. Und übrigens: Mein Handy ist im Gruppencall. Die Klasse hört mit.  
-**Lea** (aufgeregt): Diesmal ist nichts geschnitten, Jonas.  
-**Erzähler** (neutral): Hättet ihr Jonas noch eine Chance gegeben? Folg NEXUS für mehr Storys.  
+**Erzähler** (neutral): 500 Euro sind weg – und alle schauen Jonas an!  
+**Lea** (aufgeregt): Leute, das Kuvert ist leer! Komplett empty!  
+**Can** (neutral): Chill. Wer hatte es zuletzt?  
+**Lea** (nervoes): Ähm... ich. Aber ich schwöre, ich hab nichts gemacht!  
+**Jonas** (wuetend): Klar, und ich bin der Weihnachtsmann, oder?  
+**Lea** (aufgeregt): Alle wissen doch, dass du immer die Regeln bricht, Jonas!  
+**Can** (neutral): Lea, das ist kein Beweis.  
+**Lea** (wuetend): Und wer sonst? Jonas ist doch immer der Erste, der Mist baut!  
+**Jonas** (wuetend): Ich schwöre, ich war das nicht!  
+**Lea** (aufgeregt): Dann beweis es doch! Zeig uns, dass du unschuldig bist!  
+*— schulhof —*
+**Jonas** (traurig): Ich hätte nie gedacht, dass es so weit kommt.  
+**Can** (neutral): Was hast du gemacht, Jonas?  
+**Jonas** (traurig): Ich... ich hab beim Pokern verloren. Und ich musste das Geld zurückzahlen.  
+**Can** (neutral): Und das Fahrgeld?  
+**Jonas** (traurig): Ich dachte, ich könnte es zurückzahlen, bevor jemand es merkt.  
+**Can** (neutral): Und jetzt?  
+**Jonas** (traurig): Jetzt bin ich komplett am Arsch.  
+**Can** (neutral): Ich hab das Geld zurückgesteckt. Um dich zu schützen.  
+**Jonas** (aufgeregt): Was? Warum?  
+**Can** (neutral): Weil ich wusste, dass du in Schwierigkeiten steckst. Und ich wollte nicht, dass du noch mehr Probleme bekommst.  
+**Lea** (traurig): Was? Du hast das Geld einfach so zurückgesteckt?  
+**Can** (neutral): Ja. Ich wollte nicht, dass Jonas bestraft wird, ohne dass wir die ganze Geschichte kennen.  
+**Lea** (wuetend): Und warum hast du nichts gesagt?  
+**Can** (neutral): Weil ich Zeit brauchte, um zu verstehen, was passiert ist.  
+**Jonas** (traurig): Danke, Can. Ich wusste nicht, dass du das machst.  
+**Lea** (traurig): Ich wollte nur... ich wollte nicht, dass jemand unschuldig leidet.  
+**Can** (neutral): Ich weiß. Und ich danke dir, dass du mich unterstützt hast.  
+**Erzähler** (neutral): Wer hätte gedacht, dass Can der heimliche Held ist? Folg NEXUS für mehr Storys.  
 
-`m1cad4d0e8`
-## Kiki geht – und verrät es selbst
+`5394caed5d`
+## Die große Party-Panne
 
-*Idee:* Ein anonymer Post verrät, dass Kiki an eine Flugschule wechselt. Kiki beschuldigt Lea, doch Mia findet heraus, wer es wirklich war.  
-*Genre:* Freundschaft · *Stimmung:* emotional · *273 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Lea hört nur einen halben Satz über eine Party und erzählt es sofort weiter. Am Ende steht die ganze Schule vor der falschen Tür.  
+*Genre:* Eigene Idee · *Stimmung:* lustig · *266 Wörter* · *Prüfung:* ok · *Fassung:* 1
 
-*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **5.8** / 10 → **ueberarbeiten**  
-Spannender Einstieg 6 · Logischer Handlungsablauf 5 · Nachvollziehbare Charakterentscheidungen 7 · Interessanter Konflikt 5 · Natürliche jugendliche Dialoge 5 · Passende, überraschende Wendung 6 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 7  
-- Z. 07-09 (mittel, logik): Die Art und Weise, wie Mia das Gerücht zurückverfolgt, ist nicht klar und scheint ein wenig weit hergeholt.
-- Z. 15-16 (leicht, dialog): Der Dialog zwischen Mia und Kiki in diesen Zeilen erscheint etwas gezwungen und nicht ganz natürlich.
-- Z. 23-25 (mittel, konflikt): Der Konflikt zwischen Kiki und Lea wird etwas zu schnell beigelegt und es fehlt eine gewisse Intensität.
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **4.88** / 10 → **verworfen**  
+Spannender Einstieg 6 · Logischer Handlungsablauf 4 · Nachvollziehbare Charakterentscheidungen 6 · Interessanter Konflikt 5 · Natürliche jugendliche Dialoge 4 · Passende, überraschende Wendung 3 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 6  
+- Z. 02-06 (mittel, logik): Die Informationen über die Party sind ungenau und führen zu Verwirrung.
+- Z. 11-14 (leicht, dialog): Der Dialog zwischen Lea, Can und Robin wirkt gezwungen und nicht authentisch.
+- Z. 19-29 (mittel, konflikt): Der Konflikt zwischen Lea und den anderen wird nicht ausreichend aufgelöst.
+- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
 
 *— schulhof —*
-**Erzähler** (neutral): Kiki zieht weg. Die ganze Schule weiß es. Nur nicht von ihr.  
-**Kiki** (wuetend): Lea. Ein anonymer Post über meine Flugschule. Rate mal, an wen ich denke.  
-**Lea** (aufgeregt): Was geht ab? Ich hab das eben erst gelesen!  
-**Kiki** (neutral): Du verbreitest jedes Gerücht an dieser Schule.  
-**Lea** (traurig): Gerüchte, ja. Aber nicht über dich. Du bist meine Leute.  
-**Mia** (neutral): Kiki, wem hast du es überhaupt erzählt?  
-**Kiki** (neutral): Niemandem. Ich hab die Zusage erst seit Freitag.  
-**Mia** (nervoes): Der Post kam Montag um 7:12 Uhr. Aus dem Schul-WLAN.  
-**Lea** (aufgeregt): Um 7:12 bin ich nicht mal wach! Frag meine Mutter!  
-**Kiki** (nervoes): Dann war's eben jemand anders. Egal jetzt.  
-**Mia** (neutral): Vor fünf Minuten war es dir nicht egal.  
-*— jugendzimmer —*
-**Erzähler** (neutral): Abends klingelt Mia bei Kiki. Lea wartet im Flur.  
-**Mia** (traurig): Montags bist du um sieben immer allein in der Bibliothek. Ich sehe dich da jede Woche.  
-**Kiki** (neutral): Spielst du jetzt Detektivin?  
-**Mia** (neutral): Im Post steht: Wird eh keiner vermissen. So redet nur eine über sich selbst.  
-**Kiki** (traurig): Okay. Ich war's.  
-**Mia** (traurig): Und warum lässt du Lea dafür hängen?  
-**Kiki** (traurig): Weil ich es euch nicht ins Gesicht sagen konnte. Dreimal angefangen, jedes Mal kam nur ein Spruch raus.  
-**Mia** (neutral): Also hast du es einfach passieren lassen.  
-**Kiki** (traurig): Und als Lea vor mir stand, war wütend sein leichter als ehrlich. Cringe, ich weiß.  
-**Lea** (aufgeregt): Ich hab alles gehört! Die Tür war offen!  
-**Kiki** (nervoes): Lea. Sorry. Ehrlich.  
-**Lea** (traurig): Du hast mich vor allen als Petze hingestellt. Das war echt mies.  
-**Lea** (aufgeregt): Aber schlimmer ist, dass du glaubst, dich würde keiner vermissen.  
-**Kiki** (traurig): Ich weiß halt nicht, wie man Tschüss sagt.  
-**Mia** (neutral): Dann üben wir das. Du hast noch drei Monate.  
-**Lea** (aufgeregt): Und du fliegst nirgendwohin ohne eine Abschiedsparty, über die die ganze Schule redet!  
-**Kiki** (neutral): Wild. Ihr seid echt anstrengend. Und danke.  
-**Erzähler** (neutral): Hättet ihr Kiki verziehen? Folg NEXUS für mehr Storys.  
-
-`m4c94311fd`
-## Wer hat Can beim Singen gefilmt?
-
-*Idee:* Ein anonymer Account postet ein Video, in dem Can allein in seinem Zimmer singt. Nur Robin und Kiki waren an dem Abend da.  
-*Genre:* Geheimnis · *Stimmung:* lustig · *283 Wörter* · *Prüfung:* ok · *Fassung:* 1
-
-*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **6.51** / 10 → **ueberarbeiten**  
-Spannender Einstieg 6 · Logischer Handlungsablauf 6 · Nachvollziehbare Charakterentscheidungen 7 · Interessanter Konflikt 6 · Natürliche jugendliche Dialoge 7 · Passende, überraschende Wendung 6 · Überzeugender Abschluss 7 · Keine Wiederholungen oder Füllsätze 8  
-- Z. 01-03 (mittel, hook): Die Geschichte startet mit einer negativen Emotion und einem Problem, ohne dass klar ist, wer dahintersteckt.
-- Z. 07-09 (mittel, logik): Die Logik der Geschichte hängt davon ab, dass Robin das Video gemacht hat, aber es gibt keine Hinweise darauf, dass er es war, bis er es gesteht.
-- Z. 21-23 (leicht, konflikt): Der Konflikt zwischen Can und Robin wird zu schnell beigelegt, ohne dass sie wirklich über ihre Gefühle sprechen.
-
-*— jugendzimmer —*
-**Can** (wuetend): Wer hat mich heimlich beim Singen gefilmt und an die ganze Schule geschickt?  
-**Robin** (aufgeregt): Ohne Spaß, schon dreitausend Aufrufe. Der Account heißt can_singt_live.  
-**Kiki** (neutral): Ehrlich, für den Refrain hätte ich auch geteilt.  
-**Can** (wuetend): Mein Zimmer, Samstag, Zockerabend. Kiki im Sessel, Robin auf der Luftmatratze. Sonst keiner.  
-**Robin** (nervoes): Also einer von uns beiden. Und ich war es nicht.  
-**Robin** (aufgeregt): Kiki hatte die ganze Zeit ihr Handy in der Hand. Nur so gesagt.  
-**Kiki** (neutral): Weil ich mit meinem Vater geschrieben hab. Der hat mich um zehn abgeholt.  
-**Can** (neutral): Stimmt. Um zehn war sie weg.  
-**Robin** (nervoes): Vielleicht hat sie vorher gefilmt. Ist doch egal, wann.  
-**Kiki** (neutral): Ist es nicht. Guck mal auf die Uhr an der Wand im Video.  
-**Can** (nervoes): Halb zwölf. Da war Kiki schon anderthalb Stunden zu Hause.  
+**Erzähler** (neutral): Lea hat wieder alles versaut!  
+**Lea** (aufgeregt): Leute, Leute! Es gibt eine Mega-Party bei Max!  
+**Robin** (aufgeregt): Warte, was? Bei Max? Wann denn?  
+**Lea** (aufgeregt): Na, heute natürlich! Alle sind eingeladen. Es wird komplett wild!  
+**Can** (neutral): Lea, hast du überhaupt die ganze Info?  
+**Lea** (wuetend): Klar hab ich das! Denkst du, ich erzähl hier Quatsch?  
+*— klassenzimmer —*
+**Robin** (nervoes): Aber wann genau soll die Party denn sein? Ich will nichts verpassen.  
+**Lea** (aufgeregt): Keine Ahnung, einfach so gegen Abend, denke ich.  
+**Robin** (aufgeregt): Okay, cool! Ich sag’s allen weiter.  
+**Can** (neutral): Bruder, hör zu. Vielleicht fragst du erst mal Max.  
+**Lea** (wuetend): Boah, Can, du bist ja so unspannend. Immer musst du alles kaputt machen.  
+**Robin** (nervoes): Also, ich finde es total aufregend! Ich geh jetzt und sag’s den anderen.  
+**Lea** (aufgeregt): Genau, Robin! Zeig ihnen, wer die coolen Infos hat!  
 *— schulhof —*
-**Erzähler** (neutral): Montag auf dem Schulhof. Robin redet seit fünf Minuten über Hacker.  
-**Robin** (aufgeregt): Das war ein Hacker. Die filmen durch Laptopkameras, das weiß jeder.  
-**Kiki** (neutral): Dein Laptop-Hacker filmt genau von da, wo deine Luftmatratze lag, Robin.  
-**Can** (traurig): Robin. Bist du gerade mein bester Freund oder nicht?  
-**Robin** (traurig): Okay. Ich hab gefilmt. Und den Account gemacht.  
-**Can** (wuetend): Warum? Ich hätte dir alles geglaubt!  
-**Robin** (wuetend): Mein Sturz in den Brunnen beim Skaten? Hast du gepostet. Ohne zu fragen.  
-**Can** (nervoes): Das war ein Witz. Das fanden alle lustig.  
-**Robin** (traurig): Alle außer mir. Vierzigtausend Leute haben gelacht. Ich war wochenlang nicht skaten.  
-**Kiki** (neutral): Also solltest du mal spüren, wie sich das anfühlt, Can.  
-**Robin** (neutral): Genau das. Cringe von mir, ich weiß.  
-**Can** (traurig): Fühlt sich richtig mies an. Ich lösch dein Brunnenvideo heute und entschuldige mich öffentlich.  
-**Robin** (nervoes): Und dein Video? Soll ich das auch löschen?  
-**Kiki** (aufgeregt): Bevor ihr irgendwas löscht: Lest mal die Kommentare.  
-**Can** (aufgeregt): Wild. Dreihundert Leute wollen den ganzen Song hören.  
-**Robin** (aufgeregt): Also, soll ich weiterfilmen?  
-**Kiki** (neutral): Nur wenn ihr euch ab jetzt vorher fragt. Beide.  
-**Erzähler** (neutral): Hättet ihr Robin verziehen? Folg NEXUS für mehr Storys.  
+**Erzähler** (neutral): Immer mehr Schüler versammeln sich vor Max‘ Tür.  
+**Lea** (aufgeregt): Guckt mal, wie viele Leute kommen! Das wird die beste Party ever!  
+**Can** (neutral): Die Tür ist zu. Max macht nicht auf.  
+**Robin** (nervoes): Vielleicht hat er den Ort geändert?  
+**Lea** (aufgeregt): Oder er will uns erst reinlassen, wenn alle da sind!  
+*— klassenzimmer —*
+**Erzähler** (neutral): Plötzlich öffnet sich die Tür.  
+**Lea** (traurig): Was? Nein! Das kann nicht sein!  
+**Can** (neutral): Lea, du hast nur die Hälfte gehört und den Rest draus gelesen.  
+**Lea** (wuetend): Nein, nein, nein! Das kann nicht wahr sein! Ich hab’s doch von Lisa gehört!  
+**Robin** (nervoes): Vielleicht hat Lisa sich vertan? Oder Max hat die Uhrzeit geändert?  
+**Can** (neutral): Oder du hast nicht richtig zugehört, Lea.  
+**Lea** (aufgeregt): Ich hab’s genau gehört! Party bei Max, heute Abend! Was ist daran so schwer?  
+**Lea** (wuetend): Das ist nicht fair! Jetzt denken alle, ich bin die Lügnerin!  
+**Robin** (nervoes): Vielleicht sollten wir alle zusammen eine neue Party planen?  
+**Lea** (traurig): Okay, vielleicht sollte ich nächste Mal genauer zuhören.  
+**Erzähler** (neutral): Was hättet ihr gemacht? Folg NEXUS für mehr Storys.  
 
-`m7489931dc`
-## Die wird eh keiner vermissen
+`58b2051540`
+## Leas Viral-Falle
 
-*Idee:* Ein anonymer Post auf Schul-Confessions verrät, dass Kiki nach Hamburg zieht. Kiki beschuldigt Lea vor allen, doch Mia findet heraus, wer den Post wirklich eingeschickt hat.  
-*Genre:* Freundschaft · *Stimmung:* emotional · *284 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Lea könnte mit einem Video viral gehen, das ihre Freundin bloßstellt. Sie hat es schon hochgeladen.  
+*Genre:* Eigene Idee · *Stimmung:* emotional · *251 Wörter* · *Prüfung:* ok · *Fassung:* 2
 
-*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **6.37** / 10 → **ueberarbeiten**  
-Spannender Einstieg 6 · Logischer Handlungsablauf 6 · Nachvollziehbare Charakterentscheidungen 7 · Interessanter Konflikt 5 · Natürliche jugendliche Dialoge 5 · Passende, überraschende Wendung 7 · Überzeugender Abschluss 7 · Keine Wiederholungen oder Füllsätze 8  
-- Z. 01-03 (mittel, konflikt): Der Konflikt zwischen Kiki und Lea wird zu schnell eskaliert und nicht ausreichend aufgebaut.
-- Z. 07-09 (leicht, logik): Es ist unklar, wie Mia herausfindet, dass Kiki selbst hinter dem Schul-Confessions-Post steckt.
-- Z. 13-21 (mittel, dialog): Der Dialog zwischen Mia und Kiki in Zeile 15-19 ist zu gestelzt und klingt nicht wie echter Jugendlicher-Sprech.
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **5.46** / 10 → **ueberarbeiten**  
+Spannender Einstieg 5 · Logischer Handlungsablauf 4 · Nachvollziehbare Charakterentscheidungen 6 · Interessanter Konflikt 7 · Natürliche jugendliche Dialoge 5 · Passende, überraschende Wendung 6 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 6  
+- Z. 01-06 (mittel, hook): Die Einführung des Konflikts ist vorhersehbar und langweilig.
+- Z. 10-14 (schwer, logik): Mias Motiv für das Teilen des Videos ist unklar und ihre plötzliche Wut auf Lea erscheint unlogisch.
+- Z. 19-27 (mittel, dialog): Der Dialog zwischen Lea und Mia erscheint gestelzt und nicht authentisch für Teenager.
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“
 
 *— schulhof —*
-**Kiki** (wuetend): Wer von euch hat der ganzen Schule erzählt, dass ich wegziehe?  
-**Lea** (aufgeregt): Warte, du ziehst weg? Ich les das gerade zum ersten Mal!  
-**Kiki** (wuetend): Lüg nicht. Es steht auf Schul-Confessions. Da schickst du ständig was ein.  
-**Lea** (traurig): Über Lehrer, ja. Nie über dich. Du bist meine Leute.  
-**Mia** (neutral): Kiki, wer wusste es denn überhaupt?  
-**Kiki** (neutral): Keiner. Meine Mutter hat den Job in Hamburg erst seit Freitag.  
-**Mia** (nervoes): Der Admin ist in meinem Mathekurs. Die Einsendung kam um 7:12 übers Schul-WLAN.  
-**Lea** (aufgeregt): Um 7:12 lieg ich noch im Bett! Frag meinen Bruder.  
-**Kiki** (nervoes): Dann war es halt sonst wer. Mich vermisst doch eh keiner.  
-**Mia** (neutral): Moment. Sag das nochmal.  
-**Lea** (traurig): Lass mal. Alle nennen mich jetzt Petze. Danke, Kiki.  
-*— jugendzimmer —*
-**Erzähler** (neutral): Abends bei Kiki. Lea wartet draußen im Flur.  
-**Mia** (neutral): Montags um sieben sitzt du immer allein in der Bibliothek. Ich seh dich vom Bus aus.  
-**Kiki** (neutral): Und? Da sitzen auch andere.  
-**Mia** (traurig): Der Post endet mit: Die wird eh keiner vermissen. Genau das hast du heute Mittag gesagt.  
-**Kiki** (traurig): Okay. Ich war's. Ich hab es selbst eingeschickt.  
-**Mia** (traurig): Und dann zeigst du vor allen auf Lea?  
-**Kiki** (traurig): Ich wollte es euch sagen. Dreimal. Jedes Mal kam nur ein Spruch raus.  
-**Kiki** (traurig): Und als Lea vor mir stand, war wütend sein einfacher als ehrlich.  
-**Mia** (neutral): Lowkey das Unfairste, was ich je von dir gehört hab.  
-**Lea** (wuetend): Ich hab alles gehört. Die Tür war nicht zu.  
-**Kiki** (nervoes): Lea. Es tut mir leid. Wirklich.  
-**Lea** (wuetend): Die halbe Schule hält mich für ehrenlos.  
-**Lea** (traurig): Aber am schlimmsten ist, dass du glaubst, dich vermisst keiner.  
-**Kiki** (traurig): Ich weiß einfach nicht, wie man Tschüss sagt.  
-**Mia** (neutral): Dann sagen wir es für dich. Auf demselben Account.  
-**Lea** (aufgeregt): Mein Post steht schon: Kiki zieht weg, und wir vermissen sie jetzt schon. Gezeichnet, die Petze.  
-**Kiki** (neutral): Ihr seid so anstrengend. Und danke.  
-**Erzähler** (neutral): Hättet ihr Kiki verziehen? Folg NEXUS für mehr Storys.  
+**Erzähler** (neutral): Das Video von Mia ist überall – und alle glauben, Lea hat es geteilt!  
+**Mia** (wuetend): Lea, du hast das Video von mir geteilt! Wie konntest du nur?  
+**Lea** (aufgeregt): Was? Ich war’s nicht! Wer behauptet so was?  
+**Can** (neutral): Alle reden davon. Dein Name steht dran.  
+**Mia** (wuetend): Es ist überall! Alle lachen über mich!  
+**Lea** (nervoes): Mia, ich schwöre, ich war’s nicht! Warum hackst du mich da rein?  
+**Can** (neutral): Mia, warum hast du die Fotos nicht gelöscht?  
+**Mia** (traurig): Ich wollte gesehen werden. Selbst wenn es negativ ist.  
+**Lea** (aufgeregt): Warum beschuldigst du mich dann? Das ergibt keinen Sinn!  
+**Mia** (wuetend): Weil ich dachte, du nutzt es aus! Wie alle anderen!  
+*— wohnzimmer —*
+**Lea** (nervoes): Mia, was ist los? Sag die Wahrheit!  
+**Mia** (traurig): Ich habe die Fotos selbst geteilt. Ich wollte Aufmerksamkeit.  
+**Can** (neutral): Warum so extrem?  
+**Mia** (traurig): Ich fühlte mich unsichtbar. Besser geliebt als ignoriert.  
+**Lea** (traurig): Mia, das wusste ich nicht. Tut mir leid.  
+**Can** (neutral): Wir müssen reden. Als Gruppe.  
+**Mia** (ruhig): Ich verspreche, ehrlich zu sein.  
+**Lea** (traurig): Ich auch.  
+**Mia** (wuetend): Du hast es geteilt! Gib’s zu!  
+**Lea** (aufgeregt): Mia, ich schwöre, ich war’s nicht! Can, sag was!  
+**Can** (neutral): Mia, warum denkst du, dass Lea es war?  
+**Mia** (wuetend): Weil sie immer so was macht! Sie liebt Aufmerksamkeit!  
+**Lea** (nervoes): Das stimmt nicht! Ich poste nicht solche Sachen!  
+**Can** (neutral): Lea, warum hast du das Video dann nicht gelöscht?  
+**Lea** (nervoes): Ich... ich wusste nicht, dass es von dir ist! Ehrlich!  
+**Mia** (wuetend): Lügnerin! Du hast es gesehen und nichts gesagt!  
+**Can** (neutral): Mia, beruhige dich. Wir finden eine Lösung.  
+**Mia** (traurig): Es ist zu spät. Alle hassen mich jetzt.  
+**Lea** (traurig): Mia, das wollte ich nicht. Bitte glaub mir.  
+**Can** (neutral): Wir müssen zusammenhalten. Egal was passiert.  
+**Erzähler** (neutral): Wie geht ihr mit der Wahrheit um? Folg NEXUS für mehr Storys.  
 
-`me54c7c314`
-## Dreißig Fake-Bewertungen über Nacht
+`5d03d2730b`
+## Robin und die Neue - ein Geheimnis
 
-*Idee:* Über Nacht bekommt der Imbiss von Cans Vater dreißig Ein-Stern-Bewertungen. Kiki findet den Täter über einen Rechtschreibfehler.  
-*Genre:* Geheimnis · *Stimmung:* lustig · *256 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Die neue Mitschülerin versteht sich sofort mit dem besten Freund. Die alte Freundin dreht durch, bis rauskommt, warum die beiden so viel Zeit zusammen verbringen.  
+*Genre:* Eigene Idee · *Stimmung:* emotional · *213 Wörter* · *Prüfung:* zu kurz: 213 Wörter, nötig mindestens 215 · *Fassung:* 1
 
-*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **5.8** / 10 → **ueberarbeiten**  
-Spannender Einstieg 6 · Logischer Handlungsablauf 5 · Nachvollziehbare Charakterentscheidungen 5 · Interessanter Konflikt 7 · Natürliche jugendliche Dialoge 5 · Passende, überraschende Wendung 6 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 7  
-- Z. 07-09 (mittel, logik): Die negativen Bewertungen sind sehr spezifisch und könnten Verdacht erregen.
-- Z. 17-21 (schwer, figuren): Robin handelt sehr unüberlegt und egoistisch, was für sein Alter und seine Freundschaft mit Can untypisch ist.
-- Z. 24-27 (leicht, dialog): Der Dialog zwischen Can und Robin in diesen Zeilen klingt nicht sehr realistisch.
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **4.95** / 10 → **verworfen**  
+Spannender Einstieg 6 · Logischer Handlungsablauf 4 · Nachvollziehbare Charakterentscheidungen 6 · Interessanter Konflikt 5 · Natürliche jugendliche Dialoge 6 · Passende, überraschende Wendung 3 · Überzeugender Abschluss 5 · Keine Wiederholungen oder Füllsätze 6  
+*Code-Prüfung:* zu kurz: 213 Wörter, nötig mindestens 215  
+- Z. 05-07 (mittel, dialog): Lea übertreibt maßlos und ihre Anschuldigungen sind ungerechtfertigt.
+- Z. 11-13 (schwer, logik): Es ist unklar, warum Lina zusammenbricht und was ihr Geheimnis ist.
+- Z. 17-21 (mittel, konflikt): Der Konflikt zwischen Lea und den anderen Figuren wird nicht aufgelöst und Leas Entschuldigung erscheint gezwungen.
 
+*— schulhof —*
+**Erzähler** (neutral): Warum hängen Robin und die Neue schon die ganze Zeit zusammen ab?  
+**Lea** (aufgeregt): Robin, was läuft da zwischen dir und der Neuen? Ihr seid doch die ganze Zeit zusammen!  
+**Robin** (nervoes): Wir arbeiten nur an diesem Projekt, echt jetzt!  
+**Mia** (neutral): Lina, du bist oft müde und brauchst Pausen. Warum?  
+**Lea** (wuetend): Klar, und ich bin die Königin von England! Ihr habt was miteinander, gib's zu!  
+**Robin** (nervoes): Lea, das ist nicht fair! Ich helfe Lina nur.  
+*— klassenzimmer —*
+**Lea** (aufgeregt): Alle wissen, dass ihr was habt! Ihr seid doch immer zusammen!  
+**Mia** (traurig): Lea, hör auf! Du machst alles nur schlimmer.  
+**Robin** (aufgeregt): Lina, was ist los? Du bist ganz blass!  
+**Mia** (nervoes): Wir müssen einen Arzt rufen! Sofort!  
+**Lea** (traurig): Oh mein Gott... Es tut mir so leid.  
+**Mia** (neutral): Jetzt wisst ihr die Wahrheit. Robin hat nur geholfen.  
+**Robin** (aufgeregt): Lina, bitte, du musst uns sagen, was los ist!  
+**Lea** (traurig): Ich... ich habe das nicht gewusst. Ehrlich.  
+**Mia** (neutral): Wir sind doch Freunde. Warum habt ihr uns nichts gesagt?  
+**Robin** (nervoes): Aber jetzt wissen wir es. Und wir stehen zu dir.  
+**Lea** (wuetend): Ich habe solche Angst, dass ich alles falsch gemacht habe.  
+**Mia** (neutral): Jeder macht mal Fehler. Das ist doch normal.  
+**Robin** (aufgeregt): Da gibt es nichts zu verzeihen! Wir sind doch ein Team.  
+**Lea** (traurig): Ich verspreche, dass ich nie wieder Gerüchte verbreite.  
+**Mia** (neutral): Das ist das Mindeste, was du tun kannst.  
+**Erzähler** (neutral): Warum verbreitet man Gerüchte, bevor man die Wahrheit kennt? Folg NEXUS für mehr Storys.  
+
+`6cc54837e7`
+## Wer klaut mein Pausenbrot?
+
+*Idee:* Jemand isst immer wieder das Pausenbrot aus dem Kühlschrank. Die Falle mit extra scharfer Soße überrascht den Falschen.  
+*Genre:* Eigene Idee · *Stimmung:* lustig · *255 Wörter* · *Prüfung:* ok · *Fassung:* 2
+
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **6.02** / 10 → **ueberarbeiten**  
+Spannender Einstieg 6 · Logischer Handlungsablauf 6 · Nachvollziehbare Charakterentscheidungen 7 · Interessanter Konflikt 5 · Natürliche jugendliche Dialoge 6 · Passende, überraschende Wendung 7 · Überzeugender Abschluss 5 · Keine Wiederholungen oder Füllsätze 6  
+- Z. 04-06 (mittel, konflikt): Der Konflikt zwischen Jonas und den anderen wird nicht ausreichend aufgebaut.
+- Z. 11-13 (leicht, logik): Es ist unklar, wie Can Jonas' Pausenbrot gestohlen hat, ohne dass es jemand bemerkt.
+- Z. 23-27 (mittel, ende): Das Ende ist zu abrupt und die Auflösung, dass Lea Jonas' Brot gestohlen hatte, wird nur kurz angerissen.
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „tut mir leid“
+
+*— schulhof —*
+**Erzähler** (neutral): Wieder ist mein Pausenbrot weg – diesmal kriege ich den Dieb!" – Jonas.  
+**Jonas** (wuetend): Digga, das geht jetzt zu weit! Immer klaut mir wer mein Essen!  
+**Lea** (aufgeregt): Okay, okay, ich helf dir. Ich hab gesehen, wer's war.  
+**Can** (neutral): Bruder, hör zu. Jonas, du hast in letzter Zeit alle genervt. Vielleicht ist das eine Reaktion darauf.  
+**Jonas** (wuetend): Was? Ich? Das ist doch Quatsch!  
+**Lea** (nervoes): Nein, Jonas, Can hat recht. Du bist echt anstrengend.  
 *— kueche —*
-**Erzähler** (neutral): Dreißig Ein-Stern-Bewertungen über Nacht. Für den Imbiss von Cans Vater.  
-**Can** (traurig): Mein Vater liest seit sechs Uhr jede einzelne.  
-**Robin** (aufgeregt): Warte, was? Dreißig? Das ist kein Zufall, das ist ein Angriff!  
-**Kiki** (neutral): Oder euer Döner war einfach mies.  
-**Can** (wuetend): Kiki. Nicht heute.  
-**Kiki** (neutral): Schon gut. Zeig mal her.  
-**Robin** (nervoes): Ich hab alle gelesen. Haar im Essen, kalte Pommes, Tisch vier dreckig.  
-**Can** (neutral): Wir haben gar keinen Tisch vier. Wir haben drei.  
-**Kiki** (neutral): Und alle kamen um 23:40 Uhr. Da habt ihr längst zu.  
-**Robin** (aufgeregt): Ohne Spaß, ein Bot! Oder die Konkurrenz von gegenüber!  
-**Kiki** (neutral): Ein Bot mit Rechtschreibschwäche. Jede Bewertung schreibt Standart mit t.  
-**Can** (neutral): Mit t. Das hab ich irgendwo schon mal gesehen.  
-*— stadt —*
-**Erzähler** (neutral): Am Nachmittag, auf dem Weg zum Imbiss.  
-**Can** (neutral): Robin. Dein Referat letzte Woche. Folie zwei. Der Standart von Fake-Bewertungen.  
-**Robin** (nervoes): Ist doch ein ganz normaler Fehler!  
-**Kiki** (neutral): Und worum ging dein Referat nochmal?  
-**Robin** (traurig): Fake-Bewertungen erkennen. Ich musste Beispiele schreiben. Dreißig Stück.  
-**Can** (wuetend): Und die hast du bei uns gepostet?  
-**Robin** (nervoes): Da stand Demo-Modus! Ich hab einfach den ersten Laden in der Nähe genommen.  
-**Kiki** (neutral): Den Laden deines besten Freundes. Wild.  
-**Robin** (traurig): Ich wollte nur eine Eins. Und jetzt hab ich deinen Vater fertiggemacht.  
-**Can** (traurig): Er hat heute Morgen überlegt, den Laden zu verkaufen.  
-**Robin** (aufgeregt): Dann lösch ich alles. Und ich mach ein Video, dass ich der Idiot bin.  
-**Kiki** (neutral): Ein Entschuldigungsvideo von dir? Das wird so peinlich, das geht garantiert viral.  
-**Can** (neutral): Dann sag am Ende, dass es bei uns den besten Döner der Stadt gibt.  
-**Robin** (aufgeregt): Und Tisch vier? Soll ich den auch erwähnen?  
-**Can** (neutral): Kauf uns erst mal einen.  
-**Erzähler** (neutral): Zwei Tage später: zweihundert neue Bewertungen. Hättet ihr Robin verziehen? Folg NEXUS für mehr Storys.  
+**Jonas** (wuetend): Okay, okay. Aber wer war's dann?  
+**Can** (neutral): Ich hab eine Idee. Ich leg extra scharfe Soße ins Brot. Wer es klaut, wird's bereuen.  
+**Lea** (aufgeregt): Ich film das! Das wird wild!  
+**Jonas** (wuetend): Mann, das ist ja krank! Aber wenn's den Dieb überführt...  
+**Can** (neutral): Genau. Und ich weiß, wer es war.  
+**Lea** (aufgeregt): Wer?  
+**Can** (neutral): Ich.  
+**Lea** (aufgeregt): Was?!  
+**Jonas** (wuetend): Warum?  
+**Can** (neutral): Ich wollte dir eine Lektion erteilen. Du hast immer alle ausgelacht und dich wie der King aufgespielt.  
+**Jonas** (wuetend): Das ist ja krank!  
+**Lea** (aufgeregt): Und ich wusste die ganze Zeit, dass Can es war. Ich wollte nur das Drama genießen.  
+**Jonas** (wuetend): Das ist nicht okay, Can!  
+**Can** (neutral): Es tut mir leid. Ich wollte nur, dass du verstehst, wie es sich anfühlt.  
+**Jonas** (wuetend): Okay, okay. Vielleicht war ich zu weit. Aber du hättest es mir einfach sagen können.  
+**Can** (neutral): Vielleicht. Tut mir leid.  
+**Lea** (aufgeregt): Leute, chillt mal! Das ist doch nur ein Pausenbrot.  
+**Jonas** (wuetend): Ja, ja. Aber wer hat eigentlich mein Brot geklaut, bevor Can es gemacht hat?  
+**Lea** (aufgeregt): Das war... ähm... ich.  
+**Jonas** (wuetend): Was?!  
+**Lea** (aufgeregt): Ich brauchte was zu essen! Tut mir leid!  
+**Jonas** (wuetend): Okay, okay. Aber kein Wort mehr davon, klar?  
+**Lea** (aufgeregt): Deal!  
+**Erzähler** (neutral): Jonas lacht und die Gruppe ist wieder vereint. Wer klaut als nächstes das Pausenbrot? Folg NEXUS für mehr Storys.  
+
+`a5f1465660`
+## Kikis nächtliches Geheimnis
+
+*Idee:* Robin findet heraus, dass Kiki nachts heimlich irgendwo hinfliegt. Er folgt ihr.  
+*Genre:* Eigene Idee · *Stimmung:* lustig · *305 Wörter* · *Prüfung:* ok · *Fassung:* 2
+
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **5.76** / 10 → **ueberarbeiten**  
+Spannender Einstieg 6 · Logischer Handlungsablauf 6 · Nachvollziehbare Charakterentscheidungen 7 · Interessanter Konflikt 7 · Natürliche jugendliche Dialoge 6 · Passende, überraschende Wendung 3 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 6  
+- Z. 07-09 (mittel, dialog): Kiki gibt keine klare Antwort auf Robins Frage, was sie nachts macht, was die Spannung unnötig in die Länge zieht.
+- Z. 13-15 (leicht, logik): Es ist unwahrscheinlich, dass Kiki Robin nicht bemerkt, wenn er ihr folgt, und sie versucht nicht, ihn davon abzuhalten.
+- Z. 23-25 (mittel, figuren): Kiki behauptet, sie könne auf sich selbst aufpassen, aber sie hat Robin angelogen und sich in eine gefährliche Situation gebracht.
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“, „hast du mir“
+
+*— jugendzimmer —*
+**Erzähler** (neutral): Robin entdeckt Kikis nächtliches Geheimnis – und es ist nicht, was er denkt.  
+**Robin** (aufgeregt): Kiki, du bist jeden Abend weg! Wo fliegst du hin?  
+**Kiki** (neutral): Nichts, was dich interessieren würde.  
+**Robin** (wuetend): Du kommst immer mit Kratzern nach Hause! Und du bist total müde!  
+**Kiki** (ironisch): Vielleicht sollte ich ein Schild tragen: "Achtung, nächtliche Abenteuer.  
+**Robin** (nervoes): Oder du triffst heimlich andere Katzen! Gibt es so was wie Katzen-Partys?  
+**Kiki** (sarkastisch): Digga, ich fliege nicht einfach so rum. Es gibt einen Grund.  
+**Robin** (aufgeregt): Welchen? Sag es mir!  
+**Kiki** (neutral): Ich versorge eine verletzte Taube. Sie braucht Hilfe, und ich will nicht, dass du dir Sorgen machst.  
+**Robin** (aufgeregt): Warum hast du mir das nicht gesagt? Ich dachte, du bist in Gefahr!  
+**Kiki** (ironisch): Weil du dich sofort aufregst, Robin. Sieh dich an!  
+*— hochhaus —*
+**Robin** (nervoes): Ich folge dir einfach! Dann sehe ich es selbst.  
+**Kiki** (aufgeregt): Robin, nein! Das ist keine gute Idee!  
+**Robin** (nervoes): Zu spät! Ich hab dich gesehen! Du fliegst zum Nachbarhaus!  
+**Robin** (aufgeregt): Kiki, was machst du da? Wer ist das?  
+**Kiki** (traurig): Das ist eine verletzte Taube. Ich versorge sie schon seit Tagen.  
+**Robin** (traurig): Warum hast du mir das nicht gesagt?  
+**Kiki** (traurig): Ich wusste, du würdest dich aufregen. Und ich wollte, dass die Taube erstmal sicher ist.  
+**Robin** (neutral): Ohne Spaß jetzt? Das ist ja wild!  
+**Kiki** (neutral): Ja, wild.  
+**Robin** (neutral): Okay, dann helfe ich dir eben. Zusammen.  
+**Kiki** (neutral): Zusammen.  
+**Robin** (nervoes): Aber warum hast du mir nichts gesagt? Ich dachte schon, du bist in Gefahr!  
+**Kiki** (wuetend): Ich bin keine kleine Katze mehr, Robin. Ich kann auf mich selbst aufpassen.  
+**Robin** (traurig): Das weiß ich doch. Aber du bist meine beste Freundin. Ich mache mir Sorgen.  
+**Kiki** (neutral): Tut mir leid. Ich wollte dich nicht verletzen.  
+**Robin** (aufgeregt): Und die Taube? Wie lange versorgst du sie schon?  
+**Kiki** (neutral): Ein paar Tage. Sie war in schlimmer Verfassung.  
+**Robin** (nervoes): Und was machen wir jetzt? Sie sieht noch nicht fit aus.  
+**Kiki** (neutral): Wir müssen geduldig sein. Aber sie wird es schaffen.  
+**Robin** (neutral): Okay. Ich bin dabei. Zusammen.  
+**Erzähler** (neutral): Was denkt ihr? Sollten sie der Taube einen Namen geben? Folg NEXUS für mehr Storys.  
+
+`e191138d4e`
+## Mitternacht im Klassenzimmer
+
+*Idee:* Nachts brennt im leeren Klassenzimmer Licht. Die Clique schleicht sich rein.  
+*Genre:* Eigene Idee · *Stimmung:* spannung · *246 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **4.83** / 10 → **verworfen**  
+Spannender Einstieg 3 · Logischer Handlungsablauf 6 · Nachvollziehbare Charakterentscheidungen 6 · Interessanter Konflikt 4 · Natürliche jugendliche Dialoge 5 · Passende, überraschende Wendung 3 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 6  
+- Z. 01-03 (mittel, hook): Die Einführung ist zu neutral und langweilig.
+- Z. 10-15 (mittel, dialog): Der Dialog zwischen Mia und Jonas ist zu einseitig und es fehlt an echter Konfrontation.
+- Z. 23-29 (schwer, konflikt): Der Konflikt zwischen Jonas und Mia wird nicht ausreichend ausgetragen und Jonas' Verhalten wird nicht ausreichend verurteilt.
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“
+
+*— klassenzimmer —*
+**Erzähler** (neutral): Warum brennt um Mitternacht Licht im leeren Klassenzimmer?  
+**Jonas** (neutral): Digga, das ist doch mega creepy hier.  
+**Mia** (nervoes): Irgendwas stimmt hier nicht.  
+**Kiki** (neutral): Jonas, du warst doch heute der Letzte hier, oder?  
+**Jonas** (neutral): Ja, und?  
+**Mia** (traurig): Ich wusste, dass du sauer auf mich bist.  
+**Jonas** (neutral): Wallah, ich weiß nicht, wovon du redest.  
+*— nacht —*
+**Kiki** (neutral): Leute, könnt ihr bitte aufhören? Das ist doch albern.  
+**Mia** (aufgeregt): Die Lampe... die brennt schon die ganze Zeit.  
+**Kiki** (neutral): Und?  
+**Mia** (wuetend): Jonas, du hast die Lampe absichtlich brennen lassen, um dich an mir zu rächen, weil ich dich verpetzt habe.  
+**Jonas** (neutral): Cringe. Du spinnst doch.  
+**Mia** (traurig): Nein, ich weiß es. Gib es zu.  
+**Jonas** (neutral): Wild. Und wenn schon. Du hast es verdient.  
+**Kiki** (neutral): Also, können wir jetzt bitte nach Hause gehen?  
+**Jonas** (neutral): Digga, du bist echt paranoid.  
+**Mia** (aufgeregt): Nein, ich bin mir sicher. Du hast die Lampe absichtlich angelassen.  
+**Kiki** (neutral): Jonas, sag schon die Wahrheit.  
+**Jonas** (neutral): Mann, ihr seid beide so dramatisch.  
+**Mia** (wuetend): Es ist wegen heute Morgen, oder? Weil ich gesagt habe, dass du den Test geschummelt hast.  
+**Jonas** (neutral): Das ist doch lächerlich.  
+**Kiki** (neutral): Jonas, bitte. Wir wissen es doch alle.  
+**Jonas** (neutral): Okay, okay. Ja, ich war es. Aber es ist nicht so, als ob ich jemandem wehtun wollte.  
+**Mia** (traurig): Es geht nicht um wehtun, es geht um Vertrauen.  
+**Jonas** (neutral): Ach, komm schon. Das ist doch albern.  
+**Kiki** (neutral): Jonas, das ist ernst.  
+**Mia** (wuetend): Nein, das ist es nicht. Du hast uns alle in Gefahr gebracht.  
+**Jonas** (neutral): Es ist nur eine Lampe, Leute. Chillt mal.  
+**Kiki** (neutral): Es geht nicht um die Lampe, es geht um die Lüge.  
+**Erzähler** (neutral): Wer hat noch nie etwas Verbotenes in der Nacht getan? Folg NEXUS für mehr Storys.  
+
+`fbeed6d47a`
+## Can's peinlicher Tag
+
+*Idee:* Can verliert eine Wette und muss einen Tag lang alles laut kommentieren, was er tut.  
+*Genre:* Eigene Idee · *Stimmung:* lustig · *269 Wörter* · *Prüfung:* ok · *Fassung:* 2
+
+*Bewertung (bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf):* **5.12** / 10 → **ueberarbeiten**  
+Spannender Einstieg 3 · Logischer Handlungsablauf 6 · Nachvollziehbare Charakterentscheidungen 5 · Interessanter Konflikt 4 · Natürliche jugendliche Dialoge 4 · Passende, überraschende Wendung 7 · Überzeugender Abschluss 6 · Keine Wiederholungen oder Füllsätze 5  
+- Z. 01-03 (mittel, hook): Die Einführung der Geschichte ist langweilig und uninteressant.
+- Z. 05-09 (mittel, dialog): Der Dialog zwischen den Figuren ist unnatürlich und gezwungen.
+- Z. 18-24 (schwer, konflikt): Der Konflikt zwischen den Figuren ist unnatürlich und übertrieben.
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „can du bist“, „du bist so“
+
+*— wohnzimmer —*
+**Erzähler** (neutral): Can verliert eine Wette – und muss jetzt einen ganzen Tag lang jeden Mist kommentieren.  
+**Jonas** (aufgeregt): Wallah, Can, du bist so reingelegt! Das war die beste Wette ever!  
+**Can** (wuetend): Bruder, das war keine faire Wette. Du hast was gedreht, oder?  
+**Mia** (neutral): Jonas hat vorhin was geflüstert, als er die Regeln erklärt hat.  
+**Jonas** (neutral): Ey, Mia, halt dich da raus. Can hat einfach nur die Nerven verloren.  
+**Can** (neutral): Ich mache jetzt Kaffee. Kaffee machen ist entspannend.  
+**Mia** (neutral): Can, du machst Kaffee? Das ist neu.  
+**Can** (neutral): Kaffee in Tasse schütten. Tasse auf Tisch stellen.  
+**Jonas** (aufgeregt): Boah, Can, du bist so langweilig!  
+**Can** (neutral): Langweilig? Ich bin einfach nur ehrlich.  
+*— park —*
+**Jonas** (aufgeregt): Okay, Can, jetzt gehen wir in den Park. Da wird’s richtig peinlich.  
+**Can** (neutral): Park betreten. Vögel beobachten. Vögel zwitschern.  
+**Mia** (neutral): Can, du bist so seltsam heute.  
+**Can** (neutral): Seltsam? Ich bin einfach nur ich selbst.  
+**Jonas** (wuetend): Ey, Can, du machst das extra, oder?  
+**Can** (neutral): Extra? Ich kommentiere nur, was ich tue.  
+**Mia** (neutral): Jonas, ich weiß, was du gemacht hast.  
+**Jonas** (nervoes): Was? Ich hab nichts gemacht!  
+**Mia** (neutral): Du hast die Wette manipuliert, um Can loszuwerden.  
+**Jonas** (traurig): ...Okay, vielleicht ein bisschen. Ich wollte mit dir allein sein.  
+**Can** (neutral): Na gut, Jonas. Aber ich bin nicht sauer. Hauptsache, Mia hat’s gemerkt.  
+**Jonas** (wuetend): Mia, du hast kein Recht, dich einzumischen! Das geht dich nichts an!  
+**Mia** (wuetend): Es geht mich sehr wohl etwas an, wenn du meine Freunde manipulierst!  
+**Can** (neutral): Chill mal, Leute. Es ist nur eine blöde Wette.  
+**Jonas** (nervoes): Nur eine blöde Wette? Can, du hast dich wie ein Vollidiot benommen!  
+**Mia** (neutral): Can, du hast die Wette fair spielen wollen, oder?  
+**Can** (neutral): Klar. Aber Jonas hat das anders gesehen.  
+**Mia** (neutral): Siehst du, Jonas? Can wollte fair spielen. Du hast betrogen.  
+**Erzähler** (neutral): Wer hat noch mal gesagt, dass er fair ist? Folg NEXUS für mehr Storys.  
 
 ## Ältere, ungeprüfte Drehbücher (werden nicht produziert)
 
+- `b6f0cf953f` Wer schreibt mir zu?
 - `4cc89de2ce` Wer hat Lea betrogen?
 - `fdb4025aee` Die leere Kiste
-- `b6f0cf953f` Wer schreibt mir zu?

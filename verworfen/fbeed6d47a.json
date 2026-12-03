@@ -1,35 +1,34 @@
 {
  "saetze": [
-  "Can muss jeden Tag laut kommentieren, was er tut – aber es ist nicht, was du denkst.",
-  "Wallah, Can, du wirst total verpeilt, das schwöre ich!",
-  "Safe.",
-  "Ehrlich jetzt? Das ist eine Wette, Jonas.",
-  "Ich schwöre, ich hab nur versucht, ihn zum Lachen zu bringen.",
-  "Bruder, hör zu.",
-  "Er hat immer recht, aber ich... ich hasse es, wenn alle auf mich schauen.",
-  "Ich hab ihn nur zum Lachen gebracht, okay?",
-  "Chill mal.",
-  "Lena kommt.",
-  "Digga, ich will nicht, dass sie sich streiten.",
-  "Safe.",
-  "Ich mein ja nur.",
-  "Hör auf, mir zu sagen, was ich tun soll!",
-  "Du willst doch nur helfen.",
-  "Ich will, dass er sich nicht so versteckt.",
-  "Safe.",
-  "Er hat nicht gewonnen, er hat mich gerettet.",
-  "Und du... du hast ihn bloßgestellt.",
-  "Ich hasse es, aber ich werd’s noch mal tun.",
-  "Ich hasse es, wenn alle auf mich schauen.",
-  "Du bist doch nicht der Einzige, der nervös ist!",
-  "Ich weiß, aber du hast es immer versteckt.",
-  "Safe.",
-  "Du hättest nicht so laut sein müssen.",
-  "Ich wusste nicht, dass er so viel Angst hat.",
-  "Es tut mir leid.",
-  "Ich auch.",
-  "Wird er sich ändern?",
-  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+  "Can verliert eine Wette – und muss jetzt einen ganzen Tag lang jeden Mist kommentieren.",
+  "Wallah, Can, du bist so reingelegt! Das war die beste Wette ever!",
+  "Bruder, das war keine faire Wette. Du hast was gedreht, oder?",
+  "Jonas hat vorhin was geflüstert, als er die Regeln erklärt hat.",
+  "Ey, Mia, halt dich da raus. Can hat einfach nur die Nerven verloren.",
+  "Ich mache jetzt Kaffee. Kaffee machen ist entspannend.",
+  "Can, du machst Kaffee? Das ist neu.",
+  "Kaffee in Tasse schütten. Tasse auf Tisch stellen.",
+  "Boah, Can, du bist so langweilig!",
+  "Langweilig? Ich bin einfach nur ehrlich.",
+  "Okay, Can, jetzt gehen wir in den Park. Da wird’s richtig peinlich.",
+  "Park betreten. Vögel beobachten. Vögel zwitschern.",
+  "Can, du bist so seltsam heute.",
+  "Seltsam? Ich bin einfach nur ich selbst.",
+  "Ey, Can, du machst das extra, oder?",
+  "Extra? Ich kommentiere nur, was ich tue.",
+  "Jonas, ich weiß, was du gemacht hast.",
+  "Was? Ich hab nichts gemacht!",
+  "Du hast die Wette manipuliert, um Can loszuwerden.",
+  "...Okay, vielleicht ein bisschen. Ich wollte mit dir allein sein.",
+  "Na gut, Jonas. Aber ich bin nicht sauer. Hauptsache, Mia hat’s gemerkt.",
+  "Mia, du hast kein Recht, dich einzumischen! Das geht dich nichts an!",
+  "Es geht mich sehr wohl etwas an, wenn du meine Freunde manipulierst!",
+  "Chill mal, Leute. Es ist nur eine blöde Wette.",
+  "Nur eine blöde Wette? Can, du hast dich wie ein Vollidiot benommen!",
+  "Can, du hast die Wette fair spielen wollen, oder?",
+  "Klar. Aber Jonas hat das anders gesehen.",
+  "Siehst du, Jonas? Can wollte fair spielen. Du hast betrogen.",
+  "Wer hat noch mal gesagt, dass er fair ist? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
@@ -39,116 +38,114 @@
   "jonas",
   "can",
   "mia",
+  "can",
+  "jonas",
+  "can",
   "jonas",
   "can",
   "mia",
-  "jonas",
-  "can",
-  "mia",
-  "jonas",
-  "mia",
-  "jonas",
-  "can",
-  "mia",
-  "jonas",
-  "can",
   "can",
   "jonas",
-  "mia",
   "can",
   "mia",
   "jonas",
   "mia",
   "jonas",
-  "erzaehler",
+  "can",
+  "jonas",
+  "mia",
+  "can",
+  "jonas",
+  "mia",
+  "can",
+  "mia",
   "erzaehler"
  ],
  "orte": [
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer"
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
  ],
  "emotionen": [
   "neutral",
   "aufgeregt",
+  "wuetend",
   "neutral",
   "neutral",
-  "nervoes",
   "neutral",
-  "traurig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral",
   "wuetend",
   "neutral",
   "neutral",
   "nervoes",
   "neutral",
   "traurig",
-  "aufgeregt",
-  "traurig",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
   "nervoes",
   "neutral",
-  "traurig",
-  "traurig",
-  "nervoes",
-  "nervoes",
-  "aufgeregt",
-  "traurig",
   "neutral",
-  "leise",
-  "nervoes",
-  "leise",
-  "leise",
   "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
   "Wette",
-  "kommentieren",
-  "Streit",
-  "Schutz",
-  "Ängste",
-  "Lachen",
-  "Verstecken"
+  "Kommentar",
+  "Manipulation",
+  "Ehrlichkeit",
+  "Park",
+  "Wohnzimmer"
  ],
  "hashtags": [
-  "#animiertestory",
-  "#nexus",
-  "#tiktokstory"
+  "#Can",
+  "#Jonas",
+  "#Mia",
+  "#Wette",
+  "#Kommentar",
+  "#Manipulation",
+  "#Ehrlichkeit",
+  "#NEXUS"
  ],
- "titel": "Can kommentiert alles – und es wird schlimm",
+ "titel": "Can's peinlicher Tag",
  "stimmung": "lustig",
- "beschreibung": "Can muss laut kommentieren, was er tut – doch hinter der Wette steckt mehr, als es scheint. Mia verrät die Wahrheit, Jonas schämt sich.",
- "pruef_fehler": [
-  "zu kurz: 194 Wörter, nötig mindestens 215",
-  "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
- ],
- "woerter": 194,
+ "beschreibung": "Can verliert eine Wette und muss alles kommentieren. Jonas hat die Wette manipuliert, um Can loszuwerden. Mia durchschaut alles.",
+ "pruef_fehler": [],
+ "woerter": 269,
  "modus": "story",
  "besetzung": [
   "can",
@@ -156,210 +153,242 @@
   "mia"
  ],
  "idee": "Can verliert eine Wette und muss einen Tag lang alles laut kommentieren, was er tut.",
- "kategorie": "Lustig und absurd",
- "plan": "WAHRHEIT: Jonas hat Can absichtlich zur Wette gebracht, um ihn unter Druck zu setzen und seine Angst vor Aufmerksamkeit zu entdecken – doch Can hat die Wette nur verloren, weil er Mia in der Schule vor dem Streit mit Lena retten wollte.  \nMOTIVE: Can (vermeidet Streit, will helfen, verbirgt, dass er Angst hat, Aufmerksamkeit zu erregen); Jonas (will Can zum Lachen bringen, verbirgt, dass er eifersüchtig auf Cans Rolle im Team ist); Mia (will Frieden schaffen, verbirgt, dass sie Can schützen will).  \nHOOK: Can muss jeden Tag laut kommentieren, was er tut – aber es ist nicht, was du denkst.  \nKONFLIKT: Jonas will Can zum Lachen bringen, Can will Mia vor einem Streit retten, Mia will die Gruppe zusammenhalten.  \nHINWEISE: \"Ich hab ihn nur zum Lachen gebracht, okay?\" (Jonas); \"Er hat immer recht, aber ich... ich hasse es, wenn alle auf mich schauen.\" (Can, später).  \nFALSCHE_FAEHRTE: Man vermutet, Jonas will nur Can ärgern, weil er frech ist.  \nESKALATION: Can wird immer unbeherrschter, kommentiert alles, sogar Mia, während sie sich um Lena kümmert.  \nWENDUNG: Mia gesteht, dass Can die Wette absichtlich verloren hat, um sie zu schützen – und Jonas schämt sich, weil er Cans Ängste missachtet hat.  \nAUFLOESUNG: In Zeile 54 sagt Mia: \"Er hat nicht gewonnen, er hat mich gerettet. Und du... du hast ihn bloßgestellt.\"  \nENDE: Can schaut Mia an, dann Jonas, und murmelt: \"Ich hasse es, aber ich werd’s noch mal tun.\" (Cliffhanger: Wird er sich ändern?)  \nSTIMMUNG: lustig | emotional  \nORTE: schulhof, klassenzimmer",
- "versuch": 1,
- "dauer_s": 1909.0,
- "werkstatt": {
-  "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
-  "plan_s": 933.8,
-  "dialog_s": 465.0,
-  "lektorat_s": 390.4,
-  "wiederholungen_entfernt": 1,
-  "erweitert": true
- },
+ "kategorie": "Eigene Idee",
+ "plan": "WAHRHEIT: Jonas hat die Wette manipuliert, weil er Can loswerden wollte, um ungestört mit Mia allein zu sein.\n\nMOTIVE:\n- Can: Will die Wette fair gewinnen, verbirgt aber, dass er Jonas nicht traut.\n- Jonas: Will Can loswerden, verbirgt seine Hinterhältigkeit.\n- Mia: Will die Wahrheit sagen, verbirgt aber, dass sie Jonas durchschaut hat.\n\nHOOK: \"Heute kommentiere ich jeden Scheiß, den ich mache – und das ist kein Witz.\"\n\nKONFLIKT: Can will die Wette fair gewinnen, Jonas will Can loswerden, Mia will die Wahrheit sagen.\n\nHINWEISE:\n- Jonas flüstert etwas, bevor die Wette beginnt.\n- Mia beobachtet Jonas genau und sagt: \"Manchmal sieht man mehr, wenn man nicht direkt hinschaut.\"\n\nFALSCHE_FAEHRTE: Man denkt, Can hat die Wette absichtlich verloren, weil er Mia beeindrucken will.\n\nESKALATION:\n- Can kommentiert alles, was er tut, und es wird immer peinlicher.\n- Jonas schürt die Situation, indem er Can herausfordert.\n- Mia wird immer stiller und beobachtet genau.\n\nWENDUNG: Mia enthüllt, dass Jonas die Wette manipuliert hat.\n\nAUFLOESUNG: \"Jonas hat die Wette manipuliert, weil er dich loswerden wollte, Can. Er wollte mit mir allein sein.\"\n\nENDE: Can lacht und sagt: \"Na gut, Jonas. Aber ich bin nicht sauer. Hauptsache, Mia hat’s gemerkt.\"\n\nSTIMMUNG: lustig\n\nORTE: wohnzimmer, park",
  "id": "fbeed6d47a",
  "bewertungen": [
   {
    "noten": {
-    "hook": 2,
-    "logik": 4,
+    "hook": 3,
+    "logik": 6,
     "figuren": 6,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 3,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
     "ende": 6,
     "straffheit": 5
    },
-   "gesamt": 4.29,
+   "gesamt": 5.27,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 3,
-    "logik": 5,
+    "logik": 6,
     "figuren": 6,
     "konflikt": 6,
     "dialog": 5,
-    "wendung": 3,
+    "wendung": 6,
     "ende": 6,
-    "straffheit": 7
+    "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-    "straffheit −1 (Code-Prüfung): 4 Füllzeilen ohne Inhalt: „Safe.“, „Safe.“, „Safe.“, „Safe.“",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hasse es“",
-    "dialog −1 (Code-Prüfung): „safe“ 4-mal – wirkt wie Füllwort",
-    "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+    "konflikt auf 5 gedeckelt (schwerer Mangel)",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „can du hast“"
    ],
-   "code_fehler": [
-    "zu kurz: 194 Wörter, nötig mindestens 215",
-    "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
-   ],
+   "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "4 Füllzeilen ohne Inhalt: „Safe.“, „Safe.“, „Safe.“, „Safe.“"
-    },
-    {
-     "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „ich hasse es“"
-    },
-    {
-     "kriterium": "dialog",
-     "problem": "„safe“ 4-mal – wirkt wie Füllwort"
-    },
-    {
-     "kriterium": "hook",
-     "problem": "Hook zu lang (16 Wörter)"
+     "problem": "Floskel wiederholt: „can du hast“"
     }
    ],
    "maengel": [
     {
-     "zeilen": "01-05",
+     "zeilen": "01-03",
      "kriterium": "hook",
-     "problem": "Die Einführung ist neutral und gibt keine klare Richtung für die Geschichte.",
+     "problem": "Die Einleitung ist langweilig und uninteressant.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "07-10",
+     "zeilen": "10-15",
      "kriterium": "dialog",
-     "problem": "Die Dialoge zwischen Jonas und Mia sind etwas gezwungen und wirken nicht ganz natürlich.",
-     "schwere": "leicht"
+     "problem": "Der Dialog zwischen Can und Jonas wirkt unecht und gezwungen.",
+     "schwere": "mittel"
     },
     {
-     "zeilen": "19-24",
-     "kriterium": "logik",
-     "problem": "Es ist unklar, warum Jonas so aufgebracht ist und warum er Can öffentlich bloßstellen will.",
-     "schwere": "mittel"
+     "zeilen": "22-24",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Jonas und Mia wird zu schnell und unüberlegt aufgelöst.",
+     "schwere": "schwer"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Can muss laut kommentieren, was er tut, Jonas und Mia diskutieren darüber.",
-    "wer_ist_verantwortlich": "unklar",
-    "motiv": "unklar",
-    "wendung": "keine",
-    "offene_fragen": [
-     "Wer hat die Wette vorgeschlagen?",
-     "Was ist der Hintergrund von Cans Unbehagen im Mittelpunkt zu stehen?"
-    ]
+    "was_ist_passiert": "Jonas hat eine Wette manipuliert, um Can loszuwerden und mit Mia allein zu sein.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte mit Mia allein sein.",
+    "wendung": "Mia durchschaut Jonas' Plan.",
+    "offene_fragen": []
    },
-   "zusammenfassung": "Can muss laut kommentieren, was er tut, aufgrund einer Wette. Jonas und Mia diskutieren über Cans Verhalten und Jonas' Rolle dabei. Can gibt zu, dass er es hasst, im Mittelpunkt zu stehen.",
+   "zusammenfassung": "Jonas manipuliert eine Wette, um Can loszuwerden und mit Mia allein zu sein. Can kommentiert dabei alles, was er tut. Mia durchschaut Jonas' Plan und es kommt zum Streit.",
    "anweisungen": [
-    "Entwickle den Hintergrund der Wette und Cans Unbehagen im Mittelpunkt zu stehen.",
-    "Verbessere die Dialoge zwischen Jonas und Mia, um sie natürlicher und überzeugender zu gestalten.",
-    "Kläre Jonas' Motiv und Handeln in der Mitte der Geschichte, um die Logik zu verbessern.",
-    "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
-    "Stelle sicher, dass das Ende eine klare Pointe oder Entscheidung enthält, die nachwirkt."
+    "Bearbeite die Einleitung, um sie interessanter und einladender zu gestalten.",
+    "Arbeite an den Dialogen, um sie natürlicher und echter klingen zu lassen.",
+    "Entwickle den Konflikt zwischen Jonas und Mia langsamer und intensiver, um die Spannung zu erhöhen.",
+    "Füge mehr Details und Hintergründe der Wette hinzu, um sie interessanter zu machen.",
+    "Klarere Motivationen für die Handlungen der Figuren aufzeigen, um sie besser nachvollziehbar zu machen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 353.6
+   "dauer_s": 181.0
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „can du bist“, „du bist so“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „can du bist“, „du bist so“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeilen": "01-03",
+     "kriterium": "hook",
+     "problem": "Die Einführung der Geschichte ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeilen": "05-09",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen den Figuren ist unnatürlich und gezwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeilen": "18-24",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen den Figuren ist unnatürlich und übertrieben.",
+     "schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Can hat eine Wette verloren und muss einen Tag lang alles kommentieren, was er tut.",
+    "wer_ist_verantwortlich": "Jonas hat die Wette manipuliert.",
+    "motiv": "Jonas wollte mit Can allein sein.",
+    "wendung": "Mia deckt Jonas' Betrug auf.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Can verliert eine Wette und muss einen Tag lang alles kommentieren, was er tut. Jonas hat die Wette manipuliert, um Can loszuwerden, und Mia deckt Jonas' Betrug auf.",
+   "anweisungen": [
+    "Bearbeite die Einführung der Geschichte, um sie interessanter und einladender zu gestalten.",
+    "Arbeite an den Dialogen, um sie natürlicher und echter klingen zu lassen.",
+    "Entwickle den Konflikt zwischen den Figuren, um ihn realistisch und glaubwürdig zu machen.",
+    "Klarere Motivationen für die Handlungen der Figuren entwickeln.",
+    "Bearbeite das Ende, um eine stärkere Pointe zu erzielen, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 180.2
   }
  ],
+ "dauer_s": 953.1,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 199.0,
+  "dialog_s": 323.6,
+  "lektorat_s": 327.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 485.2,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 2,
-   "logik": 4,
-   "figuren": 6,
-   "konflikt": 6,
+   "hook": 3,
+   "logik": 6,
+   "figuren": 5,
+   "konflikt": 4,
    "dialog": 4,
-   "wendung": 3,
+   "wendung": 7,
    "ende": 6,
    "straffheit": 5
   },
-  "gesamt": 4.29,
+  "gesamt": 5.12,
   "bestanden": false,
-  "entscheidung": "verworfen",
+  "entscheidung": "ueberarbeiten",
   "modell_noten": {
    "hook": 3,
-   "logik": 5,
-   "figuren": 6,
-   "konflikt": 6,
-   "dialog": 5,
-   "wendung": 3,
+   "logik": 6,
+   "figuren": 5,
+   "konflikt": 4,
+   "dialog": 4,
+   "wendung": 7,
    "ende": 6,
-   "straffheit": 7
+   "straffheit": 6
   },
   "modell_urteil": "ueberarbeiten",
   "abzuege": [
-   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-   "straffheit −1 (Code-Prüfung): 4 Füllzeilen ohne Inhalt: „Safe.“, „Safe.“, „Safe.“, „Safe.“",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hasse es“",
-   "dialog −1 (Code-Prüfung): „safe“ 4-mal – wirkt wie Füllwort",
-   "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „can du bist“, „du bist so“"
   ],
-  "code_fehler": [
-   "zu kurz: 194 Wörter, nötig mindestens 215",
-   "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
-  ],
+  "code_fehler": [],
   "code_hinweise": [
    {
     "kriterium": "straffheit",
-    "problem": "4 Füllzeilen ohne Inhalt: „Safe.“, „Safe.“, „Safe.“, „Safe.“"
-   },
-   {
-    "kriterium": "straffheit",
-    "problem": "Floskel wiederholt: „ich hasse es“"
-   },
-   {
-    "kriterium": "dialog",
-    "problem": "„safe“ 4-mal – wirkt wie Füllwort"
-   },
-   {
-    "kriterium": "hook",
-    "problem": "Hook zu lang (16 Wörter)"
+    "problem": "Floskel wiederholt: „can du bist“, „du bist so“"
    }
   ],
   "maengel": [
    {
-    "zeilen": "01-05",
+    "zeilen": "01-03",
     "kriterium": "hook",
-    "problem": "Die Einführung ist neutral und gibt keine klare Richtung für die Geschichte.",
+    "problem": "Die Einführung der Geschichte ist langweilig und uninteressant.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "07-10",
+    "zeilen": "05-09",
     "kriterium": "dialog",
-    "problem": "Die Dialoge zwischen Jonas und Mia sind etwas gezwungen und wirken nicht ganz natürlich.",
-    "schwere": "leicht"
+    "problem": "Der Dialog zwischen den Figuren ist unnatürlich und gezwungen.",
+    "schwere": "mittel"
    },
    {
-    "zeilen": "19-24",
-    "kriterium": "logik",
-    "problem": "Es ist unklar, warum Jonas so aufgebracht ist und warum er Can öffentlich bloßstellen will.",
-    "schwere": "mittel"
+    "zeilen": "18-24",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen den Figuren ist unnatürlich und übertrieben.",
+    "schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Can muss laut kommentieren, was er tut, Jonas und Mia diskutieren darüber.",
-   "wer_ist_verantwortlich": "unklar",
-   "motiv": "unklar",
-   "wendung": "keine",
-   "offene_fragen": [
-    "Wer hat die Wette vorgeschlagen?",
-    "Was ist der Hintergrund von Cans Unbehagen im Mittelpunkt zu stehen?"
-   ]
+   "was_ist_passiert": "Can hat eine Wette verloren und muss einen Tag lang alles kommentieren, was er tut.",
+   "wer_ist_verantwortlich": "Jonas hat die Wette manipuliert.",
+   "motiv": "Jonas wollte mit Can allein sein.",
+   "wendung": "Mia deckt Jonas' Betrug auf.",
+   "offene_fragen": []
   },
-  "zusammenfassung": "Can muss laut kommentieren, was er tut, aufgrund einer Wette. Jonas und Mia diskutieren über Cans Verhalten und Jonas' Rolle dabei. Can gibt zu, dass er es hasst, im Mittelpunkt zu stehen.",
+  "zusammenfassung": "Can verliert eine Wette und muss einen Tag lang alles kommentieren, was er tut. Jonas hat die Wette manipuliert, um Can loszuwerden, und Mia deckt Jonas' Betrug auf.",
   "anweisungen": [
-   "Entwickle den Hintergrund der Wette und Cans Unbehagen im Mittelpunkt zu stehen.",
-   "Verbessere die Dialoge zwischen Jonas und Mia, um sie natürlicher und überzeugender zu gestalten.",
-   "Kläre Jonas' Motiv und Handeln in der Mitte der Geschichte, um die Logik zu verbessern.",
-   "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
-   "Stelle sicher, dass das Ende eine klare Pointe oder Entscheidung enthält, die nachwirkt."
+   "Bearbeite die Einführung der Geschichte, um sie interessanter und einladender zu gestalten.",
+   "Arbeite an den Dialogen, um sie natürlicher und echter klingen zu lassen.",
+   "Entwickle den Konflikt zwischen den Figuren, um ihn realistisch und glaubwürdig zu machen.",
+   "Klarere Motivationen für die Handlungen der Figuren entwickeln.",
+   "Bearbeite das Ende, um eine stärkere Pointe zu erzielen, die nachwirkt."
   ],
   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 353.6
+  "dauer_s": 180.2
  },
- "werkstatt_lauf": "3"
+ "werkstatt_lauf": "7"
 }

@@ -1,80 +1,62 @@
 {
  "saetze": [
-  "Das Klassenfahrtgeld ist verschwunden. Und alle schauen Can an.",
-  "Can, du hast es doch verwaltet! Das ist total wild!",
-  "Ich hab es immer am sichersten aufbewahrt.",
-  "Sicher? Wo dann?",
-  "Du bist der Verwalter, du musst es haben!",
-  "Nein. Ich hab es nicht.",
-  "Bruder, hör zu. Du hast es verloren.",
-  "Nein, das ist nicht wahr! Du bist der Verdächtigte!",
-  "Safe. Ich hab’s nicht genommen.",
-  "Digga, ich schwöre, ich hab’s nicht genommen.",
-  "Dann wer? Wer hat es genommen?",
-  "Ich weiß nicht.",
-  "Ich schwöre, ich hab’s nicht genommen.",
-  "Dann sag mal, wer?",
-  "Ich hab’s genommen.",
-  "Was?",
-  "Warum?",
-  "Weil ihr alle Can schikaniert, obwohl er uns nie schadet.",
-  "Das ist krank.",
-  "Ich...",
-  "Jonas, warum?",
-  "Rache.",
-  "Warum sagst du das jetzt?",
-  "Weil ich es nicht länger verstecken kann.",
-  "Du hättest uns einfach sagen können, dass du es genommen hast.",
-  "Warum hast du es dann nicht zurückgegeben?",
-  "Weil ich euch alle hassen.",
-  "Du kannst nicht einfach so sagen, dass du es genommen hast!",
-  "Du hättest uns vertrauen können.",
-  "Ich hab euch nie vertraut.",
-  "Das ist so krank! Wir waren eine Gruppe!",
+  "500 Euro sind weg – und alle schauen Jonas an!",
+  "Leute, das Kuvert ist leer! Komplett empty!",
+  "Chill. Wer hatte es zuletzt?",
+  "Ähm... ich. Aber ich schwöre, ich hab nichts gemacht!",
+  "Klar, und ich bin der Weihnachtsmann, oder?",
+  "Alle wissen doch, dass du immer die Regeln bricht, Jonas!",
+  "Lea, das ist kein Beweis.",
+  "Und wer sonst? Jonas ist doch immer der Erste, der Mist baut!",
+  "Ich schwöre, ich war das nicht!",
+  "Dann beweis es doch! Zeig uns, dass du unschuldig bist!",
+  "Ich hätte nie gedacht, dass es so weit kommt.",
+  "Was hast du gemacht, Jonas?",
+  "Ich... ich hab beim Pokern verloren. Und ich musste das Geld zurückzahlen.",
+  "Und das Fahrgeld?",
+  "Ich dachte, ich könnte es zurückzahlen, bevor jemand es merkt.",
   "Und jetzt?",
-  "Jetzt seht ihr, wie es ist.",
-  "Wir haben dich nie richtig gekannt.",
-  "Ich weiß.",
-  "Ich schwöre, ich hab’s nicht genommen, um uns zu schaden.",
-  "Hat Jonas wirklich das Geld genommen, um Can zu bestrafen? Folg NEXUS für mehr Storys."
+  "Jetzt bin ich komplett am Arsch.",
+  "Ich hab das Geld zurückgesteckt. Um dich zu schützen.",
+  "Was? Warum?",
+  "Weil ich wusste, dass du in Schwierigkeiten steckst. Und ich wollte nicht, dass du noch mehr Probleme bekommst.",
+  "Was? Du hast das Geld einfach so zurückgesteckt?",
+  "Ja. Ich wollte nicht, dass Jonas bestraft wird, ohne dass wir die ganze Geschichte kennen.",
+  "Und warum hast du nichts gesagt?",
+  "Weil ich Zeit brauchte, um zu verstehen, was passiert ist.",
+  "Danke, Can. Ich wusste nicht, dass du das machst.",
+  "Ich wollte nur... ich wollte nicht, dass jemand unschuldig leidet.",
+  "Ich weiß. Und ich danke dir, dass du mich unterstützt hast.",
+  "Wer hätte gedacht, dass Can der heimliche Held ist? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "lea",
   "can",
+  "lea",
   "jonas",
+  "lea",
+  "can",
+  "lea",
+  "jonas",
+  "lea",
+  "jonas",
+  "can",
+  "jonas",
+  "can",
+  "jonas",
+  "can",
+  "jonas",
+  "can",
+  "jonas",
+  "can",
+  "lea",
+  "can",
   "lea",
   "can",
   "jonas",
   "lea",
   "can",
-  "jonas",
-  "lea",
-  "can",
-  "jonas",
-  "lea",
-  "jonas",
-  "lea",
-  "can",
-  "jonas",
-  "lea",
-  "can",
-  "lea",
-  "jonas",
-  "can",
-  "jonas",
-  "lea",
-  "can",
-  "jonas",
-  "lea",
-  "can",
-  "jonas",
-  "lea",
-  "can",
-  "jonas",
-  "lea",
-  "can",
-  "jonas",
   "erzaehler"
  ],
  "orte": [
@@ -88,15 +70,6 @@
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
   "schulhof",
   "schulhof",
   "schulhof",
@@ -122,61 +95,51 @@
   "neutral",
   "nervoes",
   "wuetend",
+  "aufgeregt",
   "neutral",
+  "wuetend",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
   "neutral",
-  "nervoes",
+  "traurig",
   "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
   "neutral",
   "aufgeregt",
   "neutral",
+  "traurig",
   "neutral",
   "wuetend",
   "neutral",
   "traurig",
-  "neutral",
-  "neutral",
   "traurig",
-  "neutral",
-  "nervoes",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "traurig",
-  "nervoes",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "neutral",
-  "aufgeregt",
-  "neutral",
-  "neutral",
-  "traurig",
-  "neutral",
   "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "Geld",
+  "Diebstahl",
   "Klassenfahrt",
-  "Can",
-  "Jonas",
-  "Lea",
-  "Rache",
-  "Verdächtiger",
-  "Schulhof"
+  "Freundschaft",
+  "Geheimnis",
+  "Poker",
+  "Schuld"
  ],
  "hashtags": [
+  "#Diebstahl",
   "#Klassenfahrt",
-  "#Verrat",
-  "#Schulalltag",
-  "#TikTokStory",
-  "#NexusAnimations"
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Drama",
+  "#NEXUS"
  ],
- "titel": "Wer hat das Geld geklaut?",
+ "titel": "Das verschwundene Fahrgeld",
  "stimmung": "drama",
- "beschreibung": "Die Gruppe vermutet Can, doch Jonas gesteht, das Geld gestohlen zu haben, um Can zu bestrafen.",
+ "beschreibung": "Das Geld für die Klassenfahrt ist verschwunden, und alle verdächtigen Jonas. Doch die Wahrheit ist überraschend anders. Wer hat wirklich das Geld genommen?",
  "pruef_fehler": [],
- "woerter": 216,
+ "woerter": 240,
  "modus": "story",
  "besetzung": [
   "lea",
@@ -184,185 +147,237 @@
   "jonas"
  ],
  "idee": "Jemand hat das Geld für die Klassenfahrt aus der Kasse genommen. Alle verdächtigen den Falschen.",
- "kategorie": "Verrat",
- "plan": "WAHRHEIT: Jonas stahl das Geld, um Can zu beschädigen, nachdem dieser ihm einen Streit verlor.  \nMOTIVE: Lea will Chaos verbreiten, Can will die Gruppe retten, Jonas will Rache an Can.  \nHOOK: Wer hat das Klassenfahrtgeld geklaut?  \nKONFLIKT: Die Gruppe verdächtigt Can, weil er das Geld verwaltet, doch Jonas plant, ihn zu ruinieren.  \nHINWEISE: Can erwähnt, dass er das Geld \"immer am sichersten\" verwahrt (impliziert, dass es nicht bei ihm ist), Jonas grinst, als Lea Can beschuldigt.  \nFALSCHE_FAEHRTE: Can wird verdächtigt, weil er als \"Verwalter\" der Gruppe gilt und Lea ihn direkt anprangert.  \nESKALATION: Lea schreit, Jonas lacht, Can wird beschimpft, bis Jonas aufsteht und die Wahrheit verrät.  \nWENDUNG: Jonas gesteht, das Geld stahl, um Can zu bestrafen.  \nAUFLOESUNG: Jonas: \"Ich hab’s genommen, weil ihr alle Can schikaniert, obwohl er uns nie schadet.\"  \nENDE: Can kneift die Augen zusammen, Lea starrt ihn an, Jonas flüchtet, während die Gruppe sich fragt, ob sie ihn wirklich verstanden haben.  \nSTIMMUNG: drama  \nORTE: klassenzimmer, schulhof",
- "versuch": 1,
- "dauer_s": 1261.8,
- "werkstatt": {
-  "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
-  "plan_s": 473.0,
-  "dialog_s": 322.0,
-  "lektorat_s": 325.0,
-  "lektorat_verworfen": true,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "kategorie": "Eigene Idee",
+ "plan": "WAHRHEIT: Jonas hat das Geld genommen, um seinen Schulden bei einem Glücksspiel loszuwerden, aber Can wusste davon und hat es zurückgesteckt, ohne es zu sagen.\n\nMOTIVE:\n- Lea: Will die Drama-Queen sein und hat Jonas fälschlich beschuldigt, um im Mittelpunkt zu stehen.\n- Can: Will Jonas schützen, aber auch nicht, dass die Wahrheit ans Licht kommt, weil er selbst in Schwierigkeiten geraten könnte.\n- Jonas: Will seine Schulden loswerden, aber nicht, dass seine Freunde davon erfahren.\n\nHOOK: \"500 Euro sind weg – und alle wissen, wer es war!\"\n\nKONFLIKT:\n- Lea will Jonas öffentlich bloßstellen, um die Aufmerksamkeit zu genießen.\n- Can will Jonas decken, um ihn zu schützen und sich selbst nicht zu verraten.\n- Jonas will seine Unschuld beweisen, ohne seine Schulden zuzugeben.\n\nHINWEISE:\n- Can sagt: \"Manchmal lohnt es sich, still zu sein und nachzudenken.\"\n- Jonas erwähnt: \"Ich hätte nie gedacht, dass es so weit kommt.\"\n\nFALSCHE_FAEHRTE: Alle verdächtigen Jonas, weil er bekannt dafür ist, frech zu sein und Regeln zu brechen.\n\nESKALATION:\n- Lea verbreitet das Gerücht im ganzen Klassenzimmer.\n- Can versucht, die Situation zu deeskalieren, aber wird von Lea unterbrochen.\n- Jonas wird wütend und droht, Lea zur Rede zu stellen.\n\nWENDUNG: Can gesteht, dass er das Geld zurückgesteckt hat, um Jonas zu schützen.\n\nAUFLOESUNG: \"Ich wusste, dass Jonas in Schwierigkeiten steckte, und wollte nicht, dass er noch mehr Probleme bekommt.\" – Can\n\nENDE: Jonas ist dankbar, aber Lea ist enttäuscht, dass sie nicht die Hauptrolle in diesem Drama spielen darf.\n\nSTIMMUNG: drama|spannung\n\nORTE: klassenzimmer|schulhof",
  "id": "08575234ed",
  "bewertungen": [
   {
    "noten": {
-    "hook": 3,
+    "hook": 6,
     "logik": 5,
-    "figuren": 4,
-    "konflikt": 6,
-    "dialog": 5,
-    "wendung": 3,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
     "ende": 6,
-    "straffheit": 4
+    "straffheit": 6
    },
-   "gesamt": 4.44,
+   "gesamt": 5.56,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 3,
+    "hook": 6,
     "logik": 5,
-    "figuren": 4,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 3,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 7,
     "ende": 6,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "straffheit −1 (Code-Prüfung): 2 fast gleiche Zeilen, z. B. „Safe. Ich hab’s nicht genommen.“ / „Ich schwöre, ich hab’s nicht genommen.“",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab s“, „hab s nicht“, „s nicht genommen“",
-    "dialog −1 (Code-Prüfung): „ich schwöre“ 3-mal – wirkt wie Füllwort"
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeilen": "05-06",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Lea und Jonas ist zu schnell eskaliert und nicht glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeilen": "11-12",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Jonas und Can wirkt gezwungen und nicht echt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeilen": "17-18",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Can das Geld zurückgesteckt hat, anstatt es Jonas zu geben oder die Polizei zu rufen.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Das Geld ist weg und Lea beschuldigt Jonas, der sich verteidigt. Can gibt zu, das Geld genommen und zurückgesteckt zu haben, um Jonas zu schützen.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Jonas schützen",
+    "wendung": "Can ist der wahre Täter",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "500 Euro sind aus einem Kuvert verschwunden und Lea beschuldigt Jonas, der sich jedoch verteidigt. Can stellt sich als der wahre Täter heraus, der das Geld zurückgesteckt hat, um Jonas zu schützen. Lea und Jonas versöhnen sich.",
+   "anweisungen": [
+    "Entwickle den Konflikt zwischen Lea und Jonas langsamer und glaubwürdiger.",
+    "Verbessere den Dialog zwischen Jonas und Can, um ihn natürlicher und echter wirken zu lassen.",
+    "Kläre Cans Motiv und Handeln auf, um die Logik der Geschichte zu verbessern.",
+    "Füge mehr Details und Emotionen hinzu, um die Figuren glaubwürdiger und interessanter zu machen.",
+    "Entwickle die Beziehungen zwischen den Figuren weiter, um den Konflikt und die Wendung glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 377.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nicht“, „wollte nicht dass“"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "2 fast gleiche Zeilen, z. B. „Safe. Ich hab’s nicht genommen.“ / „Ich schwöre, ich hab’s nicht genommen.“"
-    },
-    {
-     "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „ich hab s“, „hab s nicht“, „s nicht genommen“"
-    },
-    {
-     "kriterium": "dialog",
-     "problem": "„ich schwöre“ 3-mal – wirkt wie Füllwort"
+     "problem": "Floskel wiederholt: „ich wollte nicht“, „wollte nicht dass“"
     }
    ],
    "maengel": [
     {
-     "zeilen": "01-03",
-     "kriterium": "hook",
-     "problem": "Die Geschichte startet mit einer neutralen Beschreibung des Problems, ohne die Figuren oder den Konflikt einzuführen.",
-     "schwere": "mittel"
-    },
-    {
      "zeilen": "07-09",
-     "kriterium": "logik",
-     "problem": "Die Figuren argumentieren zirkulär und kommen zu keinem Ergebnis.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Lea und Jonas ist nicht glaubwürdig, da Lea ihn ohne Beweise beschuldigt.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "27-30",
-     "kriterium": "figuren",
-     "problem": "Jonas' plötzliche Geständnisse und seine Aussagen über sein Motiv sind unlogisch und nicht vorhersehbar.",
+     "zeilen": "13-15",
+     "kriterium": "logik",
+     "problem": "Es ist unlogisch, dass Jonas das Geld nicht zurückzahlen konnte, bevor jemand es merkt.",
      "schwere": "schwer"
+    },
+    {
+     "zeilen": "23-25",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Lea und Can ist unnatürlich, da Lea ihre Meinung zu schnell ändert.",
+     "schwere": "leicht"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Das Klassenfahrtgeld ist verschwunden und Jonas hat es genommen.",
+    "was_ist_passiert": "Das Geld für eine Gruppenreise ist verschwunden und Jonas gibt zu, dass er es verloren hat.",
     "wer_ist_verantwortlich": "Jonas",
-    "motiv": "Rache an Can",
-    "wendung": "keine",
+    "motiv": "Jonas hat beim Pokern verloren und musste das Geld zurückzahlen.",
+    "wendung": "Can hat das Geld zurückgesteckt, um Jonas zu schützen.",
     "offene_fragen": []
    },
-   "zusammenfassung": "Das Klassenfahrtgeld ist verschwunden und alle verdächtigen Can. Lea und Jonas streiten über die Schuldigkeit, bis Jonas gesteht, das Geld genommen zu haben, um Can zu bestrafen.",
+   "zusammenfassung": "Das Geld für eine Gruppenreise ist verschwunden und alle verdächtigen Jonas. Lea beschuldigt ihn, Can schlichtet und Jonas gibt schließlich zu, dass er beim Pokern verloren hat. Can hat das Geld zurückgesteckt, um Jonas zu schützen.",
    "anweisungen": [
-    "Beginnen Sie die Geschichte mit einer Einführung der Figuren und ihrem Konflikt.",
-    "Entwickeln Sie die Motivation von Jonas langsamer und plausibler.",
-    "Vermeiden Sie zirkuläre Argumentationen und führen Sie die Diskussionen der Figuren zu einem Ergebnis.",
-    "Stärken Sie die Charaktere und ihre Beziehungen zueinander, um die Wendung glaubwürdiger zu machen."
+    "Entferne die unlogische Behauptung von Lea in Zeile 08.",
+    "Kläre in Zeile 14 auf, warum Jonas das Geld nicht zurückzahlen konnte.",
+    "Mache den Dialog zwischen Lea und Can in Zeile 23-25 natürlicher, indem du Leas Meinung langsamer änderst."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 252.0
+   "dauer_s": 360.3
   }
  ],
+ "dauer_s": 2016.8,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 459.1,
+  "dialog_s": 697.2,
+  "lektorat_s": 535.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1118.8,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 3,
+   "hook": 6,
    "logik": 5,
-   "figuren": 4,
-   "konflikt": 6,
+   "figuren": 6,
+   "konflikt": 4,
    "dialog": 5,
-   "wendung": 3,
+   "wendung": 7,
    "ende": 6,
-   "straffheit": 4
+   "straffheit": 5
   },
-  "gesamt": 4.44,
+  "gesamt": 5.56,
   "bestanden": false,
-  "entscheidung": "verworfen",
+  "entscheidung": "ueberarbeiten",
   "modell_noten": {
-   "hook": 3,
+   "hook": 6,
    "logik": 5,
-   "figuren": 4,
-   "konflikt": 6,
-   "dialog": 6,
-   "wendung": 3,
+   "figuren": 6,
+   "konflikt": 4,
+   "dialog": 5,
+   "wendung": 7,
    "ende": 6,
    "straffheit": 6
   },
   "modell_urteil": "ueberarbeiten",
   "abzuege": [
-   "straffheit −1 (Code-Prüfung): 2 fast gleiche Zeilen, z. B. „Safe. Ich hab’s nicht genommen.“ / „Ich schwöre, ich hab’s nicht genommen.“",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab s“, „hab s nicht“, „s nicht genommen“",
-   "dialog −1 (Code-Prüfung): „ich schwöre“ 3-mal – wirkt wie Füllwort"
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nicht“, „wollte nicht dass“"
   ],
   "code_fehler": [],
   "code_hinweise": [
    {
     "kriterium": "straffheit",
-    "problem": "2 fast gleiche Zeilen, z. B. „Safe. Ich hab’s nicht genommen.“ / „Ich schwöre, ich hab’s nicht genommen.“"
-   },
-   {
-    "kriterium": "straffheit",
-    "problem": "Floskel wiederholt: „ich hab s“, „hab s nicht“, „s nicht genommen“"
-   },
-   {
-    "kriterium": "dialog",
-    "problem": "„ich schwöre“ 3-mal – wirkt wie Füllwort"
+    "problem": "Floskel wiederholt: „ich wollte nicht“, „wollte nicht dass“"
    }
   ],
   "maengel": [
    {
-    "zeilen": "01-03",
-    "kriterium": "hook",
-    "problem": "Die Geschichte startet mit einer neutralen Beschreibung des Problems, ohne die Figuren oder den Konflikt einzuführen.",
-    "schwere": "mittel"
-   },
-   {
     "zeilen": "07-09",
-    "kriterium": "logik",
-    "problem": "Die Figuren argumentieren zirkulär und kommen zu keinem Ergebnis.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Lea und Jonas ist nicht glaubwürdig, da Lea ihn ohne Beweise beschuldigt.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "27-30",
-    "kriterium": "figuren",
-    "problem": "Jonas' plötzliche Geständnisse und seine Aussagen über sein Motiv sind unlogisch und nicht vorhersehbar.",
+    "zeilen": "13-15",
+    "kriterium": "logik",
+    "problem": "Es ist unlogisch, dass Jonas das Geld nicht zurückzahlen konnte, bevor jemand es merkt.",
     "schwere": "schwer"
+   },
+   {
+    "zeilen": "23-25",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Lea und Can ist unnatürlich, da Lea ihre Meinung zu schnell ändert.",
+    "schwere": "leicht"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Das Klassenfahrtgeld ist verschwunden und Jonas hat es genommen.",
+   "was_ist_passiert": "Das Geld für eine Gruppenreise ist verschwunden und Jonas gibt zu, dass er es verloren hat.",
    "wer_ist_verantwortlich": "Jonas",
-   "motiv": "Rache an Can",
-   "wendung": "keine",
+   "motiv": "Jonas hat beim Pokern verloren und musste das Geld zurückzahlen.",
+   "wendung": "Can hat das Geld zurückgesteckt, um Jonas zu schützen.",
    "offene_fragen": []
   },
-  "zusammenfassung": "Das Klassenfahrtgeld ist verschwunden und alle verdächtigen Can. Lea und Jonas streiten über die Schuldigkeit, bis Jonas gesteht, das Geld genommen zu haben, um Can zu bestrafen.",
+  "zusammenfassung": "Das Geld für eine Gruppenreise ist verschwunden und alle verdächtigen Jonas. Lea beschuldigt ihn, Can schlichtet und Jonas gibt schließlich zu, dass er beim Pokern verloren hat. Can hat das Geld zurückgesteckt, um Jonas zu schützen.",
   "anweisungen": [
-   "Beginnen Sie die Geschichte mit einer Einführung der Figuren und ihrem Konflikt.",
-   "Entwickeln Sie die Motivation von Jonas langsamer und plausibler.",
-   "Vermeiden Sie zirkuläre Argumentationen und führen Sie die Diskussionen der Figuren zu einem Ergebnis.",
-   "Stärken Sie die Charaktere und ihre Beziehungen zueinander, um die Wendung glaubwürdiger zu machen."
+   "Entferne die unlogische Behauptung von Lea in Zeile 08.",
+   "Kläre in Zeile 14 auf, warum Jonas das Geld nicht zurückzahlen konnte.",
+   "Mache den Dialog zwischen Lea und Can in Zeile 23-25 natürlicher, indem du Leas Meinung langsamer änderst."
   ],
   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 252.0
+  "dauer_s": 360.3
  },
- "werkstatt_lauf": "3"
+ "werkstatt_lauf": "7"
 }

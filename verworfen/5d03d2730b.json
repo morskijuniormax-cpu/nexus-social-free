@@ -1,40 +1,37 @@
 {
  "saetze": [
-  "Robin’s neue Freundin hat Lea’s Herz gebrochen – aber warum?",
-  "Robin, was ist los? Warum verbringt ihr so viel Zeit miteinander?",
-  "Warte, was? Wir sind nur Freunde, Lea!",
-  "Ja, genau! Und jetzt verlässt sie mich für ihn!",
-  "Was? Nein, das stimmt nicht! Sie ist einfach... anders.",
-  "Robin, du versteckst etwas. Ich sehe es.",
-  "Mia, du bist doch immer auf seiner Seite!",
-  "Ich mein ja nur. Er vertraut niemandem.",
-  "Ich... ich kann nicht mehr über mein Leben sprechen.",
-  "Dann erklär es mir! Warum versteht sie dich so viel besser als ich?",
-  "Weil sie dich kennt. Ehrlich.",
-  "Was soll das heißen?",
-  "Sie... sie ist meine Schwester.",
-  "Sein Vater hat sie vor Jahren verloren. Er hat sie nicht mehr gesehen.",
-  "Oh.",
-  "Sie ist nicht hier, um mich zu stehlen. Sie ist hier, um mich zu finden.",
-  "Dann... warum habe ich das Gefühl, verloren zu haben?",
-  "Weil du ihn nie richtig kanntest.",
-  "Ich... ich dachte, ich wusste ihn.",
-  "Du wusstest die Version, die ich dir gegeben habe.",
-  "Und jetzt?",
-  "Jetzt bin ich bei meiner Schwester.",
-  "Du hast mir alles weggenommen, Robin!",
-  "Lea, ich hab doch nie...",
-  "Er hat dir nie die ganze Wahrheit gesagt.",
-  "Und jetzt willst du mir auch noch erklären, warum?",
-  "Ich... ich wusste nicht, wie ich es dir sagen sollte.",
-  "Du bist nicht der erste, der ihn verloren hat.",
-  "Warum hat Robin Lea versteckt? Folg NEXUS für mehr Storys."
+  "Warum hängen Robin und die Neue schon die ganze Zeit zusammen ab?",
+  "Robin, was läuft da zwischen dir und der Neuen? Ihr seid doch die ganze Zeit zusammen!",
+  "Wir arbeiten nur an diesem Projekt, echt jetzt!",
+  "Lina, du bist oft müde und brauchst Pausen. Warum?",
+  "Klar, und ich bin die Königin von England! Ihr habt was miteinander, gib's zu!",
+  "Lea, das ist nicht fair! Ich helfe Lina nur.",
+  "Alle wissen, dass ihr was habt! Ihr seid doch immer zusammen!",
+  "Lea, hör auf! Du machst alles nur schlimmer.",
+  "Lina, was ist los? Du bist ganz blass!",
+  "Wir müssen einen Arzt rufen! Sofort!",
+  "Oh mein Gott... Es tut mir so leid.",
+  "Jetzt wisst ihr die Wahrheit. Robin hat nur geholfen.",
+  "Lina, bitte, du musst uns sagen, was los ist!",
+  "Ich... ich habe das nicht gewusst. Ehrlich.",
+  "Wir sind doch Freunde. Warum habt ihr uns nichts gesagt?",
+  "Aber jetzt wissen wir es. Und wir stehen zu dir.",
+  "Ich habe solche Angst, dass ich alles falsch gemacht habe.",
+  "Jeder macht mal Fehler. Das ist doch normal.",
+  "Da gibt es nichts zu verzeihen! Wir sind doch ein Team.",
+  "Ich verspreche, dass ich nie wieder Gerüchte verbreite.",
+  "Das ist das Mindeste, was du tun kannst.",
+  "Warum verbreitet man Gerüchte, bevor man die Wahrheit kennt? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "lea",
   "robin",
+  "mia",
   "lea",
+  "robin",
+  "lea",
+  "mia",
   "robin",
   "mia",
   "lea",
@@ -42,33 +39,15 @@
   "robin",
   "lea",
   "mia",
-  "lea",
-  "robin",
-  "mia",
-  "lea",
   "robin",
   "lea",
   "mia",
-  "lea",
   "robin",
   "lea",
-  "robin",
-  "lea",
-  "robin",
-  "mia",
-  "lea",
-  "robin",
   "mia",
   "erzaehler"
  ],
  "orte": [
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
   "schulhof",
   "schulhof",
   "schulhof",
@@ -96,52 +75,48 @@
   "neutral",
   "aufgeregt",
   "nervoes",
+  "neutral",
   "wuetend",
   "nervoes",
+  "aufgeregt",
   "traurig",
+  "aufgeregt",
   "nervoes",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "traurig",
   "neutral",
   "nervoes",
   "wuetend",
-  "traurig",
-  "nervoes",
-  "nervoes",
-  "traurig",
-  "traurig",
-  "leise",
-  "traurig",
   "neutral",
+  "aufgeregt",
   "traurig",
-  "leise",
-  "traurig",
-  "leise",
-  "wuetend",
-  "nervoes",
-  "traurig",
-  "nervoes",
-  "leise",
   "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "geheimnis",
-  "schwester",
-  "vertrauen",
-  "eifersucht",
-  "verloren"
+  "Schule",
+  "Geheimnis",
+  "Krankheit",
+  "Freundschaft",
+  "Gerüchte",
+  "Wahrheit"
  ],
  "hashtags": [
-  "#TikTokStory",
-  "#EifersuchtDrama",
-  "#Schulhof",
-  "#NexusStory",
-  "#Geheimnis"
+  "#schulgeheimnis",
+  "#freundschaft",
+  "#wahrheit",
+  "#krankheit",
+  "#gerüchte"
  ],
- "titel": "Robin und seine geheimnisvolle neue Freundin",
- "stimmung": "drama",
- "beschreibung": "Robin’s neue Mitschülerin sorgt für Chaos – doch hinter der Eifersucht steckt eine schockierende Wahrheit.",
- "pruef_fehler": [],
- "woerter": 228,
+ "titel": "Robin und die Neue - ein Geheimnis",
+ "stimmung": "emotional",
+ "beschreibung": "Robin hilft der neuen Mitschülerin Lina, die eine seltene Krankheit hat. Als Gerüchte über eine geheime Beziehung die Runde machen, kommt die Wahrheit ans Licht.",
+ "pruef_fehler": [
+  "zu kurz: 213 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 213,
  "modus": "story",
  "besetzung": [
   "lea",
@@ -149,237 +124,156 @@
   "robin"
  ],
  "idee": "Die neue Mitschülerin versteht sich sofort mit dem besten Freund. Die alte Freundin dreht durch, bis rauskommt, warum die beiden so viel Zeit zusammen verbringen.",
- "kategorie": "Eifersucht",
- "plan": "WAHRHEIT: Die neue Mitschülerin ist Robin’s verlorene Schwester, die sich heimlich in die Schule geschlichen hat, um ihn zu finden.  \nMOTIVE: Lea will Aufmerksamkeit und verbirgt ihre Eifersucht; Mia will die Wahrheit und verbirgt ihre Schuldgefühle; Robin will Freundschaft und verbirgt seine Identität.  \nHOOK: Robin’s neue Freundin hat Lea’s Herz gebrochen – aber warum?  \nKONFLIKT: Lea versucht, Robin zu trennen, Mia möchte helfen, Robin versteckt seine Vergangenheit.  \nHINWEISE: Mia erwähnt, dass Robin „immer etwas versteckt“ und Lea flüstert, „sie sieht ihn nicht wie früher“.  \nFALSCHE_FAEHRTE: Lea verdächtigt die neue Mitschülerin, Robin zu „stehlen“, da sie laut und ungewöhnlich ist.  \nESKALATION: Lea konfrontiert Robin mit Gerüchten, Mia beobachtet, wie Robin zittert, als die neue Mitschülerin ihn anspricht.  \nWENDUNG: Robin gesteht, die neue Mitschülerin sei seine verlorene Schwester, die seit Jahren nach ihm sucht.  \nAUFLOESUNG: In Zeile 50 erklärt Mia, dass Robin seit dem Unfall mit seiner Familie niemandem vertraut.  \nENDE: Robin entscheidet, die Schwester zu beschützen – doch Lea murmelt: „Dann bin ich jetzt die einzige, die ihn versteht.“  \nSTIMMUNG: emotional|drama  \nORTE: schulhof, klassenzimmer",
+ "kategorie": "Eigene Idee",
+ "plan": "WAHRHEIT: Robin hilft der neuen Mitschülerin Lina, sich in der Schule zurechtzufinden, weil sie eine seltene Krankheit hat und ihre Energie gezielt einsetzen muss. Die beiden verbringen viel Zeit zusammen, weil sie gemeinsam an einem Projekt arbeiten, das Lina von zu Hause aus fortsetzen kann.\n\nMOTIVE:\n- Lea: Will die Aufmerksamkeit der Gruppe und fühlt sich durch Linas Auftreten bedroht.\n- Mia: Will die Wahrheit herausfinden und die angespannte Situation klären.\n- Robin: Will Lina helfen und sich gleichzeitig bei Lea beliebt machen.\n- Lina: Will sich in der neuen Schule einleben und ihre Krankheit nicht zum Thema machen.\n\nHOOK: \"Warum hängen Robin und die Neue schon die ganze Zeit zusammen ab?\"\n\nKONFLIKT: Lea will herausfinden, was Robin und Lina vor ihr verbergen, und Mia will die Wahrheit ans Licht bringen, bevor die Situation eskaliert.\n\nHINWEISE:\n- Lina erwähnt, dass sie oft müde ist und Pausen braucht.\n- Robin sagt, dass sie und Lina an einem wichtigen Projekt arbeiten.\n\nFALSCHE_FAEHRTE: Lea verdächtigt Robin und Lina, eine geheime Beziehung zu haben, weil sie so viel Zeit zusammen verbringen.\n\nESKALATION: Lea verbreitet Gerüchte über Robin und Lina, was zu Spannungen in der Klasse führt. Mia versucht, die Gerüchte zu entkräften, wird aber von Lea ignoriert.\n\nWENDUNG: Lina bricht während einer Unterrichtsstunde zusammen und muss ins Krankenhaus gebracht werden. Es stellt sich heraus, dass sie eine seltene Krankheit hat und ihre Energie gezielt einsetzen muss.\n\nAUFLOESUNG: \"Ich habe eine seltene Krankheit und muss meine Energie gezielt einsetzen. Robin hat mir geholfen, mich in der Schule zurechtzufinden und das Projekt von zu Hause aus fortzusetzen.\" (Lina)\n\nENDE: Die Klasse ist schockiert und entschuldigt sich bei Robin und Lina. Lea ist beschämt und verspricht, in Zukunft keine Gerüchte mehr zu verbreiten. Mia ist erleichtert, dass die Wahrheit ans Licht gekommen ist.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1318.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 340.8,
+  "dialog_s": 408.0,
+  "lektorat_s": 374.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
  "id": "5d03d2730b",
  "bewertungen": [
   {
    "noten": {
-    "hook": 3,
+    "hook": 6,
     "logik": 4,
     "figuren": 6,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 7
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
    },
-   "gesamt": 5.07,
+   "gesamt": 4.95,
    "bestanden": false,
-   "entscheidung": "ueberarbeiten",
+   "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 3,
+    "hook": 6,
     "logik": 4,
     "figuren": 6,
-    "konflikt": 6,
-    "dialog": 5,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 7
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 213 Wörter, nötig mindestens 215"
    ],
-   "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "dialog",
-     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
-    }
-   ],
+   "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "01-06",
-     "kriterium": "hook",
-     "problem": "Die Einführung ist zu neutral und gibt keine Spannung oder Emotionen.",
+     "zeilen": "05-07",
+     "kriterium": "dialog",
+     "problem": "Lea übertreibt maßlos und ihre Anschuldigungen sind ungerechtfertigt.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "10-14",
+     "zeilen": "11-13",
      "kriterium": "logik",
-     "problem": "Es ist unklar, warum Robin seiner Freundin Lea verschwiegen hat, dass er eine Schwester hat.",
+     "problem": "Es ist unklar, warum Lina zusammenbricht und was ihr Geheimnis ist.",
      "schwere": "schwer"
     },
     {
-     "zeilen": "20-29",
-     "kriterium": "dialog",
-     "problem": "Einige Dialoge wirken gezwungen und nicht authentisch für Teenager.",
-     "schwere": "leicht"
+     "zeilen": "17-21",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Lea und den anderen Figuren wird nicht aufgelöst und Leas Entschuldigung erscheint gezwungen.",
+     "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Robin hat Lea verschwiegen, dass er eine Schwester hat.",
-    "wer_ist_verantwortlich": "Robin",
+    "was_ist_passiert": "Lina ist krank und Lea verbreitet Gerüchte über sie und Robin.",
+    "wer_ist_verantwortlich": "Lea",
     "motiv": "unklar",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Lea fühlt sich von Robin betrogen, als sie herausfindet, dass er eine Schwester hat, die er ihr verschwiegen hat. Mia versucht, die Wahrheit zu sagen, und Robin gesteht schließlich, dass seine Schwester nicht da ist, um ihn zu stehlen, sondern um ihn zu finden.",
+   "zusammenfassung": "Lea verbreitet Gerüchte über Robin und die neue Schülerin Lina, die ein Geheimnis hat. Als Lina zusammenbricht, erfahren sie die Wahrheit und Lea entschuldigt sich.",
    "anweisungen": [
-    "Beginnen Sie mit einer stärkeren Einleitung, um Spannung und Emotionen zu erzeugen.",
-    "Klären Sie das Motiv von Robin, warum er Lea verschwiegen hat.",
-    "Arbeiten Sie an den Dialogen, um sie authentischer für Teenager zu gestalten.",
-    "Fügen Sie mehr Konflikte und Emotionen hinzu, um die Geschichte packender zu machen.",
-    "Stellen Sie sicher, dass alle Informationen klar und logisch sind, um Verwirrung zu vermeiden."
+    "Entscheide, warum Lea Gerüchte verbreitet und füge das in die entsprechenden Zeilen ein.",
+    "Kläre auf, was Linas Geheimnis ist und warum sie zusammenbricht.",
+    "Löse den Konflikt zwischen Lea und den anderen Figuren auf und mache Leas Entschuldigung glaubwürdiger.",
+    "Füge mehr Interaktionen zwischen den Figuren ein, um ihre Beziehungen zu stärken.",
+    "Verwende mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog echter wirken zu lassen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 310.4
-  },
-  {
-   "noten": {
-    "hook": 3,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 5,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 6
-   },
-   "gesamt": 5.46,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 3,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 6
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
-   ],
-   "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "dialog",
-     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
-    }
-   ],
-   "maengel": [
-    {
-     "zeilen": "01-03",
-     "kriterium": "hook",
-     "problem": "Die Einführung ist zu neutral und gibt keine Spannung oder Emotion.",
-     "schwere": "mittel"
-    },
-    {
-     "zeilen": "07-09",
-     "kriterium": "dialog",
-     "problem": "Die Dialoge zwischen Lea und Mia sind zu kurz und geben keine Tiefe.",
-     "schwere": "leicht"
-    },
-    {
-     "zeilen": "13-15",
-     "kriterium": "logik",
-     "problem": "Es ist unklar, warum Robin seine Schwester versteckt hat und warum er es Lea nicht gesagt hat.",
-     "schwere": "mittel"
-    }
-   ],
-   "verstaendnis": {
-    "was_ist_passiert": "Robin hat eine neue Freundin, die in Wahrheit seine verlorene Schwester ist.",
-    "wer_ist_verantwortlich": "Robin",
-    "motiv": "Er wollte seine Schwester nicht verlieren und hat deswegen seine Beziehung zu Lea verheimlicht.",
-    "wendung": "keine",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Lea fühlt sich von Robin betrogen, als sie herausfindet, dass seine neue 'Freundin' in Wahrheit seine verloren geglaubte Schwester ist. Mia versucht, die Wahrheit zu sagen, aber Lea ist zu aufgebracht, um zuzuhören.",
-   "anweisungen": [
-    "Beginnen Sie mit einer stärkeren Einführung, die die Spannung erhöht und die Emotionen der Figuren zeigt.",
-    "Verlängern Sie die Dialoge zwischen Lea und Mia, um eine tiefere Beziehung zwischen den Figuren aufzubauen.",
-    "Klären Sie, warum Robin seine Schwester versteckt hat und warum er es Lea nicht gesagt hat, um die Logik der Geschichte zu verbessern."
-   ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 299.4
+   "dauer_s": 249.8
   }
  ],
- "dauer_s": 1357.6,
- "versuch": 2,
- "werkstatt": {
-  "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
-  "plan_s": 414.2,
-  "dialog_s": 443.3,
-  "lektorat_s": 430.3,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true,
-  "ueberarbeitung_s": 638.6,
-  "ueberarbeitet_von": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf"
- },
  "bewertung": {
   "noten": {
-   "hook": 3,
-   "logik": 6,
+   "hook": 6,
+   "logik": 4,
    "figuren": 6,
-   "konflikt": 6,
-   "dialog": 5,
-   "wendung": 6,
-   "ende": 6,
+   "konflikt": 5,
+   "dialog": 6,
+   "wendung": 3,
+   "ende": 5,
    "straffheit": 6
   },
-  "gesamt": 5.46,
+  "gesamt": 4.95,
   "bestanden": false,
-  "entscheidung": "ueberarbeiten",
+  "entscheidung": "verworfen",
   "modell_noten": {
-   "hook": 3,
-   "logik": 6,
+   "hook": 6,
+   "logik": 4,
    "figuren": 6,
-   "konflikt": 6,
+   "konflikt": 5,
    "dialog": 6,
-   "wendung": 6,
-   "ende": 6,
+   "wendung": 3,
+   "ende": 5,
    "straffheit": 6
   },
   "modell_urteil": "ueberarbeiten",
-  "abzuege": [
-   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  "abzuege": [],
+  "code_fehler": [
+   "zu kurz: 213 Wörter, nötig mindestens 215"
   ],
-  "code_fehler": [],
-  "code_hinweise": [
-   {
-    "kriterium": "dialog",
-    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
-   }
-  ],
+  "code_hinweise": [],
   "maengel": [
    {
-    "zeilen": "01-03",
-    "kriterium": "hook",
-    "problem": "Die Einführung ist zu neutral und gibt keine Spannung oder Emotion.",
+    "zeilen": "05-07",
+    "kriterium": "dialog",
+    "problem": "Lea übertreibt maßlos und ihre Anschuldigungen sind ungerechtfertigt.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "07-09",
-    "kriterium": "dialog",
-    "problem": "Die Dialoge zwischen Lea und Mia sind zu kurz und geben keine Tiefe.",
-    "schwere": "leicht"
+    "zeilen": "11-13",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Lina zusammenbricht und was ihr Geheimnis ist.",
+    "schwere": "schwer"
    },
    {
-    "zeilen": "13-15",
-    "kriterium": "logik",
-    "problem": "Es ist unklar, warum Robin seine Schwester versteckt hat und warum er es Lea nicht gesagt hat.",
+    "zeilen": "17-21",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Lea und den anderen Figuren wird nicht aufgelöst und Leas Entschuldigung erscheint gezwungen.",
     "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Robin hat eine neue Freundin, die in Wahrheit seine verlorene Schwester ist.",
-   "wer_ist_verantwortlich": "Robin",
-   "motiv": "Er wollte seine Schwester nicht verlieren und hat deswegen seine Beziehung zu Lea verheimlicht.",
+   "was_ist_passiert": "Lina ist krank und Lea verbreitet Gerüchte über sie und Robin.",
+   "wer_ist_verantwortlich": "Lea",
+   "motiv": "unklar",
    "wendung": "keine",
    "offene_fragen": []
   },
-  "zusammenfassung": "Lea fühlt sich von Robin betrogen, als sie herausfindet, dass seine neue 'Freundin' in Wahrheit seine verloren geglaubte Schwester ist. Mia versucht, die Wahrheit zu sagen, aber Lea ist zu aufgebracht, um zuzuhören.",
+  "zusammenfassung": "Lea verbreitet Gerüchte über Robin und die neue Schülerin Lina, die ein Geheimnis hat. Als Lina zusammenbricht, erfahren sie die Wahrheit und Lea entschuldigt sich.",
   "anweisungen": [
-   "Beginnen Sie mit einer stärkeren Einführung, die die Spannung erhöht und die Emotionen der Figuren zeigt.",
-   "Verlängern Sie die Dialoge zwischen Lea und Mia, um eine tiefere Beziehung zwischen den Figuren aufzubauen.",
-   "Klären Sie, warum Robin seine Schwester versteckt hat und warum er es Lea nicht gesagt hat, um die Logik der Geschichte zu verbessern."
+   "Entscheide, warum Lea Gerüchte verbreitet und füge das in die entsprechenden Zeilen ein.",
+   "Kläre auf, was Linas Geheimnis ist und warum sie zusammenbricht.",
+   "Löse den Konflikt zwischen Lea und den anderen Figuren auf und mache Leas Entschuldigung glaubwürdiger.",
+   "Füge mehr Interaktionen zwischen den Figuren ein, um ihre Beziehungen zu stärken.",
+   "Verwende mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog echter wirken zu lassen."
   ],
   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 299.4
+  "dauer_s": 249.8
  },
- "werkstatt_lauf": "3"
+ "werkstatt_lauf": "7"
 }

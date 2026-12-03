@@ -1,42 +1,68 @@
 {
  "saetze": [
-  "Leas Video ist viral – und Mia ist die Hauptdarstellerin.",
-  "Oh my god, das ist der beste Clip, den ich je gemacht hab!",
-  "Lea, ich hab das nie getan. Das war ein Fehler.",
-  "Lea, du hast das Video selbst bearbeitet. Irgendwas stimmt nicht.",
-  "Was? Nein! Das war alles echt!",
-  "Ich war in der Schule. Ich hab nicht geraucht.",
-  "Lea, du musst das erklären.",
-  "Ich... ich hab es gemacht. Ich hab es inszeniert.",
-  "Du hast es selbst gemacht, Lea. Warum sagst du es nicht?",
-  "Ich... ich wollte nur, dass es vorbei ist.",
-  "Lea, du kannst nicht einfach so alles wegrationalisieren.",
-  "Du willst mir jetzt sagen, was ich getan hab?",
-  "Du hast es selbst gemacht, Lea.",
-  "Ich... ich hab es nur getan, weil ich es nicht mehr aushalten konnte.",
-  "Du bist der Grund für all das.",
-  "Du hast alles zerstört, was wir hatten.",
-  "Ich...",
-  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+  "Das Video von Mia ist überall – und alle glauben, Lea hat es geteilt!",
+  "Lea, du hast das Video von mir geteilt! Wie konntest du nur?",
+  "Was? Ich war’s nicht! Wer behauptet so was?",
+  "Alle reden davon. Dein Name steht dran.",
+  "Es ist überall! Alle lachen über mich!",
+  "Mia, ich schwöre, ich war’s nicht! Warum hackst du mich da rein?",
+  "Mia, warum hast du die Fotos nicht gelöscht?",
+  "Ich wollte gesehen werden. Selbst wenn es negativ ist.",
+  "Warum beschuldigst du mich dann? Das ergibt keinen Sinn!",
+  "Weil ich dachte, du nutzt es aus! Wie alle anderen!",
+  "Mia, was ist los? Sag die Wahrheit!",
+  "Ich habe die Fotos selbst geteilt. Ich wollte Aufmerksamkeit.",
+  "Warum so extrem?",
+  "Ich fühlte mich unsichtbar. Besser geliebt als ignoriert.",
+  "Mia, das wusste ich nicht. Tut mir leid.",
+  "Wir müssen reden. Als Gruppe.",
+  "Ich verspreche, ehrlich zu sein.",
+  "Ich auch.",
+  "Du hast es geteilt! Gib’s zu!",
+  "Mia, ich schwöre, ich war’s nicht! Can, sag was!",
+  "Mia, warum denkst du, dass Lea es war?",
+  "Weil sie immer so was macht! Sie liebt Aufmerksamkeit!",
+  "Das stimmt nicht! Ich poste nicht solche Sachen!",
+  "Lea, warum hast du das Video dann nicht gelöscht?",
+  "Ich... ich wusste nicht, dass es von dir ist! Ehrlich!",
+  "Lügnerin! Du hast es gesehen und nichts gesagt!",
+  "Mia, beruhige dich. Wir finden eine Lösung.",
+  "Es ist zu spät. Alle hassen mich jetzt.",
+  "Mia, das wollte ich nicht. Bitte glaub mir.",
+  "Wir müssen zusammenhalten. Egal was passiert.",
+  "Wie geht ihr mit der Wahrheit um? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
-  "lea",
-  "mia",
-  "can",
-  "lea",
-  "mia",
-  "can",
-  "lea",
   "mia",
   "lea",
   "can",
+  "mia",
+  "lea",
+  "can",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "can",
+  "mia",
+  "lea",
+  "can",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "can",
+  "mia",
   "lea",
   "can",
   "lea",
+  "mia",
   "can",
-  "can",
+  "mia",
   "lea",
+  "can",
   "erzaehler"
  ],
  "orte": [
@@ -50,43 +76,86 @@
   "schulhof",
   "schulhof",
   "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof"
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
  ],
  "emotionen": [
   "neutral",
+  "wuetend",
   "aufgeregt",
-  "traurig",
-  "nervoes",
+  "neutral",
   "wuetend",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
   "traurig",
   "neutral",
+  "traurig",
+  "traurig",
+  "neutral",
+  "ruhig",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
   "nervoes",
-  "traurig",
-  "traurig",
+  "neutral",
   "nervoes",
   "wuetend",
   "neutral",
-  "nervoes",
-  "nervoes",
-  "nervoes",
   "traurig",
+  "traurig",
+  "neutral",
   "neutral"
  ],
- "schluesselwoerter": [],
- "hashtags": [],
- "titel": "Das Video, das niemand versteht",
- "stimmung": "emotional",
- "pruef_fehler": [
-  "zu kurz: 151 Wörter, nötig mindestens 215"
+ "schluesselwoerter": [
+  "Viral",
+  "Wahrheit",
+  "Aufmerksamkeit",
+  "Freundschaft",
+  "Schulhof",
+  "Wohnzimmer",
+  "Geheimnis",
+  "Entschuldigung"
  ],
- "woerter": 151,
+ "hashtags": [
+  "#Viral",
+  "#Wahrheit",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Drama",
+  "#Jugend",
+  "#Ehrlichkeit",
+  "#NEXUS"
+ ],
+ "titel": "Leas Viral-Falle",
+ "stimmung": "emotional",
+ "beschreibung": "In \"Leas Viral-Falle\" geht es um die Wahrheit, die ans Licht kommt. Als Lea ein peinliches Video von Mia viral geht, eskaliert die Situation. Wer hat das Video wirklich hochgeladen?",
+ "pruef_fehler": [],
+ "woerter": 251,
  "modus": "story",
  "besetzung": [
   "lea",
@@ -94,173 +163,240 @@
   "can"
  ],
  "idee": "Lea könnte mit einem Video viral gehen, das ihre Freundin bloßstellt. Sie hat es schon hochgeladen.",
- "kategorie": "Moralische Entscheidung",
- "plan": "WAHRHEIT: Lea hat das Video selbst inszeniert, um sich von der Schuld an einem Streit mit Mia zu befreien, den sie selbst verursacht hat.  \nMOTIVE: Lea (Popularity, Selbstschutz), Mia (Wahrheit sagen, Vertrauen gewinnen), Can (Zwischenmenschliche Harmonie, Lea schützen).  \nHOOK: Lea's Video ist viral – aber niemand weiß, dass sie die Hauptdarstellerin ist.  \nKONFLIKT: Lea will Mia bloßstellen, Mia will die Wahrheit sagen, Can will beide beruhigen.  \nHINWEISE: Mia sagt: \"Ich hab das nie getan, das war ein Fehler.\" Can murmelt: \"Lea hat das Video selbst bearbeitet, irgendwas stimmt nicht.\"  \nFALSCHE_FAEHRTE: Mia wird verdächtigt, da das Video sie zeigt, während sie in der Schule ist.  \nESKALATION: Lea's Video sorgt für eine Schule-Weit-Debatte, Mia wird von Lehrern befragt, Can versucht, Lea zu stoppen.  \nWENDUNG: Lea gibt zu, das Video selbst inszeniert zu haben, um einen Streit mit Mia zu überspielen, den sie verursacht hat.  \nAUFLOESUNG: In Zeile 58 sagt Mia: \"Du hast es selbst gemacht, Lea. Warum sagst du es nicht?\"  \nENDE: Lea weint, während Mia den Raum verlässt. Can flüstert: \"Nun bist du der Schlechteste.\"  \nSTIMMUNG: emotional  \nORTE: schulhof, klassenzimmer",
- "versuch": 1,
- "dauer_s": 3037.6,
- "werkstatt": {
-  "modell": "Qwen/Qwen3-14B-GGUF/Qwen3-14B-Q4_K_M.gguf",
-  "plan_s": 648.1,
-  "dialog_s": 928.0,
-  "lektorat_s": 1222.2,
-  "lektorat_verworfen": true,
-  "wiederholungen_entfernt": 55,
-  "erweitert": true
- },
+ "kategorie": "Eigene Idee",
+ "plan": "WAHRHEIT: Mia hat absichtlich peinliche Fotos von sich verbreitet, um Aufmerksamkeit zu bekommen, weil sie sich unsichtbar fühlte.\nMOTIVE:\n- Lea: Will beliebt sein, verbreitet Gerüchte, um im Rampenlicht zu stehen.\n- Mia: Fühlt sich ignoriert, sucht Aufmerksamkeit, auch wenn es negativ ist.\n- Can: Will Frieden in der Gruppe, versucht die Situation zu klären.\n\nHOOK: Lea, du bist so was von tot!\n\nKONFLIKT: Mia will, dass die Wahrheit ans Licht kommt, weil sie sich unwohl fühlt. Lea will ihren Ruf als \"coole Viral-Queen\" behalten.\n\nHINWEISE:\n- Mia: \"Manchmal muss man extrem werden, um gesehen zu werden.\"\n- Can: \"Warum hast du die Fotos nicht einfach gelöscht, Mia?\"\n\nFALSCHE_FAEHRTE: Can wird verdächtigt, weil er als der Vernünftige die Situation zu kontrollieren scheint.\n\nESKALATION: Das Video verbreitet sich rasant, Mias Freundeskreis dreht sich gegen sie, und Lea wird als \"böseste Freundin\" geoutet.\n\nWENDUNG: Mia gesteht, dass sie die peinlichen Fotos selbst verbreitet hat.\n\nAUFLOESUNG: Mia: \"Ich wollte einfach, dass jemand mich beachtet. Sogar wenn es negativ ist.\"\n\nENDE: Can entscheidet, dass die Gruppe ein Gespräch braucht, um die Dinge zu klären. Mia und Lea versprechen, ehrlicher miteinander umzugehen.\n\nSTIMMUNG: emotional\n\nORTE: Schulhof, Wohnzimmer",
  "id": "58b2051540",
  "bewertungen": [
   {
    "noten": {
-    "hook": 6,
-    "logik": 4,
-    "figuren": 5,
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
     "konflikt": 6,
-    "dialog": 4,
+    "dialog": 6,
     "wendung": 3,
-    "ende": 4,
+    "ende": 6,
     "straffheit": 6
    },
-   "gesamt": 4.63,
+   "gesamt": 5.12,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 6,
-    "logik": 4,
-    "figuren": 5,
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
     "konflikt": 6,
-    "dialog": 5,
+    "dialog": 6,
     "wendung": 3,
-    "ende": 4,
+    "ende": 6,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
-   ],
-   "code_fehler": [
-    "zu kurz: 151 Wörter, nötig mindestens 215"
-   ],
-   "code_hinweise": [
-    {
-     "kriterium": "dialog",
-     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
-    }
-   ],
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "03-05",
-     "kriterium": "logik",
-     "problem": "Die Motivation von Lea bleibt unklar und es ist unlogisch, dass sie das Video veröffentlicht hat, ohne dass es eine Erklärung dafür gibt.",
+     "zeilen": "01-06",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und langweilig, es fehlt ein echter Einstieg in die Geschichte.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "10-12",
-     "kriterium": "dialog",
-     "problem": "Die Dialoge zwischen Lea und Can wirken gezwungen und nicht authentisch.",
+     "zeilen": "13-16",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia denkt, dass Lea die Fotos geteilt hat, wenn sie doch selbst die Verantwortliche ist.",
      "schwere": "leicht"
     },
     {
-     "zeilen": "16-18",
-     "kriterium": "ende",
-     "problem": "Das Ende der Geschichte ist abrupt und es bleibt offen, wie es weitergeht.",
+     "zeilen": "21-24",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge wirken stellenweise gezwungen und nicht authentisch für Teenager.",
      "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl sie nie daran beteiligt war.",
-    "wer_ist_verantwortlich": "Lea",
-    "motiv": "unklar",
+    "was_ist_passiert": "Mias private Fotos wurden online geteilt und sie beschuldigt Lea, dies getan zu haben.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Sie wollte Aufmerksamkeit und sich nicht länger unsichtbar fühlen.",
     "wendung": "keine",
-    "offene_fragen": [
-     "Warum hat Lea das Video veröffentlicht? Was wollte sie damit erreichen?"
-    ]
+    "offene_fragen": []
    },
-   "zusammenfassung": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl Mia nie daran beteiligt war. Als Mia die Wahrheit sagt, gerät Lea in Schwierigkeiten und muss die Verantwortung für ihre Handlungen übernehmen.",
+   "zusammenfassung": "Lea wird beschuldigt, Mias private Fotos geteilt zu haben. Mia gibt zu, dass sie es selbst getan hat, um Aufmerksamkeit zu erregen. Die Freunde versprechen, ehrlich zu sein und die Situation zu klären.",
    "anweisungen": [
-    "In Zeile 3-5 sollte die Motivation von Lea klarer herausgearbeitet werden.",
-    "In Zeile 10-12 sollten die Dialoge natürlicher und authentischer gestaltet werden.",
-    "In Zeile 16-18 sollte das Ende der Geschichte klarer und weniger abrupt sein.",
-    "Es wäre hilfreich, wenn die Geschichte eine überraschende Wendung hätte, um das Interesse der Zuschauer zu halten."
+    "Beginnen Sie die Geschichte mit einem packenderen Einstieg, um das Interesse der Zuschauer zu wecken.",
+    "Klären Sie, warum Mia Lea beschuldigt, obwohl sie weiß, dass sie es selbst getan hat.",
+    "Arbeiten Sie an den Dialogen, um sie natürlicher und authentischer für Teenager klingen zu lassen.",
+    "Fügen Sie eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Streichen Sie überflüssige Dialoge und Füllsätze, um die Geschichte straffer zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 343.6
+   "dauer_s": 380.0
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich war s“, „war s nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeilen": "01-06",
+     "kriterium": "hook",
+     "problem": "Die Einführung des Konflikts ist vorhersehbar und langweilig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeilen": "10-14",
+     "kriterium": "logik",
+     "problem": "Mias Motiv für das Teilen des Videos ist unklar und ihre plötzliche Wut auf Lea erscheint unlogisch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeilen": "19-27",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Lea und Mia erscheint gestelzt und nicht authentisch für Teenager.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias privates Video wurde online geteilt und sie beschuldigt Lea, es geteilt zu haben.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "Mia wollte Aufmerksamkeit erregen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Video geteilt?",
+     "War es wirklich Mia oder hat sie gelogen?"
+    ]
+   },
+   "zusammenfassung": "Lea wird beschuldigt, ein privates Video von Mia geteilt zu haben, was zu einem Konflikt zwischen den Freunden führt. Mia gibt schließlich zu, das Video selbst geteilt zu haben, um Aufmerksamkeit zu erregen. Die Freunde versprechen, ehrlich zueinander zu sein und zusammenzuhalten.",
+   "anweisungen": [
+    "Verändere die Einführung des Konflikts, um sie interessanter und weniger vorhersehbar zu gestalten.",
+    "Kläre Mias Motiv und Emotionen besser, um ihre Handlungen logischer zu machen.",
+    "Arbeite an den Dialogen, um sie authentischer für Teenager zu gestalten.",
+    "Entscheide, wer das Video wirklich geteilt hat, und kläre das im Laufe der Geschichte auf.",
+    "Füge mehr Konflikte und Emotionen hinzu, um die Geschichte packender zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 380.9
   }
  ],
+ "dauer_s": 1879.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 380.9,
+  "dialog_s": 658.6,
+  "lektorat_s": 527.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1256.0,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 6,
+   "hook": 5,
    "logik": 4,
-   "figuren": 5,
-   "konflikt": 6,
-   "dialog": 4,
-   "wendung": 3,
-   "ende": 4,
+   "figuren": 6,
+   "konflikt": 7,
+   "dialog": 5,
+   "wendung": 6,
+   "ende": 6,
    "straffheit": 6
   },
-  "gesamt": 4.63,
+  "gesamt": 5.46,
   "bestanden": false,
-  "entscheidung": "verworfen",
+  "entscheidung": "ueberarbeiten",
   "modell_noten": {
-   "hook": 6,
+   "hook": 5,
    "logik": 4,
-   "figuren": 5,
-   "konflikt": 6,
+   "figuren": 6,
+   "konflikt": 7,
    "dialog": 5,
-   "wendung": 3,
-   "ende": 4,
-   "straffheit": 6
+   "wendung": 6,
+   "ende": 6,
+   "straffheit": 7
   },
   "modell_urteil": "ueberarbeiten",
   "abzuege": [
-   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“"
   ],
-  "code_fehler": [
-   "zu kurz: 151 Wörter, nötig mindestens 215"
-  ],
+  "code_fehler": [],
   "code_hinweise": [
    {
-    "kriterium": "dialog",
-    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich war s“, „war s nicht“"
    }
   ],
   "maengel": [
    {
-    "zeilen": "03-05",
-    "kriterium": "logik",
-    "problem": "Die Motivation von Lea bleibt unklar und es ist unlogisch, dass sie das Video veröffentlicht hat, ohne dass es eine Erklärung dafür gibt.",
+    "zeilen": "01-06",
+    "kriterium": "hook",
+    "problem": "Die Einführung des Konflikts ist vorhersehbar und langweilig.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "10-12",
-    "kriterium": "dialog",
-    "problem": "Die Dialoge zwischen Lea und Can wirken gezwungen und nicht authentisch.",
-    "schwere": "leicht"
+    "zeilen": "10-14",
+    "kriterium": "logik",
+    "problem": "Mias Motiv für das Teilen des Videos ist unklar und ihre plötzliche Wut auf Lea erscheint unlogisch.",
+    "schwere": "schwer"
    },
    {
-    "zeilen": "16-18",
-    "kriterium": "ende",
-    "problem": "Das Ende der Geschichte ist abrupt und es bleibt offen, wie es weitergeht.",
+    "zeilen": "19-27",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Lea und Mia erscheint gestelzt und nicht authentisch für Teenager.",
     "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl sie nie daran beteiligt war.",
-   "wer_ist_verantwortlich": "Lea",
-   "motiv": "unklar",
+   "was_ist_passiert": "Mias privates Video wurde online geteilt und sie beschuldigt Lea, es geteilt zu haben.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "Mia wollte Aufmerksamkeit erregen.",
    "wendung": "keine",
    "offene_fragen": [
-    "Warum hat Lea das Video veröffentlicht? Was wollte sie damit erreichen?"
+    "Wer hat das Video geteilt?",
+    "War es wirklich Mia oder hat sie gelogen?"
    ]
   },
-  "zusammenfassung": "Lea hat ein Video veröffentlicht, in dem Mia als Hauptdarstellerin zu sehen ist, obwohl Mia nie daran beteiligt war. Als Mia die Wahrheit sagt, gerät Lea in Schwierigkeiten und muss die Verantwortung für ihre Handlungen übernehmen.",
+  "zusammenfassung": "Lea wird beschuldigt, ein privates Video von Mia geteilt zu haben, was zu einem Konflikt zwischen den Freunden führt. Mia gibt schließlich zu, das Video selbst geteilt zu haben, um Aufmerksamkeit zu erregen. Die Freunde versprechen, ehrlich zueinander zu sein und zusammenzuhalten.",
   "anweisungen": [
-   "In Zeile 3-5 sollte die Motivation von Lea klarer herausgearbeitet werden.",
-   "In Zeile 10-12 sollten die Dialoge natürlicher und authentischer gestaltet werden.",
-   "In Zeile 16-18 sollte das Ende der Geschichte klarer und weniger abrupt sein.",
-   "Es wäre hilfreich, wenn die Geschichte eine überraschende Wendung hätte, um das Interesse der Zuschauer zu halten."
+   "Verändere die Einführung des Konflikts, um sie interessanter und weniger vorhersehbar zu gestalten.",
+   "Kläre Mias Motiv und Emotionen besser, um ihre Handlungen logischer zu machen.",
+   "Arbeite an den Dialogen, um sie authentischer für Teenager zu gestalten.",
+   "Entscheide, wer das Video wirklich geteilt hat, und kläre das im Laufe der Geschichte auf.",
+   "Füge mehr Konflikte und Emotionen hinzu, um die Geschichte packender zu machen."
   ],
   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 343.6
+  "dauer_s": 380.9
  },
- "werkstatt_lauf": "3"
+ "werkstatt_lauf": "7"
 }
