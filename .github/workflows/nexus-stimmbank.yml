@@ -1,0 +1,105 @@
+name: NEXUS Stimmbank – Figurenstimmen mit Emotionen
+
+# Einmalig (bzw. bei neuen Figuren): je Figur × Emotion eine feste Referenzaufnahme mit Qwen3-TTS (Apache 2.0).
+# Ergebnis: Branch nexus-stimme, Ordner stimme/bank/ (MP3 + manifest.json). Bestehende Dateien bleiben unangetastet.
+# Die Studio-Pipeline klont daraus pro Satz die Stimme der Figur in der passenden Stimmung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      rollen:
+        description: "Figuren, durch Komma getrennt"
+        default: "robin,kiki,jonas,mia,lea,can"
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      rollen: ${{ steps.m.outputs.rollen }}
+    steps:
+      - id: m
+        run: python3 -c "import json;print('rollen='+json.dumps([r.strip() for r in '${{ inputs.rollen }}'.split(',') if r.strip()]))" >> "$GITHUB_OUTPUT"
+
+  erzeugen:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        rolle: ${{ fromJson(needs.plan.outputs.rollen) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Python-Umgebung aus dem Studio-Cache (nur lesen)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/venv
+            ~/.cache/huggingface
+          key: tts-venv-${{ hashFiles('nexus/studio/stimme.json') }}-v1
+      - name: Pakete
+        run: |
+          T0=$(date +%s)
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          if [ ! -x ~/venv/bin/python ]; then
+            python -m venv ~/venv
+            ~/venv/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            ~/venv/bin/pip install -q qwen-tts soundfile huggingface_hub numpy
+          fi
+          echo "Einrichtung $(( $(date +%s) - T0 )) s"
+      - name: Referenzen ${{ matrix.rolle }}
+        run: ~/venv/bin/python -c "from pathlib import Path; from nexus.studio.stimmbank import erzeugen; import json; print(json.dumps(erzeugen('${{ matrix.rolle }}', Path('bank')), ensure_ascii=False)[:3000])"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bank-${{ matrix.rolle }}
+          path: bank/
+          retention-days: 14
+
+  sammeln:
+    needs: erzeugen
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: nexus-stimme
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bank-*
+          path: /tmp/bank
+          merge-multiple: true
+      - name: In Branch nexus-stimme ablegen (nur hinzufügen)
+        run: |
+          mkdir -p stimme/bank
+          cp /tmp/bank/*.mp3 stimme/bank/
+          python3 - <<'PY'
+          import json, glob, os
+          p = "stimme/bank/manifest.json"
+          alt = json.load(open(p)) if os.path.exists(p) else {"eintraege": []}
+          neu = []
+          for f in sorted(glob.glob("/tmp/bank/bank_*.json")):
+              neu += json.load(open(f))["eintraege"]
+          schluessel = {(e["rolle"], e["emotion"]) for e in neu}
+          eintraege = [e for e in alt["eintraege"] if (e["rolle"], e["emotion"]) not in schluessel] + neu
+          json.dump({"freigabe": "ausstehend – Figurenstimmen erst nach Freigabe durch den Nutzer endgültig",
+                     "lizenz": "Qwen3-TTS (Apache 2.0), Stimmen selbst entworfen bzw. eingebaute Modell-Sprecher, kein Fremdklon",
+                     "eintraege": eintraege}, open(p, "w"), ensure_ascii=False, indent=1)
+          zeilen = ["", "## Stimmbank (Figuren × Emotionen)", "", "| Figur | Emotion | Hörprobe | Dauer |", "|---|---|---|---|"]
+          zeilen += [f"| {e['rolle']} | {e['emotion']} | [{os.path.basename(e['datei'])}]({e['datei']}) | {e['dauer_s']} s |" for e in eintraege]
+          r = open("README.md").read() if os.path.exists("README.md") else "# NEXUS Stimme\n"
+          r = r.split("\n## Stimmbank")[0].rstrip() + "\n" + "\n".join(zeilen) + "\n"
+          open("README.md", "w").write(r)
+          PY
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git add stimme/bank README.md
+          git commit -qm "Stimmbank: ${{ inputs.rollen }}" || echo "nichts Neues"
+          git push -q origin HEAD:nexus-stimme
