@@ -41,6 +41,9 @@ env:
   AUTOR_CTX: ${{ inputs.autor == 'mistral-small' && '8192' || '12288' }}
   RICHTER_REPO: bartowski/Mistral-Nemo-Instruct-2407-GGUF
   RICHTER_FILE: Mistral-Nemo-Instruct-2407-Q4_K_M.gguf
+  # zweiter, unabhängiger Richter aus einer dritten Modellfamilie (Google Gemma 3, frei nutzbar, kostenlos von Hugging Face)
+  RICHTER2_REPO: bartowski/google_gemma-3-12b-it-GGUF
+  RICHTER2_FILE: google_gemma-3-12b-it-Q4_K_M.gguf
 
 jobs:
   plan:
@@ -151,11 +154,14 @@ jobs:
             --besetzung "${{ matrix.besetzung }}" --belegt /tmp/belegt.txt --modell "$AUTOR_REPO/$AUTOR_FILE" --out out/kandidat_${{ matrix.nr }}.json \
             || (tail -n 40 llm_*.log; exit 1)
           bash nexus/studio/llm.sh stop
-      - name: Bewerten (Richter Mistral-Nemo-12B + Code-Regeln)
+      - name: Bewerten (Richter Mistral-Nemo-12B + Gemma-3-12B + Code-Regeln)
         id: b1
         run: |
           bash nexus/studio/llm.sh start "$RICHTER_REPO" "$RICHTER_FILE" 8192
           python -m nexus.studio bewerten --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$RICHTER_REPO/$RICHTER_FILE"
+          bash nexus/studio/llm.sh stop
+          bash nexus/studio/llm.sh start "$RICHTER2_REPO" "$RICHTER2_FILE" 8192
+          python -m nexus.studio bewerten --zweit --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$RICHTER2_REPO/$RICHTER2_FILE"
           bash nexus/studio/llm.sh stop
           echo "entscheidung=$(python3 -c "import json; print(json.load(open('out/kandidat_${{ matrix.nr }}.json'))['bewertung']['entscheidung'])")" >> "$GITHUB_OUTPUT"
       - name: Überarbeiten anhand der Mängel (Autor)
@@ -164,11 +170,14 @@ jobs:
           bash nexus/studio/llm.sh start "$AUTOR_REPO" "$AUTOR_FILE" "$AUTOR_CTX"
           python -m nexus.studio ueberarbeiten --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$AUTOR_REPO/$AUTOR_FILE"
           bash nexus/studio/llm.sh stop
-      - name: Neu bewerten (Richter)
+      - name: Neu bewerten (beide Richter)
         if: steps.b1.outputs.entscheidung == 'ueberarbeiten'
         run: |
           bash nexus/studio/llm.sh start "$RICHTER_REPO" "$RICHTER_FILE" 8192
           python -m nexus.studio bewerten --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$RICHTER_REPO/$RICHTER_FILE"
+          bash nexus/studio/llm.sh stop
+          bash nexus/studio/llm.sh start "$RICHTER2_REPO" "$RICHTER2_FILE" 8192
+          python -m nexus.studio bewerten --zweit --ein out/kandidat_${{ matrix.nr }}.json --out out/kandidat_${{ matrix.nr }}.json --modell "$RICHTER2_REPO/$RICHTER2_FILE"
           bash nexus/studio/llm.sh stop
       - name: Ergebnis
         if: always()
@@ -233,7 +242,7 @@ jobs:
     needs: plan
     if: github.event_name == 'workflow_dispatch' && inputs.manuell == 'ja'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -249,6 +258,11 @@ jobs:
           bash nexus/studio/llm.sh start "$RICHTER_REPO" "$RICHTER_FILE" 8192
           for f in nexus/studio/drehbuecher_manuell/*.json; do
             python -m nexus.studio bewerten --ein "$f" --out "out/kandidat_$(basename "$f")" --modell "$RICHTER_REPO/$RICHTER_FILE"
+          done
+          bash nexus/studio/llm.sh stop
+          bash nexus/studio/llm.sh start "$RICHTER2_REPO" "$RICHTER2_FILE" 8192
+          for f in out/kandidat_*.json; do
+            python -m nexus.studio bewerten --zweit --ein "$f" --out "$f" --modell "$RICHTER2_REPO/$RICHTER2_FILE"
           done
           bash nexus/studio/llm.sh stop
       - uses: actions/upload-artifact@v4
@@ -309,7 +323,8 @@ jobs:
                         key=lambda d: -d["bewertung"]["gesamt"])
           alt = [d for d in q if not (d.get("bewertung") or {}).get("bestanden")]
           t = ["# NEXUS Drehbuch-Werkstatt", "",
-               "Autor: Qwen3-14B (Plan mit Nachdenken → Dialog → Lektorat). Richter: Mistral-Nemo-12B (andere Modellfamilie) + Code-Regeln.",
+               "Autor: Qwen3-14B (Plan mit Nachdenken → Dialog → Lektorat). Richter: Mistral-Nemo-12B + Gemma-3-12B (zwei andere Modellfamilien,",
+               "Noten gemittelt; Mängel zählen nur mit wörtlichem Zitat aus dem Drehbuch) + Code-Regeln.",
                "Freigabe nur bei Gesamtnote ≥ 7,5, keiner Einzelnote unter 6, Logik ≥ 7 und ohne schweren Mangel. Die Produktion",
                "nimmt das beste freigegebene Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.", "",
                f"**Letzter Lauf {lauf}:** {len(neu_ok)} freigegeben, {len(neu_weg)} verworfen · **bereit für die Produktion:** {len(frei)}", ""]
