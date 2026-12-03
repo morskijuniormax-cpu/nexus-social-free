@@ -22,7 +22,7 @@ on:
         description: "ja = zusätzlich die alten Drehbücher der Warteschlange vom Richter bewerten lassen (nur Bericht)"
         default: "nein"
       manuell:
-        description: "ja = nur die Drehbücher aus drehbuecher_manuell/ vom Richter prüfen lassen (kein Schreiben)"
+        description: "ja = nur die Drehbücher aus nexus/studio/drehbuecher_manuell/ vom Richter prüfen lassen (kein Schreiben)"
         default: "nein"
       autor:
         description: "Autor-Modell: qwen (Qwen3-14B) oder mistral-small (Mistral-Small-3.2-24B, Vergleichstest)"
@@ -243,11 +243,11 @@ jobs:
         with:
           path: llm
           key: llm-ubuntu-x64-Qwen3-4B-Instruct-2507-Q4_K_M.gguf-v2
-      - name: Drehbücher aus drehbuecher_manuell/ vom unabhängigen Richter prüfen (gleiche Regeln, gleiche Schwelle)
+      - name: Drehbücher aus nexus/studio/drehbuecher_manuell/ vom unabhängigen Richter prüfen (gleiche Regeln, gleiche Schwelle)
         run: |
           rm -f llm/*.gguf; mkdir -p out
           bash nexus/studio/llm.sh start "$RICHTER_REPO" "$RICHTER_FILE" 8192
-          for f in drehbuecher_manuell/*.json; do
+          for f in nexus/studio/drehbuecher_manuell/*.json; do
             python -m nexus.studio bewerten --ein "$f" --out "out/kandidat_$(basename "$f")" --modell "$RICHTER_REPO/$RICHTER_FILE"
           done
           bash nexus/studio/llm.sh stop
