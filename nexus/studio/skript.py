@@ -293,6 +293,8 @@ def parse_story(raw: str, besetzung: list[str], figs: dict) -> dict:
             d["hashtags"] = [h for h in text.split() if h.startswith("#")][:8]
         elif kopf in namen:
             text = re.sub(r"\s+", " ", text.strip('"„“ '))
+            if text.count("„") != text.count("“"):      # unvollständige Anführungszeichen entfernen
+                text = text.replace("„", "").replace("“", "")
             if not text or text.startswith("<"):
                 continue
             d["saetze"].append(text)

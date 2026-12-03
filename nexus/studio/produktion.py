@@ -8,7 +8,6 @@ Ein Video, das die QC nicht besteht, landet in abgelehnt/ und gilt nie als ferti
 """
 from __future__ import annotations
 
-import hashlib
 import json
 import random
 import re
@@ -17,7 +16,7 @@ import time
 from pathlib import Path
 
 from . import config
-from .config import CLIPS, DATA, MIN_SEK
+from .config import DATA, MIN_SEK
 
 
 class Status:
@@ -230,13 +229,18 @@ def phase_welt_teil(jd: Path, teil: int, von: int) -> dict:
     return rendern(jd, teil, von)
 
 
+def bild_fehlend(jd: Path, n: int) -> list[int]:
+    """Zeilen, deren 3D-Clip fehlt oder leer ist."""
+    return [i for i in range(n) if not (jd / "welt" / f"zeile_{i:03d}.mp4").exists()
+            or (jd / "welt" / f"zeile_{i:03d}.mp4").stat().st_size < 1000]
+
+
 def phase_fertig(jd: Path, stopp=None) -> dict:
     """Stimme zusammensetzen → Szenen → Untertitel → Audio → Render → QC → fertig/ oder abgelehnt/."""
     import numpy as np
     from .qualitaet import pruefe
     from .schnitt import audio_mischen, render, welt_shots
     from .stimme import zusammensetzen
-    from .szenen import bibliothek, plane
     from .untertitel import baue
 
     def check():
@@ -269,13 +273,18 @@ def phase_fertig(jd: Path, stopp=None) -> dict:
     dauer = round(round((sp["dauer_s"] + 0.8) * 30) / 30, 3)
     check()
     st.stufe("szenen")
-    shots, bildquelle, clips = None, "welt", jd / "welt"
-    if (jd / "welt_plan.json").exists():
-        shots = welt_shots(sp["saetze"], dauer, clips, json.loads((jd / "welt_plan.json").read_text()))
-    if shots is None:  # Fallback, damit ein ausgefallener Render-Runner nicht das ganze Video kostet
-        bildquelle, clips = "bibliothek (Fallback)", CLIPS
-        seed = int(hashlib.sha1(j["id"].encode()).hexdigest()[:8], 16)
-        shots = plane(sp["saetze"], dauer, bibliothek(CLIPS), seed)
+    bildquelle, clips = "welt", jd / "welt"
+    # Kein stiller Ersatz mehr (Lauf 7: fehlender Bildteil → fremde Bibliotheksclips → fälschlich „fertig“).
+    # Fehlt auch nur ein Zeilenclip, wird das Video NICHT exportiert und der Job endet als Fehler.
+    if not (jd / "welt_plan.json").exists():
+        raise RuntimeError("Bild unvollständig: kein 3D-Bild-Plan (alle Bild-Runner ausgefallen) – Video wird nicht exportiert")
+    fehlend = bild_fehlend(jd, len(sp["saetze"]))
+    if fehlend:
+        raise RuntimeError(f"Bild unvollständig: {len(fehlend)} von {len(sp['saetze'])} Zeilenclips fehlen "
+                           f"(Zeilen {', '.join(map(str, fehlend[:12]))}) – Video wird nicht exportiert")
+    shots = welt_shots(sp["saetze"], dauer, clips, json.loads((jd / "welt_plan.json").read_text()))
+    if shots is None:
+        raise RuntimeError("Bild unvollständig: 3D-Bild-Plan passt nicht zum Sprechtext – Video wird nicht exportiert")
     (jd / "szenen.json").write_text(json.dumps(shots, ensure_ascii=False, indent=1))
     st.ende("szenen", einstellungen=len(shots), bildquelle=bildquelle,
             verlaengert=sum(1 for s in shots if s.get("loop")) if bildquelle == "welt" else None)

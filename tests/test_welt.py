@@ -105,3 +105,60 @@ def test_story_schleife_erkannt_und_entfernt():
     assert e["saetze"] == ["Was ist hier los?", "Kommt, macht mit jetzt!", "Ich gehe vor.", "Ja.", "Ja.", "Folg NEXUS für mehr Storys."]
     assert len(e["sprecher"]) == len(e["orte"]) == len(e["emotionen"]) == 6
     assert wiederholungen(e) == 0
+
+
+def _story(zeilen):
+    return {"titel": "T", "saetze": [t for _, t in zeilen], "sprecher": [r for r, _ in zeilen],
+            "orte": ["schulhof"] * len(zeilen), "emotionen": ["neutral"] * len(zeilen), "besetzung": ["lea", "can"]}
+
+
+def test_bewertung_modell_kann_sich_nicht_selbst_freigeben():
+    from nexus.studio.bewertung import auswerten
+    alle9 = {k: 9 for k in ("hook", "logik", "figuren", "konflikt", "dialog", "wendung", "ende", "straffheit")}
+    gut = {"noten": alle9, "urteil": "freigeben", "maengel": [{"zeilen": "03", "kriterium": "dialog", "problem": "x", "schwere": "leicht"}],
+           "verstaendnis": {"was_ist_passiert": "Can hat das Handy versteckt", "wer_ist_verantwortlich": "Can",
+                            "motiv": "Er wollte Lea überraschen", "offene_fragen": []}}
+    assert auswerten(gut, [], [])["bestanden"]
+    # schwerer Logik-Mangel deckelt Logik auf 5 → keine Freigabe, obwohl das Modell 9 vergibt
+    b = auswerten({**gut, "maengel": [{"zeilen": "10", "kriterium": "logik", "problem": "Widerspruch", "schwere": "schwer"}]}, [], [])
+    assert b["noten"]["logik"] == 5 and not b["bestanden"]
+    # Bewerter kann nicht sagen, wer es war → Logik 4
+    b = auswerten({**gut, "verstaendnis": {**gut["verstaendnis"], "wer_ist_verantwortlich": "unklar"}}, [], [])
+    assert b["noten"]["logik"] == 4 and not b["bestanden"]
+    # offene Fragen → Logik höchstens 6 → keine Freigabe
+    b = auswerten({**gut, "verstaendnis": {**gut["verstaendnis"], "offene_fragen": ["Woher wusste Lea von dem Zettel?"]}}, [], [])
+    assert b["noten"]["logik"] == 6 and not b["bestanden"]
+    # harte Code-Fehler schlagen jede Modellnote
+    assert not auswerten(gut, ["zu kurz: 150 Wörter"], [])["bestanden"]
+    # kaputte Noten → 1 → verworfen
+    assert auswerten({"noten": {"hook": "x"}}, [], [])["entscheidung"] == "verworfen"
+
+
+def test_harte_pruefungen_finden_fuellzeilen_slang_und_fastwiederholungen():
+    from nexus.studio.bewertung import harte_pruefungen
+    z = [("erzaehler", "Der Zettel war wieder da.")] + [("lea", "Das ist so wild, Digga!"), ("can", "Ja."), ("lea", "Wild, Digga, echt wild!"),
+         ("can", "Sicher."), ("can", "Voll wild heute."), ("lea", "Ich will wissen wer das schreibt"), ("can", "Ich will wissen, wer das schreibt!"), ("can", "Niemand.")]
+    _, h = harte_pruefungen(_story(z), ["lea", "can"], 1)
+    probleme = " ".join(x["problem"] for x in h)
+    assert "Füllzeilen" in probleme and "fast gleiche" in probleme and "„wild“" in probleme
+
+
+def test_unvollstaendiges_bild_wird_erkannt(tmp_path):
+    from nexus.studio.produktion import bild_fehlend
+    (tmp_path / "welt").mkdir()
+    for i in (0, 2):
+        (tmp_path / "welt" / f"zeile_{i:03d}.mp4").write_bytes(b"x" * 2000)
+    (tmp_path / "welt" / "zeile_003.mp4").write_bytes(b"")
+    assert bild_fehlend(tmp_path, 4) == [1, 3]
+
+
+def test_drehbuch_format_rundreise():
+    from nexus.studio.skript import parse_story
+    from nexus.studio.stimmbank import figuren
+    from nexus.studio.werkstatt import als_format
+    figs = figuren()["figuren"]
+    d = _story([("erzaehler", "Der Zettel war wieder da."), ("lea", "Wer schreibt mir „das?"), ("can", "Keine Ahnung, ehrlich.")])
+    d.update(stimmung="spannung", schluesselwoerter=["Zettel"], beschreibung="B.", hashtags=["#story"])
+    e = parse_story(als_format(d, figs), ["lea", "can"], figs)
+    assert e["saetze"] == ["Der Zettel war wieder da.", "Wer schreibt mir das?", "Keine Ahnung, ehrlich."]
+    assert e["sprecher"] == d["sprecher"] and e["titel"] == "T" and e["stimmung"] == "spannung"

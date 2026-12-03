@@ -108,6 +108,23 @@ class StudioTest(unittest.TestCase):
         res = [(0.1 * np.sin(np.arange(int(len(s) / 14.5 * 44100)) * 0.03)).astype(np.float32) for s in saetze]
         np.savez(jd / "stimme_teil_0.npz", *res)
         (jd / "stimme_teil_0.json").write_text(json.dumps({"teil": 0, "neu_generiert": [], "stimme": "test"}))
+        # 3D-Bild wie aus den Welt-Runnern: je Zeile ein Clip + Plan
+        (jd / "welt").mkdir()
+        plan = []
+        for i, s in enumerate(saetze):
+            dur = round(len(s) / 14.5 + 0.9, 2)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"testsrc2=s=720x1280:r=30:d={dur}",
+                            "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", str(jd / "welt" / f"zeile_{i:03d}.mp4")],
+                           check=True)
+            plan.append({"dauer": dur, "ort": "stadt"})
+        (jd / "welt_plan.json").write_text(json.dumps(plan))
+        # fehlt ein Zeilenclip, darf das Video NICHT als fertig gelten (Lauf 7)
+        weg = jd / "welt" / "zeile_005.mp4"
+        weg.rename(jd / "zeile_005.bak")
+        with self.assertRaisesRegex(RuntimeError, "Bild unvollständig"):
+            P.phase_fertig(jd)
+        self.assertFalse(list((d / "data").rglob("fertig/*.mp4")))
+        (jd / "zeile_005.bak").rename(weg)
         j = P.phase_fertig(jd)
         self.assertEqual(j["zustand"], "fertig", json.dumps(json.loads((jd / "qualitaet.json").read_text()), indent=1))
         self.assertGreaterEqual(j["dauer_video_s"], 61)

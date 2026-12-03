@@ -29,8 +29,13 @@ def main(argv=None):
     jn = sub.add_parser("job-neu"); jn.add_argument("--thema"); jn.add_argument("--kategorie")
     jn.add_argument("--modus", default="story", choices=["story", "wissen"]); jn.add_argument("--besetzung", default="")
     jn.add_argument("--drehbuch", default="", help="fertiges Drehbuch (JSON aus der Werkstatt) statt Live-Skript")
-    ww = sub.add_parser("werkstatt"); ww.add_argument("--idee", required=True); ww.add_argument("--kategorie", default="Eigene Idee")
+    ww = sub.add_parser("werkstatt"); ww.add_argument("--idee", default=""); ww.add_argument("--kategorie", default="Eigene Idee")
     ww.add_argument("--besetzung", default=""); ww.add_argument("--out", required=True); ww.add_argument("--modell", default="")
+    ww.add_argument("--belegt", default="", help="Datei mit bereits verwendeten Ideen (eine je Zeile), für neue Ideen")
+    wb = sub.add_parser("bewerten"); wb.add_argument("--ein", required=True); wb.add_argument("--out", required=True)
+    wb.add_argument("--modell", default="")
+    wu = sub.add_parser("ueberarbeiten"); wu.add_argument("--ein", required=True); wu.add_argument("--out", required=True)
+    wu.add_argument("--modell", default="")
     js = sub.add_parser("skript"); js.add_argument("--job", required=True)
     jv = sub.add_parser("stimme"); jv.add_argument("--job", required=True); jv.add_argument("--teil", type=int, default=0); jv.add_argument("--von", type=int, default=1)
     jw = sub.add_parser("welt"); jw.add_argument("--job", required=True); jw.add_argument("--teil", type=int, default=0); jw.add_argument("--von", type=int, default=1)
@@ -48,11 +53,27 @@ def main(argv=None):
         from pathlib import Path
         from .produktion import besetzung_fuer
         from .werkstatt import schreibe_drehbuch
-        bes = [b for b in x.besetzung.split(",") if b.strip()] or besetzung_fuer(x.idee)
-        d = schreibe_drehbuch(x.idee, x.kategorie, bes, x.modell)
+        bes = [b for b in x.besetzung.split(",") if b.strip()] or (besetzung_fuer(x.idee) if x.idee else [])
+        belegt = Path(x.belegt).read_text().splitlines() if x.belegt and Path(x.belegt).exists() else []
+        d = schreibe_drehbuch(x.idee, x.kategorie, bes, x.modell, belegt)
         Path(x.out).write_text(json.dumps(d, ensure_ascii=False, indent=1))
         print(json.dumps({k: d.get(k) for k in ("id", "titel", "woerter", "pruef_fehler", "dauer_s", "werkstatt")}, ensure_ascii=False))
         return 0 if d["saetze"] else 1
+    elif x.cmd in ("bewerten", "ueberarbeiten"):
+        from pathlib import Path
+        d = json.loads(Path(x.ein).read_text())
+        if x.cmd == "bewerten":
+            from .bewertung import bewerte
+            d = bewerte(d, x.modell)
+            b = d["bewertung"]
+            print(json.dumps({k: b.get(k) for k in ("gesamt", "entscheidung", "noten", "modell_noten", "abzuege", "code_fehler",
+                                                     "verstaendnis", "dauer_s")}, ensure_ascii=False, indent=1))
+        else:
+            from .werkstatt import ueberarbeite
+            d = ueberarbeite(d, x.modell)
+            print(json.dumps({k: d.get(k) for k in ("titel", "woerter", "versuch", "pruef_fehler", "werkstatt")}, ensure_ascii=False))
+        Path(x.out).write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        return 0
     elif x.cmd == "produce":
         from .produktion import produziere
         job = produziere(x.thema, x.kategorie)
