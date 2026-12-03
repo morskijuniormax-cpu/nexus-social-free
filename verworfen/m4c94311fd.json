@@ -151,24 +151,24 @@
     "hook": 6,
     "logik": 6,
     "figuren": 7,
-    "konflikt": 6,
+    "konflikt": 8,
     "dialog": 7,
     "wendung": 6,
     "ende": 7,
-    "straffheit": 8
+    "straffheit": 7
    },
-   "gesamt": 6.51,
+   "gesamt": 6.61,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
     "logik": 6,
     "figuren": 7,
-    "konflikt": 6,
+    "konflikt": 8,
     "dialog": 7,
     "wendung": 6,
     "ende": 7,
-    "straffheit": 8
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
@@ -176,108 +176,368 @@
    "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "01-03",
+     "zeile": 1,
+     "zitat": "Wer hat mich heimlich beim Singen gefilmt und an die ganze Schule geschickt?",
      "kriterium": "hook",
-     "problem": "Die Geschichte startet mit einer negativen Emotion und einem Problem, ohne dass klar ist, wer dahintersteckt.",
+     "problem": "Die Frage ist interessant, aber es fehlt eine klare Einleitung, die den Zuschauer dazu bringt, weiterzuschauen.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "07-09",
+     "zeile": 13,
+     "zitat": "Robin redet seit fünf Minuten über Hacker.",
      "kriterium": "logik",
-     "problem": "Die Logik der Geschichte hängt davon ab, dass Robin das Video gemacht hat, aber es gibt keine Hinweise darauf, dass er es war, bis er es gesteht.",
+     "problem": "Es ist unklar, warum Robin plötzlich über Hacker redet und wie er auf diese Idee kommt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Bevor ihr irgendwas löscht: Lest mal die Kommentare.",
+     "kriterium": "wendung",
+     "problem": "Die Wendung ist überraschend, aber es fehlt eine logische Verbindung zur vorherigen Handlung.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin hat ein Video von Can beim Singen gemacht und es an die Schule geschickt.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte Can das gleiche Gefühl geben, das er hatte, als Can ein Video von ihm beim Skaten hochgeladen hat.",
+    "wendung": "Die Kommentare im Video zeigen Interesse an Cans Gesang, was die Freunde dazu bringt, weiterzumachen, aber nur wenn sie sich vorher absprechen.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Can ist wütend, weil jemand ein Video von ihm beim Singen an die ganze Schule geschickt hat. Robin gibt schließlich zu, dass er es war, um Can das gleiche Gefühl zu geben, das er hatte, als Can ein Video von ihm beim Skaten hochgeladen hat. Kiki hilft dabei, die Situation zu lösen.",
+   "anweisungen": [
+    "Füge eine einleitende Szene hinzu, die Can beim Singen zeigt und das Interesse des Zuschauers weckt.",
+    "Kläre auf, warum Robin plötzlich über Hacker redet und wie er auf diese Idee kommt.",
+    "Stelle eine logische Verbindung zwischen der Handlung und der Wendung her, indem du zum Beispiel einen Kommentar mentions oder einen Hashtag einführst, der die Aufmerksamkeit auf Cans Gesang lenkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 230.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.1,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 1,
+     "Zitat": "Wer hat mich heimlich beim Singen gefilmt",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist schwach und wenig fesselnd. Ein viral gehender Gesang ist nicht unbedingt ein spannender Aufhänger.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ehrlich, für den Refrain hätte ich auch geteilt.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar von Kiki wirkt deplatziert und lenkt vom Hauptkonflikt ab. Er ist unnötig sarkastisch und trägt nicht zur Geschichte bei.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "21-23",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen Can und Robin wird zu schnell beigelegt, ohne dass sie wirklich über ihre Gefühle sprechen.",
+     "zeile": 13,
+     "Zitat": "Das war ein Hacker. Die filmen durch Laptopkameras",
+     "kriterium": "logik",
+     "problem": "Die Behauptung, dass Hacker durch Laptopkameras filmen, ist unrealistisch und dient nur dazu, die Handlung voranzutreiben. Es wirkt aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Warum? Ich hätte dir alles geglaubt!",
+     "kriterium": "figuren",
+     "problem": "Cans Reaktion wirkt übertrieben. Dass er Robin, seinen besten Freund, so schnell verurteilt, ist unglaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Also solltest du mal spüren, wie sich das anfühlt, Can.",
+     "kriterium": "dialog",
+     "problem": "Kikis Kommentar ist moralisierend und wirkt aufgesetzt. Er ist unnötig und lenkt von der Dynamik zwischen Can und Robin ab.",
      "schwere": "leicht"
+    },
+    {
+     "zeile": 29,
+     "Zitat": "Hättet ihr Robin verziehen? Folg NEXUS",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Die Frage, ob man Robin verziehen hätte, ist eine billige Methode, um die Zuschauer zu aktivieren, anstatt eine echte Auflösung zu bieten.",
+     "schwere": "schwer"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Robin hat ein Video von Can beim Singen gemacht und es an die Schule geschickt, um sich an Can zu rächen, der ein Video von ihm beim Skaten gepostet hatte.",
-    "wer_ist_verantwortlich": "Robin",
-    "motiv": "Rache",
-    "wendung": "keine",
+    "was_ist_passiert": "Can wird heimlich beim Singen gefilmt und das Video wird online gestellt, was zu einem viralen Aufruhr führt.",
+    "wer_ist_verantwortlich": "Robin hat das Video aufgenommen und den Account erstellt.",
+    "motiv": "Robin wollte sich an Can für die Veröffentlichung eines Videos rächen, in dem er in einen Brunnen fällt.",
+    "wendung": "Die Wendung ist, dass Robin selbst der Täter ist und nicht ein Hacker, wie er zunächst behauptet.",
     "offene_fragen": []
    },
-   "zusammenfassung": "Can ist wütend, weil jemand ein Video von ihm beim Singen an die ganze Schule geschickt hat. Robin gibt zu, das Video gemacht zu haben, weil Can ein Video von ihm beim Skaten gepostet hatte, ohne ihn zu fragen. Kiki hilft dabei, die Wahrheit herauszufinden und die Freunde zu versöhnen.",
+   "zusammenfassung": "Can entdeckt, dass er heimlich beim Singen gefilmt wurde und das Video viral geht. Er vermutet zunächst einen der Freunde, stellt aber fest, dass Robin das Video aufgenommen und hochgeladen hat, um sich an Can für dessen Veröffentlichung eines peinlichen Videos von ihm zu rächen. Am Ende beschließen sie, gemeinsam weiter Videos zu drehen, aber sich vorher zu fragen.",
    "anweisungen": [
-    "Die Einführung des Konflikts sollte klarer gestaltet werden, um das Interesse der Zuschauer von Anfang an zu wecken.",
-    "Die Logik der Geschichte sollte verbessert werden, um sicherzustellen, dass der Zuschauer dem Handlungsverlauf folgen kann.",
-    "Der Konflikt zwischen Can und Robin sollte vertieft werden, um eine echtere Auseinandersetzung zwischen den Figuren zu schaffen.",
-    "Die Figuren sollten mehr über ihre Gefühle sprechen, um eine tiefere Verbindung zwischen ihnen und dem Zuschauer aufzubauen.",
-    "Die Geschichte sollte eine überraschendere Wendung haben, um das Interesse der Zuschauer bis zum Ende aufrechtzuerhalten."
+    "Zeile 1: Ersetze die Eröffnung durch eine Szene, die das virale Video zeigt und Cans Reaktion darauf. Das macht den Einstieg spannender.",
+    "Zeile 3: Entferne Kiki's Kommentar. Er lenkt ab und fügt nichts zur Geschichte hinzu.",
+    "Zeile 13: Streiche die Hacker-Theorie komplett. Lass Robin direkt zugeben, dass er das Video aufgenommen hat.",
+    "Zeile 17: Mache Cans Reaktion nuancierter. Zeige, dass er enttäuscht ist, aber Robin nicht sofort verurteilt.",
+    "Zeile 22: Entferne Kiki's moralisierenden Kommentar. Lass die Konfliktlösung zwischen Can und Robin im Vordergrund stehen.",
+    "Zeile 29: Ersetze das Ende durch eine Szene, in der Can und Robin ihre Freundschaft wiederherstellen und gemeinsam in die Zukunft blicken. Das bietet eine zufriedenstellendere Auflösung."
    ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 202.4
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 392.8
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 6,
-   "logik": 6,
-   "figuren": 7,
-   "konflikt": 6,
-   "dialog": 7,
-   "wendung": 6,
-   "ende": 7,
-   "straffheit": 8
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 6.0,
+   "konflikt": 7.0,
+   "dialog": 6.0,
+   "wendung": 6.5,
+   "ende": 5.0,
+   "straffheit": 6.5
   },
-  "gesamt": 6.51,
+  "gesamt": 5.85,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
-  "modell_noten": {
-   "hook": 6,
-   "logik": 6,
-   "figuren": 7,
-   "konflikt": 6,
-   "dialog": 7,
-   "wendung": 6,
-   "ende": 7,
-   "straffheit": 8
-  },
-  "modell_urteil": "ueberarbeiten",
-  "abzuege": [],
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 8,
+     "dialog": 7,
+     "wendung": 6,
+     "ende": 7,
+     "straffheit": 7
+    },
+    "gesamt": 6.61,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 8,
+     "dialog": 7,
+     "wendung": 6,
+     "ende": 7,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Wer hat mich heimlich beim Singen gefilmt und an die ganze Schule geschickt?",
+      "kriterium": "hook",
+      "problem": "Die Frage ist interessant, aber es fehlt eine klare Einleitung, die den Zuschauer dazu bringt, weiterzuschauen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Robin redet seit fünf Minuten über Hacker.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Robin plötzlich über Hacker redet und wie er auf diese Idee kommt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Bevor ihr irgendwas löscht: Lest mal die Kommentare.",
+      "kriterium": "wendung",
+      "problem": "Die Wendung ist überraschend, aber es fehlt eine logische Verbindung zur vorherigen Handlung.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin hat ein Video von Can beim Singen gemacht und es an die Schule geschickt.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte Can das gleiche Gefühl geben, das er hatte, als Can ein Video von ihm beim Skaten hochgeladen hat.",
+     "wendung": "Die Kommentare im Video zeigen Interesse an Cans Gesang, was die Freunde dazu bringt, weiterzumachen, aber nur wenn sie sich vorher absprechen.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Can ist wütend, weil jemand ein Video von ihm beim Singen an die ganze Schule geschickt hat. Robin gibt schließlich zu, dass er es war, um Can das gleiche Gefühl zu geben, das er hatte, als Can ein Video von ihm beim Skaten hochgeladen hat. Kiki hilft dabei, die Situation zu lösen.",
+    "anweisungen": [
+     "Füge eine einleitende Szene hinzu, die Can beim Singen zeigt und das Interesse des Zuschauers weckt.",
+     "Kläre auf, warum Robin plötzlich über Hacker redet und wie er auf diese Idee kommt.",
+     "Stelle eine logische Verbindung zwischen der Handlung und der Wendung her, indem du zum Beispiel einen Kommentar mentions oder einen Hashtag einführst, der die Aufmerksamkeit auf Cans Gesang lenkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 230.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.1,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 1,
+      "Zitat": "Wer hat mich heimlich beim Singen gefilmt",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist schwach und wenig fesselnd. Ein viral gehender Gesang ist nicht unbedingt ein spannender Aufhänger.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Ehrlich, für den Refrain hätte ich auch geteilt.",
+      "kriterium": "dialog",
+      "problem": "Der Kommentar von Kiki wirkt deplatziert und lenkt vom Hauptkonflikt ab. Er ist unnötig sarkastisch und trägt nicht zur Geschichte bei.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Das war ein Hacker. Die filmen durch Laptopkameras",
+      "kriterium": "logik",
+      "problem": "Die Behauptung, dass Hacker durch Laptopkameras filmen, ist unrealistisch und dient nur dazu, die Handlung voranzutreiben. Es wirkt aufgesetzt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Warum? Ich hätte dir alles geglaubt!",
+      "kriterium": "figuren",
+      "problem": "Cans Reaktion wirkt übertrieben. Dass er Robin, seinen besten Freund, so schnell verurteilt, ist unglaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Also solltest du mal spüren, wie sich das anfühlt, Can.",
+      "kriterium": "dialog",
+      "problem": "Kikis Kommentar ist moralisierend und wirkt aufgesetzt. Er ist unnötig und lenkt von der Dynamik zwischen Can und Robin ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 29,
+      "Zitat": "Hättet ihr Robin verziehen? Folg NEXUS",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Die Frage, ob man Robin verziehen hätte, ist eine billige Methode, um die Zuschauer zu aktivieren, anstatt eine echte Auflösung zu bieten.",
+      "schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Can wird heimlich beim Singen gefilmt und das Video wird online gestellt, was zu einem viralen Aufruhr führt.",
+     "wer_ist_verantwortlich": "Robin hat das Video aufgenommen und den Account erstellt.",
+     "motiv": "Robin wollte sich an Can für die Veröffentlichung eines Videos rächen, in dem er in einen Brunnen fällt.",
+     "wendung": "Die Wendung ist, dass Robin selbst der Täter ist und nicht ein Hacker, wie er zunächst behauptet.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Can entdeckt, dass er heimlich beim Singen gefilmt wurde und das Video viral geht. Er vermutet zunächst einen der Freunde, stellt aber fest, dass Robin das Video aufgenommen und hochgeladen hat, um sich an Can für dessen Veröffentlichung eines peinlichen Videos von ihm zu rächen. Am Ende beschließen sie, gemeinsam weiter Videos zu drehen, aber sich vorher zu fragen.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die Eröffnung durch eine Szene, die das virale Video zeigt und Cans Reaktion darauf. Das macht den Einstieg spannender.",
+     "Zeile 3: Entferne Kiki's Kommentar. Er lenkt ab und fügt nichts zur Geschichte hinzu.",
+     "Zeile 13: Streiche die Hacker-Theorie komplett. Lass Robin direkt zugeben, dass er das Video aufgenommen hat.",
+     "Zeile 17: Mache Cans Reaktion nuancierter. Zeige, dass er enttäuscht ist, aber Robin nicht sofort verurteilt.",
+     "Zeile 22: Entferne Kiki's moralisierenden Kommentar. Lass die Konfliktlösung zwischen Can und Robin im Vordergrund stehen.",
+     "Zeile 29: Ersetze das Ende durch eine Szene, in der Can und Robin ihre Freundschaft wiederherstellen und gemeinsam in die Zukunft blicken. Das bietet eine zufriedenstellendere Auflösung."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 392.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.61",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.1",
+   "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
-    "zeilen": "01-03",
+    "zeile": 1,
+    "zitat": "Wer hat mich heimlich beim Singen gefilmt und an die ganze Schule geschickt?",
     "kriterium": "hook",
-    "problem": "Die Geschichte startet mit einer negativen Emotion und einem Problem, ohne dass klar ist, wer dahintersteckt.",
+    "problem": "Die Frage ist interessant, aber es fehlt eine klare Einleitung, die den Zuschauer dazu bringt, weiterzuschauen.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "07-09",
+    "zeile": 13,
+    "zitat": "Robin redet seit fünf Minuten über Hacker.",
     "kriterium": "logik",
-    "problem": "Die Logik der Geschichte hängt davon ab, dass Robin das Video gemacht hat, aber es gibt keine Hinweise darauf, dass er es war, bis er es gesteht.",
-    "schwere": "mittel"
+    "problem": "Es ist unklar, warum Robin plötzlich über Hacker redet und wie er auf diese Idee kommt.",
+    "schwere": "leicht"
    },
    {
-    "zeilen": "21-23",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt zwischen Can und Robin wird zu schnell beigelegt, ohne dass sie wirklich über ihre Gefühle sprechen.",
-    "schwere": "leicht"
+    "zeile": 25,
+    "zitat": "Bevor ihr irgendwas löscht: Lest mal die Kommentare.",
+    "kriterium": "wendung",
+    "problem": "Die Wendung ist überraschend, aber es fehlt eine logische Verbindung zur vorherigen Handlung.",
+    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Robin hat ein Video von Can beim Singen gemacht und es an die Schule geschickt, um sich an Can zu rächen, der ein Video von ihm beim Skaten gepostet hatte.",
-   "wer_ist_verantwortlich": "Robin",
-   "motiv": "Rache",
-   "wendung": "keine",
+   "was_ist_passiert": "Can wird heimlich beim Singen gefilmt und das Video wird online gestellt, was zu einem viralen Aufruhr führt.",
+   "wer_ist_verantwortlich": "Robin hat das Video aufgenommen und den Account erstellt.",
+   "motiv": "Robin wollte sich an Can für die Veröffentlichung eines Videos rächen, in dem er in einen Brunnen fällt.",
+   "wendung": "Die Wendung ist, dass Robin selbst der Täter ist und nicht ein Hacker, wie er zunächst behauptet.",
    "offene_fragen": []
   },
-  "zusammenfassung": "Can ist wütend, weil jemand ein Video von ihm beim Singen an die ganze Schule geschickt hat. Robin gibt zu, das Video gemacht zu haben, weil Can ein Video von ihm beim Skaten gepostet hatte, ohne ihn zu fragen. Kiki hilft dabei, die Wahrheit herauszufinden und die Freunde zu versöhnen.",
+  "zusammenfassung": "Can entdeckt, dass er heimlich beim Singen gefilmt wurde und das Video viral geht. Er vermutet zunächst einen der Freunde, stellt aber fest, dass Robin das Video aufgenommen und hochgeladen hat, um sich an Can für dessen Veröffentlichung eines peinlichen Videos von ihm zu rächen. Am Ende beschließen sie, gemeinsam weiter Videos zu drehen, aber sich vorher zu fragen.",
   "anweisungen": [
-   "Die Einführung des Konflikts sollte klarer gestaltet werden, um das Interesse der Zuschauer von Anfang an zu wecken.",
-   "Die Logik der Geschichte sollte verbessert werden, um sicherzustellen, dass der Zuschauer dem Handlungsverlauf folgen kann.",
-   "Der Konflikt zwischen Can und Robin sollte vertieft werden, um eine echtere Auseinandersetzung zwischen den Figuren zu schaffen.",
-   "Die Figuren sollten mehr über ihre Gefühle sprechen, um eine tiefere Verbindung zwischen ihnen und dem Zuschauer aufzubauen.",
-   "Die Geschichte sollte eine überraschendere Wendung haben, um das Interesse der Zuschauer bis zum Ende aufrechtzuerhalten."
-  ],
-  "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 202.4
+   "Füge eine einleitende Szene hinzu, die Can beim Singen zeigt und das Interesse des Zuschauers weckt.",
+   "Kläre auf, warum Robin plötzlich über Hacker redet und wie er auf diese Idee kommt.",
+   "Stelle eine logische Verbindung zwischen der Handlung und der Wendung her, indem du zum Beispiel einen Kommentar mentions oder einen Hashtag einführst, der die Aufmerksamkeit auf Cans Gesang lenkt.",
+   "Zeile 1: Ersetze die Eröffnung durch eine Szene, die das virale Video zeigt und Cans Reaktion darauf. Das macht den Einstieg spannender.",
+   "Zeile 3: Entferne Kiki's Kommentar. Er lenkt ab und fügt nichts zur Geschichte hinzu.",
+   "Zeile 13: Streiche die Hacker-Theorie komplett. Lass Robin direkt zugeben, dass er das Video aufgenommen hat.",
+   "Zeile 17: Mache Cans Reaktion nuancierter. Zeige, dass er enttäuscht ist, aber Robin nicht sofort verurteilt.",
+   "Zeile 22: Entferne Kiki's moralisierenden Kommentar. Lass die Konfliktlösung zwischen Can und Robin im Vordergrund stehen.",
+   "Zeile 29: Ersetze das Ende durch eine Szene, in der Can und Robin ihre Freundschaft wiederherstellen und gemeinsam in die Zukunft blicken. Das bietet eine zufriedenstellendere Auflösung."
+  ]
  },
- "werkstatt_lauf": "6"
+ "werkstatt_lauf": "8"
 }

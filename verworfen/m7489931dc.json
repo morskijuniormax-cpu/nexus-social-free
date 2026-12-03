@@ -149,135 +149,398 @@
   {
    "noten": {
     "hook": 6,
-    "logik": 6,
-    "figuren": 7,
-    "konflikt": 5,
-    "dialog": 5,
-    "wendung": 7,
-    "ende": 7,
-    "straffheit": 8
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
    },
-   "gesamt": 6.37,
+   "gesamt": 5.8,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
-    "logik": 6,
-    "figuren": 7,
-    "konflikt": 5,
-    "dialog": 5,
-    "wendung": 7,
-    "ende": 7,
-    "straffheit": 8
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
    "code_fehler": [],
    "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "01-03",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen Kiki und Lea wird zu schnell eskaliert und nicht ausreichend aufgebaut.",
+     "zeile": 6,
+     "zitat": "Keiner. Meine Mutter hat den Job in Hamburg erst seit Freitag.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Kiki den Umzug geheim halten wollte, wenn ihre Mutter den Job erst seit Freitag hat.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "07-09",
-     "kriterium": "logik",
-     "problem": "Es ist unklar, wie Mia herausfindet, dass Kiki selbst hinter dem Schul-Confessions-Post steckt.",
+     "zeile": 15,
+     "zitat": "Der Post endet mit: Die wird eh keiner vermissen. Genau das hast du heute Mittag gesagt.",
+     "kriterium": "dialog",
+     "problem": "Es ist unwahrscheinlich, dass Mia den genauen Wortlaut des Posts aus dem Gedächtnis zitieren kann.",
      "schwere": "leicht"
     },
     {
-     "zeilen": "13-21",
+     "zeile": 25,
+     "zitat": "Ich weiß einfach nicht, wie man Tschüss sagt.",
+     "kriterium": "figuren",
+     "problem": "Es ist untypisch für Kiki, zugeben, dass sie nicht weiß, wie man 'Tschüss' sagt, da sie normalerweise selbstbewusst und sarkastisch ist.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki hat eine Nachricht über ihre bevorstehende Umzug auf der Schul-Confessions-Seite veröffentlicht und beschuldigt Lea, die Urheberin zu sein.",
+    "wer_ist_verantwortlich": "Kiki",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki erfährt, dass jemand der Schule erzählt hat, dass sie wegzieht. Sie verdächtigt Lea, die jedoch unschuldig ist. Kiki gibt schließlich zu, dass sie selbst die Nachricht verbreitet hat, und bittet um Vergebung.",
+   "anweisungen": [
+    "Klarstellen, warum Kiki den Umzug geheim halten wollte.",
+    "Entweder den genauen Wortlaut des Posts ändern oder Mias Erinnerung an den Wortlaut erklären.",
+    "Kikis Charakter Consistent halten, indem man sie nicht zugeben lässt, dass sie nicht weiß, wie man 'Tschüss' sagt.",
+    "Mehr Interaktion zwischen den Figuren einführen, um den Konflikt zu vertiefen.",
+    "Eine überraschendere Wendung einbauen, um das Ende interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 236.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.41,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "5 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 0,
+     "Zitat": "Wer von euch hat der ganzen Schule erzählt",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt beginnt abrupt und ohne Vorbereitung. Die Wut wirkt unmotiviert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 0,
+     "Zitat": "Ich les das gerade zum ersten Mal!",
      "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Mia und Kiki in Zeile 15-19 ist zu gestelzt und klingt nicht wie echter Jugendlicher-Sprech.",
+     "problem": "Leas Reaktion wirkt übertrieben und unglaubwürdig. Sie scheint nicht überrascht, dass Kiki wegzieht, sondern nur, dass es öffentlich wurde.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Lass mal. Alle nennen mich jetzt Petze.",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion auf die Anschuldigung, eine Petze zu sein, ist zu passiv. Sie nimmt die Kritik hin, ohne sich zu verteidigen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich war's. Ich hab es selbst eingeschickt.",
+     "kriterium": "logik",
+     "problem": "Kikis Geständnis kommt abrupt und ohne ausreichende Vorbereitung. Es fehlt eine Erklärung, warum sie das getan hat, abgesehen von der vagen Aussage, dass sie nicht wusste, wie sie Abschied nehmen sollte.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Mein Post steht schon: Kiki zieht weg",
+     "kriterium": "ende",
+     "problem": "Das Ende wirkt gezwungen und unbefriedigend. Leas spontane Aktion, einen neuen Post zu erstellen, ist nicht nachvollziehbar und löst den Konflikt zu einfach.",
      "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Kiki hat auf Schul-Confessions verraten, dass sie wegzieht, und verdächtigt Lea, es getan zu haben.",
-    "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Angst vor Abschiedsszenen",
-    "wendung": "Lea und Mia helfen Kiki, ihre Tat auf dem Schul-Confessions-Account zuzugeben",
-    "offene_fragen": []
+    "was_ist_passiert": "Kikis bevorstehender Umzug wurde öffentlich gemacht, was zu Konflikten und Anschuldigungen zwischen ihr und ihrer Freundin Lea führt.",
+    "wer_ist_verantwortlich": "Kiki hat den Post selbst auf Schul-Confessions abgesetzt.",
+    "motiv": "Kiki wollte ihre Gefühle verarbeiten und einen Weg finden, sich von ihren Freunden zu verabschieden, wusste aber nicht, wie sie es direkt ansprechen sollte.",
+    "wendung": "Die Wendung ist, dass Kiki selbst für die Veröffentlichung des Posts verantwortlich ist, nachdem zunächst Lea beschuldigt wurde.",
+    "offene_fragen": [
+     "Warum hat Kiki den Post nicht direkt ihren Freunden gesagt?",
+     "Warum hat Kiki den Post unter einem Pseudonym abgesetzt?"
+    ]
    },
-   "zusammenfassung": "Kiki erfährt, dass jemand auf Schul-Confessions verraten hat, dass sie wegzieht. Sie verdächtigt Lea, doch Mia findet heraus, dass Kiki selbst dahintersteckt. Kiki gibt zu, dass sie es aus Angst vor Abschiedsszenen gemacht hat, und Lea und Mia helfen ihr, es auf dem Schul-Confessions-Account zuzugeben.",
+   "zusammenfassung": "Kiki entdeckt, dass jemand ihren bevorstehenden Umzug an die ganze Schule verraten hat, was zu Anschuldigungen und Misstrauen führt. Sie gesteht schließlich, selbst den Post auf Schul-Confessions abgesetzt zu haben, um ihre Gefühle zu verarbeiten. Am Ende posten ihre Freunde einen Beitrag, um Kiki zu unterstützen und ihr einen Abschied zu ermöglichen.",
    "anweisungen": [
-    "Entwickle den Konflikt zwischen Kiki und Lea langsamer auf, um die Eskalation glaubwürdiger zu machen.",
-    "Kläre auf, wie Mia auf die Wahrheit kommt, um die Logik der Geschichte zu verbessern.",
-    "Passe den Dialog zwischen Mia und Kiki in Zeile 15-19 an, um ihn natürlicher und jugendlicher klingen zu lassen.",
-    "Füge mehr Interaktionen zwischen den Figuren ein, um die Beziehungen zwischen ihnen zu vertiefen.",
-    "Verstärke die Pointe am Ende, um den Nachhall der Geschichte zu erhöhen."
+    "Zeile 0: Die Eröffnungsszene sollte subtiler sein. Statt einer direkten Anklage könnte Kiki besorgt wirken und nachfragen, woher die Gerüchte kommen.",
+    "Zeile 16: Gib Kiki einen stärkeren Grund für ihre Handlung. Warum hat sie den Post abgesetzt? Was wollte sie erreichen? Zeige ihre innere Zerrissenheit.",
+    "Zeile 27: Leas Aktion sollte besser vorbereitet und motiviert sein. Vielleicht könnte Mia sie dazu ermutigen oder Lea hat selbst eine Idee, wie sie Kiki unterstützen kann.",
+    "Zeile 19: Erweitere die Szene, in der Kiki ihre Gefühle erklärt. Zeige, wie schwer es ihr fällt, ehrlich zu sein.",
+    "Zeile 25: Lass Kiki und Lea einen echten Abschiedsdialog führen, der ihre Freundschaft widerspiegelt."
    ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 213.3
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 363.6
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 6,
-   "logik": 6,
-   "figuren": 7,
-   "konflikt": 5,
-   "dialog": 5,
-   "wendung": 7,
-   "ende": 7,
-   "straffheit": 8
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 6.0,
+   "konflikt": 6.5,
+   "dialog": 6.0,
+   "wendung": 6.5,
+   "ende": 5.0,
+   "straffheit": 6.5
   },
-  "gesamt": 6.37,
+  "gesamt": 5.61,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
-  "modell_noten": {
-   "hook": 6,
-   "logik": 6,
-   "figuren": 7,
-   "konflikt": 5,
-   "dialog": 5,
-   "wendung": 7,
-   "ende": 7,
-   "straffheit": 8
-  },
-  "modell_urteil": "ueberarbeiten",
-  "abzuege": [],
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.8,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 6,
+      "zitat": "Keiner. Meine Mutter hat den Job in Hamburg erst seit Freitag.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Kiki den Umzug geheim halten wollte, wenn ihre Mutter den Job erst seit Freitag hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Der Post endet mit: Die wird eh keiner vermissen. Genau das hast du heute Mittag gesagt.",
+      "kriterium": "dialog",
+      "problem": "Es ist unwahrscheinlich, dass Mia den genauen Wortlaut des Posts aus dem Gedächtnis zitieren kann.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Ich weiß einfach nicht, wie man Tschüss sagt.",
+      "kriterium": "figuren",
+      "problem": "Es ist untypisch für Kiki, zugeben, dass sie nicht weiß, wie man 'Tschüss' sagt, da sie normalerweise selbstbewusst und sarkastisch ist.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki hat eine Nachricht über ihre bevorstehende Umzug auf der Schul-Confessions-Seite veröffentlicht und beschuldigt Lea, die Urheberin zu sein.",
+     "wer_ist_verantwortlich": "Kiki",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Kiki erfährt, dass jemand der Schule erzählt hat, dass sie wegzieht. Sie verdächtigt Lea, die jedoch unschuldig ist. Kiki gibt schließlich zu, dass sie selbst die Nachricht verbreitet hat, und bittet um Vergebung.",
+    "anweisungen": [
+     "Klarstellen, warum Kiki den Umzug geheim halten wollte.",
+     "Entweder den genauen Wortlaut des Posts ändern oder Mias Erinnerung an den Wortlaut erklären.",
+     "Kikis Charakter Consistent halten, indem man sie nicht zugeben lässt, dass sie nicht weiß, wie man 'Tschüss' sagt.",
+     "Mehr Interaktion zwischen den Figuren einführen, um den Konflikt zu vertiefen.",
+     "Eine überraschendere Wendung einbauen, um das Ende interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 236.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 5.41,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "5 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 0,
+      "Zitat": "Wer von euch hat der ganzen Schule erzählt",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt beginnt abrupt und ohne Vorbereitung. Die Wut wirkt unmotiviert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 0,
+      "Zitat": "Ich les das gerade zum ersten Mal!",
+      "kriterium": "dialog",
+      "problem": "Leas Reaktion wirkt übertrieben und unglaubwürdig. Sie scheint nicht überrascht, dass Kiki wegzieht, sondern nur, dass es öffentlich wurde.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Lass mal. Alle nennen mich jetzt Petze.",
+      "kriterium": "figuren",
+      "problem": "Leas Reaktion auf die Anschuldigung, eine Petze zu sein, ist zu passiv. Sie nimmt die Kritik hin, ohne sich zu verteidigen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich war's. Ich hab es selbst eingeschickt.",
+      "kriterium": "logik",
+      "problem": "Kikis Geständnis kommt abrupt und ohne ausreichende Vorbereitung. Es fehlt eine Erklärung, warum sie das getan hat, abgesehen von der vagen Aussage, dass sie nicht wusste, wie sie Abschied nehmen sollte.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Mein Post steht schon: Kiki zieht weg",
+      "kriterium": "ende",
+      "problem": "Das Ende wirkt gezwungen und unbefriedigend. Leas spontane Aktion, einen neuen Post zu erstellen, ist nicht nachvollziehbar und löst den Konflikt zu einfach.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Kikis bevorstehender Umzug wurde öffentlich gemacht, was zu Konflikten und Anschuldigungen zwischen ihr und ihrer Freundin Lea führt.",
+     "wer_ist_verantwortlich": "Kiki hat den Post selbst auf Schul-Confessions abgesetzt.",
+     "motiv": "Kiki wollte ihre Gefühle verarbeiten und einen Weg finden, sich von ihren Freunden zu verabschieden, wusste aber nicht, wie sie es direkt ansprechen sollte.",
+     "wendung": "Die Wendung ist, dass Kiki selbst für die Veröffentlichung des Posts verantwortlich ist, nachdem zunächst Lea beschuldigt wurde.",
+     "offene_fragen": [
+      "Warum hat Kiki den Post nicht direkt ihren Freunden gesagt?",
+      "Warum hat Kiki den Post unter einem Pseudonym abgesetzt?"
+     ]
+    },
+    "zusammenfassung": "Kiki entdeckt, dass jemand ihren bevorstehenden Umzug an die ganze Schule verraten hat, was zu Anschuldigungen und Misstrauen führt. Sie gesteht schließlich, selbst den Post auf Schul-Confessions abgesetzt zu haben, um ihre Gefühle zu verarbeiten. Am Ende posten ihre Freunde einen Beitrag, um Kiki zu unterstützen und ihr einen Abschied zu ermöglichen.",
+    "anweisungen": [
+     "Zeile 0: Die Eröffnungsszene sollte subtiler sein. Statt einer direkten Anklage könnte Kiki besorgt wirken und nachfragen, woher die Gerüchte kommen.",
+     "Zeile 16: Gib Kiki einen stärkeren Grund für ihre Handlung. Warum hat sie den Post abgesetzt? Was wollte sie erreichen? Zeige ihre innere Zerrissenheit.",
+     "Zeile 27: Leas Aktion sollte besser vorbereitet und motiviert sein. Vielleicht könnte Mia sie dazu ermutigen oder Lea hat selbst eine Idee, wie sie Kiki unterstützen kann.",
+     "Zeile 19: Erweitere die Szene, in der Kiki ihre Gefühle erklärt. Zeige, wie schwer es ihr fällt, ehrlich zu sein.",
+     "Zeile 25: Lass Kiki und Lea einen echten Abschiedsdialog führen, der ihre Freundschaft widerspiegelt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 363.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.41",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "5 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
-    "zeilen": "01-03",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt zwischen Kiki und Lea wird zu schnell eskaliert und nicht ausreichend aufgebaut.",
+    "zeile": 6,
+    "zitat": "Keiner. Meine Mutter hat den Job in Hamburg erst seit Freitag.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Kiki den Umzug geheim halten wollte, wenn ihre Mutter den Job erst seit Freitag hat.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "07-09",
-    "kriterium": "logik",
-    "problem": "Es ist unklar, wie Mia herausfindet, dass Kiki selbst hinter dem Schul-Confessions-Post steckt.",
+    "zeile": 15,
+    "zitat": "Der Post endet mit: Die wird eh keiner vermissen. Genau das hast du heute Mittag gesagt.",
+    "kriterium": "dialog",
+    "problem": "Es ist unwahrscheinlich, dass Mia den genauen Wortlaut des Posts aus dem Gedächtnis zitieren kann.",
     "schwere": "leicht"
    },
    {
-    "zeilen": "13-21",
-    "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Mia und Kiki in Zeile 15-19 ist zu gestelzt und klingt nicht wie echter Jugendlicher-Sprech.",
+    "zeile": 25,
+    "zitat": "Ich weiß einfach nicht, wie man Tschüss sagt.",
+    "kriterium": "figuren",
+    "problem": "Es ist untypisch für Kiki, zugeben, dass sie nicht weiß, wie man 'Tschüss' sagt, da sie normalerweise selbstbewusst und sarkastisch ist.",
     "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Kiki hat auf Schul-Confessions verraten, dass sie wegzieht, und verdächtigt Lea, es getan zu haben.",
-   "wer_ist_verantwortlich": "Kiki",
-   "motiv": "Angst vor Abschiedsszenen",
-   "wendung": "Lea und Mia helfen Kiki, ihre Tat auf dem Schul-Confessions-Account zuzugeben",
-   "offene_fragen": []
+   "was_ist_passiert": "Kikis bevorstehender Umzug wurde öffentlich gemacht, was zu Konflikten und Anschuldigungen zwischen ihr und ihrer Freundin Lea führt.",
+   "wer_ist_verantwortlich": "Kiki hat den Post selbst auf Schul-Confessions abgesetzt.",
+   "motiv": "Kiki wollte ihre Gefühle verarbeiten und einen Weg finden, sich von ihren Freunden zu verabschieden, wusste aber nicht, wie sie es direkt ansprechen sollte.",
+   "wendung": "Die Wendung ist, dass Kiki selbst für die Veröffentlichung des Posts verantwortlich ist, nachdem zunächst Lea beschuldigt wurde.",
+   "offene_fragen": [
+    "Warum hat Kiki den Post nicht direkt ihren Freunden gesagt?",
+    "Warum hat Kiki den Post unter einem Pseudonym abgesetzt?"
+   ]
   },
-  "zusammenfassung": "Kiki erfährt, dass jemand auf Schul-Confessions verraten hat, dass sie wegzieht. Sie verdächtigt Lea, doch Mia findet heraus, dass Kiki selbst dahintersteckt. Kiki gibt zu, dass sie es aus Angst vor Abschiedsszenen gemacht hat, und Lea und Mia helfen ihr, es auf dem Schul-Confessions-Account zuzugeben.",
+  "zusammenfassung": "Kiki entdeckt, dass jemand ihren bevorstehenden Umzug an die ganze Schule verraten hat, was zu Anschuldigungen und Misstrauen führt. Sie gesteht schließlich, selbst den Post auf Schul-Confessions abgesetzt zu haben, um ihre Gefühle zu verarbeiten. Am Ende posten ihre Freunde einen Beitrag, um Kiki zu unterstützen und ihr einen Abschied zu ermöglichen.",
   "anweisungen": [
-   "Entwickle den Konflikt zwischen Kiki und Lea langsamer auf, um die Eskalation glaubwürdiger zu machen.",
-   "Kläre auf, wie Mia auf die Wahrheit kommt, um die Logik der Geschichte zu verbessern.",
-   "Passe den Dialog zwischen Mia und Kiki in Zeile 15-19 an, um ihn natürlicher und jugendlicher klingen zu lassen.",
-   "Füge mehr Interaktionen zwischen den Figuren ein, um die Beziehungen zwischen ihnen zu vertiefen.",
-   "Verstärke die Pointe am Ende, um den Nachhall der Geschichte zu erhöhen."
-  ],
-  "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 213.3
+   "Klarstellen, warum Kiki den Umzug geheim halten wollte.",
+   "Entweder den genauen Wortlaut des Posts ändern oder Mias Erinnerung an den Wortlaut erklären.",
+   "Kikis Charakter Consistent halten, indem man sie nicht zugeben lässt, dass sie nicht weiß, wie man 'Tschüss' sagt.",
+   "Mehr Interaktion zwischen den Figuren einführen, um den Konflikt zu vertiefen.",
+   "Eine überraschendere Wendung einbauen, um das Ende interessanter zu gestalten.",
+   "Zeile 0: Die Eröffnungsszene sollte subtiler sein. Statt einer direkten Anklage könnte Kiki besorgt wirken und nachfragen, woher die Gerüchte kommen.",
+   "Zeile 16: Gib Kiki einen stärkeren Grund für ihre Handlung. Warum hat sie den Post abgesetzt? Was wollte sie erreichen? Zeige ihre innere Zerrissenheit.",
+   "Zeile 27: Leas Aktion sollte besser vorbereitet und motiviert sein. Vielleicht könnte Mia sie dazu ermutigen oder Lea hat selbst eine Idee, wie sie Kiki unterstützen kann.",
+   "Zeile 19: Erweitere die Szene, in der Kiki ihre Gefühle erklärt. Zeige, wie schwer es ihr fällt, ehrlich zu sein.",
+   "Zeile 25: Lass Kiki und Lea einen echten Abschiedsdialog führen, der ihre Freundschaft widerspiegelt."
+  ]
  },
- "werkstatt_lauf": "6"
+ "werkstatt_lauf": "8"
 }

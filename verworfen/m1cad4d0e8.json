@@ -149,135 +149,433 @@
   {
    "noten": {
     "hook": 6,
-    "logik": 5,
-    "figuren": 7,
-    "konflikt": 5,
-    "dialog": 5,
-    "wendung": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
     "ende": 6,
     "straffheit": 7
    },
-   "gesamt": 5.8,
+   "gesamt": 5.17,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
     "logik": 5,
-    "figuren": 7,
-    "konflikt": 5,
-    "dialog": 5,
-    "wendung": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
     "ende": 6,
     "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
    "code_fehler": [],
    "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "07-09",
-     "kriterium": "logik",
-     "problem": "Die Art und Weise, wie Mia das Gerücht zurückverfolgt, ist nicht klar und scheint ein wenig weit hergeholt.",
+     "zeile": 15,
+     "zitat": "Spielst du jetzt Detektivin?",
+     "kriterium": "dialog",
+     "problem": "Kiki reagiert unhöflich auf Mias Versuch, ihr zu helfen.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "15-16",
-     "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Mia und Kiki in diesen Zeilen erscheint etwas gezwungen und nicht ganz natürlich.",
+     "zeile": 18,
+     "zitat": "Du hast mich vor allen als Petze hingestellt. Das war echt mies.",
+     "kriterium": "konflikt",
+     "problem": "Lea reagiert übertrieben emotional auf Kikis Verhalten.",
      "schwere": "leicht"
     },
     {
-     "zeilen": "23-25",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen Kiki und Lea wird etwas zu schnell beigelegt und es fehlt eine gewisse Intensität.",
+     "zeile": 25,
+     "zitat": "Ich weiß halt nicht, wie man Tschüss sagt.",
+     "kriterium": "figuren",
+     "problem": "Kikis Motiv für ihr Verhalten bleibt unklar.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki hat anonym über ihre Flugschule gepostet und die Schuld auf Lea geschoben.",
+    "wer_ist_verantwortlich": "Kiki",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Kiki anonym über ihre Flugschule gepostet?"
+    ]
+   },
+   "zusammenfassung": "Kiki muss wegziehen und ist sauer, weil ein anonymes Post über ihre Flugschule kursiert. Sie denkt, Lea war es, aber Mia findet heraus, dass Kiki selbst dahintersteckt. Kiki gibt es zu und bittet um Verzeihung.",
+   "anweisungen": [
+    "In Zeile 25: Kiki sollte ihr Motiv klarer ausdrücken, um ihre Handlung verständlicher zu machen.",
+    "In Zeile 15: Kiki sollte höflicher auf Mia reagieren, um ihre Freundschaft zu wahren.",
+    "In Zeile 18: Lea sollte ihre Reaktion auf Kikis Verhalten etwas abmildern, um realistisch zu bleiben.",
+    "Am Ende: Eine kleine Überraschung oder Pointe könnte die Geschichte abrunden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 210.9
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.73,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Ein anonymer Post über meine Flugschule.",
+     "Kriterium": "straffheit",
+     "problem": "Der Satz ist umständlich formuliert und könnte prägnanter sein.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Du bist meine Leute.",
+     "Kriterium": "dialog",
+     "problem": "Der Satz wirkt unnatürlich und generisch für Teenager.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Dann war's eben jemand anders.",
+     "Kriterium": "logik",
+     "problem": "Diese Aussage ist unlogisch, da Mia bereits den Zeitpunkt des Posts und Kiki's Anwesenheit in der Bibliothek genannt hat.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Montags bist du um sieben immer allein.",
+     "Kriterium": "figuren",
+     "problem": "Diese Information kommt ohne Vorwarnung und wirkt wie eine erzwungene Enthüllung, um die Handlung voranzutreiben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Weil ich es euch nicht ins Gesicht sagen konnte.",
+     "Kriterium": "figuren",
+     "problem": "Die Erklärung wirkt schwach und wenig überzeugend, besonders nachdem Kiki bereits so viele andere Dinge verheimlicht hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Und als Lea vor mir stand, war wütend sein leichter.",
+     "Kriterium": "dialog",
+     "problem": "Der Satz ist umständlich und der Ausdruck 'wütend sein leichter' ist unidiomatisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Und du fliegst nirgendwohin ohne eine Abschiedsparty.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und wenig befriedigend. Es fehlt eine stärkere emotionale Auflösung oder eine Andeutung, wie sich die Freundschaft von Kiki und Lea weiterentwickeln wird.",
      "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Kiki hat ein Gerücht über ihre Flugschule gestreut und die Schuld daran Lea gegeben.",
-    "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Kiki wollte ihren Freunden nicht von ihrem Umzug erzählen und hat das Gerücht gestreut, um ihre Abreise zu vertuschen.",
-    "wendung": "Mia findet heraus, dass Kiki die Urheberin des Gerüchts ist.",
-    "offene_fragen": []
+    "was_ist_passiert": "Ein anonymer Post über Kiki's Umzug in eine Flugschule taucht auf und führt zu Spannungen in der Freundschaftsgruppe.",
+    "wer_ist_verantwortlich": "Kiki hat den Post verfasst.",
+    "motiv": "Kiki wollte ihren Umzug nicht direkt ankündigen, weil sie nicht wusste, wie sie sich verabschieden sollte.",
+    "wendung": "Die Überraschung ist, dass Kiki selbst der Verfasser des Posts ist, nicht Lea, wie zunächst vermutet.",
+    "offene_fragen": [
+     "Warum hat Kiki es nicht direkt Lea gesagt?",
+     "Warum hat Kiki den Post im Schul-WLAN gepostet?"
+    ]
    },
-   "zusammenfassung": "Kiki erfährt, dass ein anonymes Gerücht über ihre Flugschule im Umlauf ist, und verdächtigt Lea, die Schulklatschtante. Als Mia herausfindet, dass Kiki selbst die Urheberin des Gerüchts ist, konfrontiert sie Kiki damit. Kiki gibt zu, dass sie es war, weil sie es nicht über sich brachte, ihren Freunden von ihrem Umzug zu erzählen.",
+   "zusammenfassung": "Ein anonymer Post über Kiki's bevorstehenden Umzugs in eine Flugschule sorgt für Misstrauen und Streit unter ihren Freunden. Mia deckt auf, dass Kiki selbst den Post verfasst hat, um einen Abschied zu vermeiden. Am Ende versöhnen sich die Freundinnen und planen eine große Abschiedsparty.",
    "anweisungen": [
-    "Verfeinern Sie die Logik, wie Mia das Gerücht zurückverfolgt.",
-    "Arbeiten Sie an den Dialogen, um sie natürlicher und überzeugender zu gestalten.",
-    "Verlängern Sie den Konflikt zwischen Kiki und Lea, um mehr Intensität und Spannung zu erzeugen.",
-    "Geben Sie Kiki mehr Gelegenheit, ihre Beweggründe und Emotionen zu erklären, um mehr Sympathie für sie aufzubauen.",
-    "Fügen Sie mehr Details über Kikis Flugschule und ihre Gründe für den Umzug hinzu, um die Geschichte besser einzuordnen."
+    "Zeile 2: Formuliere den Satz um, um ihn prägnanter zu machen (z.B. 'Die ganze Schule wusste: Kiki zieht weg. Nur sie selbst nicht').",
+    "Zeile 5: Ersetze 'Du bist meine Leute' durch einen natürlicheren Ausdruck, der die Verbundenheit der Freundinnen besser vermittelt (z.B. 'Du bist mir wichtig').",
+    "Zeile 10: Lösche diese Zeile komplett und lasse Mia direkt widersprechen, um die Logik zu verbessern.",
+    "Zeile 13: Füge eine frühere Andeutung hinzu, dass Kiki regelmäßig die Bibliothek besucht, um diese Information nicht aus dem Nichts kommen zu lassen.",
+    "Zeile 18: Gib Kiki eine stärkere, nachvollziehbarere Begründung für ihr Verhalten (z.B. Angst vor Ablehnung oder Unsicherheit).",
+    "Zeile 20: Formuliere den Satz um, um ihn verständlicher und natürlicher klingen zu lassen (z.B. 'Ich war zu nervös, um ehrlich zu sein').",
+    "Zeile 27: Erweitere das Ende, um eine stärkere emotionale Auflösung zu schaffen und eine Andeutung zu geben, wie sich die Freundschaft von Kiki und Lea weiterentwickeln wird."
    ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 213.0
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 431.0
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 6,
-   "logik": 5,
-   "figuren": 7,
-   "konflikt": 5,
-   "dialog": 5,
-   "wendung": 6,
-   "ende": 6,
-   "straffheit": 7
+   "hook": 6.0,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.5,
+   "wendung": 5.0,
+   "ende": 5.5,
+   "straffheit": 6.5
   },
-  "gesamt": 5.8,
+  "gesamt": 5.45,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
-  "modell_noten": {
-   "hook": 6,
-   "logik": 5,
-   "figuren": 7,
-   "konflikt": 5,
-   "dialog": 5,
-   "wendung": 6,
-   "ende": 6,
-   "straffheit": 7
-  },
-  "modell_urteil": "ueberarbeiten",
-  "abzuege": [],
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 15,
+      "zitat": "Spielst du jetzt Detektivin?",
+      "kriterium": "dialog",
+      "problem": "Kiki reagiert unhöflich auf Mias Versuch, ihr zu helfen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Du hast mich vor allen als Petze hingestellt. Das war echt mies.",
+      "kriterium": "konflikt",
+      "problem": "Lea reagiert übertrieben emotional auf Kikis Verhalten.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Ich weiß halt nicht, wie man Tschüss sagt.",
+      "kriterium": "figuren",
+      "problem": "Kikis Motiv für ihr Verhalten bleibt unklar.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki hat anonym über ihre Flugschule gepostet und die Schuld auf Lea geschoben.",
+     "wer_ist_verantwortlich": "Kiki",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Kiki anonym über ihre Flugschule gepostet?"
+     ]
+    },
+    "zusammenfassung": "Kiki muss wegziehen und ist sauer, weil ein anonymes Post über ihre Flugschule kursiert. Sie denkt, Lea war es, aber Mia findet heraus, dass Kiki selbst dahintersteckt. Kiki gibt es zu und bittet um Verzeihung.",
+    "anweisungen": [
+     "In Zeile 25: Kiki sollte ihr Motiv klarer ausdrücken, um ihre Handlung verständlicher zu machen.",
+     "In Zeile 15: Kiki sollte höflicher auf Mia reagieren, um ihre Freundschaft zu wahren.",
+     "In Zeile 18: Lea sollte ihre Reaktion auf Kikis Verhalten etwas abmildern, um realistisch zu bleiben.",
+     "Am Ende: Eine kleine Überraschung oder Pointe könnte die Geschichte abrunden."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 210.9
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 5.73,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Ein anonymer Post über meine Flugschule.",
+      "Kriterium": "straffheit",
+      "problem": "Der Satz ist umständlich formuliert und könnte prägnanter sein.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Du bist meine Leute.",
+      "Kriterium": "dialog",
+      "problem": "Der Satz wirkt unnatürlich und generisch für Teenager.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Dann war's eben jemand anders.",
+      "Kriterium": "logik",
+      "problem": "Diese Aussage ist unlogisch, da Mia bereits den Zeitpunkt des Posts und Kiki's Anwesenheit in der Bibliothek genannt hat.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Montags bist du um sieben immer allein.",
+      "Kriterium": "figuren",
+      "problem": "Diese Information kommt ohne Vorwarnung und wirkt wie eine erzwungene Enthüllung, um die Handlung voranzutreiben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Weil ich es euch nicht ins Gesicht sagen konnte.",
+      "Kriterium": "figuren",
+      "problem": "Die Erklärung wirkt schwach und wenig überzeugend, besonders nachdem Kiki bereits so viele andere Dinge verheimlicht hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Und als Lea vor mir stand, war wütend sein leichter.",
+      "Kriterium": "dialog",
+      "problem": "Der Satz ist umständlich und der Ausdruck 'wütend sein leichter' ist unidiomatisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Und du fliegst nirgendwohin ohne eine Abschiedsparty.",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und wenig befriedigend. Es fehlt eine stärkere emotionale Auflösung oder eine Andeutung, wie sich die Freundschaft von Kiki und Lea weiterentwickeln wird.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein anonymer Post über Kiki's Umzug in eine Flugschule taucht auf und führt zu Spannungen in der Freundschaftsgruppe.",
+     "wer_ist_verantwortlich": "Kiki hat den Post verfasst.",
+     "motiv": "Kiki wollte ihren Umzug nicht direkt ankündigen, weil sie nicht wusste, wie sie sich verabschieden sollte.",
+     "wendung": "Die Überraschung ist, dass Kiki selbst der Verfasser des Posts ist, nicht Lea, wie zunächst vermutet.",
+     "offene_fragen": [
+      "Warum hat Kiki es nicht direkt Lea gesagt?",
+      "Warum hat Kiki den Post im Schul-WLAN gepostet?"
+     ]
+    },
+    "zusammenfassung": "Ein anonymer Post über Kiki's bevorstehenden Umzugs in eine Flugschule sorgt für Misstrauen und Streit unter ihren Freunden. Mia deckt auf, dass Kiki selbst den Post verfasst hat, um einen Abschied zu vermeiden. Am Ende versöhnen sich die Freundinnen und planen eine große Abschiedsparty.",
+    "anweisungen": [
+     "Zeile 2: Formuliere den Satz um, um ihn prägnanter zu machen (z.B. 'Die ganze Schule wusste: Kiki zieht weg. Nur sie selbst nicht').",
+     "Zeile 5: Ersetze 'Du bist meine Leute' durch einen natürlicheren Ausdruck, der die Verbundenheit der Freundinnen besser vermittelt (z.B. 'Du bist mir wichtig').",
+     "Zeile 10: Lösche diese Zeile komplett und lasse Mia direkt widersprechen, um die Logik zu verbessern.",
+     "Zeile 13: Füge eine frühere Andeutung hinzu, dass Kiki regelmäßig die Bibliothek besucht, um diese Information nicht aus dem Nichts kommen zu lassen.",
+     "Zeile 18: Gib Kiki eine stärkere, nachvollziehbarere Begründung für ihr Verhalten (z.B. Angst vor Ablehnung oder Unsicherheit).",
+     "Zeile 20: Formuliere den Satz um, um ihn verständlicher und natürlicher klingen zu lassen (z.B. 'Ich war zu nervös, um ehrlich zu sein').",
+     "Zeile 27: Erweitere das Ende, um eine stärkere emotionale Auflösung zu schaffen und eine Andeutung zu geben, wie sich die Freundschaft von Kiki und Lea weiterentwickeln wird."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 431.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.73",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
-    "zeilen": "07-09",
-    "kriterium": "logik",
-    "problem": "Die Art und Weise, wie Mia das Gerücht zurückverfolgt, ist nicht klar und scheint ein wenig weit hergeholt.",
+    "zeile": 15,
+    "zitat": "Spielst du jetzt Detektivin?",
+    "kriterium": "dialog",
+    "problem": "Kiki reagiert unhöflich auf Mias Versuch, ihr zu helfen.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "15-16",
-    "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Mia und Kiki in diesen Zeilen erscheint etwas gezwungen und nicht ganz natürlich.",
+    "zeile": 18,
+    "zitat": "Du hast mich vor allen als Petze hingestellt. Das war echt mies.",
+    "kriterium": "konflikt",
+    "problem": "Lea reagiert übertrieben emotional auf Kikis Verhalten.",
     "schwere": "leicht"
    },
    {
-    "zeilen": "23-25",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt zwischen Kiki und Lea wird etwas zu schnell beigelegt und es fehlt eine gewisse Intensität.",
-    "schwere": "mittel"
+    "zeile": 25,
+    "zitat": "Ich weiß halt nicht, wie man Tschüss sagt.",
+    "kriterium": "figuren",
+    "problem": "Kikis Motiv für ihr Verhalten bleibt unklar.",
+    "schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Kiki hat ein Gerücht über ihre Flugschule gestreut und die Schuld daran Lea gegeben.",
-   "wer_ist_verantwortlich": "Kiki",
-   "motiv": "Kiki wollte ihren Freunden nicht von ihrem Umzug erzählen und hat das Gerücht gestreut, um ihre Abreise zu vertuschen.",
-   "wendung": "Mia findet heraus, dass Kiki die Urheberin des Gerüchts ist.",
-   "offene_fragen": []
+   "was_ist_passiert": "Ein anonymer Post über Kiki's Umzug in eine Flugschule taucht auf und führt zu Spannungen in der Freundschaftsgruppe.",
+   "wer_ist_verantwortlich": "Kiki hat den Post verfasst.",
+   "motiv": "Kiki wollte ihren Umzug nicht direkt ankündigen, weil sie nicht wusste, wie sie sich verabschieden sollte.",
+   "wendung": "Die Überraschung ist, dass Kiki selbst der Verfasser des Posts ist, nicht Lea, wie zunächst vermutet.",
+   "offene_fragen": [
+    "Warum hat Kiki es nicht direkt Lea gesagt?",
+    "Warum hat Kiki den Post im Schul-WLAN gepostet?"
+   ]
   },
-  "zusammenfassung": "Kiki erfährt, dass ein anonymes Gerücht über ihre Flugschule im Umlauf ist, und verdächtigt Lea, die Schulklatschtante. Als Mia herausfindet, dass Kiki selbst die Urheberin des Gerüchts ist, konfrontiert sie Kiki damit. Kiki gibt zu, dass sie es war, weil sie es nicht über sich brachte, ihren Freunden von ihrem Umzug zu erzählen.",
+  "zusammenfassung": "Ein anonymer Post über Kiki's bevorstehenden Umzugs in eine Flugschule sorgt für Misstrauen und Streit unter ihren Freunden. Mia deckt auf, dass Kiki selbst den Post verfasst hat, um einen Abschied zu vermeiden. Am Ende versöhnen sich die Freundinnen und planen eine große Abschiedsparty.",
   "anweisungen": [
-   "Verfeinern Sie die Logik, wie Mia das Gerücht zurückverfolgt.",
-   "Arbeiten Sie an den Dialogen, um sie natürlicher und überzeugender zu gestalten.",
-   "Verlängern Sie den Konflikt zwischen Kiki und Lea, um mehr Intensität und Spannung zu erzeugen.",
-   "Geben Sie Kiki mehr Gelegenheit, ihre Beweggründe und Emotionen zu erklären, um mehr Sympathie für sie aufzubauen.",
-   "Fügen Sie mehr Details über Kikis Flugschule und ihre Gründe für den Umzug hinzu, um die Geschichte besser einzuordnen."
-  ],
-  "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 213.0
+   "In Zeile 25: Kiki sollte ihr Motiv klarer ausdrücken, um ihre Handlung verständlicher zu machen.",
+   "In Zeile 15: Kiki sollte höflicher auf Mia reagieren, um ihre Freundschaft zu wahren.",
+   "In Zeile 18: Lea sollte ihre Reaktion auf Kikis Verhalten etwas abmildern, um realistisch zu bleiben.",
+   "Am Ende: Eine kleine Überraschung oder Pointe könnte die Geschichte abrunden.",
+   "Zeile 2: Formuliere den Satz um, um ihn prägnanter zu machen (z.B. 'Die ganze Schule wusste: Kiki zieht weg. Nur sie selbst nicht').",
+   "Zeile 5: Ersetze 'Du bist meine Leute' durch einen natürlicheren Ausdruck, der die Verbundenheit der Freundinnen besser vermittelt (z.B. 'Du bist mir wichtig').",
+   "Zeile 10: Lösche diese Zeile komplett und lasse Mia direkt widersprechen, um die Logik zu verbessern.",
+   "Zeile 13: Füge eine frühere Andeutung hinzu, dass Kiki regelmäßig die Bibliothek besucht, um diese Information nicht aus dem Nichts kommen zu lassen.",
+   "Zeile 18: Gib Kiki eine stärkere, nachvollziehbarere Begründung für ihr Verhalten (z.B. Angst vor Ablehnung oder Unsicherheit).",
+   "Zeile 20: Formuliere den Satz um, um ihn verständlicher und natürlicher klingen zu lassen (z.B. 'Ich war zu nervös, um ehrlich zu sein').",
+   "Zeile 27: Erweitere das Ende, um eine stärkere emotionale Auflösung zu schaffen und eine Andeutung zu geben, wie sich die Freundschaft von Kiki und Lea weiterentwickeln wird."
+  ]
  },
- "werkstatt_lauf": "6"
+ "werkstatt_lauf": "8"
 }

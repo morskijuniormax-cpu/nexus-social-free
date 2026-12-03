@@ -144,22 +144,22 @@
  "bewertungen": [
   {
    "noten": {
-    "hook": 6,
-    "logik": 5,
-    "figuren": 5,
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
     "konflikt": 7,
     "dialog": 5,
     "wendung": 6,
     "ende": 6,
     "straffheit": 7
    },
-   "gesamt": 5.8,
+   "gesamt": 6.05,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 6,
-    "logik": 5,
-    "figuren": 5,
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
     "konflikt": 7,
     "dialog": 5,
     "wendung": 6,
@@ -172,108 +172,366 @@
    "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "07-09",
-     "kriterium": "logik",
-     "problem": "Die negativen Bewertungen sind sehr spezifisch und könnten Verdacht erregen.",
+     "zeile": 1,
+     "zitat": "Dreißig Ein-Stern-Bewertungen über Nacht.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und langweilig.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "17-21",
-     "kriterium": "figuren",
-     "problem": "Robin handelt sehr unüberlegt und egoistisch, was für sein Alter und seine Freundschaft mit Can untypisch ist.",
-     "schwere": "schwer"
+     "zeile": 11,
+     "zitat": "Ein Bot mit Rechtschreibschwäche.",
+     "kriterium": "logik",
+     "problem": "Es ist unwahrscheinlich, dass ein Bot absichtlich falsche Rechtschreibung verwendet.",
+     "schwere": "leicht"
     },
     {
-     "zeilen": "24-27",
+     "zeile": 24,
+     "zitat": "Ein Entschuldigungsvideo von dir? Das wird so peinlich, das geht garantiert viral.",
      "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Can und Robin in diesen Zeilen klingt nicht sehr realistisch.",
-     "schwere": "leicht"
+     "problem": "Dieser Dialog klingt nicht wie eine echte 17-jährige Person.",
+     "schwere": "mittel"
     }
    ],
+   "maengel_unbelegt": [],
    "verstaendnis": {
     "was_ist_passiert": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen.",
     "wer_ist_verantwortlich": "Robin",
-    "motiv": "Robin wollte eine gute Note in seinem Referat und hat dabei nicht an die Auswirkungen seiner Handlungen gedacht.",
+    "motiv": "Robin wollte eine gute Note in seinem Referat und hat dabei nicht an die Konsequenzen gedacht.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen, was zu einer Krise führt. Can und Kiki helfen Robin, die Situation zu lösen und den Schaden wiedergutzumachen.",
+   "zusammenfassung": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen, was zu einer Krise führt. Can und Kiki helfen Robin, die Situation zu lösen, indem sie Robin dazu bringen, ein Entschuldigungsvideo zu machen, das auch den Imbiss promotet.",
    "anweisungen": [
-    "In Zeile 7-9 sollte der Konflikt zwischen den Bewertungen und der Realität klarer herausgestellt werden.",
-    "In Zeile 17-21 sollte Robins Motiv und Handeln klarer motiviert werden, um seine Entscheidungen verständlicher zu machen.",
-    "In Zeile 24-27 sollte der Dialog zwischen Can und Robin überarbeitet werden, um realistisch und überzeugender zu klingen.",
-    "Es wäre hilfreich, wenn Robin in einer früheren Szene mehr Zweifel an seinen Handlungen hätte, um seine spätere Reue glaubwürdiger zu machen.",
-    "Es könnte eine zusätzliche Szene geben, in der Can und Kiki überlegen, wie sie Robin helfen können, um die Freundschaft zwischen den Charakteren zu stärken."
+    "Verändere die Einleitung, um die Geschichte interessanter zu machen.",
+    "Kläre die Logik des Bots mit der falschen Rechtschreibung auf.",
+    "Passe den Dialog an, um ihn realistischer zu gestalten.",
+    "Füge mehr Konflikte und Spannungen zwischen den Figuren hinzu.",
+    "Verstärke die Pointe am Ende, um einen größeren Einfluss auf den Zuschauer zu haben."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 205.2
+   "dauer_s": 212.5
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "5 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 0,
+     "Zitat": "Dreißig Ein-Stern-Bewertungen über Nacht.",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist zu trocken und wenig fesselnd. Es fehlt ein Element der Spannung oder Neugier.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Fake-Bewertungen erkennen. Ich musste Beispiele schreiben.",
+     "kriterium": "logik",
+     "problem": "Es ist unplausibel, dass ein Schüler für ein Referat dreißig Fake-Bewertungen schreiben muss. Das wirkt konstruiert.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Dann lösch ich alles.",
+     "kriterium": "figuren",
+     "problem": "Robins Reaktion wirkt zu passiv. Er scheint sich nicht wirklich für die Konsequenzen seiner Handlung zu sorgen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Ein Entschuldigungsvideo von dir? Das wird so peinlich.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist etwas steif und unnatürlich. Die Reaktionen wirken nicht authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Zweihundert neue Bewertungen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bleibt offen, was die neuen Bewertungen bedeuten und wie die Situation sich weiterentwickelt.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Imbiss wird mit negativen Bewertungen überschüttet, die sich als Fake-Bewertungen herausstellen.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte eine Eins für sein Referat und hat dafür Fake-Bewertungen erstellt, die er dann versehentlich auf den Imbiss seines Freundes angewendet hat.",
+    "wendung": "Die Fake-Bewertungen stammen von Robin, der sie für sein Referat erstellt hat und dabei versehentlich den Imbiss seines Freundes belastet hat.",
+    "offene_fragen": [
+     "Warum hat Robin den Demo-Modus nicht deutlicher gekennzeichnet?",
+     "Warum hat Can den Imbiss nicht früher überprüft, nachdem die Bewertungen kamen?"
+    ]
+   },
+   "zusammenfassung": "Ein Imbiss von Cans Vater wird mit schlechten Bewertungen überschüttet, was ihn zum Verkauf des Ladens veranlasst. Robin gesteht, dass er die Bewertungen als Demo-Modus für sein Referat über Fake-Bewertungen verwendet hat. Er entschuldigt sich in einem peinlichen Video, das aber viral geht, und verspricht, dass der Imbiss den besten Döner der Stadt hat.",
+   "anweisungen": [
+    "Zeile 0: Beginne mit einem spannenderen Einstieg, der die Dringlichkeit der Situation verdeutlicht (z.B. 'Cans Vater stand kurz vor dem Nervenzusammenbruch').",
+    "Zeile 17: Überarbeite die Szene mit dem Referat. Reduziere die Anzahl der Fake-Bewertungen, die Robin schreiben musste, oder finde eine glaubwürdigere Begründung für die Aufgabe.",
+    "Zeile 23: Gib Robin eine aktivere Rolle bei der Schadensbegrenzung. Lass ihn beispielsweise proaktiv versuchen, die Bewertungen zu melden oder seinen Vater zu unterstützen.",
+    "Zeile 24: Verbessere den Dialog, um ihn natürlicher und witziger zu gestalten. Lass Kiki einen sarkastischen Kommentar abgeben, der die Peinlichkeit der Situation hervorhebt.",
+    "Zeile 28: Erweitere das Ende. Zeige, wie die Situation nach den neuen Bewertungen weitergeht. Gibt es eine Auflösung? Wird der Imbiss gerettet? Was lernt Robin daraus?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 359.3
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 6,
-   "logik": 5,
-   "figuren": 5,
-   "konflikt": 7,
-   "dialog": 5,
-   "wendung": 6,
-   "ende": 6,
-   "straffheit": 7
+   "hook": 4.0,
+   "logik": 5.0,
+   "figuren": 6.0,
+   "konflikt": 6.5,
+   "dialog": 5.0,
+   "wendung": 6.0,
+   "ende": 4.5,
+   "straffheit": 6.5
   },
-  "gesamt": 5.8,
+  "gesamt": 5.33,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
-  "modell_noten": {
-   "hook": 6,
-   "logik": 5,
-   "figuren": 5,
-   "konflikt": 7,
-   "dialog": 5,
-   "wendung": 6,
-   "ende": 6,
-   "straffheit": 7
-  },
-  "modell_urteil": "ueberarbeiten",
-  "abzuege": [],
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 6.05,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Dreißig Ein-Stern-Bewertungen über Nacht.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und langweilig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ein Bot mit Rechtschreibschwäche.",
+      "kriterium": "logik",
+      "problem": "Es ist unwahrscheinlich, dass ein Bot absichtlich falsche Rechtschreibung verwendet.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Ein Entschuldigungsvideo von dir? Das wird so peinlich, das geht garantiert viral.",
+      "kriterium": "dialog",
+      "problem": "Dieser Dialog klingt nicht wie eine echte 17-jährige Person.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte eine gute Note in seinem Referat und hat dabei nicht an die Konsequenzen gedacht.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen, was zu einer Krise führt. Can und Kiki helfen Robin, die Situation zu lösen, indem sie Robin dazu bringen, ein Entschuldigungsvideo zu machen, das auch den Imbiss promotet.",
+    "anweisungen": [
+     "Verändere die Einleitung, um die Geschichte interessanter zu machen.",
+     "Kläre die Logik des Bots mit der falschen Rechtschreibung auf.",
+     "Passe den Dialog an, um ihn realistischer zu gestalten.",
+     "Füge mehr Konflikte und Spannungen zwischen den Figuren hinzu.",
+     "Verstärke die Pointe am Ende, um einen größeren Einfluss auf den Zuschauer zu haben."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 212.5
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "5 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 0,
+      "Zitat": "Dreißig Ein-Stern-Bewertungen über Nacht.",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist zu trocken und wenig fesselnd. Es fehlt ein Element der Spannung oder Neugier.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Fake-Bewertungen erkennen. Ich musste Beispiele schreiben.",
+      "kriterium": "logik",
+      "problem": "Es ist unplausibel, dass ein Schüler für ein Referat dreißig Fake-Bewertungen schreiben muss. Das wirkt konstruiert.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Dann lösch ich alles.",
+      "kriterium": "figuren",
+      "problem": "Robins Reaktion wirkt zu passiv. Er scheint sich nicht wirklich für die Konsequenzen seiner Handlung zu sorgen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Ein Entschuldigungsvideo von dir? Das wird so peinlich.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist etwas steif und unnatürlich. Die Reaktionen wirken nicht authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Zweihundert neue Bewertungen.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es bleibt offen, was die neuen Bewertungen bedeuten und wie die Situation sich weiterentwickelt.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Imbiss wird mit negativen Bewertungen überschüttet, die sich als Fake-Bewertungen herausstellen.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte eine Eins für sein Referat und hat dafür Fake-Bewertungen erstellt, die er dann versehentlich auf den Imbiss seines Freundes angewendet hat.",
+     "wendung": "Die Fake-Bewertungen stammen von Robin, der sie für sein Referat erstellt hat und dabei versehentlich den Imbiss seines Freundes belastet hat.",
+     "offene_fragen": [
+      "Warum hat Robin den Demo-Modus nicht deutlicher gekennzeichnet?",
+      "Warum hat Can den Imbiss nicht früher überprüft, nachdem die Bewertungen kamen?"
+     ]
+    },
+    "zusammenfassung": "Ein Imbiss von Cans Vater wird mit schlechten Bewertungen überschüttet, was ihn zum Verkauf des Ladens veranlasst. Robin gesteht, dass er die Bewertungen als Demo-Modus für sein Referat über Fake-Bewertungen verwendet hat. Er entschuldigt sich in einem peinlichen Video, das aber viral geht, und verspricht, dass der Imbiss den besten Döner der Stadt hat.",
+    "anweisungen": [
+     "Zeile 0: Beginne mit einem spannenderen Einstieg, der die Dringlichkeit der Situation verdeutlicht (z.B. 'Cans Vater stand kurz vor dem Nervenzusammenbruch').",
+     "Zeile 17: Überarbeite die Szene mit dem Referat. Reduziere die Anzahl der Fake-Bewertungen, die Robin schreiben musste, oder finde eine glaubwürdigere Begründung für die Aufgabe.",
+     "Zeile 23: Gib Robin eine aktivere Rolle bei der Schadensbegrenzung. Lass ihn beispielsweise proaktiv versuchen, die Bewertungen zu melden oder seinen Vater zu unterstützen.",
+     "Zeile 24: Verbessere den Dialog, um ihn natürlicher und witziger zu gestalten. Lass Kiki einen sarkastischen Kommentar abgeben, der die Peinlichkeit der Situation hervorhebt.",
+     "Zeile 28: Erweitere das Ende. Zeige, wie die Situation nach den neuen Bewertungen weitergeht. Gibt es eine Auflösung? Wird der Imbiss gerettet? Was lernt Robin daraus?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 359.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.05",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
+   "5 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
-    "zeilen": "07-09",
-    "kriterium": "logik",
-    "problem": "Die negativen Bewertungen sind sehr spezifisch und könnten Verdacht erregen.",
+    "zeile": 1,
+    "zitat": "Dreißig Ein-Stern-Bewertungen über Nacht.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und langweilig.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "17-21",
-    "kriterium": "figuren",
-    "problem": "Robin handelt sehr unüberlegt und egoistisch, was für sein Alter und seine Freundschaft mit Can untypisch ist.",
-    "schwere": "schwer"
+    "zeile": 11,
+    "zitat": "Ein Bot mit Rechtschreibschwäche.",
+    "kriterium": "logik",
+    "problem": "Es ist unwahrscheinlich, dass ein Bot absichtlich falsche Rechtschreibung verwendet.",
+    "schwere": "leicht"
    },
    {
-    "zeilen": "24-27",
+    "zeile": 24,
+    "zitat": "Ein Entschuldigungsvideo von dir? Das wird so peinlich, das geht garantiert viral.",
     "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Can und Robin in diesen Zeilen klingt nicht sehr realistisch.",
-    "schwere": "leicht"
+    "problem": "Dieser Dialog klingt nicht wie eine echte 17-jährige Person.",
+    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen.",
+   "was_ist_passiert": "Ein Imbiss wird mit negativen Bewertungen überschüttet, die sich als Fake-Bewertungen herausstellen.",
    "wer_ist_verantwortlich": "Robin",
-   "motiv": "Robin wollte eine gute Note in seinem Referat und hat dabei nicht an die Auswirkungen seiner Handlungen gedacht.",
-   "wendung": "keine",
-   "offene_fragen": []
+   "motiv": "Robin wollte eine Eins für sein Referat und hat dafür Fake-Bewertungen erstellt, die er dann versehentlich auf den Imbiss seines Freundes angewendet hat.",
+   "wendung": "Die Fake-Bewertungen stammen von Robin, der sie für sein Referat erstellt hat und dabei versehentlich den Imbiss seines Freundes belastet hat.",
+   "offene_fragen": [
+    "Warum hat Robin den Demo-Modus nicht deutlicher gekennzeichnet?",
+    "Warum hat Can den Imbiss nicht früher überprüft, nachdem die Bewertungen kamen?"
+   ]
   },
-  "zusammenfassung": "Robin hat aus Versehen negative Fake-Bewertungen für den Imbiss seines besten Freundes Can hinterlassen, was zu einer Krise führt. Can und Kiki helfen Robin, die Situation zu lösen und den Schaden wiedergutzumachen.",
+  "zusammenfassung": "Ein Imbiss von Cans Vater wird mit schlechten Bewertungen überschüttet, was ihn zum Verkauf des Ladens veranlasst. Robin gesteht, dass er die Bewertungen als Demo-Modus für sein Referat über Fake-Bewertungen verwendet hat. Er entschuldigt sich in einem peinlichen Video, das aber viral geht, und verspricht, dass der Imbiss den besten Döner der Stadt hat.",
   "anweisungen": [
-   "In Zeile 7-9 sollte der Konflikt zwischen den Bewertungen und der Realität klarer herausgestellt werden.",
-   "In Zeile 17-21 sollte Robins Motiv und Handeln klarer motiviert werden, um seine Entscheidungen verständlicher zu machen.",
-   "In Zeile 24-27 sollte der Dialog zwischen Can und Robin überarbeitet werden, um realistisch und überzeugender zu klingen.",
-   "Es wäre hilfreich, wenn Robin in einer früheren Szene mehr Zweifel an seinen Handlungen hätte, um seine spätere Reue glaubwürdiger zu machen.",
-   "Es könnte eine zusätzliche Szene geben, in der Can und Kiki überlegen, wie sie Robin helfen können, um die Freundschaft zwischen den Charakteren zu stärken."
-  ],
-  "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 205.2
+   "Verändere die Einleitung, um die Geschichte interessanter zu machen.",
+   "Kläre die Logik des Bots mit der falschen Rechtschreibung auf.",
+   "Passe den Dialog an, um ihn realistischer zu gestalten.",
+   "Füge mehr Konflikte und Spannungen zwischen den Figuren hinzu.",
+   "Verstärke die Pointe am Ende, um einen größeren Einfluss auf den Zuschauer zu haben.",
+   "Zeile 0: Beginne mit einem spannenderen Einstieg, der die Dringlichkeit der Situation verdeutlicht (z.B. 'Cans Vater stand kurz vor dem Nervenzusammenbruch').",
+   "Zeile 17: Überarbeite die Szene mit dem Referat. Reduziere die Anzahl der Fake-Bewertungen, die Robin schreiben musste, oder finde eine glaubwürdigere Begründung für die Aufgabe.",
+   "Zeile 23: Gib Robin eine aktivere Rolle bei der Schadensbegrenzung. Lass ihn beispielsweise proaktiv versuchen, die Bewertungen zu melden oder seinen Vater zu unterstützen.",
+   "Zeile 24: Verbessere den Dialog, um ihn natürlicher und witziger zu gestalten. Lass Kiki einen sarkastischen Kommentar abgeben, der die Peinlichkeit der Situation hervorhebt.",
+   "Zeile 28: Erweitere das Ende. Zeige, wie die Situation nach den neuen Bewertungen weitergeht. Gibt es eine Auflösung? Wird der Imbiss gerettet? Was lernt Robin daraus?"
+  ]
  },
- "werkstatt_lauf": "6"
+ "werkstatt_lauf": "8"
 }

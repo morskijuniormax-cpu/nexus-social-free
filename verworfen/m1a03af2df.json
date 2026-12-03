@@ -145,26 +145,26 @@
   {
    "noten": {
     "hook": 6,
-    "logik": 6,
-    "figuren": 7,
-    "konflikt": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
     "dialog": 6,
-    "wendung": 7,
-    "ende": 7,
-    "straffheit": 8
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
    },
-   "gesamt": 6.56,
+   "gesamt": 5.56,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
-    "logik": 6,
-    "figuren": 7,
-    "konflikt": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
     "dialog": 6,
-    "wendung": 7,
-    "ende": 7,
-    "straffheit": 8
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
@@ -172,108 +172,368 @@
    "code_hinweise": [],
    "maengel": [
     {
-     "zeilen": "07-09",
-     "kriterium": "logik",
-     "problem": "Es ist unklar, wie Jonas die Choreografie der Talentshow kennen konnte.",
+     "zeile": 1,
+     "zitat": "Ich hasse Lea. Das hast du an die ganze Klasse geschickt, Mia!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird sehr plötzlich und ohne Vorwarnung eingeleitet.",
      "schwere": "mittel"
     },
     {
-     "zeilen": "13-16",
-     "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Mia und Jonas in diesen Zeilen ist etwas gezwungen und unnatürlich.",
+     "zeile": 13,
+     "zitat": "Letzter Dienstag. Meine echte Nachricht: Ich hasse Mathe. Lea erklärt es mir morgen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia ihre echte Nachricht erst jetzt zeigt und nicht früher.",
      "schwere": "leicht"
     },
     {
-     "zeilen": "21-23",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen Jonas und den anderen beiden Figuren wird zu schnell beigelegt und es fehlt eine gewisse Intensität.",
+     "zeile": 21,
+     "zitat": "Und dafür machst du Mia vor der ganzen Schule fertig?",
+     "kriterium": "figuren",
+     "problem": "Leas Frage klingt sehr dramatisch und übertrieben, obwohl sie bis dahin nicht besonders emotional war.",
      "schwere": "mittel"
     }
    ],
+   "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Lea hat eine Nachricht von Mia erhalten, in der sie gehasst wird, was zu einem Streit zwischen Mia und Jonas führt, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat.",
+    "was_ist_passiert": "Jonas hat eine gefälschte Nachricht an die ganze Klasse geschickt, in der Mia Lea hasst.",
     "wer_ist_verantwortlich": "Jonas",
     "motiv": "Geld",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Lea ist wütend, weil sie eine Nachricht von Mia erhalten hat, in der sie gehasst wird. Mia und Jonas streiten sich darüber, wer die Nachricht geschickt hat, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat, um an Geld zu kommen.",
+   "zusammenfassung": "Lea ist wütend, weil sie eine Nachricht von Mia erhalten hat, in der sie gehasst wird. Mia und Jonas streiten sich darüber, wer die Nachricht geschickt hat. Es stellt sich heraus, dass Jonas die Nachricht gefälscht hat, um an Geld zu kommen.",
    "anweisungen": [
-    "In Zeile 7-9 sollte klarer gemacht werden, wie Jonas an die Choreografie gekommen ist.",
-    "Der Dialog zwischen Mia und Jonas in Zeile 13-16 sollte natürlicher und flüssiger gestaltet werden.",
-    "In Zeile 21-23 sollte der Konflikt zwischen Jonas und den anderen beiden Figuren intensiver und länger ausgearbeitet werden, um die Geschichte spannender zu gestalten.",
-    "Es wäre hilfreich, wenn die Motivation von Jonas für seine Tat etwas klarer herausgearbeitet würde.",
-    "Eine zusätzliche Wendung oder Überraschung am Ende der Geschichte würde die Geschichte abrunden und interessanter machen."
+    "In Zeile 1 den Konflikt langsamer aufbauen, z.B. indem Lea erst fragt, wer die Nachricht geschickt hat.",
+    "In Zeile 13 den Grund dafür erläutern, warum Mia ihre echte Nachricht erst jetzt zeigt.",
+    "In Zeile 21 Leas Frage weniger dramatisch formulieren, um ihre Charakterentwicklung glaubwürdiger zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 201.5
+   "dauer_s": 202.0
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 1,
+     "Zitat": "Ich hasse Lea. Das hast du",
+     "kriterium": "dialog",
+     "problem": "Der erste Dialog ist zu aggressiv und ohne Kontext. Es wirkt übertrieben und unnatürlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Die fünfhundert Euro holen wir",
+     "kriterium": "logik",
+     "problem": "Die Motivation für Jonas' Handlungen ist schwach. Warum ist 500 Euro so wichtig, dass er seine Freunde verraten würde? Es wirkt unmotiviert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Letzter Dienstag. Mia legt",
+     "kriterium": "straffheit",
+     "problem": "Die Erzähler-Einmischung in Zeile 12 ist unnötig und unterbricht den Fluss des Dialogs. Es ist eine billige Lösung, um Informationen zu vermitteln.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Chill mal. Jeder kann",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort wirkt unpassend und abweisend. Es verstärkt den negativen Eindruck von ihm, ohne die Situation zu verbessern.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Hab ich nicht. Keine Sekunde",
+     "kriterium": "figuren",
+     "problem": "Leas plötzliche Veränderung von Wut zu Neutralität wirkt unlogisch und nicht charaktergetreu. Es fehlt eine glaubwürdige Entwicklung.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Hättet ihr Jonas noch eine",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und lässt den Zuschauer mit einer unbefriedigenden Frage zurück. Es fehlt eine klare Auflösung des Konflikts.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia wird fälschlicherweise beschuldigt, eine hasserfüllte Nachricht an die Klasse geschickt zu haben, was zu einem Konflikt zwischen den drei Freunden führt.",
+    "wer_ist_verantwortlich": "Jonas hat die Nachricht gefälscht und sie so aussehen lassen, als wäre sie von Mia. Er hat auch das Handy seines Bruders geschrottet, um Geld zu bekommen.",
+    "motiv": "Jonas wollte die Mathehausaufgaben von Mia und brauchte Geld von seinem Bruder.",
+    "wendung": "Die Enthüllung, dass Jonas die Nachricht gefälscht hat und dass die Klasse den Gruppencall mitverfolgt hat, ist die überraschende Wendung.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lea beschuldigt Mia, eine hasserfüllte Nachricht an die Klasse geschickt zu haben, was ihre Talentshow-Proben gefährdet. Es stellt sich heraus, dass Jonas die Nachricht gefälscht hat, um an Mias Mathehausaufgaben zu gelangen und Geld von seinem Bruder zu bekommen. Am Ende enthüllt Mia, dass die Klasse den Gruppencall mitverfolgt hat und Jonas' Plan gescheitert ist.",
+   "anweisungen": [
+    "Zeile 1: Ändere den ersten Dialog, um ihn weniger aggressiv und kontextbezogener zu gestalten. Beginne mit einer Frage oder einem Hinweis auf das Problem.",
+    "Zeile 6: Gib Jonas einen stärkeren Motivationsgrund für seine Handlungen. Erkläre, warum 500 Euro so wichtig sind.",
+    "Zeile 12: Entferne die Erzähler-Einmischung und lasse Mia die Informationen im Dialog vermitteln.",
+    "Zeile 16: Überarbeite Jonas' Antwort, um sie weniger abweisend und konstruktiver zu gestalten.",
+    "Zeile 25: Entwickle Leas Charakterentwicklung glaubwürdiger. Zeige, wie sie ihre Wut überwindet und sich neutral verhält.",
+    "Zeile 28: Erweitere das Ende, um eine klare Auflösung des Konflikts zu bieten und dem Zuschauer eine befriedigende Antwort zu geben."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 366.0
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 6,
-   "logik": 6,
-   "figuren": 7,
-   "konflikt": 6,
-   "dialog": 6,
-   "wendung": 7,
-   "ende": 7,
-   "straffheit": 8
+   "hook": 5.5,
+   "logik": 5.0,
+   "figuren": 5.0,
+   "konflikt": 7.0,
+   "dialog": 6.0,
+   "wendung": 5.0,
+   "ende": 5.0,
+   "straffheit": 6.5
   },
-  "gesamt": 6.56,
+  "gesamt": 5.51,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
-  "modell_noten": {
-   "hook": 6,
-   "logik": 6,
-   "figuren": 7,
-   "konflikt": 6,
-   "dialog": 6,
-   "wendung": 7,
-   "ende": 7,
-   "straffheit": 8
-  },
-  "modell_urteil": "ueberarbeiten",
-  "abzuege": [],
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.56,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Ich hasse Lea. Das hast du an die ganze Klasse geschickt, Mia!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt wird sehr plötzlich und ohne Vorwarnung eingeleitet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Letzter Dienstag. Meine echte Nachricht: Ich hasse Mathe. Lea erklärt es mir morgen.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Mia ihre echte Nachricht erst jetzt zeigt und nicht früher.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Und dafür machst du Mia vor der ganzen Schule fertig?",
+      "kriterium": "figuren",
+      "problem": "Leas Frage klingt sehr dramatisch und übertrieben, obwohl sie bis dahin nicht besonders emotional war.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat eine gefälschte Nachricht an die ganze Klasse geschickt, in der Mia Lea hasst.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Geld",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lea ist wütend, weil sie eine Nachricht von Mia erhalten hat, in der sie gehasst wird. Mia und Jonas streiten sich darüber, wer die Nachricht geschickt hat. Es stellt sich heraus, dass Jonas die Nachricht gefälscht hat, um an Geld zu kommen.",
+    "anweisungen": [
+     "In Zeile 1 den Konflikt langsamer aufbauen, z.B. indem Lea erst fragt, wer die Nachricht geschickt hat.",
+     "In Zeile 13 den Grund dafür erläutern, warum Mia ihre echte Nachricht erst jetzt zeigt.",
+     "In Zeile 21 Leas Frage weniger dramatisch formulieren, um ihre Charakterentwicklung glaubwürdiger zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 202.0
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 5.46,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 1,
+      "Zitat": "Ich hasse Lea. Das hast du",
+      "kriterium": "dialog",
+      "problem": "Der erste Dialog ist zu aggressiv und ohne Kontext. Es wirkt übertrieben und unnatürlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Die fünfhundert Euro holen wir",
+      "kriterium": "logik",
+      "problem": "Die Motivation für Jonas' Handlungen ist schwach. Warum ist 500 Euro so wichtig, dass er seine Freunde verraten würde? Es wirkt unmotiviert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Letzter Dienstag. Mia legt",
+      "kriterium": "straffheit",
+      "problem": "Die Erzähler-Einmischung in Zeile 12 ist unnötig und unterbricht den Fluss des Dialogs. Es ist eine billige Lösung, um Informationen zu vermitteln.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Chill mal. Jeder kann",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort wirkt unpassend und abweisend. Es verstärkt den negativen Eindruck von ihm, ohne die Situation zu verbessern.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Hab ich nicht. Keine Sekunde",
+      "kriterium": "figuren",
+      "problem": "Leas plötzliche Veränderung von Wut zu Neutralität wirkt unlogisch und nicht charaktergetreu. Es fehlt eine glaubwürdige Entwicklung.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Hättet ihr Jonas noch eine",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und lässt den Zuschauer mit einer unbefriedigenden Frage zurück. Es fehlt eine klare Auflösung des Konflikts.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia wird fälschlicherweise beschuldigt, eine hasserfüllte Nachricht an die Klasse geschickt zu haben, was zu einem Konflikt zwischen den drei Freunden führt.",
+     "wer_ist_verantwortlich": "Jonas hat die Nachricht gefälscht und sie so aussehen lassen, als wäre sie von Mia. Er hat auch das Handy seines Bruders geschrottet, um Geld zu bekommen.",
+     "motiv": "Jonas wollte die Mathehausaufgaben von Mia und brauchte Geld von seinem Bruder.",
+     "wendung": "Die Enthüllung, dass Jonas die Nachricht gefälscht hat und dass die Klasse den Gruppencall mitverfolgt hat, ist die überraschende Wendung.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lea beschuldigt Mia, eine hasserfüllte Nachricht an die Klasse geschickt zu haben, was ihre Talentshow-Proben gefährdet. Es stellt sich heraus, dass Jonas die Nachricht gefälscht hat, um an Mias Mathehausaufgaben zu gelangen und Geld von seinem Bruder zu bekommen. Am Ende enthüllt Mia, dass die Klasse den Gruppencall mitverfolgt hat und Jonas' Plan gescheitert ist.",
+    "anweisungen": [
+     "Zeile 1: Ändere den ersten Dialog, um ihn weniger aggressiv und kontextbezogener zu gestalten. Beginne mit einer Frage oder einem Hinweis auf das Problem.",
+     "Zeile 6: Gib Jonas einen stärkeren Motivationsgrund für seine Handlungen. Erkläre, warum 500 Euro so wichtig sind.",
+     "Zeile 12: Entferne die Erzähler-Einmischung und lasse Mia die Informationen im Dialog vermitteln.",
+     "Zeile 16: Überarbeite Jonas' Antwort, um sie weniger abweisend und konstruktiver zu gestalten.",
+     "Zeile 25: Entwickle Leas Charakterentwicklung glaubwürdiger. Zeige, wie sie ihre Wut überwindet und sich neutral verhält.",
+     "Zeile 28: Erweitere das Ende, um eine klare Auflösung des Konflikts zu bieten und dem Zuschauer eine befriedigende Antwort zu geben."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 366.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.46",
+   "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
-    "zeilen": "07-09",
-    "kriterium": "logik",
-    "problem": "Es ist unklar, wie Jonas die Choreografie der Talentshow kennen konnte.",
+    "zeile": 1,
+    "zitat": "Ich hasse Lea. Das hast du an die ganze Klasse geschickt, Mia!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird sehr plötzlich und ohne Vorwarnung eingeleitet.",
     "schwere": "mittel"
    },
    {
-    "zeilen": "13-16",
-    "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Mia und Jonas in diesen Zeilen ist etwas gezwungen und unnatürlich.",
+    "zeile": 13,
+    "zitat": "Letzter Dienstag. Meine echte Nachricht: Ich hasse Mathe. Lea erklärt es mir morgen.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Mia ihre echte Nachricht erst jetzt zeigt und nicht früher.",
     "schwere": "leicht"
    },
    {
-    "zeilen": "21-23",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt zwischen Jonas und den anderen beiden Figuren wird zu schnell beigelegt und es fehlt eine gewisse Intensität.",
+    "zeile": 21,
+    "zitat": "Und dafür machst du Mia vor der ganzen Schule fertig?",
+    "kriterium": "figuren",
+    "problem": "Leas Frage klingt sehr dramatisch und übertrieben, obwohl sie bis dahin nicht besonders emotional war.",
     "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Lea hat eine Nachricht von Mia erhalten, in der sie gehasst wird, was zu einem Streit zwischen Mia und Jonas führt, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat.",
-   "wer_ist_verantwortlich": "Jonas",
-   "motiv": "Geld",
-   "wendung": "keine",
+   "was_ist_passiert": "Mia wird fälschlicherweise beschuldigt, eine hasserfüllte Nachricht an die Klasse geschickt zu haben, was zu einem Konflikt zwischen den drei Freunden führt.",
+   "wer_ist_verantwortlich": "Jonas hat die Nachricht gefälscht und sie so aussehen lassen, als wäre sie von Mia. Er hat auch das Handy seines Bruders geschrottet, um Geld zu bekommen.",
+   "motiv": "Jonas wollte die Mathehausaufgaben von Mia und brauchte Geld von seinem Bruder.",
+   "wendung": "Die Enthüllung, dass Jonas die Nachricht gefälscht hat und dass die Klasse den Gruppencall mitverfolgt hat, ist die überraschende Wendung.",
    "offene_fragen": []
   },
-  "zusammenfassung": "Lea ist wütend, weil sie eine Nachricht von Mia erhalten hat, in der sie gehasst wird. Mia und Jonas streiten sich darüber, wer die Nachricht geschickt hat, bis Mia herausfindet, dass Jonas die Nachricht gefälscht hat, um an Geld zu kommen.",
+  "zusammenfassung": "Lea beschuldigt Mia, eine hasserfüllte Nachricht an die Klasse geschickt zu haben, was ihre Talentshow-Proben gefährdet. Es stellt sich heraus, dass Jonas die Nachricht gefälscht hat, um an Mias Mathehausaufgaben zu gelangen und Geld von seinem Bruder zu bekommen. Am Ende enthüllt Mia, dass die Klasse den Gruppencall mitverfolgt hat und Jonas' Plan gescheitert ist.",
   "anweisungen": [
-   "In Zeile 7-9 sollte klarer gemacht werden, wie Jonas an die Choreografie gekommen ist.",
-   "Der Dialog zwischen Mia und Jonas in Zeile 13-16 sollte natürlicher und flüssiger gestaltet werden.",
-   "In Zeile 21-23 sollte der Konflikt zwischen Jonas und den anderen beiden Figuren intensiver und länger ausgearbeitet werden, um die Geschichte spannender zu gestalten.",
-   "Es wäre hilfreich, wenn die Motivation von Jonas für seine Tat etwas klarer herausgearbeitet würde.",
-   "Eine zusätzliche Wendung oder Überraschung am Ende der Geschichte würde die Geschichte abrunden und interessanter machen."
-  ],
-  "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-  "dauer_s": 201.5
+   "In Zeile 1 den Konflikt langsamer aufbauen, z.B. indem Lea erst fragt, wer die Nachricht geschickt hat.",
+   "In Zeile 13 den Grund dafür erläutern, warum Mia ihre echte Nachricht erst jetzt zeigt.",
+   "In Zeile 21 Leas Frage weniger dramatisch formulieren, um ihre Charakterentwicklung glaubwürdiger zu gestalten.",
+   "Zeile 1: Ändere den ersten Dialog, um ihn weniger aggressiv und kontextbezogener zu gestalten. Beginne mit einer Frage oder einem Hinweis auf das Problem.",
+   "Zeile 6: Gib Jonas einen stärkeren Motivationsgrund für seine Handlungen. Erkläre, warum 500 Euro so wichtig sind.",
+   "Zeile 12: Entferne die Erzähler-Einmischung und lasse Mia die Informationen im Dialog vermitteln.",
+   "Zeile 16: Überarbeite Jonas' Antwort, um sie weniger abweisend und konstruktiver zu gestalten.",
+   "Zeile 25: Entwickle Leas Charakterentwicklung glaubwürdiger. Zeige, wie sie ihre Wut überwindet und sich neutral verhält.",
+   "Zeile 28: Erweitere das Ende, um eine klare Auflösung des Konflikts zu bieten und dem Zuschauer eine befriedigende Antwort zu geben."
+  ]
  },
- "werkstatt_lauf": "6"
+ "werkstatt_lauf": "8"
 }
