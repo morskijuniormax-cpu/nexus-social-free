@@ -1,0 +1,619 @@
+{
+ "saetze": [
+  "Robin denkt, seine Freunde haben seinen Geburtstag vergessen.",
+  "Warum sagt mir keiner was zu meinem Geburtstag?",
+  "Wir haben was vor, aber das sag ich dir erst später.",
+  "Was? Was habt ihr vor? Sagt es mir doch einfach!",
+  "Du wirst schon sehen, es lohnt sich zu warten.",
+  "Immer diesen Mist! Ihr tut nur so, als würdet ihr mich vergessen!",
+  "Alter, jetzt chill mal. Wir planen was Gutes.",
+  "Nein, tu ich nicht! Ihr flüstert immer nur und lacht, wenn ich reinkomme.",
+  "Bruder, wir haben unsere Gründe. Vertrau uns einfach.",
+  "Okay, jetzt sagt mir endlich, was los ist!",
+  "Wir sind da. Los, rein.",
+  "Was soll das? Hier ist doch nichts!",
+  "Die Location ist kurzfristig ausgefallen, also haben wir improvisiert.",
+  "Die Party ist in Kisten. Cringe.",
+  "Ihr habt doch nicht mal an meine Lieblingskuchen gedacht, oder?",
+  "Digga, natürlich haben wir das.",
+  "Dann beweis es! Zeig mir den Kuchen!",
+  "Der ist in der Kiste da hinten.",
+  "Welche Kiste? Zeigt sie mir!",
+  "Alter, jetzt hör auf zu nerven.",
+  "Nein, ich will den Beweis sehen!",
+  "Okay, okay. Wir zeigen dir die Kiste.",
+  "Wild.",
+  "Das ist nicht mein Lieblingskuchen. Das ist ein normaler Schokokuchen.",
+  "Der Bäcker hatte keinen anderen mehr.",
+  "Ihr habt nicht mal richtig geplant!",
+  "Wir haben unser Bestes versucht, okay?",
+  "Das reicht nicht! Ihr hättet mich einfach fragen können.",
+  "Wir wollten dich überraschen, Bruder.",
+  "Na toll. Überrascht bin ich jetzt. Aber nicht so, wie ihr das wolltet.",
+  "Sorry, dass wir es versucht haben.",
+  "Das war die beste Überraschung aller Zeiten – auch wenn sie schiefging.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "kiki",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "lacht",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geburtstag",
+  "Überraschung",
+  "Missverständnis",
+  "Café",
+  "Freunde",
+  "Improvisation",
+  "Party",
+  "Vertrauen"
+ ],
+ "hashtags": [
+  "#Geburtstag",
+  "#Überraschung",
+  "#Freunde",
+  "#Missverständnis",
+  "#Lustig",
+  "#Jugendliche",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Die Geburtstagsfalle",
+ "stimmung": "lustig",
+ "beschreibung": "Robin glaubt, seine Freunde haben seinen Geburtstag vergessen. Doch die Wahrheit ist anders – und endet in einem Chaos. Werden sie es schaffen, Robin zu überraschen?",
+ "pruef_fehler": [],
+ "woerter": 258,
+ "modus": "story",
+ "besetzung": [
+  "robin",
+  "kiki",
+  "can"
+ ],
+ "idee": "Robin glaubt, seine Freunde vergessen seinen Geburtstag absichtlich. In Wahrheit planen sie etwas, das komplett schiefgeht.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Kiki und Can haben heimlich eine Geburtstagsparty für Robin geplant, aber die Location wurde storniert. Stattdessen wollen sie ihn überraschen, indem sie ihn in ein abgelegenes Café lotsen, wo sie alles vorbereitet haben. Die Kommunikation lief über Kiki's Handy, das Robin nie sieht.\nMOTIVE: Robin will geliebt und beachtet werden; er glaubt, seine Freunde ignorieren ihn absichtlich. Kiki will Robin eine Überraschung bereiten, aber ihre sarkastische Art lässt sie ungeduldig wirken. Can versucht, die Gruppe zusammenzuhalten und Robin zu beruhigen.\nHOOK: \"Robin denkt, seine Freunde haben seinen Geburtstag vergessen.\"\nKONFLIKT: Robin will Anerkennung, Kiki und Can wollen ihn überraschen. Robin steht die Angst vor sozialer Ablehnung im Weg.\nHINWEISE: Kiki sagt: \"Wir haben was vor, aber das sag ich dir erst später.\" Can meint: \"Du wirst schon sehen, es lohnt sich zu warten.\"\nFALSCHE_FAEHRTE: Robin verdächtigt seine Freunde, ihn absichtlich zu ignorieren, weil sie in letzter Zeit oft heimlich tuscheln.\nESKALATION: Robin wird immer aufgeregter und konfrontiert seine Freunde, die aber nicht zugeben können, was sie planen.\nWENDUNG: Als Robin und seine Freunde das Café erreichen, ist es leer – die Partyausstattung liegt noch in Kisten.\nAUFLOESUNG: Kiki sagt: \"Die Location ist kurzfristig ausgefallen, also haben wir improvisiert.\"\nENDE: Robin lacht und sagt: \"Das war die beste Überraschung aller Zeiten – auch wenn sie schiefging.\"\nSTIMMUNG: lustig\nORTE: jugendzimmer, Café",
+ "versuch": 1,
+ "dauer_s": 1840.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 413.5,
+  "dialog_s": 630.2,
+  "lektorat_s": 485.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "772be748f4",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.76,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Okay, jetzt sagt mir endlich, was los ist!",
+     "kriterium": "dialog",
+     "problem": "Robin klingt zu aufgeregt und ungeduldig, was seine Freunde verletzen könnte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Der ist in der Kiste da hinten.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum die Freunde den Kuchen in einer Kiste verstecken.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Ihr habt nicht mal richtig geplant!",
+     "kriterium": "konflikt",
+     "problem": "Robin übertreibt es mit seiner Enttäuschung und verletzt damit seine Freunde.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robins Freunde haben eine Überraschungsparty für ihn organisiert, die jedoch nicht so gelungen ist, wie sie es sich erhofft hatten.",
+    "wer_ist_verantwortlich": "Kiki und Can",
+    "motiv": "Sie wollten Robin überraschen und ihm eine Freude machen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin glaubt, seine Freunde hätten seinen Geburtstag vergessen, doch sie planen eine Überraschungsparty. Als Robin die Party schließlich sieht, ist er enttäuscht, weil sie nicht so gelungen ist, wie er es erwartet hatte. Am Ende lacht er jedoch über die misslungene Überraschung.",
+   "anweisungen": [
+    "In Zeile 10 Robin etwas weniger aufgeregt schreiben, um die Freunde nicht zu verletzen.",
+    "In Zeile 18 den Grund für das Verstecken des Kuchens klarstellen.",
+    "In Zeile 26 Robin seine Enttäuschung weniger heftig ausdrücken lassen, um die Freunde nicht zu verletzen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 416.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 3.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "8 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Warum sagt mir keiner was",
+     "kriterium": "figuren",
+     "problem": "Robins Reaktion wirkt übertrieben und wenig glaubwürdig, wenn er so schnell in Wut gerät.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Was? Was habt ihr vor?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist holprig und wirkt unnatürlich. Die Wiederholung von 'Was?' ist unnötig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Immer diesen Mist!",
+     "kriterium": "konflikt",
+     "problem": "Robins Wutausbruch wirkt ohne Vorbereitung übertrieben und unmotiviert. Es fehlt eine Eskalation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Was soll das?",
+     "kriterium": "logik",
+     "problem": "Die Reaktion von Robin auf die Party in Kisten ist unpassend. Er sollte eher überrascht sein, nicht wütend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Die Party ist in Kisten. Cringe.",
+     "kriterium": "straffheit",
+     "problem": "Der Kommentar von Kiki ist unnötig und lenkt von der Handlung ab. 'Cringe' passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Dann beweis es!",
+     "kriterium": "dialog",
+     "problem": "Die Forderung nach einem Beweis ist überzogen und wirkt kindisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Das ist nicht mein Lieblingskuchen.",
+     "kriterium": "konflikt",
+     "problem": "Der Streit um den Kuchen ist trivial und wenig spannend. Er lenkt von der eigentlichen Botschaft der Geschichte ab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 32,
+     "Zitat": "Das war die beste Überraschung",
+     "kriterium": "ende",
+     "problem": "Das Ende wirkt abrupt und unbefriedigend. Robins plötzliches Lachen wirkt unmotiviert und wenig glaubwürdig.",
+     "schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin wird von seinen Freunden zu einer spontanen Party in Kisten geführt, die nicht seinen Erwartungen entspricht.",
+    "wer_ist_verantwortlich": "Kiki und Can haben die Party organisiert.",
+    "motiv": "Sie wollten Robin überraschen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum haben die Freunde die Location kurzfristig verloren?",
+     "Warum haben sie Robin nicht einfach gefragt, was er sich wünscht?"
+    ]
+   },
+   "zusammenfassung": "Robin fühlt sich ignoriert, weil er denkt, seine Freunde hätten seinen Geburtstag vergessen. Sie organisieren eine spontane Party in Kisten, die Robin enttäuscht, da es nicht seine Lieblingskuchen gibt. Am Ende lacht Robin über die misslungene Überraschung und erkennt, dass es trotz allem eine schöne Geste war.",
+   "anweisungen": [
+    "Zeile 2: Robin sollte nicht sofort traurig sein, sondern eher neugierig fragen, was los ist. Das macht ihn sympathischer.",
+    "Zeile 6: Robyns Wutausbruch sollte durch eine vorherige Szene motiviert werden, in der er das Gefühl hat, ausgeschlossen zu werden.",
+    "Zeile 12: Robin sollte zunächst überrascht sein, als er die Party in Kisten sieht, bevor er sich beschwert.",
+    "Zeile 14: Entferne den Kommentar von Kiki ('Cringe').",
+    "Zeile 24: Der Streit um den Kuchen sollte subtiler dargestellt werden. Robin könnte enttäuscht sein, aber nicht wütend.",
+    "Zeile 32: Das Ende sollte eine Pointe haben, die Robins Lachen erklärt. Zum Beispiel könnte er feststellen, dass seine Freunde ihn trotz allem sehr lieben."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 605.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 6.0,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 2.5,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.87,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.76,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Okay, jetzt sagt mir endlich, was los ist!",
+      "kriterium": "dialog",
+      "problem": "Robin klingt zu aufgeregt und ungeduldig, was seine Freunde verletzen könnte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Der ist in der Kiste da hinten.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum die Freunde den Kuchen in einer Kiste verstecken.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Ihr habt nicht mal richtig geplant!",
+      "kriterium": "konflikt",
+      "problem": "Robin übertreibt es mit seiner Enttäuschung und verletzt damit seine Freunde.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robins Freunde haben eine Überraschungsparty für ihn organisiert, die jedoch nicht so gelungen ist, wie sie es sich erhofft hatten.",
+     "wer_ist_verantwortlich": "Kiki und Can",
+     "motiv": "Sie wollten Robin überraschen und ihm eine Freude machen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin glaubt, seine Freunde hätten seinen Geburtstag vergessen, doch sie planen eine Überraschungsparty. Als Robin die Party schließlich sieht, ist er enttäuscht, weil sie nicht so gelungen ist, wie er es erwartet hatte. Am Ende lacht er jedoch über die misslungene Überraschung.",
+    "anweisungen": [
+     "In Zeile 10 Robin etwas weniger aufgeregt schreiben, um die Freunde nicht zu verletzen.",
+     "In Zeile 18 den Grund für das Verstecken des Kuchens klarstellen.",
+     "In Zeile 26 Robin seine Enttäuschung weniger heftig ausdrücken lassen, um die Freunde nicht zu verletzen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 416.9
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 3.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "8 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Warum sagt mir keiner was",
+      "kriterium": "figuren",
+      "problem": "Robins Reaktion wirkt übertrieben und wenig glaubwürdig, wenn er so schnell in Wut gerät.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Was? Was habt ihr vor?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist holprig und wirkt unnatürlich. Die Wiederholung von 'Was?' ist unnötig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Immer diesen Mist!",
+      "kriterium": "konflikt",
+      "problem": "Robins Wutausbruch wirkt ohne Vorbereitung übertrieben und unmotiviert. Es fehlt eine Eskalation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Was soll das?",
+      "kriterium": "logik",
+      "problem": "Die Reaktion von Robin auf die Party in Kisten ist unpassend. Er sollte eher überrascht sein, nicht wütend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Die Party ist in Kisten. Cringe.",
+      "kriterium": "straffheit",
+      "problem": "Der Kommentar von Kiki ist unnötig und lenkt von der Handlung ab. 'Cringe' passt nicht zum Ton der Geschichte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Dann beweis es!",
+      "kriterium": "dialog",
+      "problem": "Die Forderung nach einem Beweis ist überzogen und wirkt kindisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Das ist nicht mein Lieblingskuchen.",
+      "kriterium": "konflikt",
+      "problem": "Der Streit um den Kuchen ist trivial und wenig spannend. Er lenkt von der eigentlichen Botschaft der Geschichte ab.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 32,
+      "Zitat": "Das war die beste Überraschung",
+      "kriterium": "ende",
+      "problem": "Das Ende wirkt abrupt und unbefriedigend. Robins plötzliches Lachen wirkt unmotiviert und wenig glaubwürdig.",
+      "schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin wird von seinen Freunden zu einer spontanen Party in Kisten geführt, die nicht seinen Erwartungen entspricht.",
+     "wer_ist_verantwortlich": "Kiki und Can haben die Party organisiert.",
+     "motiv": "Sie wollten Robin überraschen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum haben die Freunde die Location kurzfristig verloren?",
+      "Warum haben sie Robin nicht einfach gefragt, was er sich wünscht?"
+     ]
+    },
+    "zusammenfassung": "Robin fühlt sich ignoriert, weil er denkt, seine Freunde hätten seinen Geburtstag vergessen. Sie organisieren eine spontane Party in Kisten, die Robin enttäuscht, da es nicht seine Lieblingskuchen gibt. Am Ende lacht Robin über die misslungene Überraschung und erkennt, dass es trotz allem eine schöne Geste war.",
+    "anweisungen": [
+     "Zeile 2: Robin sollte nicht sofort traurig sein, sondern eher neugierig fragen, was los ist. Das macht ihn sympathischer.",
+     "Zeile 6: Robyns Wutausbruch sollte durch eine vorherige Szene motiviert werden, in der er das Gefühl hat, ausgeschlossen zu werden.",
+     "Zeile 12: Robin sollte zunächst überrascht sein, als er die Party in Kisten sieht, bevor er sich beschwert.",
+     "Zeile 14: Entferne den Kommentar von Kiki ('Cringe').",
+     "Zeile 24: Der Streit um den Kuchen sollte subtiler dargestellt werden. Robin könnte enttäuscht sein, aber nicht wütend.",
+     "Zeile 32: Das Ende sollte eine Pointe haben, die Robins Lachen erklärt. Zum Beispiel könnte er feststellen, dass seine Freunde ihn trotz allem sehr lieben."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 605.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.76",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.98",
+   "8 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Okay, jetzt sagt mir endlich, was los ist!",
+    "kriterium": "dialog",
+    "problem": "Robin klingt zu aufgeregt und ungeduldig, was seine Freunde verletzen könnte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Der ist in der Kiste da hinten.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum die Freunde den Kuchen in einer Kiste verstecken.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Ihr habt nicht mal richtig geplant!",
+    "kriterium": "konflikt",
+    "problem": "Robin übertreibt es mit seiner Enttäuschung und verletzt damit seine Freunde.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robin wird von seinen Freunden zu einer spontanen Party in Kisten geführt, die nicht seinen Erwartungen entspricht.",
+   "wer_ist_verantwortlich": "Kiki und Can haben die Party organisiert.",
+   "motiv": "Sie wollten Robin überraschen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum haben die Freunde die Location kurzfristig verloren?",
+    "Warum haben sie Robin nicht einfach gefragt, was er sich wünscht?"
+   ]
+  },
+  "zusammenfassung": "Robin fühlt sich ignoriert, weil er denkt, seine Freunde hätten seinen Geburtstag vergessen. Sie organisieren eine spontane Party in Kisten, die Robin enttäuscht, da es nicht seine Lieblingskuchen gibt. Am Ende lacht Robin über die misslungene Überraschung und erkennt, dass es trotz allem eine schöne Geste war.",
+  "anweisungen": [
+   "In Zeile 10 Robin etwas weniger aufgeregt schreiben, um die Freunde nicht zu verletzen.",
+   "In Zeile 18 den Grund für das Verstecken des Kuchens klarstellen.",
+   "In Zeile 26 Robin seine Enttäuschung weniger heftig ausdrücken lassen, um die Freunde nicht zu verletzen.",
+   "Zeile 2: Robin sollte nicht sofort traurig sein, sondern eher neugierig fragen, was los ist. Das macht ihn sympathischer.",
+   "Zeile 6: Robyns Wutausbruch sollte durch eine vorherige Szene motiviert werden, in der er das Gefühl hat, ausgeschlossen zu werden.",
+   "Zeile 12: Robin sollte zunächst überrascht sein, als er die Party in Kisten sieht, bevor er sich beschwert.",
+   "Zeile 14: Entferne den Kommentar von Kiki ('Cringe').",
+   "Zeile 24: Der Streit um den Kuchen sollte subtiler dargestellt werden. Robin könnte enttäuscht sein, aber nicht wütend.",
+   "Zeile 32: Das Ende sollte eine Pointe haben, die Robins Lachen erklärt. Zum Beispiel könnte er feststellen, dass seine Freunde ihn trotz allem sehr lieben."
+  ]
+ },
+ "werkstatt_lauf": "9"
+}

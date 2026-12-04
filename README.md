@@ -1,250 +1,401 @@
 # NEXUS Drehbuch-Werkstatt
 
-Autor: Qwen3-14B (Plan mit Nachdenken → Dialog → Lektorat). Richter: Mistral-Nemo-12B + Gemma-3-12B (zwei andere Modellfamilien,
+Autor: Mistral-Small-3.2-24B (Plan → Dialog → Lektorat). Richter: Mistral-Nemo-12B + Gemma-3-12B (Gemma aus einer anderen Familie als der Autor,
 Noten gemittelt; Mängel zählen nur mit wörtlichem Zitat aus dem Drehbuch) + Code-Regeln.
 Freigabe nur bei Gesamtnote ≥ 7,5, keiner Einzelnote unter 6, Logik ≥ 7 und ohne schweren Mangel. Die Produktion
 nimmt das beste freigegebene Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.
 
-**Letzter Lauf 8:** 0 freigegeben, 5 verworfen · **bereit für die Produktion:** 0
+**Letzter Lauf 9:** 0 freigegeben, 8 verworfen · **bereit für die Produktion:** 0
 
 ## Freigegeben – bereit für die Produktion
 
 ## Verworfen im letzten Lauf (mit Begründung)
 
-`m1a03af2df`
-## 43 Sekunden, die alles zerstören
+`c21042985e`
+## Nachsitzen mit Folgen
 
-*Idee:* Eine Sprachnachricht mit Mias Stimme sagt: Ich hasse Lea. Kurz vor dem gemeinsamen Talentshow-Auftritt.  
-*Genre:* Verrat · *Stimmung:* drama · *279 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Zwei zerstrittene Freunde werden beim Nachsitzen zusammen eingesperrt und müssen endlich reden.  
+*Genre:* Freundschaft · *Stimmung:* drama · *270 Wörter* · *Prüfung:* ok · *Fassung:* 1
 
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.51** / 10 → **ueberarbeiten**  
-Spannender Einstieg 5.5 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 5.0 · Interessanter Konflikt 7.0 · Natürliche jugendliche Dialoge 6.0 · Passende, überraschende Wendung 5.0 · Überzeugender Abschluss 5.0 · Keine Wiederholungen oder Füllsätze 6.5  
-- Z. 1 (mittel, konflikt): Der Konflikt wird sehr plötzlich und ohne Vorwarnung eingeleitet.
-- Z. 13 (leicht, logik): Es ist unklar, warum Mia ihre echte Nachricht erst jetzt zeigt und nicht früher.
-- Z. 21 (mittel, figuren): Leas Frage klingt sehr dramatisch und übertrieben, obwohl sie bis dahin nicht besonders emotional war.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.46
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.56** / 10 → **verworfen**  
+Spannender Einstieg 3.5 · Logischer Handlungsablauf 5.5 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 4.5 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 4.0 · Keine Wiederholungen oder Füllsätze 5.0  
+- Z. 1 (mittel, hook): Die Einleitung ist langweilig und uninteressant.
+- Z. 10 (leicht, dialog): Der Dialog klingt nicht authentisch für 17-jährige Jungen.
+- Z. 24 (mittel, ende): Das Ende ist zu abrupt und es bleibt unklar, ob Robin Jonas verzeiht oder nicht.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.32
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“
+- Abzug: 6 Mangel/Mängel ohne wörtliches Zitat gestrichen
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“
+
+*— klassenzimmer —*
+**Erzähler** (neutral): Wir sitzen in der Penne fest – und keiner redet.  
+**Jonas** (wütend): Mann, ich glaub es nicht, dass wir hier festsitzen.  
+**Robin** (nervoes): Digga, das ist doch nicht normal. Warum sind wir hier?  
+**Jonas** (neutral): Keine Ahnung, frag doch den Lehrer. Der hat uns reingesetzt.  
+**Robin** (nervoes): Ich versteh das nicht. Ich hab doch nichts gemacht.  
+**Jonas** (wütend): Klar, als ob ich das glauben würde. Du bist doch immer derjenige, der was anstellt.  
+**Robin** (aufgeregt): Was? Ich? Jetzt warte mal. Ich hab nichts getan!  
+**Jonas** (wütend): Ach nein? Und warum hast du dann meinen Block geklaut?  
+**Robin** (nervoes): Ich hab nichts geklaut. Warum sollte ich das tun?  
+**Jonas** (wütend): Weil du eifersüchtig bist, oder was? Erst klau ich dir Lisa weg, und jetzt das.  
+**Robin** (traurig): Lisa? Was hat Lisa damit zu tun?  
+**Jonas** (wütend): Tu nicht so unschuldig. Ich weiß, dass du sauer bist.  
+**Robin** (aufgeregt): Ich bin nicht sauer. Ich verstehe nur nicht, warum du mir die Schuld gibst.  
+**Jonas** (neutral): Weil deine Hausaufgaben plötzlich alle top sind. Und dann dieses geheimnisvolle Grinsen.  
+**Robin** (nervoes): Ich schwöre, ich hab nichts gemacht. Aber deine Hausaufgaben sind plötzlich besser.  
+**Jonas** (wütend): Ich schaff das alleine, immer schon. Ich brauch keine Hilfe.  
+*— schulhof —*
+**Robin** (nervoes): Und warum hast du dann meine Hausaufgaben in deinem Rucksack?  
+**Jonas** (wütend): Das sind nicht deine Hausaufgaben. Woher hast du den überhaupt?  
+**Robin** (nervoes): Ich hab sie gerade gesehen, als du auf Toilette warst. Das sind meine Aufgaben.  
+**Jonas** (traurig): Okay, okay... Ich hab sie genommen. Ich hatte Angst, durchzufallen.  
+**Robin** (traurig): Und du gibst mir die Schuld? Warum, Jonas?  
+**Jonas** (traurig): Es tut mir leid, Bruder. Ich wollte nicht, dass alle denken, ich bin ein Versager.  
+**Robin** (traurig): Du hättest einfach mit mir reden können.  
+**Jonas** (traurig): Ich weiß. Kannst du mir verzeihen?  
+**Robin** (traurig): Ich weiß nicht, Jonas. Vielleicht.  
+**Erzähler** (neutral): Werden die beiden Freunde je wieder wie früher sein? Folg NEXUS für mehr Storys.  
+
+`04689a047f`
+## <Die Wahrheit kommt raus!>
+
+*Idee:* Eine Klassenkameradin wird ständig ausgelacht. Am Tag der Präsentation dreht sie den Spieß um.  
+*Genre:* Rache · *Stimmung:* drama · *259 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.38** / 10 → **verworfen**  
+Spannender Einstieg 3.5 · Logischer Handlungsablauf 6.0 · Nachvollziehbare Charakterentscheidungen 5.0 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 4.0 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 2.5 · Keine Wiederholungen oder Füllsätze 5.0  
+- Z. 1 (mittel, hook): Die Einleitung ist zu schwach und gibt keine Vorstellung davon, was die Geschichte handeln wird.
+- Z. 12 (leicht, dialog): Mias Dialoge sind zu direkt und sagen dem Zuschauer, was er denken soll, anstatt es ihm zu zeigen.
+- Z. 27 (schwer, ende): Das Ende ist zu offen und gibt dem Zuschauer keine befriedigende Auflösung.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.56
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.2
+- Abzug: straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“
+- Abzug: 7 Mangel/Mängel ohne wörtliches Zitat gestrichen
+- Abzug: straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“
+
+*— klassenzimmer —*
+**Erzähler** (neutral): Heute lacht niemand mehr über mich!" Mia betritt das Klassenzimmer.  
+**Jonas** (frech): Oh, schau mal, die Streberin will uns beeindrucken.  
+**Lea** (lustig): Ja, die denkt, sie ist was Besseres, nur wegen einer guten Note.  
+**Mia** (traurig): Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.  
+**Jonas** (frech): Bruder, du träumst doch.  
+**Mia** (neutral): Wir wissen alle, warum ihr mich auslacht.  
+**Lea** (nervoes): Was laberst du da?  
+**Mia** (neutral): Ihr habt Angst, dass ich euch überhole.  
+*— schulhof —*
+**Mia** (neutral): Meine Präsentation wird alles ändern.  
+**Jonas** (frech): Wallah, die ist komplett durch.  
+**Lea** (lustig): Die denkt, sie kann uns was vormachen.  
+**Mia** (neutral): Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.  
+**Mia** (neutral): Aber wisst ihr was? Ich will gar nicht besser sein. Ich will nur respektiert werden.  
+**Mia** (traurig): Ihr denkt, ich bin dumm, nur weil ich nicht so laut bin wie ihr.  
+**Jonas** (frech): Digga, du bist doch nur neidisch, weil wir beliebt sind.  
+**Lea** (lustig): Ja, die will nur Aufmerksamkeit, weil sie sonst keiner beachtet.  
+**Mia** (wütend): Das ist nicht wahr! Ihr habt keine Ahnung, warum ich das tue.  
+**Jonas** (frech): Ach, erzähl uns doch deine traurige Geschichte, Mia.  
+**Lea** (lustig): Ja, bitte, wir sind ganz Ohr, Streberin.  
+**Mia** (nervös): Ihr werdet schon sehen, wenn ich meine Präsentation halte.  
+**Jonas** (frech): Die denkt echt, sie kann uns beeindrucken. So lächerlich.  
+**Lea** (lustig): Wallah, die ist komplett durch. Die Note wird ein Desaster.  
+**Mia** (neutral): Wir werden sehen, wer am Ende lacht.  
+**Jonas** (wütend): Bruder, du nervst. Halt doch einfach die Klappe.  
+**Lea** (lustig): Ja, die soll mal lieber lernen, statt so einen Quatsch zu labern.  
+**Mia** (neutral): Ihr werdet noch merken, dass ich recht habe.  
+**Erzähler** (neutral): Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?  
+**Erzähler** (neutral): Was hättet ihr gemacht? Folg NEXUS für mehr Storys.  
+
+`1c8f204229`
+## Der große Konzertbetrug
+
+*Idee:* Der beste Kumpel sagt das gemeinsame Konzert ab, weil er krank sei. Am Abend taucht er in einer Story mit jemand anderem auf.  
+*Genre:* Verrat · *Stimmung:* spannung · *298 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.87** / 10 → **verworfen**  
+Spannender Einstieg 4.5 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 6.5  
+- Z. 3 (mittel, dialog): Robin klingt zu misstrauisch, obwohl er Jonas normalerweise gutgläubig ist.
+- Z. 12 (schwer, logik): Jonas' Motiv für die Lüge ist unklar und wenig überzeugend.
+- Z. 23 (mittel, konflikt): Jonas zeigt keine Reue oder Einsicht in die Konsequenzen seiner Lüge.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37
 - Abzug: 6 Mangel/Mängel ohne wörtliches Zitat gestrichen
 
+*— jugendzimmer —*
+**Erzähler** (neutral): Robin, ich kann nicht zum Konzert – ich bin krank." Jonas' Stimme klingt komisch.  
+**Robin** (aufgeregt): Du klingst nicht krank. Bist du sicher, dass du nicht mitkommst?  
+**Jonas** (neutral): Wallah, ich fühl mich echt beschissen. Ich wünschte, ich könnte mit dir gehen, Alter.  
+**Robin** (traurig): Ohne dich ist das Konzert nur halb so cool. Bist du sicher?  
+**Jonas** (neutral): Ja, Bruder. Ich hau mich erstmal hin. Viel Spaß ohne mich.  
+**Robin** (traurig): Okay... hoffe, du fühlst dich bald besser.  
+*— stadt —*
+**Erzähler** (neutral): Stunden später sieht Robin eine Story von Jonas.  
+**Robin** (nervoes): Das ist Jonas! Auf dem Konzert!  
+**Robin** (wuetend): Der Lügner! Ich ruf ihn an.  
+**Jonas** (neutral): Hey, was gibt's?  
+**Robin** (wuetend): Du bist auf dem Konzert! Hast du mich angelogen?  
+**Jonas** (neutral): Ähm... ja. Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?  
+**Robin** (wuetend): Dann geh ich nächstes Mal allein. Viel Spaß mit deiner "kranken" Lüge.  
+**Robin** (wuetend): Wie konntest du mich so verarschen? Ich dachte, wir sind Freunde!  
+**Jonas** (neutral): Komm schon, es ist doch nur ein Konzert. Reg dich nicht so auf.  
+**Robin** (wuetend): Nur ein Konzert? Das war mein erstes Konzert überhaupt! Ich hab mich total drauf gefreut!  
+**Jonas** (neutral): Okay, okay. Es tut mir leid, okay? Ich hab nicht nachgedacht.  
+**Robin** (wuetend): Das ist nicht einfach nur "nicht nachdenken", Jonas. Das ist richtig gemein.  
+**Jonas** (neutral): Was willst du von mir hören? Dass ich ein Arschloch bin? Gut, ich bin ein Arschloch.  
+**Robin** (wuetend): Nein, ich will, dass du verstehst, warum ich sauer bin. Das hier ist nicht cool.  
+**Jonas** (neutral): Ja, ja, ich hab's kapiert. Ich hätte dich nicht anlügen sollen.  
+**Robin** (wuetend): Und was ist mit der Band? Hast du sie getroffen?  
+**Jonas** (neutral): Ja, aber es war nicht so besonders, wie ich dachte.  
+**Robin** (wuetend): Toll. Dann hat sich deine Lüge also gar nicht gelohnt.  
+**Jonas** (neutral): Nein, hat es nicht. Zufrieden?  
+**Robin** (wuetend): Nein, ich bin nicht zufrieden. Aber ich will nicht mehr darüber reden.  
+**Jonas** (neutral): Gut, dann reden wir nicht mehr darüber.  
+**Erzähler** (neutral): Und Jonas? Der steht jetzt da wie ein Depp. Folg NEXUS für mehr Storys.  
+
+`3d3dcbd491`
+## Kikis geheimes Backup
+
+*Idee:* Seit Kiki einen neuen Kumpel hat, fühlt sich Robin komplett ersetzt und spioniert hinterher.  
+*Genre:* Eifersucht · *Stimmung:* spannung · *270 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.93** / 10 → **verworfen**  
+Spannender Einstieg 3.5 · Logischer Handlungsablauf 6.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 4.5 · Überzeugender Abschluss 4.0 · Keine Wiederholungen oder Füllsätze 5.0  
+- Z. 1 (mittel, hook): Die Geschichte fängt mit einer neutralen Beschreibung an, die keine Spannung aufbaut.
+- Z. 10 (mittel, logik): Es ist unklar, warum Kiki nicht mehr mit Robin redet und warum sie Can vertraut.
+- Z. 23 (leicht, dialog): Der Dialog zwischen Kiki und Robin klingt nicht wie echter Slang von 16- bis 18-Jährigen.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.02
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.83
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“
+- Abzug: 7 Mangel/Mängel ohne wörtliches Zitat gestrichen
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“
+
 *— schulhof —*
-**Lea** (wuetend): Ich hasse Lea. Das hast du an die ganze Klasse geschickt, Mia!  
-**Mia** (nervoes): Was? Nein! Ich hab heute noch gar nichts geschickt.  
-**Jonas** (neutral): Ist aber deine Stimme. Hört man sofort.  
-**Lea** (traurig): Drei Monate proben wir für die Talentshow. Und hinter meinem Rücken hasst du mich?  
-**Mia** (traurig): Lea, spiel sie nochmal ab. Bitte.  
-**Jonas** (aufgeregt): Dann tanz halt ich mit dir. Die fünfhundert Euro holen wir trotzdem.  
-**Lea** (nervoes): Moment. Woher kannst du bitte unsere Choreo?  
-**Jonas** (neutral): Ich hab eure Proben gefilmt, schon vergessen? Ich kenn jeden Schritt.  
-**Mia** (nervoes): Hört ihr das? Nach dem Wort hasse rauscht es anders. Da ist ein Schnitt.  
-**Lea** (wuetend): Ernsthaft? Jetzt kommt die KI-Ausrede?  
-**Jonas** (aufgeregt): Ich schwöre, die bringt mittlerweile jeder.  
+**Erzähler** (neutral): Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.  
+**Robin** (aufgeregt): Kiki, was soll das? Erst redest du nicht mehr mit mir, dann hängst du mit Can rum?  
+**Kiki** (neutral): Digga, ich hab zu tun.  
+**Robin** (wuetend): Zu tun? Mit IHM?  
+**Can** (neutral): Robin, chill mal.  
+**Robin** (wuetend): Nein, ich will wissen, was hier läuft!  
+*— wohnzimmer —*
+**Robin** (nervoes): Okay, ich hab’s gesehen. Ihr plant was. Ohne mich.  
+**Kiki** (neutral): Und?  
+**Robin** (traurig): Ich dachte, wir sind ein Team. Aber jetzt vertraust du CAN mehr als mir?  
+**Kiki** (neutral): Ich brauchte jemanden, auf den ich mich verlassen kann.  
+**Robin** (traurig): Und das bin ich nicht?  
+**Can** (neutral): Manchmal muss man Prioritäten setzen, Bruder.  
+**Robin** (wuetend): Prioritäten? Ich will wissen, was los ist!  
+**Kiki** (neutral): Es geht um den Streik. Can ist dabei, weil er nicht kneift.  
+**Robin** (aufgeregt): Ich würde nicht kneifen! Warum denkst du, ich würde das tun?  
+**Kiki** (neutral): Weil ich dich kenne, Robin. Ich wusste, du würdest dich nicht trauen. Deswegen habe ich Can gefragt.  
+**Robin** (traurig): Oh... Es geht nicht um mich, oder?  
+**Kiki** (neutral): Es geht um den Plan.  
+**Robin** (neutral): ...Okay. Ich verstehe. Ich... tut mir leid, Can.  
+**Can** (neutral): Safe.  
+**Robin** (neutral): Kann ich helfen? Aber nur, wenn ihr mich wirklich braucht.  
+**Robin** (aufgeregt): Aber warum hast du mir nichts gesagt? Ich dachte, wir sind Freunde.  
+**Kiki** (neutral): Freunde? Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.  
+**Robin** (wuetend): Das war einmal! Ich bin nicht immer so!  
+**Can** (neutral): Jeder hat seine Grenzen, Robin.  
+**Robin** (traurig): Und meine sind dir zu unsicher, Kiki?  
+**Kiki** (neutral): Es geht nicht um unsicher. Es geht um Verlässlichkeit.  
+**Robin** (nervoes): Und was, wenn ich beweise, dass ich es kann? Dass ich nicht kneife?  
+**Kiki** (neutral): Dann beweis es. Aber nicht für mich, sondern für dich selbst.  
+**Erzähler** (neutral): Wer würde sich in Robins Situation so verhalten? Folg NEXUS für mehr Storys.  
+
+`2350436d46`
+## <Was tun, wenn man Unrecht sieht?>
+
+*Idee:* Jemand sieht, wie ein Mitschüler im Laden etwas einsteckt. Verpetzen oder schweigen?  
+*Genre:* Moralische Entscheidung · *Stimmung:* spannung · *254 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.61** / 10 → **verworfen**  
+Spannender Einstieg 5.0 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 5.5 · Natürliche jugendliche Dialoge 4.0 · Passende, überraschende Wendung 5.0 · Überzeugender Abschluss 3.0 · Keine Wiederholungen oder Füllsätze 5.5  
+- Z. 14 (mittel, wendung): Die Warnung ist plötzlich da, ohne dass vorher angedeutet wurde, dass Lukas erpresst wird.
+- Z. 22 (leicht, logik): Es ist unklar, wie der Erpresser von den Plänen der Freunde erfahren hat.
+- Z. 33 (schwer, ende): Das Ende bricht abrupt ab und gibt keine Auflösung des Konflikts.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.05
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.17
+- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv
+- Abzug: dialog −1 (Code-Prüfung): „safe“ 3-mal – wirkt wie Füllwort
+- Abzug: 7 Mangel/Mängel ohne wörtliches Zitat gestrichen
+- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv
+
+*— stadt —*
+**Erzähler** (neutral): Yo, habt ihr gesehen, wie Lukas da was eingesteckt hat?  
+**Robin** (aufgeregt): Das war doch gerade im Supermarkt! Ein Portemonnaie!  
+**Kiki** (neutral): Der hat's einfach eingesteckt. Klarer Fall.  
+**Can** (neutral): Bruder, lass uns erst checken, was los ist.  
+**Robin** (nervoes): Wir müssen das melden! Das ist Diebstahl!  
+**Kiki** (ironisch): Und dann? Sitzt er im Knast?  
+**Can** (neutral): Safe. Wir reden erst mit ihm.  
 *— klassenzimmer —*
-**Erzähler** (neutral): Große Pause. Mia legt Jonas ihr Handy hin.  
-**Mia** (neutral): Letzter Dienstag. Meine echte Nachricht: Ich hasse Mathe. Lea erklärt es mir morgen.  
-**Lea** (neutral): Gleiche Stimme, gleiches Rauschen. Nur der Rest fehlt.  
-**Mia** (neutral): Die ging an genau eine Person. An dich, Jonas. Du wolltest die Mathe-Hausaufgaben.  
-**Jonas** (nervoes): Chill mal. Jeder kann sich so eine Datei ziehen.  
-**Mia** (neutral): Nein. Sie war nur in unserem Privatchat. Ich hab sie nie weitergeleitet.  
-**Lea** (traurig): Warum, Jonas? Wegen einem Auftritt?  
-**Jonas** (wuetend): Wegen dem Geld! Ich hab das Handy von meinem Bruder geschrottet. Er will bis Freitag Kohle.  
-**Lea** (wuetend): Und dafür machst du Mia vor der ganzen Schule fertig?  
-**Jonas** (nervoes): Nur bis nach der Show. Danach hätte ich alles aufgeklärt.  
-**Mia** (traurig): Aufgeklärt. Nachdem mich meine beste Freundin vor allen gehasst hätte.  
-**Lea** (neutral): Hab ich nicht. Keine Sekunde lang.  
-**Jonas** (nervoes): Was? Du warst doch eben komplett auf hundertachtzig.  
-**Lea** (neutral): Mia hat mich um sechs angerufen. Ich hab nur geguckt, wer sofort ihren Platz will.  
-**Mia** (neutral): Du hast elf Sekunden gebraucht. Und übrigens: Mein Handy ist im Gruppencall. Die Klasse hört mit.  
-**Lea** (aufgeregt): Diesmal ist nichts geschnitten, Jonas.  
-**Erzähler** (neutral): Hättet ihr Jonas noch eine Chance gegeben? Folg NEXUS für mehr Storys.  
+**Robin** (nervoes): Aber er hat gestohlen! Das ist falsch!  
+**Kiki** (neutral): Er war in letzter Zeit total gestresst. Vielleicht hat er Schulden.  
+**Can** (neutral): Kiki hat recht. Wir checken das erst.  
+**Robin** (aufgeregt): Und wenn er's wieder macht? Wir können nicht einfach zuschauen!  
+**Kiki** (ironisch): Cringe. Wir sind keine Bullen.  
+**Erzähler** (neutral): Doch dann taucht ein Typ auf. Mit einer Warnung.  
+**Robin** (nervoes): Okay, das ist wild. Was machen wir jetzt?  
+**Kiki** (neutral): Ich wusste, dass er unschuldig ist. Der Typ hat ihn reingelegt.  
+**Robin** (aufgeregt): Aber wie können wir das beweisen? Wir brauchen Beweise!  
+**Kiki** (ironisch): Klar, Sherlock. Und woher willst du die nehmen?  
+**Can** (neutral): Wir müssen mit Lukas reden. Allein.  
+**Robin** (nervoes): Und wenn er nicht mit uns redet? Was dann?  
+**Kiki** (neutral): Dann müssen wir es selbst herausfinden.  
+**Can** (neutral): Safe. Aber vorsichtig.  
+**Robin** (aufgeregt): Und was ist mit dem Erpresser? Der hat gesagt, wir sollen uns raushalten!  
+**Kiki** (ironisch): Digga, bitte. Der hat Angst, dass wir ihn überführen.  
+**Can** (neutral): Dann geben wir ihm einen Grund dazu.  
+**Robin** (nervoes): Aber wie? Das ist doch gefährlich!  
+**Kiki** (neutral): Nicht, wenn wir schlauer sind als er.  
+**Can** (neutral): Also, was ist der Plan?  
+**Kiki** (ironisch): Wir locken ihn in eine Falle.  
+**Robin** (aufgeregt): Und dann? Rufen wir die Polizei?  
+**Kiki** (neutral): Nein. Wir holen uns die Beweise. Und dann entscheiden wir, was wir tun.  
+**Can** (neutral): Safe. Das klingt nach einem Plan.  
+**Can** (neutral): Dann wissen wir, was zu tun ist.  
+**Erzähler** (neutral): Was hättet ihr gemacht? Folg NEXUS für mehr Storys.  
 
-`m1cad4d0e8`
-## Kiki geht – und verrät es selbst
+`ab3e10e98c`
+## Kiki, die Wetter-Queen
 
-*Idee:* Ein anonymer Post verrät, dass Kiki an eine Flugschule wechselt. Kiki beschuldigt Lea, doch Mia findet heraus, wer es wirklich war.  
-*Genre:* Freundschaft · *Stimmung:* emotional · *273 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Kiki behauptet, sie kann das Wetter vorhersagen, indem sie ihre Brille putzt. Ausgerechnet heute stimmt es.  
+*Genre:* Lustig und absurd · *Stimmung:* lustig · *215 Wörter* · *Prüfung:* ok · *Fassung:* 2
 
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.45** / 10 → **ueberarbeiten**  
-Spannender Einstieg 6.0 · Logischer Handlungsablauf 4.5 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 5.5 · Passende, überraschende Wendung 5.0 · Überzeugender Abschluss 5.5 · Keine Wiederholungen oder Füllsätze 6.5  
-- Z. 15 (mittel, dialog): Kiki reagiert unhöflich auf Mias Versuch, ihr zu helfen.
-- Z. 18 (leicht, konflikt): Lea reagiert übertrieben emotional auf Kikis Verhalten.
-- Z. 25 (schwer, figuren): Kikis Motiv für ihr Verhalten bleibt unklar.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.73
-- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.62** / 10 → **ueberarbeiten**  
+Spannender Einstieg 6.0 · Logischer Handlungsablauf 5.5 · Nachvollziehbare Charakterentscheidungen 6.5 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 4.5 · Überzeugender Abschluss 5.5 · Keine Wiederholungen oder Füllsätze 6.5  
+- Z. 18 (mittel, logik): Kiki gibt vor, magische Fähigkeiten zu haben, um die Wette zu gewinnen, aber es stellt sich heraus, dass sie nur ihre Wetter-App nutzt. Dies ist unlogisch und enttäuscht das Publikum.
+- Z. 22 (leicht, dialog): Kiki gibt zu, dass sie nie behauptet hat, magisch zu sein, aber sie hat Robin und das Publikum glauben lassen, dass sie es ist. Dies ist unehrlich und enttäuscht das Publikum.
+- Z. 25 (mittel, ende): Das Ende der Geschichte ist nur ein Aufruf, mehr Inhalte zu folgen, anstatt eine Pointe oder Entscheidung zu enthalten, die nachwirkt.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.44
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.8
 - Abzug: 7 Mangel/Mängel ohne wörtliches Zitat gestrichen
 
 *— schulhof —*
-**Erzähler** (neutral): Kiki zieht weg. Die ganze Schule weiß es. Nur nicht von ihr.  
-**Kiki** (wuetend): Lea. Ein anonymer Post über meine Flugschule. Rate mal, an wen ich denke.  
-**Lea** (aufgeregt): Was geht ab? Ich hab das eben erst gelesen!  
-**Kiki** (neutral): Du verbreitest jedes Gerücht an dieser Schule.  
-**Lea** (traurig): Gerüchte, ja. Aber nicht über dich. Du bist meine Leute.  
-**Mia** (neutral): Kiki, wem hast du es überhaupt erzählt?  
-**Kiki** (neutral): Niemandem. Ich hab die Zusage erst seit Freitag.  
-**Mia** (nervoes): Der Post kam Montag um 7:12 Uhr. Aus dem Schul-WLAN.  
-**Lea** (aufgeregt): Um 7:12 bin ich nicht mal wach! Frag meine Mutter!  
-**Kiki** (nervoes): Dann war's eben jemand anders. Egal jetzt.  
-**Mia** (neutral): Vor fünf Minuten war es dir nicht egal.  
+**Kiki** (neutral): Digga, Robin, ich schwöre, heute kracht der Regen runter.  
+**Robin** (aufgeregt): Alter, du hast doch gestern auch Regen vorhergesagt, und dann war Sonne!  
+**Kiki** (ironisch): Vielleicht hat deine Brille dich belogen.  
+**Robin** (nervoes): Cringe. Nein, du hast dich einfach vertan.  
+**Kiki** (ironisch): Oder ich hab meine Brille extra belogen, um dich zu testen.  
+**Robin** (aufgeregt): Was? Warum?  
+**Kiki** (neutral): Weil's lustig ist, dich zu verarschen.  
+**Robin** (wuetend): Okay, das ist nicht fair. Ich wette, deine Brille ist nicht mal magisch.  
+**Kiki** (ironisch): Und ich wette, du hast Schiss, zu verlieren.  
+**Robin** (aufgeregt): Deal! Wenn du recht hast, kriegst du mein Pausenbrot eine Woche. Wenn nicht, gibst du mir deine Brille!  
+**Kiki** (neutral): Wild.  
 *— jugendzimmer —*
-**Erzähler** (neutral): Abends klingelt Mia bei Kiki. Lea wartet im Flur.  
-**Mia** (traurig): Montags bist du um sieben immer allein in der Bibliothek. Ich sehe dich da jede Woche.  
-**Kiki** (neutral): Spielst du jetzt Detektivin?  
-**Mia** (neutral): Im Post steht: Wird eh keiner vermissen. So redet nur eine über sich selbst.  
-**Kiki** (traurig): Okay. Ich war's.  
-**Mia** (traurig): Und warum lässt du Lea dafür hängen?  
-**Kiki** (traurig): Weil ich es euch nicht ins Gesicht sagen konnte. Dreimal angefangen, jedes Mal kam nur ein Spruch raus.  
-**Mia** (neutral): Also hast du es einfach passieren lassen.  
-**Kiki** (traurig): Und als Lea vor mir stand, war wütend sein leichter als ehrlich. Cringe, ich weiß.  
-**Lea** (aufgeregt): Ich hab alles gehört! Die Tür war offen!  
-**Kiki** (nervoes): Lea. Sorry. Ehrlich.  
-**Lea** (traurig): Du hast mich vor allen als Petze hingestellt. Das war echt mies.  
-**Lea** (aufgeregt): Aber schlimmer ist, dass du glaubst, dich würde keiner vermissen.  
-**Kiki** (traurig): Ich weiß halt nicht, wie man Tschüss sagt.  
-**Mia** (neutral): Dann üben wir das. Du hast noch drei Monate.  
-**Lea** (aufgeregt): Und du fliegst nirgendwohin ohne eine Abschiedsparty, über die die ganze Schule redet!  
-**Kiki** (neutral): Wild. Ihr seid echt anstrengend. Und danke.  
-**Erzähler** (neutral): Hättet ihr Kiki verziehen? Folg NEXUS für mehr Storys.  
+**Robin** (nervoes): Leute, heute wird's spannend. Kiki sagt, es regnet – wenn nicht, ist ihre Brille meiner!  
+**Robin** (aufgeregt): Ohne Spaß, ich glaub, ich seh schon Wolken!  
+**Kiki** (neutral): Chill, wir warten einfach.  
+**Robin** (nervoes): Boah, es fängt an zu tröpfeln! Ich hab gewonnen!  
+**Kiki** (neutral): Naja, fast.  
+**Robin** (wuetend): Was? Es regnet doch!  
+**Kiki** (neutral): Ich hab nur meine Wetter-App gecheckt, während ich so getan hab, als würde ich meine Brille putzen.  
+**Robin** (wuetend): Alter, das ist Betrug!  
+**Kiki** (ironisch): Du hast einfach zu schnell gewettet.  
+**Robin** (aufgeregt): Aber... das ist trotzdem nicht cool.  
+**Kiki** (neutral): Digga, ich hab nie gesagt, dass ich magisch bin. Du hast das selbst gedacht.  
+**Robin** (lachend): Okay, okay. Das war eigentlich ganz clever. Aber jetzt weiß ich, wie du es machst – nächste Runde geht an mich!  
+**Kiki** (neutral): Das wird interessant.  
+**Erzähler** (neutral): Hättet ihr Kiki durchschaut? Folg NEXUS für mehr Storys.  
 
-`m4c94311fd`
-## Wer hat Can beim Singen gefilmt?
+`772be748f4`
+## Die Geburtstagsfalle
 
-*Idee:* Ein anonymer Account postet ein Video, in dem Can allein in seinem Zimmer singt. Nur Robin und Kiki waren an dem Abend da.  
-*Genre:* Geheimnis · *Stimmung:* lustig · *283 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Robin glaubt, seine Freunde vergessen seinen Geburtstag absichtlich. In Wahrheit planen sie etwas, das komplett schiefgeht.  
+*Genre:* Missverständnis · *Stimmung:* lustig · *258 Wörter* · *Prüfung:* ok · *Fassung:* 1
 
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.85** / 10 → **ueberarbeiten**  
-Spannender Einstieg 5.0 · Logischer Handlungsablauf 5.5 · Nachvollziehbare Charakterentscheidungen 6.0 · Interessanter Konflikt 7.0 · Natürliche jugendliche Dialoge 6.0 · Passende, überraschende Wendung 6.5 · Überzeugender Abschluss 5.0 · Keine Wiederholungen oder Füllsätze 6.5  
-- Z. 1 (mittel, hook): Die Frage ist interessant, aber es fehlt eine klare Einleitung, die den Zuschauer dazu bringt, weiterzuschauen.
-- Z. 13 (leicht, logik): Es ist unklar, warum Robin plötzlich über Hacker redet und wie er auf diese Idee kommt.
-- Z. 25 (mittel, wendung): Die Wendung ist überraschend, aber es fehlt eine logische Verbindung zur vorherigen Handlung.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.61
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.1
-- Abzug: 6 Mangel/Mängel ohne wörtliches Zitat gestrichen
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.87** / 10 → **verworfen**  
+Spannender Einstieg 5.0 · Logischer Handlungsablauf 5.5 · Nachvollziehbare Charakterentscheidungen 6.0 · Interessanter Konflikt 5.0 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 2.5 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 6.0  
+- Z. 10 (mittel, dialog): Robin klingt zu aufgeregt und ungeduldig, was seine Freunde verletzen könnte.
+- Z. 18 (leicht, logik): Es ist unklar, warum die Freunde den Kuchen in einer Kiste verstecken.
+- Z. 26 (mittel, konflikt): Robin übertreibt es mit seiner Enttäuschung und verletzt damit seine Freunde.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.76
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.98
+- Abzug: 8 Mangel/Mängel ohne wörtliches Zitat gestrichen
 
 *— jugendzimmer —*
-**Can** (wuetend): Wer hat mich heimlich beim Singen gefilmt und an die ganze Schule geschickt?  
-**Robin** (aufgeregt): Ohne Spaß, schon dreitausend Aufrufe. Der Account heißt can_singt_live.  
-**Kiki** (neutral): Ehrlich, für den Refrain hätte ich auch geteilt.  
-**Can** (wuetend): Mein Zimmer, Samstag, Zockerabend. Kiki im Sessel, Robin auf der Luftmatratze. Sonst keiner.  
-**Robin** (nervoes): Also einer von uns beiden. Und ich war es nicht.  
-**Robin** (aufgeregt): Kiki hatte die ganze Zeit ihr Handy in der Hand. Nur so gesagt.  
-**Kiki** (neutral): Weil ich mit meinem Vater geschrieben hab. Der hat mich um zehn abgeholt.  
-**Can** (neutral): Stimmt. Um zehn war sie weg.  
-**Robin** (nervoes): Vielleicht hat sie vorher gefilmt. Ist doch egal, wann.  
-**Kiki** (neutral): Ist es nicht. Guck mal auf die Uhr an der Wand im Video.  
-**Can** (nervoes): Halb zwölf. Da war Kiki schon anderthalb Stunden zu Hause.  
+**Erzähler** (neutral): Robin denkt, seine Freunde haben seinen Geburtstag vergessen.  
+**Robin** (traurig): Warum sagt mir keiner was zu meinem Geburtstag?  
+**Kiki** (neutral): Wir haben was vor, aber das sag ich dir erst später.  
+**Robin** (aufgeregt): Was? Was habt ihr vor? Sagt es mir doch einfach!  
+**Can** (neutral): Du wirst schon sehen, es lohnt sich zu warten.  
+**Robin** (wuetend): Immer diesen Mist! Ihr tut nur so, als würdet ihr mich vergessen!  
+**Kiki** (neutral): Alter, jetzt chill mal. Wir planen was Gutes.  
+**Robin** (nervoes): Nein, tu ich nicht! Ihr flüstert immer nur und lacht, wenn ich reinkomme.  
+**Can** (neutral): Bruder, wir haben unsere Gründe. Vertrau uns einfach.  
+**Robin** (aufgeregt): Okay, jetzt sagt mir endlich, was los ist!  
+**Kiki** (neutral): Wir sind da. Los, rein.  
+**Robin** (wuetend): Was soll das? Hier ist doch nichts!  
+**Can** (neutral): Die Location ist kurzfristig ausgefallen, also haben wir improvisiert.  
+**Kiki** (neutral): Die Party ist in Kisten. Cringe.  
+**Robin** (aufgeregt): Ihr habt doch nicht mal an meine Lieblingskuchen gedacht, oder?  
+**Kiki** (neutral): Digga, natürlich haben wir das.  
+**Robin** (wuetend): Dann beweis es! Zeig mir den Kuchen!  
+**Can** (neutral): Der ist in der Kiste da hinten.  
+**Robin** (nervoes): Welche Kiste? Zeigt sie mir!  
+**Kiki** (neutral): Alter, jetzt hör auf zu nerven.  
+**Robin** (aufgeregt): Nein, ich will den Beweis sehen!  
+**Can** (neutral): Okay, okay. Wir zeigen dir die Kiste.  
+**Kiki** (neutral): Wild.  
+**Robin** (traurig): Das ist nicht mein Lieblingskuchen. Das ist ein normaler Schokokuchen.  
+**Can** (neutral): Der Bäcker hatte keinen anderen mehr.  
+**Robin** (wuetend): Ihr habt nicht mal richtig geplant!  
+**Kiki** (neutral): Wir haben unser Bestes versucht, okay?  
+**Robin** (nervoes): Das reicht nicht! Ihr hättet mich einfach fragen können.  
+**Can** (neutral): Wir wollten dich überraschen, Bruder.  
+**Robin** (traurig): Na toll. Überrascht bin ich jetzt. Aber nicht so, wie ihr das wolltet.  
+**Kiki** (neutral): Sorry, dass wir es versucht haben.  
+**Robin** (lacht): Das war die beste Überraschung aller Zeiten – auch wenn sie schiefging.  
+**Erzähler** (neutral): Was hättet ihr gemacht? Folg NEXUS für mehr Storys.  
+
+`e1b0d53292`
+## Jonas' nasse Panik
+
+*Idee:* Der coolste Typ der Schule hat ein Geheimnis: Er kann nicht schwimmen. Morgen ist Schwimmunterricht.  
+*Genre:* Geheimnis · *Stimmung:* lustig · *237 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.54** / 10 → **verworfen**  
+Spannender Einstieg 3.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 5.5 · Natürliche jugendliche Dialoge 4.0 · Passende, überraschende Wendung 4.5 · Überzeugender Abschluss 4.0 · Keine Wiederholungen oder Füllsätze 6.5  
+- Z. 1 (mittel, hook): Die Geschichte fängt sehr neutral an und gibt keinen Grund, weiterzulesen.
+- Z. 5 (leicht, dialog): Kiki spricht hier wie eine Erwachsene und nicht wie eine 17-jährige Katze.
+- Z. 15 (mittel, logik): Es ist unklar, wie Kiki das machen würde und warum Jonas das glauben sollte.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.73
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.34
+- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv
+- Abzug: 7 Mangel/Mängel ohne wörtliches Zitat gestrichen
+
 *— schulhof —*
-**Erzähler** (neutral): Montag auf dem Schulhof. Robin redet seit fünf Minuten über Hacker.  
-**Robin** (aufgeregt): Das war ein Hacker. Die filmen durch Laptopkameras, das weiß jeder.  
-**Kiki** (neutral): Dein Laptop-Hacker filmt genau von da, wo deine Luftmatratze lag, Robin.  
-**Can** (traurig): Robin. Bist du gerade mein bester Freund oder nicht?  
-**Robin** (traurig): Okay. Ich hab gefilmt. Und den Account gemacht.  
-**Can** (wuetend): Warum? Ich hätte dir alles geglaubt!  
-**Robin** (wuetend): Mein Sturz in den Brunnen beim Skaten? Hast du gepostet. Ohne zu fragen.  
-**Can** (nervoes): Das war ein Witz. Das fanden alle lustig.  
-**Robin** (traurig): Alle außer mir. Vierzigtausend Leute haben gelacht. Ich war wochenlang nicht skaten.  
-**Kiki** (neutral): Also solltest du mal spüren, wie sich das anfühlt, Can.  
-**Robin** (neutral): Genau das. Cringe von mir, ich weiß.  
-**Can** (traurig): Fühlt sich richtig mies an. Ich lösch dein Brunnenvideo heute und entschuldige mich öffentlich.  
-**Robin** (nervoes): Und dein Video? Soll ich das auch löschen?  
-**Kiki** (aufgeregt): Bevor ihr irgendwas löscht: Lest mal die Kommentare.  
-**Can** (aufgeregt): Wild. Dreihundert Leute wollen den ganzen Song hören.  
-**Robin** (aufgeregt): Also, soll ich weiterfilmen?  
-**Kiki** (neutral): Nur wenn ihr euch ab jetzt vorher fragt. Beide.  
-**Erzähler** (neutral): Hättet ihr Robin verziehen? Folg NEXUS für mehr Storys.  
-
-`m7489931dc`
-## Die wird eh keiner vermissen
-
-*Idee:* Ein anonymer Post auf Schul-Confessions verrät, dass Kiki nach Hamburg zieht. Kiki beschuldigt Lea vor allen, doch Mia findet heraus, wer den Post wirklich eingeschickt hat.  
-*Genre:* Freundschaft · *Stimmung:* emotional · *284 Wörter* · *Prüfung:* ok · *Fassung:* 1
-
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.61** / 10 → **ueberarbeiten**  
-Spannender Einstieg 5.0 · Logischer Handlungsablauf 4.5 · Nachvollziehbare Charakterentscheidungen 6.0 · Interessanter Konflikt 6.5 · Natürliche jugendliche Dialoge 6.0 · Passende, überraschende Wendung 6.5 · Überzeugender Abschluss 5.0 · Keine Wiederholungen oder Füllsätze 6.5  
-- Z. 6 (mittel, logik): Es ist unklar, warum Kiki den Umzug geheim halten wollte, wenn ihre Mutter den Job erst seit Freitag hat.
-- Z. 15 (leicht, dialog): Es ist unwahrscheinlich, dass Mia den genauen Wortlaut des Posts aus dem Gedächtnis zitieren kann.
-- Z. 25 (mittel, figuren): Es ist untypisch für Kiki, zugeben, dass sie nicht weiß, wie man 'Tschüss' sagt, da sie normalerweise selbstbewusst und sarkastisch ist.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.8
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.41
-- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
-- Abzug: 5 Mangel/Mängel ohne wörtliches Zitat gestrichen
-
-*— schulhof —*
-**Kiki** (wuetend): Wer von euch hat der ganzen Schule erzählt, dass ich wegziehe?  
-**Lea** (aufgeregt): Warte, du ziehst weg? Ich les das gerade zum ersten Mal!  
-**Kiki** (wuetend): Lüg nicht. Es steht auf Schul-Confessions. Da schickst du ständig was ein.  
-**Lea** (traurig): Über Lehrer, ja. Nie über dich. Du bist meine Leute.  
-**Mia** (neutral): Kiki, wer wusste es denn überhaupt?  
-**Kiki** (neutral): Keiner. Meine Mutter hat den Job in Hamburg erst seit Freitag.  
-**Mia** (nervoes): Der Admin ist in meinem Mathekurs. Die Einsendung kam um 7:12 übers Schul-WLAN.  
-**Lea** (aufgeregt): Um 7:12 lieg ich noch im Bett! Frag meinen Bruder.  
-**Kiki** (nervoes): Dann war es halt sonst wer. Mich vermisst doch eh keiner.  
-**Mia** (neutral): Moment. Sag das nochmal.  
-**Lea** (traurig): Lass mal. Alle nennen mich jetzt Petze. Danke, Kiki.  
-*— jugendzimmer —*
-**Erzähler** (neutral): Abends bei Kiki. Lea wartet draußen im Flur.  
-**Mia** (neutral): Montags um sieben sitzt du immer allein in der Bibliothek. Ich seh dich vom Bus aus.  
-**Kiki** (neutral): Und? Da sitzen auch andere.  
-**Mia** (traurig): Der Post endet mit: Die wird eh keiner vermissen. Genau das hast du heute Mittag gesagt.  
-**Kiki** (traurig): Okay. Ich war's. Ich hab es selbst eingeschickt.  
-**Mia** (traurig): Und dann zeigst du vor allen auf Lea?  
-**Kiki** (traurig): Ich wollte es euch sagen. Dreimal. Jedes Mal kam nur ein Spruch raus.  
-**Kiki** (traurig): Und als Lea vor mir stand, war wütend sein einfacher als ehrlich.  
-**Mia** (neutral): Lowkey das Unfairste, was ich je von dir gehört hab.  
-**Lea** (wuetend): Ich hab alles gehört. Die Tür war nicht zu.  
-**Kiki** (nervoes): Lea. Es tut mir leid. Wirklich.  
-**Lea** (wuetend): Die halbe Schule hält mich für ehrenlos.  
-**Lea** (traurig): Aber am schlimmsten ist, dass du glaubst, dich vermisst keiner.  
-**Kiki** (traurig): Ich weiß einfach nicht, wie man Tschüss sagt.  
-**Mia** (neutral): Dann sagen wir es für dich. Auf demselben Account.  
-**Lea** (aufgeregt): Mein Post steht schon: Kiki zieht weg, und wir vermissen sie jetzt schon. Gezeichnet, die Petze.  
-**Kiki** (neutral): Ihr seid so anstrengend. Und danke.  
-**Erzähler** (neutral): Hättet ihr Kiki verziehen? Folg NEXUS für mehr Storys.  
-
-`me54c7c314`
-## Dreißig Fake-Bewertungen über Nacht
-
-*Idee:* Über Nacht bekommt der Imbiss von Cans Vater dreißig Ein-Stern-Bewertungen. Kiki findet den Täter über einen Rechtschreibfehler.  
-*Genre:* Geheimnis · *Stimmung:* lustig · *256 Wörter* · *Prüfung:* ok · *Fassung:* 1
-
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.33** / 10 → **ueberarbeiten**  
-Spannender Einstieg 4.0 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 6.0 · Interessanter Konflikt 6.5 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 6.0 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 6.5  
-- Z. 1 (mittel, hook): Die Einleitung ist zu neutral und langweilig.
-- Z. 11 (leicht, logik): Es ist unwahrscheinlich, dass ein Bot absichtlich falsche Rechtschreibung verwendet.
-- Z. 24 (mittel, dialog): Dieser Dialog klingt nicht wie eine echte 17-jährige Person.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.05
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61
-- Abzug: 5 Mangel/Mängel ohne wörtliches Zitat gestrichen
-
-*— kueche —*
-**Erzähler** (neutral): Dreißig Ein-Stern-Bewertungen über Nacht. Für den Imbiss von Cans Vater.  
-**Can** (traurig): Mein Vater liest seit sechs Uhr jede einzelne.  
-**Robin** (aufgeregt): Warte, was? Dreißig? Das ist kein Zufall, das ist ein Angriff!  
-**Kiki** (neutral): Oder euer Döner war einfach mies.  
-**Can** (wuetend): Kiki. Nicht heute.  
-**Kiki** (neutral): Schon gut. Zeig mal her.  
-**Robin** (nervoes): Ich hab alle gelesen. Haar im Essen, kalte Pommes, Tisch vier dreckig.  
-**Can** (neutral): Wir haben gar keinen Tisch vier. Wir haben drei.  
-**Kiki** (neutral): Und alle kamen um 23:40 Uhr. Da habt ihr längst zu.  
-**Robin** (aufgeregt): Ohne Spaß, ein Bot! Oder die Konkurrenz von gegenüber!  
-**Kiki** (neutral): Ein Bot mit Rechtschreibschwäche. Jede Bewertung schreibt Standart mit t.  
-**Can** (neutral): Mit t. Das hab ich irgendwo schon mal gesehen.  
-*— stadt —*
-**Erzähler** (neutral): Am Nachmittag, auf dem Weg zum Imbiss.  
-**Can** (neutral): Robin. Dein Referat letzte Woche. Folie zwei. Der Standart von Fake-Bewertungen.  
-**Robin** (nervoes): Ist doch ein ganz normaler Fehler!  
-**Kiki** (neutral): Und worum ging dein Referat nochmal?  
-**Robin** (traurig): Fake-Bewertungen erkennen. Ich musste Beispiele schreiben. Dreißig Stück.  
-**Can** (wuetend): Und die hast du bei uns gepostet?  
-**Robin** (nervoes): Da stand Demo-Modus! Ich hab einfach den ersten Laden in der Nähe genommen.  
-**Kiki** (neutral): Den Laden deines besten Freundes. Wild.  
-**Robin** (traurig): Ich wollte nur eine Eins. Und jetzt hab ich deinen Vater fertiggemacht.  
-**Can** (traurig): Er hat heute Morgen überlegt, den Laden zu verkaufen.  
-**Robin** (aufgeregt): Dann lösch ich alles. Und ich mach ein Video, dass ich der Idiot bin.  
-**Kiki** (neutral): Ein Entschuldigungsvideo von dir? Das wird so peinlich, das geht garantiert viral.  
-**Can** (neutral): Dann sag am Ende, dass es bei uns den besten Döner der Stadt gibt.  
-**Robin** (aufgeregt): Und Tisch vier? Soll ich den auch erwähnen?  
-**Can** (neutral): Kauf uns erst mal einen.  
-**Erzähler** (neutral): Zwei Tage später: zweihundert neue Bewertungen. Hättet ihr Robin verziehen? Folg NEXUS für mehr Storys.  
+**Erzähler** (neutral): Morgen ist Schwimmunterricht – und Jonas hat ein Problem.  
+**Jonas** (neutral): Wer hat die blöde Idee mit Schwimmen? Das ist doch voll daneben.  
+**Kiki** (neutral): Jemand, der dich mal aus dem Wasser ziehen musste.  
+**Jonas** (nervoes): Wallah, das war vor Ewigkeiten. Vergiss es einfach.  
+**Kiki** (neutral): Du weißt schon, dass du das Wasser nicht ewig vermeiden kannst, oder?  
+**Jonas** (wuetend): Ich hasse es, wenn Leute mich anstarren, als wäre ich ein Freak.  
+*— klassenzimmer —*
+**Jonas** (nervoes): Ich glaub, ich hab Fieber. Mir ist total komisch.  
+**Jonas** (nervoes): Aber...  
+**Kiki** (neutral): Digga, lass uns einfach gehen.  
+**Jonas** (nervoes): Kiki, du verstehst das nicht. Ich kann das nicht.  
+**Kiki** (neutral): Doch, du kannst. Ich helfe dir. Aber heimlich.  
+**Jonas** (traurig): Wie?  
+**Kiki** (neutral): Ich weiß, was passiert ist, als du klein warst. Ich war da.  
+**Jonas** (aufgeregt): Was? Wie?  
+**Kiki** (neutral): Aber wenn du es jemandem erzählst, sorge ich dafür, dass alle denken, du trägst Windeln.  
+**Jonas** (nervoes): Nein, das geht nicht. Was, wenn mich jemand sieht?  
+**Kiki** (neutral): Wir gehen früh. Da ist niemand.  
+**Jonas** (wuetend): Und was, wenn ich versage? Dann lachen alle.  
+**Kiki** (neutral): Dann lachen sie über dich. Nicht mit dir.  
+**Jonas** (traurig): Du verstehst das nicht. Das ist nicht so einfach.  
+**Kiki** (neutral): Doch, ist es. Ein Schritt nach dem anderen.  
+**Jonas** (nervoes): Und was, wenn ich untergehe? Ich meine, richtig.  
+**Kiki** (neutral): Ich lass dich nicht untergehen. Ich war schon mal da, schon vergessen?  
+**Jonas** (wuetend): Aber warum? Warum tust du das für mich?  
+**Kiki** (neutral): Weil du ein Idiot bist, und jemand muss auf dich aufpassen.  
+**Jonas** (traurig): Danke, denke ich.  
+**Kiki** (neutral): Nicht danke mich. Beweis es.  
+**Jonas** (nervoes): Okay, wann?  
+**Kiki** (neutral): Morgen. Vor der Schule. Am See.  
+**Erzähler** (neutral): Wird Jonas seine Angst überwinden? Folg NEXUS für mehr Storys.  
 
 ## Ältere, ungeprüfte Drehbücher (werden nicht produziert)
 

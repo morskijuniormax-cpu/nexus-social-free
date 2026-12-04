@@ -1,0 +1,630 @@
+{
+ "saetze": [
+  "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
+  "Kiki, was soll das? Erst redest du nicht mehr mit mir, dann hängst du mit Can rum?",
+  "Digga, ich hab zu tun.",
+  "Zu tun? Mit IHM?",
+  "Robin, chill mal.",
+  "Nein, ich will wissen, was hier läuft!",
+  "Okay, ich hab’s gesehen. Ihr plant was. Ohne mich.",
+  "Und?",
+  "Ich dachte, wir sind ein Team. Aber jetzt vertraust du CAN mehr als mir?",
+  "Ich brauchte jemanden, auf den ich mich verlassen kann.",
+  "Und das bin ich nicht?",
+  "Manchmal muss man Prioritäten setzen, Bruder.",
+  "Prioritäten? Ich will wissen, was los ist!",
+  "Es geht um den Streik. Can ist dabei, weil er nicht kneift.",
+  "Ich würde nicht kneifen! Warum denkst du, ich würde das tun?",
+  "Weil ich dich kenne, Robin. Ich wusste, du würdest dich nicht trauen. Deswegen habe ich Can gefragt.",
+  "Oh... Es geht nicht um mich, oder?",
+  "Es geht um den Plan.",
+  "...Okay. Ich verstehe. Ich... tut mir leid, Can.",
+  "Safe.",
+  "Kann ich helfen? Aber nur, wenn ihr mich wirklich braucht.",
+  "Aber warum hast du mir nichts gesagt? Ich dachte, wir sind Freunde.",
+  "Freunde? Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
+  "Das war einmal! Ich bin nicht immer so!",
+  "Jeder hat seine Grenzen, Robin.",
+  "Und meine sind dir zu unsicher, Kiki?",
+  "Es geht nicht um unsicher. Es geht um Verlässlichkeit.",
+  "Und was, wenn ich beweise, dass ich es kann? Dass ich nicht kneife?",
+  "Dann beweis es. Aber nicht für mich, sondern für dich selbst.",
+  "Wer würde sich in Robins Situation so verhalten? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "robin",
+  "kiki",
+  "robin",
+  "can",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Schulstreik",
+  "Freundschaft",
+  "Vertrauen",
+  "Geheimnis",
+  "Plan"
+ ],
+ "hashtags": [
+  "#freundschaft",
+  "#geheimnis",
+  "#schulstreik",
+  "#eifersucht",
+  "#kiki",
+  "#robin",
+  "#can",
+  "#nexus"
+ ],
+ "titel": "Kikis geheimes Backup",
+ "stimmung": "spannung",
+ "beschreibung": "Robin fühlt sich von Kiki ersetzt, als sie Can in ihren Plan einweiht. Doch die Wahrheit ist überraschend. Wer hat recht?",
+ "pruef_fehler": [],
+ "woerter": 270,
+ "modus": "story",
+ "besetzung": [
+  "robin",
+  "kiki",
+  "can"
+ ],
+ "idee": "Seit Kiki einen neuen Kumpel hat, fühlt sich Robin komplett ersetzt und spioniert hinterher.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Kiki hat Can als \"Backup\" angeheuert, weil sie wusste, dass Robin bald zu aufgeregt für den geplanten Schulstreik wäre.\n\nMOTIVE:\n- Robin: Will Teil des Streiks sein, aber hat Angst vor Konsequenzen.\n- Kiki: Will den Streik durchziehen, braucht aber jemand Stures als Partner.\n- Can: Will Frieden halten, aber unterstützt Kiki, weil er ihre Gründe versteht.\n\nHOOK: \"Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.\"\n\nKONFLIKT: Robin will wissen, warum Kiki Can vertraut und ihn nicht mehr, während Kiki den Streik plant und Can zwischen beiden vermittelt.\n\nHINWEISE:\n- Kiki: \"Ich brauchte jemanden, auf den ich mich verlassen kann.\" (impliziert, dass sie sich nicht auf Robin verlassen kann)\n- Can: \"Manchmal muss man Prioritäten setzen.\" (impliziert, dass Kiki eine strategische Entscheidung getroffen hat)\n\nFALSCHE_FAEHRTE: Robin denkt, Can will ihn aus der Gruppe drängen, weil er eifersüchtig ist.\n\nESKALATION: Robin folgt Can und Kiki heimlich, findet heraus, dass sie den Schulstreik planen, und denkt, Can will ihn ausschließen.\n\nWENDUNG: Kiki erklärt Robin, dass sie Can nur gebraucht hat, weil sie wusste, dass er nicht wie Robin im letzten Moment kneifen würde.\n\nAUFLOESUNG: \"Ich wusste, du würdest dich nicht trauen, Robin. Deswegen habe ich Can gefragt. Es geht nicht um dich, es geht um den Plan.\" – Kiki\n\nENDE: Robin entschuldigt sich bei Can und bietet an, beim Streik zu helfen – aber nur, wenn er wirklich gebraucht wird.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1925.2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 424.5,
+  "dialog_s": 729.6,
+  "lektorat_s": 515.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "3d3dcbd491",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „es geht um“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
+     "kriterium": "hook",
+     "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die keine Spannung aufbaut.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich brauchte jemanden, auf den ich mich verlassen kann.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Kiki nicht mehr mit Robin redet und warum sie Can vertraut.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Kiki und Robin klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin hat herausgefunden, dass Kiki und Can einen Plan ohne ihn machen.",
+    "wer_ist_verantwortlich": "Kiki und Can",
+    "motiv": "Kiki wollte jemanden, auf den sie sich verlassen kann, und hat Can gefragt, weil sie dachte, Robin würde kneifen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin fühlt sich von seinen Freunden Kiki und Can ausgeschlossen, als sie einen Plan ohne ihn machen. Er muss sich beweisen, um wieder ins Team aufgenommen zu werden.",
+   "anweisungen": [
+    "In Zeile 1: Füge eine überraschende oder Spannung aufbauende Information hinzu, um den Hook zu verbessern.",
+    "In Zeile 10: Kläre das Motiv von Kiki, warum sie nicht mehr mit Robin redet und warum sie Can vertraut.",
+    "In Zeile 23: Überarbeite den Dialog, um ihn natürlicher und passender für 16- bis 18-Jährige zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 404.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 4.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „es geht um“"
+    }
+   ],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 1,
+     "Zitat": "Robin hat Can in der Gruppe nie gemocht",
+     "kriterium": "figuren",
+     "problem": "Diese Information ist irrelevant und wird nicht weiter aufgegriffen. Sie wirkt wie eine unnötige Einleitung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 2,
+     "Zitat": "Kiki, was soll das?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt anfangs sehr abrupt und wenig natürlich. Die Emotionen werden direkt ausgerufen, anstatt durch Handlungen oder subtile Hinweise zu zeigen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Digga, ich hab zu tun.",
+     "kriterium": "dialog",
+     "problem": "Die Slang-Ausdrücke wirken unnatürlich und erzwungen. Sie passen nicht zum Gesamtton der Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Manchmal muss man Prioritäten setzen, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist oft zu explizit und erklärt zu viel. Die Figuren sagen, was sie fühlen, anstatt es zu zeigen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Weil ich dich kenne, Robin.",
+     "kriterium": "figuren",
+     "problem": "Die Begründung, warum Kiki Robin ausgeschlossen hat, ist zu vage und wenig überzeugend. Es fehlt eine konkrete Situation, die Robins Unzuverlässigkeit beweist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Du hast dich das letzte Mal so in die Hose gemacht",
+     "kriterium": "dialog",
+     "problem": "Die Wortwahl ist unpassend und peinlich. Sie wirkt unnötig herabwürdigend und lenkt von der eigentlichen Handlung ab.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Wer würde sich in Robins Situation so verhalten?",
+     "kriterium": "ende",
+     "problem": "Die Frage des Erzählers ist ein billiger Cliffhanger und passt nicht zum Ton der Geschichte. Sie wirkt aufgesetzt und uninspiriert.",
+     "schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin ist wütend, weil Kiki Zeit mit Can verbringt und ihn von einem Plan ausschließt.",
+    "wer_ist_verantwortlich": "Kiki hat Robin von dem Plan ausgeschlossen.",
+    "motiv": "Kiki wollte jemanden haben, auf den sie sich verlassen kann, und hat Can gewählt, weil er zuverlässig ist.",
+    "wendung": "Es geht um einen Streik, bei dem Can eine wichtige Rolle spielt.",
+    "offene_fragen": [
+     "Was genau ist der Plan im Zusammenhang mit dem Streik?",
+     "Warum hat Kiki Robin in der Vergangenheit als unzuverlässig wahrgenommen?",
+     "Was genau hat Robin getan, dass Kiki ihn als 'in die Hose gemacht' bezeichnet?"
+    ]
+   },
+   "zusammenfassung": "Robin ist eifersüchtig, weil Kiki Zeit mit Can verbringt und vermutet, dass sie etwas planen. Es stellt sich heraus, dass es um einen Streik geht, bei dem Can eine wichtige Rolle spielt, weil er sich nicht einschüchtern lässt. Robin will beweisen, dass er auch mutig sein kann und helfen möchte.",
+   "anweisungen": [
+    "Zeile 1: Entferne die Aussage über Robins Abneigung gegen Can. Sie ist irrelevant und lenkt ab.",
+    "Zeile 2-6: Überarbeite den Anfangsdialog, um ihn natürlicher und weniger dramatisch zu gestalten. Zeige Robins Eifersucht durch Handlungen, nicht durch Ausrufe.",
+    "Zeile 3: Ersetze den Slang-Ausdruck 'Digga' durch eine neutralere Formulierung.",
+    "Zeile 16: Gib eine konkrete Situation an, in der Robin sich unzuverlässig gezeigt hat. Das macht Kikis Entscheidung nachvollziehbarer.",
+    "Zeile 23: Ersetze die peinliche Aussage 'in die Hose gemacht' durch eine weniger drastische Formulierung, die die Situation angemessen beschreibt.",
+    "Zeile 30: Entferne die Frage des Erzählers am Ende. Lass die Geschichte mit Robins Entschlossenheit enden, sich zu beweisen.",
+    "Überprüfe den gesamten Dialog auf unnötige Erklärungen und versuche, Emotionen und Informationen durch Handlungen und subtile Hinweise zu vermitteln."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 602.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.93,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 5.02,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „es geht um“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
+      "kriterium": "hook",
+      "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die keine Spannung aufbaut.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich brauchte jemanden, auf den ich mich verlassen kann.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Kiki nicht mehr mit Robin redet und warum sie Can vertraut.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Kiki und Robin klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin hat herausgefunden, dass Kiki und Can einen Plan ohne ihn machen.",
+     "wer_ist_verantwortlich": "Kiki und Can",
+     "motiv": "Kiki wollte jemanden, auf den sie sich verlassen kann, und hat Can gefragt, weil sie dachte, Robin würde kneifen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin fühlt sich von seinen Freunden Kiki und Can ausgeschlossen, als sie einen Plan ohne ihn machen. Er muss sich beweisen, um wieder ins Team aufgenommen zu werden.",
+    "anweisungen": [
+     "In Zeile 1: Füge eine überraschende oder Spannung aufbauende Information hinzu, um den Hook zu verbessern.",
+     "In Zeile 10: Kläre das Motiv von Kiki, warum sie nicht mehr mit Robin redet und warum sie Can vertraut.",
+     "In Zeile 23: Überarbeite den Dialog, um ihn natürlicher und passender für 16- bis 18-Jährige zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 404.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 4.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „es geht um“"
+     }
+    ],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 1,
+      "Zitat": "Robin hat Can in der Gruppe nie gemocht",
+      "kriterium": "figuren",
+      "problem": "Diese Information ist irrelevant und wird nicht weiter aufgegriffen. Sie wirkt wie eine unnötige Einleitung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 2,
+      "Zitat": "Kiki, was soll das?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt anfangs sehr abrupt und wenig natürlich. Die Emotionen werden direkt ausgerufen, anstatt durch Handlungen oder subtile Hinweise zu zeigen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Digga, ich hab zu tun.",
+      "kriterium": "dialog",
+      "problem": "Die Slang-Ausdrücke wirken unnatürlich und erzwungen. Sie passen nicht zum Gesamtton der Geschichte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Manchmal muss man Prioritäten setzen, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist oft zu explizit und erklärt zu viel. Die Figuren sagen, was sie fühlen, anstatt es zu zeigen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Weil ich dich kenne, Robin.",
+      "kriterium": "figuren",
+      "problem": "Die Begründung, warum Kiki Robin ausgeschlossen hat, ist zu vage und wenig überzeugend. Es fehlt eine konkrete Situation, die Robins Unzuverlässigkeit beweist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Du hast dich das letzte Mal so in die Hose gemacht",
+      "kriterium": "dialog",
+      "problem": "Die Wortwahl ist unpassend und peinlich. Sie wirkt unnötig herabwürdigend und lenkt von der eigentlichen Handlung ab.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Wer würde sich in Robins Situation so verhalten?",
+      "kriterium": "ende",
+      "problem": "Die Frage des Erzählers ist ein billiger Cliffhanger und passt nicht zum Ton der Geschichte. Sie wirkt aufgesetzt und uninspiriert.",
+      "schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin ist wütend, weil Kiki Zeit mit Can verbringt und ihn von einem Plan ausschließt.",
+     "wer_ist_verantwortlich": "Kiki hat Robin von dem Plan ausgeschlossen.",
+     "motiv": "Kiki wollte jemanden haben, auf den sie sich verlassen kann, und hat Can gewählt, weil er zuverlässig ist.",
+     "wendung": "Es geht um einen Streik, bei dem Can eine wichtige Rolle spielt.",
+     "offene_fragen": [
+      "Was genau ist der Plan im Zusammenhang mit dem Streik?",
+      "Warum hat Kiki Robin in der Vergangenheit als unzuverlässig wahrgenommen?",
+      "Was genau hat Robin getan, dass Kiki ihn als 'in die Hose gemacht' bezeichnet?"
+     ]
+    },
+    "zusammenfassung": "Robin ist eifersüchtig, weil Kiki Zeit mit Can verbringt und vermutet, dass sie etwas planen. Es stellt sich heraus, dass es um einen Streik geht, bei dem Can eine wichtige Rolle spielt, weil er sich nicht einschüchtern lässt. Robin will beweisen, dass er auch mutig sein kann und helfen möchte.",
+    "anweisungen": [
+     "Zeile 1: Entferne die Aussage über Robins Abneigung gegen Can. Sie ist irrelevant und lenkt ab.",
+     "Zeile 2-6: Überarbeite den Anfangsdialog, um ihn natürlicher und weniger dramatisch zu gestalten. Zeige Robins Eifersucht durch Handlungen, nicht durch Ausrufe.",
+     "Zeile 3: Ersetze den Slang-Ausdruck 'Digga' durch eine neutralere Formulierung.",
+     "Zeile 16: Gib eine konkrete Situation an, in der Robin sich unzuverlässig gezeigt hat. Das macht Kikis Entscheidung nachvollziehbarer.",
+     "Zeile 23: Ersetze die peinliche Aussage 'in die Hose gemacht' durch eine weniger drastische Formulierung, die die Situation angemessen beschreibt.",
+     "Zeile 30: Entferne die Frage des Erzählers am Ende. Lass die Geschichte mit Robins Entschlossenheit enden, sich zu beweisen.",
+     "Überprüfe den gesamten Dialog auf unnötige Erklärungen und versuche, Emotionen und Informationen durch Handlungen und subtile Hinweise zu vermitteln."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 602.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.02",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.83",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“",
+   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „es geht um“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
+    "kriterium": "hook",
+    "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die keine Spannung aufbaut.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich brauchte jemanden, auf den ich mich verlassen kann.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Kiki nicht mehr mit Robin redet und warum sie Can vertraut.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Kiki und Robin klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robin ist wütend, weil Kiki Zeit mit Can verbringt und ihn von einem Plan ausschließt.",
+   "wer_ist_verantwortlich": "Kiki hat Robin von dem Plan ausgeschlossen.",
+   "motiv": "Kiki wollte jemanden haben, auf den sie sich verlassen kann, und hat Can gewählt, weil er zuverlässig ist.",
+   "wendung": "Es geht um einen Streik, bei dem Can eine wichtige Rolle spielt.",
+   "offene_fragen": [
+    "Was genau ist der Plan im Zusammenhang mit dem Streik?",
+    "Warum hat Kiki Robin in der Vergangenheit als unzuverlässig wahrgenommen?",
+    "Was genau hat Robin getan, dass Kiki ihn als 'in die Hose gemacht' bezeichnet?"
+   ]
+  },
+  "zusammenfassung": "Robin ist eifersüchtig, weil Kiki Zeit mit Can verbringt und vermutet, dass sie etwas planen. Es stellt sich heraus, dass es um einen Streik geht, bei dem Can eine wichtige Rolle spielt, weil er sich nicht einschüchtern lässt. Robin will beweisen, dass er auch mutig sein kann und helfen möchte.",
+  "anweisungen": [
+   "In Zeile 1: Füge eine überraschende oder Spannung aufbauende Information hinzu, um den Hook zu verbessern.",
+   "In Zeile 10: Kläre das Motiv von Kiki, warum sie nicht mehr mit Robin redet und warum sie Can vertraut.",
+   "In Zeile 23: Überarbeite den Dialog, um ihn natürlicher und passender für 16- bis 18-Jährige zu gestalten.",
+   "Zeile 1: Entferne die Aussage über Robins Abneigung gegen Can. Sie ist irrelevant und lenkt ab.",
+   "Zeile 2-6: Überarbeite den Anfangsdialog, um ihn natürlicher und weniger dramatisch zu gestalten. Zeige Robins Eifersucht durch Handlungen, nicht durch Ausrufe.",
+   "Zeile 3: Ersetze den Slang-Ausdruck 'Digga' durch eine neutralere Formulierung.",
+   "Zeile 16: Gib eine konkrete Situation an, in der Robin sich unzuverlässig gezeigt hat. Das macht Kikis Entscheidung nachvollziehbarer.",
+   "Zeile 23: Ersetze die peinliche Aussage 'in die Hose gemacht' durch eine weniger drastische Formulierung, die die Situation angemessen beschreibt.",
+   "Zeile 30: Entferne die Frage des Erzählers am Ende. Lass die Geschichte mit Robins Entschlossenheit enden, sich zu beweisen.",
+   "Überprüfe den gesamten Dialog auf unnötige Erklärungen und versuche, Emotionen und Informationen durch Handlungen und subtile Hinweise zu vermitteln."
+  ]
+ },
+ "werkstatt_lauf": "9"
+}

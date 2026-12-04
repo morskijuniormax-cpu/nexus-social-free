@@ -1,0 +1,626 @@
+{
+ "saetze": [
+  "Heute lacht niemand mehr über mich!\" Mia betritt das Klassenzimmer.",
+  "Oh, schau mal, die Streberin will uns beeindrucken.",
+  "Ja, die denkt, sie ist was Besseres, nur wegen einer guten Note.",
+  "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.",
+  "Bruder, du träumst doch.",
+  "Wir wissen alle, warum ihr mich auslacht.",
+  "Was laberst du da?",
+  "Ihr habt Angst, dass ich euch überhole.",
+  "Meine Präsentation wird alles ändern.",
+  "Wallah, die ist komplett durch.",
+  "Die denkt, sie kann uns was vormachen.",
+  "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
+  "Aber wisst ihr was? Ich will gar nicht besser sein. Ich will nur respektiert werden.",
+  "Ihr denkt, ich bin dumm, nur weil ich nicht so laut bin wie ihr.",
+  "Digga, du bist doch nur neidisch, weil wir beliebt sind.",
+  "Ja, die will nur Aufmerksamkeit, weil sie sonst keiner beachtet.",
+  "Das ist nicht wahr! Ihr habt keine Ahnung, warum ich das tue.",
+  "Ach, erzähl uns doch deine traurige Geschichte, Mia.",
+  "Ja, bitte, wir sind ganz Ohr, Streberin.",
+  "Ihr werdet schon sehen, wenn ich meine Präsentation halte.",
+  "Die denkt echt, sie kann uns beeindrucken. So lächerlich.",
+  "Wallah, die ist komplett durch. Die Note wird ein Desaster.",
+  "Wir werden sehen, wer am Ende lacht.",
+  "Bruder, du nervst. Halt doch einfach die Klappe.",
+  "Ja, die soll mal lieber lernen, statt so einen Quatsch zu labern.",
+  "Ihr werdet noch merken, dass ich recht habe.",
+  "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "lea",
+  "mia",
+  "jonas",
+  "mia",
+  "lea",
+  "mia",
+  "mia",
+  "jonas",
+  "lea",
+  "mia",
+  "mia",
+  "mia",
+  "jonas",
+  "lea",
+  "mia",
+  "jonas",
+  "lea",
+  "mia",
+  "jonas",
+  "lea",
+  "mia",
+  "jonas",
+  "lea",
+  "mia",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "frech",
+  "lustig",
+  "traurig",
+  "frech",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "frech",
+  "lustig",
+  "neutral",
+  "neutral",
+  "traurig",
+  "frech",
+  "lustig",
+  "wütend",
+  "frech",
+  "lustig",
+  "nervös",
+  "frech",
+  "lustig",
+  "neutral",
+  "wütend",
+  "lustig",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Lachen",
+  "Wahrheit",
+  "Respekt",
+  "Präsentation",
+  "Angst",
+  "Klassenzimmer",
+  "Schulhof",
+  "Enthüllung>"
+ ],
+ "hashtags": [
+  "#Rache",
+  "#Wahrheit",
+  "#Respekt",
+  "#Präsentation",
+  "#Klassenzimmer",
+  "#Schulhof",
+  "#Drama>"
+ ],
+ "titel": "<Die Wahrheit kommt raus!>",
+ "stimmung": "drama",
+ "beschreibung": "Mia wird ständig ausgelacht, doch am Tag der Präsentation dreht sie den Spieß um. Wer hat am Ende das letzte Wort?",
+ "pruef_fehler": [],
+ "woerter": 259,
+ "modus": "story",
+ "besetzung": [
+  "mia",
+  "jonas",
+  "lea"
+ ],
+ "idee": "Eine Klassenkameradin wird ständig ausgelacht. Am Tag der Präsentation dreht sie den Spieß um.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: <Mia wurde nicht wegen ihres Aussehens oder ihrer Art ausgelacht, sondern weil Jonas und Lea herausgefunden hatten, dass sie die beste Note im letzten Test schreiben wollte. Sie wollten verhindern, dass sie ihnen die Spitzenposition wegnimmt.>\n\nMOTIVE: <Mia: Sie will die Wahrheit über die Auslache sagen, auch wenn es sie selbst trifft. Jonas: Er will der Klassendominante bleiben und seine Position nicht gefährden. Lea: Sie will im Mittelpunkt stehen und Gerüchte verbreiten, um beliebt zu sein.>\n\nHOOK: <\"Heute lacht niemand mehr über mich!\" Mia betritt das Klassenzimmer.>\n\nKONFLIKT: <Mia will, dass die Auslache aufhört, Jonas und Lea wollen ihre Machtposition in der Klasse behalten. Persönlich steht für Mia ihre Selbstachtung auf dem Spiel, für Jonas und Lea ihre Beliebtheit.>\n\nHINWEISE: <1. Jonas: \"Du denkst, du bist besser als wir, nur weil du mal 'ne gute Note hast.\" 2. Lea: \"Alle wissen, dass du nur Aufmerksamkeit willst.\">\n\nFALSCHE_FAEHRTE: <Man verdächtigt zunächst Mia, dass sie selbst etwas getan hat, was die Auslache rechtfertigt, weil sie so emotional reagiert.>\n\nESKALATION: <Jonas und Lea machen immer frechere Sprüche, bis Mia endlich ihre Präsentation hält und alle zum Schweigen bringt.>\n\nWENDUNG: <Mia enthüllt, dass Jonas und Lea sie wegen ihrer guten Note auslachen, nicht wegen ihres Aussehens oder ihrer Art.>\n\nAUFLOESUNG: <Mia: \"Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch!\" (Pause) \"Aber wisst ihr was? Ich will gar nicht besser sein. Ich will nur respektiert werden.\">\n\nENDE: <Die Klasse ist schockiert und starrt Jonas und Lea an, die plötzlich kleinlaut sind. Mia geht ruhig aus dem Klassenzimmer, während die anderen noch diskutieren.>\n\nSTIMMUNG: <drama|spannung>\n\nORTE: <klassenzimmer|schulhof>",
+ "versuch": 1,
+ "dauer_s": 1388.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 364.2,
+  "dialog_s": 432.6,
+  "lektorat_s": 361.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "04689a047f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.56,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Heute lacht niemand mehr über mich!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu schwach und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
+     "kriterium": "dialog",
+     "problem": "Mias Dialoge sind zu direkt und sagen dem Zuschauer, was er denken soll, anstatt es ihm zu zeigen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "zitat": "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu offen und gibt dem Zuschauer keine befriedigende Auflösung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia wird von Jonas und Lea gemobbt.",
+    "wer_ist_verantwortlich": "Jonas und Lea",
+    "motiv": "Neid auf Mias gute Noten und Angst, dass sie besser sein könnte als sie.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia, eine stillere Schülerin, wird von ihren Mitschülern Jonas und Lea wegen ihrer guten Noten gemobbt. Sie versucht, ihnen zu sagen, dass sie nicht besser sein will, sondern nur respektiert werden möchte, aber Jonas und Lea machen weiter Witze auf ihre Kosten. Mia kündigt an, dass ihre Präsentation alles ändern wird.",
+   "anweisungen": [
+    "Bearbeite die Einleitung, um eine stärkere Einführung in die Geschichte zu geben.",
+    "Arbeite an Mias Dialogen, um sie natürlicher und weniger direkt zu gestalten.",
+    "Finde ein befriedigenderes Ende, das dem Zuschauer eine Auflösung gibt.",
+    "Entwickle die Charaktere von Jonas und Lea, um ihre Motivationen besser zu verstehen.",
+    "Füge mehr Konflikte und Spannung hinzu, um die Geschichte packender zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 306.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 4.2,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+    }
+   ],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Oh, schau mal, die Streberin",
+     "kriterium": "figuren",
+     "problem": "Der Spruch ist klischeehaft und wenig originell. Jonas wirkt dadurch eindimensional.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Die denkt, sie ist was Besseres",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und klingt wie eine billige Parodie. Lea spricht nicht wie eine 17-Jährige.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ihr lacht mich aus, weil ihr Angst habt",
+     "kriterium": "dialog",
+     "problem": "Mias Antwort ist zu direkt und unnatürlich. Sie wirkt wie eine billige Antwort auf eine Anklage.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Digga, du bist doch nur neidisch",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zu Jonas' Charakter. Der Spruch ist zudem eine plumpe Unterstellung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Wallah, die ist komplett durch.",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Wallah' wirkt unpassend und könnte für manche Zuschauer anstößig sein. Es wirkt wie ein billiger Versuch, Slang zu imitieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Die Klasse ist schockiert.",
+     "kriterium": "ende",
+     "problem": "Die Aussage ist unbegründet und wirkt wie eine billige Cliffhanger-Einleitung. Es gibt keinen Grund, warum die Klasse schockiert sein sollte.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Was hättet ihr gemacht?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist generisch und wenig inspirierend. Sie bietet keine echte Möglichkeit zur Interaktion.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia wird von Jonas und Lea ausgelacht und verteidigt sich, indem sie eine Präsentation ankündigt.",
+    "wer_ist_verantwortlich": "Jonas und Lea lachen Mia aus.",
+    "motiv": "Jonas und Lea lachen Mia aus, weil sie Angst haben, von ihr überholt zu werden und weil sie sie als Streberin sehen. Mia verteidigt sich, weil sie Respekt möchte.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was ist der Inhalt der Präsentation?",
+     "Warum lachen Jonas und Lea Mia aus?",
+     "Warum ist Mia so sicher, dass ihre Präsentation alles ändern wird?"
+    ]
+   },
+   "zusammenfassung": "Mia, eine Schülerin, wird von ihren Klassenkameraden Jonas und Lea ausgelacht, weil sie vermeintlich besser ist. Mia verteidigt sich und behauptet, sie wolle nicht besser sein, sondern nur Respekt. Sie kündigt eine Präsentation an, die alles ändern wird, und provoziert damit ihre Peiniger, die weiterhin spöttisch reagieren. Die Geschichte endet mit der Frage, wer am Ende das letzte Wort hat.",
+   "anweisungen": [
+    "Zeile 2-4: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Anklagen und übertriebene Reaktionen.",
+    "Zeile 15: Ersetze 'Digga' durch eine passendere Formulierung, die zu Jonas' Charakter passt. Vermeide plumpe Unterstellungen.",
+    "Zeile 22: Entferne 'Wallah' oder finde eine natürlichere Formulierung, die nicht anstößig ist.",
+    "Zeile 27-28: Überarbeite das Ende, um es weniger generisch und mehr auf die Handlung bezogen zu gestalten. Vermeide die Frage 'Was hättet ihr gemacht?' und finde eine stärkere Pointe.",
+    "Zeile 4, 12: Vermeide die Wiederholung 'Ihr lacht mich aus, weil ihr Angst habt...'. Finde eine elegantere Formulierung, um Mias Motivation zu erklären.",
+    "Zeile 17: Zeige Mias Wut subtiler. Ein innerer Monolog oder eine kurze, prägnante Reaktion wäre wirkungsvoller als ein Ausbruch."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 565.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 6.0,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 4.0,
+   "wendung": 3.0,
+   "ende": 2.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.38,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.56,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Heute lacht niemand mehr über mich!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu schwach und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
+      "kriterium": "dialog",
+      "problem": "Mias Dialoge sind zu direkt und sagen dem Zuschauer, was er denken soll, anstatt es ihm zu zeigen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "zitat": "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu offen und gibt dem Zuschauer keine befriedigende Auflösung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia wird von Jonas und Lea gemobbt.",
+     "wer_ist_verantwortlich": "Jonas und Lea",
+     "motiv": "Neid auf Mias gute Noten und Angst, dass sie besser sein könnte als sie.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia, eine stillere Schülerin, wird von ihren Mitschülern Jonas und Lea wegen ihrer guten Noten gemobbt. Sie versucht, ihnen zu sagen, dass sie nicht besser sein will, sondern nur respektiert werden möchte, aber Jonas und Lea machen weiter Witze auf ihre Kosten. Mia kündigt an, dass ihre Präsentation alles ändern wird.",
+    "anweisungen": [
+     "Bearbeite die Einleitung, um eine stärkere Einführung in die Geschichte zu geben.",
+     "Arbeite an Mias Dialogen, um sie natürlicher und weniger direkt zu gestalten.",
+     "Finde ein befriedigenderes Ende, das dem Zuschauer eine Auflösung gibt.",
+     "Entwickle die Charaktere von Jonas und Lea, um ihre Motivationen besser zu verstehen.",
+     "Füge mehr Konflikte und Spannung hinzu, um die Geschichte packender zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 306.9
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 4.2,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+     }
+    ],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Oh, schau mal, die Streberin",
+      "kriterium": "figuren",
+      "problem": "Der Spruch ist klischeehaft und wenig originell. Jonas wirkt dadurch eindimensional.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Die denkt, sie ist was Besseres",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und klingt wie eine billige Parodie. Lea spricht nicht wie eine 17-Jährige.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ihr lacht mich aus, weil ihr Angst habt",
+      "kriterium": "dialog",
+      "problem": "Mias Antwort ist zu direkt und unnatürlich. Sie wirkt wie eine billige Antwort auf eine Anklage.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Digga, du bist doch nur neidisch",
+      "kriterium": "dialog",
+      "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zu Jonas' Charakter. Der Spruch ist zudem eine plumpe Unterstellung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Wallah, die ist komplett durch.",
+      "kriterium": "dialog",
+      "problem": "Die Verwendung von 'Wallah' wirkt unpassend und könnte für manche Zuschauer anstößig sein. Es wirkt wie ein billiger Versuch, Slang zu imitieren.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Die Klasse ist schockiert.",
+      "kriterium": "ende",
+      "problem": "Die Aussage ist unbegründet und wirkt wie eine billige Cliffhanger-Einleitung. Es gibt keinen Grund, warum die Klasse schockiert sein sollte.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Was hättet ihr gemacht?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist generisch und wenig inspirierend. Sie bietet keine echte Möglichkeit zur Interaktion.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia wird von Jonas und Lea ausgelacht und verteidigt sich, indem sie eine Präsentation ankündigt.",
+     "wer_ist_verantwortlich": "Jonas und Lea lachen Mia aus.",
+     "motiv": "Jonas und Lea lachen Mia aus, weil sie Angst haben, von ihr überholt zu werden und weil sie sie als Streberin sehen. Mia verteidigt sich, weil sie Respekt möchte.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was ist der Inhalt der Präsentation?",
+      "Warum lachen Jonas und Lea Mia aus?",
+      "Warum ist Mia so sicher, dass ihre Präsentation alles ändern wird?"
+     ]
+    },
+    "zusammenfassung": "Mia, eine Schülerin, wird von ihren Klassenkameraden Jonas und Lea ausgelacht, weil sie vermeintlich besser ist. Mia verteidigt sich und behauptet, sie wolle nicht besser sein, sondern nur Respekt. Sie kündigt eine Präsentation an, die alles ändern wird, und provoziert damit ihre Peiniger, die weiterhin spöttisch reagieren. Die Geschichte endet mit der Frage, wer am Ende das letzte Wort hat.",
+    "anweisungen": [
+     "Zeile 2-4: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Anklagen und übertriebene Reaktionen.",
+     "Zeile 15: Ersetze 'Digga' durch eine passendere Formulierung, die zu Jonas' Charakter passt. Vermeide plumpe Unterstellungen.",
+     "Zeile 22: Entferne 'Wallah' oder finde eine natürlichere Formulierung, die nicht anstößig ist.",
+     "Zeile 27-28: Überarbeite das Ende, um es weniger generisch und mehr auf die Handlung bezogen zu gestalten. Vermeide die Frage 'Was hättet ihr gemacht?' und finde eine stärkere Pointe.",
+     "Zeile 4, 12: Vermeide die Wiederholung 'Ihr lacht mich aus, weil ihr Angst habt...'. Finde eine elegantere Formulierung, um Mias Motivation zu erklären.",
+     "Zeile 17: Zeige Mias Wut subtiler. Ein innerer Monolog oder eine kurze, prägnante Reaktion wäre wirkungsvoller als ein Ausbruch."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 565.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.2",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“",
+   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Heute lacht niemand mehr über mich!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu schwach und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
+    "kriterium": "dialog",
+    "problem": "Mias Dialoge sind zu direkt und sagen dem Zuschauer, was er denken soll, anstatt es ihm zu zeigen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "zitat": "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu offen und gibt dem Zuschauer keine befriedigende Auflösung.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia wird von Jonas und Lea ausgelacht und verteidigt sich, indem sie eine Präsentation ankündigt.",
+   "wer_ist_verantwortlich": "Jonas und Lea lachen Mia aus.",
+   "motiv": "Jonas und Lea lachen Mia aus, weil sie Angst haben, von ihr überholt zu werden und weil sie sie als Streberin sehen. Mia verteidigt sich, weil sie Respekt möchte.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was ist der Inhalt der Präsentation?",
+    "Warum lachen Jonas und Lea Mia aus?",
+    "Warum ist Mia so sicher, dass ihre Präsentation alles ändern wird?"
+   ]
+  },
+  "zusammenfassung": "Mia, eine Schülerin, wird von ihren Klassenkameraden Jonas und Lea ausgelacht, weil sie vermeintlich besser ist. Mia verteidigt sich und behauptet, sie wolle nicht besser sein, sondern nur Respekt. Sie kündigt eine Präsentation an, die alles ändern wird, und provoziert damit ihre Peiniger, die weiterhin spöttisch reagieren. Die Geschichte endet mit der Frage, wer am Ende das letzte Wort hat.",
+  "anweisungen": [
+   "Bearbeite die Einleitung, um eine stärkere Einführung in die Geschichte zu geben.",
+   "Arbeite an Mias Dialogen, um sie natürlicher und weniger direkt zu gestalten.",
+   "Finde ein befriedigenderes Ende, das dem Zuschauer eine Auflösung gibt.",
+   "Entwickle die Charaktere von Jonas und Lea, um ihre Motivationen besser zu verstehen.",
+   "Füge mehr Konflikte und Spannung hinzu, um die Geschichte packender zu machen.",
+   "Zeile 2-4: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Anklagen und übertriebene Reaktionen.",
+   "Zeile 15: Ersetze 'Digga' durch eine passendere Formulierung, die zu Jonas' Charakter passt. Vermeide plumpe Unterstellungen.",
+   "Zeile 22: Entferne 'Wallah' oder finde eine natürlichere Formulierung, die nicht anstößig ist.",
+   "Zeile 27-28: Überarbeite das Ende, um es weniger generisch und mehr auf die Handlung bezogen zu gestalten. Vermeide die Frage 'Was hättet ihr gemacht?' und finde eine stärkere Pointe.",
+   "Zeile 4, 12: Vermeide die Wiederholung 'Ihr lacht mich aus, weil ihr Angst habt...'. Finde eine elegantere Formulierung, um Mias Motivation zu erklären.",
+   "Zeile 17: Zeige Mias Wut subtiler. Ein innerer Monolog oder eine kurze, prägnante Reaktion wäre wirkungsvoller als ein Ausbruch."
+  ]
+ },
+ "werkstatt_lauf": "9"
+}

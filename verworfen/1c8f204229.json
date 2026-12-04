@@ -1,0 +1,573 @@
+{
+ "saetze": [
+  "Robin, ich kann nicht zum Konzert – ich bin krank.\" Jonas' Stimme klingt komisch.",
+  "Du klingst nicht krank. Bist du sicher, dass du nicht mitkommst?",
+  "Wallah, ich fühl mich echt beschissen. Ich wünschte, ich könnte mit dir gehen, Alter.",
+  "Ohne dich ist das Konzert nur halb so cool. Bist du sicher?",
+  "Ja, Bruder. Ich hau mich erstmal hin. Viel Spaß ohne mich.",
+  "Okay... hoffe, du fühlst dich bald besser.",
+  "Stunden später sieht Robin eine Story von Jonas.",
+  "Das ist Jonas! Auf dem Konzert!",
+  "Der Lügner! Ich ruf ihn an.",
+  "Hey, was gibt's?",
+  "Du bist auf dem Konzert! Hast du mich angelogen?",
+  "Ähm... ja. Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
+  "Dann geh ich nächstes Mal allein. Viel Spaß mit deiner \"kranken\" Lüge.",
+  "Wie konntest du mich so verarschen? Ich dachte, wir sind Freunde!",
+  "Komm schon, es ist doch nur ein Konzert. Reg dich nicht so auf.",
+  "Nur ein Konzert? Das war mein erstes Konzert überhaupt! Ich hab mich total drauf gefreut!",
+  "Okay, okay. Es tut mir leid, okay? Ich hab nicht nachgedacht.",
+  "Das ist nicht einfach nur \"nicht nachdenken\", Jonas. Das ist richtig gemein.",
+  "Was willst du von mir hören? Dass ich ein Arschloch bin? Gut, ich bin ein Arschloch.",
+  "Nein, ich will, dass du verstehst, warum ich sauer bin. Das hier ist nicht cool.",
+  "Ja, ja, ich hab's kapiert. Ich hätte dich nicht anlügen sollen.",
+  "Und was ist mit der Band? Hast du sie getroffen?",
+  "Ja, aber es war nicht so besonders, wie ich dachte.",
+  "Toll. Dann hat sich deine Lüge also gar nicht gelohnt.",
+  "Nein, hat es nicht. Zufrieden?",
+  "Nein, ich bin nicht zufrieden. Aber ich will nicht mehr darüber reden.",
+  "Gut, dann reden wir nicht mehr darüber.",
+  "Und Jonas? Der steht jetzt da wie ein Depp. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "erzaehler",
+  "robin",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Konzert",
+  "Lüge",
+  "Betrug",
+  "Freund",
+  "Jonas",
+  "Robin",
+  "Story",
+  "Backstage"
+ ],
+ "hashtags": [
+  "#betrug",
+  "#freundschaft",
+  "#konzert",
+  "#lügen",
+  "#nexus",
+  "#storytime",
+  "#jugendliche",
+  "#drama"
+ ],
+ "titel": "Der große Konzertbetrug",
+ "stimmung": "spannung",
+ "beschreibung": "Jonas lügt Robin an, um allein auf ein Konzert zu gehen. Doch Robin findet die Wahrheit heraus. Was passiert als nächstes?",
+ "pruef_fehler": [],
+ "woerter": 298,
+ "modus": "story",
+ "besetzung": [
+  "robin",
+  "jonas"
+ ],
+ "idee": "Der beste Kumpel sagt das gemeinsame Konzert ab, weil er krank sei. Am Abend taucht er in einer Story mit jemand anderem auf.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Jonas hat Robin belogen, um selbst auf das exklusive Konzert zu gehen, weil er dort seine Lieblingsband backstage treffen wollte.\n\nMOTIVE:\n- Robin: Will das Konzert unbedingt erleben, weil er ein großer Fan ist und es sein erstes Konzert überhaupt sein soll.\n- Jonas: Will unbedingt die Band treffen, um sich mit ihnen zu brüdern und davon zu erzählen, um noch cooler zu wirken.\n\nHOOK: \"Robin, ich kann nicht zum Konzert – ich bin krank.\" Jonas' Stimme klingt komisch.\n\nKONFLIKT: Robin will auf das Konzert, Jonas will die Band treffen und hat keine Lust, Robin mitzunehmen.\n\nHINWEISE:\n- Jonas sagt: \"Ich wünschte, ich könnte mit dir gehen, Alter.\"\n- Jonas hustet plötzlich nicht mehr, als er denkt, dass Robin es nicht mehr hört.\n\nFALSCHE_FAEHRTE: Robin denkt, Jonas ist wirklich krank und fühlt sich schuldig, dass er ohne ihn geht.\n\nESKALATION: Robin sieht Jonas' Story mit jemand anderem auf dem Konzert.\n\nWENDUNG: Robin konfrontiert Jonas, der gesteht, dass er nie krank war.\n\nAUFLOESUNG: Jonas: \"Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?\"\n\nENDE: Robin: \"Dann geh ich nächstes Mal allein. Viel Spaß mit deiner 'kranken' Lüge.\" Er verlässt wütend das Zimmer.\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, stadt",
+ "versuch": 1,
+ "dauer_s": 1442.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 299.0,
+  "dialog_s": 447.5,
+  "lektorat_s": 391.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1c8f204229",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "zitat": "Du klingst nicht krank.",
+     "kriterium": "dialog",
+     "problem": "Robin klingt zu misstrauisch, obwohl er Jonas normalerweise gutgläubig ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
+     "kriterium": "logik",
+     "problem": "Jonas' Motiv für die Lüge ist unklar und wenig überzeugend.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Ja, aber es war nicht so besonders, wie ich dachte.",
+     "kriterium": "konflikt",
+     "problem": "Jonas zeigt keine Reue oder Einsicht in die Konsequenzen seiner Lüge.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Robin angelogen und ist ohne ihn auf ein Konzert gegangen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin ist traurig, weil sein Freund Jonas ihn angelogen hat und ohne ihn auf ein Konzert geht. Als Robin Jonas auf dem Konzert sieht, ist er wütend und konfrontiert ihn. Jonas gibt zu, dass er Robin angelogen hat, aber Robin ist immer noch sauer.",
+   "anweisungen": [
+    "In Zeile 3: Robin sollte Jonas' Lüge zunächst glauben, um seine Gutgläubigkeit zu zeigen.",
+    "In Zeile 12: Jonas sollte ein klareres Motiv für seine Lüge haben, z.B. dass er Robin nicht dabeihaben wollte, weil er dachte, Robin würde ihn bei der Band blamieren.",
+    "In Zeile 23: Jonas sollte seine Reue und Einsicht zeigen, um den Konflikt zu verstärken.",
+    "Fügen Sie eine Szene ein, in der Robin über Jonas' Lüge nachdenkt und seine Gefühle ausdrückt, um die Logik der Geschichte zu stärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 380.0
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 1,
+     "Zitat": "Robin, ich kann nicht zum Konzert",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist sehr direkt und wenig fesselnd. Es fehlt eine atmosphärische Einleitung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Wallah, ich fühl mich echt beschissen.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Wallah' passt nicht zu den restlichen Dialogen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Komm schon, es ist doch nur ein Konzert.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Reaktion auf Robins Wut ist unpassend und abweisend. Er bagatellisiert die Situation, was den Konflikt nicht eskaliert, sondern ihn eher abflacht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Gut, ich bin ein Arschloch.",
+     "kriterium": "figuren",
+     "problem": "Diese Aussage wirkt aufgesetzt und dient nur dazu, die Situation zu entschärfen, ohne dass Jonas wirklich Verantwortung übernimmt. Es ist ein billiger Versuch, die Wut von Robin abzuwenden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Und was ist mit der Band?",
+     "kriterium": "straffheit",
+     "problem": "Diese Frage ist unnötig und lenkt von der eigentlichen Problematik ab. Sie wirkt wie ein Füllsatz.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Zufrieden?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unbefriedigend und lässt den Konflikt ungelöst. Es gibt keine echte Konsequenz für Jonas' Verhalten.",
+     "schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Robin angelogen, dass er krank sei, um heimlich auf ein Konzert zu gehen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte die Band treffen, ohne von Robin 'im Schlepptau' sein zu müssen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Jonas Robin nicht einfach gesagt, dass er die Band treffen wollte?",
+     "Warum hat Jonas Robin angelogen, anstatt ihm einfach zu sagen, dass er nicht mitkommen kann?"
+    ]
+   },
+   "zusammenfassung": "Robin ist traurig, weil Jonas behauptet, krank zu sein und nicht mit ihm zu einem Konzert gehen zu können. Robin entdeckt, dass Jonas die ganze Zeit auf dem Konzert war und lügt. Robin ist wütend und konfrontiert Jonas, der sich schließlich entschuldigt, aber seine Lüge hat sich nicht gelohnt.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die neutrale Erzählerstimme durch eine atmosphärischere Einleitung, die die Vorfreude auf das Konzert andeutet.",
+    "Zeile 3: Entferne 'Wallah' und formuliere den Satz um, um ihn natürlicher klingen zu lassen. Vermeide übertriebenen Slang.",
+    "Zeile 15: Lass Jonas' Reaktion auf Robins Wut aggressiver oder defensiver sein, um den Konflikt zu intensivieren.",
+    "Zeile 19: Streiche die Aussage 'Gut, ich bin ein Arschloch.' Lass Jonas stattdessen eine aufrichtigere Entschuldigung abgeben, die seine Verantwortung für sein Verhalten anerkennt.",
+    "Zeile 22: Entferne die Frage nach der Band. Konzentriere dich stattdessen auf die emotionale Auswirkung von Jonas' Lüge auf Robin.",
+    "Zeile 25-28: Ersetze das unbefriedigende Ende durch eine Konsequenz für Jonas' Verhalten. Zum Beispiel könnte Robin beschließen, Jonas eine Weile zu meiden oder Jonas muss eine Wiedergutmachungsleistung erbringen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 554.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.87,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 3,
+      "zitat": "Du klingst nicht krank.",
+      "kriterium": "dialog",
+      "problem": "Robin klingt zu misstrauisch, obwohl er Jonas normalerweise gutgläubig ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
+      "kriterium": "logik",
+      "problem": "Jonas' Motiv für die Lüge ist unklar und wenig überzeugend.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Ja, aber es war nicht so besonders, wie ich dachte.",
+      "kriterium": "konflikt",
+      "problem": "Jonas zeigt keine Reue oder Einsicht in die Konsequenzen seiner Lüge.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Robin angelogen und ist ohne ihn auf ein Konzert gegangen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin ist traurig, weil sein Freund Jonas ihn angelogen hat und ohne ihn auf ein Konzert geht. Als Robin Jonas auf dem Konzert sieht, ist er wütend und konfrontiert ihn. Jonas gibt zu, dass er Robin angelogen hat, aber Robin ist immer noch sauer.",
+    "anweisungen": [
+     "In Zeile 3: Robin sollte Jonas' Lüge zunächst glauben, um seine Gutgläubigkeit zu zeigen.",
+     "In Zeile 12: Jonas sollte ein klareres Motiv für seine Lüge haben, z.B. dass er Robin nicht dabeihaben wollte, weil er dachte, Robin würde ihn bei der Band blamieren.",
+     "In Zeile 23: Jonas sollte seine Reue und Einsicht zeigen, um den Konflikt zu verstärken.",
+     "Fügen Sie eine Szene ein, in der Robin über Jonas' Lüge nachdenkt und seine Gefühle ausdrückt, um die Logik der Geschichte zu stärken."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 380.0
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 1,
+      "Zitat": "Robin, ich kann nicht zum Konzert",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist sehr direkt und wenig fesselnd. Es fehlt eine atmosphärische Einleitung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Wallah, ich fühl mich echt beschissen.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Wallah' passt nicht zu den restlichen Dialogen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Komm schon, es ist doch nur ein Konzert.",
+      "kriterium": "konflikt",
+      "problem": "Jonas' Reaktion auf Robins Wut ist unpassend und abweisend. Er bagatellisiert die Situation, was den Konflikt nicht eskaliert, sondern ihn eher abflacht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Gut, ich bin ein Arschloch.",
+      "kriterium": "figuren",
+      "problem": "Diese Aussage wirkt aufgesetzt und dient nur dazu, die Situation zu entschärfen, ohne dass Jonas wirklich Verantwortung übernimmt. Es ist ein billiger Versuch, die Wut von Robin abzuwenden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Und was ist mit der Band?",
+      "kriterium": "straffheit",
+      "problem": "Diese Frage ist unnötig und lenkt von der eigentlichen Problematik ab. Sie wirkt wie ein Füllsatz.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Zufrieden?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist unbefriedigend und lässt den Konflikt ungelöst. Es gibt keine echte Konsequenz für Jonas' Verhalten.",
+      "schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Robin angelogen, dass er krank sei, um heimlich auf ein Konzert zu gehen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Er wollte die Band treffen, ohne von Robin 'im Schlepptau' sein zu müssen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Jonas Robin nicht einfach gesagt, dass er die Band treffen wollte?",
+      "Warum hat Jonas Robin angelogen, anstatt ihm einfach zu sagen, dass er nicht mitkommen kann?"
+     ]
+    },
+    "zusammenfassung": "Robin ist traurig, weil Jonas behauptet, krank zu sein und nicht mit ihm zu einem Konzert gehen zu können. Robin entdeckt, dass Jonas die ganze Zeit auf dem Konzert war und lügt. Robin ist wütend und konfrontiert Jonas, der sich schließlich entschuldigt, aber seine Lüge hat sich nicht gelohnt.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die neutrale Erzählerstimme durch eine atmosphärischere Einleitung, die die Vorfreude auf das Konzert andeutet.",
+     "Zeile 3: Entferne 'Wallah' und formuliere den Satz um, um ihn natürlicher klingen zu lassen. Vermeide übertriebenen Slang.",
+     "Zeile 15: Lass Jonas' Reaktion auf Robins Wut aggressiver oder defensiver sein, um den Konflikt zu intensivieren.",
+     "Zeile 19: Streiche die Aussage 'Gut, ich bin ein Arschloch.' Lass Jonas stattdessen eine aufrichtigere Entschuldigung abgeben, die seine Verantwortung für sein Verhalten anerkennt.",
+     "Zeile 22: Entferne die Frage nach der Band. Konzentriere dich stattdessen auf die emotionale Auswirkung von Jonas' Lüge auf Robin.",
+     "Zeile 25-28: Ersetze das unbefriedigende Ende durch eine Konsequenz für Jonas' Verhalten. Zum Beispiel könnte Robin beschließen, Jonas eine Weile zu meiden oder Jonas muss eine Wiedergutmachungsleistung erbringen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 554.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37",
+   "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 3,
+    "zitat": "Du klingst nicht krank.",
+    "kriterium": "dialog",
+    "problem": "Robin klingt zu misstrauisch, obwohl er Jonas normalerweise gutgläubig ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
+    "kriterium": "logik",
+    "problem": "Jonas' Motiv für die Lüge ist unklar und wenig überzeugend.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Ja, aber es war nicht so besonders, wie ich dachte.",
+    "kriterium": "konflikt",
+    "problem": "Jonas zeigt keine Reue oder Einsicht in die Konsequenzen seiner Lüge.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat Robin angelogen, dass er krank sei, um heimlich auf ein Konzert zu gehen.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Er wollte die Band treffen, ohne von Robin 'im Schlepptau' sein zu müssen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Jonas Robin nicht einfach gesagt, dass er die Band treffen wollte?",
+    "Warum hat Jonas Robin angelogen, anstatt ihm einfach zu sagen, dass er nicht mitkommen kann?"
+   ]
+  },
+  "zusammenfassung": "Robin ist traurig, weil Jonas behauptet, krank zu sein und nicht mit ihm zu einem Konzert gehen zu können. Robin entdeckt, dass Jonas die ganze Zeit auf dem Konzert war und lügt. Robin ist wütend und konfrontiert Jonas, der sich schließlich entschuldigt, aber seine Lüge hat sich nicht gelohnt.",
+  "anweisungen": [
+   "In Zeile 3: Robin sollte Jonas' Lüge zunächst glauben, um seine Gutgläubigkeit zu zeigen.",
+   "In Zeile 12: Jonas sollte ein klareres Motiv für seine Lüge haben, z.B. dass er Robin nicht dabeihaben wollte, weil er dachte, Robin würde ihn bei der Band blamieren.",
+   "In Zeile 23: Jonas sollte seine Reue und Einsicht zeigen, um den Konflikt zu verstärken.",
+   "Fügen Sie eine Szene ein, in der Robin über Jonas' Lüge nachdenkt und seine Gefühle ausdrückt, um die Logik der Geschichte zu stärken.",
+   "Zeile 1: Ersetze die neutrale Erzählerstimme durch eine atmosphärischere Einleitung, die die Vorfreude auf das Konzert andeutet.",
+   "Zeile 3: Entferne 'Wallah' und formuliere den Satz um, um ihn natürlicher klingen zu lassen. Vermeide übertriebenen Slang.",
+   "Zeile 15: Lass Jonas' Reaktion auf Robins Wut aggressiver oder defensiver sein, um den Konflikt zu intensivieren.",
+   "Zeile 19: Streiche die Aussage 'Gut, ich bin ein Arschloch.' Lass Jonas stattdessen eine aufrichtigere Entschuldigung abgeben, die seine Verantwortung für sein Verhalten anerkennt.",
+   "Zeile 22: Entferne die Frage nach der Band. Konzentriere dich stattdessen auf die emotionale Auswirkung von Jonas' Lüge auf Robin.",
+   "Zeile 25-28: Ersetze das unbefriedigende Ende durch eine Konsequenz für Jonas' Verhalten. Zum Beispiel könnte Robin beschließen, Jonas eine Weile zu meiden oder Jonas muss eine Wiedergutmachungsleistung erbringen."
+  ]
+ },
+ "werkstatt_lauf": "9"
+}

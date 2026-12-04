@@ -1,0 +1,603 @@
+{
+ "saetze": [
+  "Wir sitzen in der Penne fest – und keiner redet.",
+  "Mann, ich glaub es nicht, dass wir hier festsitzen.",
+  "Digga, das ist doch nicht normal. Warum sind wir hier?",
+  "Keine Ahnung, frag doch den Lehrer. Der hat uns reingesetzt.",
+  "Ich versteh das nicht. Ich hab doch nichts gemacht.",
+  "Klar, als ob ich das glauben würde. Du bist doch immer derjenige, der was anstellt.",
+  "Was? Ich? Jetzt warte mal. Ich hab nichts getan!",
+  "Ach nein? Und warum hast du dann meinen Block geklaut?",
+  "Ich hab nichts geklaut. Warum sollte ich das tun?",
+  "Weil du eifersüchtig bist, oder was? Erst klau ich dir Lisa weg, und jetzt das.",
+  "Lisa? Was hat Lisa damit zu tun?",
+  "Tu nicht so unschuldig. Ich weiß, dass du sauer bist.",
+  "Ich bin nicht sauer. Ich verstehe nur nicht, warum du mir die Schuld gibst.",
+  "Weil deine Hausaufgaben plötzlich alle top sind. Und dann dieses geheimnisvolle Grinsen.",
+  "Ich schwöre, ich hab nichts gemacht. Aber deine Hausaufgaben sind plötzlich besser.",
+  "Ich schaff das alleine, immer schon. Ich brauch keine Hilfe.",
+  "Und warum hast du dann meine Hausaufgaben in deinem Rucksack?",
+  "Das sind nicht deine Hausaufgaben. Woher hast du den überhaupt?",
+  "Ich hab sie gerade gesehen, als du auf Toilette warst. Das sind meine Aufgaben.",
+  "Okay, okay... Ich hab sie genommen. Ich hatte Angst, durchzufallen.",
+  "Und du gibst mir die Schuld? Warum, Jonas?",
+  "Es tut mir leid, Bruder. Ich wollte nicht, dass alle denken, ich bin ein Versager.",
+  "Du hättest einfach mit mir reden können.",
+  "Ich weiß. Kannst du mir verzeihen?",
+  "Ich weiß nicht, Jonas. Vielleicht.",
+  "Werden die beiden Freunde je wieder wie früher sein? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "wütend",
+  "aufgeregt",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "traurig",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "nervoes",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freund",
+  "Lüge",
+  "Hausaufgaben",
+  "Nachsitzen",
+  "Verrat",
+  "Vertrauen",
+  "Streit",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Betrug",
+  "#Nachsitzen",
+  "#Geheimnis",
+  "#Vertrauen",
+  "#Streit",
+  "#Schule",
+  "#Entschuldigung"
+ ],
+ "titel": "Nachsitzen mit Folgen",
+ "stimmung": "drama",
+ "beschreibung": "Zwei Freunde streiten sich im Nachsitzen, bis ein schockierendes Geheimnis ans Licht kommt. Werden sie sich je wieder vertrauen?",
+ "pruef_fehler": [],
+ "woerter": 270,
+ "modus": "story",
+ "besetzung": [
+  "jonas",
+  "robin"
+ ],
+ "idee": "Zwei zerstrittene Freunde werden beim Nachsitzen zusammen eingesperrt und müssen endlich reden.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Jonas hat Robins Hausaufgaben gestohlen und als seine own Arbeit ausgegeben, weil er Angst hatte, durchzufallen.\n\nMOTIVE: Jonas will seine Noten retten und gibt Robin die Schuld, um sich zu schützen. Robin will Jonas vertrauen und versteht nicht, warum er ihn betrügt.\n\nHOOK: \"Wir sitzen in der Penne fest – und keiner redet.\"\n\nKONFLIKT: Jonas will seine Lüge aufrechterhalten, während Robin die Wahrheit herausfinden will und ihre Freundschaft retten.\n\nHINWEISE: Jonas erwähnt beiläufig, dass er \"immer alles alleine schafft\". Robin erinnert sich, dass Jonas' Hausaufgaben plötzlich besser wurden.\n\nFALSCHE_FAEHRTE: Robin denkt zuerst, Jonas sei sauer, weil er ihm ein Mädchen ausgespannt hat.\n\nESKALATION: Jonas wird aggressiver, als Robin nicht aufgibt. Robin wird immer aufgeregter und stürzt fast einen Stuhl um.\n\nWENDUNG: Robin findet die gestohlenen Hausaufgaben in Jonas' Rucksack.\n\nAUFLOESUNG: Robin: \"Das sind meine Hausaufgaben! Warum hast du sie gestohlen?\"\n\nENDE: Jonas gibt zu und entschuldigt sich. Robin nimmt die Entschuldigung an, aber die Spannung bleibt, ob ihre Freundschaft je wieder wie früher sein wird.\n\nSTIMMUNG: drama|spannung\n\nORTE: klassenzimmer|schulhof",
+ "versuch": 1,
+ "dauer_s": 1360.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 256.6,
+  "dialog_s": 524.0,
+  "lektorat_s": 579.4,
+  "wiederholungen_entfernt": 0
+ },
+ "id": "c21042985e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich hab nichts“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Wir sitzen in der Penne fest – und keiner redet.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich hab nichts geklaut. Warum sollte ich das tun?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht authentisch für 17-jährige Jungen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Kannst du mir verzeihen?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und es bleibt unklar, ob Robin Jonas verzeiht oder nicht.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Robins Hausaufgaben genommen und ihn fälschlicherweise beschuldigt, seinen Block geklaut zu haben.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Angst durchzufallen",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas und Robin sitzen in der Schule fest und Jonas beschuldigt Robin, seinen Block geklaut zu haben. Robin leugnet und Jonas gibt zu, dass er Robins Hausaufgaben genommen hat, weil er Angst hatte durchzufallen. Die beiden sind traurig und Robin weiß nicht, ob er Jonas verzeihen kann.",
+   "anweisungen": [
+    "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
+    "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Jungen zu klingen.",
+    "Das Ende sollte klarer gestaltet werden, um die Frage, ob Robin Jonas verzeiht oder nicht, zu beantworten.",
+    "Es wäre hilfreich, wenn die Motivationen der Charaktere klarer herausgearbeitet würden, um das Verständnis des Publikums zu erleichtern.",
+    "Es könnten mehr Konflikte zwischen den Charakteren eingebaut werden, um die Geschichte spannender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 322.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.32,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "6 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich hab nichts“"
+    }
+   ],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Mann, ich glaub es nicht, dass wir hier festsitzen.",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Mann' und die Formulierung sind nicht authentisch für 17-Jährige.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Du bist doch immer derjenige, der was anstellt.",
+     "Kriterium": "konflikt",
+     "Problem": "Die Anschuldigung kommt ohne Vorwarnung und wirkt unverdient. Es fehlt eine Grundlage für Jonas' Misstrauen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Erst klau ich dir Lisa weg, und jetzt das.",
+     "Kriterium": "figuren",
+     "Problem": "Die Erwähnung von Lisa ist irrelevant und wirkt wie eine billige emotionale Manipulation. Es lenkt von dem eigentlichen Konflikt ab.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Und dann dieses geheimnisvolle Grinsen.",
+     "Kriterium": "logik",
+     "Problem": "Das 'geheimnisvolle Grinsen' ist eine unbegründete Anschuldigung und macht Jonas unberechenbar und unglaubwürdig.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich schaff das alleine, immer schon.",
+     "Kriterium": "figuren",
+     "Problem": "Diese Aussage ist ein Klischee und verstärkt das Bild von Jonas als unreifen, selbstherrlichen Charakter. Es fehlt eine Nuance.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Ich weiß nicht, Jonas. Vielleicht.",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist schwach und unbefriedigend. 'Vielleicht' lässt den Konflikt ungelöst und ohne klare Aussage zurück.",
+     "Schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat die Hausaufgaben von Robin kopiert und gibt ihm dann die Schuld, als er erwischt wird.",
+    "wer_ist_verantwortlich": "Jonas ist verantwortlich für das Kopieren der Hausaufgaben und das anschließende Schuldgeben.",
+    "motiv": "Jonas wollte nicht durchfallen und hatte Angst, als Versager abgestempelt zu werden.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum wurden Jonas und Robin überhaupt in der Penne festgesetzt?",
+     "Wer hat Jonas und Robin in der Penne festgesetzt?",
+     "Wie kam Robin an Jonas' Rucksack und seine Hausaufgaben?"
+    ]
+   },
+   "zusammenfassung": "Zwei Freunde, Jonas und Robin, sitzen in einer ungewissen Situation fest und beschuldigen sich gegenseitig. Jonas wirft Robin Diebstahl vor, während Robin ihn für seine Probleme verantwortlich macht. Schließlich gesteht Jonas, die Hausaufgaben von Robin kopiert zu haben, um nicht durchzufallen, und entschuldigt sich, was zu einer unsicheren Aussicht auf eine Versöhnung führt.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übertriebene Ausdrücke.",
+    "Zeile 6: Baue eine Szene ein, die Jonas' Misstrauen gegenüber Robin begründet, bevor er ihn beschuldigt.",
+    "Zeile 10: Entferne die Erwähnung von Lisa vollständig. Sie ist irrelevant und lenkt ab.",
+    "Zeile 14: Lass die Anschuldigung des 'geheimnisvollen Grinsens' fallen. Es ist unlogisch und macht Jonas unsympathisch.",
+    "Zeile 16: Zeige Jonas' Unsicherheit und Angst, nicht nur seine vermeintliche Stärke.",
+    "Zeile 25: Überarbeite das Ende, um eine klarere Aussage über die Zukunft der Freundschaft zu treffen. Vermeide das vage 'Vielleicht'."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 483.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 3.0,
+   "ende": 4.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.56,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich hab nichts“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Wir sitzen in der Penne fest – und keiner redet.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist langweilig und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich hab nichts geklaut. Warum sollte ich das tun?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht authentisch für 17-jährige Jungen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Kannst du mir verzeihen?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und es bleibt unklar, ob Robin Jonas verzeiht oder nicht.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Robins Hausaufgaben genommen und ihn fälschlicherweise beschuldigt, seinen Block geklaut zu haben.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Angst durchzufallen",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jonas und Robin sitzen in der Schule fest und Jonas beschuldigt Robin, seinen Block geklaut zu haben. Robin leugnet und Jonas gibt zu, dass er Robins Hausaufgaben genommen hat, weil er Angst hatte durchzufallen. Die beiden sind traurig und Robin weiß nicht, ob er Jonas verzeihen kann.",
+    "anweisungen": [
+     "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
+     "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Jungen zu klingen.",
+     "Das Ende sollte klarer gestaltet werden, um die Frage, ob Robin Jonas verzeiht oder nicht, zu beantworten.",
+     "Es wäre hilfreich, wenn die Motivationen der Charaktere klarer herausgearbeitet würden, um das Verständnis des Publikums zu erleichtern.",
+     "Es könnten mehr Konflikte zwischen den Charakteren eingebaut werden, um die Geschichte spannender zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 322.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.32,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "6 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich hab nichts“"
+     }
+    ],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Mann, ich glaub es nicht, dass wir hier festsitzen.",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Mann' und die Formulierung sind nicht authentisch für 17-Jährige.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Du bist doch immer derjenige, der was anstellt.",
+      "Kriterium": "konflikt",
+      "Problem": "Die Anschuldigung kommt ohne Vorwarnung und wirkt unverdient. Es fehlt eine Grundlage für Jonas' Misstrauen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Erst klau ich dir Lisa weg, und jetzt das.",
+      "Kriterium": "figuren",
+      "Problem": "Die Erwähnung von Lisa ist irrelevant und wirkt wie eine billige emotionale Manipulation. Es lenkt von dem eigentlichen Konflikt ab.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Und dann dieses geheimnisvolle Grinsen.",
+      "Kriterium": "logik",
+      "Problem": "Das 'geheimnisvolle Grinsen' ist eine unbegründete Anschuldigung und macht Jonas unberechenbar und unglaubwürdig.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich schaff das alleine, immer schon.",
+      "Kriterium": "figuren",
+      "Problem": "Diese Aussage ist ein Klischee und verstärkt das Bild von Jonas als unreifen, selbstherrlichen Charakter. Es fehlt eine Nuance.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Ich weiß nicht, Jonas. Vielleicht.",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist schwach und unbefriedigend. 'Vielleicht' lässt den Konflikt ungelöst und ohne klare Aussage zurück.",
+      "Schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat die Hausaufgaben von Robin kopiert und gibt ihm dann die Schuld, als er erwischt wird.",
+     "wer_ist_verantwortlich": "Jonas ist verantwortlich für das Kopieren der Hausaufgaben und das anschließende Schuldgeben.",
+     "motiv": "Jonas wollte nicht durchfallen und hatte Angst, als Versager abgestempelt zu werden.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum wurden Jonas und Robin überhaupt in der Penne festgesetzt?",
+      "Wer hat Jonas und Robin in der Penne festgesetzt?",
+      "Wie kam Robin an Jonas' Rucksack und seine Hausaufgaben?"
+     ]
+    },
+    "zusammenfassung": "Zwei Freunde, Jonas und Robin, sitzen in einer ungewissen Situation fest und beschuldigen sich gegenseitig. Jonas wirft Robin Diebstahl vor, während Robin ihn für seine Probleme verantwortlich macht. Schließlich gesteht Jonas, die Hausaufgaben von Robin kopiert zu haben, um nicht durchzufallen, und entschuldigt sich, was zu einer unsicheren Aussicht auf eine Versöhnung führt.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übertriebene Ausdrücke.",
+     "Zeile 6: Baue eine Szene ein, die Jonas' Misstrauen gegenüber Robin begründet, bevor er ihn beschuldigt.",
+     "Zeile 10: Entferne die Erwähnung von Lisa vollständig. Sie ist irrelevant und lenkt ab.",
+     "Zeile 14: Lass die Anschuldigung des 'geheimnisvollen Grinsens' fallen. Es ist unlogisch und macht Jonas unsympathisch.",
+     "Zeile 16: Zeige Jonas' Unsicherheit und Angst, nicht nur seine vermeintliche Stärke.",
+     "Zeile 25: Überarbeite das Ende, um eine klarere Aussage über die Zukunft der Freundschaft zu treffen. Vermeide das vage 'Vielleicht'."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 483.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.32",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“",
+   "6 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich hab nichts“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Wir sitzen in der Penne fest – und keiner redet.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist langweilig und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich hab nichts geklaut. Warum sollte ich das tun?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht authentisch für 17-jährige Jungen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Kannst du mir verzeihen?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und es bleibt unklar, ob Robin Jonas verzeiht oder nicht.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat die Hausaufgaben von Robin kopiert und gibt ihm dann die Schuld, als er erwischt wird.",
+   "wer_ist_verantwortlich": "Jonas ist verantwortlich für das Kopieren der Hausaufgaben und das anschließende Schuldgeben.",
+   "motiv": "Jonas wollte nicht durchfallen und hatte Angst, als Versager abgestempelt zu werden.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum wurden Jonas und Robin überhaupt in der Penne festgesetzt?",
+    "Wer hat Jonas und Robin in der Penne festgesetzt?",
+    "Wie kam Robin an Jonas' Rucksack und seine Hausaufgaben?"
+   ]
+  },
+  "zusammenfassung": "Zwei Freunde, Jonas und Robin, sitzen in einer ungewissen Situation fest und beschuldigen sich gegenseitig. Jonas wirft Robin Diebstahl vor, während Robin ihn für seine Probleme verantwortlich macht. Schließlich gesteht Jonas, die Hausaufgaben von Robin kopiert zu haben, um nicht durchzufallen, und entschuldigt sich, was zu einer unsicheren Aussicht auf eine Versöhnung führt.",
+  "anweisungen": [
+   "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
+   "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Jungen zu klingen.",
+   "Das Ende sollte klarer gestaltet werden, um die Frage, ob Robin Jonas verzeiht oder nicht, zu beantworten.",
+   "Es wäre hilfreich, wenn die Motivationen der Charaktere klarer herausgearbeitet würden, um das Verständnis des Publikums zu erleichtern.",
+   "Es könnten mehr Konflikte zwischen den Charakteren eingebaut werden, um die Geschichte spannender zu gestalten.",
+   "Zeile 2: Überarbeite den Dialog, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übertriebene Ausdrücke.",
+   "Zeile 6: Baue eine Szene ein, die Jonas' Misstrauen gegenüber Robin begründet, bevor er ihn beschuldigt.",
+   "Zeile 10: Entferne die Erwähnung von Lisa vollständig. Sie ist irrelevant und lenkt ab.",
+   "Zeile 14: Lass die Anschuldigung des 'geheimnisvollen Grinsens' fallen. Es ist unlogisch und macht Jonas unsympathisch.",
+   "Zeile 16: Zeige Jonas' Unsicherheit und Angst, nicht nur seine vermeintliche Stärke.",
+   "Zeile 25: Überarbeite das Ende, um eine klarere Aussage über die Zukunft der Freundschaft zu treffen. Vermeide das vage 'Vielleicht'."
+  ]
+ },
+ "werkstatt_lauf": "9"
+}
