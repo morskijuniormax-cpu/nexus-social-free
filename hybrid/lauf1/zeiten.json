@@ -1,0 +1,97 @@
+{
+ "lauf": 1,
+ "wanduhr_s": 1135.5,
+ "wanduhr_min": 18.9,
+ "runner_minuten": 61.1,
+ "stufen": {
+  "plan": {
+   "jobs": 1,
+   "erster_start_s": 4.0,
+   "letztes_ende_s": 27.0,
+   "runner_s": 23.0,
+   "dauer_wand_s": 23.0
+  },
+  "platten": {
+   "jobs": 4,
+   "erster_start_s": 29.0,
+   "letztes_ende_s": 393.0,
+   "runner_s": 1134.0,
+   "dauer_wand_s": 364.0
+  },
+  "figuren": {
+   "jobs": 4,
+   "erster_start_s": 396.0,
+   "letztes_ende_s": 1102.0,
+   "runner_s": 2481.0,
+   "dauer_wand_s": 706.0
+  },
+  "schnitt": {
+   "jobs": 1,
+   "erster_start_s": 1105.0,
+   "letztes_ende_s": 1135.5,
+   "runner_s": 30.5,
+   "dauer_wand_s": 30.5
+  }
+ },
+ "video": {
+  "dauer_s": 117.6,
+  "ausgabebilder_30fps": 3528,
+  "figurenbilder_15fps": 34,
+  "shots": 33,
+  "teile": 4,
+  "hintergruende": 4,
+  "runner_figuren": 4
+ },
+ "render": {
+  "figurenbilder": 34,
+  "figuren_render_s": 2336.5,
+  "s_pro_figurenbild": 68.72,
+  "platten": [],
+  "figuren_jobs": [
+   {
+    "welt": "klassenzimmer",
+    "job": 0,
+    "bilder": 9,
+    "render_s": 670.2,
+    "aufbau_s": 0.3,
+    "s_pro_bild": 74.47
+   },
+   {
+    "welt": "klassenzimmer",
+    "job": 1,
+    "bilder": 8,
+    "render_s": 653.8,
+    "aufbau_s": 0.6,
+    "s_pro_bild": 81.72
+   },
+   {
+    "welt": "schulhof",
+    "job": 2,
+    "bilder": 9,
+    "render_s": 612.5,
+    "aufbau_s": 0.7,
+    "s_pro_bild": 68.06
+   },
+   {
+    "welt": "schulhof",
+    "job": 3,
+    "bilder": 8,
+    "render_s": 400.0,
+    "aufbau_s": 0.5,
+    "s_pro_bild": 50.0
+   }
+  ]
+ },
+ "qc": {
+  "bilder": 64,
+  "erwartet": 64,
+  "breite": 1080,
+  "hoehe": 1920,
+  "fps": "30/1",
+  "dauer_s": 2.13,
+  "soll_dauer_s": 2.13,
+  "schwarze_stellen": 1,
+  "probe": true,
+  "bestanden": false
+ }
+}
