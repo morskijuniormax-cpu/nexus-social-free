@@ -21,6 +21,11 @@ OUT = os.path.abspath(arg("--out", "out"))
 ASSETS = os.path.abspath(arg("--assets", "assets"))
 SHOTS = arg("--shots", "nah,halbnah,totale,untersicht").split(",")
 RES = [int(x) for x in arg("--res", "1080x1920").split("x")]
+# Tempo-Profil: --samples N (Eevee TAA bzw. Cycles spp), --rt 0/1 (Eevee-Raytracing), --prozent P (Renderauflösung)
+SAMPLES = int(arg("--samples", "0")) or None
+RT = arg("--rt", "1") != "0"
+PROZENT = int(arg("--prozent", "100"))
+TAG = arg("--tag", "")
 os.makedirs(OUT, exist_ok=True)
 random.seed(7)
 LOG = {"engine": ENGINE, "shots": {}, "warnungen": [], "assets": []}
@@ -274,12 +279,12 @@ M_SKIN.use_nodes = True
 _nt = M_SKIN.node_tree; _b = bsdf_of(M_SKIN)
 # Haut mit Bartschatten: Maske über die lokale Z-Höhe des Kopfes (unteres Drittel + Wangen), feines Rauschen = Stoppeln
 _tc = _nt.nodes.new("ShaderNodeTexCoord"); _sep = _nt.nodes.new("ShaderNodeSeparateXYZ")
-_nt.links.new(_tc.outputs["Generated"], _sep.inputs["Vector"])
+_nt.links.new(_tc.outputs["Object"], _sep.inputs["Vector"])
 _mr = _nt.nodes.new("ShaderNodeMapRange")
-_mr.inputs["From Min"].default_value = 0.36; _mr.inputs["From Max"].default_value = 0.26
+_mr.inputs["From Min"].default_value = -0.11; _mr.inputs["From Max"].default_value = -0.19   # unterhalb der Nase
 _nt.links.new(_sep.outputs["Z"], _mr.inputs["Value"])
 _mr2 = _nt.nodes.new("ShaderNodeMapRange")   # nicht am Hinterkopf (Generated Y: 0 = vorne)
-_mr2.inputs["From Min"].default_value = 0.75; _mr2.inputs["From Max"].default_value = 0.55
+_mr2.inputs["From Min"].default_value = 0.30; _mr2.inputs["From Max"].default_value = 0.10   # vorne + Seiten, nicht Nacken
 _nt.links.new(_sep.outputs["Y"], _mr2.inputs["Value"])
 _mul = _nt.nodes.new("ShaderNodeMath"); _mul.operation = "MULTIPLY"
 _nt.links.new(_mr.outputs["Result"], _mul.inputs[0]); _nt.links.new(_mr2.outputs["Result"], _mul.inputs[1])
@@ -287,10 +292,10 @@ _nz = _nt.nodes.new("ShaderNodeTexNoise"); _nz.inputs["Scale"].default_value = 3
 _nt.links.new(_tc.outputs["Object"], _nz.inputs["Vector"])
 _st = _nt.nodes.new("ShaderNodeMath"); _st.operation = "MULTIPLY"
 _nt.links.new(_mul.outputs[0], _st.inputs[0])
-_nzr = _nt.nodes.new("ShaderNodeMapRange"); _nzr.inputs["From Min"].default_value = 0.35; _nzr.inputs["To Min"].default_value = 0.55
+_nzr = _nt.nodes.new("ShaderNodeMapRange"); _nzr.inputs["From Min"].default_value = 0.35; _nzr.inputs["To Min"].default_value = 0.72
 _nt.links.new(_nz.outputs["Fac"], _nzr.inputs["Value"]); _nt.links.new(_nzr.outputs["Result"], _st.inputs[1])
 _mx = _nt.nodes.new("ShaderNodeMix"); _mx.data_type = "RGBA"
-_mx.inputs[6].default_value = hexrgb(SKIN); _mx.inputs[7].default_value = hexrgb("#6b4a35")
+_mx.inputs[6].default_value = hexrgb(SKIN); _mx.inputs[7].default_value = hexrgb("#4f3626")
 _nt.links.new(_st.outputs[0], _mx.inputs["Factor"])
 _nt.links.new(_mx.outputs[2], _b.inputs["Base Color"])
 setin(_b, "Roughness", 0.48); setin(_b, "Subsurface Weight", 0.18)
@@ -373,14 +378,13 @@ rbox("Haarkappe", (1.18, 1.08, 0.32), (0, 0.05, 0.56), M_HAIR, bevel=0.15, seg=4
 rbox("Haar_hinten", (1.16, 0.3, 0.62), (0, 0.42, 0.18), M_HAIR, bevel=0.12, seg=4, parent=head)
 for sx in (-0.58, 0.58):
     rbox("Haar_Seite", (0.08, 0.8, 0.42), (sx, 0.08, 0.28), M_HAIR, bevel=0.035, parent=head)
-for i in range(7):
-    x = -0.48 + i * 0.16
-    s = ico(f"Straehne{i}", 0.2, (x, -0.44 + random.uniform(-0.03, 0.03), 0.52 + random.uniform(-0.02, 0.04)), M_HAIR, parent=head,
-            scale=(0.85, 1.25, 0.55), sub=2)
-    s.rotation_euler = (0.55, 0.25, 0.35 + random.uniform(-0.15, 0.15))
-for i in range(6):
-    s = ico(f"Top{i}", 0.24, (-0.4 + i * 0.16, 0.0 + random.uniform(-0.15, 0.15), 0.7), M_HAIR, parent=head, scale=(1.0, 1.4, 0.5), sub=2)
-    s.rotation_euler = (0.2, 0.15, random.uniform(-0.4, 0.4))
+for i in range(4):
+    x = -0.42 + i * 0.27
+    s_ = ico(f"Straehne{i}", 0.26, (x, -0.40, 0.55 + 0.03 * i), M_HAIR, parent=head, scale=(1.25, 1.05, 0.42), sub=3)
+    s_.rotation_euler = (0.45, 0.30, 0.55)
+for i in range(3):
+    s_ = ico(f"Top{i}", 0.34, (-0.3 + i * 0.3, 0.05 + 0.08 * i, 0.70), M_HAIR, parent=head, scale=(1.3, 1.5, 0.42), sub=3)
+    s_.rotation_euler = (0.15, 0.2, 0.5)
 NS = 0.34
 nex.scale = (NS, NS, NS)   # Weltmaßstab: Nex ≈ 1,9 m
 nex.location = (0, 0, 0)
@@ -388,7 +392,26 @@ nex.rotation_euler = (0, 0, math.radians(12))
 NEX_HEAD_Z = (z_shoulder + 0.18 + head_h / 2) * NS
 
 # ================================================================== WELT: Stadtpark am Nachmittag
-M_GRASS_GROUND = mat("Rasenboden", "#4f7a2c", rough=0.9, slot="boden", scale=0.25, tint=0.6)
+def mat_boden(name, c1, c2, c3):
+    """Rasenboden: großflächige Farbflecken (Rauschen) + feine Struktur – kein einfarbiges Grün."""
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree; b = bsdf_of(m)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 0.18; nz.inputs["Detail"].default_value = 6
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    cr = nt.nodes.new("ShaderNodeValToRGB")
+    cr.color_ramp.elements[0].position = 0.35; cr.color_ramp.elements[0].color = hexrgb(c1)
+    cr.color_ramp.elements[1].position = 0.65; cr.color_ramp.elements[1].color = hexrgb(c2)
+    e = cr.color_ramp.elements.new(0.5); e.color = hexrgb(c3)
+    nt.links.new(nz.outputs["Fac"], cr.inputs["Fac"]); nt.links.new(cr.outputs["Color"], b.inputs["Base Color"])
+    fz = nt.nodes.new("ShaderNodeTexNoise"); fz.inputs["Scale"].default_value = 60
+    nt.links.new(tc.outputs["Object"], fz.inputs["Vector"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = 0.35
+    nt.links.new(fz.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    setin(b, "Roughness", 0.92)
+    return m
+
+
+M_GRASS_GROUND = mat_boden("Rasenboden", "#33601f", "#5f9a2e", "#4a7d27")
 M_PATH = mat("Weg", "#b9ab95", rough=0.75, slot="weg", scale=0.35, tint=1.0, nstr=1.0)
 M_BARK = mat("Rinde", "#5b3f2a", rough=0.85, slot="rinde", scale=0.8, tint=1.0, nstr=1.0)
 M_LEAF = mat_random_color("Laub", "#3f8f2a", "#8cc63f", rough=0.6, translucent=1)
@@ -540,14 +563,14 @@ def scatter(target, coll, density, smin, smax, seed, name):
 # Rasenstück rund um die Szene (Gras nur in Kameranähe – spart Renderzeit), Weg ausgespart
 lawn_me = bpy.data.meshes.new("Rasen")
 bm = bmesh.new()
-bmesh.ops.create_grid(bm, x_segments=90, y_segments=90, size=0.5)
-bmesh.ops.scale(bm, vec=Vector((26, 30, 1)), verts=bm.verts)
-bmesh.ops.translate(bm, vec=Vector((0, 9, 0.0)), verts=bm.verts)
+bmesh.ops.create_grid(bm, x_segments=120, y_segments=140, size=0.5)
+bmesh.ops.scale(bm, vec=Vector((40, 48, 1)), verts=bm.verts)
+bmesh.ops.translate(bm, vec=Vector((0, 13, 0.0)), verts=bm.verts)
 weg_faces = [f for f in bm.faces if abs(f.calc_center_median().x - path_x(f.calc_center_median().y)) < 1.25]
 bmesh.ops.delete(bm, geom=weg_faces, context="FACES")
 bm.to_mesh(lawn_me); bm.free()
 lawn = link(bpy.data.objects.new("Rasen", lawn_me)); lawn_me.materials.append(M_GRASS_GROUND)
-scatter(lawn, gras_col, 260.0, 0.7, 1.5, 3, "Gras")
+scatter(lawn, gras_col, 300.0, 0.45, 1.0, 3, "Gras")
 fl_me = lawn_me.copy(); flowers = link(bpy.data.objects.new("BlumenFlaeche", fl_me)); flowers.location.z = 0.002
 scatter(flowers, blumen_col, 5.0, 0.8, 1.4, 11, "Blumen")
 
@@ -633,7 +656,7 @@ world = bpy.data.worlds.new("Welt"); sc.world = world; world.use_nodes = True
 wn = world.node_tree
 bg = next(n for n in wn.nodes if n.type == "BACKGROUND")
 hdr = os.path.join(ASSETS, "himmel.hdr")
-if os.path.exists(hdr):
+if os.path.exists(hdr) and arg("--himmel", "sonnig") == "hdri":
     et = wn.nodes.new("ShaderNodeTexEnvironment"); et.image = bpy.data.images.load(hdr)
     mpw = wn.nodes.new("ShaderNodeMapping"); tcw = wn.nodes.new("ShaderNodeTexCoord")
     mpw.inputs["Rotation"].default_value = (0, 0, math.radians(140))
@@ -642,12 +665,21 @@ if os.path.exists(hdr):
     bg.inputs["Strength"].default_value = 0.9
     LOG["assets"].append("himmel")
 else:
-    warn("HDRI fehlt – Nishita-Himmel")
-    sky = wn.nodes.new("ShaderNodeTexSky"); sky.sky_type = "NISHITA"; sky.sun_elevation = math.radians(28)
-    wn.links.new(sky.outputs["Color"], bg.inputs["Color"]); bg.inputs["Strength"].default_value = 0.25
+    sky = wn.nodes.new("ShaderNodeTexSky"); sky.sky_type = "NISHITA"; sky.sun_elevation = math.radians(38); sky.sun_rotation = math.radians(-38 + 180); sky.sun_disc = False
+    sky.air_density = 1.2; sky.dust_density = 0.6
+    wn.links.new(sky.outputs["Color"], bg.inputs["Color"]); bg.inputs["Strength"].default_value = 0.32
+    LOG["assets"].append("himmel_nishita")
+# stilisierte Wolken (eigene Geometrie, weich weiß) – sonniger Comic-Himmel wie in der Referenz-Optik
+M_CLOUD = mat("Wolke", "#ffffff", rough=1.0, sss=0.3, emit="#fff6ea", emit_str=0.35)
+for ci_ in range(8):
+    cx, cy, cz = random.uniform(-90, 90), random.uniform(110, 170), random.uniform(32, 62)
+    for k in range(random.randint(5, 8)):
+        r_ = random.uniform(5, 10)
+        ico(f"Wolke{ci_}_{k}", r_, (cx + random.uniform(-14, 14), cy + random.uniform(-4, 4), cz + random.uniform(-2, 4) + (r_ - 5) * 0.3),
+            M_CLOUD, scale=(1.3, 1.0, 0.75), sub=3)
 world.mist_settings.start = 12; world.mist_settings.depth = 90; world.mist_settings.falloff = "QUADRATIC"
 
-sun = bpy.data.lights.new("Sonne", "SUN"); sun.energy = 4.2; sun.color = (1.0, 0.92, 0.8); sun.angle = math.radians(2.0)
+sun = bpy.data.lights.new("Sonne", "SUN"); sun.energy = 5.2; sun.color = (1.0, 0.9, 0.74); sun.angle = math.radians(2.0)
 so = link(bpy.data.objects.new("Sonne", sun)); so.rotation_euler = (math.radians(52), 0, math.radians(-38))
 # weiches Fülllicht von der Kamera-Seite (Himmelsblau), Kante/Rim von hinten
 fill = bpy.data.lights.new("Fuell", "AREA"); fill.energy = 220; fill.size = 6; fill.color = (0.75, 0.85, 1.0)
@@ -664,7 +696,7 @@ except Exception as e:
     warn(f"AgX: {e}")
 vs.exposure = 0.15
 sc.render.resolution_x, sc.render.resolution_y = RES
-sc.render.resolution_percentage = 100
+sc.render.resolution_percentage = PROZENT
 sc.render.image_settings.file_format = "PNG"
 sc.render.image_settings.color_depth = "8"
 sc.view_layers[0].use_pass_mist = True
@@ -672,7 +704,7 @@ sc.view_layers[0].use_pass_mist = True
 if ENGINE == "CYCLES":
     sc.render.engine = "CYCLES"
     cy = sc.cycles
-    cy.device = "CPU"; cy.samples = 96; cy.use_adaptive_sampling = True; cy.adaptive_threshold = 0.02
+    cy.device = "CPU"; cy.samples = SAMPLES or 96; cy.use_adaptive_sampling = True; cy.adaptive_threshold = 0.02
     cy.use_denoising = True
     try:
         cy.denoiser = "OPENIMAGEDENOISE"
@@ -688,7 +720,7 @@ else:
         except Exception:
             continue
     ev = sc.eevee
-    for k, v in (("taa_render_samples", 64), ("use_raytracing", True), ("use_shadows", True), ("shadow_ray_count", 3),
+    for k, v in (("taa_render_samples", SAMPLES or 64), ("use_raytracing", RT), ("use_shadows", True), ("shadow_ray_count", 3),
                  ("shadow_step_count", 8), ("use_gtao", True), ("gtao_distance", 1.5), ("use_volumetric_shadows", True)):
         try:
             setattr(ev, k, v)
@@ -753,7 +785,7 @@ HZ = NEX_HEAD_Z
 CAMS = {
     "nah": cam("nah", (0.45, -2.1, HZ - 0.03), (0.02, 0, HZ - 0.05), 85, 1.8),
     "halbnah": cam("halbnah", (0.7, -2.1, 1.45), (0.0, 0, 1.3), 50, 2.8, (0, 0, HZ)),
-    "totale": cam("totale", (2.6, -7.5, 0.55), (0.6, 4, 1.6), 24, 5.6, (0, 0, 1.0)),
+    "totale": cam("totale", (1.7, -5.0, 0.8), (0.3, 3.0, 1.45), 26, 5.6, (0, 0, 1.0)),
     "untersicht": cam("untersicht", (0.7, -2.4, 0.18), (0.0, 0.4, 1.75), 18, 6.0, (0, 0, 1.2)),
 }
 
@@ -762,7 +794,7 @@ for name in SHOTS:
     if name not in CAMS:
         continue
     sc.camera = CAMS[name]
-    sc.render.filepath = os.path.join(OUT, f"{ENGINE.lower()}_{name}.png")
+    sc.render.filepath = os.path.join(OUT, f"{ENGINE.lower()}{TAG}_{name}.png")
     t0 = time.time()
     try:
         bpy.ops.render.render(write_still=True)
@@ -773,5 +805,6 @@ for name in SHOTS:
 
 LOG["engine_effektiv"] = sc.render.engine
 LOG["objekte"] = len(bpy.data.objects)
-json.dump(LOG, open(os.path.join(OUT, f"log_{ENGINE.lower()}.json"), "w"), ensure_ascii=False, indent=1)
+LOG["profil"] = {"samples": SAMPLES, "raytracing": RT, "prozent": PROZENT, "res": RES}
+json.dump(LOG, open(os.path.join(OUT, f"log_{ENGINE.lower()}{TAG}.json"), "w"), ensure_ascii=False, indent=1)
 print("FERTIG", json.dumps(LOG, ensure_ascii=False))
