@@ -1,0 +1,47 @@
+{
+ "engine": "EEVEE",
+ "shots": {
+  "nah": {
+   "sekunden": 41.7,
+   "datei": "eevee_s8r0p50_nah.png"
+  },
+  "halbnah": {
+   "sekunden": 24.8,
+   "datei": "eevee_s8r0p50_halbnah.png"
+  },
+  "totale": {
+   "sekunden": 27.9,
+   "datei": "eevee_s8r0p50_totale.png"
+  },
+  "untersicht": {
+   "sekunden": 25.9,
+   "datei": "eevee_s8r0p50_untersicht.png"
+  }
+ },
+ "warnungen": [],
+ "assets": [
+  "hoodie",
+  "hoodie",
+  "jeans",
+  "weg",
+  "rinde",
+  "holz",
+  "putz",
+  "putz",
+  "putz",
+  "dach",
+  "fels",
+  "himmel_nishita"
+ ],
+ "engine_effektiv": "BLENDER_EEVEE_NEXT",
+ "objekte": 435,
+ "profil": {
+  "samples": 8,
+  "raytracing": false,
+  "prozent": 50,
+  "res": [
+   1080,
+   1920
+  ]
+ }
+}
