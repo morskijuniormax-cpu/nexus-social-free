@@ -1,0 +1,263 @@
+name: NEXUS Hybrid-Test – animiertes Video
+# Testet den Hybrid-Ansatz an einem freigegebenen Drehbuch: Hintergründe je Kameraeinstellung einmal rendern
+# (wiederverwendbar über den Actions-Cache), pro Video nur die animierten Figuren rendern, parallel auf mehreren
+# Runnern, danach Schnitt mit Zoom/Schwenk, Originalton und Untertiteln. Misst die echte Gesamtzeit.
+# Getrennt von der täglichen Produktion. Ergebnis nur auf Branch "nexus-look". Nichts wird veröffentlicht.
+
+on:
+  workflow_dispatch:
+    inputs:
+      quelle:
+        description: "Video-ID des freigegebenen Drehbuchs (Branch nexus-studio)"
+        default: "20261205-060347-robin-findet-ein-handy-mit-offener"
+      jobs:
+        description: "Parallele Runner für die Figuren"
+        default: "16"
+      figur_prozent:
+        description: "Auflösung der Figurenebene in % (von 1350×2400)"
+        default: "70"
+      figur_samples:
+        description: "Cycles-Samples Figuren"
+        default: "12"
+      platten_samples:
+        description: "Cycles-Samples Hintergründe"
+        default: "40"
+      probe:
+        description: "Probelauf (nur wenige Bilder): ja/nein"
+        default: "nein"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: nexus-hybrid
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+  STUDIO_RAW: https://raw.githubusercontent.com/${{ github.repository }}/nexus-studio
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      platten: ${{ steps.p.outputs.platten }}
+      jobs: ${{ steps.p.outputs.jobs }}
+      hash: ${{ steps.p.outputs.hash }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Werkzeuge
+        run: |
+          pip install -q numpy imageio-ffmpeg
+          echo "FFMPEG=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" >> "$GITHUB_ENV"
+      - name: Drehbuch, Ton und Untertitel des freigegebenen Videos
+        run: |
+          mkdir -p plan && cd plan
+          Q="${{ inputs.quelle }}"
+          for f in sprache.json skript.json untertitel.ass; do curl -fsSL --retry 3 "$STUDIO_RAW/protokoll/$Q/$f" -o "$f"; done
+          curl -fsSL --retry 3 "$STUDIO_RAW/videos/$Q.json" -o video.json
+          curl -fsSL --retry 3 "$STUDIO_RAW/videos/$Q.mp4" -o alt.mp4
+          "$FFMPEG" -v error -y -i alt.mp4 -vn -c:a copy ton.m4a
+          "$FFMPEG" -v error -y -i alt.mp4 -vn -ac 1 -ar 16000 ton.wav
+          rm alt.mp4
+      - name: Schnittplan
+        id: p
+        run: |
+          cd plan
+          D=$(python3 -c "import json;print(json.load(open('video.json'))['dauer_s'])")
+          PROBE=""; [ "${{ inputs.probe }}" = "ja" ] && PROBE="--probe"
+          python3 ../nexus3d/hybrid_plan.py --sprache sprache.json --skript skript.json --audio ton.wav --dauer "$D" \
+            --jobs "${{ inputs.jobs }}" --out plan.json $PROBE
+          echo "platten=$(python3 -c "import json;print(json.dumps(json.load(open('plan.json'))['platten']))")" >> "$GITHUB_OUTPUT"
+          echo "jobs=$(python3 -c "import json;print(json.dumps(list(range(json.load(open('plan.json'))['jobs']))))")" >> "$GITHUB_OUTPUT"
+          echo "hash=$(cat ../nexus3d/blender/hy_basis.py ../nexus3d/blender/hy_welten.py ../nexus3d/blender/hybrid.py | sha1sum | cut -c1-12)" >> "$GITHUB_OUTPUT"
+          rm ton.wav
+      - name: CC0-Texturen aus Cache
+        id: assets
+        uses: actions/cache@v4
+        with:
+          path: assets
+          key: polyhaven-v1
+      - name: CC0-Texturen laden (Poly Haven)
+        if: steps.assets.outputs.cache-hit != 'true'
+        run: python3 nexus3d/assets_polyhaven.py assets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: plan/
+          retention-days: 3
+
+  platten:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.platten) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hintergrund aus Cache
+        id: pc
+        uses: actions/cache/restore@v4
+        with:
+          path: platte
+          key: platte-v1-${{ matrix.welt }}-${{ matrix.setup }}-${{ needs.plan.outputs.hash }}-s${{ inputs.platten_samples }}
+      - name: Blender aus Cache
+        if: steps.pc.outputs.cache-hit != 'true'
+        id: bc
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden
+        if: steps.pc.outputs.cache-hit != 'true' && steps.bc.outputs.cache-hit != 'true'
+        run: mkdir -p blender && curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: Texturen aus Cache
+        if: steps.pc.outputs.cache-hit != 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: assets
+          key: polyhaven-v1
+      - uses: actions/download-artifact@v4
+        if: steps.pc.outputs.cache-hit != 'true'
+        with:
+          name: plan
+          path: plan
+      - name: Bibliotheken
+        if: steps.pc.outputs.cache-hit != 'true'
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq --no-install-recommends \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 >/dev/null && break; sleep 5; done
+      - name: Hintergrund rendern
+        if: steps.pc.outputs.cache-hit != 'true'
+        run: |
+          ./blender/blender -b --factory-startup -noaudio -P nexus3d/blender/hybrid.py -- --modus platte --welt "${{ matrix.welt }}" \
+            --setups "${{ matrix.setup }}" --plan plan/plan.json --figuren nexus/studio/figuren.json --assets assets --out platte \
+            --samples "${{ inputs.platten_samples }}" 2>&1 | tee blender.txt | grep -E "PLATTE|FERTIG|WARNUNG|Error|Traceback" || true
+          test -f "platte/platte_${{ matrix.welt }}_${{ matrix.setup }}.png" || { tail -60 blender.txt; exit 1; }
+      - name: Hintergrund im Cache speichern
+        if: steps.pc.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: platte
+          key: platte-v1-${{ matrix.welt }}-${{ matrix.setup }}-${{ needs.plan.outputs.hash }}-s${{ inputs.platten_samples }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: platte-${{ matrix.welt }}-${{ matrix.setup }}
+          path: platte/
+          retention-days: 3
+
+  figuren:
+    needs: [plan, platten]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender aus Cache
+        id: bc
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden
+        if: steps.bc.outputs.cache-hit != 'true'
+        run: mkdir -p blender && curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: Texturen aus Cache
+        uses: actions/cache/restore@v4
+        with:
+          path: assets
+          key: polyhaven-v1
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: platte-*
+          path: platten
+          merge-multiple: true
+      - name: Bibliotheken
+        run: |
+          pip install -q numpy pillow imageio-ffmpeg
+          echo "FFMPEG=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" >> "$GITHUB_ENV"
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq --no-install-recommends \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 >/dev/null && break; sleep 5; done
+      - name: Figuren rendern
+        run: |
+          J=${{ matrix.job }}
+          for W in $(python3 -c "import json;p=json.load(open('plan/plan.json'));print(' '.join(sorted({t['welt'] for t in p['teile'] if t['job']==$J})))"); do
+            ./blender/blender -b --factory-startup -noaudio -P nexus3d/blender/hybrid.py -- --modus figuren --welt "$W" --job "$J" \
+              --plan plan/plan.json --figuren nexus/studio/figuren.json --assets assets --out fig \
+              --samples "${{ inputs.figur_samples }}" --prozent "${{ inputs.figur_prozent }}" 2>&1 | tee "blender_$W.txt" \
+              | grep -E "AUFBAU|TEIL|FERTIG|WARNUNG|Error|Traceback" || true
+            grep -q "^FERTIG" "blender_$W.txt" || { tail -80 "blender_$W.txt"; exit 1; }
+          done
+      - name: Schnitt der eigenen Teile (Zoom, Schwenk, 30 Bilder/s)
+        run: python3 nexus3d/hybrid_schnitt.py segmente --plan plan/plan.json --platten platten --figuren fig --job ${{ matrix.job }} --out seg
+      - name: Ein Beispielbild behalten
+        run: |
+          mkdir -p seg/beispiel
+          f=$(ls fig/*.png | head -1); [ -n "$f" ] && cp "$f" seg/beispiel/ || true
+          cp fig/log_*.json seg/ || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.job }}
+          path: seg/
+          retention-days: 3
+
+  schnitt:
+    needs: [plan, figuren]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg mit Untertitel-Unterstützung
+        run: |
+          for i in 1 2 3; do timeout 150 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null && break; sleep 5; done
+          pip install -q numpy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          path: seg
+          merge-multiple: true
+      - name: Endschnitt + Prüfung
+        run: python3 nexus3d/hybrid_schnitt.py final --plan plan/plan.json --segmente seg --ton plan/ton.m4a --ass plan/untertitel.ass --out hybrid.mp4
+      - name: Zeitmessung
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 nexus3d/hybrid_zeiten.py --logs seg --qc hybrid_qc.json --plan plan/plan.json --out zeiten.json || true
+      - name: Branch nexus-look aktualisieren
+        if: always()
+        run: |
+          git config user.name "nexus-bot"; git config user.email "nexus-bot"
+          D="hybrid/lauf${{ github.run_number }}"
+          mkdir -p /tmp/erg/$D
+          cp zeiten.json hybrid_qc.json /tmp/erg/$D/ 2>/dev/null || true
+          cp plan/plan.json /tmp/erg/$D/ || true
+          cp seg/beispiel/*.png /tmp/erg/$D/ 2>/dev/null || true
+          if python3 -c "import json,sys;sys.exit(0 if json.load(open('hybrid_qc.json')).get('bestanden') else 1)" 2>/dev/null; then
+            cp hybrid.mp4 hybrid_kontakt.jpg /tmp/erg/$D/
+          else
+            echo "QC nicht bestanden oder Video fehlt – kein Video abgelegt" > /tmp/erg/$D/NICHT_FERTIG.txt
+          fi
+          if git ls-remote --exit-code --heads origin nexus-look >/dev/null 2>&1; then
+            git fetch -q origin nexus-look && git switch -q -c nexus-look FETCH_HEAD
+          else
+            git switch -q --orphan nexus-look; git rm -rfq --cached . >/dev/null 2>&1 || true
+          fi
+          mkdir -p "$D" && cp -r /tmp/erg/$D/. "$D/"
+          git add -A "$D"
+          git commit -qm "Hybrid-Test Lauf ${{ github.run_number }}" || echo "nichts Neues"
+          git push -q origin nexus-look
