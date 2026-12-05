@@ -1,0 +1,783 @@
+{
+ "saetze": [
+  "Mia steht kurz vor dem größten Fehler ihres Lebens.",
+  "Ich kann das nicht, Nex. Ich erinnere mich noch genau, wie ich mich damals vor allen blamiert habe.",
+  "Digga, Mia, das war ein Mal! Jetzt zeig ihnen, was du drauf hast.",
+  "Aber was, wenn ich wieder versage? Ich will das nicht nochmal erleben.",
+  "Hey, Mia, du bist besser als du denkst. Ich glaub an dich.",
+  "Und warum sollte ich dir vertrauen, Jonas? Du hast mich doch immer nur ausgelacht.",
+  "Weil ich weiß, wie das ist. Ich hatte auch mal einen riesigen Fehler beim Singen.",
+  "Wallah, Bruder, das ist ja mal ne Überraschung! Seit wann bist du denn so einfühlsam?",
+  "Letztes Jahr beim Schulkonzert. Ich habe einen Ton verfehlt und alle haben gelacht.",
+  "Das warst du? Ich erinnere mich. Das war echt peinlich.",
+  "Genau. Und seitdem habe ich Angst, wieder zu versagen. Aber ich will nicht, dass du das gleiche durchmachst.",
+  "Warum hilfst du mir plötzlich? Du hast mich doch immer geärgert.",
+  "Weil ich sehe, wie sehr dich das belastet. Und ich will nicht, dass du leiden musst. Ich will, dass du siehst, wie gut du bist.",
+  "Digga, das ist ja mal eine Überraschung! Jonas, der heimliche Retter.",
+  "Ich verstehe das nicht. Warum jetzt?",
+  "Weil ich weiß, wie es sich anfühlt, Angst zu haben. Und ich will nicht, dass du allein damit bist.",
+  "Okay... Ich versuche es. Aber nur, wenn ihr beide bei mir bleibt.",
+  "Klar, Bruder! Wir sind bei dir. Zeig ihnen, was du drauf hast, Mia.",
+  "Danke, Jonas. Danke, Nex.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Angst",
+  "Vorsingen",
+  "Jonas",
+  "Mia",
+  "Nex",
+  "Fehler",
+  "Unterstützung",
+  "Musik"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Mut",
+  "#Musik",
+  "#Vorsingen",
+  "#Überraschung",
+  "#Emotionen",
+  "#Jugas",
+  "#Storytime"
+ ],
+ "titel": "Angst vor dem Mikrofon",
+ "stimmung": "emotional",
+ "beschreibung": "Mia hat Angst vor dem Vorsingen, weil sie sich einmal blamiert hat. Mit unerwarteter Hilfe von Jonas findet sie den Mut, es nochmal zu versuchen.",
+ "pruef_fehler": [],
+ "woerter": 259,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia hat Angst vor dem Vorsingen. Ausgerechnet die Person, mit der sie verstritten ist, hilft ihr.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Mia singt eigentlich perfekt, hat aber Angst, weil sie einmal vor Jonas einen Fehler gemacht hat und sich seitdem blamiert fühlt.\n\nMOTIVE:\n- Nex: Sie will Mia helfen, weil sie ihre Freundin nicht leiden sieht.\n- Mia: Sie will nicht vorsingen, weil sie sich schämt.\n- Jonas: Er will eigentlich Mia unterstützen, hat aber Angst, dass sie ihn auslacht, wenn er es zugibt.\n\nHOOK: \"Mia steht kurz vor dem größten Fehler ihres Lebens.\"\n\nKONFLIKT: Mia will nicht vorsingen, Nex will sie dazu überreden, Jonas will heimlich helfen.\n\nHINWEISE:\n- Jonas sagt: \"Ich weiß, wie das ist, wenn man Angst hat, vor allen zu singen.\"\n- Mia antwortet: \"Das verstehst du nicht, Jonas.\"\n\nFALSCHE_FAEHRTE: Jonas scheint Mia absichtlich nerven zu wollen, weil er sie nicht leiden kann.\n\nESKALATION: Mia wird immer nervöser, Nex versucht, sie zu beruhigen, Jonas macht unbewusst alles schlimmer.\n\nWENDUNG: Jonas gesteht, dass er eigentlich ein begabter Sänger ist und selbst Angst vor dem Vorsingen hat.\n\nAUFLOESUNG: \"Ich hatte auch mal einen Fehler, und seitdem habe ich Angst. Aber ich will dich unterstützen, Mia.\"\n\nENDE: Mia singt schließlich vor, und es ist perfekt. Nex ist stolz, Jonas ist erleichtert.\n\nSTIMMUNG: emotional\n\nORTE: klassenzimmer, schulhof",
+ "id": "43a034ec6e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.88,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Ich kann das nicht, Nex. Ich schaff das einfach nicht.",
+     "kriterium": "dialog",
+     "problem": "Mia spricht in dieser Situation sehr negativ und unsicher, was ihre Motivation für den Auftritt fraglich macht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Hey, ich weiß, wie das ist, wenn man Angst hat, vor allen zu singen.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage ist hier unpassend, da er normalerweise frech ist und Mia nicht kennt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Doch. Ich singe auch. Und ich habe Angst, dass ich mich blamiere.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Jonas plötzlich so ehrlich ist und Mia unterstützt.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Angst vor einem Auftritt und Jonas unterstützt sie überraschend.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Mia überredet, den Auftritt zu machen?",
+     "Was ist Jonas' Motiv, Mia zu unterstützen?"
+    ]
+   },
+   "zusammenfassung": "Mia steht kurz vor einem wichtigen Auftritt, hat aber Angst, sich zu blamieren. Jonas, der normalerweise frech ist, unterstützt sie überraschend. Mia singt schließlich und bekommt Unterstützung von Nex und Jonas.",
+   "anweisungen": [
+    "Klarstellen, wer Mia überredet hat, den Auftritt zu machen.",
+    "Jonas' Motiv für die Unterstützung von Mia klarer machen.",
+    "Mias Unsicherheit und negative Gedanken reduzieren, um ihre Motivation für den Auftritt zu stärken.",
+    "Jonas' plötzliche Ehrlichkeit und Unterstützung von Mia besser einleiten.",
+    "Den Konflikt zwischen Mia und Jonas weiter ausbauen, um die Geschichte packender zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 197.7
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.32,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich kann das nicht, Nex.",
+     "Kriterium": "dialog",
+     "Problem": "Die wiederholte Aussage der Angst wirkt schnell abgedroschen und wenig originell.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich will das nicht nochmal erleben.",
+     "Kriterium": "logik",
+     "Problem": "Die Andeutung einer früheren Blamage ist zu vage und wird nicht weiter ausgeführt. Es fehlt der Kontext, um die Angst nachvollziehen zu können.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Hey, ich weiß, wie das ist, wenn man Angst hat, vor allen zu singen.",
+     "Kriterium": "figuren",
+     "Problem": "Jonas' plötzliche Empathie wirkt unmotiviert und unglaubwürdig, besonders angesichts seiner früheren Aktionen (siehe Zeile 22).",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Moment, du? Seit wann bist du denn ein Sensibelchen?",
+     "Kriterium": "dialog",
+     "Problem": "Der Spruch ist klischeehaft und wenig originell. Er trägt nicht zur Charakterentwicklung bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Das war nur Fassade. Ich wollte nicht, dass du denkst, ich bin schwach.",
+     "Kriterium": "figuren",
+     "Problem": "Die Erklärung für Jonas' Verhalten ist schwach und dient nur dazu, die plötzliche Veränderung zu rechtfertigen. Es wirkt wie eine billige Ausrede.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 29,
+     "Zitat": "Huzz, jetzt geht’s los!",
+     "Kriterium": "straffheit",
+     "Problem": "Die Zeile ist unnötig und lenkt von der eigentlichen Handlung ab. Sie fügt keinen Mehrwert hinzu.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia soll vor Publikum singen, hat Angst und zögert, aber Jonas unterstützt sie unerwartet.",
+    "wer_ist_verantwortlich": "Mia ist für das Singen verantwortlich, Jonas unterstützt sie.",
+    "motiv": "Mia hat Angst vor einer Blamage aufgrund einer früheren Erfahrung. Jonas will Mia helfen, weil er sieht, wie sehr sie darunter leidet und er selbst auch Angst hat.",
+    "wendung": "Jonas offenbart, dass er selbst Angst vor dem Singen hat und Mia unterstützt, was überraschend ist.",
+    "offene_fragen": [
+     "Was genau ist vor Jahren mit Mia passiert, dass sie so Angst hat?",
+     "Warum hat Jonas Mia in der Vergangenheit ausgelacht?"
+    ]
+   },
+   "zusammenfassung": "Mia hat Angst, vor Publikum zu singen, weil sie in der Vergangenheit eine peinliche Erfahrung gemacht hat. Nex versucht sie zu ermutigen, während Jonas unerwartet seine eigene Angst vor dem Singen offenbart und Mia unterstützt. Am Ende findet Mia die Kraft, zu singen, unterstützt von ihren Freunden.",
+   "anweisungen": [
+    "Zeile 4: Ersetze \"Ich will das nicht nochmal erleben.\" durch eine konkretere Andeutung der früheren Blamage, z.B. \"Ich erinnere mich noch genau, wie ich mich damals vor allen blamiert habe.\"",
+    "Zeile 5-9: Überarbeite Jonas' plötzliche Empathie. Gib ihm eine frühere, subtile Interaktion mit Mia, die seine Unterstützung andeutet. Vermeide die Bezeichnung \"Sensibelchen\".",
+    "Zeile 22: Lösche die Zeile komplett oder ersetze sie durch eine nuanciertere Erklärung für Jonas' Verhalten, die nicht auf Schwäche basiert.",
+    "Zeile 26: Gib Jonas einen konkreteren Grund, warum er Mia helfen will, der über bloßes Mitleid hinausgeht. Vielleicht hat er selbst eine ähnliche Erfahrung gemacht.",
+    "Zeile 29: Lösche die Zeile \"Huzz, jetzt geht’s los!\" komplett.",
+    "Füge eine kurze Rückblende oder einen Dialog hinzu, der die frühere Blamage Mias andeutet und ihre Angst verständlicher macht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 340.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Ich kann das nicht, Nex. Ich erinnere mich noch genau, wie ich mich damals vor allen blamiert habe.",
+     "kriterium": "dialog",
+     "problem": "Mia spricht in dieser Zeile sehr negativ und unsicher, was ihre Motivation für die Herausforderung infrage stellt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Hey, Mia, du bist besser als du denkst. Ich glaub an dich.",
+     "kriterium": "dialog",
+     "problem": "Jonas' plötzliche Unterstützung für Mia erscheint unglaubwürdig, da er sie normalerweise ärgert.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Ich verstehe das nicht. Warum jetzt?",
+     "kriterium": "logik",
+     "problem": "Mias Frage ist berechtigt, da Jonas' Motivationsänderung nicht ausreichend erklärt wird.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Angst vor einer Herausforderung und Jonas ermutigt sie überraschend.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas will nicht, dass Mia leidet und sieht, wie gut sie ist.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia steht vor einer großen Herausforderung, die sie fürchtet, da sie sich einmal blamiert hat. Jonas, der sie normalerweise ärgert, ermutigt sie überraschend und bietet ihr Unterstützung an. Nex und Jonas helfen Mia, ihre Angst zu überwinden und ihre Fähigkeiten zu zeigen.",
+   "anweisungen": [
+    "In Zeile 2 sollte Mia ihre Motivation für die Herausforderung klarer formulieren.",
+    "In Zeile 5 sollte Jonas' Motivationsänderung besser erklärt werden, um seine Unterstützung für Mia glaubwürdiger zu machen.",
+    "In Zeile 15 sollte Mias Frage beantwortet werden, um Jonas' Motivationsänderung besser zu erklären.",
+    "Die Geschichte könnte eine klarere Wendung haben, um sie interessanter zu gestalten.",
+    "Die Figuren sollten mehr Tiefe und Entwicklung zeigen, um sie realistischer zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 249.2
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.51,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich erinnere mich noch genau, wie ich mich damals",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu umständlich und klingt nicht nach jugendlichem Slang.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ich glaub an dich.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und wenig glaubwürdig. Jonas' plötzliche Unterstützung wirkt erzwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Wallah, Bruder, das ist ja mal ne Überraschung!",
+     "kriterium": "dialog",
+     "problem": "Die Anrede 'Wallah, Bruder' wirkt unnatürlich und erzwungen. Es ist ein Klischee.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Du hast mich doch immer geärgert.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird nur kurz angesprochen und nicht wirklich ausgebaut. Es fehlt an Tiefe und emotionaler Resonanz.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Weil ich weiß, wie es sich anfühlt, Angst zu haben.",
+     "kriterium": "logik",
+     "problem": "Jonas' plötzliche Empathie wirkt unverdient und nicht ausreichend begründet. Es fehlt eine schrittweise Entwicklung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 20,
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung oder Pointe. Es ist eher eine Feststellung als ein Abschluss.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia steht kurz davor, etwas vor Publikum zu machen, hat aber Angst vor einem Fehler.",
+    "wer_ist_verantwortlich": "Mia ist verantwortlich für ihre Angst und Jonas für die unerwartete Unterstützung.",
+    "motiv": "Mia will ihre Angst überwinden und Jonas will Mia helfen, weil er selbst Angst vor Fehlern hat und sie nicht leiden sehen will.",
+    "wendung": "Jonas, der Mia früher ausgelacht hat, bietet ihr nun seine Unterstützung an.",
+    "offene_fragen": [
+     "Was genau will Mia vor Publikum machen?",
+     "Warum hat Jonas Mia früher ausgelacht?"
+    ]
+   },
+   "zusammenfassung": "Mia hat Angst, vor Publikum etwas zu zeigen, weil sie in der Vergangenheit einen peinlichen Fehler gemacht hat. Jonas, der sie früher ausgelacht hat, bietet ihr plötzlich seine Unterstützung an und erklärt, dass er selbst Angst vor Fehlern hat. Mia akzeptiert Jonas' Hilfe und beschließt, es zu versuchen, unterstützt von Jonas und Nex.",
+   "anweisungen": [
+    "Zeile 2: Formuliere den Dialog um, um ihn jugendlicher und natürlicher klingen zu lassen. Vermeide umständliche Formulierungen.",
+    "Zeile 5: Lass Jonas' Unterstützung subtiler und glaubwürdiger wirken. Zeige, wie er seine eigene Angst überwindet, um Mia zu helfen.",
+    "Zeile 8: Ersetze die Anrede 'Wallah, Bruder' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+    "Zeile 12-16: Baue den Konflikt zwischen Mia und Jonas aus. Zeige, wie Jonas seine Fehler eingesteht und Mia langsam lernt, ihm zu vertrauen.",
+    "Zeile 17: Gib einen kurzen Hinweis darauf, WAS Mia vor Publikum machen muss. Das schafft Spannung.",
+    "Zeile 20: Ersetze das Outro durch eine kurze Szene, die zeigt, wie Mia ihre Angst überwindet und ihre Leistung zeigt. Das Ende sollte eine Pointe oder einen emotionalen Moment haben."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 389.3
+  }
+ ],
+ "dauer_s": 839.4,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 167.6,
+  "dialog_s": 297.8,
+  "lektorat_s": 258.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 469.6,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.89,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "zitat": "Ich kann das nicht, Nex. Ich erinnere mich noch genau, wie ich mich damals vor allen blamiert habe.",
+      "kriterium": "dialog",
+      "problem": "Mia spricht in dieser Zeile sehr negativ und unsicher, was ihre Motivation für die Herausforderung infrage stellt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Hey, Mia, du bist besser als du denkst. Ich glaub an dich.",
+      "kriterium": "dialog",
+      "problem": "Jonas' plötzliche Unterstützung für Mia erscheint unglaubwürdig, da er sie normalerweise ärgert.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Ich verstehe das nicht. Warum jetzt?",
+      "kriterium": "logik",
+      "problem": "Mias Frage ist berechtigt, da Jonas' Motivationsänderung nicht ausreichend erklärt wird.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Angst vor einer Herausforderung und Jonas ermutigt sie überraschend.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Jonas will nicht, dass Mia leidet und sieht, wie gut sie ist.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia steht vor einer großen Herausforderung, die sie fürchtet, da sie sich einmal blamiert hat. Jonas, der sie normalerweise ärgert, ermutigt sie überraschend und bietet ihr Unterstützung an. Nex und Jonas helfen Mia, ihre Angst zu überwinden und ihre Fähigkeiten zu zeigen.",
+    "anweisungen": [
+     "In Zeile 2 sollte Mia ihre Motivation für die Herausforderung klarer formulieren.",
+     "In Zeile 5 sollte Jonas' Motivationsänderung besser erklärt werden, um seine Unterstützung für Mia glaubwürdiger zu machen.",
+     "In Zeile 15 sollte Mias Frage beantwortet werden, um Jonas' Motivationsänderung besser zu erklären.",
+     "Die Geschichte könnte eine klarere Wendung haben, um sie interessanter zu gestalten.",
+     "Die Figuren sollten mehr Tiefe und Entwicklung zeigen, um sie realistischer zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 249.2
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.51,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Ich erinnere mich noch genau, wie ich mich damals",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu umständlich und klingt nicht nach jugendlichem Slang.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Ich glaub an dich.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und wenig glaubwürdig. Jonas' plötzliche Unterstützung wirkt erzwungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Wallah, Bruder, das ist ja mal ne Überraschung!",
+      "kriterium": "dialog",
+      "problem": "Die Anrede 'Wallah, Bruder' wirkt unnatürlich und erzwungen. Es ist ein Klischee.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Du hast mich doch immer geärgert.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt wird nur kurz angesprochen und nicht wirklich ausgebaut. Es fehlt an Tiefe und emotionaler Resonanz.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Weil ich weiß, wie es sich anfühlt, Angst zu haben.",
+      "kriterium": "logik",
+      "problem": "Jonas' plötzliche Empathie wirkt unverdient und nicht ausreichend begründet. Es fehlt eine schrittweise Entwicklung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 20,
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung oder Pointe. Es ist eher eine Feststellung als ein Abschluss.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia steht kurz davor, etwas vor Publikum zu machen, hat aber Angst vor einem Fehler.",
+     "wer_ist_verantwortlich": "Mia ist verantwortlich für ihre Angst und Jonas für die unerwartete Unterstützung.",
+     "motiv": "Mia will ihre Angst überwinden und Jonas will Mia helfen, weil er selbst Angst vor Fehlern hat und sie nicht leiden sehen will.",
+     "wendung": "Jonas, der Mia früher ausgelacht hat, bietet ihr nun seine Unterstützung an.",
+     "offene_fragen": [
+      "Was genau will Mia vor Publikum machen?",
+      "Warum hat Jonas Mia früher ausgelacht?"
+     ]
+    },
+    "zusammenfassung": "Mia hat Angst, vor Publikum etwas zu zeigen, weil sie in der Vergangenheit einen peinlichen Fehler gemacht hat. Jonas, der sie früher ausgelacht hat, bietet ihr plötzlich seine Unterstützung an und erklärt, dass er selbst Angst vor Fehlern hat. Mia akzeptiert Jonas' Hilfe und beschließt, es zu versuchen, unterstützt von Jonas und Nex.",
+    "anweisungen": [
+     "Zeile 2: Formuliere den Dialog um, um ihn jugendlicher und natürlicher klingen zu lassen. Vermeide umständliche Formulierungen.",
+     "Zeile 5: Lass Jonas' Unterstützung subtiler und glaubwürdiger wirken. Zeige, wie er seine eigene Angst überwindet, um Mia zu helfen.",
+     "Zeile 8: Ersetze die Anrede 'Wallah, Bruder' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+     "Zeile 12-16: Baue den Konflikt zwischen Mia und Jonas aus. Zeige, wie Jonas seine Fehler eingesteht und Mia langsam lernt, ihm zu vertrauen.",
+     "Zeile 17: Gib einen kurzen Hinweis darauf, WAS Mia vor Publikum machen muss. Das schafft Spannung.",
+     "Zeile 20: Ersetze das Outro durch eine kurze Szene, die zeigt, wie Mia ihre Angst überwindet und ihre Leistung zeigt. Das Ende sollte eine Pointe oder einen emotionalen Moment haben."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 389.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.51",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich will nicht“, „will nicht dass“, „nicht dass du“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 2,
+    "zitat": "Ich kann das nicht, Nex. Ich erinnere mich noch genau, wie ich mich damals vor allen blamiert habe.",
+    "kriterium": "dialog",
+    "problem": "Mia spricht in dieser Zeile sehr negativ und unsicher, was ihre Motivation für die Herausforderung infrage stellt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Hey, Mia, du bist besser als du denkst. Ich glaub an dich.",
+    "kriterium": "dialog",
+    "problem": "Jonas' plötzliche Unterstützung für Mia erscheint unglaubwürdig, da er sie normalerweise ärgert.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Ich verstehe das nicht. Warum jetzt?",
+    "kriterium": "logik",
+    "problem": "Mias Frage ist berechtigt, da Jonas' Motivationsänderung nicht ausreichend erklärt wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Ich erinnere mich noch genau, wie ich mich damals",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu umständlich und klingt nicht nach jugendlichem Slang.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Ich glaub an dich.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und wenig glaubwürdig. Jonas' plötzliche Unterstützung wirkt erzwungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Wallah, Bruder, das ist ja mal ne Überraschung!",
+    "kriterium": "dialog",
+    "problem": "Die Anrede 'Wallah, Bruder' wirkt unnatürlich und erzwungen. Es ist ein Klischee.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Du hast mich doch immer geärgert.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird nur kurz angesprochen und nicht wirklich ausgebaut. Es fehlt an Tiefe und emotionaler Resonanz.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Weil ich weiß, wie es sich anfühlt, Angst zu haben.",
+    "kriterium": "logik",
+    "problem": "Jonas' plötzliche Empathie wirkt unverdient und nicht ausreichend begründet. Es fehlt eine schrittweise Entwicklung.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia steht kurz davor, etwas vor Publikum zu machen, hat aber Angst vor einem Fehler.",
+   "wer_ist_verantwortlich": "Mia ist verantwortlich für ihre Angst und Jonas für die unerwartete Unterstützung.",
+   "motiv": "Mia will ihre Angst überwinden und Jonas will Mia helfen, weil er selbst Angst vor Fehlern hat und sie nicht leiden sehen will.",
+   "wendung": "Jonas, der Mia früher ausgelacht hat, bietet ihr nun seine Unterstützung an.",
+   "offene_fragen": [
+    "Was genau will Mia vor Publikum machen?",
+    "Warum hat Jonas Mia früher ausgelacht?"
+   ]
+  },
+  "zusammenfassung": "Mia hat Angst, vor Publikum etwas zu zeigen, weil sie in der Vergangenheit einen peinlichen Fehler gemacht hat. Jonas, der sie früher ausgelacht hat, bietet ihr plötzlich seine Unterstützung an und erklärt, dass er selbst Angst vor Fehlern hat. Mia akzeptiert Jonas' Hilfe und beschließt, es zu versuchen, unterstützt von Jonas und Nex.",
+  "anweisungen": [
+   "In Zeile 2 sollte Mia ihre Motivation für die Herausforderung klarer formulieren.",
+   "In Zeile 5 sollte Jonas' Motivationsänderung besser erklärt werden, um seine Unterstützung für Mia glaubwürdiger zu machen.",
+   "In Zeile 15 sollte Mias Frage beantwortet werden, um Jonas' Motivationsänderung besser zu erklären.",
+   "Die Geschichte könnte eine klarere Wendung haben, um sie interessanter zu gestalten.",
+   "Die Figuren sollten mehr Tiefe und Entwicklung zeigen, um sie realistischer zu machen.",
+   "Zeile 2: Formuliere den Dialog um, um ihn jugendlicher und natürlicher klingen zu lassen. Vermeide umständliche Formulierungen.",
+   "Zeile 5: Lass Jonas' Unterstützung subtiler und glaubwürdiger wirken. Zeige, wie er seine eigene Angst überwindet, um Mia zu helfen.",
+   "Zeile 8: Ersetze die Anrede 'Wallah, Bruder' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+   "Zeile 12-16: Baue den Konflikt zwischen Mia und Jonas aus. Zeige, wie Jonas seine Fehler eingesteht und Mia langsam lernt, ihm zu vertrauen.",
+   "Zeile 17: Gib einen kurzen Hinweis darauf, WAS Mia vor Publikum machen muss. Das schafft Spannung.",
+   "Zeile 20: Ersetze das Outro durch eine kurze Szene, die zeigt, wie Mia ihre Angst überwindet und ihre Leistung zeigt. Das Ende sollte eine Pointe oder einen emotionalen Moment haben."
+  ]
+ },
+ "werkstatt_lauf": "12"
+}

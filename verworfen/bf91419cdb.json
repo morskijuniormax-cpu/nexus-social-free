@@ -1,65 +1,61 @@
 {
  "saetze": [
-  "Robin hat den perfekten Racheplan – oder so dachte er...",
-  "Nex, Jonas hat mich vor der ganzen Klasse blamiert! Das kann nicht so bleiben!",
-  "Digga, was hast du vor? Willst du ihn beim Bio-Test sitzen lassen?",
-  "Nein, ich weiß, wie man ihn trifft, wo es wehtut.",
-  "Wenn du mich fragst, ist das hier schon peinlich genug.",
-  "Okay, alle herhören! Jonas hat mir gestern gesagt, dass er die Hausaufgaben nicht gemacht hat.",
-  "Was? Das ist gelogen!",
-  "Stimmt’s? Dann zeig mal deine Hausaufgaben, Jonas!",
-  "Ich... ähm... hab sie zu Hause vergessen.",
-  "Cringe.",
-  "Robin, Bruder, das ist nicht witzig.",
-  "Doch! Jetzt lacht doch mal mit mir!",
-  "Wild.",
-  "Das ist nicht lustig, Robin.",
-  "...Oh.",
-  "Nächstes Mal, Robin, denk erst nach, dann räch dich.",
-  "Okay, aber ich will nicht, dass das nächstes Mal ist.",
-  "Siehst du, Robin? Jonas hat sich selbst blamiert – mit deiner Hilfe.",
-  "Nex, du verstehst das nicht! Jonas hat mich vor allen bloßgestellt!",
-  "Bruder, aber dein Plan ist doch total durchsichtig.",
-  "Nein, nein, nein! Das wird perfekt! Jonas wird sich so schämen!",
-  "Du hast doch keine Ahnung, Robin! Du bist so naiv!",
-  "Digga, bitte. Das hier ist schon ein Desaster.",
-  "Robin, hör mal, lass es gut sein. Das wird nur schlimmer.",
-  "Nein! Ich mache das! Ich zeig ihm, was passiert, wenn man mich blamiert!",
-  "Na dann, viel Spaß, Robin. Du wirst dich nur selbst blamieren.",
-  "Das wird schon... Das wird schon...",
-  "Oh, das wird interessant.",
-  "Oh Mann, Robin...",
-  "Wann lernt Robin endlich? Folg NEXUS für mehr Storys."
+  "Robin hat einen Plan – und Jonas wird ihn bereuen!",
+  "Jonas hat mich vor allen blamiert, und jetzt kriegt er es zurück!",
+  "Digga, was hast du vor?",
+  "Ich zeig ihm, wie es sich anfühlt, wenn man vor allen dumm dasteht.",
+  "Was soll der Scheiß, Bruder?",
+  "Ich weiß, dass du das nicht gerne zeigst, Jonas.",
+  "Hättest du mal gesagt, was du wirklich vorhattest.",
+  "Jonas hat Angst vor Spinnen. Er hat's mir gestern selbst erzählt.",
+  "Robin, was soll der Mist? Das ist nicht cool!",
+  "Spinne? Wo? Verdammt, wo?",
+  "Sie ist harmlos, Jonas. Ich wollte dir helfen, deine Angst zu überwinden.",
+  "Hilfe? Du hast mich gerade vor der ganzen Klasse bloßgestellt!",
+  "Okay, Leute, chillt mal. Das ist alles falsch gelaufen.",
+  "Ich dachte, wenn ich es für dich tue, ist es okay. Ich wollte dir helfen!",
+  "Es tut mir leid, Robin. Ich hab dich blamiert, weil ich Angst hatte, als Schwächster dazustehen.",
+  "Ich hab sogar eine echte Spinne besorgt. Siehst du, ich bin vorbereitet.",
+  "Das ist krank, Robin. Wo hast du die denn her?",
+  "Aus dem Biologiesaal. Aber ich hab sie gut behandelt, versprochen.",
+  "Digga, das ist nicht witzig. Jonas, komm mal runter.",
+  "Ich kann nicht runterkommen, wenn da eine Spinne rumkrabbelt!",
+  "Aber es geht doch um deine Angst. Wenn du sie ignorierst, bist du sie los.",
+  "Oder du fängst die Spinne und setzt sie wieder aus.",
+  "Das ist eine gute Idee! Jonas, du kannst das schaffen.",
+  "Nein, ich kann das nicht. Ich will das nicht.",
+  "Okay, okay. Robin, nimm die Spinne weg. Jonas, beruhig dich.",
+  "Aber... ich dachte, das hilft dir.",
+  "Nächstes Mal sagt ihr mir Bescheid, bevor ihr die Welt rettet!",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "robin",
   "nex",
   "robin",
-  "kiki",
-  "robin",
   "jonas",
-  "robin",
-  "jonas",
-  "kiki",
-  "nex",
-  "robin",
-  "kiki",
-  "jonas",
-  "robin",
-  "nex",
   "robin",
   "kiki",
   "robin",
   "nex",
+  "jonas",
   "robin",
   "jonas",
-  "kiki",
   "nex",
   "robin",
   "jonas",
   "robin",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "robin",
   "kiki",
+  "robin",
+  "jonas",
+  "nex",
+  "robin",
   "nex",
   "erzaehler"
  ],
@@ -69,10 +65,8 @@
   "schulhof",
   "schulhof",
   "schulhof",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
+  "schulhof",
+  "schulhof",
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
@@ -99,59 +93,53 @@
   "neutral",
   "aufgeregt",
   "neutral",
+  "aufgeregt",
+  "neutral",
   "nervoes",
   "neutral",
-  "aufgeregt",
-  "wütend",
-  "aufgeregt",
-  "wütend",
-  "neutral",
   "nervoes",
+  "wuetend",
+  "wuetend",
+  "nervoes",
+  "wuetend",
   "aufgeregt",
-  "neutral",
   "traurig",
-  "nervoes",
-  "neutral",
   "traurig",
-  "neutral",
-  "wütend",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "wuetend",
+  "aufgeregt",
   "neutral",
   "aufgeregt",
-  "wütend",
-  "neutral",
+  "wuetend",
   "nervoes",
-  "aufgeregt",
-  "wütend",
   "nervoes",
-  "neutral",
-  "nervoes",
+  "lustig",
   "neutral"
  ],
  "schluesselwoerter": [
   "Rache",
+  "Spinnen",
   "Blamage",
-  "Bio-Test",
-  "Hausaufgaben",
-  "Peinlichkeit",
-  "Jonas",
-  "Robin",
-  "Nex"
+  "Hilfsbereitschaft",
+  "Missverständnis"
  ],
  "hashtags": [
-  "#NEXUS",
   "#Rache",
-  "#Blamage",
-  "#Jonas",
-  "#Robin",
-  "#Schule",
-  "#Komödie",
-  "#TikTok"
+  "#Missverständnis",
+  "#Freundschaft",
+  "#Schulhof",
+  "#TikTokStory"
  ],
- "titel": "Robins Racheplan schlägt nach hinten",
+ "titel": "Robins Plan geht bad",
  "stimmung": "lustig",
- "beschreibung": "Robin will sich an Jonas rächen, aber sein Plan geht nach hinten los. Wer lacht am Ende?",
- "pruef_fehler": [],
- "woerter": 246,
+ "beschreibung": "Robin will sich an Jonas rächen, aber sein Plan geht komplett nach hinten los. Eine Geschichte über Missverständnisse und unerwartete Wendungen.",
+ "pruef_fehler": [
+  "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 278,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -161,14 +149,14 @@
  ],
  "idee": "Jonas hat Robin vor allen blamiert. Robin plant die perfekte Rache, aber der Plan geht komplett nach hinten los.",
  "kategorie": "Rache",
- "plan": "**WAHRHEIT:** Jonas hat Robin blamiert, weil er selbst unsicher ist und Robin als Zielscheibe braucht. Robin's Racheplan scheitert, weil er Jonas' wahre Schwäche nicht kennt.\n\n**MOTIVE:**\n- Nex: Will Robin helfen und Jonas stoppen, verheddert sich aber in Chaos.\n- Robin: Will sich rächen, aber sein Plan ist zu durchsichtig.\n- Jonas: Blamiert Robin, um seine eigenen Unsicherheiten zu überspielen.\n- Kiki: Beobachtet alles, sagt nichts, bis es zu spät ist.\n\n**HOOK:** \"Robin hat den perfekten Racheplan – oder so dachte er...\"\n\n**KONFLIKT:** Robin will Jonas blamieren, um sein Selbstwertgefühl zurückzugewinnen. Jonas will seine Position als \"Coolster\" behalten.\n\n**HINWEISE:**\n- Robin: \"Ich weiß, wie man ihn trifft, wo es wehtut.\" (Er kennt Jonas' Schwächen nicht wirklich.)\n- Kiki: \"Wenn du mich fragst, ist das hier schon peinlich genug.\" (Deutet an, dass Robins Plan schiefgehen wird.)\n\n**FALSCHE_FAEHRTE:** Man denkt, Robins Plan wird Jonas wirklich blamieren, weil er so selbstbewusst ist.\n\n**ESKALATION:** Robin stellt Jonas in der Klasse bloß, aber stattdessen lachen alle über Robin, weil sein Plan zu offensichtlich war.\n\n**WENDUNG:** Jonas lacht nicht mit, sondern sieht beschämt aus, weil er merkt, dass er zu weit gegangen ist.\n\n**AUFLOESUNG:** Kiki: \"Siehst du, Robin? Jonas hat sich selbst blamiert – mit deiner Hilfe.\" (Erklärt, dass Jonas' Verhalten die eigentliche Schwäche war.)\n\n**ENDE:** Nex: \"Nächstes Mal, Robin, denk erst nach, dann räch dich.\" Robin: \"Okay, aber ich will nicht, dass das nächstes Mal ist.\"\n\n**STIMMUNG:** lustig\n\n**ORTE:** schulhof, klassenzimmer",
+ "plan": "WAHRHEIT: Jonas hat Robin blamiert, weil er selbst Angst hatte, als Schwächster dazustehen. Robins Racheplan war eigentlich, Jonas zu helfen, aber die falsche Annahme führte zum Chaos.\n\nMOTIVE:\n- Nex: Will Robin helfen, ist aber zu impulsiv.\n- Robin: Will Jonas blamieren, denkt aber, er hilft ihm.\n- Jonas: Hat Robin blamiert, um sich selbst zu schützen.\n- Kiki: Beobachtes alle, sagt nichts, bis es zu spät ist.\n\nHOOK: \"Robin hat einen Plan – und Jonas wird ihn bereuen!\"\n\nKONFLIKT: Robin will Jonas blamieren, um sich zu rächen. Jonas will seinen Ruf schützen. Nex will Robin helfen, schafft es aber nicht, das Chaos zu stoppen.\n\nHINWEISE:\n- Robin: \"Ich weiß, dass du das nicht gerne zeigst, Jonas.\"\n- Kiki: \"Hättest du mal gesagt, was du wirklich vorhattest.\"\n\nFALSCHE_FAEHRTE: Man denkt, Robin will Jonas wirklich blamieren, weil er ihn hasst.\n\nESKALATION:\n- Robin stellt Jonas vor der Klasse als Angsthase dar.\n- Jonas reagiert panisch und blamiert sich noch mehr.\n- Nex versucht einzugreifen, macht aber alles schlimmer.\n\nWENDUNG: Es stellt sich heraus, dass Robin eigentlich Jonas helfen wollte, indem er seine Angst vor der Klasse enthüllte.\n\nAUFLOESUNG: Robin: \"Ich dachte, wenn ich es für dich tue, ist es okay. Ich wollte dir helfen!\"\n\nENDE: Jonas entschuldigt sich bei Robin, und Nex lacht: \"Nächstes Mal sagt ihr mir Bescheid, bevor ihr die Welt rettet!\"\n\nSTIMMUNG: lustig\n\nORTE: schulhof, klassenzimmer",
  "versuch": 1,
- "dauer_s": 1377.8,
+ "dauer_s": 1491.9,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 325.7,
-  "dialog_s": 461.0,
-  "lektorat_s": 386.1,
+  "plan_s": 333.2,
+  "dialog_s": 480.0,
+  "lektorat_s": 428.1,
   "wiederholungen_entfernt": 0,
   "erweitert": true
  },
@@ -179,174 +167,181 @@
     "hook": 6,
     "logik": 5,
     "figuren": 6,
-    "konflikt": 7,
+    "konflikt": 5,
     "dialog": 5,
     "wendung": 3,
-    "ende": 6,
-    "straffheit": 7
+    "ende": 5,
+    "straffheit": 6
    },
-   "gesamt": 5.46,
+   "gesamt": 5.05,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
     "logik": 5,
     "figuren": 6,
-    "konflikt": 7,
+    "konflikt": 5,
     "dialog": 5,
     "wendung": 3,
-    "ende": 6,
-    "straffheit": 7
+    "ende": 5,
+    "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
-   "code_fehler": [],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
    "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 14,
-     "zitat": "Das ist nicht lustig, Robin.",
+     "zeile": 10,
+     "zitat": "Spinne? Wo? Verdammt, wo?",
      "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Robin und Jonas wirkt hier unnatürlich und nicht altersgerecht.",
+     "problem": "Die Reaktion von Jonas auf die Spinne erscheint übertrieben und nicht realistisch.",
      "schwere": "mittel"
     },
     {
-     "zeile": 22,
-     "zitat": "Du hast doch keine Ahnung, Robin! Du bist so naiv!",
-     "kriterium": "dialog",
-     "problem": "Dieser Satz von Jonas klingt zu übertrieben und passt nicht zu seinem Charakter.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 25,
-     "zitat": "Nein! Ich mache das! Ich zeig ihm, was passiert, wenn man mich blamiert!",
+     "zeile": 18,
+     "zitat": "Ich hab sogar eine echte Spinne besorgt.",
      "kriterium": "logik",
-     "problem": "Robins Verhalten ist hier unlogisch und nicht nachvollziehbar.",
+     "problem": "Es ist unwahrscheinlich, dass Robin eine echte Spinne aus dem Biologiesaal entnehmen und mitbringen kann.",
      "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Nein, ich kann das nicht. Ich will das nicht.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Jonas und Robin wird nicht ausreichend aufgelöst.",
+     "schwere": "schwer"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Robin versucht, Jonas zu blamieren, was jedoch nach hinten losgeht.",
+    "was_ist_passiert": "Robin hat eine Spinne besorgt, um Jonas zu ärgern und ihm zu helfen, seine Angst zu überwinden.",
     "wer_ist_verantwortlich": "Robin",
-    "motiv": "Robin will sich an Jonas rächen.",
+    "motiv": "Robin wollte Jonas helfen, seine Angst zu überwinden und sich an ihm rächen.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Robin will sich an Jonas rächen, der ihn vor der Klasse blamiert hat. Nex und Kiki warnen ihn, aber Robin geht seinen Plan durch. Jonas fühlt sich verletzt und die Situation eskaliert.",
+   "zusammenfassung": "Robin plant, Jonas zu ärgern, indem er ihm eine Spinne zeigt, da Jonas Angst vor Spinnen hat. Nex versucht, die Situation zu beruhigen. Robin will Jonas helfen, seine Angst zu überwinden, aber Jonas fühlt sich bloßgestellt. Kiki schlägt vor, die Spinne wieder freizulassen.",
    "anweisungen": [
-    "In Zeile 14 und 22 den Dialog anpassen, um ihn natürlicher und altersgerechter zu gestalten.",
-    "In Zeile 25 Robins Verhalten logischer und nachvollziehbar machen.",
-    "Eine überraschende Wendung einbauen, um das Kriterium 'wendung' zu verbessern."
+    "Entferne die unrealistische Überreaktion von Jonas auf die Spinne.",
+    "Kläre die Logik dahinter, wie Robin an eine echte Spinne kommt.",
+    "Löse den Konflikt zwischen Jonas und Robin auf, indem sie gemeinsam eine Lösung finden, um Jonas' Angst zu überwinden."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 303.6
+   "dauer_s": 359.7
   },
   {
    "noten": {
     "hook": 4,
-    "logik": 5,
+    "logik": 4,
     "figuren": 5,
-    "konflikt": 4,
+    "konflikt": 6,
     "dialog": 5,
-    "wendung": 2,
-    "ende": 4,
+    "wendung": 3,
+    "ende": 3,
     "straffheit": 6
    },
-   "gesamt": 4.29,
+   "gesamt": 4.32,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
     "hook": 4,
-    "logik": 5,
+    "logik": 4,
     "figuren": 5,
-    "konflikt": 4,
+    "konflikt": 6,
     "dialog": 5,
-    "wendung": 2,
-    "ende": 4,
+    "wendung": 3,
+    "ende": 3,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
-   "code_fehler": [],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
    "code_hinweise": [],
    "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Das kann nicht so bleiben!",
-     "kriterium": "dialog",
-     "problem": "Die Reaktion wirkt übertrieben und wenig glaubwürdig für das Auslösendes Ereignis. Es fehlt eine Nuance.",
+     "Zitat": "und jetzt kriegt er es zurück!",
+     "kriterium": "hook",
+     "problem": "Die Rache-Motivation ist schwach und wenig ansprechend. Es fehlt eine Erklärung, warum Jonas Robin blamiert hat.",
      "schwere": "mittel"
     },
     {
-     "zeile": 4,
-     "Zitat": "Ich weiß, wie man ihn trifft",
+     "zeile": 8,
+     "Zitat": "Jonas hat Angst vor Spinnen.",
      "kriterium": "logik",
-     "problem": "Der Plan wirkt von Anfang an schwach und unlogisch. Es ist nicht klar, warum Robin denkt, dass das funktionieren würde.",
+     "problem": "Die plötzliche Enthüllung der Spinnenphobie wirkt erzwungen und unlogisch. Warum hat Jonas das gestern erzählt?",
      "schwere": "mittel"
     },
     {
-     "zeile": 6,
-     "Zitat": "Jonas hat mir gestern gesagt",
-     "kriterium": "straffheit",
-     "problem": "Die Information über die Hausaufgaben ist unnötig detailliert und lenkt von der eigentlichen Handlung ab. Es ist irrelevant, wann Jonas die Hausaufgaben nicht gemacht hat.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 12,
-     "Zitat": "Doch! Jetzt lacht doch mal mit mir!",
+     "zeile": 11,
+     "Zitat": "Ich wollte dir helfen, deine Angst zu überwinden.",
      "kriterium": "figuren",
-     "problem": "Robins Verhalten wirkt seltsam und unpassend. Er versucht, eine peinliche Situation in einen Witz zu verwandeln, was nicht funktioniert und ihn noch unglücklicher macht.",
+     "problem": "Robins Begründung wirkt unglaubwürdig und widerspricht seinem vorherigen Verhalten. Es ist eine billige Rechtfertigung.",
      "schwere": "mittel"
     },
     {
-     "zeile": 21,
-     "Zitat": "Das wird perfekt!",
+     "zeile": 16,
+     "Zitat": "Ich hab sogar eine echte Spinne besorgt.",
      "kriterium": "logik",
-     "problem": "Robins Behauptung, sein Plan sei perfekt, ist angesichts der offensichtlichen Schwächen des Plans absurd.",
+     "problem": "Das Besorgen einer Spinne aus dem Biologiesaal ist unrealistisch und gefährlich. Es ist ein unpassendes Mittel zur Rache.",
      "schwere": "schwer"
     },
     {
-     "zeile": 25,
-     "Zitat": "Ich mache das! Ich zeig ihm",
-     "kriterium": "konflikt",
-     "problem": "Robins Sturheit, trotz der Warnungen, führt zu einem vorhersehbaren und wenig spannenden Ergebnis. Der Konflikt wird nicht wirklich eskaliert.",
+     "zeile": 21,
+     "Zitat": "Wenn du sie ignorierst, bist du sie los.",
+     "kriterium": "dialog",
+     "problem": "Der Rat ist banal und unpassend für die Situation. Er wirkt wie eine billige Weisheit.",
      "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Nächstes Mal sagt ihr mir Bescheid...",
+     "kriterium": "ende",
+     "problem": "Die abschließende Bemerkung des Erzählers ist unpassend und bricht die Spannung. Es ist ein billiger Witz, der die Geschichte abwertet.",
+     "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Robin versucht, Jonas für eine öffentliche Bloßstellung zu rächen, aber sein Plan scheitert und er blamiert sich selbst.",
-    "wer_ist_verantwortlich": "Robin hat den Plan zur Rache initiiert, Jonas hat die Situation ausgelöst, indem er Robin bloßgestellt hat.",
-    "motiv": "Robin will sich für die öffentliche Bloßstellung durch Jonas rächen.",
+    "was_ist_passiert": "Robin versucht, Jonas mit einer Spinne zu erschrecken, um sich zu rächen.",
+    "wer_ist_verantwortlich": "Robin hat die Situation ausgelöst.",
+    "motiv": "Robin will sich für eine Blamage rächen, die Jonas ihm angetan hat.",
     "wendung": "keine",
-    "offene_fragen": []
+    "offene_fragen": [
+     "Warum hat Jonas Robin vor allen blamiert?",
+     "Wo genau hat Jonas Robin seine Spinnenphobie gestanden?"
+    ]
    },
-   "zusammenfassung": "Robin ist wütend, weil Jonas ihn vor der Klasse bloßgestellt hat und schmiedet einen Racheplan. Sein Plan, Jonas' fehlende Hausaufgaben öffentlich zu machen, geht jedoch schief und blamiert Robin stattdessen. Nex versucht, Robin zur Vernunft zu bringen, während Kiki die Situation sarkastisch kommentiert.",
+   "zusammenfassung": "Robin plant, Jonas für eine Blamage zu rächen, indem er ihm eine Spinne vorstellt, da Jonas Angst vor Spinnen hat. Nex versucht, die Situation zu entschärfen, während Jonas panisch reagiert. Am Ende erkennen beide, dass ihre Handlungen falsch waren, und Nex macht sich lustig über ihre Eskalation.",
    "anweisungen": [
-    "Zeile 2: Überarbeite den Dialog, um Robins Reaktion auf Jonas' Bloßstellung realistischer und nuancierter zu gestalten. Vermeide übertriebene Reaktionen.",
-    "Zeile 4: Entwickle einen glaubwürdigeren und subtileren Racheplan. Vermeide offensichtliche und leicht durchschaubare Strategien.",
-    "Zeile 6: Streiche die Information über den Zeitpunkt, wann Jonas die Hausaufgaben nicht gemacht hat. Konzentriere dich auf die Haupthandlung.",
-    "Zeile 12: Ändere Robins Verhalten, um es weniger seltsam und unpassend zu machen. Zeige stattdessen Frustration und Reue.",
-    "Zeile 21: Lass Robin seine Fehler erkennen und den Plan aufgeben, bevor er sich noch weiter blamiert. Das würde die Geschichte glaubwürdiger machen.",
-    "Füge eine unerwartete Wendung hinzu, die die Dynamik zwischen den Figuren verändert und die Geschichte spannender macht. Zum Beispiel könnte Jonas eine überraschende Entschuldigung anbieten oder Nex einen cleveren Rat geben."
+    "Zeile 2: Ersetze die Rache-Motivation durch eine spezifischere und nachvollziehbarere Ursache für Robins Ärger. Was genau hat Jonas getan?",
+    "Zeile 8: Füge eine Szene hinzu, in der Jonas Robin seine Spinnenphobie erzählt, um die Enthüllung glaubwürdiger zu machen.",
+    "Zeile 11: Entferne die Rechtfertigung von Robin. Sein Verhalten sollte als unreif und rachsüchtig dargestellt werden.",
+    "Zeile 16: Ersetze die Spinne durch eine weniger extreme und gefährliche Methode, um Jonas zu ärgern. Vielleicht ein Streich mit einem harmlosen Gegenstand.",
+    "Zeile 27: Entferne die abschließende Bemerkung des Erzählers. Lasse die Geschichte mit einem nachdenklicheren oder humorvolleren Ende enden, das auf die Dynamik der Figuren eingeht.",
+    "Zeile 1: Füge einen kurzen Teaser hinzu, der die Blamage zeigt, die Jonas Robin angetan hat, um den Konflikt zu motivieren."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 479.6
+   "dauer_s": 577.2
   }
  ],
  "bewertung": {
   "noten": {
    "hook": 5.0,
-   "logik": 5.0,
+   "logik": 4.5,
    "figuren": 5.5,
    "konflikt": 5.5,
    "dialog": 5.0,
-   "wendung": 2.5,
-   "ende": 5.0,
-   "straffheit": 6.5
+   "wendung": 3.0,
+   "ende": 4.0,
+   "straffheit": 6.0
   },
-  "gesamt": 4.88,
+  "gesamt": 4.68,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -357,252 +352,264 @@
      "hook": 6,
      "logik": 5,
      "figuren": 6,
-     "konflikt": 7,
+     "konflikt": 5,
      "dialog": 5,
      "wendung": 3,
-     "ende": 6,
-     "straffheit": 7
+     "ende": 5,
+     "straffheit": 6
     },
-    "gesamt": 5.46,
+    "gesamt": 5.05,
     "bestanden": false,
     "entscheidung": "ueberarbeiten",
     "modell_noten": {
      "hook": 6,
      "logik": 5,
      "figuren": 6,
-     "konflikt": 7,
+     "konflikt": 5,
      "dialog": 5,
      "wendung": 3,
-     "ende": 6,
-     "straffheit": 7
+     "ende": 5,
+     "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [],
-    "code_fehler": [],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
     "code_hinweise": [],
     "maengel": [
      {
-      "zeile": 14,
-      "zitat": "Das ist nicht lustig, Robin.",
+      "zeile": 10,
+      "zitat": "Spinne? Wo? Verdammt, wo?",
       "kriterium": "dialog",
-      "problem": "Der Dialog zwischen Robin und Jonas wirkt hier unnatürlich und nicht altersgerecht.",
+      "problem": "Die Reaktion von Jonas auf die Spinne erscheint übertrieben und nicht realistisch.",
       "schwere": "mittel"
      },
      {
-      "zeile": 22,
-      "zitat": "Du hast doch keine Ahnung, Robin! Du bist so naiv!",
-      "kriterium": "dialog",
-      "problem": "Dieser Satz von Jonas klingt zu übertrieben und passt nicht zu seinem Charakter.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 25,
-      "zitat": "Nein! Ich mache das! Ich zeig ihm, was passiert, wenn man mich blamiert!",
+      "zeile": 18,
+      "zitat": "Ich hab sogar eine echte Spinne besorgt.",
       "kriterium": "logik",
-      "problem": "Robins Verhalten ist hier unlogisch und nicht nachvollziehbar.",
+      "problem": "Es ist unwahrscheinlich, dass Robin eine echte Spinne aus dem Biologiesaal entnehmen und mitbringen kann.",
       "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Nein, ich kann das nicht. Ich will das nicht.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Jonas und Robin wird nicht ausreichend aufgelöst.",
+      "schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Robin versucht, Jonas zu blamieren, was jedoch nach hinten losgeht.",
+     "was_ist_passiert": "Robin hat eine Spinne besorgt, um Jonas zu ärgern und ihm zu helfen, seine Angst zu überwinden.",
      "wer_ist_verantwortlich": "Robin",
-     "motiv": "Robin will sich an Jonas rächen.",
+     "motiv": "Robin wollte Jonas helfen, seine Angst zu überwinden und sich an ihm rächen.",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Robin will sich an Jonas rächen, der ihn vor der Klasse blamiert hat. Nex und Kiki warnen ihn, aber Robin geht seinen Plan durch. Jonas fühlt sich verletzt und die Situation eskaliert.",
+    "zusammenfassung": "Robin plant, Jonas zu ärgern, indem er ihm eine Spinne zeigt, da Jonas Angst vor Spinnen hat. Nex versucht, die Situation zu beruhigen. Robin will Jonas helfen, seine Angst zu überwinden, aber Jonas fühlt sich bloßgestellt. Kiki schlägt vor, die Spinne wieder freizulassen.",
     "anweisungen": [
-     "In Zeile 14 und 22 den Dialog anpassen, um ihn natürlicher und altersgerechter zu gestalten.",
-     "In Zeile 25 Robins Verhalten logischer und nachvollziehbar machen.",
-     "Eine überraschende Wendung einbauen, um das Kriterium 'wendung' zu verbessern."
+     "Entferne die unrealistische Überreaktion von Jonas auf die Spinne.",
+     "Kläre die Logik dahinter, wie Robin an eine echte Spinne kommt.",
+     "Löse den Konflikt zwischen Jonas und Robin auf, indem sie gemeinsam eine Lösung finden, um Jonas' Angst zu überwinden."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 303.6
+    "dauer_s": 359.7
    },
    {
     "noten": {
      "hook": 4,
-     "logik": 5,
+     "logik": 4,
      "figuren": 5,
-     "konflikt": 4,
+     "konflikt": 6,
      "dialog": 5,
-     "wendung": 2,
-     "ende": 4,
+     "wendung": 3,
+     "ende": 3,
      "straffheit": 6
     },
-    "gesamt": 4.29,
+    "gesamt": 4.32,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
      "hook": 4,
-     "logik": 5,
+     "logik": 4,
      "figuren": 5,
-     "konflikt": 4,
+     "konflikt": 6,
      "dialog": 5,
-     "wendung": 2,
-     "ende": 4,
+     "wendung": 3,
+     "ende": 3,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [],
-    "code_fehler": [],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
     "code_hinweise": [],
     "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Das kann nicht so bleiben!",
-      "kriterium": "dialog",
-      "problem": "Die Reaktion wirkt übertrieben und wenig glaubwürdig für das Auslösendes Ereignis. Es fehlt eine Nuance.",
+      "Zitat": "und jetzt kriegt er es zurück!",
+      "kriterium": "hook",
+      "problem": "Die Rache-Motivation ist schwach und wenig ansprechend. Es fehlt eine Erklärung, warum Jonas Robin blamiert hat.",
       "schwere": "mittel"
      },
      {
-      "zeile": 4,
-      "Zitat": "Ich weiß, wie man ihn trifft",
+      "zeile": 8,
+      "Zitat": "Jonas hat Angst vor Spinnen.",
       "kriterium": "logik",
-      "problem": "Der Plan wirkt von Anfang an schwach und unlogisch. Es ist nicht klar, warum Robin denkt, dass das funktionieren würde.",
+      "problem": "Die plötzliche Enthüllung der Spinnenphobie wirkt erzwungen und unlogisch. Warum hat Jonas das gestern erzählt?",
       "schwere": "mittel"
      },
      {
-      "zeile": 6,
-      "Zitat": "Jonas hat mir gestern gesagt",
-      "kriterium": "straffheit",
-      "problem": "Die Information über die Hausaufgaben ist unnötig detailliert und lenkt von der eigentlichen Handlung ab. Es ist irrelevant, wann Jonas die Hausaufgaben nicht gemacht hat.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 12,
-      "Zitat": "Doch! Jetzt lacht doch mal mit mir!",
+      "zeile": 11,
+      "Zitat": "Ich wollte dir helfen, deine Angst zu überwinden.",
       "kriterium": "figuren",
-      "problem": "Robins Verhalten wirkt seltsam und unpassend. Er versucht, eine peinliche Situation in einen Witz zu verwandeln, was nicht funktioniert und ihn noch unglücklicher macht.",
+      "problem": "Robins Begründung wirkt unglaubwürdig und widerspricht seinem vorherigen Verhalten. Es ist eine billige Rechtfertigung.",
       "schwere": "mittel"
      },
      {
-      "zeile": 21,
-      "Zitat": "Das wird perfekt!",
+      "zeile": 16,
+      "Zitat": "Ich hab sogar eine echte Spinne besorgt.",
       "kriterium": "logik",
-      "problem": "Robins Behauptung, sein Plan sei perfekt, ist angesichts der offensichtlichen Schwächen des Plans absurd.",
+      "problem": "Das Besorgen einer Spinne aus dem Biologiesaal ist unrealistisch und gefährlich. Es ist ein unpassendes Mittel zur Rache.",
       "schwere": "schwer"
      },
      {
-      "zeile": 25,
-      "Zitat": "Ich mache das! Ich zeig ihm",
-      "kriterium": "konflikt",
-      "problem": "Robins Sturheit, trotz der Warnungen, führt zu einem vorhersehbaren und wenig spannenden Ergebnis. Der Konflikt wird nicht wirklich eskaliert.",
+      "zeile": 21,
+      "Zitat": "Wenn du sie ignorierst, bist du sie los.",
+      "kriterium": "dialog",
+      "problem": "Der Rat ist banal und unpassend für die Situation. Er wirkt wie eine billige Weisheit.",
       "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Nächstes Mal sagt ihr mir Bescheid...",
+      "kriterium": "ende",
+      "problem": "Die abschließende Bemerkung des Erzählers ist unpassend und bricht die Spannung. Es ist ein billiger Witz, der die Geschichte abwertet.",
+      "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Robin versucht, Jonas für eine öffentliche Bloßstellung zu rächen, aber sein Plan scheitert und er blamiert sich selbst.",
-     "wer_ist_verantwortlich": "Robin hat den Plan zur Rache initiiert, Jonas hat die Situation ausgelöst, indem er Robin bloßgestellt hat.",
-     "motiv": "Robin will sich für die öffentliche Bloßstellung durch Jonas rächen.",
+     "was_ist_passiert": "Robin versucht, Jonas mit einer Spinne zu erschrecken, um sich zu rächen.",
+     "wer_ist_verantwortlich": "Robin hat die Situation ausgelöst.",
+     "motiv": "Robin will sich für eine Blamage rächen, die Jonas ihm angetan hat.",
      "wendung": "keine",
-     "offene_fragen": []
+     "offene_fragen": [
+      "Warum hat Jonas Robin vor allen blamiert?",
+      "Wo genau hat Jonas Robin seine Spinnenphobie gestanden?"
+     ]
     },
-    "zusammenfassung": "Robin ist wütend, weil Jonas ihn vor der Klasse bloßgestellt hat und schmiedet einen Racheplan. Sein Plan, Jonas' fehlende Hausaufgaben öffentlich zu machen, geht jedoch schief und blamiert Robin stattdessen. Nex versucht, Robin zur Vernunft zu bringen, während Kiki die Situation sarkastisch kommentiert.",
+    "zusammenfassung": "Robin plant, Jonas für eine Blamage zu rächen, indem er ihm eine Spinne vorstellt, da Jonas Angst vor Spinnen hat. Nex versucht, die Situation zu entschärfen, während Jonas panisch reagiert. Am Ende erkennen beide, dass ihre Handlungen falsch waren, und Nex macht sich lustig über ihre Eskalation.",
     "anweisungen": [
-     "Zeile 2: Überarbeite den Dialog, um Robins Reaktion auf Jonas' Bloßstellung realistischer und nuancierter zu gestalten. Vermeide übertriebene Reaktionen.",
-     "Zeile 4: Entwickle einen glaubwürdigeren und subtileren Racheplan. Vermeide offensichtliche und leicht durchschaubare Strategien.",
-     "Zeile 6: Streiche die Information über den Zeitpunkt, wann Jonas die Hausaufgaben nicht gemacht hat. Konzentriere dich auf die Haupthandlung.",
-     "Zeile 12: Ändere Robins Verhalten, um es weniger seltsam und unpassend zu machen. Zeige stattdessen Frustration und Reue.",
-     "Zeile 21: Lass Robin seine Fehler erkennen und den Plan aufgeben, bevor er sich noch weiter blamiert. Das würde die Geschichte glaubwürdiger machen.",
-     "Füge eine unerwartete Wendung hinzu, die die Dynamik zwischen den Figuren verändert und die Geschichte spannender macht. Zum Beispiel könnte Jonas eine überraschende Entschuldigung anbieten oder Nex einen cleveren Rat geben."
+     "Zeile 2: Ersetze die Rache-Motivation durch eine spezifischere und nachvollziehbarere Ursache für Robins Ärger. Was genau hat Jonas getan?",
+     "Zeile 8: Füge eine Szene hinzu, in der Jonas Robin seine Spinnenphobie erzählt, um die Enthüllung glaubwürdiger zu machen.",
+     "Zeile 11: Entferne die Rechtfertigung von Robin. Sein Verhalten sollte als unreif und rachsüchtig dargestellt werden.",
+     "Zeile 16: Ersetze die Spinne durch eine weniger extreme und gefährliche Methode, um Jonas zu ärgern. Vielleicht ein Streich mit einem harmlosen Gegenstand.",
+     "Zeile 27: Entferne die abschließende Bemerkung des Erzählers. Lasse die Geschichte mit einem nachdenklicheren oder humorvolleren Ende enden, das auf die Dynamik der Figuren eingeht.",
+     "Zeile 1: Füge einen kurzen Teaser hinzu, der die Blamage zeigt, die Jonas Robin angetan hat, um den Konflikt zu motivieren."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 479.6
+    "dauer_s": 577.2
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.46",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.29"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.05",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.32"
   ],
-  "code_fehler": [],
+  "code_fehler": [
+   "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+  ],
   "code_hinweise": [],
   "maengel": [
    {
-    "zeile": 14,
-    "zitat": "Das ist nicht lustig, Robin.",
+    "zeile": 10,
+    "zitat": "Spinne? Wo? Verdammt, wo?",
     "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Robin und Jonas wirkt hier unnatürlich und nicht altersgerecht.",
+    "problem": "Die Reaktion von Jonas auf die Spinne erscheint übertrieben und nicht realistisch.",
     "schwere": "mittel"
    },
    {
-    "zeile": 22,
-    "zitat": "Du hast doch keine Ahnung, Robin! Du bist so naiv!",
-    "kriterium": "dialog",
-    "problem": "Dieser Satz von Jonas klingt zu übertrieben und passt nicht zu seinem Charakter.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 25,
-    "zitat": "Nein! Ich mache das! Ich zeig ihm, was passiert, wenn man mich blamiert!",
+    "zeile": 18,
+    "zitat": "Ich hab sogar eine echte Spinne besorgt.",
     "kriterium": "logik",
-    "problem": "Robins Verhalten ist hier unlogisch und nicht nachvollziehbar.",
+    "problem": "Es ist unwahrscheinlich, dass Robin eine echte Spinne aus dem Biologiesaal entnehmen und mitbringen kann.",
     "schwere": "mittel"
    },
    {
-    "zeile": 2,
-    "Zitat": "Das kann nicht so bleiben!",
-    "kriterium": "dialog",
-    "problem": "Die Reaktion wirkt übertrieben und wenig glaubwürdig für das Auslösendes Ereignis. Es fehlt eine Nuance.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 4,
-    "Zitat": "Ich weiß, wie man ihn trifft",
-    "kriterium": "logik",
-    "problem": "Der Plan wirkt von Anfang an schwach und unlogisch. Es ist nicht klar, warum Robin denkt, dass das funktionieren würde.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 6,
-    "Zitat": "Jonas hat mir gestern gesagt",
-    "kriterium": "straffheit",
-    "problem": "Die Information über die Hausaufgaben ist unnötig detailliert und lenkt von der eigentlichen Handlung ab. Es ist irrelevant, wann Jonas die Hausaufgaben nicht gemacht hat.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 12,
-    "Zitat": "Doch! Jetzt lacht doch mal mit mir!",
-    "kriterium": "figuren",
-    "problem": "Robins Verhalten wirkt seltsam und unpassend. Er versucht, eine peinliche Situation in einen Witz zu verwandeln, was nicht funktioniert und ihn noch unglücklicher macht.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 21,
-    "Zitat": "Das wird perfekt!",
-    "kriterium": "logik",
-    "problem": "Robins Behauptung, sein Plan sei perfekt, ist angesichts der offensichtlichen Schwächen des Plans absurd.",
+    "zeile": 24,
+    "zitat": "Nein, ich kann das nicht. Ich will das nicht.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Jonas und Robin wird nicht ausreichend aufgelöst.",
     "schwere": "schwer"
    },
    {
-    "zeile": 25,
-    "Zitat": "Ich mache das! Ich zeig ihm",
-    "kriterium": "konflikt",
-    "problem": "Robins Sturheit, trotz der Warnungen, führt zu einem vorhersehbaren und wenig spannenden Ergebnis. Der Konflikt wird nicht wirklich eskaliert.",
+    "zeile": 2,
+    "Zitat": "und jetzt kriegt er es zurück!",
+    "kriterium": "hook",
+    "problem": "Die Rache-Motivation ist schwach und wenig ansprechend. Es fehlt eine Erklärung, warum Jonas Robin blamiert hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Jonas hat Angst vor Spinnen.",
+    "kriterium": "logik",
+    "problem": "Die plötzliche Enthüllung der Spinnenphobie wirkt erzwungen und unlogisch. Warum hat Jonas das gestern erzählt?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich wollte dir helfen, deine Angst zu überwinden.",
+    "kriterium": "figuren",
+    "problem": "Robins Begründung wirkt unglaubwürdig und widerspricht seinem vorherigen Verhalten. Es ist eine billige Rechtfertigung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ich hab sogar eine echte Spinne besorgt.",
+    "kriterium": "logik",
+    "problem": "Das Besorgen einer Spinne aus dem Biologiesaal ist unrealistisch und gefährlich. Es ist ein unpassendes Mittel zur Rache.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Wenn du sie ignorierst, bist du sie los.",
+    "kriterium": "dialog",
+    "problem": "Der Rat ist banal und unpassend für die Situation. Er wirkt wie eine billige Weisheit.",
     "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Nächstes Mal sagt ihr mir Bescheid...",
+    "kriterium": "ende",
+    "problem": "Die abschließende Bemerkung des Erzählers ist unpassend und bricht die Spannung. Es ist ein billiger Witz, der die Geschichte abwertet.",
+    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Robin versucht, Jonas für eine öffentliche Bloßstellung zu rächen, aber sein Plan scheitert und er blamiert sich selbst.",
-   "wer_ist_verantwortlich": "Robin hat den Plan zur Rache initiiert, Jonas hat die Situation ausgelöst, indem er Robin bloßgestellt hat.",
-   "motiv": "Robin will sich für die öffentliche Bloßstellung durch Jonas rächen.",
+   "was_ist_passiert": "Robin versucht, Jonas mit einer Spinne zu erschrecken, um sich zu rächen.",
+   "wer_ist_verantwortlich": "Robin hat die Situation ausgelöst.",
+   "motiv": "Robin will sich für eine Blamage rächen, die Jonas ihm angetan hat.",
    "wendung": "keine",
-   "offene_fragen": []
+   "offene_fragen": [
+    "Warum hat Jonas Robin vor allen blamiert?",
+    "Wo genau hat Jonas Robin seine Spinnenphobie gestanden?"
+   ]
   },
-  "zusammenfassung": "Robin ist wütend, weil Jonas ihn vor der Klasse bloßgestellt hat und schmiedet einen Racheplan. Sein Plan, Jonas' fehlende Hausaufgaben öffentlich zu machen, geht jedoch schief und blamiert Robin stattdessen. Nex versucht, Robin zur Vernunft zu bringen, während Kiki die Situation sarkastisch kommentiert.",
+  "zusammenfassung": "Robin plant, Jonas für eine Blamage zu rächen, indem er ihm eine Spinne vorstellt, da Jonas Angst vor Spinnen hat. Nex versucht, die Situation zu entschärfen, während Jonas panisch reagiert. Am Ende erkennen beide, dass ihre Handlungen falsch waren, und Nex macht sich lustig über ihre Eskalation.",
   "anweisungen": [
-   "In Zeile 14 und 22 den Dialog anpassen, um ihn natürlicher und altersgerechter zu gestalten.",
-   "In Zeile 25 Robins Verhalten logischer und nachvollziehbar machen.",
-   "Eine überraschende Wendung einbauen, um das Kriterium 'wendung' zu verbessern.",
-   "Zeile 2: Überarbeite den Dialog, um Robins Reaktion auf Jonas' Bloßstellung realistischer und nuancierter zu gestalten. Vermeide übertriebene Reaktionen.",
-   "Zeile 4: Entwickle einen glaubwürdigeren und subtileren Racheplan. Vermeide offensichtliche und leicht durchschaubare Strategien.",
-   "Zeile 6: Streiche die Information über den Zeitpunkt, wann Jonas die Hausaufgaben nicht gemacht hat. Konzentriere dich auf die Haupthandlung.",
-   "Zeile 12: Ändere Robins Verhalten, um es weniger seltsam und unpassend zu machen. Zeige stattdessen Frustration und Reue.",
-   "Zeile 21: Lass Robin seine Fehler erkennen und den Plan aufgeben, bevor er sich noch weiter blamiert. Das würde die Geschichte glaubwürdiger machen.",
-   "Füge eine unerwartete Wendung hinzu, die die Dynamik zwischen den Figuren verändert und die Geschichte spannender macht. Zum Beispiel könnte Jonas eine überraschende Entschuldigung anbieten oder Nex einen cleveren Rat geben."
+   "Entferne die unrealistische Überreaktion von Jonas auf die Spinne.",
+   "Kläre die Logik dahinter, wie Robin an eine echte Spinne kommt.",
+   "Löse den Konflikt zwischen Jonas und Robin auf, indem sie gemeinsam eine Lösung finden, um Jonas' Angst zu überwinden.",
+   "Zeile 2: Ersetze die Rache-Motivation durch eine spezifischere und nachvollziehbarere Ursache für Robins Ärger. Was genau hat Jonas getan?",
+   "Zeile 8: Füge eine Szene hinzu, in der Jonas Robin seine Spinnenphobie erzählt, um die Enthüllung glaubwürdiger zu machen.",
+   "Zeile 11: Entferne die Rechtfertigung von Robin. Sein Verhalten sollte als unreif und rachsüchtig dargestellt werden.",
+   "Zeile 16: Ersetze die Spinne durch eine weniger extreme und gefährliche Methode, um Jonas zu ärgern. Vielleicht ein Streich mit einem harmlosen Gegenstand.",
+   "Zeile 27: Entferne die abschließende Bemerkung des Erzählers. Lasse die Geschichte mit einem nachdenklicheren oder humorvolleren Ende enden, das auf die Dynamik der Figuren eingeht.",
+   "Zeile 1: Füge einen kurzen Teaser hinzu, der die Blamage zeigt, die Jonas Robin angetan hat, um den Konflikt zu motivieren."
   ]
  },
- "werkstatt_lauf": "11"
+ "werkstatt_lauf": "12"
 }

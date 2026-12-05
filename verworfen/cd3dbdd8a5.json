@@ -1,0 +1,636 @@
+{
+ "saetze": [
+  "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
+  "Digga, habt ihr das auch gekriegt? \"Sag niemandem, was du heute gesehen hast.",
+  "Das ist ja unheimlich. Wer schickt so was?",
+  "Wallah, Bruder, hier ist doch was faul! Wer hat das geschickt?",
+  "Warum sollte jemand so eine Nachricht schicken, wenn nichts passiert ist?",
+  "Ich find das raus! Wer hat was gesehen?",
+  "Ich habe gesehen, wie jemand heute Morgen etwas aus dem Lehrerzimmer mitgenommen hat.",
+  "Und du denkst, das war ich? Spinnst du?",
+  "Mia, wer war es? Sag schon!",
+  "Es war Jonas. Ich habe ihn gesehen, wie er die Hausaufgaben geklaut hat.",
+  "Mia, du bist so was von tot!",
+  "Jonas, du bist so ein Arsch! Gib die Blätter zurück!",
+  "Okay, okay, ich geb sie zurück. Aber bitte sagt nichts weiter.",
+  "Safe. Die Arbeit wird neu geschrieben.",
+  "Ihr versteht das nicht! Ich brauche die Note, sonst flieg ich von der Schule!",
+  "Das gibt dir nicht das Recht, zu betrügen und uns zu erpressen!",
+  "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
+  "Jonas, du hast einen großen Fehler gemacht. Aber es ist noch nicht zu spät, das in Ordnung zu bringen.",
+  "Ihr wisst nicht, wie es ist, immer zu versagen. Immer der Letzte zu sein.",
+  "Das entschuldigt nicht, was du getan hast. Aber vielleicht können wir das zusammen lösen.",
+  "Wallah, Bruder, du musst dich bei allen entschuldigen und die Arbeit neu schreiben.",
+  "Okay, okay, ich mach das. Aber bitte, sagt nichts weiter.",
+  "Und du, Jonas, bleibst uns erstmal vom Hals.",
+  "Wer hätte gedacht, dass die Wahrheit so einfach ans Licht kommt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "mia",
+  "nex",
+  "can",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "can",
+  "jonas",
+  "mia",
+  "nex",
+  "can",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "leise",
+  "wütend",
+  "nervoes",
+  "traurig",
+  "wütend",
+  "wütend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "wütend",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Nachricht",
+  "Erpressung",
+  "Mathearbeit",
+  "Lehrerzimmer",
+  "Wahrheit",
+  "Klassenarbeit"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#schule",
+  "#geheimnis",
+  "#truth",
+  "#mathearbeit",
+  "#erpressung",
+  "#nexus",
+  "#kurzgeschichte"
+ ],
+ "titel": "Die geheime Nachricht",
+ "stimmung": "spannung",
+ "beschreibung": "In dieser Folge erhalten die Schüler eine mysteriöse Nachricht. Wer hat sie geschickt und warum? NEX und seine Freunde ermitteln.",
+ "pruef_fehler": [],
+ "woerter": 266,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can",
+  "jonas"
+ ],
+ "idee": "Jeder in der Klasse bekommt dieselbe Nachricht: Sag niemandem, was du heute gesehen hast.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Jonas hat heimlich die Hausaufgaben der Mathearbeit geklaut und verteilt. Die Nachricht war eine Drohung, um sicherzustellen, dass niemand ihn verrät.\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Jonas stoppen, auch wenn er selbst dafür in Schwierigkeiten gerät.\n- Mia: Hat Jonas beobachtet, will die Wahrheit sagen, hat aber Angst vor den Konsequenzen.\n- Can: Will den Frieden in der Klasse bewahren und die Situation ohne größeren Streit lösen.\n- Jonas: Will die Bestehen der Arbeit um jeden Preis, selbst wenn es bedeutet, dass er andere erpresst.\n\nHOOK: \"Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...\"\n\nKONFLIKT: Jonas will die Bestehen der Arbeit um jeden Preis. Nex, Mia und Can wollen die Wahrheit herausfinden und Jonas stoppen.\n\nHINWEISE:\n- Mia: \"Ich habe gesehen, wie jemand heute Morgen etwas aus dem Lehrerzimmer mitgenommen hat.\"\n- Can: \"Warum sollte jemand so eine Nachricht schicken, wenn nichts passiert ist?\"\n\nFALSCHE_FAEHRTE: Man verdächtigt erst Nex, weil er immer in Chaos gerät und oft unüberlegt handelt.\n\nESKALATION: Die Nachricht verbreitet sich, die Klasse ist in Aufruhr, einige Schüler fangen an, sich gegenseitig zu verdächtigen.\n\nWENDUNG: Mia enthüllt, dass sie Jonas gesehen hat, wie er die Hausaufgaben geklaut hat.\n\nAUFLOESUNG: Mia: \"Ich habe Jonas gesehen, wie er die Hausaufgaben aus dem Lehrerzimmer genommen hat. Er hat die Nachricht geschickt, damit niemand ihn verrät.\"\n\nENDE: Nex stellt Jonas zur Rede, Jonas gesteht und verspricht, die Arbeit neu zu schreiben. Die Klasse ist erleichtert, aber misstrauisch.\n\nSTIMMUNG: spannung\n\nORTE: klassenzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1803.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 429.3,
+  "dialog_s": 662.9,
+  "lektorat_s": 423.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "cd3dbdd8a5",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.66,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Safe. Die Arbeit wird neu geschrieben.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird zu schnell gelöst, ohne dass Jonas für seine Tat zur Rechenschaft gezogen wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat die Hausaufgaben geklaut, um seine Note zu verbessern.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Angst vor dem Schulverweis",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Gruppe erhält eine mysteriöse Nachricht vor der Mathearbeit. Nex und Mia entdecken, dass Jonas die Hausaufgaben geklaut hat, um seine Note zu verbessern. Jonas gibt zu, dass er es aus Angst vor dem Schulverweis getan hat, und verspricht, die Arbeit neu zu schreiben.",
+   "anweisungen": [
+    "In der Einleitung sollte ein Konflikt oder eine Spannung aufgebaut werden, um das Interesse der Zuschauer zu wecken.",
+    "Der Konflikt zwischen Jonas und der Gruppe sollte länger und intensiver ausgetragen werden, um eine bessere Auflösung zu ermöglichen.",
+    "Das Ende sollte eine klare Auflösung des Konflikts bieten und eine Pointe oder eine Entscheidung enthalten, die nachwirkt.",
+    "Die Charaktere sollten konsequenter nach ihren Motiven und Persönlichkeiten handeln.",
+    "Die Dialoge sollten natürlicher und weniger gestelzt sein, um echter zu wirken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 416.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, habt ihr das auch gekriegt?",
+     "kriterium": "dialog",
+     "problem": "Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Wallah, Bruder, hier ist doch was faul!",
+     "kriterium": "dialog",
+     "problem": "Wie bei Zeile 2 wirkt der Slang unnatürlich und erzwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich find das raus! Wer hat was gesehen?",
+     "kriterium": "figuren",
+     "problem": "Nex's plötzliche Ermittlungsbereitschaft wirkt unmotiviert. Er handelt 'zuerst und denkt danach', aber hier ist es einfach nur impulsiv.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Mia, du bist so was von tot!",
+     "kriterium": "dialog",
+     "problem": "Die Drohung wirkt übertrieben und unrealistisch für die Situation. Es ist eine schwache Reaktion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Ich brauche die Note, sonst flieg ich von der Schule!",
+     "kriterium": "logik",
+     "problem": "Die Aussage ist zu abrupt und liefert keine Erklärung, warum Jonas so unter Druck steht. Es fehlt Kontext.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang, wirkt unnatürlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Wallah, Bruder, du musst dich bei allen entschuldigen",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang, wirkt unnatürlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat die Hausaufgaben für die Mathearbeit geklaut.",
+    "wer_ist_verantwortlich": "Jonas hat die Hausaufgaben geklaut und die Nachricht verschickt.",
+    "motiv": "Jonas wollte die Note unbedingt, um nicht von der Schule geflogen zu werden.",
+    "wendung": "Mia enthüllt, dass Jonas die Hausaufgaben geklaut hat.",
+    "offene_fragen": [
+     "Wer hat die Nachricht verschickt und warum?",
+     "Warum brauchte Jonas die Note so dringend?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Schülern erhält eine mysteriöse Nachricht über eine Mathearbeit. Mia beobachtet, wie Jonas die Hausaufgaben klaut, was zu einem Konflikt führt. Jonas gesteht schließlich, entschuldigt sich und schreibt die Arbeit neu.",
+   "anweisungen": [
+    "Zeile 2, 4, 17, 21: Ersetze den übermäßigen Slang durch natürlichere Formulierungen, die dem Alter der Charaktere entsprechen, ohne auf Klischees zurückzugreifen.",
+    "Zeile 6: Gib Nex einen stärkeren Grund für seine Ermittlungen. Vielleicht hat er selbst Probleme mit der Arbeit und will sichergehen, dass alles fair abläuft.",
+    "Zeile 15: Füge eine kurze Erklärung hinzu, warum Jonas so unter Druck steht. Eine Andeutung auf familiäre Probleme oder hohe Erwartungen könnte helfen.",
+    "Zeile 23: Entwickle das Ende weiter. Zeige, wie Jonas seine Entschuldigung umsetzt und die Konsequenzen seiner Tat erfährt. Vielleicht eine Strafe, die ihn dazu bringt, sich zu verbessern.",
+    "Zeile 24: Überarbeite das Outro. Es ist zu generisch. Formuliere es so, dass es die Moral der Geschichte widerspiegelt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 574.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 5.0,
+   "ende": 3.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.78,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.66,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Safe. Die Arbeit wird neu geschrieben.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt wird zu schnell gelöst, ohne dass Jonas für seine Tat zur Rechenschaft gezogen wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat die Hausaufgaben geklaut, um seine Note zu verbessern.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Angst vor dem Schulverweis",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Die Gruppe erhält eine mysteriöse Nachricht vor der Mathearbeit. Nex und Mia entdecken, dass Jonas die Hausaufgaben geklaut hat, um seine Note zu verbessern. Jonas gibt zu, dass er es aus Angst vor dem Schulverweis getan hat, und verspricht, die Arbeit neu zu schreiben.",
+    "anweisungen": [
+     "In der Einleitung sollte ein Konflikt oder eine Spannung aufgebaut werden, um das Interesse der Zuschauer zu wecken.",
+     "Der Konflikt zwischen Jonas und der Gruppe sollte länger und intensiver ausgetragen werden, um eine bessere Auflösung zu ermöglichen.",
+     "Das Ende sollte eine klare Auflösung des Konflikts bieten und eine Pointe oder eine Entscheidung enthalten, die nachwirkt.",
+     "Die Charaktere sollten konsequenter nach ihren Motiven und Persönlichkeiten handeln.",
+     "Die Dialoge sollten natürlicher und weniger gestelzt sein, um echter zu wirken."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 416.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.9,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, habt ihr das auch gekriegt?",
+      "kriterium": "dialog",
+      "problem": "Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Wallah, Bruder, hier ist doch was faul!",
+      "kriterium": "dialog",
+      "problem": "Wie bei Zeile 2 wirkt der Slang unnatürlich und erzwungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ich find das raus! Wer hat was gesehen?",
+      "kriterium": "figuren",
+      "problem": "Nex's plötzliche Ermittlungsbereitschaft wirkt unmotiviert. Er handelt 'zuerst und denkt danach', aber hier ist es einfach nur impulsiv.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Mia, du bist so was von tot!",
+      "kriterium": "dialog",
+      "problem": "Die Drohung wirkt übertrieben und unrealistisch für die Situation. Es ist eine schwache Reaktion.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Ich brauche die Note, sonst flieg ich von der Schule!",
+      "kriterium": "logik",
+      "problem": "Die Aussage ist zu abrupt und liefert keine Erklärung, warum Jonas so unter Druck steht. Es fehlt Kontext.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
+      "kriterium": "dialog",
+      "problem": "Wiederholter Slang, wirkt unnatürlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Wallah, Bruder, du musst dich bei allen entschuldigen",
+      "kriterium": "dialog",
+      "problem": "Wiederholter Slang, wirkt unnatürlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat die Hausaufgaben für die Mathearbeit geklaut.",
+     "wer_ist_verantwortlich": "Jonas hat die Hausaufgaben geklaut und die Nachricht verschickt.",
+     "motiv": "Jonas wollte die Note unbedingt, um nicht von der Schule geflogen zu werden.",
+     "wendung": "Mia enthüllt, dass Jonas die Hausaufgaben geklaut hat.",
+     "offene_fragen": [
+      "Wer hat die Nachricht verschickt und warum?",
+      "Warum brauchte Jonas die Note so dringend?"
+     ]
+    },
+    "zusammenfassung": "Eine Gruppe von Schülern erhält eine mysteriöse Nachricht über eine Mathearbeit. Mia beobachtet, wie Jonas die Hausaufgaben klaut, was zu einem Konflikt führt. Jonas gesteht schließlich, entschuldigt sich und schreibt die Arbeit neu.",
+    "anweisungen": [
+     "Zeile 2, 4, 17, 21: Ersetze den übermäßigen Slang durch natürlichere Formulierungen, die dem Alter der Charaktere entsprechen, ohne auf Klischees zurückzugreifen.",
+     "Zeile 6: Gib Nex einen stärkeren Grund für seine Ermittlungen. Vielleicht hat er selbst Probleme mit der Arbeit und will sichergehen, dass alles fair abläuft.",
+     "Zeile 15: Füge eine kurze Erklärung hinzu, warum Jonas so unter Druck steht. Eine Andeutung auf familiäre Probleme oder hohe Erwartungen könnte helfen.",
+     "Zeile 23: Entwickle das Ende weiter. Zeige, wie Jonas seine Entschuldigung umsetzt und die Konsequenzen seiner Tat erfährt. Vielleicht eine Strafe, die ihn dazu bringt, sich zu verbessern.",
+     "Zeile 24: Überarbeite das Outro. Es ist zu generisch. Formuliere es so, dass es die Moral der Geschichte widerspiegelt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 574.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.66",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Safe. Die Arbeit wird neu geschrieben.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird zu schnell gelöst, ohne dass Jonas für seine Tat zur Rechenschaft gezogen wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, habt ihr das auch gekriegt?",
+    "kriterium": "dialog",
+    "problem": "Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Wallah, Bruder, hier ist doch was faul!",
+    "kriterium": "dialog",
+    "problem": "Wie bei Zeile 2 wirkt der Slang unnatürlich und erzwungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ich find das raus! Wer hat was gesehen?",
+    "kriterium": "figuren",
+    "problem": "Nex's plötzliche Ermittlungsbereitschaft wirkt unmotiviert. Er handelt 'zuerst und denkt danach', aber hier ist es einfach nur impulsiv.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Mia, du bist so was von tot!",
+    "kriterium": "dialog",
+    "problem": "Die Drohung wirkt übertrieben und unrealistisch für die Situation. Es ist eine schwache Reaktion.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Ich brauche die Note, sonst flieg ich von der Schule!",
+    "kriterium": "logik",
+    "problem": "Die Aussage ist zu abrupt und liefert keine Erklärung, warum Jonas so unter Druck steht. Es fehlt Kontext.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
+    "kriterium": "dialog",
+    "problem": "Wiederholter Slang, wirkt unnatürlich.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Wallah, Bruder, du musst dich bei allen entschuldigen",
+    "kriterium": "dialog",
+    "problem": "Wiederholter Slang, wirkt unnatürlich.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat die Hausaufgaben für die Mathearbeit geklaut.",
+   "wer_ist_verantwortlich": "Jonas hat die Hausaufgaben geklaut und die Nachricht verschickt.",
+   "motiv": "Jonas wollte die Note unbedingt, um nicht von der Schule geflogen zu werden.",
+   "wendung": "Mia enthüllt, dass Jonas die Hausaufgaben geklaut hat.",
+   "offene_fragen": [
+    "Wer hat die Nachricht verschickt und warum?",
+    "Warum brauchte Jonas die Note so dringend?"
+   ]
+  },
+  "zusammenfassung": "Eine Gruppe von Schülern erhält eine mysteriöse Nachricht über eine Mathearbeit. Mia beobachtet, wie Jonas die Hausaufgaben klaut, was zu einem Konflikt führt. Jonas gesteht schließlich, entschuldigt sich und schreibt die Arbeit neu.",
+  "anweisungen": [
+   "In der Einleitung sollte ein Konflikt oder eine Spannung aufgebaut werden, um das Interesse der Zuschauer zu wecken.",
+   "Der Konflikt zwischen Jonas und der Gruppe sollte länger und intensiver ausgetragen werden, um eine bessere Auflösung zu ermöglichen.",
+   "Das Ende sollte eine klare Auflösung des Konflikts bieten und eine Pointe oder eine Entscheidung enthalten, die nachwirkt.",
+   "Die Charaktere sollten konsequenter nach ihren Motiven und Persönlichkeiten handeln.",
+   "Die Dialoge sollten natürlicher und weniger gestelzt sein, um echter zu wirken.",
+   "Zeile 2, 4, 17, 21: Ersetze den übermäßigen Slang durch natürlichere Formulierungen, die dem Alter der Charaktere entsprechen, ohne auf Klischees zurückzugreifen.",
+   "Zeile 6: Gib Nex einen stärkeren Grund für seine Ermittlungen. Vielleicht hat er selbst Probleme mit der Arbeit und will sichergehen, dass alles fair abläuft.",
+   "Zeile 15: Füge eine kurze Erklärung hinzu, warum Jonas so unter Druck steht. Eine Andeutung auf familiäre Probleme oder hohe Erwartungen könnte helfen.",
+   "Zeile 23: Entwickle das Ende weiter. Zeige, wie Jonas seine Entschuldigung umsetzt und die Konsequenzen seiner Tat erfährt. Vielleicht eine Strafe, die ihn dazu bringt, sich zu verbessern.",
+   "Zeile 24: Überarbeite das Outro. Es ist zu generisch. Formuliere es so, dass es die Moral der Geschichte widerspiegelt."
+  ]
+ },
+ "werkstatt_lauf": "12"
+}

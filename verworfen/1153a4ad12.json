@@ -1,0 +1,711 @@
+{
+ "saetze": [
+  "Ich wusste, du warst es, Jonas!",
+  "Digga, was ist hier los? Warum lachen alle?",
+  "Keine Ahnung, Bruder. Vielleicht weil du noch an Popstars glaubst?",
+  "Wallah, das ist nicht witzig. Wer hat das ausgeplaudert?",
+  "Ich... ich wusste nichts, Nex.",
+  "Nex, es tut mir leid. Ich dachte nicht, dass es so schlimm ist.",
+  "Mia? Bist du das gewesen?",
+  "Ehrlich jetzt? Ich dachte, es ist nur ein Geheimnis.",
+  "Die ganze Klasse lacht. Selbst die Lehrer wissen davon.",
+  "Das ist nicht fair! Wer hat das gemacht?",
+  "Manchmal muss man Opfer bringen für den Ruhm.",
+  "Nex, ich... ich wollte nicht, dass das passiert.",
+  "Robin? Was hast du getan?",
+  "Jonas hat gesagt, wenn ich es verrate, macht er mich zum Schulclown.",
+  "Jonas, du bist so ein Arschloch!",
+  "Komm schon, Nex. Es ist doch nur ein Geheimnis.",
+  "Nein, Jonas. Das ist Verrat.",
+  "Digga, Robin, du hast echt nichts gewusst?",
+  "Ich schwöre, Nex, ich wollte dich nicht verraten.",
+  "Nex, du musst verstehen, dass Jonas Druck gemacht hat.",
+  "Ja, Nex, es war alles meine Idee. Robin ist unschuldig.",
+  "Unschuldig? Er hat mitgespielt!",
+  "Nein, Nex, ich hatte Angst. Jonas hat gedroht, mich fertigzumachen.",
+  "Nex, du musst das verstehen. Jonas ist derjenige, der schuld ist.",
+  "Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.",
+  "Nein, Jonas. Das ist Verrat. Und dafür wirst du bezahlen.",
+  "Nex, bitte. Ich wollte das nicht.",
+  "Nex, du musst jetzt ruhig bleiben.",
+  "Wer hat hier Unrecht?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "erzaehler",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
+  "nex",
+  "robin",
+  "mia",
+  "jonas",
+  "nex",
+  "robin",
+  "mia",
+  "jonas",
+  "nex",
+  "robin",
+  "mia",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Verrat",
+  "Geheimnis",
+  "Freund",
+  "Ruhm",
+  "Schuld",
+  "Lachen",
+  "Wahrheit",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Verrat",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Schulhofdrama",
+  "#NEXUS"
+ ],
+ "titel": "Wer hat Nex verraten?",
+ "stimmung": "drama",
+ "beschreibung": "Nex' peinlichstes Geheimnis ist an die ganze Klasse ausgelaufen. Wer hat ihn verraten? Und warum?",
+ "pruef_fehler": [],
+ "woerter": 241,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin",
+  "mia"
+ ],
+ "idee": "Zwei beste Freunde, einer hintergeht den anderen: Er verrät ein peinliches Geheimnis an die ganze Klasse, um selbst beliebt zu werden.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Jonas hat Nex' peinliches Geheimnis (dass er als Kind an Popstars glaubte) verraten, um bei der Klasse als neuer \"Beliebtester\" zu glänzen. Robin wusste davon und hat es aus Angst vor Jonas' Drohungen nicht verraten.\nMOTIVE: Nex will seinen Freund beschützen, Jonas will cool sein, Robin will keinen Ärger.\nHOOK: \"Ich wusste, du warst es, Jonas!\"\nKONFLIKT: Nex vs. Jonas – Nex will Gerechtigkeit, Jonas will Ruhm.\nHINWEISE: Jonas: \"Manchmal muss man Opfer bringen für den Ruhm.\" Robin: \"Ich... ich wollte nicht, dass das passiert.\"\nFALSCHE_FAEHRTE: Mia scheint Nex' Geheimnis verraten zu haben, weil sie oft allein ist und neugierig wirkt.\nESKALATION: Das ganze Klassenzimmer lacht Nex aus, selbst die Lehrer wissen davon.\nWENDUNG: Robin gesteht, dass Jonas ihn gezwungen hat, stillzuhalten.\nAUFLOESUNG: Robin: \"Jonas hat gesagt, wenn ich es verrate, macht er mich zum Schulclown.\"\nENDE: Nex entschuldigt sich bei Robin und droht Jonas, es selbst an die große Glocke zu hängen, wenn er nicht aufhört.\nSTIMMUNG: drama\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1808.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 359.8,
+  "dialog_s": 648.2,
+  "lektorat_s": 518.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1153a4ad12",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz passt nicht zu Jonas' Charakter und Motiv.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Komm schon, Nex, es ist doch nur ein Geheimnis.",
+     "kriterium": "konflikt",
+     "problem": "Dieser Satz schwächt den Konflikt ab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 29,
+     "zitat": "Wer hat hier Unrecht?",
+     "kriterium": "ende",
+     "problem": "Diese Frage lässt die Geschichte unvollständig erscheinen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex' Geheimnis wurde verraten und die Klasse lacht darüber.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex' Geheimnis wird von Jonas verraten, was zu einem Konflikt zwischen den Freunden führt. Robin ist unschuldig, wird aber von Jonas erpresst. Mia versucht, die Situation zu klären.",
+   "anweisungen": [
+    "Kläre Jonas' Motiv auf, warum er Nex' Geheimnis verraten hat.",
+    "Stärke den Konflikt zwischen Nex und Jonas, indem du Jonas' Hinterhältigkeit klarer herausarbeitest.",
+    "Entscheide dich für ein klares Ende, anstatt eine offene Frage zu stellen.",
+    "Entwickle die Charaktere weiter, insbesondere Robin, um seine Unschuld und seine Angst vor Jonas zu verdeutlichen.",
+    "Verwende den Dialog, um die Emotionen der Figuren besser zum Ausdruck zu bringen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 393.4
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 3
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was ist hier los?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Situation ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Vielleicht weil du noch an Popstars glaubst?",
+     "Kriterium": "dialog",
+     "problem": "Der Spruch ist platt und wenig originell. Er dient nur dazu, Jonas als frech darzustellen, ohne Substanz.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Die ganze Klasse lacht.",
+     "Kriterium": "straffheit",
+     "problem": "Diese Zeile ist unnötig und beschreibend. Die Reaktion der Klasse sollte durch Dialog oder Mimik der Figuren gezeigt werden.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+     "Kriterium": "figuren",
+     "problem": "Jonas' Motiv ist zu simpel und klischeehaft. 'Ruhm' ist eine schwache und unkonkrete Motivation für Verrat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Jonas hat gesagt, wenn ich es verrate...",
+     "Kriterium": "logik",
+     "problem": "Die Aussage, dass Jonas Robin zum Schulclown machen würde, wenn er das Geheimnis verrät, ist unklar und wenig glaubwürdig. Was genau bedeutet das?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Komm schon, Nex, reg dich ab.",
+     "Kriterium": "dialog",
+     "problem": "Diese Zeile ist unpassend und wirkt unmotiviert. Jonas' Verhalten wirkt dadurch inkonsistent.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Was hättet ihr gemacht?",
+     "Kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist zwar Standard, aber hier wirkt sie abrupt und unbefriedigend. Die Geschichte endet ohne Auflösung des Konflikts.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Geheimnis über Nex wird öffentlich bekannt gemacht, was zu Spott und Bloßstellung führt.",
+    "wer_ist_verantwortlich": "Jonas hat Robin unter Druck gesetzt, das Geheimnis zu verraten. Robin hat es dann tatsächlich verraten.",
+    "motiv": "Jonas wollte offenbar Ruhm erlangen, indem er das Geheimnis ausnutzte. Robin handelte aus Angst vor Jonas.",
+    "wendung": "Die Enthüllung, dass Jonas Robin dazu gebracht hat, das Geheimnis zu verraten, und nicht Robin selbst der Hauptschuldige ist.",
+    "offene_fragen": [
+     "Was genau ist das Geheimnis über Nex?",
+     "Warum wollte Jonas Ruhm erlangen?",
+     "Welche Art von Druck hat Jonas Robin genau ausgeübt?"
+    ]
+   },
+   "zusammenfassung": "Ein Geheimnis über Nex wird an die ganze Klasse verraten, was zu öffentlicher Bloßstellung führt. Er beschuldigt seine Freunde Jonas, Robin und Mia, darin verwickelt zu sein. Es stellt sich heraus, dass Jonas Robin unter Druck gesetzt hat, das Geheimnis preiszugeben, und Nex schwört Rache.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, was ist hier los?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zum Teufel geht hier vor sich?').",
+    "Zeile 3: Überarbeite Jonas' Spruch, um ihn weniger klischeehaft und origineller zu gestalten. Er sollte subtiler und hinterhältiger sein.",
+    "Zeile 9: Entferne die Zeile 'Die ganze Klasse lacht.' und zeige stattdessen die Reaktion der Klasse durch Dialog oder Mimik der Figuren.",
+    "Zeile 11: Gib Jonas ein konkreteres und überzeugenderes Motiv für seinen Verrat. 'Ruhm' ist zu vage.",
+    "Zeile 14: Erkläre genauer, was Jonas mit 'Schulclown machen' meinte. Konkretisiere die Drohung.",
+    "Zeile 25: Überarbeite Jonas' Zeile, um sie motivierter und glaubwürdiger zu gestalten. Er sollte nicht einfach nur sagen 'reg dich ab'.",
+    "Zeile 30: Füge eine kurze Szene hinzu, in der Nex eine erste Reaktion auf die Situation zeigt (z.B. eine Drohung an Jonas oder eine Erklärung für seine Freunde). Das Ende sollte nicht nur eine Frage an die Zuschauer sein."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 622.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.5,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 3.0,
+   "straffheit": 4.0
+  },
+  "gesamt": 4.61,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz passt nicht zu Jonas' Charakter und Motiv.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Komm schon, Nex, es ist doch nur ein Geheimnis.",
+      "kriterium": "konflikt",
+      "problem": "Dieser Satz schwächt den Konflikt ab.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 29,
+      "zitat": "Wer hat hier Unrecht?",
+      "kriterium": "ende",
+      "problem": "Diese Frage lässt die Geschichte unvollständig erscheinen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex' Geheimnis wurde verraten und die Klasse lacht darüber.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex' Geheimnis wird von Jonas verraten, was zu einem Konflikt zwischen den Freunden führt. Robin ist unschuldig, wird aber von Jonas erpresst. Mia versucht, die Situation zu klären.",
+    "anweisungen": [
+     "Kläre Jonas' Motiv auf, warum er Nex' Geheimnis verraten hat.",
+     "Stärke den Konflikt zwischen Nex und Jonas, indem du Jonas' Hinterhältigkeit klarer herausarbeitest.",
+     "Entscheide dich für ein klares Ende, anstatt eine offene Frage zu stellen.",
+     "Entwickle die Charaktere weiter, insbesondere Robin, um seine Unschuld und seine Angst vor Jonas zu verdeutlichen.",
+     "Verwende den Dialog, um die Emotionen der Figuren besser zum Ausdruck zu bringen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 393.4
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 3
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, was ist hier los?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Situation ist übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Vielleicht weil du noch an Popstars glaubst?",
+      "Kriterium": "dialog",
+      "problem": "Der Spruch ist platt und wenig originell. Er dient nur dazu, Jonas als frech darzustellen, ohne Substanz.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Die ganze Klasse lacht.",
+      "Kriterium": "straffheit",
+      "problem": "Diese Zeile ist unnötig und beschreibend. Die Reaktion der Klasse sollte durch Dialog oder Mimik der Figuren gezeigt werden.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+      "Kriterium": "figuren",
+      "problem": "Jonas' Motiv ist zu simpel und klischeehaft. 'Ruhm' ist eine schwache und unkonkrete Motivation für Verrat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Jonas hat gesagt, wenn ich es verrate...",
+      "Kriterium": "logik",
+      "problem": "Die Aussage, dass Jonas Robin zum Schulclown machen würde, wenn er das Geheimnis verrät, ist unklar und wenig glaubwürdig. Was genau bedeutet das?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Komm schon, Nex, reg dich ab.",
+      "Kriterium": "dialog",
+      "problem": "Diese Zeile ist unpassend und wirkt unmotiviert. Jonas' Verhalten wirkt dadurch inkonsistent.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Was hättet ihr gemacht?",
+      "Kriterium": "ende",
+      "problem": "Die Frage an die Zuschauer ist zwar Standard, aber hier wirkt sie abrupt und unbefriedigend. Die Geschichte endet ohne Auflösung des Konflikts.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Geheimnis über Nex wird öffentlich bekannt gemacht, was zu Spott und Bloßstellung führt.",
+     "wer_ist_verantwortlich": "Jonas hat Robin unter Druck gesetzt, das Geheimnis zu verraten. Robin hat es dann tatsächlich verraten.",
+     "motiv": "Jonas wollte offenbar Ruhm erlangen, indem er das Geheimnis ausnutzte. Robin handelte aus Angst vor Jonas.",
+     "wendung": "Die Enthüllung, dass Jonas Robin dazu gebracht hat, das Geheimnis zu verraten, und nicht Robin selbst der Hauptschuldige ist.",
+     "offene_fragen": [
+      "Was genau ist das Geheimnis über Nex?",
+      "Warum wollte Jonas Ruhm erlangen?",
+      "Welche Art von Druck hat Jonas Robin genau ausgeübt?"
+     ]
+    },
+    "zusammenfassung": "Ein Geheimnis über Nex wird an die ganze Klasse verraten, was zu öffentlicher Bloßstellung führt. Er beschuldigt seine Freunde Jonas, Robin und Mia, darin verwickelt zu sein. Es stellt sich heraus, dass Jonas Robin unter Druck gesetzt hat, das Geheimnis preiszugeben, und Nex schwört Rache.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, was ist hier los?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zum Teufel geht hier vor sich?').",
+     "Zeile 3: Überarbeite Jonas' Spruch, um ihn weniger klischeehaft und origineller zu gestalten. Er sollte subtiler und hinterhältiger sein.",
+     "Zeile 9: Entferne die Zeile 'Die ganze Klasse lacht.' und zeige stattdessen die Reaktion der Klasse durch Dialog oder Mimik der Figuren.",
+     "Zeile 11: Gib Jonas ein konkreteres und überzeugenderes Motiv für seinen Verrat. 'Ruhm' ist zu vage.",
+     "Zeile 14: Erkläre genauer, was Jonas mit 'Schulclown machen' meinte. Konkretisiere die Drohung.",
+     "Zeile 25: Überarbeite Jonas' Zeile, um sie motivierter und glaubwürdiger zu gestalten. Er sollte nicht einfach nur sagen 'reg dich ab'.",
+     "Zeile 30: Füge eine kurze Szene hinzu, in der Nex eine erste Reaktion auf die Situation zeigt (z.B. eine Drohung an Jonas oder eine Erklärung für seine Freunde). Das Ende sollte nicht nur eine Frage an die Zuschauer sein."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 622.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.61",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz passt nicht zu Jonas' Charakter und Motiv.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Komm schon, Nex, es ist doch nur ein Geheimnis.",
+    "kriterium": "konflikt",
+    "problem": "Dieser Satz schwächt den Konflikt ab.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 29,
+    "zitat": "Wer hat hier Unrecht?",
+    "kriterium": "ende",
+    "problem": "Diese Frage lässt die Geschichte unvollständig erscheinen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, was ist hier los?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Situation ist übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Vielleicht weil du noch an Popstars glaubst?",
+    "Kriterium": "dialog",
+    "problem": "Der Spruch ist platt und wenig originell. Er dient nur dazu, Jonas als frech darzustellen, ohne Substanz.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Die ganze Klasse lacht.",
+    "Kriterium": "straffheit",
+    "problem": "Diese Zeile ist unnötig und beschreibend. Die Reaktion der Klasse sollte durch Dialog oder Mimik der Figuren gezeigt werden.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+    "Kriterium": "figuren",
+    "problem": "Jonas' Motiv ist zu simpel und klischeehaft. 'Ruhm' ist eine schwache und unkonkrete Motivation für Verrat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Jonas hat gesagt, wenn ich es verrate...",
+    "Kriterium": "logik",
+    "problem": "Die Aussage, dass Jonas Robin zum Schulclown machen würde, wenn er das Geheimnis verrät, ist unklar und wenig glaubwürdig. Was genau bedeutet das?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Komm schon, Nex, reg dich ab.",
+    "Kriterium": "dialog",
+    "problem": "Diese Zeile ist unpassend und wirkt unmotiviert. Jonas' Verhalten wirkt dadurch inkonsistent.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Was hättet ihr gemacht?",
+    "Kriterium": "ende",
+    "problem": "Die Frage an die Zuschauer ist zwar Standard, aber hier wirkt sie abrupt und unbefriedigend. Die Geschichte endet ohne Auflösung des Konflikts.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Geheimnis über Nex wird öffentlich bekannt gemacht, was zu Spott und Bloßstellung führt.",
+   "wer_ist_verantwortlich": "Jonas hat Robin unter Druck gesetzt, das Geheimnis zu verraten. Robin hat es dann tatsächlich verraten.",
+   "motiv": "Jonas wollte offenbar Ruhm erlangen, indem er das Geheimnis ausnutzte. Robin handelte aus Angst vor Jonas.",
+   "wendung": "Die Enthüllung, dass Jonas Robin dazu gebracht hat, das Geheimnis zu verraten, und nicht Robin selbst der Hauptschuldige ist.",
+   "offene_fragen": [
+    "Was genau ist das Geheimnis über Nex?",
+    "Warum wollte Jonas Ruhm erlangen?",
+    "Welche Art von Druck hat Jonas Robin genau ausgeübt?"
+   ]
+  },
+  "zusammenfassung": "Ein Geheimnis über Nex wird an die ganze Klasse verraten, was zu öffentlicher Bloßstellung führt. Er beschuldigt seine Freunde Jonas, Robin und Mia, darin verwickelt zu sein. Es stellt sich heraus, dass Jonas Robin unter Druck gesetzt hat, das Geheimnis preiszugeben, und Nex schwört Rache.",
+  "anweisungen": [
+   "Kläre Jonas' Motiv auf, warum er Nex' Geheimnis verraten hat.",
+   "Stärke den Konflikt zwischen Nex und Jonas, indem du Jonas' Hinterhältigkeit klarer herausarbeitest.",
+   "Entscheide dich für ein klares Ende, anstatt eine offene Frage zu stellen.",
+   "Entwickle die Charaktere weiter, insbesondere Robin, um seine Unschuld und seine Angst vor Jonas zu verdeutlichen.",
+   "Verwende den Dialog, um die Emotionen der Figuren besser zum Ausdruck zu bringen.",
+   "Zeile 2: Ersetze 'Digga, was ist hier los?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zum Teufel geht hier vor sich?').",
+   "Zeile 3: Überarbeite Jonas' Spruch, um ihn weniger klischeehaft und origineller zu gestalten. Er sollte subtiler und hinterhältiger sein.",
+   "Zeile 9: Entferne die Zeile 'Die ganze Klasse lacht.' und zeige stattdessen die Reaktion der Klasse durch Dialog oder Mimik der Figuren.",
+   "Zeile 11: Gib Jonas ein konkreteres und überzeugenderes Motiv für seinen Verrat. 'Ruhm' ist zu vage.",
+   "Zeile 14: Erkläre genauer, was Jonas mit 'Schulclown machen' meinte. Konkretisiere die Drohung.",
+   "Zeile 25: Überarbeite Jonas' Zeile, um sie motivierter und glaubwürdiger zu gestalten. Er sollte nicht einfach nur sagen 'reg dich ab'.",
+   "Zeile 30: Füge eine kurze Szene hinzu, in der Nex eine erste Reaktion auf die Situation zeigt (z.B. eine Drohung an Jonas oder eine Erklärung für seine Freunde). Das Ende sollte nicht nur eine Frage an die Zuschauer sein."
+  ]
+ },
+ "werkstatt_lauf": "12"
+}

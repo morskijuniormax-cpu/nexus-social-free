@@ -1,66 +1,50 @@
 {
  "saetze": [
-  "Morgen ist Schwimmunterricht – und Jonas hat ein Problem.",
-  "Wer hat die blöde Idee mit Schwimmen? Das ist doch voll daneben.",
-  "Jemand, der dich mal aus dem Wasser ziehen musste.",
-  "Wallah, das war vor Ewigkeiten. Vergiss es einfach.",
-  "Du weißt schon, dass du das Wasser nicht ewig vermeiden kannst, oder?",
-  "Ich hasse es, wenn Leute mich anstarren, als wäre ich ein Freak.",
-  "Ich glaub, ich hab Fieber. Mir ist total komisch.",
-  "Aber...",
-  "Digga, lass uns einfach gehen.",
-  "Kiki, du verstehst das nicht. Ich kann das nicht.",
-  "Doch, du kannst. Ich helfe dir. Aber heimlich.",
-  "Wie?",
-  "Ich weiß, was passiert ist, als du klein warst. Ich war da.",
-  "Was? Wie?",
-  "Aber wenn du es jemandem erzählst, sorge ich dafür, dass alle denken, du trägst Windeln.",
-  "Nein, das geht nicht. Was, wenn mich jemand sieht?",
-  "Wir gehen früh. Da ist niemand.",
-  "Und was, wenn ich versage? Dann lachen alle.",
-  "Dann lachen sie über dich. Nicht mit dir.",
-  "Du verstehst das nicht. Das ist nicht so einfach.",
-  "Doch, ist es. Ein Schritt nach dem anderen.",
-  "Und was, wenn ich untergehe? Ich meine, richtig.",
-  "Ich lass dich nicht untergehen. Ich war schon mal da, schon vergessen?",
-  "Aber warum? Warum tust du das für mich?",
-  "Weil du ein Idiot bist, und jemand muss auf dich aufpassen.",
-  "Danke, denke ich.",
-  "Nicht danke mich. Beweis es.",
-  "Okay, wann?",
-  "Morgen. Vor der Schule. Am See.",
-  "Wird Jonas seine Angst überwinden? Folg NEXUS für mehr Storys."
+  "Jonas hat ein Problem: Morgen ist Schwimmunterricht.",
+  "Ich hab ein Problem, Leute. Ich kann nicht schwimmen.",
+  "Was? Du bist doch der coolste Typ der Schule.",
+  "Ja, genau das ist das Problem. Was, wenn die anderen rausfinden, dass ich nicht schwimmen kann?",
+  "Am nächsten Tag teilt der Sportlehrer die Gruppen ein.",
+  "Oh nein, ich bin in der Gruppe mit den besten Schwimmern.",
+  "Hey, ich helf dir trainieren. Kein Ding.",
+  "Nex, ich... ich kann nicht schwimmen. Und ich habe Angst, es zuzugeben.",
+  "Warum hast du das nie gesagt?",
+  "Weil ich nicht will, dass alle denken, ich bin ein Versager.",
+  "Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.",
+  "Das sagst du so leicht, Kiki. Du weißt nicht, was es bedeutet, immer der Coolste sein zu müssen.",
+  "Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.",
+  "Aber was, wenn sie lachen? Was, wenn ich versage?",
+  "Dann lachen sie eben. Aber du stehst wenigstens zu dir.",
+  "Digga, ich glaub an dich. Wir finden einen Weg.",
+  "Okay... ich sag’s dem Sportlehrer. Aber nur, wenn ihr bei mir seid.",
+  "Deal, Bruder. Wir kriegen das hin.",
+  "Und hey, wenn du willst, können wir auch zusammen trainieren.",
+  "Echt? Das würdet ihr für mich tun?",
+  "Klar, Bruder. Das ist, was Freunde tun.",
+  "Und so überwindet Jonas seine Angst. Manchmal ist es okay, Hilfe anzunehmen. Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "jonas",
-  "kiki",
+  "nex",
+  "jonas",
+  "erzaehler",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
   "jonas",
   "kiki",
   "jonas",
-  "jonas",
-  "jonas",
-  "kiki",
+  "nex",
   "jonas",
   "kiki",
+  "nex",
   "jonas",
+  "nex",
   "kiki",
   "jonas",
-  "kiki",
-  "jonas",
-  "kiki",
-  "jonas",
-  "kiki",
-  "jonas",
-  "kiki",
-  "jonas",
-  "kiki",
-  "jonas",
-  "kiki",
-  "jonas",
-  "kiki",
-  "jonas",
-  "kiki",
+  "nex",
   "erzaehler"
  ],
  "orte": [
@@ -68,14 +52,6 @@
   "schulhof",
   "schulhof",
   "schulhof",
-  "schulhof",
-  "schulhof",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
@@ -97,510 +73,690 @@
  ],
  "emotionen": [
   "neutral",
-  "neutral",
-  "neutral",
-  "nervoes",
-  "neutral",
-  "wuetend",
-  "nervoes",
   "nervoes",
   "neutral",
   "nervoes",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "traurig",
   "neutral",
   "traurig",
+  "neutral",
+  "wuetend",
+  "emotional",
+  "nervoes",
   "neutral",
   "aufgeregt",
+  "emotional",
   "neutral",
-  "nervoes",
   "neutral",
-  "wuetend",
-  "neutral",
-  "traurig",
-  "neutral",
-  "nervoes",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "traurig",
-  "neutral",
-  "nervoes",
+  "aufgeregt",
   "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "schwimmen",
-  "Angst",
-  "Geheimnis",
-  "Kiki",
   "Jonas",
-  "Hilfe",
-  "Erpressung",
-  "Schwimmunterricht"
+  "Angst",
+  "Schwimmunterricht",
+  "Geheimnis",
+  "Nex",
+  "Kiki",
+  "cool",
+  "Wahrheit"
  ],
  "hashtags": [
-  "#Jonas",
-  "#Kiki",
   "#Geheimnis",
-  "#Schwimmen",
-  "#Angst",
+  "#Mut",
   "#Schwimmunterricht",
-  "#Freunde",
-  "#Hilfe"
+  "#Freundschaft",
+  "#NEXUS"
  ],
  "titel": "Jonas' nasse Panik",
- "stimmung": "lustig",
- "beschreibung": "Jonas hat panische Angst vor Wasser, aber Kiki weiß sein Geheimnis und bietet ihm heimlich Hilfe an. Wird er sich überwinden?",
+ "stimmung": "emotional",
+ "beschreibung": "Jonas hat Angst vor Wasser, aber Nex hilft ihm, seine Wahrheit zu akzeptieren. Eine Geschichte über Geheimnisse und Mut.",
  "pruef_fehler": [],
- "woerter": 237,
+ "woerter": 226,
  "modus": "story",
  "besetzung": [
+  "nex",
   "jonas",
   "kiki"
  ],
  "idee": "Der coolste Typ der Schule hat ein Geheimnis: Er kann nicht schwimmen. Morgen ist Schwimmunterricht.",
  "kategorie": "Geheimnis",
- "plan": "WAHRHEIT: Jonas kann nicht schwimmen, weil er als Kind fast ertrunken ist und seitdem panische Angst vor tiefem Wasser hat. Kiki weiß es, weil sie ihn damals gerettet hat.\n\nMOTIVE: Jonas will unbedingt seinen coolen Ruf bewahren. Kiki will Jonas vor einer Blamage bewahren, weil sie ihn trotz allem mag.\n\nHOOK: \"Morgen ist Schwimmunterricht – und Jonas hat ein Problem.\"\n\nKONFLIKT: Jonas will nicht, dass jemand von seiner Angst erfährt. Kiki will verhindern, dass Jonas in Schwierigkeiten gerät.\n\nHINWEISE:\n1. Kiki: \"Du weißt schon, dass du das Wasser nicht ewig vermeiden kannst, oder?\"\n2. Jonas: \"Ich hasse es, wenn Leute mich anstarren, als wäre ich ein Freak.\"\n\nFALSCHE_FAEHRTE: Man könnte denken, Kiki will Jonas absichtlich bloßstellen, weil sie oft sarkastische Kommentare macht.\n\nESKALATION: Jonas versucht, sich krankzustellen, aber der Lehrer durchschaut ihn. Kiki beobachtet die Situation und überlegt, wie sie helfen kann.\n\nWENDUNG: Kiki bietet Jonas an, ihm heimlich schwimmen beizubringen, und offenbart, dass sie seine Angst kennt.\n\nAUFLOESUNG: Kiki: \"Ich weiß, was passiert ist, als du klein warst. Ich war da.\"\n\nENDE: Jonas stimmt widerwillig zu, und Kiki flüstert: \"Aber wenn du es jemandem erzählst, sorge ich dafür, dass alle denken, du trägst Windeln.\"\n\nSTIMMUNG: lustig|spannung\n\nORTE: schulhof|klassenzimmer",
- "versuch": 1,
- "dauer_s": 1898.8,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 391.0,
-  "dialog_s": 660.2,
-  "lektorat_s": 536.2,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "plan": "WAHRHEIT: Jonas kann nicht schwimmen, weil er als Kind fast ertrunken ist und seitdem panische Angst vor Wasser hat. Er verbirgt es, weil er seinen Ruf als \"coolster Typ der Schule\" nicht gefährden will.\n\nMOTIVE:\n- Nex: Will Jonas helfen, ohne sein Geheimnis zu verraten, weil sie loyal ist und Jonas mag.\n- Jonas: Will unbedingt cool wirken, aber fürchtet sich vor dem Schwimmunterricht.\n- Kiki: Will Jonas' Geheimnis lüften, weil sie findet, dass er es nicht verdient hat, cool zu sein, wenn er lügt.\n\nHOOK: \"Jonas hat ein Problem: Morgen ist Schwimmunterricht.\"\n\nKONFLIKT: Nex und Kiki wollen Jonas helfen, aber auf unterschiedliche Weise. Jonas will sein Geheimnis um jeden Preis bewahren.\n\nHINWEISE:\n1. Kiki: \"Du bist doch sonst nicht so still, Jonas. Was verschweigst du?\"\n2. Jonas: \"Ich hasse Wasser. Es ist einfach... nicht mein Ding.\"\n\nFALSCHE_FAEHRTE: Man könnte denken, Jonas hat Angst vor dem Sportunlehrer, weil er streng ist.\n\nESKALATION: Der Sportunlehrer teilt die Gruppen ein und Jonas wird in die Gruppe mit den besten Schwimmern gesteckt. Er muss bald beweisen, dass er schwimmen kann.\n\nWENDUNG: Nex bietet sich an, mit Jonas zu trainieren, und entdeckt zufällig seine Angst vor Wasser.\n\nAUFLOESUNG: Nex: \"Jonas, ich weiß, dass du nicht schwimmen kannst. Aber es ist okay. Du musst dich nicht verstecken.\"\n\nENDE: Jonas entscheidet sich, ehrlich zu sein und dem Sportunlehrer seine Angst zu gestehen. Der Lehrer ist verständnisvoll und Jonas bekommt die Chance, in einer anderen Gruppe mitzumachen.\n\nSTIMMUNG: emotional, spannend\n\nORTE: schulhof, klassenzimmer",
  "id": "e1b0d53292",
  "bewertungen": [
   {
    "noten": {
-    "hook": 3,
-    "logik": 4,
-    "figuren": 6,
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
     "konflikt": 6,
     "dialog": 5,
-    "wendung": 3,
+    "wendung": 6,
     "ende": 6,
     "straffheit": 7
    },
-   "gesamt": 4.73,
+   "gesamt": 6.29,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 3,
-    "logik": 5,
-    "figuren": 6,
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
     "konflikt": 6,
     "dialog": 5,
-    "wendung": 3,
+    "wendung": 6,
     "ende": 6,
     "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
-   ],
+   "abzuege": [],
    "code_fehler": [],
    "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 1,
-     "zitat": "Morgen ist Schwimmunterricht – und Jonas hat ein Problem.",
-     "kriterium": "hook",
-     "problem": "Die Geschichte fängt sehr neutral an und gibt keinen Grund, weiterzulesen.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 5,
-     "zitat": "Du weißt schon, dass du das Wasser nicht ewig vermeiden kannst, oder?",
+     "zeile": 11,
+     "zitat": "weil er Angst hat, nicht cool zu sein.",
      "kriterium": "dialog",
-     "problem": "Kiki spricht hier wie eine Erwachsene und nicht wie eine 17-jährige Katze.",
-     "schwere": "leicht"
+     "problem": "Kiki's Kommentar ist unhöflich und unnötig.",
+     "schwere": "mittel"
     },
     {
-     "zeile": 15,
-     "zitat": "Aber wenn du es jemandem erzählst, sorge ich dafür, dass alle denken, du trägst Windeln.",
-     "kriterium": "logik",
-     "problem": "Es ist unklar, wie Kiki das machen würde und warum Jonas das glauben sollte.",
+     "zeile": 18,
+     "zitat": "Kiki, halt die Klappe. Du verstehst das nicht.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort an Kiki ist unhöflich und unnötig.",
      "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Und wenn sie lachen, sag einfach: 'Sorry, ich bin kein Fisch.",
+     "kriterium": "dialog",
+     "problem": "Kiki's Kommentar ist unpassend und humorlos.",
+     "schwere": "leicht"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas muss Schwimmunterricht haben und hat Angst davor.",
-    "wer_ist_verantwortlich": "unklar",
-    "motiv": "unklar",
+    "was_ist_passiert": "Jonas muss Schwimmen lernen, obwohl er Angst davor hat.",
+    "wer_ist_verantwortlich": "Jonas ist verantwortlich für seine Angst und sein Unvermögen, schwimmen zu lernen.",
+    "motiv": "Jonas hat Angst vor Wasser, weil er fast ertrunken wäre, als er klein war.",
     "wendung": "keine",
-    "offene_fragen": [
-     "Was ist Jonas' Geheimnis?",
-     "Was ist passiert, als Jonas klein war?"
-    ]
+    "offene_fragen": []
    },
-   "zusammenfassung": "Jonas hat Angst vorm Schwimmen und muss von Kiki dazu überredet werden, es doch zu versuchen. Kiki weiß ein Geheimnis aus Jonas' Vergangenheit und erpresst ihn damit, ihr zu vertrauen.",
+   "zusammenfassung": "Jonas, der nicht schwimmen kann, muss sich dem Schwimmunterricht stellen. Nex bietet ihm Hilfe an, während Kiki sarkastisch kommentiert. Jonas gesteht seine Angst vor Wasser und Nex unterstützt ihn, während Kiki Jonas' Lügen kritisiert. Jonas überwindet schließlich seine Angst mit der Hilfe von Nex und Kiki.",
    "anweisungen": [
-    "In der ersten Zeile sollte ein interessanterer Hook verwendet werden, um das Interesse der Zuschauer zu wecken.",
-    "Kiki sollte in ihren Dialogen mehr wie eine freche Katze und weniger wie ein Erwachsener klingen.",
-    "Die Erpressungsszene sollte klarer und logischer geschrieben werden, um das Verständnis der Zuschauer zu erleichtern."
+    "Entferne unhöfliche Kommentare und Dialoge, um die Geschichte flüssiger und sympathischer zu gestalten.",
+    "Entwickle Kiki's Charakter, um ihre sarkastischen Kommentare zu rechtfertigen und sie als loyalen Freund darzustellen.",
+    "Verstärke den Konflikt zwischen Jonas' Angst und seinem Wunsch, cool zu sein, um die Geschichte packender zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 387.8
+   "dauer_s": 363.0
   },
   {
    "noten": {
-    "hook": 4,
-    "logik": 4,
-    "figuren": 5,
-    "konflikt": 5,
-    "dialog": 3,
-    "wendung": 6,
-    "ende": 2,
+    "hook": 5,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
     "straffheit": 6
    },
-   "gesamt": 4.34,
+   "gesamt": 4.98,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 4,
-    "logik": 4,
-    "figuren": 5,
+    "hook": 5,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich kann nicht schwimmen, Leute.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Leute' ist in diesem Kontext unpassend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ja, klar. Jonas, der Wasserfloh.",
+     "kriterium": "figuren",
+     "problem": "Kikis Kommentar ist zwar sarkastisch, aber auch unnötig verletzend und trägt nicht zur Geschichte bei. Es wirkt eher gehässig als witzig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Weil er Angst hat, nicht cool zu sein.",
+     "kriterium": "logik",
+     "problem": "Die Erklärung für Jonas' Geheimhaltung ist zu simpel und wirkt wie eine nachträgliche Rechtfertigung. Es ist ein Klischee.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Oder er könnte einfach die Wahrheit sagen.",
+     "kriterium": "dialog",
+     "problem": "Kikis Kommentar ist unpassend und unterbricht den emotionalen Fluss der Szene. Es wirkt wie eine willkürliche Einmischung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Und wenn sie lachen, sag einfach: 'Sorry, ich bin kein Fisch.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar ist unpassend und unwitzig. Er wirkt aufgesetzt und wenig authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Was würdest ihr tun, wenn ihr ein Geheimnis hättet?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist generisch und wenig überraschend. Sie lenkt vom eigentlichen Thema der Geschichte ab.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas überwindet seine Angst vor dem Wasser und beschließt, im Schwimmunterricht mitzumachen.",
+    "wer_ist_verantwortlich": "Nex motiviert Jonas, während Kiki ihn zunächst verunsichert.",
+    "motiv": "Jonas hat Angst vor dem Wasser, weil er fast ertrunken ist, und möchte nicht als uncool gelten.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Jonas seine Angst vor dem Wasser so lange verborgen?",
+     "Was genau ist passiert, als Jonas klein war und fast ertrunken ist?"
+    ]
+   },
+   "zusammenfassung": "Jonas gesteht seinen Freunden, dass er nicht schwimmen kann, obwohl er sich dafür schämt. Nex bietet ihm an, zu trainieren, während Kiki ihn mit sarkastischen Kommentaren ärgert. Am Ende überwindet Jonas seine Angst und beschließt, es zu versuchen, unterstützt von seinen Freunden.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Ich kann nicht schwimmen, Leute' durch eine natürlichere Formulierung, z.B. 'Ich hab ein Problem, Leute. Ich kann nicht schwimmen.'",
+    "Zeile 4: Entferne oder überarbeite Kikis Kommentar. Er wirkt unnötig verletzend und trägt nicht zur Geschichte bei.",
+    "Zeile 11: Gib Jonas' Geheimhaltung eine tiefere, nachvollziehbarere Motivation. Warum hat er Angst, sich zu öffnen?",
+    "Zeile 17: Entferne diesen Kommentar von Kiki. Er wirkt unpassend und unterbricht den emotionalen Fluss.",
+    "Zeile 26: Ersetze den Kommentar durch etwas, das zur Geschichte beiträgt oder einen witzigeren, authentischeren Ton hat.",
+    "Zeile 31: Formuliere das Outro um. Statt einer generischen Frage, könnte man eine kurze Zusammenfassung der Botschaft der Geschichte geben."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 587.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.73,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Nex, ich... ich kann nicht schwimmen. Und ich habe Angst, es zuzugeben.",
+     "kriterium": "dialog",
+     "problem": "Die Angst von Jonas wird erst spät erwähnt und könnte früher angesprochen werden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Aber was, wenn sie lachen? Was, wenn ich versage?",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Jonas' Angst und seinem Stolz könnte besser herausgearbeitet werden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Und so überwindet Jonas seine Angst. Manchmal ist es okay, Hilfe anzunehmen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist etwas abrupt und könnte eine Pointe oder eine Szene mit Jonas' Erfolg enthalten.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Angst vor dem Schwimmunterricht und bittet Nex und Kiki um Hilfe.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Angst vor dem Schwimmunterricht",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas hat Angst vor dem Schwimmunterricht, weil er nicht schwimmen kann. Nex und Kiki helfen ihm, seine Angst zu überwinden und seine Fähigkeiten zu verbessern. Jonas gesteht seine Angst und bittet um Hilfe.",
+   "anweisungen": [
+    "Zeile 10: Jonas' Angst sollte früher angesprochen werden, um den Konflikt besser aufzubauen.",
+    "Zeile 14: Der Konflikt zwischen Jonas' Angst und seinem Stolz sollte besser herausgearbeitet werden.",
+    "Zeile 22: Fügen Sie eine Szene mit Jonas' Erfolg hinzu, um das Ende zu stärken.",
+    "Fügen Sie eine Szene hinzu, in der Jonas seine Fähigkeiten trainiert und Fortschritte macht, um die Wendung zu stärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 356.6
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 6,
     "konflikt": 5,
-    "dialog": 3,
-    "wendung": 6,
-    "ende": 2,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.78,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 6 gedeckelt: 2 offene Frage(n)",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
    ],
    "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [],
-   "maengel_unbelegt": [
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
+    }
+   ],
+   "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Wer hat die blöde Idee mit Schwimmen?",
+     "Zitat": "Ich hab ein Problem, Leute.",
      "kriterium": "dialog",
-     "problem": "Der Dialog wirkt unnatürlich und übertrieben. Der Slang ist erzwungen.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 6,
-     "Zitat": "Ich hasse es, wenn Leute mich anstarren",
-     "kriterium": "figuren",
-     "problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Warum sollte er sich von Blicken gestört fühlen?",
+     "problem": "Der Satz wirkt aufgesetzt und unnatürlich für einen 17-Jährigen.",
      "schwere": "leicht"
     },
     {
-     "zeile": 11,
-     "Zitat": "Ich helfe dir. Aber heimlich.",
-     "kriterium": "logik",
-     "problem": "Kikis plötzliches Angebot, Jonas heimlich zu helfen, ist abrupt und ohne ausreichende Erklärung. Warum tut sie das?",
+     "zeile": 12,
+     "Zitat": "Das sagst du so leicht, Kiki.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell. Die Reaktion von Kiki wirkt überzogen.",
      "schwere": "mittel"
     },
     {
-     "zeile": 13,
-     "Zitat": "Ich weiß, was passiert ist, als du klein warst.",
-     "kriterium": "logik",
-     "problem": "Die Enthüllung, dass Kiki das Ereignis beobachtet hat, ist ohne Vorwarnung und wirkt unlogisch. Wie konnte sie das tun?",
-     "schwere": "schwer"
-    },
-    {
-     "zeile": 15,
-     "Zitat": "Aber wenn du es jemandem erzählst",
-     "kriterium": "konflikt",
-     "problem": "Die Drohung von Kiki wirkt übertrieben und unpassend. Es eskaliert den Konflikt unnötig.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 24,
-     "Zitat": "Warum tust du das für mich?",
-     "kriterium": "figuren",
-     "problem": "Jonas' Frage ist zu direkt und platt. Es fehlt eine subtilere Darstellung seiner Gefühle.",
+     "zeile": 16,
+     "Zitat": "Digga, ich glaub an dich.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und wenig authentisch. Es ist eine zu einfache, fast kitschige Ermutigung.",
      "schwere": "leicht"
     },
     {
-     "zeile": 30,
-     "Zitat": "Folg NEXUS für mehr Storys.",
+     "zeile": 21,
+     "Zitat": "Das ist, was Freunde tun.",
      "kriterium": "ende",
-     "problem": "Der Cliffhanger ist schwach und generisch. Er bietet keine echte Spannung oder Neugier.",
+     "problem": "Das Ende ist vorhersehbar und wenig überraschend. Es fehlt eine echte Pointe oder ein nachwirkender Moment.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 22,
+     "kriterium": "straffheit",
+     "problem": "Die Erzählerzeile am Ende ist unnötig und wiederholt lediglich, dass die Geschichte vorbei ist. Sie lenkt vom eigentlichen Inhalt ab.",
      "schwere": "leicht"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Als Jonas klein war, ist etwas Schlimmes im Wasser passiert, das ihn traumatisiert hat.",
-    "wer_ist_verantwortlich": "unklar",
-    "motiv": "Jonas will Schwimmen vermeiden, um sich seiner Angst zu entziehen. Kiki will Jonas helfen, seine Angst zu überwinden, weil er ein Idiot ist und jemand auf ihn aufpassen muss.",
-    "wendung": "Kiki war Zeugin des traumatischen Ereignisses und bietet Jonas heimliche Hilfe an, unter der Bedingung, dass er niemandem davon erzählt.",
+    "was_ist_passiert": "Jonas gesteht, dass er nicht schwimmen kann und überwindet seine Angst mit Hilfe seiner Freunde.",
+    "wer_ist_verantwortlich": "Jonas hat seine Angst ausgelöst, Nex und Kiki helfen ihm, diese zu überwinden.",
+    "motiv": "Jonas will nicht, dass andere herausfinden, dass er nicht schwimmen kann, weil er dann als Versager angesehen werden könnte.",
+    "wendung": "keine",
     "offene_fragen": [
-     "Was genau ist im Wasser passiert?",
-     "Wer war für das Ereignis verantwortlich?",
-     "Warum hat Kiki Jonas damals nicht geholfen oder ihn gewarnt?"
+     "Warum hat Jonas das Schwimmen nie früher gesagt?",
+     "Wie genau sieht das Training mit Nex und Kiki aus?"
     ]
    },
-   "zusammenfassung": "Jonas hasst Schwimmunterricht und versucht, sich krankzumelden, da er eine traumatische Erfahrung im Wasser hat. Seine Freundin Kiki enthüllt, dass sie Zeugin eines Vorfalls war, als Jonas klein war, und bietet ihm ihre Hilfe an, um seine Angst zu überwinden. Jonas zögert, stimmt aber schließlich zu, und sie planen, ihn heimlich am See zu unterstützen.",
+   "zusammenfassung": "Jonas gesteht, dass er nicht schwimmen kann, was ihn vor dem Schwimmunterricht in Panik versetzt. Seine Freunde Nex und Kiki ermutigen ihn, dem Sportlehrer die Wahrheit zu sagen und bieten ihm ihre Hilfe beim Training an. Jonas überwindet seine Angst und akzeptiert die Unterstützung seiner Freunde.",
    "anweisungen": [
-    "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger übertrieben klingen zu lassen. Vermeide erzwungenen Slang.",
-    "Zeile 6: Gib Jonas' Angst vor Blicken einen plausiblen Grund. Zeige, wie er sich fühlt, anstatt es nur zu sagen.",
-    "Zeile 11: Baue Kikis Motivation, Jonas zu helfen, besser auf. Warum kümmert sie sich um ihn?",
-    "Zeile 13: Erkläre, wie Kiki das traumatische Ereignis beobachten konnte. Füge eine Andeutung hinzu, warum sie nicht früher interveniert hat.",
-    "Zeile 15: Reduziere Kikis Drohung. Sie sollte subtiler und weniger bedrohlich sein.",
-    "Zeile 30: Ersetze den generischen Cliffhanger durch eine konkretere Frage oder einen spannenden Ausblick auf die nächste Folge."
+    "Zeile 2: Ersetze \"Ich hab ein Problem, Leute.\" durch eine natürlichere Formulierung, die Jonas' Nervosität besser widerspiegelt (z.B. \"Boah, ich hab echt ein Problem.\").",
+    "Zeile 12: Überarbeite den Dialog zwischen Jonas und Kiki. Vermeide Klischees und gib Kiki eine schärfere, weniger sentimentale Antwort.",
+    "Zeile 16: Vermeide den Slang \"Digga\". Finde eine authentischere Art, Nex' Unterstützung auszudrücken.",
+    "Zeile 21: Vermeide die Plattitüde \"Das ist, was Freunde tun.\" Zeige stattdessen durch eine konkrete Handlung, wie Nex und Kiki Jonas unterstützen.",
+    "Zeile 22: Entferne die Erzählerzeile am Ende. Lass das Ende offen und lasse die Zuschauer die Botschaft selbst interpretieren.",
+    "Füge eine kleine Wendung oder einen unerwarteten Moment hinzu, um die Geschichte interessanter zu gestalten. Zum Beispiel könnte Jonas beim Training einen kleinen Erfolg erzielen, der ihm Selbstvertrauen gibt."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 604.3
+   "dauer_s": 537.0
   }
  ],
+ "dauer_s": 1793.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 422.9,
+  "dialog_s": 563.9,
+  "lektorat_s": 454.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 874.2,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 3.5,
-   "logik": 4.0,
-   "figuren": 5.5,
+   "hook": 5.5,
+   "logik": 6.5,
+   "figuren": 6.5,
    "konflikt": 5.5,
-   "dialog": 4.0,
-   "wendung": 4.5,
-   "ende": 4.0,
-   "straffheit": 6.5
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 5.5
   },
-  "gesamt": 4.54,
+  "gesamt": 5.26,
   "bestanden": false,
-  "entscheidung": "verworfen",
+  "entscheidung": "ueberarbeiten",
   "kombiniert": true,
   "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
   "einzeln": [
    {
     "noten": {
-     "hook": 3,
-     "logik": 4,
-     "figuren": 6,
+     "hook": 6,
+     "logik": 7,
+     "figuren": 7,
      "konflikt": 6,
-     "dialog": 5,
+     "dialog": 6,
      "wendung": 3,
-     "ende": 6,
-     "straffheit": 7
+     "ende": 5,
+     "straffheit": 6
     },
-    "gesamt": 4.73,
+    "gesamt": 5.73,
     "bestanden": false,
-    "entscheidung": "verworfen",
+    "entscheidung": "ueberarbeiten",
     "modell_noten": {
-     "hook": 3,
-     "logik": 5,
-     "figuren": 6,
+     "hook": 6,
+     "logik": 7,
+     "figuren": 7,
      "konflikt": 6,
-     "dialog": 5,
+     "dialog": 6,
      "wendung": 3,
-     "ende": 6,
+     "ende": 5,
      "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
     ],
     "code_fehler": [],
-    "code_hinweise": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
+     }
+    ],
     "maengel": [
      {
-      "zeile": 1,
-      "zitat": "Morgen ist Schwimmunterricht – und Jonas hat ein Problem.",
-      "kriterium": "hook",
-      "problem": "Die Geschichte fängt sehr neutral an und gibt keinen Grund, weiterzulesen.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 5,
-      "zitat": "Du weißt schon, dass du das Wasser nicht ewig vermeiden kannst, oder?",
+      "zeile": 10,
+      "zitat": "Nex, ich... ich kann nicht schwimmen. Und ich habe Angst, es zuzugeben.",
       "kriterium": "dialog",
-      "problem": "Kiki spricht hier wie eine Erwachsene und nicht wie eine 17-jährige Katze.",
-      "schwere": "leicht"
+      "problem": "Die Angst von Jonas wird erst spät erwähnt und könnte früher angesprochen werden.",
+      "schwere": "mittel"
      },
      {
-      "zeile": 15,
-      "zitat": "Aber wenn du es jemandem erzählst, sorge ich dafür, dass alle denken, du trägst Windeln.",
-      "kriterium": "logik",
-      "problem": "Es ist unklar, wie Kiki das machen würde und warum Jonas das glauben sollte.",
+      "zeile": 14,
+      "zitat": "Aber was, wenn sie lachen? Was, wenn ich versage?",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Jonas' Angst und seinem Stolz könnte besser herausgearbeitet werden.",
       "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Und so überwindet Jonas seine Angst. Manchmal ist es okay, Hilfe anzunehmen.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist etwas abrupt und könnte eine Pointe oder eine Szene mit Jonas' Erfolg enthalten.",
+      "schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas muss Schwimmunterricht haben und hat Angst davor.",
-     "wer_ist_verantwortlich": "unklar",
-     "motiv": "unklar",
+     "was_ist_passiert": "Jonas hat Angst vor dem Schwimmunterricht und bittet Nex und Kiki um Hilfe.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Angst vor dem Schwimmunterricht",
      "wendung": "keine",
-     "offene_fragen": [
-      "Was ist Jonas' Geheimnis?",
-      "Was ist passiert, als Jonas klein war?"
-     ]
+     "offene_fragen": []
     },
-    "zusammenfassung": "Jonas hat Angst vorm Schwimmen und muss von Kiki dazu überredet werden, es doch zu versuchen. Kiki weiß ein Geheimnis aus Jonas' Vergangenheit und erpresst ihn damit, ihr zu vertrauen.",
+    "zusammenfassung": "Jonas hat Angst vor dem Schwimmunterricht, weil er nicht schwimmen kann. Nex und Kiki helfen ihm, seine Angst zu überwinden und seine Fähigkeiten zu verbessern. Jonas gesteht seine Angst und bittet um Hilfe.",
     "anweisungen": [
-     "In der ersten Zeile sollte ein interessanterer Hook verwendet werden, um das Interesse der Zuschauer zu wecken.",
-     "Kiki sollte in ihren Dialogen mehr wie eine freche Katze und weniger wie ein Erwachsener klingen.",
-     "Die Erpressungsszene sollte klarer und logischer geschrieben werden, um das Verständnis der Zuschauer zu erleichtern."
+     "Zeile 10: Jonas' Angst sollte früher angesprochen werden, um den Konflikt besser aufzubauen.",
+     "Zeile 14: Der Konflikt zwischen Jonas' Angst und seinem Stolz sollte besser herausgearbeitet werden.",
+     "Zeile 22: Fügen Sie eine Szene mit Jonas' Erfolg hinzu, um das Ende zu stärken.",
+     "Fügen Sie eine Szene hinzu, in der Jonas seine Fähigkeiten trainiert und Fortschritte macht, um die Wendung zu stärken."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 387.8
+    "dauer_s": 356.6
    },
    {
     "noten": {
-     "hook": 4,
-     "logik": 4,
-     "figuren": 5,
+     "hook": 5,
+     "logik": 6,
+     "figuren": 6,
      "konflikt": 5,
-     "dialog": 3,
-     "wendung": 6,
-     "ende": 2,
-     "straffheit": 6
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 5
     },
-    "gesamt": 4.34,
+    "gesamt": 4.78,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 4,
-     "logik": 4,
-     "figuren": 5,
+     "hook": 5,
+     "logik": 7,
+     "figuren": 6,
      "konflikt": 5,
-     "dialog": 3,
-     "wendung": 6,
-     "ende": 2,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 4,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 6 gedeckelt: 2 offene Frage(n)",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
     ],
     "code_fehler": [],
-    "code_hinweise": [],
-    "maengel": [],
-    "maengel_unbelegt": [
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
+     }
+    ],
+    "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Wer hat die blöde Idee mit Schwimmen?",
+      "Zitat": "Ich hab ein Problem, Leute.",
       "kriterium": "dialog",
-      "problem": "Der Dialog wirkt unnatürlich und übertrieben. Der Slang ist erzwungen.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 6,
-      "Zitat": "Ich hasse es, wenn Leute mich anstarren",
-      "kriterium": "figuren",
-      "problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Warum sollte er sich von Blicken gestört fühlen?",
+      "problem": "Der Satz wirkt aufgesetzt und unnatürlich für einen 17-Jährigen.",
       "schwere": "leicht"
      },
      {
-      "zeile": 11,
-      "Zitat": "Ich helfe dir. Aber heimlich.",
-      "kriterium": "logik",
-      "problem": "Kikis plötzliches Angebot, Jonas heimlich zu helfen, ist abrupt und ohne ausreichende Erklärung. Warum tut sie das?",
+      "zeile": 12,
+      "Zitat": "Das sagst du so leicht, Kiki.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig originell. Die Reaktion von Kiki wirkt überzogen.",
       "schwere": "mittel"
      },
      {
-      "zeile": 13,
-      "Zitat": "Ich weiß, was passiert ist, als du klein warst.",
-      "kriterium": "logik",
-      "problem": "Die Enthüllung, dass Kiki das Ereignis beobachtet hat, ist ohne Vorwarnung und wirkt unlogisch. Wie konnte sie das tun?",
-      "schwere": "schwer"
-     },
-     {
-      "zeile": 15,
-      "Zitat": "Aber wenn du es jemandem erzählst",
-      "kriterium": "konflikt",
-      "problem": "Die Drohung von Kiki wirkt übertrieben und unpassend. Es eskaliert den Konflikt unnötig.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 24,
-      "Zitat": "Warum tust du das für mich?",
-      "kriterium": "figuren",
-      "problem": "Jonas' Frage ist zu direkt und platt. Es fehlt eine subtilere Darstellung seiner Gefühle.",
+      "zeile": 16,
+      "Zitat": "Digga, ich glaub an dich.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und wenig authentisch. Es ist eine zu einfache, fast kitschige Ermutigung.",
       "schwere": "leicht"
      },
      {
-      "zeile": 30,
-      "Zitat": "Folg NEXUS für mehr Storys.",
+      "zeile": 21,
+      "Zitat": "Das ist, was Freunde tun.",
       "kriterium": "ende",
-      "problem": "Der Cliffhanger ist schwach und generisch. Er bietet keine echte Spannung oder Neugier.",
+      "problem": "Das Ende ist vorhersehbar und wenig überraschend. Es fehlt eine echte Pointe oder ein nachwirkender Moment.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 22,
+      "kriterium": "straffheit",
+      "problem": "Die Erzählerzeile am Ende ist unnötig und wiederholt lediglich, dass die Geschichte vorbei ist. Sie lenkt vom eigentlichen Inhalt ab.",
       "schwere": "leicht"
      }
     ],
     "verstaendnis": {
-     "was_ist_passiert": "Als Jonas klein war, ist etwas Schlimmes im Wasser passiert, das ihn traumatisiert hat.",
-     "wer_ist_verantwortlich": "unklar",
-     "motiv": "Jonas will Schwimmen vermeiden, um sich seiner Angst zu entziehen. Kiki will Jonas helfen, seine Angst zu überwinden, weil er ein Idiot ist und jemand auf ihn aufpassen muss.",
-     "wendung": "Kiki war Zeugin des traumatischen Ereignisses und bietet Jonas heimliche Hilfe an, unter der Bedingung, dass er niemandem davon erzählt.",
+     "was_ist_passiert": "Jonas gesteht, dass er nicht schwimmen kann und überwindet seine Angst mit Hilfe seiner Freunde.",
+     "wer_ist_verantwortlich": "Jonas hat seine Angst ausgelöst, Nex und Kiki helfen ihm, diese zu überwinden.",
+     "motiv": "Jonas will nicht, dass andere herausfinden, dass er nicht schwimmen kann, weil er dann als Versager angesehen werden könnte.",
+     "wendung": "keine",
      "offene_fragen": [
-      "Was genau ist im Wasser passiert?",
-      "Wer war für das Ereignis verantwortlich?",
-      "Warum hat Kiki Jonas damals nicht geholfen oder ihn gewarnt?"
+      "Warum hat Jonas das Schwimmen nie früher gesagt?",
+      "Wie genau sieht das Training mit Nex und Kiki aus?"
      ]
     },
-    "zusammenfassung": "Jonas hasst Schwimmunterricht und versucht, sich krankzumelden, da er eine traumatische Erfahrung im Wasser hat. Seine Freundin Kiki enthüllt, dass sie Zeugin eines Vorfalls war, als Jonas klein war, und bietet ihm ihre Hilfe an, um seine Angst zu überwinden. Jonas zögert, stimmt aber schließlich zu, und sie planen, ihn heimlich am See zu unterstützen.",
+    "zusammenfassung": "Jonas gesteht, dass er nicht schwimmen kann, was ihn vor dem Schwimmunterricht in Panik versetzt. Seine Freunde Nex und Kiki ermutigen ihn, dem Sportlehrer die Wahrheit zu sagen und bieten ihm ihre Hilfe beim Training an. Jonas überwindet seine Angst und akzeptiert die Unterstützung seiner Freunde.",
     "anweisungen": [
-     "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger übertrieben klingen zu lassen. Vermeide erzwungenen Slang.",
-     "Zeile 6: Gib Jonas' Angst vor Blicken einen plausiblen Grund. Zeige, wie er sich fühlt, anstatt es nur zu sagen.",
-     "Zeile 11: Baue Kikis Motivation, Jonas zu helfen, besser auf. Warum kümmert sie sich um ihn?",
-     "Zeile 13: Erkläre, wie Kiki das traumatische Ereignis beobachten konnte. Füge eine Andeutung hinzu, warum sie nicht früher interveniert hat.",
-     "Zeile 15: Reduziere Kikis Drohung. Sie sollte subtiler und weniger bedrohlich sein.",
-     "Zeile 30: Ersetze den generischen Cliffhanger durch eine konkretere Frage oder einen spannenden Ausblick auf die nächste Folge."
+     "Zeile 2: Ersetze \"Ich hab ein Problem, Leute.\" durch eine natürlichere Formulierung, die Jonas' Nervosität besser widerspiegelt (z.B. \"Boah, ich hab echt ein Problem.\").",
+     "Zeile 12: Überarbeite den Dialog zwischen Jonas und Kiki. Vermeide Klischees und gib Kiki eine schärfere, weniger sentimentale Antwort.",
+     "Zeile 16: Vermeide den Slang \"Digga\". Finde eine authentischere Art, Nex' Unterstützung auszudrücken.",
+     "Zeile 21: Vermeide die Plattitüde \"Das ist, was Freunde tun.\" Zeige stattdessen durch eine konkrete Handlung, wie Nex und Kiki Jonas unterstützen.",
+     "Zeile 22: Entferne die Erzählerzeile am Ende. Lass das Ende offen und lasse die Zuschauer die Botschaft selbst interpretieren.",
+     "Füge eine kleine Wendung oder einen unerwarteten Moment hinzu, um die Geschichte interessanter zu gestalten. Zum Beispiel könnte Jonas beim Training einen kleinen Erfolg erzielen, der ihm Selbstvertrauen gibt."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 604.3
+    "dauer_s": 537.0
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.73",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.34",
-   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.73",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.78",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 6 gedeckelt: 2 offene Frage(n)",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
   ],
   "code_fehler": [],
-  "code_hinweise": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Jonas, du musst nicht perfekt sein. Es ist okay, Angst zu haben.“ / „Jonas, es ist okay, Angst zu haben. Du musst dich nicht verstecken.“"
+   }
+  ],
   "maengel": [
    {
-    "zeile": 1,
-    "zitat": "Morgen ist Schwimmunterricht – und Jonas hat ein Problem.",
-    "kriterium": "hook",
-    "problem": "Die Geschichte fängt sehr neutral an und gibt keinen Grund, weiterzulesen.",
+    "zeile": 10,
+    "zitat": "Nex, ich... ich kann nicht schwimmen. Und ich habe Angst, es zuzugeben.",
+    "kriterium": "dialog",
+    "problem": "Die Angst von Jonas wird erst spät erwähnt und könnte früher angesprochen werden.",
     "schwere": "mittel"
    },
    {
-    "zeile": 5,
-    "zitat": "Du weißt schon, dass du das Wasser nicht ewig vermeiden kannst, oder?",
+    "zeile": 14,
+    "zitat": "Aber was, wenn sie lachen? Was, wenn ich versage?",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Jonas' Angst und seinem Stolz könnte besser herausgearbeitet werden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Und so überwindet Jonas seine Angst. Manchmal ist es okay, Hilfe anzunehmen.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist etwas abrupt und könnte eine Pointe oder eine Szene mit Jonas' Erfolg enthalten.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Ich hab ein Problem, Leute.",
     "kriterium": "dialog",
-    "problem": "Kiki spricht hier wie eine Erwachsene und nicht wie eine 17-jährige Katze.",
+    "problem": "Der Satz wirkt aufgesetzt und unnatürlich für einen 17-Jährigen.",
     "schwere": "leicht"
    },
    {
-    "zeile": 15,
-    "zitat": "Aber wenn du es jemandem erzählst, sorge ich dafür, dass alle denken, du trägst Windeln.",
-    "kriterium": "logik",
-    "problem": "Es ist unklar, wie Kiki das machen würde und warum Jonas das glauben sollte.",
+    "zeile": 12,
+    "Zitat": "Das sagst du so leicht, Kiki.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig originell. Die Reaktion von Kiki wirkt überzogen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Digga, ich glaub an dich.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und wenig authentisch. Es ist eine zu einfache, fast kitschige Ermutigung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Das ist, was Freunde tun.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist vorhersehbar und wenig überraschend. Es fehlt eine echte Pointe oder ein nachwirkender Moment.",
     "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Als Jonas klein war, ist etwas Schlimmes im Wasser passiert, das ihn traumatisiert hat.",
-   "wer_ist_verantwortlich": "unklar",
-   "motiv": "Jonas will Schwimmen vermeiden, um sich seiner Angst zu entziehen. Kiki will Jonas helfen, seine Angst zu überwinden, weil er ein Idiot ist und jemand auf ihn aufpassen muss.",
-   "wendung": "Kiki war Zeugin des traumatischen Ereignisses und bietet Jonas heimliche Hilfe an, unter der Bedingung, dass er niemandem davon erzählt.",
+   "was_ist_passiert": "Jonas gesteht, dass er nicht schwimmen kann und überwindet seine Angst mit Hilfe seiner Freunde.",
+   "wer_ist_verantwortlich": "Jonas hat seine Angst ausgelöst, Nex und Kiki helfen ihm, diese zu überwinden.",
+   "motiv": "Jonas will nicht, dass andere herausfinden, dass er nicht schwimmen kann, weil er dann als Versager angesehen werden könnte.",
+   "wendung": "keine",
    "offene_fragen": [
-    "Was genau ist im Wasser passiert?",
-    "Wer war für das Ereignis verantwortlich?",
-    "Warum hat Kiki Jonas damals nicht geholfen oder ihn gewarnt?"
+    "Warum hat Jonas das Schwimmen nie früher gesagt?",
+    "Wie genau sieht das Training mit Nex und Kiki aus?"
    ]
   },
-  "zusammenfassung": "Jonas hasst Schwimmunterricht und versucht, sich krankzumelden, da er eine traumatische Erfahrung im Wasser hat. Seine Freundin Kiki enthüllt, dass sie Zeugin eines Vorfalls war, als Jonas klein war, und bietet ihm ihre Hilfe an, um seine Angst zu überwinden. Jonas zögert, stimmt aber schließlich zu, und sie planen, ihn heimlich am See zu unterstützen.",
+  "zusammenfassung": "Jonas gesteht, dass er nicht schwimmen kann, was ihn vor dem Schwimmunterricht in Panik versetzt. Seine Freunde Nex und Kiki ermutigen ihn, dem Sportlehrer die Wahrheit zu sagen und bieten ihm ihre Hilfe beim Training an. Jonas überwindet seine Angst und akzeptiert die Unterstützung seiner Freunde.",
   "anweisungen": [
-   "In der ersten Zeile sollte ein interessanterer Hook verwendet werden, um das Interesse der Zuschauer zu wecken.",
-   "Kiki sollte in ihren Dialogen mehr wie eine freche Katze und weniger wie ein Erwachsener klingen.",
-   "Die Erpressungsszene sollte klarer und logischer geschrieben werden, um das Verständnis der Zuschauer zu erleichtern.",
-   "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger übertrieben klingen zu lassen. Vermeide erzwungenen Slang.",
-   "Zeile 6: Gib Jonas' Angst vor Blicken einen plausiblen Grund. Zeige, wie er sich fühlt, anstatt es nur zu sagen.",
-   "Zeile 11: Baue Kikis Motivation, Jonas zu helfen, besser auf. Warum kümmert sie sich um ihn?",
-   "Zeile 13: Erkläre, wie Kiki das traumatische Ereignis beobachten konnte. Füge eine Andeutung hinzu, warum sie nicht früher interveniert hat.",
-   "Zeile 15: Reduziere Kikis Drohung. Sie sollte subtiler und weniger bedrohlich sein.",
-   "Zeile 30: Ersetze den generischen Cliffhanger durch eine konkretere Frage oder einen spannenden Ausblick auf die nächste Folge."
+   "Zeile 10: Jonas' Angst sollte früher angesprochen werden, um den Konflikt besser aufzubauen.",
+   "Zeile 14: Der Konflikt zwischen Jonas' Angst und seinem Stolz sollte besser herausgearbeitet werden.",
+   "Zeile 22: Fügen Sie eine Szene mit Jonas' Erfolg hinzu, um das Ende zu stärken.",
+   "Fügen Sie eine Szene hinzu, in der Jonas seine Fähigkeiten trainiert und Fortschritte macht, um die Wendung zu stärken.",
+   "Zeile 2: Ersetze \"Ich hab ein Problem, Leute.\" durch eine natürlichere Formulierung, die Jonas' Nervosität besser widerspiegelt (z.B. \"Boah, ich hab echt ein Problem.\").",
+   "Zeile 12: Überarbeite den Dialog zwischen Jonas und Kiki. Vermeide Klischees und gib Kiki eine schärfere, weniger sentimentale Antwort.",
+   "Zeile 16: Vermeide den Slang \"Digga\". Finde eine authentischere Art, Nex' Unterstützung auszudrücken.",
+   "Zeile 21: Vermeide die Plattitüde \"Das ist, was Freunde tun.\" Zeige stattdessen durch eine konkrete Handlung, wie Nex und Kiki Jonas unterstützen.",
+   "Zeile 22: Entferne die Erzählerzeile am Ende. Lass das Ende offen und lasse die Zuschauer die Botschaft selbst interpretieren.",
+   "Füge eine kleine Wendung oder einen unerwarteten Moment hinzu, um die Geschichte interessanter zu gestalten. Zum Beispiel könnte Jonas beim Training einen kleinen Erfolg erzielen, der ihm Selbstvertrauen gibt."
   ]
  },
- "werkstatt_lauf": "9"
+ "werkstatt_lauf": "12"
 }
