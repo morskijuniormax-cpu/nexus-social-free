@@ -1,0 +1,47 @@
+{
+ "engine": "CYCLES",
+ "shots": {
+  "nah": {
+   "sekunden": 32.1,
+   "datei": "cycles_s16r1p50_nah.png"
+  },
+  "halbnah": {
+   "sekunden": 27.6,
+   "datei": "cycles_s16r1p50_halbnah.png"
+  },
+  "totale": {
+   "sekunden": 20.7,
+   "datei": "cycles_s16r1p50_totale.png"
+  },
+  "untersicht": {
+   "sekunden": 18.2,
+   "datei": "cycles_s16r1p50_untersicht.png"
+  }
+ },
+ "warnungen": [],
+ "assets": [
+  "hoodie",
+  "hoodie",
+  "jeans",
+  "weg",
+  "rinde",
+  "holz",
+  "putz",
+  "putz",
+  "putz",
+  "dach",
+  "fels",
+  "himmel_nishita"
+ ],
+ "engine_effektiv": "CYCLES",
+ "objekte": 435,
+ "profil": {
+  "samples": 16,
+  "raytracing": true,
+  "prozent": 50,
+  "res": [
+   1080,
+   1920
+  ]
+ }
+}
