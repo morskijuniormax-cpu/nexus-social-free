@@ -11,17 +11,17 @@ on:
         description: "Video-ID des freigegebenen Drehbuchs (Branch nexus-studio)"
         default: "20261205-060347-robin-findet-ein-handy-mit-offener"
       jobs:
-        description: "Parallele Runner für die Figuren"
-        default: "16"
+        description: "Parallele Runner für die Figuren (max. 20 gleichzeitig im Gratis-Plan)"
+        default: "18"
       figur_prozent:
         description: "Auflösung der Figurenebene in % (von 1350×2400)"
-        default: "70"
+        default: "60"
       figur_samples:
-        description: "Cycles-Samples Figuren"
-        default: "12"
+        description: "Cycles-Samples Figuren (mit Rauschfilter)"
+        default: "6"
       platten_samples:
         description: "Cycles-Samples Hintergründe"
-        default: "40"
+        default: "32"
       probe:
         description: "Probelauf (nur wenige Bilder): ja/nein"
         default: "nein"
@@ -72,7 +72,7 @@ jobs:
             --jobs "${{ inputs.jobs }}" --out plan.json $PROBE
           echo "platten=$(python3 -c "import json;print(json.dumps(json.load(open('plan.json'))['platten']))")" >> "$GITHUB_OUTPUT"
           echo "jobs=$(python3 -c "import json;print(json.dumps(list(range(json.load(open('plan.json'))['jobs']))))")" >> "$GITHUB_OUTPUT"
-          echo "hash=$(cat ../nexus3d/blender/hy_basis.py ../nexus3d/blender/hy_welten.py ../nexus3d/blender/hybrid.py | sha1sum | cut -c1-12)" >> "$GITHUB_OUTPUT"
+          echo "hash=$(cat ../nexus3d/blender/hy_basis.py ../nexus3d/blender/hy_welten.py | sha1sum | cut -c1-12)" >> "$GITHUB_OUTPUT"
           rm ton.wav
       - name: CC0-Texturen aus Cache
         id: assets
@@ -250,7 +250,10 @@ jobs:
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('hybrid_qc.json')).get('bestanden') else 1)" 2>/dev/null; then
             cp hybrid.mp4 hybrid_kontakt.jpg /tmp/erg/$D/
           else
-            echo "QC nicht bestanden oder Video fehlt – kein Video abgelegt" > /tmp/erg/$D/NICHT_FERTIG.txt
+            echo "QC nicht bestanden oder Video fehlt – NICHT fertig. Ein vorhandenes Video liegt nur zur Fehlersuche unter verworfen/." > /tmp/erg/$D/NICHT_FERTIG.txt
+            mkdir -p /tmp/erg/$D/verworfen
+            cp hybrid.mp4 /tmp/erg/$D/verworfen/ 2>/dev/null || true
+            cp hybrid_kontakt.jpg /tmp/erg/$D/verworfen/ 2>/dev/null || true
           fi
           if git ls-remote --exit-code --heads origin nexus-look >/dev/null 2>&1; then
             git fetch -q origin nexus-look && git switch -q -c nexus-look FETCH_HEAD
