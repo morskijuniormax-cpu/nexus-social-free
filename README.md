@@ -11,3 +11,4 @@ Nichts davon wird automatisch veröffentlicht.
 | lauf4 | Kognitive Dissonanz | fertig | 87.5 | 486.1 | 187.2, 100.5, 166.3, 169.6, 201.4, 148.3 | [20261202-234151-kognitive-dissonanz.mp4](videos/20261202-234151-kognitive-dissonanz.mp4) |
 | lauf3 | Déjà-vu | fehler |  | 708.2 | 212.4, 186.1, 235.4, 234.6 | RuntimeError: Sprechtext zu kurz (58.4 s < 61.0 s) – Video wird nicht exportiert |
 | lauf2 | Blitz | fehler |  | 908.3 |  | RuntimeError: Stimme unvollständig: 0 von 14 Sätzen |
+| lauf10 | Robin findet ein Handy mit offener Klausur-Lösung. Abgeben oder benutzen? Die Freunde sind sich überhaupt nicht einig. | fehler |  | 367.1 | 195.2, 212.3, 138.7, 98.8, 261.7, 117.3, 119.7, 207.4 | RuntimeError: Bild unvollständig: kein 3D-Bild-Plan (alle Bild-Runner ausgefalle |

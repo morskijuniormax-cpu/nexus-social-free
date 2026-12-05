@@ -1,0 +1,41 @@
+{
+ "id": "20261205-055351-robin-findet-ein-handy-mit-offener",
+ "thema": "Robin findet ein Handy mit offener Klausur-Lösung. Abgeben oder benutzen? Die Freunde sind sich überhaupt nicht einig.",
+ "kategorie": "Moralische Entscheidung",
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "jonas",
+  "mia"
+ ],
+ "start": 1796450031.605111,
+ "zustand": "fehler",
+ "drehbuch_id": "f5e00e62f7",
+ "stufen": {
+  "skript": {
+   "start": 1796450031.9265587,
+   "dauer_s": 0.0,
+   "woerter": 313,
+   "quelle": "werkstatt",
+   "drehbuch_id": "f5e00e62f7",
+   "werkstatt": {
+    "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+    "plan_s": 409.3,
+    "dialog_s": 858.1,
+    "lektorat_s": 735.0,
+    "wiederholungen_entfernt": 0,
+    "ueberarbeitung_s": 1273.8,
+    "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+   },
+   "pruef_fehler": []
+  },
+  "szenen": {
+   "start": 1796450398.6561637
+  }
+ },
+ "fortschritt": {},
+ "stufe": "szenen",
+ "fehler": "RuntimeError: Bild unvollständig: kein 3D-Bild-Plan (alle Bild-Runner ausgefallen) – Video wird nicht exportiert",
+ "gesamt_s": 367.1
+}
