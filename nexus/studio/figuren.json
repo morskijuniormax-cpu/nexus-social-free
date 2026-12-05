@@ -26,8 +26,9 @@
    "outfits_hinweis": "Grunddesign (Gesicht, Haut, Haare, Bartschatten) bleibt immer gleich; Kleidung und Accessoires dürfen je Geschichte wechseln, Standard ist der orange Hoodie.",
    "stimme": {
     "typ": "design",
-    "freigabe": "ausstehend – Kandidaten nex_a/nex_b/nex_c, Hörproben im Branch nexus-stimme (stimme/bank/)",
-    "beschreibung": "Deutscher Jugendlicher, männlich, 17 Jahre, warme, lebendige und selbstbewusste Stimme, locker und humorvoll, mittleres bis schnelles Tempo, natürliche Umgangssprache, klare deutsche Aussprache."
+    "freigabe": "freigegeben vom Nutzer am 2026-12-05 (Kandidat A, warm und lebendig) – feste Charakterstimme",
+    "beschreibung": "Deutscher Jugendlicher, männlich, 17 Jahre, warme, lebendige und selbstbewusste Stimme, locker und humorvoll, mittleres bis schnelles Tempo, natürliche Umgangssprache, klare deutsche Aussprache.",
+    "bank_von": "nex_a"
    }
   },
   "robin": {

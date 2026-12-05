@@ -109,6 +109,10 @@ def referenz(root: Path, rolle: str, emotion: str) -> tuple[Path, str, dict] | N
     """WAV-Pfad + Referenztext für (rolle, emotion); fällt auf 'neutral' zurück; None wenn nicht in der Bank."""
     b = bank(root)
     e = b.get((rolle, emotion)) or b.get((rolle, "neutral"))
+    if not e:   # freigegebene Kandidatenstimme (z. B. Nex = nex_a): genau die gehörten Aufnahmen verwenden
+        quelle = ((figuren()["figuren"].get(rolle) or {}).get("stimme") or {}).get("bank_von")
+        if quelle:
+            e = b.get((quelle, emotion)) or b.get((quelle, "neutral"))
     if not e:
         return None
     ziel = root / "studio_data" / "bank" / f"{e['rolle']}_{e['emotion']}.wav"
