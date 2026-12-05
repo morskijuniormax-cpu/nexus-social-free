@@ -184,7 +184,16 @@ def plaetze(n: int, z0: float = 0.0) -> list[tuple]:
         return [(0.0, 0.0, z0, 0.0)]
     if n == 2:
         return [(-1.0, 0.0, z0, 0.45), (1.0, 0.0, z0, -0.45)]
-    return [(-1.8, 0.0, z0 + 0.4, 0.6), (0.0, 0.0, z0 - 0.6, 0.0), (1.8, 0.0, z0 + 0.4, -0.6)][:n]
+    if n == 3:
+        return [(-1.8, 0.0, z0 + 0.4, 0.6), (0.0, 0.0, z0 - 0.6, 0.0), (1.8, 0.0, z0 + 0.4, -0.6)]
+    # 4+ Figuren: Halbkreis, zur Kamera geöffnet, jeder blickt zur Mitte
+    out = []
+    for i in range(n):
+        u = i / (n - 1) * 2 - 1                      # -1 .. 1
+        x = 2.5 * u
+        z = z0 + 0.7 * abs(u) - 0.5
+        out.append((x, 0.0, z, -0.7 * u))
+    return out
 
 
 # ---------- Atmosphäre je Stimmung der Geschichte ----------
