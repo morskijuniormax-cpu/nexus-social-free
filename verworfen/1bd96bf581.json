@@ -1,0 +1,737 @@
+{
+ "saetze": [
+  "Mia hat Schluss gemacht?!",
+  "Wild, Leute! Mia hat Schluss gemacht! Krank!",
+  "Bruder, endlich! Der Typ war ja auch ein Loser.",
+  "Alter, Jonas, halt die Klappe. Mia, was ist los?",
+  "Ich habe nur Tante Erna gesagt...",
+  "Wer ist Tante Erna? Dein neuer Freund?",
+  "Hahaha, Mia hat einen Oma-Fetisch!",
+  "Jonas, echt jetzt. Mia, erzähl uns, was passiert ist.",
+  "Ich wollte nur meiner Pflanze Gute Nacht sagen.",
+  "Pflanze? Du bist doch nicht mehr zu retten.",
+  "Zeig mal her, Mia.",
+  "Hier, das ist Tante Erna.",
+  "Mia, du und deine Pflanzen! Immer für eine Überraschung gut.",
+  "Leute, das muss jeder sehen! Ich schick’s weiter.",
+  "Bruder, die wird doch komplett durchdrehen.",
+  "Jonas, lass das! Das ist nicht lustig.",
+  "Nex, es ist okay. Ich schaffe das schon.",
+  "Mia, wie konntest du das nur tun?",
+  "Ich habe doch gesagt, es war für meine Pflanze.",
+  "Klar, und ich bin der Papst.",
+  "Jonas, du bist so ein Arsch.",
+  "Leute, beruhigt euch. Das ist doch nur ein Missverständnis.",
+  "Genau, ein Missverständnis. Aber niemand hört mir zu.",
+  "Weil das niemand glaubt, Mia.",
+  "Jonas, du machst alles nur schlimmer.",
+  "Mia, zeig doch einfach das Bild von deiner Pflanze.",
+  "Das habe ich doch schon versucht.",
+  "Und niemand glaubt dir, weil du komplett durchgedreht bist.",
+  "Jonas, halt endlich deine Fresse!",
+  "Nex, bitte. Es ist okay.",
+  "Leute, das wird doch alles zu viel.",
+  "Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "lea",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "lea",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "jonas",
+  "nex",
+  "lea",
+  "mia",
+  "jonas",
+  "nex",
+  "lea",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "laughing",
+  "laughing",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "traurig",
+  "laughing",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Sprachnachricht",
+  "Klassenchat",
+  "Tante Erna",
+  "Pflanze",
+  "Chaos",
+  "Missverständnis"
+ ],
+ "hashtags": [
+  "#sprachnachricht",
+  "#klassenchat",
+  "#chaos",
+  "#missverständnis",
+  "#miaundihrepflanzen",
+  "#nexus",
+  "#kurzgeschichte",
+  "#animiert"
+ ],
+ "titel": "Sprachnachricht-Chaos im Klassenchat",
+ "stimmung": "lustig",
+ "beschreibung": "Eine falsche Sprachnachricht sorgt für Chaos im Klassenchat. Wer ist Tante Erna? Und warum denkt jeder, Mia hätte Schluss gemacht?",
+ "pruef_fehler": [],
+ "woerter": 236,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea",
+  "jonas"
+ ],
+ "idee": "Eine falsch verschickte Sprachnachricht landet im Klassenchat. Alle denken, Mia hat Schluss gemacht, dabei ging es um ihre Pflanze.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Mia wollte eigentlich ihrer Pflanze \"Tante Erna\" eine gute Nacht sagen, aber die Sprachnachricht landete im Klassenchat.\n\nMOTIVE:\n- Nex: Will das Chaos klären und Mia helfen.\n- Mia: Will die Wahrheit sagen, aber wird von allen unterbrochen.\n- Lea: Will das Drama genießen und Gerüchte verbreiten.\n- Jonas: Will sich über Mia lustig machen und das Chaos anheizen.\n\nHOOK: \"Mia hat Schluss gemacht?!\"\n\nKONFLIKT: Mia will die Wahrheit sagen, aber alle denken, sie hat mit ihrem Freund Schluss gemacht. Für Mia steht ihr Ruf auf dem Spiel.\n\nHINWEISE:\n- Mia: \"Ich habe nur Tante Erna gesagt...\"\n- Nex: \"Wer ist Tante Erna? Dein neuer Freund?\"\n\nFALSCHE_FAEHRTE: Jonas, weil er sich immer lustig macht und das Chaos genießt.\n\nESKALATION: Immer mehr Leute im Klassenchat reagieren auf die Nachricht, Mia wird mit Fragen bombardiert.\n\nWENDUNG: Mia zeigt schließlich ein Bild ihrer Pflanze \"Tante Erna\" und erklärt, dass die Sprachnachricht für sie bestimmt war.\n\nAUFLOESUNG: Mia: \"Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!\"\n\nENDE: Nex lacht und sagt: \"Mia, du und deine Pflanzen! Immer für eine Überraschung gut.\"\n\nSTIMMUNG: lustig\n\nORTE: Klassenzimmer, Jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1280.6,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 264.2,
+  "dialog_s": 393.4,
+  "lektorat_s": 357.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1bd96bf581",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Ich habe nur Tante Erna gesagt...",
+     "kriterium": "dialog",
+     "problem": "Mia spricht in Rätseln und macht es schwer für den Zuschauer zu verstehen, was passiert ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Hier, das ist Tante Erna.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, was Tante Erna ist und warum sie wichtig ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Genau, ein Missverständnis. Aber niemand hört mir zu.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Mia und den anderen wird nicht ausreichend entwickelt und es fehlt eine klare Lösung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Schluss gemacht.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia hat Schluss gemacht und Nex versucht herauszufinden warum. Jonas und Lea machen sich über Mia lustig, während Mia versucht ihre Pflanze zu verteidigen.",
+   "anweisungen": [
+    "Klarstellen, was Tante Erna ist und warum sie wichtig ist (Zeile 12).",
+    "Entwickeln des Konflikts zwischen Mia und den anderen (Zeile 24).",
+    "Mia sollte klarer sprechen, um dem Zuschauer zu helfen, zu verstehen, was passiert ist (Zeile 5).",
+    "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten (Zeile 30).",
+    "Den Konflikt zwischen Mia und den anderen lösen, um die Geschichte abzuschließen (Zeile 32)."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 299.4
+  },
+  {
+   "noten": {
+    "hook": 2,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 4.05,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 2,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wild, Leute! Mia hat Schluss gemacht!",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist schwach und unklar. Was ist der Haken? Warum sollte man weiterschauen?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Bruder, endlich! Der Typ war ja auch ein Loser.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Kommentar ist unnötig und lenkt von der eigentlichen Geschichte ab. Er wirkt unsympathisch ohne erkennbaren Grund.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Wer ist Tante Erna? Dein neuer Freund?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt gezwungen und unnatürlich. Die Frage ist absurd und trägt nicht zur Geschichte bei.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Hahaha, Mia hat einen Oma-Fetisch!",
+     "kriterium": "figuren",
+     "problem": "Leas Kommentar ist beleidigend und unnötig. Es ist ein Klischee und trägt nicht zur Geschichte bei.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Leute, das muss jeder sehen! Ich schick’s weiter.",
+     "kriterium": "straffheit",
+     "problem": "Diese Zeile ist ein Klischee und lenkt von der Handlung ab. Es ist eine unnötige Information.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Jonas, du bist so ein Arsch.",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu derb für die Zielgruppe und wirkt unpassend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Weil das niemand glaubt, Mia.",
+     "kriterium": "logik",
+     "problem": "Die Begründung ist schwach. Warum glaubt niemand Mia?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "Zitat": "Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!",
+     "kriterium": "figuren",
+     "problem": "Mias plötzliche Aggression wirkt unpassend und unmotiviert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 33,
+     "Zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat jemandem erzählt, dass sie ihrer Pflanze 'Gute Nacht' gesagt hat, was zu Gerüchten und Missverständnissen unter ihren Freunden geführt hat.",
+    "wer_ist_verantwortlich": "Jonas und Lea haben die Situation durch ihre Reaktionen und Gerüchte verschlimmert.",
+    "motiv": "Mias Motiv war es, ihrer Pflanze eine liebevolle Geste zu zeigen. Jonas und Lea handeln aus Neugier und dem Wunsch, Klatsch zu verbreiten.",
+    "wendung": "Die Wendung besteht darin, dass Mias einfache Handlung, einer Pflanze 'Gute Nacht' zu sagen, zu einem großen Missverständnis und einer Reihe von peinlichen Reaktionen führt.",
+    "offene_fragen": [
+     "Wer hat Tante Erna gehört und warum hat Mia das erwähnt?",
+     "Warum hat Mia es überhaupt jemandem erzählt?"
+    ]
+   },
+   "zusammenfassung": "Mia wird beschuldigt, eine seltsame Beziehung zu einer Pflanze zu haben, nachdem sie jemandem erzählt hat, dass sie ihrer Pflanze 'Gute Nacht' gesagt hat. Ihre Freunde reagieren mit Spott und Gerüchten, was zu einem Missverständnis führt. Mia versucht, die Situation zu erklären, aber niemand glaubt ihr, bis sie schließlich ihre Pflanze zeigt.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Einstieg, um einen stärkeren Haken zu schaffen. Was ist das eigentliche Problem, das Mia hat?",
+    "Zeile 3 & 7: Entferne Jonas' und Leas beleidigende Kommentare. Konzentriere dich auf die Missverständnisse und nicht auf Spott.",
+    "Zeile 6: Erkläre, warum Mia Tante Erna erwähnt hat. Das ist ein wichtiger Kontext, der fehlt.",
+    "Zeile 14: Streiche die Zeile über das Versenden des Bildes. Es ist ein Klischee und lenkt ab.",
+    "Zeile 21: Verwende eine weniger derbe Sprache für Nex's Reaktion.",
+    "Zeile 32: Überarbeite Mias letzte Zeile, um sie weniger aggressiv und mehr verständnisvoll zu gestalten.",
+    "Zeile 33: Ersetze das Ende durch eine Pointe oder eine Entscheidung, die nachwirkt. Zum Beispiel könnte Mia ihre Freunde dazu bringen, sich in Pflanzenpflege einzubringen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 600.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 4.5,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.56,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Ich habe nur Tante Erna gesagt...",
+      "kriterium": "dialog",
+      "problem": "Mia spricht in Rätseln und macht es schwer für den Zuschauer zu verstehen, was passiert ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Hier, das ist Tante Erna.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, was Tante Erna ist und warum sie wichtig ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Genau, ein Missverständnis. Aber niemand hört mir zu.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Mia und den anderen wird nicht ausreichend entwickelt und es fehlt eine klare Lösung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Schluss gemacht.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia hat Schluss gemacht und Nex versucht herauszufinden warum. Jonas und Lea machen sich über Mia lustig, während Mia versucht ihre Pflanze zu verteidigen.",
+    "anweisungen": [
+     "Klarstellen, was Tante Erna ist und warum sie wichtig ist (Zeile 12).",
+     "Entwickeln des Konflikts zwischen Mia und den anderen (Zeile 24).",
+     "Mia sollte klarer sprechen, um dem Zuschauer zu helfen, zu verstehen, was passiert ist (Zeile 5).",
+     "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten (Zeile 30).",
+     "Den Konflikt zwischen Mia und den anderen lösen, um die Geschichte abzuschließen (Zeile 32)."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 299.4
+   },
+   {
+    "noten": {
+     "hook": 2,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 4.05,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 2,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Wild, Leute! Mia hat Schluss gemacht!",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist schwach und unklar. Was ist der Haken? Warum sollte man weiterschauen?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Bruder, endlich! Der Typ war ja auch ein Loser.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Kommentar ist unnötig und lenkt von der eigentlichen Geschichte ab. Er wirkt unsympathisch ohne erkennbaren Grund.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Wer ist Tante Erna? Dein neuer Freund?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt gezwungen und unnatürlich. Die Frage ist absurd und trägt nicht zur Geschichte bei.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Hahaha, Mia hat einen Oma-Fetisch!",
+      "kriterium": "figuren",
+      "problem": "Leas Kommentar ist beleidigend und unnötig. Es ist ein Klischee und trägt nicht zur Geschichte bei.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Leute, das muss jeder sehen! Ich schick’s weiter.",
+      "kriterium": "straffheit",
+      "problem": "Diese Zeile ist ein Klischee und lenkt von der Handlung ab. Es ist eine unnötige Information.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Jonas, du bist so ein Arsch.",
+      "kriterium": "dialog",
+      "problem": "Die Sprache ist zu derb für die Zielgruppe und wirkt unpassend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Weil das niemand glaubt, Mia.",
+      "kriterium": "logik",
+      "problem": "Die Begründung ist schwach. Warum glaubt niemand Mia?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 32,
+      "Zitat": "Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!",
+      "kriterium": "figuren",
+      "problem": "Mias plötzliche Aggression wirkt unpassend und unmotiviert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 33,
+      "Zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat jemandem erzählt, dass sie ihrer Pflanze 'Gute Nacht' gesagt hat, was zu Gerüchten und Missverständnissen unter ihren Freunden geführt hat.",
+     "wer_ist_verantwortlich": "Jonas und Lea haben die Situation durch ihre Reaktionen und Gerüchte verschlimmert.",
+     "motiv": "Mias Motiv war es, ihrer Pflanze eine liebevolle Geste zu zeigen. Jonas und Lea handeln aus Neugier und dem Wunsch, Klatsch zu verbreiten.",
+     "wendung": "Die Wendung besteht darin, dass Mias einfache Handlung, einer Pflanze 'Gute Nacht' zu sagen, zu einem großen Missverständnis und einer Reihe von peinlichen Reaktionen führt.",
+     "offene_fragen": [
+      "Wer hat Tante Erna gehört und warum hat Mia das erwähnt?",
+      "Warum hat Mia es überhaupt jemandem erzählt?"
+     ]
+    },
+    "zusammenfassung": "Mia wird beschuldigt, eine seltsame Beziehung zu einer Pflanze zu haben, nachdem sie jemandem erzählt hat, dass sie ihrer Pflanze 'Gute Nacht' gesagt hat. Ihre Freunde reagieren mit Spott und Gerüchten, was zu einem Missverständnis führt. Mia versucht, die Situation zu erklären, aber niemand glaubt ihr, bis sie schließlich ihre Pflanze zeigt.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Einstieg, um einen stärkeren Haken zu schaffen. Was ist das eigentliche Problem, das Mia hat?",
+     "Zeile 3 & 7: Entferne Jonas' und Leas beleidigende Kommentare. Konzentriere dich auf die Missverständnisse und nicht auf Spott.",
+     "Zeile 6: Erkläre, warum Mia Tante Erna erwähnt hat. Das ist ein wichtiger Kontext, der fehlt.",
+     "Zeile 14: Streiche die Zeile über das Versenden des Bildes. Es ist ein Klischee und lenkt ab.",
+     "Zeile 21: Verwende eine weniger derbe Sprache für Nex's Reaktion.",
+     "Zeile 32: Überarbeite Mias letzte Zeile, um sie weniger aggressiv und mehr verständnisvoll zu gestalten.",
+     "Zeile 33: Ersetze das Ende durch eine Pointe oder eine Entscheidung, die nachwirkt. Zum Beispiel könnte Mia ihre Freunde dazu bringen, sich in Pflanzenpflege einzubringen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 600.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.05",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Ich wollte nur meiner Pflanze Gute Nacht sagen.“ / „Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Ich habe nur Tante Erna gesagt...",
+    "kriterium": "dialog",
+    "problem": "Mia spricht in Rätseln und macht es schwer für den Zuschauer zu verstehen, was passiert ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Hier, das ist Tante Erna.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, was Tante Erna ist und warum sie wichtig ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Genau, ein Missverständnis. Aber niemand hört mir zu.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Mia und den anderen wird nicht ausreichend entwickelt und es fehlt eine klare Lösung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Wild, Leute! Mia hat Schluss gemacht!",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist schwach und unklar. Was ist der Haken? Warum sollte man weiterschauen?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Bruder, endlich! Der Typ war ja auch ein Loser.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Kommentar ist unnötig und lenkt von der eigentlichen Geschichte ab. Er wirkt unsympathisch ohne erkennbaren Grund.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Wer ist Tante Erna? Dein neuer Freund?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt gezwungen und unnatürlich. Die Frage ist absurd und trägt nicht zur Geschichte bei.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Hahaha, Mia hat einen Oma-Fetisch!",
+    "kriterium": "figuren",
+    "problem": "Leas Kommentar ist beleidigend und unnötig. Es ist ein Klischee und trägt nicht zur Geschichte bei.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Leute, das muss jeder sehen! Ich schick’s weiter.",
+    "kriterium": "straffheit",
+    "problem": "Diese Zeile ist ein Klischee und lenkt von der Handlung ab. Es ist eine unnötige Information.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Jonas, du bist so ein Arsch.",
+    "kriterium": "dialog",
+    "problem": "Die Sprache ist zu derb für die Zielgruppe und wirkt unpassend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Weil das niemand glaubt, Mia.",
+    "kriterium": "logik",
+    "problem": "Die Begründung ist schwach. Warum glaubt niemand Mia?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 32,
+    "Zitat": "Ich wollte nur meiner Pflanze Gute Nacht sagen, ihr Deppen!",
+    "kriterium": "figuren",
+    "problem": "Mias plötzliche Aggression wirkt unpassend und unmotiviert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 33,
+    "Zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia hat jemandem erzählt, dass sie ihrer Pflanze 'Gute Nacht' gesagt hat, was zu Gerüchten und Missverständnissen unter ihren Freunden geführt hat.",
+   "wer_ist_verantwortlich": "Jonas und Lea haben die Situation durch ihre Reaktionen und Gerüchte verschlimmert.",
+   "motiv": "Mias Motiv war es, ihrer Pflanze eine liebevolle Geste zu zeigen. Jonas und Lea handeln aus Neugier und dem Wunsch, Klatsch zu verbreiten.",
+   "wendung": "Die Wendung besteht darin, dass Mias einfache Handlung, einer Pflanze 'Gute Nacht' zu sagen, zu einem großen Missverständnis und einer Reihe von peinlichen Reaktionen führt.",
+   "offene_fragen": [
+    "Wer hat Tante Erna gehört und warum hat Mia das erwähnt?",
+    "Warum hat Mia es überhaupt jemandem erzählt?"
+   ]
+  },
+  "zusammenfassung": "Mia wird beschuldigt, eine seltsame Beziehung zu einer Pflanze zu haben, nachdem sie jemandem erzählt hat, dass sie ihrer Pflanze 'Gute Nacht' gesagt hat. Ihre Freunde reagieren mit Spott und Gerüchten, was zu einem Missverständnis führt. Mia versucht, die Situation zu erklären, aber niemand glaubt ihr, bis sie schließlich ihre Pflanze zeigt.",
+  "anweisungen": [
+   "Klarstellen, was Tante Erna ist und warum sie wichtig ist (Zeile 12).",
+   "Entwickeln des Konflikts zwischen Mia und den anderen (Zeile 24).",
+   "Mia sollte klarer sprechen, um dem Zuschauer zu helfen, zu verstehen, was passiert ist (Zeile 5).",
+   "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten (Zeile 30).",
+   "Den Konflikt zwischen Mia und den anderen lösen, um die Geschichte abzuschließen (Zeile 32).",
+   "Zeile 2: Überarbeite den Einstieg, um einen stärkeren Haken zu schaffen. Was ist das eigentliche Problem, das Mia hat?",
+   "Zeile 3 & 7: Entferne Jonas' und Leas beleidigende Kommentare. Konzentriere dich auf die Missverständnisse und nicht auf Spott.",
+   "Zeile 6: Erkläre, warum Mia Tante Erna erwähnt hat. Das ist ein wichtiger Kontext, der fehlt.",
+   "Zeile 14: Streiche die Zeile über das Versenden des Bildes. Es ist ein Klischee und lenkt ab.",
+   "Zeile 21: Verwende eine weniger derbe Sprache für Nex's Reaktion.",
+   "Zeile 32: Überarbeite Mias letzte Zeile, um sie weniger aggressiv und mehr verständnisvoll zu gestalten.",
+   "Zeile 33: Ersetze das Ende durch eine Pointe oder eine Entscheidung, die nachwirkt. Zum Beispiel könnte Mia ihre Freunde dazu bringen, sich in Pflanzenpflege einzubringen."
+  ]
+ },
+ "werkstatt_lauf": "11"
+}

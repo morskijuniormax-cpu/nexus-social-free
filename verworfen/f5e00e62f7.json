@@ -1,0 +1,767 @@
+{
+ "saetze": [
+  "Robin hat ein Handy gefunden – mit allen Klausurlösungen!",
+  "Boah, schaut mal, was ich gefunden habe! Da sind alle Lösungen drauf!",
+  "Das ist ja krass. Was machen wir jetzt damit?",
+  "Das könnte uns echt helfen, aber... wir sollten vorsichtig sein.",
+  "Warum hat jemand die Lösungen auf einem Handy liegen lassen?",
+  "Vielleicht hat jemand sie verloren? Soll ich das Handy abgeben?",
+  "Also, ich will fair bleiben, aber die Lösungen sind ja schon da...",
+  "Nex, du willst doch auch bessere Noten, oder? Stell dir vor, was wir damit machen könnten.",
+  "Leute, das fühlt sich nicht richtig an. Das ist Betrug.",
+  "Ich weiß nicht, was wir tun sollen. Ich will niemanden in Schwierigkeiten bringen.",
+  "Okay, lasst uns mal in Ruhe darüber reden. Vielleicht gibt es eine Lösung, die für alle passt.",
+  "Mia, du machst hier einen riesen Aufstand. Es geht doch nur um ein paar Noten.",
+  "Es geht um Ehrlichkeit. Warum können wir nicht fair bleiben?",
+  "Okay, okay. Ich verstehe, was du meinst. Aber die Chance ist einfach zu gut.",
+  "Okay, ich hab eine Idee. Robin, gib das Handy ab, aber wir bereiten uns trotzdem gut vor. So machen wir keinen Betrug, aber wir nutzen die Chance.",
+  "Das klingt fair. Danke, Nex.",
+  "Okay, ich geb das Handy ab. Und Jonas, du kannst deine Noten selbst verbessern.",
+  "Okay, okay. Ihr habt recht. Ich wollte nur nicht, dass wir die Chance verpassen.",
+  "Wartet! Schaut mal hier. Jonas, deine App war zuletzt geöffnet. Du hast das Handy absichtlich verloren, oder?",
+  "Äh... okay, vielleicht. Aber ich wollte doch nur helfen.",
+  "Das ist ja mal dreist, Bruder. Mia, du hast es wieder mal durchschaut.",
+  "Ehrlich jetzt? Ich will nur, dass wir fair bleiben.",
+  "Und jetzt bereiten wir uns alle fair vor. Keine Lösungen, keine Betrug.",
+  "Jonas bekommt Ärger von der Schule, aber die Gruppe besteht die Klausur fair. Was hättet ihr getan?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "nex",
+  "jonas",
+  "mia",
+  "robin",
+  "nex",
+  "jonas",
+  "mia",
+  "robin",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "robin",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "robin",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "vorsichtig",
+  "zweifelnd",
+  "unsicher",
+  "nachdenklich",
+  "überzeugend",
+  "ernst",
+  "nervoes",
+  "entschlossen",
+  "provokant",
+  "traurig",
+  "nervoes",
+  "entschlossen",
+  "erleichtert",
+  "entschlossen",
+  "schuldig",
+  "neutral",
+  "schuldig",
+  "wuetend",
+  "sanft",
+  "entschlossen",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Handy",
+  "Klausurlösungen",
+  "Betrug",
+  "Ehrlichkeit",
+  "Streit",
+  "Lösung",
+  "Fairness",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#moralischeentscheidung",
+  "#schulstress",
+  "#freundschaft",
+  "#ehrlichkeit",
+  "#klausur",
+  "#handy",
+  "#betrug",
+  "#folgenexus"
+ ],
+ "titel": "Handy gefunden – Lösungen für alle?",
+ "stimmung": "spannung",
+ "beschreibung": "Robin findet ein Handy mit Klausurlösungen. Die Freunde streiten sich, ob sie es nutzen oder abgeben sollen. Mia findet heraus, dass Jonas das Handy absichtlich verloren hat.",
+ "pruef_fehler": [],
+ "woerter": 313,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "jonas",
+  "mia"
+ ],
+ "idee": "Robin findet ein Handy mit offener Klausur-Lösung. Abgeben oder benutzen? Die Freunde sind sich überhaupt nicht einig.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "**WAHRHEIT:** Jonas hat das Handy absichtlich verloren, um Robin zu manipulieren und die Lösungen zu nutzen.\n\n**MOTIVE:**\n- **Nex:** Will fair bleiben, aber ist neugierig auf die Lösungen.\n- **Robin:** Will helfen, aber ist unsicher und lässt sich leicht beeinflussen.\n- **Jonas:** Will die Lösungen nutzen, um bessere Noten zu bekommen.\n- **Mia:** Will ehrlich sein und die Wahrheit sagen.\n\n**HOOK:** \"Robin hat ein Handy gefunden – mit allen Klausurlösungen!\"\n\n**KONFLIKT:** Robin will das Handy abgeben, Jonas will es nutzen, Nex ist unschlüssig, Mia will die Wahrheit sagen.\n\n**HINWEISE:**\n- Jonas: \"Das ist doch perfekt, Robin! Wir können die Lösungen nutzen und alle werden bessere Noten haben.\"\n- Mia: \"Aber warum hat jemand die Lösungen auf einem Handy liegen lassen?\"\n\n**FALSCHE_FAEHRTE:** Man verdächtigt zunächst Robin, dass er die Lösungen selbst erstellt hat und sie nun teilen will.\n\n**ESKALATION:** Die Gruppe streitet sich immer heftiger, Nex wird ungeduldig, Mia wird emotional.\n\n**WENDUNG:** Mia entdeckt, dass Jonas' Handy-App zuletzt geöffnet wurde, bevor Robin das Handy gefunden hat.\n\n**AUFLOESUNG:** Mia: \"Jonas, deine App war zuletzt geöffnet. Du hast das Handy absichtlich verloren, oder?\"\n\n**ENDE:** Robin gibt das Handy ab und Jonas bekommt Ärger, aber die Gruppe findet einen fairen Weg, die Klausur zu bestehen.\n\n**STIMMUNG:** spannung\n\n**ORTE:** schulhof, klassenzimmer",
+ "id": "f5e00e62f7",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 8,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 6.68,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 8,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ich weiß nicht, was wir tun sollen.",
+     "kriterium": "dialog",
+     "problem": "Robin ist unsicher und unentschlossen, was seine Entscheidung schwierig macht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Mia, du bist immer so spießig. Entspann dich mal.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Verhalten gegenüber Mia ist unhöflich und passt nicht zu seiner sonstigen Art.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro bricht die Geschichte ab und lenkt von der Pointe ab.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin hat ein Handy mit Klausurlösungen gefunden und die Freunde diskutieren, was sie damit machen sollen.",
+    "wer_ist_verantwortlich": "Jonas hat das Handy absichtlich verloren.",
+    "motiv": "Jonas wollte bessere Noten für sich und seine Freunde.",
+    "wendung": "Mia durchschaut Jonas' Plan und die Gruppe entscheidet sich, das Handy abzugeben.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin findet ein Handy mit Klausurlösungen, was die Freunde in einen Konflikt über Ehrlichkeit und Betrug stürzt. Jonas wird als Verursacher enttarnt und die Gruppe entscheidet sich für einen fairen Weg.",
+   "anweisungen": [
+    "Entscheide dich für eine klare Positionierung von Robin, um seine Unsicherheit zu reduzieren (Zeile 10).",
+    "Passe Jonas' Verhalten an, um seine unhöfliche Bemerkung gegenüber Mia zu rechtfertigen (Zeile 14).",
+    "Entscheide dich für eine Pointe, die die Geschichte abschließt, anstatt das Outro zu verwenden (Zeile 24)."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 417.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.34,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Leute, schaut mal!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. Es klingt, als hätte ein Erwachsener versucht, Teenager zu imitieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Das ist doch perfekt!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Jonas wirkt übertrieben und wenig glaubwürdig. Er springt sofort auf die Idee, die Lösungen zu nutzen, ohne Bedenken.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Könnt ihr euch nicht mal einig sein?",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion ist unpassend. Er ist frustriert über den Streit, obwohl er eigentlich die moralische Instanz sein sollte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Mia, du bist immer so spießig.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Kommentar ist ein billiger Strohmann-Argument. Er vermeidet es, auf Mias Argumente einzugehen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Was? Nex, du bist so ein Loser!",
+     "kriterium": "figuren",
+     "problem": "Jonas' Reaktion ist überzogen und unpassend. Es ist ein unnötiger Angriff, der die Dynamik der Gruppe negativ beeinflusst.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und Jonas bekommt Ärger,",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es wird nicht gezeigt, wie Jonas 'Ärger' bekommt, und die Lösung der Klausur bleibt vage.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin findet ein Handy mit Klausurlösungen.",
+    "wer_ist_verantwortlich": "Jonas hat das Handy absichtlich verloren.",
+    "motiv": "Jonas wollte, dass die Gruppe bessere Noten bekommt.",
+    "wendung": "Mia entdeckt, dass Jonas das Handy absichtlich verloren hat.",
+    "offene_fragen": [
+     "Warum hat Jonas die Lösungen auf dem Handy gespeichert?",
+     "Wie genau bestehen sie die Klausur ohne die Lösungen?"
+    ]
+   },
+   "zusammenfassung": "Robin findet ein Handy mit Klausurlösungen, was zu einem Streit innerhalb der Gruppe führt, ob sie die Lösungen nutzen sollen. Mia deckt auf, dass Jonas das Handy absichtlich verloren hat, um die Lösungen zu nutzen. Schließlich geben sie das Handy ab und finden einen fairen Weg, die Klausur zu bestehen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, Leute, schaut mal!\" durch eine natürlichere Reaktion, z.B. \"Boah, schaut mal, was ich gefunden habe!\"",
+    "Zeile 4: Reduziere Jonas' Begeisterung. Lass ihn vorsichtiger formulieren, z.B. \"Das könnte uns echt helfen, aber...\"",
+    "Zeile 11: Ändere Nex' Reaktion. Lass ihn stattdessen einen Kompromiss vorschlagen, z.B. \"Okay, lasst uns mal in Ruhe darüber reden.\"",
+    "Zeile 13: Ersetze Jonas' Kommentar durch ein Argument, das auf seinen eigenen Interessen basiert, z.B. \"Mia, du machst hier einen riesen Aufstand.\"",
+    "Zeile 16: Lass Jonas' Reaktion weniger aggressiv sein, z.B. \"Was? Das ist doch unfair!\"",
+    "Zeile 24: Erweitere das Ende. Zeige, wie Jonas die Konsequenzen für seine Tat erfährt und wie die Gruppe die Klausur fair besteht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 584.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.85,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Mia, du machst hier einen riesen Aufstand. Es geht doch nur um ein paar Noten.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage ist unhöflich und passt nicht zu seinem Charakter als selbstbewusst und frech.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Okay, okay. Ihr habt recht. Ich wollte nur nicht, dass wir die Chance verpassen.",
+     "kriterium": "logik",
+     "problem": "Jonas gibt schnell zu, dass er das Handy absichtlich verloren hat, nachdem er zuvor beteuert hat, dass er nur helfen wollte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro bricht die Geschichte ab und lenkt von der Pointe ab.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Gruppe diskutiert, ob sie ein gefundenes Handy mit Klausurlösungen nutzen sollen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Bessere Noten",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin findet ein Handy mit Klausurlösungen, die Gruppe diskutiert, ob sie es nutzen sollen. Jonas gibt zu, das Handy absichtlich verloren zu haben, und die Gruppe entscheidet sich, fair zu bleiben und die Klausur ohne Betrug zu bestehen.",
+   "anweisungen": [
+    "Entferne das Outro, um die Pointe der Geschichte zu betonen.",
+    "Entwickle Jonas' Charakter weiter, um seine unhöflichen Aussagen zu erklären oder zu rechtfertigen.",
+    "Klarere Motivationen für die Charaktere geben, um ihre Entscheidungen besser nachvollziehbar zu machen.",
+    "Ergänze mehr Interaktionen zwischen den Charakteren, um den Konflikt zu vertiefen.",
+    "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 436.8
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Da sind alle Lösungen drauf!",
+     "kriterium": "logik",
+     "problem": "Es ist unrealistisch, dass ein Handy alle Lösungen für eine Klausur enthält. Das ist zu einfach und unglaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Das könnte uns echt helfen,",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt um die moralische Frage wird zu schnell heruntergespielt. Die anfängliche Aufregung und das Zögern wirken nicht überzeugend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Also, ich will fair bleiben,",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage wirkt widersprüchlich, da er zuvor uneingeschränkt für das Handy plädierte. Seine Entwicklung ist nicht nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Mia, du machst hier einen riesen Aufstand.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage ist übertrieben und wirkt unnatürlich. Der Dialog ist oft zu direkt und wenig subtil.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Okay, ich hab eine Idee.",
+     "kriterium": "straffheit",
+     "problem": "Nex' Lösung wirkt plötzlich und unvorbereitet. Es fehlt eine logische Entwicklung hin zu dieser Idee.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Aber ich wollte doch nur helfen.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Entschuldigung wirkt schwach und unglaubwürdig, nachdem er seine Freunde betrogen hat.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin findet ein Handy mit Klausurlösungen.",
+    "wer_ist_verantwortlich": "Jonas hat das Handy absichtlich verloren.",
+    "motiv": "Jonas wollte seinen Freunden helfen, bessere Noten zu bekommen.",
+    "wendung": "Mia entdeckt, dass Jonas das Handy absichtlich verloren hat.",
+    "offene_fragen": [
+     "Warum lag das Handy überhaupt herum?",
+     "Wie hat Jonas die Lösungen auf das Handy bekommen?"
+    ]
+   },
+   "zusammenfassung": "Robin findet ein Handy mit Klausurlösungen, was die Gruppe in einen moralischen Konflikt stürzt. Nach anfänglichem Zögern beschließen sie, das Handy abzugeben und sich fair vorzubereiten. Schließlich stellt Mia fest, dass Jonas das Handy absichtlich verloren hat, um seine Freunde zu betrügen, was zu einer Konfrontation führt und die Gruppe fair die Klausur besteht.",
+   "anweisungen": [
+    "Zeile 2: Die Formulierung 'Da sind alle Lösungen drauf!' muss realistischer gestaltet werden. Vielleicht nur einige Aufgaben oder Hinweise.",
+    "Zeile 4-11: Den Konflikt um die moralische Frage intensivieren. Zeige die inneren Zerrissenheiten der Figuren deutlicher.",
+    "Zeile 7: Nex' Aussage widerspricht seinem vorherigen Verhalten. Überarbeite diese Szene, um seine Entwicklung glaubwürdiger zu machen.",
+    "Zeile 12: Jonas' Aussage ist zu harsch. Formuliere sie um, um den Dialog natürlicher wirken zu lassen.",
+    "Zeile 15: Nex' Lösung muss besser vorbereitet und motiviert werden. Zeige, wie er zu dieser Idee gelangt.",
+    "Zeile 20: Jonas' Entschuldigung muss glaubwürdiger sein. Zeige die Konsequenzen seines Handelns und seine Reue."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 544.1
+  }
+ ],
+ "dauer_s": 2002.4,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 409.3,
+  "dialog_s": 858.1,
+  "lektorat_s": 735.0,
+  "wiederholungen_entfernt": 0,
+  "ueberarbeitung_s": 1273.8,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 6.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.56,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.85,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 12,
+      "zitat": "Mia, du machst hier einen riesen Aufstand. Es geht doch nur um ein paar Noten.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Aussage ist unhöflich und passt nicht zu seinem Charakter als selbstbewusst und frech.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Okay, okay. Ihr habt recht. Ich wollte nur nicht, dass wir die Chance verpassen.",
+      "kriterium": "logik",
+      "problem": "Jonas gibt schnell zu, dass er das Handy absichtlich verloren hat, nachdem er zuvor beteuert hat, dass er nur helfen wollte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Outro bricht die Geschichte ab und lenkt von der Pointe ab.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Gruppe diskutiert, ob sie ein gefundenes Handy mit Klausurlösungen nutzen sollen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Bessere Noten",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin findet ein Handy mit Klausurlösungen, die Gruppe diskutiert, ob sie es nutzen sollen. Jonas gibt zu, das Handy absichtlich verloren zu haben, und die Gruppe entscheidet sich, fair zu bleiben und die Klausur ohne Betrug zu bestehen.",
+    "anweisungen": [
+     "Entferne das Outro, um die Pointe der Geschichte zu betonen.",
+     "Entwickle Jonas' Charakter weiter, um seine unhöflichen Aussagen zu erklären oder zu rechtfertigen.",
+     "Klarere Motivationen für die Charaktere geben, um ihre Entscheidungen besser nachvollziehbar zu machen.",
+     "Ergänze mehr Interaktionen zwischen den Charakteren, um den Konflikt zu vertiefen.",
+     "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 436.8
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Da sind alle Lösungen drauf!",
+      "kriterium": "logik",
+      "problem": "Es ist unrealistisch, dass ein Handy alle Lösungen für eine Klausur enthält. Das ist zu einfach und unglaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Das könnte uns echt helfen,",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt um die moralische Frage wird zu schnell heruntergespielt. Die anfängliche Aufregung und das Zögern wirken nicht überzeugend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Also, ich will fair bleiben,",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage wirkt widersprüchlich, da er zuvor uneingeschränkt für das Handy plädierte. Seine Entwicklung ist nicht nachvollziehbar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Mia, du machst hier einen riesen Aufstand.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Aussage ist übertrieben und wirkt unnatürlich. Der Dialog ist oft zu direkt und wenig subtil.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Okay, ich hab eine Idee.",
+      "kriterium": "straffheit",
+      "problem": "Nex' Lösung wirkt plötzlich und unvorbereitet. Es fehlt eine logische Entwicklung hin zu dieser Idee.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Aber ich wollte doch nur helfen.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Entschuldigung wirkt schwach und unglaubwürdig, nachdem er seine Freunde betrogen hat.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin findet ein Handy mit Klausurlösungen.",
+     "wer_ist_verantwortlich": "Jonas hat das Handy absichtlich verloren.",
+     "motiv": "Jonas wollte seinen Freunden helfen, bessere Noten zu bekommen.",
+     "wendung": "Mia entdeckt, dass Jonas das Handy absichtlich verloren hat.",
+     "offene_fragen": [
+      "Warum lag das Handy überhaupt herum?",
+      "Wie hat Jonas die Lösungen auf das Handy bekommen?"
+     ]
+    },
+    "zusammenfassung": "Robin findet ein Handy mit Klausurlösungen, was die Gruppe in einen moralischen Konflikt stürzt. Nach anfänglichem Zögern beschließen sie, das Handy abzugeben und sich fair vorzubereiten. Schließlich stellt Mia fest, dass Jonas das Handy absichtlich verloren hat, um seine Freunde zu betrügen, was zu einer Konfrontation führt und die Gruppe fair die Klausur besteht.",
+    "anweisungen": [
+     "Zeile 2: Die Formulierung 'Da sind alle Lösungen drauf!' muss realistischer gestaltet werden. Vielleicht nur einige Aufgaben oder Hinweise.",
+     "Zeile 4-11: Den Konflikt um die moralische Frage intensivieren. Zeige die inneren Zerrissenheiten der Figuren deutlicher.",
+     "Zeile 7: Nex' Aussage widerspricht seinem vorherigen Verhalten. Überarbeite diese Szene, um seine Entwicklung glaubwürdiger zu machen.",
+     "Zeile 12: Jonas' Aussage ist zu harsch. Formuliere sie um, um den Dialog natürlicher wirken zu lassen.",
+     "Zeile 15: Nex' Lösung muss besser vorbereitet und motiviert werden. Zeige, wie er zu dieser Idee gelangt.",
+     "Zeile 20: Jonas' Entschuldigung muss glaubwürdiger sein. Zeige die Konsequenzen seines Handelns und seine Reue."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 544.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.85",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.27"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 12,
+    "zitat": "Mia, du machst hier einen riesen Aufstand. Es geht doch nur um ein paar Noten.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Aussage ist unhöflich und passt nicht zu seinem Charakter als selbstbewusst und frech.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Okay, okay. Ihr habt recht. Ich wollte nur nicht, dass wir die Chance verpassen.",
+    "kriterium": "logik",
+    "problem": "Jonas gibt schnell zu, dass er das Handy absichtlich verloren hat, nachdem er zuvor beteuert hat, dass er nur helfen wollte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Outro bricht die Geschichte ab und lenkt von der Pointe ab.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Da sind alle Lösungen drauf!",
+    "kriterium": "logik",
+    "problem": "Es ist unrealistisch, dass ein Handy alle Lösungen für eine Klausur enthält. Das ist zu einfach und unglaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Das könnte uns echt helfen,",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt um die moralische Frage wird zu schnell heruntergespielt. Die anfängliche Aufregung und das Zögern wirken nicht überzeugend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Also, ich will fair bleiben,",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage wirkt widersprüchlich, da er zuvor uneingeschränkt für das Handy plädierte. Seine Entwicklung ist nicht nachvollziehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Mia, du machst hier einen riesen Aufstand.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Aussage ist übertrieben und wirkt unnatürlich. Der Dialog ist oft zu direkt und wenig subtil.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Okay, ich hab eine Idee.",
+    "kriterium": "straffheit",
+    "problem": "Nex' Lösung wirkt plötzlich und unvorbereitet. Es fehlt eine logische Entwicklung hin zu dieser Idee.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Aber ich wollte doch nur helfen.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Entschuldigung wirkt schwach und unglaubwürdig, nachdem er seine Freunde betrogen hat.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robin findet ein Handy mit Klausurlösungen.",
+   "wer_ist_verantwortlich": "Jonas hat das Handy absichtlich verloren.",
+   "motiv": "Jonas wollte seinen Freunden helfen, bessere Noten zu bekommen.",
+   "wendung": "Mia entdeckt, dass Jonas das Handy absichtlich verloren hat.",
+   "offene_fragen": [
+    "Warum lag das Handy überhaupt herum?",
+    "Wie hat Jonas die Lösungen auf das Handy bekommen?"
+   ]
+  },
+  "zusammenfassung": "Robin findet ein Handy mit Klausurlösungen, was die Gruppe in einen moralischen Konflikt stürzt. Nach anfänglichem Zögern beschließen sie, das Handy abzugeben und sich fair vorzubereiten. Schließlich stellt Mia fest, dass Jonas das Handy absichtlich verloren hat, um seine Freunde zu betrügen, was zu einer Konfrontation führt und die Gruppe fair die Klausur besteht.",
+  "anweisungen": [
+   "Entferne das Outro, um die Pointe der Geschichte zu betonen.",
+   "Entwickle Jonas' Charakter weiter, um seine unhöflichen Aussagen zu erklären oder zu rechtfertigen.",
+   "Klarere Motivationen für die Charaktere geben, um ihre Entscheidungen besser nachvollziehbar zu machen.",
+   "Ergänze mehr Interaktionen zwischen den Charakteren, um den Konflikt zu vertiefen.",
+   "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Die Formulierung 'Da sind alle Lösungen drauf!' muss realistischer gestaltet werden. Vielleicht nur einige Aufgaben oder Hinweise.",
+   "Zeile 4-11: Den Konflikt um die moralische Frage intensivieren. Zeige die inneren Zerrissenheiten der Figuren deutlicher.",
+   "Zeile 7: Nex' Aussage widerspricht seinem vorherigen Verhalten. Überarbeite diese Szene, um seine Entwicklung glaubwürdiger zu machen.",
+   "Zeile 12: Jonas' Aussage ist zu harsch. Formuliere sie um, um den Dialog natürlicher wirken zu lassen.",
+   "Zeile 15: Nex' Lösung muss besser vorbereitet und motiviert werden. Zeige, wie er zu dieser Idee gelangt.",
+   "Zeile 20: Jonas' Entschuldigung muss glaubwürdiger sein. Zeige die Konsequenzen seines Handelns und seine Reue."
+  ]
+ },
+ "werkstatt_lauf": "11"
+}
