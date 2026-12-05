@@ -24,6 +24,9 @@ on:
       bild_teile:
         description: "Runner je Video für das 3D-Bild (Blockfiguren-Welt, parallel zur Stimme)"
         default: "4"
+      freigabe:
+        description: "Von dir freigegebene Drehbuch-IDs aus dem Werkstatt-Bericht (durch , getrennt) – genau diese werden produziert, auch unter 7,5"
+        default: ""
 
 permissions:
   contents: read
@@ -60,6 +63,9 @@ jobs:
           mkdir -p /tmp/q
           if git fetch -q --depth 1 origin nexus-drehbuch; then
             for f in $(git ls-tree --name-only FETCH_HEAD warteschlange/ 2>/dev/null); do git show "FETCH_HEAD:$f" > "/tmp/q/$(basename "$f")"; done
+            # vom Richter nicht freigegebene Drehbücher – nur nutzbar, wenn du sie ausdrücklich freigibst (Eingabe "freigabe")
+            mkdir -p /tmp/v
+            for f in $(git ls-tree --name-only FETCH_HEAD verworfen/ 2>/dev/null); do git show "FETCH_HEAD:$f" > "/tmp/v/$(basename "$f")"; done
           fi
           ls /tmp/q | wc -l
       - id: m
@@ -88,6 +94,16 @@ jobs:
           queue = [d for d in queue if d.get("id") not in benutzt and fehlversuche.get(d.get("id"), 0) < 2 and d.get("saetze")
                    and not d.get("pruef_fehler") and (d.get("bewertung") or {}).get("bestanden")]
           queue.sort(key=lambda d: -d["bewertung"]["gesamt"])
+          frei = [x.strip() for x in "${{ inputs.freigabe }}".replace(";", ",").split(",") if x.strip()]
+          if frei:
+              # Eigentümer-Freigabe: genau die gewählten Drehbücher, in deiner Reihenfolge (Richter-Note bleibt im Drehbuch vermerkt)
+              pool = {}
+              for p in glob.glob("/tmp/v/*.json") + glob.glob("/tmp/q/*.json"):
+                  d = json.load(open(p)); pool[d.get("id")] = d
+              fehlt = [i for i in frei if i not in pool or not pool[i].get("saetze")]
+              if fehlt:
+                  print("Nicht gefunden: " + ", ".join(fehlt), file=__import__("sys").stderr); raise SystemExit(1)
+              queue, n, modus, fest = [pool[i] for i in frei], len(frei), "story", []
           if modus == "story" and not fest and len(queue) < n:
               # ohne freigegebenes Drehbuch kein Video: lieber weniger, als eine ungeprüfte Geschichte produzieren
               print(f"hinweis=nur {len(queue)} freigegebene Drehbücher für {n} Videos", file=__import__("sys").stderr)
@@ -173,7 +189,10 @@ jobs:
         run: |
           DB=""
           if [ -n "${{ matrix.drehbuch }}" ]; then
-            git fetch -q --depth 1 origin nexus-drehbuch && git show "FETCH_HEAD:warteschlange/${{ matrix.drehbuch }}.json" > /tmp/drehbuch.json && DB=/tmp/drehbuch.json
+            git fetch -q --depth 1 origin nexus-drehbuch
+            git show "FETCH_HEAD:warteschlange/${{ matrix.drehbuch }}.json" > /tmp/drehbuch.json 2>/dev/null \
+              || git show "FETCH_HEAD:verworfen/${{ matrix.drehbuch }}.json" > /tmp/drehbuch.json
+            DB=/tmp/drehbuch.json
             echo "Drehbuch aus der Werkstatt: ${{ matrix.drehbuch }}"
           fi
           JD=$(python -m nexus.studio job-neu --thema "${{ matrix.thema }}" --kategorie "${{ matrix.kategorie }}" --modus "${{ matrix.modus }}" --besetzung "${{ matrix.besetzung }}" --drehbuch "$DB")
