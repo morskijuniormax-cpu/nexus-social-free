@@ -166,6 +166,8 @@ def schreibe_drehbuch(idee: str, kategorie: str, besetzung: list[str], modell: s
             from .produktion import besetzung_fuer
             besetzung = besetzung_fuer(idee, int(hashlib.sha1(idee.encode()).hexdigest()[:6], 16))
     besetzung = [r for r in besetzung if r in figs] or ["jonas", "mia"]
+    haupt = [r for r, f in figs.items() if f.get("hauptfigur") and r not in besetzung]
+    besetzung = haupt + besetzung   # Hauptfigur (Nex) immer dabei
     t = time.time()
     plan = plane(idee, kategorie, besetzung, figs)
     zeiten["plan_s"] = round(time.time() - t, 1)

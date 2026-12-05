@@ -98,15 +98,16 @@ def besetzung_fuer(idee: str, seed: int | None = None) -> list[str]:
     """Eigene Vorgabe: genannte Figuren übernehmen, sonst 2–3 passende Figuren wählen."""
     from .stimmbank import figuren
     figs = figuren()["figuren"]
+    haupt = [r for r, f in figs.items() if f.get("hauptfigur")]   # Hauptfigur (Nex) spielt in jeder Geschichte mit
     for x in (k for ks in _storys()["kategorien"].values() for k in ks):
         if x["idee"].lower() == idee.lower():
-            return x["besetzung"]
-    genannt = [r for r, f in figs.items() if re.search(rf"\b{f['name']}\b", idee, re.I)]
+            return haupt + [r for r in x["besetzung"] if r not in haupt][:2]
+    genannt = [r for r, f in figs.items() if re.search(rf"\b{f['name']}\b", idee, re.I) and r not in haupt]
     rnd = random.Random(seed if seed is not None else idee)
-    rest = [r for r in figs if r not in genannt]
+    rest = [r for r in figs if r not in genannt and r not in haupt]
     rnd.shuffle(rest)
     n = 3 if len(idee) > 90 else 2
-    return (genannt + rest)[:max(n, len(genannt))]
+    return haupt + (genannt + rest)[:max(n - len(haupt), len(genannt), 1)]
 
 
 def kategorie_von(thema: str) -> str:
