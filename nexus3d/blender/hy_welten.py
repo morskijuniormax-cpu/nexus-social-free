@@ -41,8 +41,8 @@ def einstellungen(marks, mitte, kopf_z, paare, totale_lens=26, totale_abstand=7.
         perp = Vector((-f.y, f.x))
         kz = kopf_z.get(k, 1.6)
         side = 1 if x < cx else -1
-        cam = Vector((x, y)) + f * 2.3 + perp * 0.42 * side
-        S[f"halbnah_{k}"] = ((cam.x, cam.y, kz - 0.08), (x, y, kz - 0.22), 50, 2.8, (x + f.x * 0.25, y + f.y * 0.25, kz))
+        cam = Vector((x, y)) + f * 3.0 + perp * 0.2 * side
+        S[f"halbnah_{k}"] = ((cam.x, cam.y, kz - 0.05), (x, y, kz - 0.25), 65, 2.8, (x + f.x * 0.25, y + f.y * 0.25, kz))
     for a, b in paare:
         if a not in marks or b not in marks:
             continue

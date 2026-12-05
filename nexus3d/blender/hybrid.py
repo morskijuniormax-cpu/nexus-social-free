@@ -64,19 +64,37 @@ else:
     # in Innenräumen bleiben nur Wände/Decke (unsichtbar für die Kamera) für indirektes Licht.
     # Schatten fängt nur eine kleine Fläche unter der Gruppe auf.
     mx, my = W["mitte"]
-    RAUM = ("Rueckwand", "Vorderwand", "Rechte_Wand", "Wand_links", "Bruestung", "Sturz", "Decke")
     for o in welt_objekte:
         if o.type in ("LIGHT", "CAMERA"):
             continue
-        if W.get("innen") and o.name.split(".")[0] in RAUM:
-            o.visible_camera = False
-            continue
         o.hide_render = True
-    m_boden = W["boden"].data.materials[0] if W["boden"].data.materials else None
-    fang = B.plane("Schattenfaenger", 9.0, 9.0, (mx, my - 0.5, 0.002), m_boden)
+    if W.get("innen"):
+        # Innenraum ohne Wände: Himmel dämpfen, Raumlicht als große weiche Flächenlichter ersetzen (spart teure Mehrfach-Reflexe)
+        for n in bpy.context.scene.world.node_tree.nodes:
+            if n.type == "BACKGROUND":
+                n.inputs["Strength"].default_value *= 0.35
+        B.flaechenlicht("Raumlicht_vorn", 260, 5.0, (mx, my - 4.0, 2.4), (math.radians(70), 0, 0), color=(1.0, 0.96, 0.9))
+        B.flaechenlicht("Wand_Reflex", 120, 5.0, (mx + 4.0, my + 1.0, 1.6), (0, math.radians(-90), 0), color=(0.9, 0.95, 1.0))
+    # glatte, neutrale Fläche: ein Schattenfänger mit Textur/Normalen würde das Bodenmuster mit abbilden
+    fang = B.plane("Schattenfaenger", 9.0, 9.0, (mx, my - 0.5, 0.002), B.mat("Fangflaeche", "#9a9a9a", rough=1.0))
     fang.is_shadow_catcher = True
     sc_ = bpy.context.scene
-    sc_.cycles.max_bounces = 4; sc_.cycles.diffuse_bounces = 2; sc_.cycles.glossy_bounces = 1
+    cy = sc_.cycles
+    cy.max_bounces = 3; cy.diffuse_bounces = 1; cy.glossy_bounces = 1; cy.transparent_max_bounces = 2
+    # Schnelle globale Beleuchtung (AO-Näherung nach dem ersten Abprall) – deutlich schneller auf CPU
+    try:
+        cy.use_fast_gi = True
+        cy.fast_gi_method = "REPLACE"
+        cy.ao_bounces_render = 1
+        sc_.world.light_settings.distance = 3.0
+    except Exception as e:
+        B.warn(f"Fast GI: {e}")
+    # Subsurface (Haut) kostet auf CPU viel und ist bei dieser Bildgröße kaum sichtbar → aus
+    for mt in bpy.data.materials:
+        if mt.use_nodes:
+            for n in mt.node_tree.nodes:
+                if n.type == "BSDF_PRINCIPLED" and n.inputs.get("Subsurface Weight") is not None:
+                    n.inputs["Subsurface Weight"].default_value = 0.0
 LOG["aufbau_s"] = round(time.time() - t_aufbau, 1)
 print("AUFBAU", LOG["aufbau_s"], "s", flush=True)
 
