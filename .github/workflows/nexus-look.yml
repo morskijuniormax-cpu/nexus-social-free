@@ -1,0 +1,80 @@
+name: NEXUS Look-Dev – Testszene mit Nex
+# Rendert EINE hochwertige Testszene (Blender 4.2, CC0-Texturen von Poly Haven) aus mehreren Kameras,
+# mit Eevee Next und Cycles, und misst die Zeit je Bild. Ergebnis: Branch "nexus-look". Nichts wird veröffentlicht.
+
+on:
+  workflow_dispatch:
+    inputs:
+      engines:
+        description: "Render-Engines (EEVEE, CYCLES)"
+        default: "EEVEE,CYCLES"
+      shots:
+        description: "Kameras"
+        default: "nah,halbnah,totale,untersicht"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexus-look
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bibliotheken (Blender, Software-OpenGL für Eevee ohne GPU)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb mesa-utils libgl1 libegl1 libgl1-mesa-dri libegl-mesa0 libglx-mesa0 \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 >/dev/null
+      - name: Blender aus Cache
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden (offizielles Release, GPL)
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p blender
+          curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: CC0-Texturen und Himmel (Poly Haven)
+        run: python3 nexus3d/assets_polyhaven.py assets
+      - name: Rendern
+        run: |
+          mkdir -p out
+          xvfb-run -a -s "-screen 0 1280x1024x24" glxinfo -B > out/opengl.txt 2>&1 || true
+          nproc > out/system.txt; free -g >> out/system.txt
+          for E in $(echo "${{ inputs.engines }}" | tr ',' ' '); do
+            start=$(date +%s)
+            xvfb-run -a -s "-screen 0 1280x1024x24" ./blender/blender -b --factory-startup -noaudio \
+              -P nexus3d/blender/lookdev_nex.py -- --engine "$E" --out out --assets assets --shots "${{ inputs.shots }}" \
+              > "out/blender_$E.txt" 2>&1 || echo "Blender $E Fehlercode $?" >> out/system.txt
+            echo "$E gesamt $(( $(date +%s) - start )) s" >> out/system.txt
+            tail -5 "out/blender_$E.txt"
+          done
+          cp assets/quellen.json out/
+          ls -la out
+      - name: Branch nexus-look aktualisieren
+        if: always()
+        run: |
+          git config user.name "nexus-bot"; git config user.email "nexus-bot"
+          mv out /tmp/out
+          if git ls-remote --exit-code --heads origin nexus-look >/dev/null 2>&1; then
+            git fetch -q origin nexus-look && git switch -q -c nexus-look FETCH_HEAD
+          else
+            git switch -q --orphan nexus-look
+            git rm -rfq --cached . >/dev/null 2>&1 || true
+            find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          fi
+          D="lauf${{ github.run_number }}"
+          mkdir -p "$D" && cp -r /tmp/out/. "$D/"
+          git add -A "$D"
+          git commit -qm "Look-Dev Lauf ${{ github.run_number }}" || echo "nichts Neues"
+          git push -q origin nexus-look
