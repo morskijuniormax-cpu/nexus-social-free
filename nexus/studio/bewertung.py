@@ -100,6 +100,9 @@ Figuren:
 Drehbuch (Zeilennummer, Figur, Emotion, Text):
 {zeilen}
 
+Hinweis zum Format: Die letzte Erzählerzeile (Frage an die Zuschauer + „Folg NEXUS …“) ist das feste Kanal-Outro und steht in
+jedem Video. Sie ist NICHT das Ende der Geschichte – bewerte „ende“ anhand der letzten Zeilen davor und nenne das Outro nicht als Mangel.
+
 Arbeite in dieser Reihenfolge:
 1. "zusammenfassung": Erzähle die Handlung in 3 Sätzen nach.
 2. "verstaendnis": Beantworte nur aus dem Text. Wenn der Text es nicht klar sagt, schreibe genau "unklar".
@@ -158,7 +161,7 @@ def _norm(t: str) -> str:
 def zitat_belegt(m: dict, d: dict) -> bool:
     """Ein Mangel zählt nur, wenn sein Zitat (≥ 3 Wörter) wörtlich im Drehbuch steht – gegen abgeschriebene
     Beispielzeilen und erfundene Kritik des Richters."""
-    z = _norm(m.get("zitat", ""))
+    z = _norm(next((v for k, v in m.items() if str(k).strip().lower() == "zitat"), ""))
     if len(z.split()) < 3:
         return False
     return any(z in _norm(t) for t in d.get("saetze") or [])
