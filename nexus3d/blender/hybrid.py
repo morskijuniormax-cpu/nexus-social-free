@@ -145,12 +145,14 @@ else:
         m = 0.05
         return (max(0.0, min(xs) - m), min(1.0, max(xs) + m), max(0.0, min(ys) - m), min(1.0, max(ys) + m))
 
+    sc.render.image_settings.compression = 0     # schneller speichern (Zwischenbilder, nur lokal)
     sc.render.use_border = True
     sc.render.use_crop_to_border = False
     for teil in PLAN["teile"]:
         if teil["job"] != JOB or teil["welt"] != WELT:
             continue
         sc.camera = cams[teil["setup"]]
+        bpy.context.view_layer.update()      # Kameramatrix aktualisieren, sonst stimmt die Projektion nicht
         b = bereich(sc.camera)
         sc.render.border_min_x, sc.render.border_max_x, sc.render.border_min_y, sc.render.border_max_y = b
         LOG.setdefault("bereiche", {})[teil["id"]] = [round(v, 3) for v in b]

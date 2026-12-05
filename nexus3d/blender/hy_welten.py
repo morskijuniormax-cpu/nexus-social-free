@@ -11,8 +11,9 @@ from hy_basis import (mat, mat_random_color, mat_flecken, hexrgb, link, empty, r
 
 
 # ---------------------------------------------------------------- Standplätze + Kameras
-def standplaetze(cast, mitte, radius=1.7, spanne=(205, 330)):
-    """Figuren im offenen Halbkreis zur Kamera (-Y), Blick halb zur Mitte, halb zur Kamera."""
+def standplaetze(cast, mitte, radius=1.7, spanne=(160, 20)):
+    """Figuren im Bühnen-Halbkreis HINTER der Mitte (zur Kamera -Y hin offen): Blick halb zur Mitte, halb zur Kamera,
+    so sehen sich die Figuren an und bleiben trotzdem von vorn sichtbar."""
     n = len(cast)
     a0, a1 = spanne
     marks = {}
@@ -20,7 +21,7 @@ def standplaetze(cast, mitte, radius=1.7, spanne=(205, 330)):
         a = math.radians(a0 + (a1 - a0) * (i / max(1, n - 1)) if n > 1 else 270)
         x, y = mitte[0] + radius * math.cos(a), mitte[1] + radius * math.sin(a)
         zur_mitte = Vector((mitte[0] - x, mitte[1] - y)).normalized()
-        d = (zur_mitte * 0.55 + Vector((0, -1)) * 0.45).normalized()
+        d = (zur_mitte * 0.5 + Vector((0, -1)) * 0.5).normalized()
         yaw = math.atan2(d.x, -d.y)
         marks[k] = (x, y, yaw)
     return marks
@@ -309,10 +310,10 @@ def klassenzimmer(cast, kopf_z, rnd_seed=9):
     s = sonne(energy=6.0, elev=34, rot=-75)
     flaechenlicht("Fensterfuell", 300, 4, (X0 + 0.6, -0.5, 1.8), (0, math.radians(90), 0), color=(0.8, 0.88, 1.0))
     flaechenlicht("Kamerafuell", 120, 3, (0.5, -5.0, 2.4), (math.radians(65), 0, 0), color=(1.0, 0.95, 0.9))
-    mitte = (0.0, 0.1)
-    marks = standplaetze(cast, mitte, radius=1.5, spanne=(200, 340))
+    mitte = (0.0, -0.9)
+    marks = standplaetze(cast, mitte, radius=1.5, spanne=(160, 20))
     paare = list(zip(cast, cast[1:]))
-    S = einstellungen(marks, mitte, kopf_z, paare, totale_lens=22, totale_abstand=6.6)
+    S = einstellungen(marks, mitte, kopf_z, paare, totale_lens=22, totale_abstand=5.8)
     return {"name": "klassenzimmer", "marks": marks, "mitte": mitte, "boden": boden, "exposure": 0.55,
             "setups": S, "sonne": s, "innen": True}
 
