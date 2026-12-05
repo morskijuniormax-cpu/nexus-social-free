@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       engines:
-        description: "Render-Engines (EEVEE, CYCLES)"
+        description: "Render-Engines (EEVEE, CYCLES; optional ENGINE/samples/rt/prozent)"
         default: "EEVEE,CYCLES"
       shots:
         description: "Kameras"
@@ -51,13 +51,17 @@ jobs:
           mkdir -p out
           xvfb-run -a -s "-screen 0 1280x1024x24" glxinfo -B > out/opengl.txt 2>&1 || true
           nproc > out/system.txt; free -g >> out/system.txt
-          for E in $(echo "${{ inputs.engines }}" | tr ',' ' '); do
+          # Eintrag: ENGINE oder ENGINE/samples/raytracing(0|1)/prozent, z. B. EEVEE/16/0/50
+          for SPEC in $(echo "${{ inputs.engines }}" | tr ',' ' '); do
+            IFS=/ read -r E S R P <<< "$SPEC"
+            TAG=""; EXTRA=""
+            if [ -n "$S" ]; then TAG="_s${S}r${R:-1}p${P:-100}"; EXTRA="--samples $S --rt ${R:-1} --prozent ${P:-100} --tag $TAG"; fi
             start=$(date +%s)
             xvfb-run -a -s "-screen 0 1280x1024x24" ./blender/blender -b --factory-startup -noaudio \
-              -P nexus3d/blender/lookdev_nex.py -- --engine "$E" --out out --assets assets --shots "${{ inputs.shots }}" \
-              > "out/blender_$E.txt" 2>&1 || echo "Blender $E Fehlercode $?" >> out/system.txt
-            echo "$E gesamt $(( $(date +%s) - start )) s" >> out/system.txt
-            tail -5 "out/blender_$E.txt"
+              -P nexus3d/blender/lookdev_nex.py -- --engine "$E" --out out --assets assets --shots "${{ inputs.shots }}" $EXTRA \
+              > "out/blender_$E$TAG.txt" 2>&1 || echo "Blender $SPEC Fehlercode $?" >> out/system.txt
+            echo "$SPEC gesamt $(( $(date +%s) - start )) s" >> out/system.txt
+            tail -5 "out/blender_$E$TAG.txt"
           done
           cp assets/quellen.json out/
           ls -la out
