@@ -1,0 +1,879 @@
+[
+ {
+  "i": 0,
+  "text": "Robin hat ein Handy gefunden – mit allen Klausurlösungen!",
+  "sprecher": "erzaehler",
+  "ort": "schulhof",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    2.2247238964752754,
+    "zweier",
+    0.8627290862848187
+   ],
+   [
+    2.2247238964752754,
+    4.362,
+    "totale",
+    0.07817188670829556
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 1,
+  "text": "Boah, schaut mal, was ich gefunden habe! Da sind alle Lösungen drauf!",
+  "sprecher": "robin",
+  "ort": "schulhof",
+  "dauer": 5.515,
+  "emotion": "aufgeregt",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.209820179525582,
+    "schulter",
+    0.07635858197271328
+   ],
+   [
+    2.209820179525582,
+    5.515,
+    "nah",
+    0.1837834263190652
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 2,
+  "text": "Das ist ja krass. Was machen wir jetzt damit?",
+  "sprecher": "nex",
+  "ort": "schulhof",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    2.3064655372410314,
+    "unten",
+    0.8809222048125195
+   ],
+   [
+    2.3064655372410314,
+    4.362,
+    "zweier",
+    0.5999480764388831
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 3,
+  "text": "Das könnte uns echt helfen, aber... wir sollten vorsichtig sein.",
+  "sprecher": "jonas",
+  "ort": "schulhof",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.2434238727192417,
+    "zweier",
+    0.7449495905966904
+   ],
+   [
+    2.2434238727192417,
+    4.746,
+    "halbnah",
+    0.3212314773717624
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 4,
+  "text": "Warum hat jemand die Lösungen auf einem Handy liegen lassen?",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    2.575759386898575,
+    "nah",
+    0.956337718079319
+   ],
+   [
+    2.575759386898575,
+    4.746,
+    "zweier",
+    0.10467623553258965
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 5,
+  "text": "Vielleicht hat jemand sie verloren? Soll ich das Handy abgeben?",
+  "sprecher": "robin",
+  "ort": "schulhof",
+  "dauer": 4.746,
+  "emotion": "nervoes",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.7982998214362125,
+    "zweier",
+    0.14933180287885361
+   ],
+   [
+    2.7982998214362125,
+    4.746,
+    "halbnah",
+    0.5292116536837996
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 6,
+  "text": "Also, ich will fair bleiben, aber die Lösungen sind ja schon da...",
+  "sprecher": "nex",
+  "ort": "schulhof",
+  "dauer": 5.515,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.019050119445179,
+    "unten",
+    0.263968615062816
+   ],
+   [
+    2.019050119445179,
+    3.9509251664412237,
+    "halbnah",
+    0.9609993152065133
+   ],
+   [
+    3.9509251664412237,
+    5.515,
+    "nah",
+    0.054916454004556914
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 7,
+  "text": "Nex, du willst doch auch bessere Noten, oder? Stell dir vor, was wir damit machen könnten.",
+  "sprecher": "jonas",
+  "ort": "schulhof",
+  "dauer": 7.054,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.24260878356743,
+    "schulter",
+    0.16792259800264264
+   ],
+   [
+    2.24260878356743,
+    3.9271813342815785,
+    "zweier",
+    0.5519630667698736
+   ],
+   [
+    3.9271813342815785,
+    6.067372002203008,
+    "unten",
+    0.7261338517664933
+   ],
+   [
+    6.067372002203008,
+    7.054,
+    "halbnah",
+    0.8638777759214518
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 8,
+  "text": "Leute, das fühlt sich nicht richtig an. Das ist Betrug.",
+  "sprecher": "mia",
+  "ort": "schulhof",
+  "dauer": 4.746,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.6226934471076446,
+    "zweier",
+    0.0835074141281279
+   ],
+   [
+    2.6226934471076446,
+    4.746,
+    "unten",
+    0.29704179803636055
+   ]
+  ],
+  "welt_seed": 91747
+ },
+ {
+  "i": 9,
+  "text": "Ich weiß nicht, was wir tun sollen. Ich will niemanden in Schwierigkeiten bringen.",
+  "sprecher": "robin",
+  "ort": "klassenzimmer",
+  "dauer": 5.9,
+  "emotion": "nervoes",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.6052146024101197,
+    "halbnah",
+    0.7691893268764385
+   ],
+   [
+    2.6052146024101197,
+    4.620291393277862,
+    "schulter",
+    0.936118342304367
+   ],
+   [
+    4.620291393277862,
+    5.9,
+    "nah",
+    0.6675425832610619
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 10,
+  "text": "Okay, lasst uns mal in Ruhe darüber reden. Vielleicht gibt es eine Lösung, die für alle passt.",
+  "sprecher": "nex",
+  "ort": "klassenzimmer",
+  "dauer": 7.438,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.138822765434992,
+    "zweier",
+    0.062129464388421374
+   ],
+   [
+    2.138822765434992,
+    4.241259196267082,
+    "schulter",
+    0.8741720218890253
+   ],
+   [
+    4.241259196267082,
+    6.276066969465358,
+    "zweier",
+    0.3519632811312029
+   ],
+   [
+    6.276066969465358,
+    7.438,
+    "halbnah",
+    0.0808455601679181
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 11,
+  "text": "Mia, du machst hier einen riesen Aufstand. Es geht doch nur um ein paar Noten.",
+  "sprecher": "jonas",
+  "ort": "klassenzimmer",
+  "dauer": 6.669,
+  "emotion": "wuetend",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    2.630250313571416,
+    "zweier",
+    0.7358040402088094
+   ],
+   [
+    2.630250313571416,
+    4.793907953776765,
+    "halbnah",
+    0.13175275200566516
+   ],
+   [
+    4.793907953776765,
+    6.669,
+    "schulter",
+    0.9741791956878502
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 12,
+  "text": "Es geht um Ehrlichkeit. Warum können wir nicht fair bleiben?",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 4.746,
+  "emotion": "traurig",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "traurig",
+  "einstellungen": [
+   [
+    0.0,
+    1.8675568531895272,
+    "unten",
+    0.2001189884312753
+   ],
+   [
+    1.8675568531895272,
+    4.746,
+    "zweier",
+    0.8071922450843548
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 13,
+  "text": "Okay, okay. Ich verstehe, was du meinst. Aber die Chance ist einfach zu gut.",
+  "sprecher": "jonas",
+  "ort": "klassenzimmer",
+  "dauer": 6.285,
+  "emotion": "nervoes",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "nervoes",
+  "einstellungen": [
+   [
+    0.0,
+    2.6447481962992825,
+    "schulter",
+    0.8038506845257861
+   ],
+   [
+    2.6447481962992825,
+    4.861681818227509,
+    "unten",
+    0.9462991986732173
+   ],
+   [
+    4.861681818227509,
+    6.285,
+    "nah",
+    0.8853126242735075
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 14,
+  "text": "Okay, ich hab eine Idee. Robin, gib das Handy ab, aber wir bereiten uns trotzdem gut vor. So machen wir keinen Betrug, aber wir nutzen die Chance.",
+  "sprecher": "nex",
+  "ort": "klassenzimmer",
+  "dauer": 11.285,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    1.619433174233556,
+    "nah",
+    0.2728258100908353
+   ],
+   [
+    1.619433174233556,
+    4.111040924173441,
+    "unten",
+    0.3115260403387776
+   ],
+   [
+    4.111040924173441,
+    6.082139731599271,
+    "schulter",
+    0.03075364943729819
+   ],
+   [
+    6.082139731599271,
+    8.202329668826835,
+    "zweier",
+    0.035006782713450146
+   ],
+   [
+    8.202329668826835,
+    11.285,
+    "unten",
+    0.7779088912001656
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 15,
+  "text": "Das klingt fair. Danke, Nex.",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 2.823,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.823,
+    "schulter",
+    0.26598490869613045
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 16,
+  "text": "Okay, ich geb das Handy ab. Und Jonas, du kannst deine Noten selbst verbessern.",
+  "sprecher": "robin",
+  "ort": "klassenzimmer",
+  "dauer": 6.285,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    2.2582086619759756,
+    "zweier",
+    0.20229941653999106
+   ],
+   [
+    2.2582086619759756,
+    4.0359081727989174,
+    "schulter",
+    0.5552450634155673
+   ],
+   [
+    4.0359081727989174,
+    6.285,
+    "unten",
+    0.40209617649441076
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 17,
+  "text": "Okay, okay. Ihr habt recht. Ich wollte nur nicht, dass wir die Chance verpassen.",
+  "sprecher": "jonas",
+  "ort": "klassenzimmer",
+  "dauer": 6.285,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    1.9036317499152766,
+    "zweier",
+    0.21096877887667398
+   ],
+   [
+    1.9036317499152766,
+    4.512659584150553,
+    "schulter",
+    0.061688125709023045
+   ],
+   [
+    4.512659584150553,
+    6.285,
+    "nah",
+    0.5604076483427685
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 18,
+  "text": "Wartet! Schaut mal hier. Jonas, deine App war zuletzt geöffnet. Du hast das Handy absichtlich verloren, oder?",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 7.438,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "fragen",
+  "einstellungen": [
+   [
+    0.0,
+    2.39912230375257,
+    "zweier",
+    0.2129560849970037
+   ],
+   [
+    2.39912230375257,
+    4.886238111421231,
+    "schulter",
+    0.5284879371521428
+   ],
+   [
+    4.886238111421231,
+    7.438,
+    "halbnah",
+    0.443365712796725
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 19,
+  "text": "Äh... okay, vielleicht. Aber ich wollte doch nur helfen.",
+  "sprecher": "jonas",
+  "ort": "klassenzimmer",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "erklaeren",
+  "einstellungen": [
+   [
+    0.0,
+    2.587499322497946,
+    "unten",
+    0.03649992225658916
+   ],
+   [
+    2.587499322497946,
+    4.362,
+    "halbnah",
+    0.5365498890770748
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 20,
+  "text": "Das ist ja mal dreist, Bruder. Mia, du hast es wieder mal durchschaut.",
+  "sprecher": "nex",
+  "ort": "klassenzimmer",
+  "dauer": 5.9,
+  "emotion": "wuetend",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "diskutieren",
+  "einstellungen": [
+   [
+    0.0,
+    2.0042576319152983,
+    "halbnah",
+    0.8154740801545443
+   ],
+   [
+    2.0042576319152983,
+    4.164822776571917,
+    "schulter",
+    0.05908699299226716
+   ],
+   [
+    4.164822776571917,
+    5.9,
+    "unten",
+    0.28829036567486255
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 21,
+  "text": "Ehrlich jetzt? Ich will nur, dass wir fair bleiben.",
+  "sprecher": "mia",
+  "ort": "klassenzimmer",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "sprechen",
+  "einstellungen": [
+   [
+    0.0,
+    1.7058431760021642,
+    "nah",
+    0.6315682282063657
+   ],
+   [
+    1.7058431760021642,
+    4.362,
+    "zweier",
+    0.7008214346386094
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 22,
+  "text": "Und jetzt bereiten wir uns alle fair vor. Keine Lösungen, keine Betrug.",
+  "sprecher": "robin",
+  "ort": "klassenzimmer",
+  "dauer": 5.515,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "zeigen",
+  "einstellungen": [
+   [
+    0.0,
+    2.1024911808041797,
+    "halbnah",
+    0.38478865304211995
+   ],
+   [
+    2.1024911808041797,
+    4.1498758074726725,
+    "zweier",
+    0.7161283634602351
+   ],
+   [
+    4.1498758074726725,
+    5.515,
+    "nah",
+    0.2556791189060136
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 23,
+  "text": "Jonas bekommt Ärger von der Schule, aber die Gruppe besteht die Klausur fair. Was hättet ihr getan?",
+  "sprecher": "erzaehler",
+  "ort": "klassenzimmer",
+  "dauer": 7.438,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    1.846356332515698,
+    "vogel",
+    0.16111711861575184
+   ],
+   [
+    1.846356332515698,
+    4.047968905500247,
+    "zweier",
+    0.3388084917474602
+   ],
+   [
+    4.047968905500247,
+    6.053263990313926,
+    "fahrt",
+    0.9229090669120033
+   ],
+   [
+    6.053263990313926,
+    7.438,
+    "totale",
+    0.4289364942477536
+   ]
+  ],
+  "welt_seed": 92300
+ },
+ {
+  "i": 24,
+  "text": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+  "sprecher": "erzaehler",
+  "ort": "klassenzimmer",
+  "dauer": 4.362,
+  "emotion": "neutral",
+  "besetzung": [
+   "nex",
+   "robin",
+   "jonas",
+   "mia"
+  ],
+  "stimmung": "spannung",
+  "anim": "stehen",
+  "einstellungen": [
+   [
+    0.0,
+    2.416947723557719,
+    "fahrt",
+    0.1950380902253479
+   ],
+   [
+    2.416947723557719,
+    4.362,
+    "zweier",
+    0.23236743570571028
+   ]
+  ],
+  "welt_seed": 92300
+ }
+]

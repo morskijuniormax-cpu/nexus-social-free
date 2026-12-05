@@ -1,0 +1,149 @@
+{
+ "id": "20261205-060347-robin-findet-ein-handy-mit-offener",
+ "thema": "Robin findet ein Handy mit offener Klausur-Lösung. Abgeben oder benutzen? Die Freunde sind sich überhaupt nicht einig.",
+ "kategorie": "Moralische Entscheidung",
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "jonas",
+  "mia"
+ ],
+ "start": 1796450627.0172079,
+ "zustand": "fertig",
+ "drehbuch_id": "f5e00e62f7",
+ "stufen": {
+  "skript": {
+   "start": 1796450627.5816138,
+   "dauer_s": 0.0,
+   "woerter": 313,
+   "quelle": "werkstatt",
+   "drehbuch_id": "f5e00e62f7",
+   "werkstatt": {
+    "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+    "plan_s": 409.3,
+    "dialog_s": 858.1,
+    "lektorat_s": 735.0,
+    "wiederholungen_entfernt": 0,
+    "ueberarbeitung_s": 1273.8,
+    "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+   },
+   "pruef_fehler": []
+  },
+  "szenen": {
+   "start": 1796451033.7249014,
+   "dauer_s": 0.0,
+   "einstellungen": 25,
+   "bildquelle": "welt",
+   "verlaengert": 0
+  },
+  "untertitel": {
+   "start": 1796451033.7261941,
+   "dauer_s": 0.0,
+   "einblendungen": 107
+  },
+  "audio": {
+   "start": 1796451033.7277255,
+   "dauer_s": 9.9
+  },
+  "render": {
+   "start": 1796451043.6645727,
+   "dauer_s": 37.4,
+   "render_s": 37.4,
+   "einstellungen": 25,
+   "preset": "veryfast"
+  },
+  "qualitaet": {
+   "start": 1796451081.1038382,
+   "dauer_s": 4.5,
+   "bestanden": true,
+   "versuch": 1
+  }
+ },
+ "fortschritt": {
+  "render": 100
+ },
+ "datei": "/home/runner/work/nexus-social-free/nexus-social-free/studio_data/fertig/20261205-060347-robin-findet-ein-handy-mit-offener.mp4",
+ "gesamt_s": 458.6,
+ "dauer_video_s": 117.6,
+ "stimme_teile": [
+  {
+   "teil": 0,
+   "audio_s": 13.5,
+   "synth_s": 197.5,
+   "modell_laden_s": 7.7
+  },
+  {
+   "teil": 7,
+   "audio_s": 16.0,
+   "synth_s": 166.9,
+   "modell_laden_s": 16.7
+  },
+  {
+   "teil": 5,
+   "audio_s": 11.8,
+   "synth_s": 172.0,
+   "modell_laden_s": 18.5
+  },
+  {
+   "teil": 6,
+   "audio_s": 19.3,
+   "synth_s": 185.8,
+   "modell_laden_s": 20.1
+  },
+  {
+   "teil": 2,
+   "audio_s": 12.1,
+   "synth_s": 182.9,
+   "modell_laden_s": 20.8
+  },
+  {
+   "teil": 4,
+   "audio_s": 14.2,
+   "synth_s": 117.0,
+   "modell_laden_s": 15.2
+  },
+  {
+   "teil": 3,
+   "audio_s": 12.7,
+   "synth_s": 199.2,
+   "modell_laden_s": 21.1
+  },
+  {
+   "teil": 1,
+   "audio_s": 9.6,
+   "synth_s": 127.1,
+   "modell_laden_s": 16.6
+  }
+ ],
+ "bild_teile": [
+  {
+   "teil": 0,
+   "bilder": 1097,
+   "render_s": 211.9,
+   "s_pro_bild_wand": 0.193,
+   "prozesse": 4
+  },
+  {
+   "teil": 3,
+   "bilder": 1039,
+   "render_s": 309.2,
+   "s_pro_bild_wand": 0.298,
+   "prozesse": 4
+  },
+  {
+   "teil": 1,
+   "bilder": 1112,
+   "render_s": 287.9,
+   "s_pro_bild_wand": 0.259,
+   "prozesse": 4
+  },
+  {
+   "teil": 2,
+   "bilder": 1038,
+   "render_s": 214.7,
+   "s_pro_bild_wand": 0.207,
+   "prozesse": 4
+  }
+ ]
+}

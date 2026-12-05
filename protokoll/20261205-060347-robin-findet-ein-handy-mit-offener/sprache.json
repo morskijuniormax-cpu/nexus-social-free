@@ -1,0 +1,270 @@
+{
+ "saetze": [
+  {
+   "text": "Robin hat ein Handy gefunden – mit allen Klausurlösungen!",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 0,
+   "t0": 0.15,
+   "t1": 3.501,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Boah, schaut mal, was ich gefunden habe! Da sind alle Lösungen drauf!",
+   "sprecher": "robin",
+   "emotion": "aufgeregt",
+   "beitrag": 1,
+   "t0": 3.821,
+   "t1": 7.991,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Das ist ja krass. Was machen wir jetzt damit?",
+   "sprecher": "nex",
+   "emotion": "neutral",
+   "beitrag": 2,
+   "t0": 8.311,
+   "t1": 10.802,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Das könnte uns echt helfen, aber... wir sollten vorsichtig sein.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 3,
+   "t0": 11.122,
+   "t1": 14.574,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Warum hat jemand die Lösungen auf einem Handy liegen lassen?",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 4,
+   "t0": 14.894,
+   "t1": 17.907,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Vielleicht hat jemand sie verloren? Soll ich das Handy abgeben?",
+   "sprecher": "robin",
+   "emotion": "nervoes",
+   "beitrag": 5,
+   "t0": 18.227,
+   "t1": 21.431,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Also, ich will fair bleiben, aber die Lösungen sind ja schon da...",
+   "sprecher": "nex",
+   "emotion": "neutral",
+   "beitrag": 6,
+   "t0": 21.751,
+   "t1": 25.167,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Nex, du willst doch auch bessere Noten, oder? Stell dir vor, was wir damit machen könnten.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 7,
+   "t0": 25.487,
+   "t1": 30.155,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Leute, das fühlt sich nicht richtig an. Das ist Betrug.",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 8,
+   "t0": 30.475,
+   "t1": 33.819,
+   "ok": true,
+   "ort": "schulhof"
+  },
+  {
+   "text": "Ich weiß nicht, was wir tun sollen. Ich will niemanden in Schwierigkeiten bringen.",
+   "sprecher": "robin",
+   "emotion": "nervoes",
+   "beitrag": 9,
+   "t0": 34.139,
+   "t1": 38.236,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Okay, lasst uns mal in Ruhe darüber reden. Vielleicht gibt es eine Lösung, die für alle passt.",
+   "sprecher": "nex",
+   "emotion": "neutral",
+   "beitrag": 10,
+   "t0": 38.556,
+   "t1": 43.409,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Mia, du machst hier einen riesen Aufstand. Es geht doch nur um ein paar Noten.",
+   "sprecher": "jonas",
+   "emotion": "wuetend",
+   "beitrag": 11,
+   "t0": 43.729,
+   "t1": 47.952,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Es geht um Ehrlichkeit. Warum können wir nicht fair bleiben?",
+   "sprecher": "mia",
+   "emotion": "traurig",
+   "beitrag": 12,
+   "t0": 48.272,
+   "t1": 51.945,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Okay, okay. Ich verstehe, was du meinst. Aber die Chance ist einfach zu gut.",
+   "sprecher": "jonas",
+   "emotion": "nervoes",
+   "beitrag": 13,
+   "t0": 52.265,
+   "t1": 57.634,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Okay, ich hab eine Idee. Robin, gib das Handy ab, aber wir bereiten uns trotzdem gut vor. So machen wir keinen Betrug, aber wir nutzen die Chance.",
+   "sprecher": "nex",
+   "emotion": "neutral",
+   "beitrag": 14,
+   "t0": 57.954,
+   "t1": 66.813,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Das klingt fair. Danke, Nex.",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 15,
+   "t0": 67.133,
+   "t1": 69.582,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Okay, ich geb das Handy ab. Und Jonas, du kannst deine Noten selbst verbessern.",
+   "sprecher": "robin",
+   "emotion": "neutral",
+   "beitrag": 16,
+   "t0": 69.902,
+   "t1": 74.717,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Okay, okay. Ihr habt recht. Ich wollte nur nicht, dass wir die Chance verpassen.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 17,
+   "t0": 75.037,
+   "t1": 79.591,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Wartet! Schaut mal hier. Jonas, deine App war zuletzt geöffnet. Du hast das Handy absichtlich verloren, oder?",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 18,
+   "t0": 79.911,
+   "t1": 87.644,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Äh... okay, vielleicht. Aber ich wollte doch nur helfen.",
+   "sprecher": "jonas",
+   "emotion": "neutral",
+   "beitrag": 19,
+   "t0": 87.964,
+   "t1": 92.499,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Das ist ja mal dreist, Bruder. Mia, du hast es wieder mal durchschaut.",
+   "sprecher": "nex",
+   "emotion": "wuetend",
+   "beitrag": 20,
+   "t0": 92.819,
+   "t1": 96.929,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Ehrlich jetzt? Ich will nur, dass wir fair bleiben.",
+   "sprecher": "mia",
+   "emotion": "neutral",
+   "beitrag": 21,
+   "t0": 97.249,
+   "t1": 100.169,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Und jetzt bereiten wir uns alle fair vor. Keine Lösungen, keine Betrug.",
+   "sprecher": "robin",
+   "emotion": "neutral",
+   "beitrag": 22,
+   "t0": 100.489,
+   "t1": 105.502,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Jonas bekommt Ärger von der Schule, aber die Gruppe besteht die Klausur fair. Was hättet ihr getan?",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 23,
+   "t0": 105.822,
+   "t1": 112.712,
+   "ok": true,
+   "ort": "klassenzimmer"
+  },
+  {
+   "text": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+   "sprecher": "erzaehler",
+   "emotion": "neutral",
+   "beitrag": 23,
+   "t0": 112.712,
+   "t1": 116.791,
+   "ok": true,
+   "ort": "klassenzimmer"
+  }
+ ],
+ "dauer_s": 116.79,
+ "stimme": "NEXUS-Erzähler (Qwen3, fest)",
+ "neu_generiert": [],
+ "referenzen": {
+  "erzaehler/neutral": "fest:stimme/C_voicedesign_erzaehler.mp3",
+  "robin/aufgeregt": "bank:robin_aufgeregt@982eda0",
+  "nex/neutral": "bank:nex_a_neutral@982eda0",
+  "jonas/neutral": "bank:jonas_neutral@982eda0",
+  "mia/neutral": "bank:mia_neutral@982eda0",
+  "robin/nervoes": "bank:robin_nervoes@982eda0",
+  "jonas/wuetend": "bank:jonas_wuetend@982eda0",
+  "mia/traurig": "bank:mia_traurig@982eda0",
+  "jonas/nervoes": "bank:jonas_nervoes@982eda0",
+  "robin/neutral": "bank:robin_neutral@982eda0",
+  "nex/wuetend": "bank:nex_a_wuetend@982eda0"
+ }
+}

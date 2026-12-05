@@ -1,0 +1,145 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,0,0,1,6,3,2,80,80,430,1
+Style: Name,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00141414,&H8C000000,-1,0,0,0,100,100,1,0,1,5,2,2,80,80,560,1
+Style: Titel,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00141414,&HB4000000,-1,0,0,0,100,100,0,0,3,18,0,8,70,70,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.10,0:00:03.20,Titel,,0,0,0,,{\fad(200,300)}Handy gefunden – Lösungen für alle?
+Dialogue: 2,0:00:00.15,0:00:01.31,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}Robin {\k23}hat {\k23}ein {\k35\1c&H0000E1FF&\fs90}Handy{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:01.31,0:00:02.52,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k52}gefunden {\k12}– {\k23}mit {\k35}allen
+Dialogue: 2,0:00:02.52,0:00:03.50,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k98\1c&H0000E1FF&\fs90}Klausurlösungen!{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:03.82,0:00:07.99,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:03.82,0:00:04.89,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}Boah, {\k42}schaut {\k30}mal,
+Dialogue: 2,0:00:04.89,0:00:06.26,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}was {\k24}ich {\k54}gefunden {\k36}habe!
+Dialogue: 2,0:00:06.26,0:00:07.57,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}Da {\k30}sind {\k30}alle {\k54}Lösungen
+Dialogue: 2,0:00:07.57,0:00:07.99,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}drauf!
+Dialogue: 1,0:00:08.31,0:00:10.80,Name,,0,0,0,,{\fad(60,60)\1c&H001D7FF0&}NEX
+Dialogue: 2,0:00:08.31,0:00:09.29,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Das {\k22}ist {\k16}ja {\k38}krass.
+Dialogue: 2,0:00:09.29,0:00:10.42,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Was {\k38}machen {\k22}wir {\k32}jetzt
+Dialogue: 2,0:00:10.42,0:00:10.80,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k38}damit?
+Dialogue: 1,0:00:11.12,0:00:14.57,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:11.12,0:00:12.18,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k21}Das {\k37}könnte {\k21}uns {\k27}echt
+Dialogue: 2,0:00:12.18,0:00:13.03,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}helfen, {\k42}aber...
+Dialogue: 2,0:00:13.03,0:00:14.26,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k21}wir {\k42}sollten {\k58}vorsichtig
+Dialogue: 2,0:00:14.26,0:00:14.57,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k32}sein.
+Dialogue: 1,0:00:14.89,0:00:17.91,Name,,0,0,0,,{\fad(60,60)\1c&H00E08CB4&}MIA
+Dialogue: 2,0:00:14.89,0:00:15.93,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}Warum {\k20}hat {\k35}jemand {\k20}die
+Dialogue: 2,0:00:15.93,0:00:16.87,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}Lösungen {\k20}auf {\k30}einem
+Dialogue: 2,0:00:16.87,0:00:17.91,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30\1c&H0000E1FF&\fs90}Handy{\1c&H00FFFFFF&\fs78} {\k35}liegen {\k40}lassen?
+Dialogue: 1,0:00:18.23,0:00:21.43,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:18.23,0:00:19.33,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k55}Vielleicht {\k20}hat {\k35}jemand
+Dialogue: 2,0:00:19.33,0:00:20.03,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}sie {\k50}verloren?
+Dialogue: 2,0:00:20.03,0:00:20.98,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k25}Soll {\k20}ich {\k20}das {\k30\1c&H0000E1FF&\fs90}Handy{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:20.98,0:00:21.43,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k45}abgeben?
+Dialogue: 1,0:00:21.75,0:00:25.17,Name,,0,0,0,,{\fad(60,60)\1c&H001D7FF0&}NEX
+Dialogue: 2,0:00:21.75,0:00:22.77,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Also, {\k20}ich {\k25}will {\k25}fair
+Dialogue: 2,0:00:22.77,0:00:23.69,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k46}bleiben, {\k25}aber {\k20}die
+Dialogue: 2,0:00:23.69,0:00:24.86,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k46}Lösungen {\k25}sind {\k15}ja {\k31}schon
+Dialogue: 2,0:00:24.86,0:00:25.17,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}da...
+Dialogue: 1,0:00:25.49,0:00:30.16,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:25.49,0:00:26.51,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}Nex, {\k15}du {\k36}willst {\k26}doch
+Dialogue: 2,0:00:26.51,0:00:27.54,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}auch {\k41}bessere {\k36}Noten,
+Dialogue: 2,0:00:27.54,0:00:28.62,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}oder? {\k31}Stell {\k21}dir {\k26}vor,
+Dialogue: 2,0:00:28.62,0:00:29.69,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k21}was {\k21}wir {\k31}damit {\k36}machen
+Dialogue: 2,0:00:29.69,0:00:30.16,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k46}könnten.
+Dialogue: 1,0:00:30.48,0:00:33.82,Name,,0,0,0,,{\fad(60,60)\1c&H00E08CB4&}MIA
+Dialogue: 2,0:00:30.48,0:00:31.79,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}Leute, {\k24}das {\k36}fühlt {\k30}sich
+Dialogue: 2,0:00:31.79,0:00:32.86,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}nicht {\k48}richtig {\k24}an.
+Dialogue: 2,0:00:32.86,0:00:33.82,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}Das {\k24}ist {\k48\1c&H0000E1FF&\fs90}Betrug.{\1c&H00FFFFFF&\fs78}
+Dialogue: 1,0:00:34.14,0:00:38.24,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:00:34.14,0:00:34.93,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}Ich {\k25}weiß {\k35}nicht,
+Dialogue: 2,0:00:34.93,0:00:35.92,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}was {\k20}wir {\k20}tun {\k39}sollen.
+Dialogue: 2,0:00:35.92,0:00:37.00,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}Ich {\k25}will {\k49}niemanden {\k15}in
+Dialogue: 2,0:00:37.00,0:00:37.79,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k79}Schwierigkeiten
+Dialogue: 2,0:00:37.79,0:00:38.24,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k44}bringen.
+Dialogue: 1,0:00:38.56,0:00:43.41,Name,,0,0,0,,{\fad(60,60)\1c&H001D7FF0&}NEX
+Dialogue: 2,0:00:38.56,0:00:39.58,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Okay, {\k31}lasst {\k20}uns {\k20}mal
+Dialogue: 2,0:00:39.58,0:00:40.75,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k15}in {\k26}Ruhe {\k41}darüber {\k36}reden.
+Dialogue: 2,0:00:40.75,0:00:41.72,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}Vielleicht {\k26}gibt {\k15}es
+Dialogue: 2,0:00:41.72,0:00:42.39,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k26}eine {\k41\1c&H0000E1FF&\fs90}Lösung,{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:00:42.39,0:00:43.41,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k20}die {\k20}für {\k26}alle {\k36}passt.
+Dialogue: 1,0:00:43.73,0:00:47.95,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:43.73,0:00:44.80,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k27}Mia, {\k16}du {\k37}machst {\k27}hier
+Dialogue: 2,0:00:44.80,0:00:46.03,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k32}einen {\k37}riesen {\k53}Aufstand.
+Dialogue: 2,0:00:46.03,0:00:46.94,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k16}Es {\k27}geht {\k27}doch {\k21}nur
+Dialogue: 2,0:00:46.94,0:00:47.95,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k16}um {\k21}ein {\k27}paar {\k37}Noten.
+Dialogue: 1,0:00:48.27,0:00:51.94,Name,,0,0,0,,{\fad(60,60)\1c&H00E08CB4&}MIA
+Dialogue: 2,0:00:48.27,0:00:48.93,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}Es {\k30}geht {\k18}um
+Dialogue: 2,0:00:48.93,0:00:50.08,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k78\1c&H0000E1FF&\fs90}Ehrlichkeit.{\1c&H00FFFFFF&\fs78} {\k36}Warum
+Dialogue: 2,0:00:50.08,0:00:51.40,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}können {\k24}wir {\k36}nicht {\k30}fair
+Dialogue: 2,0:00:51.40,0:00:51.94,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k54}bleiben?
+Dialogue: 1,0:00:52.26,0:00:57.63,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:00:52.26,0:00:53.10,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}Okay, {\k42}okay.
+Dialogue: 2,0:00:53.10,0:00:54.08,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Ich {\k70}verstehe,
+Dialogue: 2,0:00:54.08,0:00:55.12,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}was {\k21}du {\k56}meinst.
+Dialogue: 2,0:00:55.12,0:00:56.52,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k35}Aber {\k28}die {\k49}Chance {\k28}ist
+Dialogue: 2,0:00:56.52,0:00:57.63,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}einfach {\k21}zu {\k35}gut.
+Dialogue: 1,0:00:57.95,0:01:06.81,Name,,0,0,0,,{\fad(60,60)\1c&H001D7FF0&}NEX
+Dialogue: 2,0:00:57.95,0:00:59.10,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}Okay, {\k24}ich {\k24}hab {\k30}eine
+Dialogue: 2,0:00:59.10,0:00:59.88,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}Idee. {\k42}Robin,
+Dialogue: 2,0:00:59.88,0:01:00.97,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}gib {\k24}das {\k36\1c&H0000E1FF&\fs90}Handy{\1c&H00FFFFFF&\fs78} {\k24}ab,
+Dialogue: 2,0:01:00.97,0:01:02.29,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k30}aber {\k24}wir {\k54}bereiten {\k24}uns
+Dialogue: 2,0:01:02.29,0:01:03.38,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k54}trotzdem {\k24}gut {\k30}vor.
+Dialogue: 2,0:01:03.38,0:01:04.64,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}So {\k42}machen {\k24}wir {\k42}keinen
+Dialogue: 2,0:01:04.64,0:01:05.67,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k48\1c&H0000E1FF&\fs90}Betrug,{\1c&H00FFFFFF&\fs78} {\k30}aber {\k24}wir
+Dialogue: 2,0:01:05.67,0:01:06.81,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}nutzen {\k24}die {\k48}Chance.
+Dialogue: 1,0:01:07.13,0:01:09.58,Name,,0,0,0,,{\fad(60,60)\1c&H00E08CB4&}MIA
+Dialogue: 2,0:01:07.13,0:01:08.57,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k34}Das {\k59}klingt {\k51}fair.
+Dialogue: 2,0:01:08.57,0:01:09.58,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k59}Danke, {\k42}Nex.
+Dialogue: 1,0:01:09.90,0:01:14.72,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:01:09.90,0:01:10.99,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36}Okay, {\k24}ich {\k24}geb {\k24}das
+Dialogue: 2,0:01:10.99,0:01:11.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k36\1c&H0000E1FF&\fs90}Handy{\1c&H00FFFFFF&\fs78} {\k24}ab.
+Dialogue: 2,0:01:11.59,0:01:12.25,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k24}Und {\k42}Jonas,
+Dialogue: 2,0:01:12.25,0:01:13.57,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k18}du {\k42}kannst {\k36}deine {\k36}Noten
+Dialogue: 2,0:01:13.57,0:01:14.72,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}selbst {\k72}verbessern.
+Dialogue: 1,0:01:15.04,0:01:19.59,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:01:15.04,0:01:15.71,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k34}Okay, {\k34}okay.
+Dialogue: 2,0:01:15.71,0:01:16.61,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Ihr {\k28}habt {\k39}recht.
+Dialogue: 2,0:01:16.61,0:01:17.85,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Ich {\k39}wollte {\k22}nur {\k39}nicht,
+Dialogue: 2,0:01:17.85,0:01:18.97,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}dass {\k22}wir {\k22}die {\k39}Chance
+Dialogue: 2,0:01:18.97,0:01:19.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k62}verpassen.
+Dialogue: 1,0:01:19.91,0:01:27.64,Name,,0,0,0,,{\fad(60,60)\1c&H00E08CB4&}MIA
+Dialogue: 2,0:01:19.91,0:01:21.25,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}Wartet! {\k49}Schaut {\k28}mal
+Dialogue: 2,0:01:21.25,0:01:22.16,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}hier. {\k49}Jonas,
+Dialogue: 2,0:01:22.16,0:01:23.71,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}deine {\k28}App {\k28}war {\k56}zuletzt
+Dialogue: 2,0:01:23.71,0:01:25.25,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k70}geöffnet. {\k21}Du {\k35}hast {\k28}das
+Dialogue: 2,0:01:25.25,0:01:26.52,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42\1c&H0000E1FF&\fs90}Handy{\1c&H00FFFFFF&\fs78} {\k84}absichtlich
+Dialogue: 2,0:01:26.52,0:01:27.64,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k70}verloren, {\k42}oder?
+Dialogue: 1,0:01:27.96,0:01:32.50,Name,,0,0,0,,{\fad(60,60)\1c&H003C3CE6&}JONAS
+Dialogue: 2,0:01:27.96,0:01:28.92,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k48}Äh... {\k48}okay,
+Dialogue: 2,0:01:28.92,0:01:30.59,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k95}vielleicht. {\k40}Aber {\k32}ich
+Dialogue: 2,0:01:30.59,0:01:31.86,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k56}wollte {\k40}doch {\k32}nur
+Dialogue: 2,0:01:31.86,0:01:32.50,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k64}helfen.
+Dialogue: 1,0:01:32.82,0:01:36.93,Name,,0,0,0,,{\fad(60,60)\1c&H001D7FF0&}NEX
+Dialogue: 2,0:01:32.82,0:01:33.69,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k23}Das {\k23}ist {\k17}ja {\k23}mal
+Dialogue: 2,0:01:33.69,0:01:34.61,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k46}dreist, {\k46}Bruder.
+Dialogue: 2,0:01:34.61,0:01:35.54,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k29}Mia, {\k17}du {\k29}hast {\k17}es
+Dialogue: 2,0:01:35.54,0:01:36.18,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k41}wieder {\k23}mal
+Dialogue: 2,0:01:36.18,0:01:36.93,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k75}durchschaut.
+Dialogue: 1,0:01:37.25,0:01:40.17,Name,,0,0,0,,{\fad(60,60)\1c&H00E08CB4&}MIA
+Dialogue: 2,0:01:37.25,0:01:38.09,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k45}Ehrlich {\k39}jetzt?
+Dialogue: 2,0:01:38.09,0:01:38.88,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k22}Ich {\k28}will {\k28}nur,
+Dialogue: 2,0:01:38.88,0:01:40.17,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}dass {\k22}wir {\k28}fair {\k51}bleiben.
+Dialogue: 1,0:01:40.49,0:01:45.50,Name,,0,0,0,,{\fad(60,60)\1c&H0064D250&}ROBIN
+Dialogue: 2,0:01:40.49,0:01:42.09,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}Und {\k42}jetzt {\k63}bereiten {\k28}wir
+Dialogue: 2,0:01:42.09,0:01:43.41,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}uns {\k35}alle {\k35}fair {\k35}vor.
+Dialogue: 2,0:01:43.41,0:01:44.53,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}Keine {\k70}Lösungen,
+Dialogue: 2,0:01:44.53,0:01:45.50,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k42}keine {\k56\1c&H0000E1FF&\fs90}Betrug.{\1c&H00FFFFFF&\fs78}
+Dialogue: 2,0:01:45.82,0:01:47.20,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k41}Jonas {\k55}bekommt {\k41}Ärger
+Dialogue: 2,0:01:47.20,0:01:48.30,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k28}von {\k28}der {\k55}Schule,
+Dialogue: 2,0:01:48.30,0:01:49.40,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k34}aber {\k28}die {\k48}Gruppe
+Dialogue: 2,0:01:49.40,0:01:50.78,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k55}besteht {\k28}die {\k55}Klausur
+Dialogue: 2,0:01:50.78,0:01:52.23,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k41}fair. {\k28}Was {\k48}hättet {\k28}ihr
+Dialogue: 2,0:01:52.23,0:01:52.71,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k48}getan?
+Dialogue: 2,0:01:52.71,0:01:53.89,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}Was {\k55}hättet {\k31}ihr
+Dialogue: 2,0:01:53.89,0:01:55.46,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k71}gemacht? {\k39}Folg {\k47}NEXUS
+Dialogue: 2,0:01:55.46,0:01:56.79,Sub,,0,0,0,,{\fad(40,30)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}{\k31}für {\k39}mehr {\k63}Storys.
