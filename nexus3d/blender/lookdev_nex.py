@@ -281,10 +281,12 @@ _nt = M_SKIN.node_tree; _b = bsdf_of(M_SKIN)
 _tc = _nt.nodes.new("ShaderNodeTexCoord"); _sep = _nt.nodes.new("ShaderNodeSeparateXYZ")
 _nt.links.new(_tc.outputs["Object"], _sep.inputs["Vector"])
 _mr = _nt.nodes.new("ShaderNodeMapRange")
-_mr.inputs["From Min"].default_value = -0.11; _mr.inputs["From Max"].default_value = -0.19   # unterhalb der Nase
+_mr.inputs["From Min"].default_value = -0.06; _mr.inputs["From Max"].default_value = -0.26   # weicher Übergang unterhalb der Nase
+_mr.interpolation_type = "SMOOTHSTEP"
 _nt.links.new(_sep.outputs["Z"], _mr.inputs["Value"])
 _mr2 = _nt.nodes.new("ShaderNodeMapRange")   # nicht am Hinterkopf (Generated Y: 0 = vorne)
-_mr2.inputs["From Min"].default_value = 0.30; _mr2.inputs["From Max"].default_value = 0.10   # vorne + Seiten, nicht Nacken
+_mr2.inputs["From Min"].default_value = 0.35; _mr2.inputs["From Max"].default_value = 0.0   # vorne + Seiten, nicht Nacken
+_mr2.interpolation_type = "SMOOTHSTEP"
 _nt.links.new(_sep.outputs["Y"], _mr2.inputs["Value"])
 _mul = _nt.nodes.new("ShaderNodeMath"); _mul.operation = "MULTIPLY"
 _nt.links.new(_mr.outputs["Result"], _mul.inputs[0]); _nt.links.new(_mr2.outputs["Result"], _mul.inputs[1])
@@ -295,7 +297,7 @@ _nt.links.new(_mul.outputs[0], _st.inputs[0])
 _nzr = _nt.nodes.new("ShaderNodeMapRange"); _nzr.inputs["From Min"].default_value = 0.35; _nzr.inputs["To Min"].default_value = 0.72
 _nt.links.new(_nz.outputs["Fac"], _nzr.inputs["Value"]); _nt.links.new(_nzr.outputs["Result"], _st.inputs[1])
 _mx = _nt.nodes.new("ShaderNodeMix"); _mx.data_type = "RGBA"
-_mx.inputs[6].default_value = hexrgb(SKIN); _mx.inputs[7].default_value = hexrgb("#4f3626")
+_mx.inputs[6].default_value = hexrgb(SKIN); _mx.inputs[7].default_value = hexrgb("#5c3f2c")
 _nt.links.new(_st.outputs[0], _mx.inputs["Factor"])
 _nt.links.new(_mx.outputs[2], _b.inputs["Base Color"])
 setin(_b, "Roughness", 0.48); setin(_b, "Subsurface Weight", 0.18)
@@ -669,6 +671,21 @@ else:
     sky.air_density = 1.2; sky.dust_density = 0.6
     wn.links.new(sky.outputs["Color"], bg.inputs["Color"]); bg.inputs["Strength"].default_value = 0.32
     LOG["assets"].append("himmel_nishita")
+    out_w = next(n for n in wn.nodes if n.type == "OUTPUT_WORLD")
+    tcg = wn.nodes.new("ShaderNodeTexCoord"); sepg = wn.nodes.new("ShaderNodeSeparateXYZ")
+    wn.links.new(tcg.outputs["Generated"], sepg.inputs["Vector"])
+    mrg = wn.nodes.new("ShaderNodeMapRange"); mrg.inputs["From Min"].default_value = 0.0; mrg.inputs["From Max"].default_value = 0.7
+    wn.links.new(sepg.outputs["Z"], mrg.inputs["Value"])
+    rmp = wn.nodes.new("ShaderNodeValToRGB")
+    rmp.color_ramp.elements[0].color = hexrgb("#d2ecff"); rmp.color_ramp.elements[1].color = hexrgb("#1f6fd6")
+    e_ = rmp.color_ramp.elements.new(0.35); e_.color = hexrgb("#6fb4f2")
+    wn.links.new(mrg.outputs["Result"], rmp.inputs["Fac"])
+    bgc = wn.nodes.new("ShaderNodeBackground"); bgc.inputs["Strength"].default_value = 1.0
+    wn.links.new(rmp.outputs["Color"], bgc.inputs["Color"])
+    lp = wn.nodes.new("ShaderNodeLightPath"); mxs = wn.nodes.new("ShaderNodeMixShader")
+    wn.links.new(lp.outputs["Is Camera Ray"], mxs.inputs["Fac"])
+    wn.links.new(bg.outputs["Background"], mxs.inputs[1]); wn.links.new(bgc.outputs["Background"], mxs.inputs[2])
+    wn.links.new(mxs.outputs[0], out_w.inputs["Surface"])
 # stilisierte Wolken (eigene Geometrie, weich weiß) – sonniger Comic-Himmel wie in der Referenz-Optik
 M_CLOUD = mat("Wolke", "#ffffff", rough=1.0, sss=0.3, emit="#fff6ea", emit_str=0.35)
 for ci_ in range(8):
@@ -691,7 +708,7 @@ link(bpy.data.objects.new("Laternenlicht", lamp)).location = (3.6, 5.0, 3.7)
 
 vs = sc.view_settings
 try:
-    vs.view_transform = "AgX"; vs.look = "AgX - Medium High Contrast"
+    vs.view_transform = "AgX"; vs.look = "AgX - Punchy"
 except Exception as e:
     warn(f"AgX: {e}")
 vs.exposure = 0.15
@@ -741,8 +758,8 @@ try:
     comp = T.nodes.new("CompositorNodeComposite")
     # Luftperspektive: Nebel nach Tiefe (Mist-Pass), leicht blau
     mist_mix = T.nodes.new("CompositorNodeMixRGB"); mist_mix.blend_type = "MIX"
-    mist_mix.inputs[2].default_value = (0.72, 0.82, 0.95, 1)
-    mm = T.nodes.new("CompositorNodeMath"); mm.operation = "MULTIPLY"; mm.inputs[1].default_value = 0.42
+    mist_mix.inputs[2].default_value = (0.75, 0.87, 1.0, 1)
+    mm = T.nodes.new("CompositorNodeMath"); mm.operation = "MULTIPLY"; mm.inputs[1].default_value = 0.25
     T.links.new(rl.outputs["Mist"], mm.inputs[0]); T.links.new(mm.outputs[0], mist_mix.inputs[0])
     T.links.new(rl.outputs["Image"], mist_mix.inputs[1])
     # dezentes Bloom
