@@ -194,19 +194,27 @@ def main():
     welten = sorted({t["welt"] for t in teile})
     gesamt = sum(len(t["figurbilder"]) for t in teile)
     jobs = max(1, min(a.jobs, len(teile)))
+    G0 = {"totale": 0.3, "untersicht": 0.45, "gruppe": 0.55}
+    def last_von(t):
+        return len(t["figurbilder"]) * G0.get(t["setup"].split("_")[0], 1.0)
+    gesamt_a = sum(last_von(t) for t in teile)
     zuteilung = {}
     rest = jobs
     for wi, w in enumerate(welten):
-        n_w = sum(len(t["figurbilder"]) for t in teile if t["welt"] == w)
-        k = rest - (len(welten) - wi - 1) if wi == len(welten) - 1 else max(1, min(rest - (len(welten) - wi - 1), round(jobs * n_w / max(1, gesamt))))
+        n_w = sum(last_von(t) for t in teile if t["welt"] == w)
+        k = rest - (len(welten) - wi - 1) if wi == len(welten) - 1 else max(1, min(rest - (len(welten) - wi - 1), round(jobs * n_w / max(1, gesamt_a))))
         zuteilung[w] = k; rest -= k
     jid = 0
     for w in welten:
         ids = list(range(jid, jid + zuteilung[w])); jid += zuteilung[w]
         last = {j: 0 for j in ids}
-        for t in sorted([t for t in teile if t["welt"] == w], key=lambda t: -len(t["figurbilder"])):
+        # Aufwand je Einstellung (gemessen in Lauf 3: Halbnah/Zweier ≈ 2× Gruppe, Totale ≈ 0,3×)
+        GEWICHT = {"totale": 0.3, "untersicht": 0.45, "gruppe": 0.55}
+        def aufwand(t):
+            return len(t["figurbilder"]) * GEWICHT.get(t["setup"].split("_")[0], 1.0) + 4
+        for t in sorted([t for t in teile if t["welt"] == w], key=lambda t: -aufwand(t)):
             j = min(last, key=last.get)
-            t["job"] = j; last[j] += len(t["figurbilder"]) + 4
+            t["job"] = j; last[j] += aufwand(t)
     jobs_eff = jid
     platten = sorted({(t["welt"], t["setup"]) for t in teile})
     plan = {"besetzung": cast, "zeilen": zeilen, "env": env, "requisit": requisit, "shots": shots, "teile": teile,

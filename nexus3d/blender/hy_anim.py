@@ -130,7 +130,7 @@ class Regie:
                 return 0.0, 0.0
         welt_w = math.atan2(d.x, -d.y)
         rel = (welt_w - yaw + math.pi) % (2 * math.pi) - math.pi
-        rel = max(-1.25, min(1.25, rel))
+        rel = max(-0.95, min(0.95, rel))
         pitch = -math.atan2(dz, max(0.5, d.length)) * 0.8 if zi != "kamera" else 0.0
         return rel, pitch
 
@@ -295,7 +295,7 @@ class Regie:
             # Rumpf: Drehung zum Ziel, Lehnen, Atmen, Gewicht
             lean = self._mittel(lambda s: (0.035 if self.spricht(k, s) else 0.0) + self.reaktion(k, s)["lehnen"], t) + 0.04 * e_s + (0.08 if g == "haengen" else 0.0)
             roll = 0.025 * math.sin(t * 0.9 + _h(k) * 6)
-            F["rumpf"].rotation_euler = (lean, roll, yaw * 0.28)
+            F["rumpf"].rotation_euler = (lean, roll, yaw * (0.15 if spricht else 0.25))
             atem = 1.0 + 0.012 * math.sin(t * 2 * math.pi / 3.8 + _h(k) * 6)
             F["rumpf"].scale = (1.0, 1.0, atem)
             F["beinR"].rotation_euler = (0, -roll * 0.6, 0)
@@ -305,7 +305,9 @@ class Regie:
             if g == "handy_halten" and self.ziel(k, t) is None:
                 sad = 0.25
             nod = rk["nicken"] + (0.05 * e_s + 0.03 * math.sin(t * 9.0) * e_s if spricht else 0.0)
-            F["kopf"].rotation_euler = (pitch + nod + sad, rk["neigen"] + 0.02 * math.sin(t * 0.7 + 2), yaw * 0.72)
+            # Sprecher wendet sich nur halb ab (Gesicht bleibt für die Kamera sichtbar), Zuhörer drehen sich stärker
+            kfac = 0.42 if spricht else 0.66
+            F["kopf"].rotation_euler = (pitch + nod + sad, rk["neigen"] + 0.02 * math.sin(t * 0.7 + 2), yaw * kfac)
             # Augen: Blick + Blinzeln
             b = self.blinzeln(k, t)
             for eye, bl in zip(F["augen"], F["blick"]):
