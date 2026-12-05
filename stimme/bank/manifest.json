@@ -301,6 +301,156 @@
    "anweisung": "Young friendly German teenager, curious and enthusiastic, natural casual conversation. Emotion: nervous, unsure, hesitant and quiet.",
    "dauer_s": 9.76,
    "synth_s": 74.9
+  },
+  {
+   "rolle": "nex_a",
+   "emotion": "neutral",
+   "datei": "stimme/bank/nex_a_neutral.mp3",
+   "sha256": "d2ee68e7ba37f2851bc174dfb7d7d2fdae19de3f9277baa32f6512e520136ddd",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, warme, lebendige und selbstbewusste Stimme, locker und humorvoll, mittleres bis schnelles Tempo, natürliche Umgangssprache, klare deutsche Aussprache. Stimmung: natürlich, locker, im Gesprächston.",
+   "dauer_s": 8.4,
+   "synth_s": 69.5
+  },
+  {
+   "rolle": "nex_a",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/nex_a_aufgeregt.mp3",
+   "sha256": "cb1def79aa8fb5fe65ec2c77119a408adc31d5720d0891eff02d678f932778e3",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, warme, lebendige und selbstbewusste Stimme, locker und humorvoll, mittleres bis schnelles Tempo, natürliche Umgangssprache, klare deutsche Aussprache. Stimmung: aufgeregt, begeistert, schnell und voller Energie.",
+   "dauer_s": 10.08,
+   "synth_s": 81.2
+  },
+  {
+   "rolle": "nex_a",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/nex_a_wuetend.mp3",
+   "sha256": "6f0640d7f4330889c0f35637984118ef1eef6e76648426a04e0b1fed893aabf4",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, warme, lebendige und selbstbewusste Stimme, locker und humorvoll, mittleres bis schnelles Tempo, natürliche Umgangssprache, klare deutsche Aussprache. Stimmung: wütend, gereizt, laut und scharf.",
+   "dauer_s": 14.16,
+   "synth_s": 114.6
+  },
+  {
+   "rolle": "nex_a",
+   "emotion": "traurig",
+   "datei": "stimme/bank/nex_a_traurig.mp3",
+   "sha256": "ca1d615a0fb276294833cc6812f65722a1bec78bfb53ae14df4798551fd9146d",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, warme, lebendige und selbstbewusste Stimme, locker und humorvoll, mittleres bis schnelles Tempo, natürliche Umgangssprache, klare deutsche Aussprache. Stimmung: traurig, leise, enttäuscht, mit brüchiger Stimme.",
+   "dauer_s": 10.4,
+   "synth_s": 84.7
+  },
+  {
+   "rolle": "nex_a",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/nex_a_nervoes.mp3",
+   "sha256": "1af0d16b1e360d713bf6d6bfdc2cdb0217f6e4a129a274c94faded7c93b04529",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, warme, lebendige und selbstbewusste Stimme, locker und humorvoll, mittleres bis schnelles Tempo, natürliche Umgangssprache, klare deutsche Aussprache. Stimmung: nervös, unsicher, zögerlich und leise.",
+   "dauer_s": 9.2,
+   "synth_s": 74.7
+  },
+  {
+   "rolle": "nex_b",
+   "emotion": "neutral",
+   "datei": "stimme/bank/nex_b_neutral.mp3",
+   "sha256": "8fe2d0821ed07ce015c4576c5ef4b904ec5d32f93552d4a04c4524b5d79f7995",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, etwas raue, coole und lässige Stimme, selbstsicher, leicht frech, mittleres Tempo, Umgangssprache, klare deutsche Aussprache. Stimmung: natürlich, locker, im Gesprächston.",
+   "dauer_s": 8.32,
+   "synth_s": 68.1
+  },
+  {
+   "rolle": "nex_b",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/nex_b_aufgeregt.mp3",
+   "sha256": "b1d3678aff188cdd506389cd4831b5a2fbb0f1b8724168fa9b1ad843e65c2a4f",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, etwas raue, coole und lässige Stimme, selbstsicher, leicht frech, mittleres Tempo, Umgangssprache, klare deutsche Aussprache. Stimmung: aufgeregt, begeistert, schnell und voller Energie.",
+   "dauer_s": 9.52,
+   "synth_s": 76.8
+  },
+  {
+   "rolle": "nex_b",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/nex_b_wuetend.mp3",
+   "sha256": "87e1334ee01d2ae8fdcc0ce0cd5413ddb07d500cee9938b761bdc7108dc9c49f",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, etwas raue, coole und lässige Stimme, selbstsicher, leicht frech, mittleres Tempo, Umgangssprache, klare deutsche Aussprache. Stimmung: wütend, gereizt, laut und scharf.",
+   "dauer_s": 10.32,
+   "synth_s": 82.1
+  },
+  {
+   "rolle": "nex_b",
+   "emotion": "traurig",
+   "datei": "stimme/bank/nex_b_traurig.mp3",
+   "sha256": "2714e47d781921297e2284bb9fbec562d5033f0d975aac63853b69620a5862e9",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, etwas raue, coole und lässige Stimme, selbstsicher, leicht frech, mittleres Tempo, Umgangssprache, klare deutsche Aussprache. Stimmung: traurig, leise, enttäuscht, mit brüchiger Stimme.",
+   "dauer_s": 9.68,
+   "synth_s": 78.3
+  },
+  {
+   "rolle": "nex_b",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/nex_b_nervoes.mp3",
+   "sha256": "3c82de54087f02ae86ab543583cbe0b4e4b775149b754f5242b62880004f0554",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 17 Jahre, etwas raue, coole und lässige Stimme, selbstsicher, leicht frech, mittleres Tempo, Umgangssprache, klare deutsche Aussprache. Stimmung: nervös, unsicher, zögerlich und leise.",
+   "dauer_s": 10.24,
+   "synth_s": 82.2
+  },
+  {
+   "rolle": "nex_c",
+   "emotion": "neutral",
+   "datei": "stimme/bank/nex_c_neutral.mp3",
+   "sha256": "11425bd936502de372c5cd75296ca243d738dbafb85492631e0d390344d83b2c",
+   "text": "Okay, hör zu. Ich war gestern noch kurz beim Bäcker, und auf einmal steht da jemand, den ich seit Jahren nicht gesehen hab. Voll random, oder?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 16 bis 17 Jahre, helle, energiegeladene und freundliche Stimme, schnell und begeistert, witzig, Umgangssprache, klare deutsche Aussprache. Stimmung: natürlich, locker, im Gesprächston.",
+   "dauer_s": 8.72,
+   "synth_s": 67.9
+  },
+  {
+   "rolle": "nex_c",
+   "emotion": "aufgeregt",
+   "datei": "stimme/bank/nex_c_aufgeregt.mp3",
+   "sha256": "75838b7b5ddd1f599c730b36bf2d7ac7d9b931e5a3d3b2dc70d25c694b8288e7",
+   "text": "Nein, warte, das glaubst du mir nicht! Ich hab es echt geschafft! Ohne Spaß, ich bin so happy, ich könnte gerade die ganze Straße umarmen!",
+   "anweisung": "Deutscher Jugendlicher, männlich, 16 bis 17 Jahre, helle, energiegeladene und freundliche Stimme, schnell und begeistert, witzig, Umgangssprache, klare deutsche Aussprache. Stimmung: aufgeregt, begeistert, schnell und voller Energie.",
+   "dauer_s": 10.32,
+   "synth_s": 79.8
+  },
+  {
+   "rolle": "nex_c",
+   "emotion": "wuetend",
+   "datei": "stimme/bank/nex_c_wuetend.mp3",
+   "sha256": "e02e228092ab233e941ecc7c8cba858ba1727127b7cdf43fa3ca3d39d23e5c10",
+   "text": "Sag mal, geht's noch? Du hast mir ins Gesicht gelogen! Ich hab dir vertraut, und du erzählst das einfach allen weiter. Echt jetzt?",
+   "anweisung": "Deutscher Jugendlicher, männlich, 16 bis 17 Jahre, helle, energiegeladene und freundliche Stimme, schnell und begeistert, witzig, Umgangssprache, klare deutsche Aussprache. Stimmung: wütend, gereizt, laut und scharf.",
+   "dauer_s": 9.76,
+   "synth_s": 75.2
+  },
+  {
+   "rolle": "nex_c",
+   "emotion": "traurig",
+   "datei": "stimme/bank/nex_c_traurig.mp3",
+   "sha256": "8b708bf69b713b615b76dd8ed2145f96f886061d4deb3d971545a37f2dea0fca",
+   "text": "Ich dachte wirklich, wir wären Freunde. Weißt du, wie sich das anfühlt? Ich hab die ganze Nacht nicht geschlafen. Ich versteh es einfach nicht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 16 bis 17 Jahre, helle, energiegeladene und freundliche Stimme, schnell und begeistert, witzig, Umgangssprache, klare deutsche Aussprache. Stimmung: traurig, leise, enttäuscht, mit brüchiger Stimme.",
+   "dauer_s": 8.88,
+   "synth_s": 69.7
+  },
+  {
+   "rolle": "nex_c",
+   "emotion": "nervoes",
+   "datei": "stimme/bank/nex_c_nervoes.mp3",
+   "sha256": "343cb1504d3ed8a2a174043663725e4867c0dea13bccb249ae92cadc47a32a9e",
+   "text": "Ähm, also, ich weiß nicht, wie ich das sagen soll. Bitte sei nicht sauer, okay? Ich hab da vielleicht einen kleinen Fehler gemacht.",
+   "anweisung": "Deutscher Jugendlicher, männlich, 16 bis 17 Jahre, helle, energiegeladene und freundliche Stimme, schnell und begeistert, witzig, Umgangssprache, klare deutsche Aussprache. Stimmung: nervös, unsicher, zögerlich und leise.",
+   "dauer_s": 9.44,
+   "synth_s": 73.3
   }
  ]
 }
