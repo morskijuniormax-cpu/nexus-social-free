@@ -1,0 +1,39 @@
+{
+ "engine": "CYCLES",
+ "shots": {
+  "nah": {
+   "sekunden": 573.3,
+   "datei": "cycles_nah.png"
+  },
+  "halbnah": {
+   "sekunden": 508.8,
+   "datei": "cycles_halbnah.png"
+  },
+  "totale": {
+   "sekunden": 319.7,
+   "datei": "cycles_totale.png"
+  },
+  "untersicht": {
+   "sekunden": 275.3,
+   "datei": "cycles_untersicht.png"
+  }
+ },
+ "warnungen": [],
+ "assets": [
+  "hoodie",
+  "hoodie",
+  "jeans",
+  "boden",
+  "weg",
+  "rinde",
+  "holz",
+  "putz",
+  "putz",
+  "putz",
+  "dach",
+  "fels",
+  "himmel"
+ ],
+ "engine_effektiv": "CYCLES",
+ "objekte": 391
+}
