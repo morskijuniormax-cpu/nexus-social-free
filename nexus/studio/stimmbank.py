@@ -53,7 +53,7 @@ def erzeugen(rolle: str, out: Path) -> dict:
     from huggingface_hub import snapshot_download
     from qwen_tts import Qwen3TTSModel
     cfg = figuren()
-    fig = cfg["figuren"][rolle]
+    fig = cfg["figuren"].get(rolle) or cfg.get("stimm_kandidaten", {})[rolle]   # Kandidaten: nur Hörproben zur Freigabe
     typ = fig["stimme"]["typ"]
     out.mkdir(parents=True, exist_ok=True)
     t = time.time()

@@ -75,6 +75,12 @@ def gesicht(spec, ausdruck="normal", px=128, emotion=None, mund_offen=None, auge
     def l(pts, fill, w):
         d.line([p * s for p in pts], fill=fill, width=max(1, int(w * s)))
     dunkel = (30, 30, 30)
+    if spec.get("bartschatten"):   # kurzer Bart/Bartschatten: Haut + Haarfarbe gemischt, Kinn und Kieferlinie
+        hf = _hex(spec["haar"][1])
+        bart = tuple(int(0.72 * h + 0.28 * c) for h, c in zip(haut, hf))
+        d.chord([6 * s, 34 * s, 122 * s, 134 * s], 12, 168, fill=bart)
+        d.rectangle([6 * s, 74 * s, 13 * s, 100 * s], fill=bart); d.rectangle([115 * s, 74 * s, 122 * s, 100 * s], fill=bart)
+        e((50, 90, 78, 99), bart)   # Oberlippe
     # Wangen (bei Wut/Aufregung kräftiger)
     wange = (235, 95, 105) if emotion in ("wuetend", "aufgeregt", "lachen") else (240, 140, 150)
     e((18, 74, 36, 84), wange)
