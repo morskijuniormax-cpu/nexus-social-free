@@ -60,21 +60,23 @@ if MODUS == "platte":
 else:
     B.render_setup(CANVAS, PROZENT, SAMPLES, transparent=True, exposure=W["exposure"])
     B.compositor(mit_nebel=False)
+    # Figuren-Durchgang schlank halten: Welt-Geometrie fliegt raus (Licht kommt von Sonne, Himmel, Flächenlichtern);
+    # in Innenräumen bleiben nur Wände/Decke (unsichtbar für die Kamera) für indirektes Licht.
+    # Schatten fängt nur eine kleine Fläche unter der Gruppe auf.
     mx, my = W["mitte"]
+    RAUM = ("Rueckwand", "Vorderwand", "Rechte_Wand", "Wand_links", "Bruestung", "Sturz", "Decke")
     for o in welt_objekte:
         if o.type in ("LIGHT", "CAMERA"):
             continue
-        if o == W["boden"]:
-            o.is_shadow_catcher = True
-            continue
-        try:
+        if W.get("innen") and o.name.split(".")[0] in RAUM:
             o.visible_camera = False
-        except Exception:
-            pass
-        # weit entfernte Objekte (Wolken, ferne Gebäude) tragen kaum Licht bei → ganz weglassen
-        p = o.matrix_world.translation
-        if math.hypot(p.x - mx, p.y - my) > 45 and o.parent is None and o.type == "MESH":
-            o.hide_render = True
+            continue
+        o.hide_render = True
+    m_boden = W["boden"].data.materials[0] if W["boden"].data.materials else None
+    fang = B.plane("Schattenfaenger", 9.0, 9.0, (mx, my - 0.5, 0.002), m_boden)
+    fang.is_shadow_catcher = True
+    sc_ = bpy.context.scene
+    sc_.cycles.max_bounces = 4; sc_.cycles.diffuse_bounces = 2; sc_.cycles.glossy_bounces = 1
 LOG["aufbau_s"] = round(time.time() - t_aufbau, 1)
 print("AUFBAU", LOG["aufbau_s"], "s", flush=True)
 
@@ -101,16 +103,48 @@ if MODUS == "platte":
         print("PLATTE", s, dt, "s", flush=True)
 else:
     regie = hy_anim.Regie(PLAN, W, F)
+    from bpy_extras.object_utils import world_to_camera_view
+    from mathutils import Vector as V
+    sonne_dir = W["sonne"].matrix_world.to_quaternion() @ V((0, 0, -1))
+    schatten = V((sonne_dir.x, sonne_dir.y)).normalized() * (1.9 / max(0.3, math.tan(math.asin(min(0.99, -sonne_dir.z)))))
+
+    def bereich(cam):
+        pts = []
+        for k in cast:
+            x, y, _ = W["marks"][k]
+            for dx in (-0.75, 0.75):
+                for dy in (-0.75, 0.75):
+                    for z in (0.0, F[k]["kopf_z"] + 0.45):
+                        pts.append(V((x + dx, y + dy, z)))
+            pts.append(V((x + schatten.x, y + schatten.y, 0.0)))
+        xs, ys = [], []
+        for p in pts:
+            c = world_to_camera_view(sc, cam, p)
+            if c.z > 0:
+                xs.append(c.x); ys.append(c.y)
+        if not xs:
+            return (0, 1, 0, 1)
+        m = 0.05
+        return (max(0.0, min(xs) - m), min(1.0, max(xs) + m), max(0.0, min(ys) - m), min(1.0, max(ys) + m))
+
+    sc.render.use_border = True
+    sc.render.use_crop_to_border = False
     for teil in PLAN["teile"]:
         if teil["job"] != JOB or teil["welt"] != WELT:
             continue
         sc.camera = cams[teil["setup"]]
+        b = bereich(sc.camera)
+        sc.render.border_min_x, sc.render.border_max_x, sc.render.border_min_y, sc.render.border_max_y = b
+        LOG.setdefault("bereiche", {})[teil["id"]] = [round(v, 3) for v in b]
+        t_teil = time.time()
         for m in teil["figurbilder"]:
             t = m / PLAN["fps_figur"]
             regie.anwenden(t)
             dt = render(os.path.join(OUT, f"fig_{teil['id']:03d}_{m:05d}.png"))
             LOG["bilder"].append({"teil": teil["id"], "m": m, "s": dt})
-        print("TEIL", teil["id"], teil["setup"], len(teil["figurbilder"]), "Bilder", flush=True)
+        n_ = len(teil["figurbilder"])
+        print("TEIL", teil["id"], teil["setup"], n_, "Bilder", round((time.time() - t_teil) / max(1, n_), 1), "s/Bild",
+              "Bereich", [round(v, 2) for v in b], flush=True)
 
 LOG["gesamt_s"] = round(time.time() - LOG["start"], 1)
 LOG["render_s"] = round(sum(b["s"] for b in LOG["bilder"]), 1)
