@@ -1,0 +1,86 @@
+name: NEXUS Stimmabgleich – Ich-Erzähler nach Referenz A
+
+# Testlauf, nicht Teil der täglichen Pipeline. Erzeugt eigene Stimmkandidaten mit Qwen3-TTS (Apache 2.0, CPU),
+# bearbeitet sie nach (Pausen, Tempo, Tonlage, Klang), misst alle wie die Referenz und sortiert nach Nähe.
+# Keine Referenzaufnahme wird als Vorlage benutzt (kein Klonen). Ergebnisse: Branch "nexus-stimmabgleich".
+# Keine Veröffentlichung.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexus-stimmabgleich
+  cancel-in-progress: true
+
+jobs:
+  erzeugen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        gruppe: [custom, design]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Speicherplatz schaffen
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h / | tail -1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete (CPU-PyTorch, Qwen3-TTS)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          ffmpeg -hide_banner -filters | grep -c rubberband || echo "rubberband fehlt – Ersatzverfahren"
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile huggingface_hub scipy numpy
+      - name: Kandidaten erzeugen und vermessen
+        run: python -m nexus3d.bibliothek.stimmabgleich erzeugen --gruppe ${{ matrix.gruppe }} --out abgleich/${{ matrix.gruppe }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abgleich-${{ matrix.gruppe }}
+          path: abgleich/
+          retention-days: 7
+
+  auswerten:
+    needs: erzeugen
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q scipy numpy
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: abgleich-*
+          path: abgleich
+          merge-multiple: true
+      - name: Rangliste
+        run: |
+          python -m nexus3d.bibliothek.stimmabgleich auswerten --ein abgleich --out ergebnis
+          cat ergebnis/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Ergebnis in Branch nexus-stimmabgleich (anhörbar ohne Download)
+        run: |
+          cp abgleich/*/bericht_*.json ergebnis/ 2>/dev/null || true
+          mkdir -p /tmp/erg && cp -r ergebnis/. /tmp/erg/
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-stimmabgleich
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/erg/. .
+          git add -A
+          git commit -qm "Stimmabgleich Lauf ${{ github.run_number }}"
+          git push -f -q origin nexus-stimmabgleich
