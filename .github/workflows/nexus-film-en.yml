@@ -1,0 +1,188 @@
+name: NEXUS Film EN – erstes englisches Video (Winter)
+
+# Entwicklung (Branch nexus-universe), getrennt von der täglichen Pipeline. Ergebnis nur auf Branch
+# "nexus-film-en". Nichts wird veröffentlicht.
+# ton: englische Stimmen (Qwen3-TTS, feste Stimme je Figur), Wortzeiten (faster-whisper), Mundformen (Rhubarb)
+# render: Maple Street im Winter, 20 Runner parallel; schnitt: Musik, Geräusche, Untertitel, MP4, Prüfung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      film:
+        description: "Filmdatei"
+        default: "nexus3d/film/snowman_alibi.json"
+      ton_lauf:
+        description: "Run-ID mit fertigem Ton (leer = Ton neu erzeugen)"
+        default: ""
+      breite:
+        description: "Renderbreite (Höhe = 16:9 hochkant), Ausgabe immer 1080x1920"
+        default: "810"
+      samples:
+        description: "Cycles-Samples (mit Rauschfilter)"
+        default: "16"
+      probe:
+        description: "Probe: nur jedes N-te Bild (1 = vollständiger Film)"
+        default: "1"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: nexus-film-en
+  cancel-in-progress: false
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+  RHUBARB_URL: https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip
+
+jobs:
+  ton:
+    if: inputs.ton_lauf == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Speicherplatz
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - uses: actions/download-artifact@v4
+        with:
+          name: abgleich-en-design
+          path: roh
+          run-id: 47596113579
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg unzip >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile huggingface_hub scipy numpy faster-whisper
+          curl -fsSL --retry 3 "$RHUBARB_URL" -o rb.zip && unzip -q rb.zip -d rb && ls rb
+      - name: Stimmen, Wortzeiten, Mundformen
+        run: |
+          RB=$(find rb -type f -name rhubarb | head -1); chmod +x "$RB"
+          python -m nexus3d.film.film_ton --film "${{ inputs.film }}" --vorlagen roh --out ton --rhubarb "$PWD/$RB"
+          cat ton/README.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ton
+          path: ton/
+          retention-days: 14
+
+  render:
+    needs: ton
+    if: always() && (needs.ton.result == 'success' || needs.ton.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        teil: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ton
+          path: ton
+          run-id: ${{ inputs.ton_lauf != '' && inputs.ton_lauf || github.run_id }}
+          github-token: ${{ github.token }}
+      - name: Blender aus Cache
+        id: bc
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden
+        if: steps.bc.outputs.cache-hit != 'true'
+        run: mkdir -p blender && curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: Texturen aus Cache
+        id: tx
+        uses: actions/cache/restore@v4
+        with:
+          path: assets
+          key: polyhaven-v1
+      - name: Texturen laden (CC0, Poly Haven)
+        if: steps.tx.outputs.cache-hit != 'true'
+        run: python3 nexus3d/assets_polyhaven.py assets || true
+      - name: Bibliotheken
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq --no-install-recommends \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 >/dev/null && break; sleep 5; done
+      - name: Bilder rendern
+        run: |
+          N=$(python3 -c "import json,math;print(math.ceil(json.load(open('ton/zeilen.json'))['dauer_s']*24))")
+          V=$(( ${{ matrix.teil }} * N / 20 )); B=$(( (${{ matrix.teil }} + 1) * N / 20 ))
+          echo "Bilder $V..$B von $N"
+          ./blender/blender -b --factory-startup -noaudio -P nexus3d/blender/film.py -- --film "${{ inputs.film }}" --zeilen ton/zeilen.json \
+            --figuren nexus/studio/figuren.json --assets assets --out frames --von $V --bis $B \
+            --breite "${{ inputs.breite }}" --samples "${{ inputs.samples }}" --jeder "${{ inputs.probe }}" > blender.txt 2>&1 || true
+          grep -E "BILD|FERTIG|WARNUNG|Error|Traceback" blender.txt | tail -25
+          grep -q "^FERTIG" blender.txt || { tail -80 blender.txt; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.teil }}
+          path: frames/
+          retention-days: 5
+
+  schnitt:
+    needs: [ton, render]
+    if: always() && needs.render.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ton
+          path: ton
+          run-id: ${{ inputs.ton_lauf != '' && inputs.ton_lauf || github.run_id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: frames
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Schnitt, Mischung, Untertitel, Prüfung
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat >/dev/null || sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q numpy pillow
+          mkdir -p ergebnis
+          python3 - <<'PY'
+          import glob, json
+          logs = [json.load(open(p)) for p in glob.glob("frames/log_*.json")]
+          z = [b["s"] for l in logs for b in l["bilder"]]
+          json.dump({"bilder": len(z), "s_pro_bild_mittel": round(sum(z) / max(1, len(z)), 2), "s_pro_bild_max": max(z) if z else None,
+                     "render_s_summe": round(sum(z), 1)}, open("ergebnis/renderzeit.json", "w"), indent=1)
+          PY
+          if [ "${{ inputs.probe }}" = "1" ]; then
+            python3 -m nexus3d.film.film_schnitt --film "${{ inputs.film }}" --ton ton --frames frames --out ergebnis
+          else
+            ls frames/f_*.png | head -400 > liste.txt
+            python3 -c "
+          from PIL import Image
+          fs=[l.strip() for l in open('liste.txt')]; fs=fs[::max(1,len(fs)//30)][:30]
+          w,h=216,384; s=Image.new('RGB',(6*w,((len(fs)+5)//6)*h),'white')
+          [s.paste(Image.open(f).convert('RGB').resize((w,h)),((i%6)*w,(i//6)*h)) for i,f in enumerate(fs)]
+          s.save('ergebnis/probe_kontakt.jpg',quality=85)"
+          fi
+          cp ton/zeilen.json ton/README.md ergebnis/ 2>/dev/null || true
+          cat ergebnis/*.json | head -60 >> "$GITHUB_STEP_SUMMARY"
+      - name: Ergebnis in Branch nexus-film-en
+        if: always()
+        run: |
+          rm -f ergebnis/mix_roh.wav
+          mkdir -p /tmp/erg && cp -r ergebnis/. /tmp/erg/
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-film-en
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/erg/. .
+          git add -A
+          git commit -qm "Film EN Lauf ${{ github.run_number }} (probe=${{ inputs.probe }})"
+          git push -f -q origin nexus-film-en
