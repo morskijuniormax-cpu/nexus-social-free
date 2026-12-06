@@ -158,19 +158,32 @@ def main():
         key = z["sprecher"]
         st = film["besetzung"][key]["stimme"]
         t_syn = time.time()
-        torch.manual_seed(st.get("seed", 11) + z["id"])
-        if st["typ"] == "custom":
-            instr = f"{st['stil']}, {EMOTION_INSTRUCT.get(z['emotion'], 'natural')}"
-            wavs, sr = modell("custom").generate_custom_voice(text=z["text"], language="English", speaker=st["sprecher"], instruct=instr)
-        else:
-            ref, ref_text = vorlagen[key]
-            wavs, sr = modell("base").generate_voice_clone(text=z["text"], language="English", ref_audio=ref, ref_text=ref_text)
-        roh = out / "zeilen" / f"{z['id']:02d}_{key}_roh.wav"
-        sf.write(str(roh), wavs[0], sr)
-        fertig = out / "zeilen" / f"{z['id']:02d}_{key}.wav"
-        tempo = TEMPO.get(key, 1.0)
-        _ffmpeg(["-i", str(roh), "-af", f"atempo={tempo},highpass=f=80", "-ar", str(SR), "-ac", "1", str(fertig)])
-        x = pegel(schneiden(lade_wav(fertig)))
+        # run 13a: one Jonas line came out 11 s long with garbage at the end (TTS runaway). A line may take at
+        # most ~0.5 s per word + 1.3 s; otherwise it is synthesised again with another seed (max 4 tries, the
+        # shortest take wins). Lines that pass on the first try stay exactly as before (same seed).
+        grenze = 0.5 * len(z["text"].split()) + 1.3
+        beste = None
+        for versuch in range(4):
+            torch.manual_seed(st.get("seed", 11) + z["id"] + 1000 * versuch)
+            if st["typ"] == "custom":
+                instr = f"{st['stil']}, {EMOTION_INSTRUCT.get(z['emotion'], 'natural')}"
+                wavs, sr = modell("custom").generate_custom_voice(text=z["text"], language="English", speaker=st["sprecher"], instruct=instr)
+            else:
+                ref, ref_text = vorlagen[key]
+                wavs, sr = modell("base").generate_voice_clone(text=z["text"], language="English", ref_audio=ref, ref_text=ref_text)
+            roh = out / "zeilen" / f"{z['id']:02d}_{key}_roh.wav"
+            sf.write(str(roh), wavs[0], sr)
+            fertig = out / "zeilen" / f"{z['id']:02d}_{key}.wav"
+            tempo = TEMPO.get(key, 1.0)
+            _ffmpeg(["-i", str(roh), "-af", f"atempo={tempo},highpass=f=80", "-ar", str(SR), "-ac", "1", str(fertig)])
+            x = pegel(schneiden(lade_wav(fertig)))
+            d_ = len(x) / SR
+            if beste is None or d_ < beste[0]:
+                beste = (d_, x)
+            if d_ <= grenze:
+                break
+            print(f"ZEILE {z['id']} take {versuch + 1}: {d_:.2f}s > {grenze:.2f}s, new take", flush=True)
+        x = beste[1]
         sf.write(str(fertig), x, SR)
         dauer = len(x) / SR
         eintrag = {"id": z["id"], "sprecher": key, "emotion": z["emotion"], "text": z["text"], "t0": round(t, 3),
