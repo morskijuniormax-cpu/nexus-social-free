@@ -1,66 +1,52 @@
 {
  "saetze": [
-  "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
-  "Kiki, was soll das? Erst redest du nicht mehr mit mir, dann hängst du mit Can rum?",
-  "Digga, ich hab zu tun.",
-  "Zu tun? Mit IHM?",
-  "Robin, chill mal.",
-  "Nein, ich will wissen, was hier läuft!",
-  "Okay, ich hab’s gesehen. Ihr plant was. Ohne mich.",
-  "Und?",
-  "Ich dachte, wir sind ein Team. Aber jetzt vertraust du CAN mehr als mir?",
-  "Ich brauchte jemanden, auf den ich mich verlassen kann.",
-  "Und das bin ich nicht?",
-  "Manchmal muss man Prioritäten setzen, Bruder.",
-  "Prioritäten? Ich will wissen, was los ist!",
-  "Es geht um den Streik. Can ist dabei, weil er nicht kneift.",
-  "Ich würde nicht kneifen! Warum denkst du, ich würde das tun?",
-  "Weil ich dich kenne, Robin. Ich wusste, du würdest dich nicht trauen. Deswegen habe ich Can gefragt.",
-  "Oh... Es geht nicht um mich, oder?",
-  "Es geht um den Plan.",
-  "...Okay. Ich verstehe. Ich... tut mir leid, Can.",
-  "Safe.",
-  "Kann ich helfen? Aber nur, wenn ihr mich wirklich braucht.",
-  "Aber warum hast du mir nichts gesagt? Ich dachte, wir sind Freunde.",
-  "Freunde? Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
-  "Das war einmal! Ich bin nicht immer so!",
-  "Jeder hat seine Grenzen, Robin.",
-  "Und meine sind dir zu unsicher, Kiki?",
-  "Es geht nicht um unsicher. Es geht um Verlässlichkeit.",
-  "Und was, wenn ich beweise, dass ich es kann? Dass ich nicht kneife?",
-  "Dann beweis es. Aber nicht für mich, sondern für dich selbst.",
-  "Wer würde sich in Robins Situation so verhalten? Folg NEXUS für mehr Storys."
+  "Nex ist sauer, weil Robin plötzlich nur noch mit Kiki abhängt – doch die Wahrheit ist anders.",
+  "Digga, Robin, was ist los mit dir? Seit wann bist du so ein Kiki-Fanboy?",
+  "Nex, bitte. Es ist nicht so, wie es aussieht.",
+  "Nex, chill mal. Robin und ich haben einfach Spaß zusammen.",
+  "Spaß? Seit wann macht ihr denn Spaß ohne mich?",
+  "Nex, ich... ich will einfach mal was anderes ausprobieren.",
+  "Ja, Nex. Robin braucht das. Er will sich verbessern.",
+  "Verbessern? Du machst ihn doch nur zum Clown!",
+  "Ich muss wissen, was hier läuft. Ich beobachte die beiden.",
+  "Kiki, ich will echt cool sein, aber ich schaffe es nicht.",
+  "Robin, du bist doch schon cool. Du musst dich nicht verstellen.",
+  "Aber Nex denkt, ich bin langweilig. Ich will nicht, dass er mich für einen Loser hält.",
+  "Nex ist dein bester Freund. Er wird dich nie für einen Loser halten.",
+  "Das reicht! Ich gehe da rein.",
+  "Kiki, was machst du mit Robin? Warum bringst du ihn dazu, sich so zu verstellen?",
+  "Bruder, hör zu. Ich hab Kiki gebeten, Robin zu helfen. Er braucht jemanden, der ihn aus seiner Schüchternheit holt.",
+  "Was? Warum?",
+  "Robin hat mir erzählt, dass er sich unsicher fühlt. Kiki war die perfekte Wahl, um ihm zu helfen.",
+  "Nex, ich mach das wirklich für Robin. Er ist ein guter Kerl.",
+  "Nex, es tut mir leid. Ich wollte dich nicht verletzen.",
+  "Okay, Leute. Tut mir leid. Ich hab das falsch verstanden.",
+  "Alles gut, Nex. Ich verspreche, in Zukunft ehrlicher zu sein.",
+  "Manchmal sind die Dinge nicht so, wie sie scheinen. Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
+  "nex",
+  "robin",
+  "kiki",
+  "nex",
+  "robin",
+  "kiki",
+  "nex",
+  "nex",
   "robin",
   "kiki",
   "robin",
+  "kiki",
+  "nex",
+  "nex",
   "can",
-  "robin",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
-  "robin",
+  "nex",
   "can",
-  "robin",
   "kiki",
   "robin",
-  "kiki",
+  "nex",
   "robin",
-  "kiki",
-  "robin",
-  "can",
-  "robin",
-  "robin",
-  "kiki",
-  "robin",
-  "can",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
   "erzaehler"
  ],
  "orte": [
@@ -70,15 +56,8 @@
   "schulhof",
   "schulhof",
   "schulhof",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
+  "schulhof",
+  "schulhof",
   "wohnzimmer",
   "wohnzimmer",
   "wohnzimmer",
@@ -96,535 +75,722 @@
   "wohnzimmer"
  ],
  "emotionen": [
-  "neutral",
   "aufgeregt",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "wuetend",
+  "wütend",
   "nervoes",
   "neutral",
-  "traurig",
+  "wütend",
+  "nervoes",
   "neutral",
-  "traurig",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "aufgeregt",
-  "neutral",
-  "traurig",
-  "neutral",
-  "neutral",
-  "neutral",
-  "neutral",
-  "aufgeregt",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "traurig",
+  "wütend",
+  "nervoes",
+  "nervoes",
   "neutral",
   "nervoes",
+  "neutral",
+  "wütend",
+  "wütend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
   "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "Eifersucht",
-  "Schulstreik",
   "Freundschaft",
-  "Vertrauen",
-  "Geheimnis",
-  "Plan"
+  "Eifersucht",
+  "Coolsein",
+  "Manipulation",
+  "Ehrlichkeit"
  ],
  "hashtags": [
-  "#freundschaft",
-  "#geheimnis",
-  "#schulstreik",
-  "#eifersucht",
-  "#kiki",
-  "#robin",
-  "#can",
-  "#nexus"
+  "#Freundschaft",
+  "#Eifersucht",
+  "#Lachen",
+  "#Überraschung"
  ],
- "titel": "Kikis geheimes Backup",
- "stimmung": "spannung",
- "beschreibung": "Robin fühlt sich von Kiki ersetzt, als sie Can in ihren Plan einweiht. Doch die Wahrheit ist überraschend. Wer hat recht?",
- "pruef_fehler": [],
- "woerter": 270,
+ "titel": "Robin, Kiki und das große Missverständnis",
+ "stimmung": "lustig",
+ "beschreibung": "Nex ist sauer, weil Robin plötzlich nur noch mit Kiki abhängt. Doch die Wahrheit ist überraschend – und alle lachen am Ende.",
+ "pruef_fehler": [
+  "Hook (Zeile 1) zu lang, höchstens 12 Wörter",
+  "can spricht nur 2 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 262,
  "modus": "story",
  "besetzung": [
+  "nex",
   "robin",
   "kiki",
   "can"
  ],
  "idee": "Seit Kiki einen neuen Kumpel hat, fühlt sich Robin komplett ersetzt und spioniert hinterher.",
  "kategorie": "Eifersucht",
- "plan": "WAHRHEIT: Kiki hat Can als \"Backup\" angeheuert, weil sie wusste, dass Robin bald zu aufgeregt für den geplanten Schulstreik wäre.\n\nMOTIVE:\n- Robin: Will Teil des Streiks sein, aber hat Angst vor Konsequenzen.\n- Kiki: Will den Streik durchziehen, braucht aber jemand Stures als Partner.\n- Can: Will Frieden halten, aber unterstützt Kiki, weil er ihre Gründe versteht.\n\nHOOK: \"Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.\"\n\nKONFLIKT: Robin will wissen, warum Kiki Can vertraut und ihn nicht mehr, während Kiki den Streik plant und Can zwischen beiden vermittelt.\n\nHINWEISE:\n- Kiki: \"Ich brauchte jemanden, auf den ich mich verlassen kann.\" (impliziert, dass sie sich nicht auf Robin verlassen kann)\n- Can: \"Manchmal muss man Prioritäten setzen.\" (impliziert, dass Kiki eine strategische Entscheidung getroffen hat)\n\nFALSCHE_FAEHRTE: Robin denkt, Can will ihn aus der Gruppe drängen, weil er eifersüchtig ist.\n\nESKALATION: Robin folgt Can und Kiki heimlich, findet heraus, dass sie den Schulstreik planen, und denkt, Can will ihn ausschließen.\n\nWENDUNG: Kiki erklärt Robin, dass sie Can nur gebraucht hat, weil sie wusste, dass er nicht wie Robin im letzten Moment kneifen würde.\n\nAUFLOESUNG: \"Ich wusste, du würdest dich nicht trauen, Robin. Deswegen habe ich Can gefragt. Es geht nicht um dich, es geht um den Plan.\" – Kiki\n\nENDE: Robin entschuldigt sich bei Can und bietet an, beim Streik zu helfen – aber nur, wenn er wirklich gebraucht wird.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, wohnzimmer",
- "versuch": 1,
- "dauer_s": 1925.2,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 424.5,
-  "dialog_s": 729.6,
-  "lektorat_s": 515.1,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "plan": "WAHRHEIT: Can hat Kiki heimlich mit Robin verkuppelt, weil er weiß, dass Robin eine Freundin braucht, um aus seiner Schüchternheit herauszukommen. Kiki spielt mit, weil sie Robins Gutgläubigkeit amüsant findet und insgeheim schätzt.\n\nMOTIVE:\n- Nex: Will Robin unterstützen und verstehen, warum er sich verändert hat.\n- Robin: Fühlt sich unsicher und sucht Bestätigung, versteckt aber seine Eifersucht.\n- Kiki: Spielt das Spiel mit Can mit, weil sie Robin mögen gelernt hat.\n- Can: Will Robin helfen, aus seiner Schüchternheit herauszukommen.\n\nHOOK: \"Robin hat 'nen neuen Besten Freund – und Nex ist sauer.\"\n\nKONFLIKT: Nex will Robin zurückgewinnen, Robin will Kikis Anerkennung, Kiki spielt mit, Can hat einen Plan.\n\nHINWEISE:\n- Kiki: \"Du weißt schon, dass ich das nur für dich mache, Robin?\"\n- Can: \"Manchmal braucht man jemanden, der einen aus der Komfortzone schubst.\"\n\nFALSCHE_FAEHRTE: Nex denkt, Kiki will Robin absichtlich von der Gruppe entfernen, weil sie ihn nicht mag.\n\nESKALATION: Nex spioniert den beiden nach und findet sie in einer peinlichen Situation: Robin versucht, cool zu wirken, und scheitert kläglich. Kiki lacht ihn aus, aber auf eine freundliche Art.\n\nWENDUNG: Nex hört zufällig, wie Can mit Kiki über seinen Plan spricht, Robin zu helfen.\n\nAUFLOESUNG: Can: \"Ich wusste, dass Robin jemanden braucht, der ihn aus seiner Schüchternheit holt. Kiki war die perfekte Wahl.\"\n\nENDE: Nex entschuldigt sich bei Kiki und Robin, und alle lachen zusammen. Robin verspricht, in Zukunft ehrlicher zu sein.\n\nSTIMMUNG: lustig\n\nORTE: schulhof, wohnzimmer",
  "id": "3d3dcbd491",
  "bewertungen": [
   {
    "noten": {
-    "hook": 3,
+    "hook": 5,
     "logik": 6,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 3,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 7,
     "ende": 6,
-    "straffheit": 5
+    "straffheit": 7
    },
-   "gesamt": 5.02,
+   "gesamt": 6.2,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 3,
+    "hook": 5,
     "logik": 6,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 3,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 7,
     "ende": 6,
-    "straffheit": 6
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Robin hat 'nen neuen Besten Freund – und Nex ist sauer.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Emotion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Verkrampt? Seit wann bist du verkrampft, Bruder?",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind manchmal zu gestelzt und klingen nicht wie echte Jugendliche.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Pushen? Du machst ihn doch nur zum Affen!",
+     "kriterium": "logik",
+     "problem": "Nex' Argumentation ist unlogisch und passt nicht zu seinem Charakter.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex entdeckt, dass Robin eine neue Freundschaft mit Kiki hat und ist eifersüchtig.",
+    "wer_ist_verantwortlich": "Nex",
+    "motiv": "Eifersucht",
+    "wendung": "Es stellt sich heraus, dass Can Kiki gebeten hat, Robin zu helfen.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex ist eifersüchtig, als Robin eine neue Freundschaft mit Kiki beginnt. Nex spioniert ihnen nach und entdeckt, dass Can Kiki gebeten hat, Robin aus seiner Schüchternheit zu holen. Nex entschuldigt sich und verspricht, in Zukunft aufmerksamer zu sein.",
+   "anweisungen": [
+    "Bessere die Einleitung, um mehr Spannung und Emotionen zu erzeugen.",
+    "Arbeite an den Dialogen, um sie natürlicher und authentischer zu gestalten.",
+    "Entwickle Nex' Charakter weiter, um seine Handlungen und Entscheidungen besser zu erklären.",
+    "Klarere Motivationen und Ziele für die Figuren zu geben, um die Geschichte logischer zu machen.",
+    "Ergänze mehr Konflikte und Herausforderungen, um die Geschichte packender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 325.5
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
    ],
    "code_fehler": [],
-   "code_hinweise": [
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Warum hängt Robin plötzlich nur noch",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und unnatürlich. Nex' Vorwurf kommt abrupt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich kann auch locker sein!",
+     "kriterium": "figuren",
+     "problem": "Robins Versuch, locker zu wirken, ist unplausibel und wirkt gezwungen. Es fehlt eine Vorbereitung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Hey, ihr beiden! Was denkt ihr euch",
+     "kriterium": "dialog",
+     "problem": "Nex' Konfrontation ist zu abrupt und wenig subtil. Es fehlt eine Steigerung der Spannung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Du machst ihn doch nur zum Affen!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist übertrieben und melodramatisch. Nex' Reaktion ist überzogen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Aber warum muss es ausgerechnet Kiki",
+     "kriterium": "logik",
+     "problem": "Nex' Einwand ist unlogisch und wiederholt nur ihre Eifersucht. Es fehlt eine stärkere Begründung.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
     {
      "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „es geht um“"
+     "problem": "Die Szene mit Robin, der umfällt (Zeile 11-13), ist unnötig und lenkt von der Handlung ab.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin verbringt viel Zeit mit Kiki, was Nex eifersüchtig macht.",
+    "wer_ist_verantwortlich": "Nex' Eifersucht löst die Handlung aus, Kiki hilft Robin.",
+    "motiv": "Nex ist eifersüchtig, weil sie Robin an sich haben will. Kiki will Robin helfen, selbstbewusster zu werden. Can will Robin helfen.",
+    "wendung": "Nex entdeckt, dass Kiki Robin hilft, selbstbewusster zu werden, und nicht versucht, ihn zu manipulieren.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex ist eifersüchtig, weil Robin plötzlich viel Zeit mit Kiki verbringt. Nex spioniert die beiden aus und versucht, sie auseinanderzubringen, stellt aber fest, dass Kiki Robin hilft, selbstbewusster zu werden. Am Ende erkennt Nex, dass sie sich missverstanden hat und entschuldigt sich.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um Nex' Eifersucht subtiler zu zeigen. Vermeide direkte Vorwürfe.",
+    "Zeile 11: Lass Robin's Versuch, locker zu wirken, durch eine vorherige Situation motivieren. Zeige, dass er sich unter Druck gesetzt fühlt.",
+    "Zeile 15: Baue eine Steigerung der Spannung vor Nex' Konfrontation auf. Lass sie beobachten, wie Robin und Kiki interagieren, bevor sie eingreift.",
+    "Zeile 25: Reduziere die Dramatik des Dialogs. Lass Nex' Reaktion weniger überzogen wirken.",
+    "Zeile 28: Gib Nex einen spezifischeren Grund für ihre Abneigung gegen Kiki, der über reine Eifersucht hinausgeht.",
+    "Zeile 11-13: Streiche die Szene mit Robin, der umfällt. Sie lenkt von der Handlung ab und fügt nichts zur Charakterentwicklung hinzu."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 505.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.8,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+   ],
+   "code_fehler": [
+    "Hook (Zeile 1) zu lang, höchstens 12 Wörter",
+    "can spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "hook",
+     "problem": "Hook zu lang (16 Wörter)"
     }
    ],
    "maengel": [
     {
      "zeile": 1,
-     "zitat": "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
+     "zitat": "Nex ist sauer, weil Robin plötzlich nur noch mit Kiki abhängt",
      "kriterium": "hook",
-     "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die keine Spannung aufbaut.",
+     "problem": "Die Einleitung ist zu vage und gibt keine klare Richtung für die Geschichte.",
      "schwere": "mittel"
     },
     {
      "zeile": 10,
-     "zitat": "Ich brauchte jemanden, auf den ich mich verlassen kann.",
+     "zitat": "Kiki, was machst du mit Robin? Warum bringst du ihn dazu, sich so zu verstellen?",
      "kriterium": "logik",
-     "problem": "Es ist unklar, warum Kiki nicht mehr mit Robin redet und warum sie Can vertraut.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 23,
-     "zitat": "Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
-     "kriterium": "dialog",
-     "problem": "Der Dialog zwischen Kiki und Robin klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+     "problem": "Nex' Frage an Kiki ist unlogisch, da er bereits weiß, dass Kiki Robin hilft.",
      "schwere": "leicht"
     }
    ],
-   "maengel_unbelegt": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 18,
+     "zitat": "Can (neutral): Bruder, hör zu. Ich hab Kiki gebeten, Robin zu helfen.",
+     "kriterium": "dialog",
+     "problem": "Cans Dialog klingt zu neutral und nicht wie ein echter 18-Jähriger.",
+     "schwere": "mittel"
+    }
+   ],
    "verstaendnis": {
-    "was_ist_passiert": "Robin hat herausgefunden, dass Kiki und Can einen Plan ohne ihn machen.",
-    "wer_ist_verantwortlich": "Kiki und Can",
-    "motiv": "Kiki wollte jemanden, auf den sie sich verlassen kann, und hat Can gefragt, weil sie dachte, Robin würde kneifen.",
+    "was_ist_passiert": "Nex entdeckt, dass Robin sich verstellt, um cooler zu wirken, und dass Kiki ihm dabei hilft.",
+    "wer_ist_verantwortlich": "Robin und Kiki",
+    "motiv": "Robin will cooler wirken und Kiki hilft ihm dabei.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Robin fühlt sich von seinen Freunden Kiki und Can ausgeschlossen, als sie einen Plan ohne ihn machen. Er muss sich beweisen, um wieder ins Team aufgenommen zu werden.",
+   "zusammenfassung": "Nex ist sauer, weil Robin sich von ihm abwendet und stattdessen mit Kiki abhängt. Nex entdeckt, dass Robin sich verstellt, um cooler zu wirken, und dass Kiki ihm dabei hilft. Nex ist zunächst wütend, aber als er erfährt, dass Robin sich unsicher fühlt und Can ihn gebeten hat, ihm zu helfen, versöhnt er sich mit Robin.",
    "anweisungen": [
-    "In Zeile 1: Füge eine überraschende oder Spannung aufbauende Information hinzu, um den Hook zu verbessern.",
-    "In Zeile 10: Kläre das Motiv von Kiki, warum sie nicht mehr mit Robin redet und warum sie Can vertraut.",
-    "In Zeile 23: Überarbeite den Dialog, um ihn natürlicher und passender für 16- bis 18-Jährige zu gestalten."
+    "Zeile 1: Die Einleitung sollte klarer formuliert werden, um die Richtung der Geschichte zu geben.",
+    "Zeile 10: Nex' Frage an Kiki sollte überdacht werden, da sie unlogisch ist.",
+    "Zeile 18: Cans Dialog sollte angepasst werden, um natürlicher zu klingen.",
+    "Die Geschichte könnte mehr Konflikte und Wendungen haben, um sie interessanter zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 404.0
+   "dauer_s": 337.4
   },
   {
    "noten": {
     "hook": 4,
-    "logik": 6,
-    "figuren": 5,
+    "logik": 4,
+    "figuren": 4,
     "konflikt": 6,
     "dialog": 4,
-    "wendung": 6,
-    "ende": 2,
-    "straffheit": 5
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
    },
-   "gesamt": 4.83,
+   "gesamt": 4.71,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 4,
-    "logik": 6,
-    "figuren": 5,
+    "hook": 5,
+    "logik": 4,
+    "figuren": 4,
     "konflikt": 6,
     "dialog": 4,
-    "wendung": 6,
-    "ende": 2,
+    "wendung": 7,
+    "ende": 3,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
    ],
-   "code_fehler": [],
+   "code_fehler": [
+    "Hook (Zeile 1) zu lang, höchstens 12 Wörter",
+    "can spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
    "code_hinweise": [
     {
-     "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „es geht um“"
+     "kriterium": "hook",
+     "problem": "Hook zu lang (16 Wörter)"
     }
    ],
-   "maengel": [],
-   "maengel_unbelegt": [
+   "maengel": [
     {
-     "zeile": 1,
-     "Zitat": "Robin hat Can in der Gruppe nie gemocht",
-     "kriterium": "figuren",
-     "problem": "Diese Information ist irrelevant und wird nicht weiter aufgegriffen. Sie wirkt wie eine unnötige Einleitung.",
+     "zeile": 2,
+     "zitat": "Digga, Robin, was ist los mit dir?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
      "schwere": "leicht"
     },
     {
-     "zeile": 2,
-     "Zitat": "Kiki, was soll das?",
-     "kriterium": "dialog",
-     "problem": "Der Dialog wirkt anfangs sehr abrupt und wenig natürlich. Die Emotionen werden direkt ausgerufen, anstatt durch Handlungen oder subtile Hinweise zu zeigen.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 3,
-     "Zitat": "Digga, ich hab zu tun.",
-     "kriterium": "dialog",
-     "problem": "Die Slang-Ausdrücke wirken unnatürlich und erzwungen. Sie passen nicht zum Gesamtton der Geschichte.",
+     "zeile": 8,
+     "zitat": "Du machst ihn doch nur zum Clown!",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion ist übertrieben und unrealistisch für einen angeblichen besten Freund.",
      "schwere": "mittel"
     },
     {
      "zeile": 12,
-     "Zitat": "Manchmal muss man Prioritäten setzen, Bruder.",
-     "kriterium": "dialog",
-     "problem": "Der Dialog ist oft zu explizit und erklärt zu viel. Die Figuren sagen, was sie fühlen, anstatt es zu zeigen.",
+     "zitat": "Aber Nex denkt, ich bin langweilig.",
+     "kriterium": "figuren",
+     "problem": "Die Motivation von Robin wirkt konstruiert und wenig glaubwürdig. Warum teilt er seine Unsicherheit nicht direkt mit Nex?",
      "schwere": "mittel"
     },
     {
      "zeile": 16,
-     "Zitat": "Weil ich dich kenne, Robin.",
-     "kriterium": "figuren",
-     "problem": "Die Begründung, warum Kiki Robin ausgeschlossen hat, ist zu vage und wenig überzeugend. Es fehlt eine konkrete Situation, die Robins Unzuverlässigkeit beweist.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 23,
-     "Zitat": "Du hast dich das letzte Mal so in die Hose gemacht",
-     "kriterium": "dialog",
-     "problem": "Die Wortwahl ist unpassend und peinlich. Sie wirkt unnötig herabwürdigend und lenkt von der eigentlichen Handlung ab.",
+     "zitat": "Bruder, hör zu. Ich hab Kiki gebeten, Robin zu helfen.",
+     "kriterium": "logik",
+     "problem": "Die Aussage von Can ist plötzlich und ohne Vorbereitung. Warum hat er Kiki gebeten, Robin zu helfen, und warum erst jetzt?",
      "schwere": "schwer"
     },
     {
-     "zeile": 30,
-     "Zitat": "Wer würde sich in Robins Situation so verhalten?",
+     "zeile": 21,
+     "zitat": "Okay, Leute. Tut mir leid. Ich hab das falsch verstanden.",
      "kriterium": "ende",
-     "problem": "Die Frage des Erzählers ist ein billiger Cliffhanger und passt nicht zum Ton der Geschichte. Sie wirkt aufgesetzt und uninspiriert.",
-     "schwere": "schwer"
+     "problem": "Die Auflösung ist abrupt und unbefriedigend. Nex' Entschuldigung wirkt gezwungen und ohne echte Reflexion.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 6,
+     "zitat": "Robin will einfach mal was anderes ausprobieren.",
+     "kriterium": "logik",
+     "problem": "Die Begründung ist schwach und unbefriedigend. Warum will er 'etwas anderes' ausprobieren?",
+     "schwere": "mittel"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Robin ist wütend, weil Kiki Zeit mit Can verbringt und ihn von einem Plan ausschließt.",
-    "wer_ist_verantwortlich": "Kiki hat Robin von dem Plan ausgeschlossen.",
-    "motiv": "Kiki wollte jemanden haben, auf den sie sich verlassen kann, und hat Can gewählt, weil er zuverlässig ist.",
-    "wendung": "Es geht um einen Streik, bei dem Can eine wichtige Rolle spielt.",
+    "was_ist_passiert": "Nex ist eifersüchtig auf die Freundschaft zwischen Robin und Kiki und beobachtet sie heimlich.",
+    "wer_ist_verantwortlich": "Kiki hat die Initiative ergriffen, Robin zu helfen, seine Schüchternheit zu überwinden.",
+    "motiv": "Kiki will Robin helfen, selbstbewusster zu werden, weil er sich unsicher fühlt und Nex ihn langweilig findet.",
+    "wendung": "Nex' Eifersucht basiert auf einem Missverständnis; Kiki hilft Robin tatsächlich.",
     "offene_fragen": [
-     "Was genau ist der Plan im Zusammenhang mit dem Streik?",
-     "Warum hat Kiki Robin in der Vergangenheit als unzuverlässig wahrgenommen?",
-     "Was genau hat Robin getan, dass Kiki ihn als 'in die Hose gemacht' bezeichnet?"
+     "Warum hat Can Kiki gebeten, Robin zu helfen?"
     ]
    },
-   "zusammenfassung": "Robin ist eifersüchtig, weil Kiki Zeit mit Can verbringt und vermutet, dass sie etwas planen. Es stellt sich heraus, dass es um einen Streik geht, bei dem Can eine wichtige Rolle spielt, weil er sich nicht einschüchtern lässt. Robin will beweisen, dass er auch mutig sein kann und helfen möchte.",
+   "zusammenfassung": "Nex ist eifersüchtig, weil Robin viel Zeit mit Kiki verbringt. Es stellt sich heraus, dass Kiki Robin hilft, aus seiner Schüchternheit herauszukommen, da er sich von Nex als langweilig wahrgenommen fühlt. Nex entschuldigt sich, nachdem Can ihm die Situation erklärt hat.",
    "anweisungen": [
-    "Zeile 1: Entferne die Aussage über Robins Abneigung gegen Can. Sie ist irrelevant und lenkt ab.",
-    "Zeile 2-6: Überarbeite den Anfangsdialog, um ihn natürlicher und weniger dramatisch zu gestalten. Zeige Robins Eifersucht durch Handlungen, nicht durch Ausrufe.",
-    "Zeile 3: Ersetze den Slang-Ausdruck 'Digga' durch eine neutralere Formulierung.",
-    "Zeile 16: Gib eine konkrete Situation an, in der Robin sich unzuverlässig gezeigt hat. Das macht Kikis Entscheidung nachvollziehbarer.",
-    "Zeile 23: Ersetze die peinliche Aussage 'in die Hose gemacht' durch eine weniger drastische Formulierung, die die Situation angemessen beschreibt.",
-    "Zeile 30: Entferne die Frage des Erzählers am Ende. Lass die Geschichte mit Robins Entschlossenheit enden, sich zu beweisen.",
-    "Überprüfe den gesamten Dialog auf unnötige Erklärungen und versuche, Emotionen und Informationen durch Handlungen und subtile Hinweise zu vermitteln."
+    "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Vermeide übermäßige Verwendung von 'Digga'.",
+    "Zeile 6: Gib Robin eine stärkere, spezifischere Motivation, sich zu verändern. Was genau will er erreichen?",
+    "Zeile 8: Reduziere Nex' Reaktion. Eine subtilere Eifersucht wäre glaubwürdiger.",
+    "Zeile 12: Lass Robin seine Unsicherheit direkt mit Nex teilen, anstatt sie Kiki zu erzählen.",
+    "Zeile 16: Füge eine Szene hinzu, in der Can erklärt, warum er Kiki gebeten hat, Robin zu helfen. Baue dies in die Geschichte ein, anstatt es einfach zu erwähnen.",
+    "Zeile 21: Gib Nex eine tiefere Reflexion über sein Verhalten und seine Eifersucht. Die Entschuldigung sollte aufrichtiger wirken."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 602.4
+   "dauer_s": 483.6
   }
  ],
+ "dauer_s": 1521.0,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 354.7,
+  "dialog_s": 523.3,
+  "lektorat_s": 487.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 830.3,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 3.5,
-   "logik": 6.0,
+   "hook": 4.0,
+   "logik": 5.0,
    "figuren": 5.5,
    "konflikt": 6.0,
-   "dialog": 5.0,
-   "wendung": 4.5,
-   "ende": 4.0,
-   "straffheit": 5.0
+   "dialog": 4.5,
+   "wendung": 6.5,
+   "ende": 4.5,
+   "straffheit": 6.5
   },
-  "gesamt": 4.93,
+  "gesamt": 5.26,
   "bestanden": false,
-  "entscheidung": "verworfen",
+  "entscheidung": "ueberarbeiten",
   "kombiniert": true,
   "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
   "einzeln": [
    {
     "noten": {
-     "hook": 3,
+     "hook": 4,
      "logik": 6,
-     "figuren": 6,
+     "figuren": 7,
      "konflikt": 6,
-     "dialog": 6,
-     "wendung": 3,
+     "dialog": 5,
+     "wendung": 6,
      "ende": 6,
-     "straffheit": 5
+     "straffheit": 7
     },
-    "gesamt": 5.02,
+    "gesamt": 5.8,
     "bestanden": false,
     "entscheidung": "ueberarbeiten",
     "modell_noten": {
-     "hook": 3,
+     "hook": 5,
      "logik": 6,
-     "figuren": 6,
+     "figuren": 7,
      "konflikt": 6,
-     "dialog": 6,
-     "wendung": 3,
+     "dialog": 5,
+     "wendung": 6,
      "ende": 6,
-     "straffheit": 6
+     "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
     ],
-    "code_fehler": [],
+    "code_fehler": [
+     "Hook (Zeile 1) zu lang, höchstens 12 Wörter",
+     "can spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
     "code_hinweise": [
      {
-      "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „es geht um“"
+      "kriterium": "hook",
+      "problem": "Hook zu lang (16 Wörter)"
      }
     ],
     "maengel": [
      {
       "zeile": 1,
-      "zitat": "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
+      "zitat": "Nex ist sauer, weil Robin plötzlich nur noch mit Kiki abhängt",
       "kriterium": "hook",
-      "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die keine Spannung aufbaut.",
+      "problem": "Die Einleitung ist zu vage und gibt keine klare Richtung für die Geschichte.",
       "schwere": "mittel"
      },
      {
       "zeile": 10,
-      "zitat": "Ich brauchte jemanden, auf den ich mich verlassen kann.",
+      "zitat": "Kiki, was machst du mit Robin? Warum bringst du ihn dazu, sich so zu verstellen?",
       "kriterium": "logik",
-      "problem": "Es ist unklar, warum Kiki nicht mehr mit Robin redet und warum sie Can vertraut.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 23,
-      "zitat": "Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
-      "kriterium": "dialog",
-      "problem": "Der Dialog zwischen Kiki und Robin klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+      "problem": "Nex' Frage an Kiki ist unlogisch, da er bereits weiß, dass Kiki Robin hilft.",
       "schwere": "leicht"
      }
     ],
-    "maengel_unbelegt": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 18,
+      "zitat": "Can (neutral): Bruder, hör zu. Ich hab Kiki gebeten, Robin zu helfen.",
+      "kriterium": "dialog",
+      "problem": "Cans Dialog klingt zu neutral und nicht wie ein echter 18-Jähriger.",
+      "schwere": "mittel"
+     }
+    ],
     "verstaendnis": {
-     "was_ist_passiert": "Robin hat herausgefunden, dass Kiki und Can einen Plan ohne ihn machen.",
-     "wer_ist_verantwortlich": "Kiki und Can",
-     "motiv": "Kiki wollte jemanden, auf den sie sich verlassen kann, und hat Can gefragt, weil sie dachte, Robin würde kneifen.",
+     "was_ist_passiert": "Nex entdeckt, dass Robin sich verstellt, um cooler zu wirken, und dass Kiki ihm dabei hilft.",
+     "wer_ist_verantwortlich": "Robin und Kiki",
+     "motiv": "Robin will cooler wirken und Kiki hilft ihm dabei.",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Robin fühlt sich von seinen Freunden Kiki und Can ausgeschlossen, als sie einen Plan ohne ihn machen. Er muss sich beweisen, um wieder ins Team aufgenommen zu werden.",
+    "zusammenfassung": "Nex ist sauer, weil Robin sich von ihm abwendet und stattdessen mit Kiki abhängt. Nex entdeckt, dass Robin sich verstellt, um cooler zu wirken, und dass Kiki ihm dabei hilft. Nex ist zunächst wütend, aber als er erfährt, dass Robin sich unsicher fühlt und Can ihn gebeten hat, ihm zu helfen, versöhnt er sich mit Robin.",
     "anweisungen": [
-     "In Zeile 1: Füge eine überraschende oder Spannung aufbauende Information hinzu, um den Hook zu verbessern.",
-     "In Zeile 10: Kläre das Motiv von Kiki, warum sie nicht mehr mit Robin redet und warum sie Can vertraut.",
-     "In Zeile 23: Überarbeite den Dialog, um ihn natürlicher und passender für 16- bis 18-Jährige zu gestalten."
+     "Zeile 1: Die Einleitung sollte klarer formuliert werden, um die Richtung der Geschichte zu geben.",
+     "Zeile 10: Nex' Frage an Kiki sollte überdacht werden, da sie unlogisch ist.",
+     "Zeile 18: Cans Dialog sollte angepasst werden, um natürlicher zu klingen.",
+     "Die Geschichte könnte mehr Konflikte und Wendungen haben, um sie interessanter zu gestalten."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 404.0
+    "dauer_s": 337.4
    },
    {
     "noten": {
      "hook": 4,
-     "logik": 6,
-     "figuren": 5,
+     "logik": 4,
+     "figuren": 4,
      "konflikt": 6,
      "dialog": 4,
-     "wendung": 6,
-     "ende": 2,
-     "straffheit": 5
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
     },
-    "gesamt": 4.83,
+    "gesamt": 4.71,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 4,
-     "logik": 6,
-     "figuren": 5,
+     "hook": 5,
+     "logik": 4,
+     "figuren": 4,
      "konflikt": 6,
      "dialog": 4,
-     "wendung": 6,
-     "ende": 2,
+     "wendung": 7,
+     "ende": 3,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
     ],
-    "code_fehler": [],
+    "code_fehler": [
+     "Hook (Zeile 1) zu lang, höchstens 12 Wörter",
+     "can spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
     "code_hinweise": [
      {
-      "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „es geht um“"
+      "kriterium": "hook",
+      "problem": "Hook zu lang (16 Wörter)"
      }
     ],
-    "maengel": [],
-    "maengel_unbelegt": [
+    "maengel": [
      {
-      "zeile": 1,
-      "Zitat": "Robin hat Can in der Gruppe nie gemocht",
-      "kriterium": "figuren",
-      "problem": "Diese Information ist irrelevant und wird nicht weiter aufgegriffen. Sie wirkt wie eine unnötige Einleitung.",
+      "zeile": 2,
+      "zitat": "Digga, Robin, was ist los mit dir?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
       "schwere": "leicht"
      },
      {
-      "zeile": 2,
-      "Zitat": "Kiki, was soll das?",
-      "kriterium": "dialog",
-      "problem": "Der Dialog wirkt anfangs sehr abrupt und wenig natürlich. Die Emotionen werden direkt ausgerufen, anstatt durch Handlungen oder subtile Hinweise zu zeigen.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 3,
-      "Zitat": "Digga, ich hab zu tun.",
-      "kriterium": "dialog",
-      "problem": "Die Slang-Ausdrücke wirken unnatürlich und erzwungen. Sie passen nicht zum Gesamtton der Geschichte.",
+      "zeile": 8,
+      "zitat": "Du machst ihn doch nur zum Clown!",
+      "kriterium": "figuren",
+      "problem": "Nex' Reaktion ist übertrieben und unrealistisch für einen angeblichen besten Freund.",
       "schwere": "mittel"
      },
      {
       "zeile": 12,
-      "Zitat": "Manchmal muss man Prioritäten setzen, Bruder.",
-      "kriterium": "dialog",
-      "problem": "Der Dialog ist oft zu explizit und erklärt zu viel. Die Figuren sagen, was sie fühlen, anstatt es zu zeigen.",
+      "zitat": "Aber Nex denkt, ich bin langweilig.",
+      "kriterium": "figuren",
+      "problem": "Die Motivation von Robin wirkt konstruiert und wenig glaubwürdig. Warum teilt er seine Unsicherheit nicht direkt mit Nex?",
       "schwere": "mittel"
      },
      {
       "zeile": 16,
-      "Zitat": "Weil ich dich kenne, Robin.",
-      "kriterium": "figuren",
-      "problem": "Die Begründung, warum Kiki Robin ausgeschlossen hat, ist zu vage und wenig überzeugend. Es fehlt eine konkrete Situation, die Robins Unzuverlässigkeit beweist.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 23,
-      "Zitat": "Du hast dich das letzte Mal so in die Hose gemacht",
-      "kriterium": "dialog",
-      "problem": "Die Wortwahl ist unpassend und peinlich. Sie wirkt unnötig herabwürdigend und lenkt von der eigentlichen Handlung ab.",
+      "zitat": "Bruder, hör zu. Ich hab Kiki gebeten, Robin zu helfen.",
+      "kriterium": "logik",
+      "problem": "Die Aussage von Can ist plötzlich und ohne Vorbereitung. Warum hat er Kiki gebeten, Robin zu helfen, und warum erst jetzt?",
       "schwere": "schwer"
      },
      {
-      "zeile": 30,
-      "Zitat": "Wer würde sich in Robins Situation so verhalten?",
+      "zeile": 21,
+      "zitat": "Okay, Leute. Tut mir leid. Ich hab das falsch verstanden.",
       "kriterium": "ende",
-      "problem": "Die Frage des Erzählers ist ein billiger Cliffhanger und passt nicht zum Ton der Geschichte. Sie wirkt aufgesetzt und uninspiriert.",
-      "schwere": "schwer"
+      "problem": "Die Auflösung ist abrupt und unbefriedigend. Nex' Entschuldigung wirkt gezwungen und ohne echte Reflexion.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 6,
+      "zitat": "Robin will einfach mal was anderes ausprobieren.",
+      "kriterium": "logik",
+      "problem": "Die Begründung ist schwach und unbefriedigend. Warum will er 'etwas anderes' ausprobieren?",
+      "schwere": "mittel"
      }
     ],
     "verstaendnis": {
-     "was_ist_passiert": "Robin ist wütend, weil Kiki Zeit mit Can verbringt und ihn von einem Plan ausschließt.",
-     "wer_ist_verantwortlich": "Kiki hat Robin von dem Plan ausgeschlossen.",
-     "motiv": "Kiki wollte jemanden haben, auf den sie sich verlassen kann, und hat Can gewählt, weil er zuverlässig ist.",
-     "wendung": "Es geht um einen Streik, bei dem Can eine wichtige Rolle spielt.",
+     "was_ist_passiert": "Nex ist eifersüchtig auf die Freundschaft zwischen Robin und Kiki und beobachtet sie heimlich.",
+     "wer_ist_verantwortlich": "Kiki hat die Initiative ergriffen, Robin zu helfen, seine Schüchternheit zu überwinden.",
+     "motiv": "Kiki will Robin helfen, selbstbewusster zu werden, weil er sich unsicher fühlt und Nex ihn langweilig findet.",
+     "wendung": "Nex' Eifersucht basiert auf einem Missverständnis; Kiki hilft Robin tatsächlich.",
      "offene_fragen": [
-      "Was genau ist der Plan im Zusammenhang mit dem Streik?",
-      "Warum hat Kiki Robin in der Vergangenheit als unzuverlässig wahrgenommen?",
-      "Was genau hat Robin getan, dass Kiki ihn als 'in die Hose gemacht' bezeichnet?"
+      "Warum hat Can Kiki gebeten, Robin zu helfen?"
      ]
     },
-    "zusammenfassung": "Robin ist eifersüchtig, weil Kiki Zeit mit Can verbringt und vermutet, dass sie etwas planen. Es stellt sich heraus, dass es um einen Streik geht, bei dem Can eine wichtige Rolle spielt, weil er sich nicht einschüchtern lässt. Robin will beweisen, dass er auch mutig sein kann und helfen möchte.",
+    "zusammenfassung": "Nex ist eifersüchtig, weil Robin viel Zeit mit Kiki verbringt. Es stellt sich heraus, dass Kiki Robin hilft, aus seiner Schüchternheit herauszukommen, da er sich von Nex als langweilig wahrgenommen fühlt. Nex entschuldigt sich, nachdem Can ihm die Situation erklärt hat.",
     "anweisungen": [
-     "Zeile 1: Entferne die Aussage über Robins Abneigung gegen Can. Sie ist irrelevant und lenkt ab.",
-     "Zeile 2-6: Überarbeite den Anfangsdialog, um ihn natürlicher und weniger dramatisch zu gestalten. Zeige Robins Eifersucht durch Handlungen, nicht durch Ausrufe.",
-     "Zeile 3: Ersetze den Slang-Ausdruck 'Digga' durch eine neutralere Formulierung.",
-     "Zeile 16: Gib eine konkrete Situation an, in der Robin sich unzuverlässig gezeigt hat. Das macht Kikis Entscheidung nachvollziehbarer.",
-     "Zeile 23: Ersetze die peinliche Aussage 'in die Hose gemacht' durch eine weniger drastische Formulierung, die die Situation angemessen beschreibt.",
-     "Zeile 30: Entferne die Frage des Erzählers am Ende. Lass die Geschichte mit Robins Entschlossenheit enden, sich zu beweisen.",
-     "Überprüfe den gesamten Dialog auf unnötige Erklärungen und versuche, Emotionen und Informationen durch Handlungen und subtile Hinweise zu vermitteln."
+     "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Vermeide übermäßige Verwendung von 'Digga'.",
+     "Zeile 6: Gib Robin eine stärkere, spezifischere Motivation, sich zu verändern. Was genau will er erreichen?",
+     "Zeile 8: Reduziere Nex' Reaktion. Eine subtilere Eifersucht wäre glaubwürdiger.",
+     "Zeile 12: Lass Robin seine Unsicherheit direkt mit Nex teilen, anstatt sie Kiki zu erzählen.",
+     "Zeile 16: Füge eine Szene hinzu, in der Can erklärt, warum er Kiki gebeten hat, Robin zu helfen. Baue dies in die Geschichte ein, anstatt es einfach zu erwähnen.",
+     "Zeile 21: Gib Nex eine tiefere Reflexion über sein Verhalten und seine Eifersucht. Die Entschuldigung sollte aufrichtiger wirken."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 602.4
+    "dauer_s": 483.6
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.02",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.83",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“",
-   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „es geht um“"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.71",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
   ],
-  "code_fehler": [],
+  "code_fehler": [
+   "Hook (Zeile 1) zu lang, höchstens 12 Wörter",
+   "can spricht nur 2 Zeilen, nötig mindestens 4"
+  ],
   "code_hinweise": [
    {
-    "kriterium": "straffheit",
-    "problem": "Floskel wiederholt: „es geht um“"
+    "kriterium": "hook",
+    "problem": "Hook zu lang (16 Wörter)"
    }
   ],
   "maengel": [
    {
     "zeile": 1,
-    "zitat": "Robin hat Can in der Gruppe nie gemocht – und heute weiß er warum.",
+    "zitat": "Nex ist sauer, weil Robin plötzlich nur noch mit Kiki abhängt",
     "kriterium": "hook",
-    "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die keine Spannung aufbaut.",
+    "problem": "Die Einleitung ist zu vage und gibt keine klare Richtung für die Geschichte.",
     "schwere": "mittel"
    },
    {
     "zeile": 10,
-    "zitat": "Ich brauchte jemanden, auf den ich mich verlassen kann.",
+    "zitat": "Kiki, was machst du mit Robin? Warum bringst du ihn dazu, sich so zu verstellen?",
     "kriterium": "logik",
-    "problem": "Es ist unklar, warum Kiki nicht mehr mit Robin redet und warum sie Can vertraut.",
+    "problem": "Nex' Frage an Kiki ist unlogisch, da er bereits weiß, dass Kiki Robin hilft.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Digga, Robin, was ist los mit dir?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "zitat": "Du machst ihn doch nur zum Clown!",
+    "kriterium": "figuren",
+    "problem": "Nex' Reaktion ist übertrieben und unrealistisch für einen angeblichen besten Freund.",
     "schwere": "mittel"
    },
    {
-    "zeile": 23,
-    "zitat": "Du hast dich das letzte Mal so in die Hose gemacht, dass ich nicht mehr auf dich zählen konnte.",
-    "kriterium": "dialog",
-    "problem": "Der Dialog zwischen Kiki und Robin klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
-    "schwere": "leicht"
+    "zeile": 12,
+    "zitat": "Aber Nex denkt, ich bin langweilig.",
+    "kriterium": "figuren",
+    "problem": "Die Motivation von Robin wirkt konstruiert und wenig glaubwürdig. Warum teilt er seine Unsicherheit nicht direkt mit Nex?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Bruder, hör zu. Ich hab Kiki gebeten, Robin zu helfen.",
+    "kriterium": "logik",
+    "problem": "Die Aussage von Can ist plötzlich und ohne Vorbereitung. Warum hat er Kiki gebeten, Robin zu helfen, und warum erst jetzt?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Okay, Leute. Tut mir leid. Ich hab das falsch verstanden.",
+    "kriterium": "ende",
+    "problem": "Die Auflösung ist abrupt und unbefriedigend. Nex' Entschuldigung wirkt gezwungen und ohne echte Reflexion.",
+    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Robin ist wütend, weil Kiki Zeit mit Can verbringt und ihn von einem Plan ausschließt.",
-   "wer_ist_verantwortlich": "Kiki hat Robin von dem Plan ausgeschlossen.",
-   "motiv": "Kiki wollte jemanden haben, auf den sie sich verlassen kann, und hat Can gewählt, weil er zuverlässig ist.",
-   "wendung": "Es geht um einen Streik, bei dem Can eine wichtige Rolle spielt.",
+   "was_ist_passiert": "Nex ist eifersüchtig auf die Freundschaft zwischen Robin und Kiki und beobachtet sie heimlich.",
+   "wer_ist_verantwortlich": "Kiki hat die Initiative ergriffen, Robin zu helfen, seine Schüchternheit zu überwinden.",
+   "motiv": "Kiki will Robin helfen, selbstbewusster zu werden, weil er sich unsicher fühlt und Nex ihn langweilig findet.",
+   "wendung": "Nex' Eifersucht basiert auf einem Missverständnis; Kiki hilft Robin tatsächlich.",
    "offene_fragen": [
-    "Was genau ist der Plan im Zusammenhang mit dem Streik?",
-    "Warum hat Kiki Robin in der Vergangenheit als unzuverlässig wahrgenommen?",
-    "Was genau hat Robin getan, dass Kiki ihn als 'in die Hose gemacht' bezeichnet?"
+    "Warum hat Can Kiki gebeten, Robin zu helfen?"
    ]
   },
-  "zusammenfassung": "Robin ist eifersüchtig, weil Kiki Zeit mit Can verbringt und vermutet, dass sie etwas planen. Es stellt sich heraus, dass es um einen Streik geht, bei dem Can eine wichtige Rolle spielt, weil er sich nicht einschüchtern lässt. Robin will beweisen, dass er auch mutig sein kann und helfen möchte.",
+  "zusammenfassung": "Nex ist eifersüchtig, weil Robin viel Zeit mit Kiki verbringt. Es stellt sich heraus, dass Kiki Robin hilft, aus seiner Schüchternheit herauszukommen, da er sich von Nex als langweilig wahrgenommen fühlt. Nex entschuldigt sich, nachdem Can ihm die Situation erklärt hat.",
   "anweisungen": [
-   "In Zeile 1: Füge eine überraschende oder Spannung aufbauende Information hinzu, um den Hook zu verbessern.",
-   "In Zeile 10: Kläre das Motiv von Kiki, warum sie nicht mehr mit Robin redet und warum sie Can vertraut.",
-   "In Zeile 23: Überarbeite den Dialog, um ihn natürlicher und passender für 16- bis 18-Jährige zu gestalten.",
-   "Zeile 1: Entferne die Aussage über Robins Abneigung gegen Can. Sie ist irrelevant und lenkt ab.",
-   "Zeile 2-6: Überarbeite den Anfangsdialog, um ihn natürlicher und weniger dramatisch zu gestalten. Zeige Robins Eifersucht durch Handlungen, nicht durch Ausrufe.",
-   "Zeile 3: Ersetze den Slang-Ausdruck 'Digga' durch eine neutralere Formulierung.",
-   "Zeile 16: Gib eine konkrete Situation an, in der Robin sich unzuverlässig gezeigt hat. Das macht Kikis Entscheidung nachvollziehbarer.",
-   "Zeile 23: Ersetze die peinliche Aussage 'in die Hose gemacht' durch eine weniger drastische Formulierung, die die Situation angemessen beschreibt.",
-   "Zeile 30: Entferne die Frage des Erzählers am Ende. Lass die Geschichte mit Robins Entschlossenheit enden, sich zu beweisen.",
-   "Überprüfe den gesamten Dialog auf unnötige Erklärungen und versuche, Emotionen und Informationen durch Handlungen und subtile Hinweise zu vermitteln."
+   "Zeile 1: Die Einleitung sollte klarer formuliert werden, um die Richtung der Geschichte zu geben.",
+   "Zeile 10: Nex' Frage an Kiki sollte überdacht werden, da sie unlogisch ist.",
+   "Zeile 18: Cans Dialog sollte angepasst werden, um natürlicher zu klingen.",
+   "Die Geschichte könnte mehr Konflikte und Wendungen haben, um sie interessanter zu gestalten.",
+   "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Vermeide übermäßige Verwendung von 'Digga'.",
+   "Zeile 6: Gib Robin eine stärkere, spezifischere Motivation, sich zu verändern. Was genau will er erreichen?",
+   "Zeile 8: Reduziere Nex' Reaktion. Eine subtilere Eifersucht wäre glaubwürdiger.",
+   "Zeile 12: Lass Robin seine Unsicherheit direkt mit Nex teilen, anstatt sie Kiki zu erzählen.",
+   "Zeile 16: Füge eine Szene hinzu, in der Can erklärt, warum er Kiki gebeten hat, Robin zu helfen. Baue dies in die Geschichte ein, anstatt es einfach zu erwähnen.",
+   "Zeile 21: Gib Nex eine tiefere Reflexion über sein Verhalten und seine Eifersucht. Die Entschuldigung sollte aufrichtiger wirken."
   ]
  },
- "werkstatt_lauf": "9"
+ "werkstatt_lauf": "13"
 }

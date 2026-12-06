@@ -1,54 +1,48 @@
 {
  "saetze": [
-  "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
-  "Digga, habt ihr das auch gekriegt? \"Sag niemandem, was du heute gesehen hast.",
-  "Das ist ja unheimlich. Wer schickt so was?",
-  "Wallah, Bruder, hier ist doch was faul! Wer hat das geschickt?",
-  "Warum sollte jemand so eine Nachricht schicken, wenn nichts passiert ist?",
-  "Ich find das raus! Wer hat was gesehen?",
-  "Ich habe gesehen, wie jemand heute Morgen etwas aus dem Lehrerzimmer mitgenommen hat.",
-  "Und du denkst, das war ich? Spinnst du?",
-  "Mia, wer war es? Sag schon!",
-  "Es war Jonas. Ich habe ihn gesehen, wie er die Hausaufgaben geklaut hat.",
-  "Mia, du bist so was von tot!",
-  "Jonas, du bist so ein Arsch! Gib die Blätter zurück!",
-  "Okay, okay, ich geb sie zurück. Aber bitte sagt nichts weiter.",
-  "Safe. Die Arbeit wird neu geschrieben.",
-  "Ihr versteht das nicht! Ich brauche die Note, sonst flieg ich von der Schule!",
-  "Das gibt dir nicht das Recht, zu betrügen und uns zu erpressen!",
-  "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
-  "Jonas, du hast einen großen Fehler gemacht. Aber es ist noch nicht zu spät, das in Ordnung zu bringen.",
-  "Ihr wisst nicht, wie es ist, immer zu versagen. Immer der Letzte zu sein.",
-  "Das entschuldigt nicht, was du getan hast. Aber vielleicht können wir das zusammen lösen.",
-  "Wallah, Bruder, du musst dich bei allen entschuldigen und die Arbeit neu schreiben.",
-  "Okay, okay, ich mach das. Aber bitte, sagt nichts weiter.",
-  "Und du, Jonas, bleibst uns erstmal vom Hals.",
-  "Wer hätte gedacht, dass die Wahrheit so einfach ans Licht kommt? Folg NEXUS für mehr Storys."
+  "Sag niemandem, was du heute gesehen hast\" – diese Nachricht erhielt jeder in unserer Klasse.",
+  "Wallah, was ist das denn? Wer schickt so was?",
+  "Ich hab Jonas gestern mit Herrn Berg reden sehen. Er hat ihm was in die Hand gedrückt und Herr Berg sah total nervös aus.",
+  "Was glotzt ihr so? Ich hab nichts gemacht.",
+  "Chill, Leute. Aber Mia hat recht, Herr Berg war heute echt komisch.",
+  "Jonas, was hast du mit Herrn Berg zu tun? Raus mit der Sprache!",
+  "Nichts, was dich was angeht, Nex.",
+  "Okay, Leute, wir müssen das klären. Herr Berg, was ist hier los? Warum diese Nachricht?",
+  "Doch, Herr Berg. Und ich glaube, Jonas weiß mehr, als er sagt.",
+  "Okay, okay! Herr Berg hat einen Fehler in der Klausur gemacht. Ich hab's gesehen und gesagt, er soll mich von der Nachschreibeklausur befreien. Sonst verrat ich's.",
+  "Das ist Erpressung, Jonas. Das kannst du nicht einfach so abtun.",
+  "Und die Nachricht? Hast du die auch geschickt?",
+  "Nein, das war... das war jemand anderes. Ich schwöre.",
+  "Wer dann? Wer wollte uns alle einschüchtern?",
+  "Vielleicht jemand, der wusste, was Jonas vorhatte. Vielleicht jemand, der Herrn Berg schützen wollte.",
+  "Bruder, das ist doch krank! Wir müssen das der Schulleitung sagen.",
+  "Nein, bitte nicht! Ich... ich gestehe alles Herr Berg. Aber bitte sagt es niemandem.",
+  "Okay, aber du musst die Nachschreibeklausur schreiben. Und du musst dich bei Herrn Berg entschuldigen.",
+  "Aber wer hat die Nachricht wirklich geschickt? Und warum?",
+  "Könnt ihr das Geheimnis lüften?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
-  "jonas",
-  "mia",
   "nex",
+  "mia",
+  "jonas",
   "can",
   "nex",
-  "mia",
   "jonas",
   "nex",
   "mia",
-  "jonas",
-  "nex",
   "jonas",
   "can",
+  "nex",
   "jonas",
   "mia",
-  "nex",
   "can",
+  "nex",
   "jonas",
   "mia",
-  "nex",
-  "jonas",
-  "nex",
+  "erzaehler",
+  "erzaehler",
   "erzaehler"
  ],
  "orte": [
@@ -57,11 +51,8 @@
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
   "schulhof",
   "schulhof",
   "schulhof",
@@ -81,51 +72,46 @@
   "neutral",
   "aufgeregt",
   "nervoes",
+  "provokant",
+  "neutral",
+  "wütend",
+  "frech",
+  "aufgeregt",
+  "traurig",
   "aufgeregt",
   "neutral",
   "wütend",
   "leise",
-  "wütend",
-  "nervoes",
-  "traurig",
-  "wütend",
-  "wütend",
-  "traurig",
-  "neutral",
-  "aufgeregt",
-  "wütend",
   "nervoes",
   "neutral",
-  "traurig",
-  "traurig",
   "aufgeregt",
-  "nervoes",
-  "wütend",
+  "aufgeregt",
+  "leise",
+  "neutral",
+  "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "Nachricht",
+  "Geheimnis",
   "Erpressung",
-  "Mathearbeit",
-  "Lehrerzimmer",
+  "Nachricht",
   "Wahrheit",
-  "Klassenarbeit"
+  "Schulhof",
+  "Klassenzimmer",
+  "Geständnis"
  ],
  "hashtags": [
   "#mystery",
-  "#schule",
   "#geheimnis",
-  "#truth",
-  "#mathearbeit",
-  "#erpressung",
-  "#nexus",
-  "#kurzgeschichte"
+  "#schule",
+  "#freunde",
+  "#nexus"
  ],
- "titel": "Die geheime Nachricht",
+ "titel": "Die Nachricht, die alles veränderte",
  "stimmung": "spannung",
- "beschreibung": "In dieser Folge erhalten die Schüler eine mysteriöse Nachricht. Wer hat sie geschickt und warum? NEX und seine Freunde ermitteln.",
+ "beschreibung": "Eine mysteriöse Nachricht bringt die ganze Klasse in Aufruhr. Nex und seine Freunde müssen herausfinden, wer sie geschickt hat und was wirklich passiert ist.",
  "pruef_fehler": [],
- "woerter": 266,
+ "woerter": 252,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -135,17 +121,7 @@
  ],
  "idee": "Jeder in der Klasse bekommt dieselbe Nachricht: Sag niemandem, was du heute gesehen hast.",
  "kategorie": "Mystery",
- "plan": "WAHRHEIT: Jonas hat heimlich die Hausaufgaben der Mathearbeit geklaut und verteilt. Die Nachricht war eine Drohung, um sicherzustellen, dass niemand ihn verrät.\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Jonas stoppen, auch wenn er selbst dafür in Schwierigkeiten gerät.\n- Mia: Hat Jonas beobachtet, will die Wahrheit sagen, hat aber Angst vor den Konsequenzen.\n- Can: Will den Frieden in der Klasse bewahren und die Situation ohne größeren Streit lösen.\n- Jonas: Will die Bestehen der Arbeit um jeden Preis, selbst wenn es bedeutet, dass er andere erpresst.\n\nHOOK: \"Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...\"\n\nKONFLIKT: Jonas will die Bestehen der Arbeit um jeden Preis. Nex, Mia und Can wollen die Wahrheit herausfinden und Jonas stoppen.\n\nHINWEISE:\n- Mia: \"Ich habe gesehen, wie jemand heute Morgen etwas aus dem Lehrerzimmer mitgenommen hat.\"\n- Can: \"Warum sollte jemand so eine Nachricht schicken, wenn nichts passiert ist?\"\n\nFALSCHE_FAEHRTE: Man verdächtigt erst Nex, weil er immer in Chaos gerät und oft unüberlegt handelt.\n\nESKALATION: Die Nachricht verbreitet sich, die Klasse ist in Aufruhr, einige Schüler fangen an, sich gegenseitig zu verdächtigen.\n\nWENDUNG: Mia enthüllt, dass sie Jonas gesehen hat, wie er die Hausaufgaben geklaut hat.\n\nAUFLOESUNG: Mia: \"Ich habe Jonas gesehen, wie er die Hausaufgaben aus dem Lehrerzimmer genommen hat. Er hat die Nachricht geschickt, damit niemand ihn verrät.\"\n\nENDE: Nex stellt Jonas zur Rede, Jonas gesteht und verspricht, die Arbeit neu zu schreiben. Die Klasse ist erleichtert, aber misstrauisch.\n\nSTIMMUNG: spannung\n\nORTE: klassenzimmer, schulhof",
- "versuch": 1,
- "dauer_s": 1803.5,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 429.3,
-  "dialog_s": 662.9,
-  "lektorat_s": 423.5,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "plan": "**WAHRHEIT:** Herr Berg, der Lehrer, hat einen Fehler in der Klausur entdeckt und wollte die Note aller korrigieren. Jonas hat es gesehen und drohte, es zu verraten, wenn Herr Berg ihn nicht von der Nachschreibeklausur befreit.\n\n**MOTIVE:**\n- **Nex:** Will die Wahrheit herausfinden und seine Freunde beschützen. Verbirgt seine Angst, in Schwierigkeiten zu geraten.\n- **Mia:** Will wissen, was wirklich passiert ist. Verbirgt, dass sie Jonas' Drohung mitgehört hat.\n- **Can:** Will Ruhe in der Klasse bewahren. Verbirgt, dass er Herr Bergs Geheimnis kennt.\n- **Jonas:** Will sich Vorteile verschaffen. Verbirgt, dass er Herr Berg erpresst hat.\n\n**HOOK:** \"Alle in unserer Klasse haben dieselbe Nachricht bekommen...\"\n\n**KONFLIKT:** Nex will herausfinden, wer die Nachricht geschickt hat und warum. Persönlich steht sein Ruf auf dem Spiel, da er sonst als Lügner dasteht.\n\n**HINWEISE:**\n- Mia: \"Ich habe Jonas gestern mit Herrn Berg reden sehen, es wirkte komisch.\"\n- Can: \"Herr Berg war heute extrem nervös, als er die Nachrichten erwähnte.\"\n\n**FALSCHE_FAEHRTE:** Man verdächtigt zuerst Mia, weil sie immer die Wahrheit sagt und möglicherweise etwas gesehen hat, das sie nicht teilen will.\n\n**ESKALATION:** Die Nachricht verbreitet sich, und die Schüler fangen an, sich gegenseitig zu beschuldigen. Herr Berg wird immer unruhiger und droht mit Konsequenzen.\n\n**WENDUNG:** Jonas gesteht, dass er Herr Berg erpresst hat, um von der Nachschreibeklausur befreit zu werden.\n\n**AUFLOESUNG:** Can: \"Jonas, du hast Herrn Berg erpresst, weil du die Note ändern wolltest, oder?\"\n\n**ENDE:** Nex entscheidet, die Sache nicht an die Schulleitung zu melden, aber Jonas muss die Nachschreibeklausur schreiben. Mia verspricht, das Geheimnis zu bewahren.\n\n**STIMMUNG:** Spannung\n\n**ORTE:** Klassenzimmer, Schulhof",
  "id": "cd3dbdd8a5",
  "bewertungen": [
   {
@@ -153,20 +129,20 @@
     "hook": 3,
     "logik": 6,
     "figuren": 6,
-    "konflikt": 5,
+    "konflikt": 6,
     "dialog": 6,
     "wendung": 3,
     "ende": 3,
     "straffheit": 6
    },
-   "gesamt": 4.66,
+   "gesamt": 4.76,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
     "hook": 3,
     "logik": 6,
     "figuren": 6,
-    "konflikt": 5,
+    "konflikt": 6,
     "dialog": 6,
     "wendung": 3,
     "ende": 3,
@@ -179,65 +155,67 @@
    "maengel": [
     {
      "zeile": 1,
-     "zitat": "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
+     "zitat": "Alle in unserer Klasse haben dieselbe Nachricht bekommen.",
      "kriterium": "hook",
      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
      "schwere": "mittel"
     },
     {
-     "zeile": 15,
-     "zitat": "Safe. Die Arbeit wird neu geschrieben.",
+     "zeile": 12,
+     "zitat": "Ich... ich habe nichts gesehen, okay?",
      "kriterium": "konflikt",
-     "problem": "Der Konflikt wird zu schnell gelöst, ohne dass Jonas für seine Tat zur Rechenschaft gezogen wird.",
-     "schwere": "mittel"
+     "problem": "Mia gibt hier keine klare Antwort, was den Konflikt abschwächt.",
+     "schwere": "leicht"
     },
     {
      "zeile": 23,
-     "zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+     "zitat": "Aber wer hat die Nachricht wirklich geschickt?",
      "kriterium": "ende",
-     "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+     "problem": "Das Ende ist zu offen und gibt keine befriedigende Auflösung.",
      "schwere": "schwer"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat die Hausaufgaben geklaut, um seine Note zu verbessern.",
+    "was_ist_passiert": "Die Klasse hat eine Nachricht erhalten, die besagt, dass sie über etwas schweigen sollen, und es stellt sich heraus, dass Jonas den Lehrer erpresst hat.",
     "wer_ist_verantwortlich": "Jonas",
-    "motiv": "Angst vor dem Schulverweis",
+    "motiv": "Er wollte die Nachschreibeklausur vermeiden",
     "wendung": "keine",
-    "offene_fragen": []
+    "offene_fragen": [
+     "Wer hat die Nachricht geschickt?"
+    ]
    },
-   "zusammenfassung": "Die Gruppe erhält eine mysteriöse Nachricht vor der Mathearbeit. Nex und Mia entdecken, dass Jonas die Hausaufgaben geklaut hat, um seine Note zu verbessern. Jonas gibt zu, dass er es aus Angst vor dem Schulverweis getan hat, und verspricht, die Arbeit neu zu schreiben.",
+   "zusammenfassung": "Die Klasse erhält eine mysteriöse Nachricht, die besagt, dass sie über etwas schweigen sollen. Nex und seine Freunde versuchen herauszufinden, was passiert ist, und entdecken, dass Jonas den Lehrer erpresst hat. Sie entscheiden, die Sache unter sich zu lassen, aber es bleibt unklar, wer die Nachricht geschickt hat.",
    "anweisungen": [
-    "In der Einleitung sollte ein Konflikt oder eine Spannung aufgebaut werden, um das Interesse der Zuschauer zu wecken.",
-    "Der Konflikt zwischen Jonas und der Gruppe sollte länger und intensiver ausgetragen werden, um eine bessere Auflösung zu ermöglichen.",
-    "Das Ende sollte eine klare Auflösung des Konflikts bieten und eine Pointe oder eine Entscheidung enthalten, die nachwirkt.",
-    "Die Charaktere sollten konsequenter nach ihren Motiven und Persönlichkeiten handeln.",
-    "Die Dialoge sollten natürlicher und weniger gestelzt sein, um echter zu wirken."
+    "Die Einleitung sollte stärker auf den Konflikt hinarbeiten, um das Interesse der Zuschauer zu wecken.",
+    "Mia sollte eine klare Antwort geben, um den Konflikt zwischen ihr und Jonas zu stärken.",
+    "Das Ende sollte eine befriedigende Auflösung bieten, um die Geschichte abzuschließen.",
+    "Die Charaktere sollten mehr Tiefe und Motivation erhalten, um sie authentischer zu machen.",
+    "Die Dialoge sollten natürlicher und weniger gestelzt klingen, um glaubwürdiger zu sein."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 416.6
+   "dauer_s": 415.2
   },
   {
    "noten": {
-    "hook": 4,
-    "logik": 5,
+    "hook": 5,
+    "logik": 6,
     "figuren": 5,
     "konflikt": 6,
-    "dialog": 3,
+    "dialog": 4,
     "wendung": 7,
     "ende": 3,
     "straffheit": 6
    },
-   "gesamt": 4.9,
+   "gesamt": 5.34,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 4,
-    "logik": 5,
+    "hook": 5,
+    "logik": 6,
     "figuren": 5,
     "konflikt": 6,
-    "dialog": 3,
+    "dialog": 4,
     "wendung": 7,
     "ende": 3,
     "straffheit": 6
@@ -249,96 +227,271 @@
    "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Digga, habt ihr das auch gekriegt?",
+     "Zitat": "Digga, checkt mal eure Handys!",
      "kriterium": "dialog",
-     "problem": "Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Es ist zu viel Slang in jedem Satz.",
      "schwere": "mittel"
     },
     {
      "zeile": 4,
-     "Zitat": "Wallah, Bruder, hier ist doch was faul!",
-     "kriterium": "dialog",
-     "problem": "Wie bei Zeile 2 wirkt der Slang unnatürlich und erzwungen.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 6,
-     "Zitat": "Ich find das raus! Wer hat was gesehen?",
-     "kriterium": "figuren",
-     "problem": "Nex's plötzliche Ermittlungsbereitschaft wirkt unmotiviert. Er handelt 'zuerst und denkt danach', aber hier ist es einfach nur impulsiv.",
+     "Zitat": "Ich habe Jonas gestern mit Herrn Berg reden sehen",
+     "kriterium": "logik",
+     "problem": "Die Beobachtung von Mia wirkt willkürlich und dient nur dazu, den Verdacht auf Herrn Berg zu lenken. Warum genau wirkt das Gespräch 'komisch'?",
      "schwere": "leicht"
     },
     {
-     "zeile": 11,
-     "Zitat": "Mia, du bist so was von tot!",
-     "kriterium": "dialog",
-     "problem": "Die Drohung wirkt übertrieben und unrealistisch für die Situation. Es ist eine schwache Reaktion.",
-     "schwere": "mittel"
+     "zeile": 6,
+     "Zitat": "Mia, du musst wissen, was los ist.",
+     "kriterium": "figuren",
+     "problem": "Nex' Forderung an Mia ist übertrieben. Mia hat keine Informationen, die sie preisgeben könnte.",
+     "schwere": "leicht"
     },
     {
-     "zeile": 15,
-     "Zitat": "Ich brauche die Note, sonst flieg ich von der Schule!",
-     "kriterium": "logik",
-     "problem": "Die Aussage ist zu abrupt und liefert keine Erklärung, warum Jonas so unter Druck steht. Es fehlt Kontext.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 17,
-     "Zitat": "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
-     "kriterium": "dialog",
-     "problem": "Wiederholter Slang, wirkt unnatürlich.",
+     "zeile": 16,
+     "Zitat": "Okay, okay! Herr Berg hat einen Fehler",
+     "kriterium": "straffheit",
+     "problem": "Jonas' Geständnis ist zu schnell und unmotiviert. Es fehlt eine dramatische Spannung.",
      "schwere": "mittel"
     },
     {
      "zeile": 21,
-     "Zitat": "Wallah, Bruder, du musst dich bei allen entschuldigen",
-     "kriterium": "dialog",
-     "problem": "Wiederholter Slang, wirkt unnatürlich.",
-     "schwere": "mittel"
+     "Zitat": "wir lassen das Ganze unter uns",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unbefriedigend und vermeidet die Konsequenzen von Jonas' Handlungen. Es ist eine billige Lösung.",
+     "schwere": "schwer"
     },
     {
      "zeile": 23,
-     "Zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+     "Zitat": "Was hättet ihr gemacht?",
      "kriterium": "ende",
-     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+     "problem": "Die Frage an die Zuschauer ist generisch und wenig originell. Sie fügt der Geschichte nichts hinzu.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Herrn Berg erpresst, um eine bessere Note in einer Klausur zu bekommen.",
+    "wer_ist_verantwortlich": "Jonas hat die Erpressung ausgelöst. Herr Berg hat den Fehler in der Klausur gemacht und wollte die Noten ändern.",
+    "motiv": "Jonas wollte eine bessere Note und war bereit, Herrn Berg zu erpressen, um dies zu erreichen.",
+    "wendung": "Die Enthüllung, dass Jonas Herrn Berg erpresst hat, ist die Überraschung.",
+    "offene_fragen": [
+     "Wer hat die ursprüngliche Nachricht geschickt, die die Schüler warnte?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Schülern erhält eine mysteriöse Nachricht, die sie warnt, etwas gesehen zu haben, das sie nicht verraten sollen. Sie vermuten, dass ihr Lehrer, Herr Berg, etwas verbirgt, und decken eine Erpressungssituation auf, in die Jonas verwickelt ist. Am Ende einigen sie sich, das Ganze unter sich zu halten, aber die Frage nach dem Absender der ursprünglichen Nachricht bleibt offen.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um den Slang zu reduzieren und ihn natürlicher klingen zu lassen. Vermeide übermäßige Verwendung von 'Digga' und ähnlichen Ausdrücken.",
+    "Zeile 4: Gib Mia einen konkreteren Grund, warum das Gespräch zwischen Jonas und Herrn Berg 'komisch' wirkte. Beschreibe eine spezifische Geste oder einen Gesichtsausdruck.",
+    "Zeile 16: Baue mehr Spannung vor Jonas' Geständnis auf. Lass ihn zögern, widersprechen oder versuchen, die Situation herunterzuspielen.",
+    "Zeile 21: Überdenke das Ende. Lass die Gruppe eine Konsequenz für Jonas' Handlungen ziehen, z.B. dass er die Erpressung Herrn Berg gesteht oder dass sie die Situation der Schulleitung melden.",
+    "Zeile 23: Ersetze die Frage an die Zuschauer durch eine konkretere Frage, die sich auf die offene Frage nach dem Absender der ursprünglichen Nachricht bezieht.",
+    "Zeile 24: Entferne das feste Kanal-Outro und lass die Geschichte mit einem Cliffhanger oder einer Andeutung enden, die die Zuschauer neugierig macht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 601.1
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Sag niemandem, was du heute gesehen hast",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Doch, Herr Berg. Und ich glaube, Jonas weiß mehr, als er sagt.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia plötzlich sicher ist, dass Jonas mehr weiß.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Aber wer hat die Nachricht wirklich geschickt? Und warum?",
+     "kriterium": "ende",
+     "problem": "Das Ende bricht ab und lässt zu viele Fragen offen.",
      "schwere": "schwer"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat die Hausaufgaben für die Mathearbeit geklaut.",
-    "wer_ist_verantwortlich": "Jonas hat die Hausaufgaben geklaut und die Nachricht verschickt.",
-    "motiv": "Jonas wollte die Note unbedingt, um nicht von der Schule geflogen zu werden.",
-    "wendung": "Mia enthüllt, dass Jonas die Hausaufgaben geklaut hat.",
+    "was_ist_passiert": "Die Schüler erhalten eine mysteriöse Nachricht und müssen herausfinden, wer sie geschickt hat.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
     "offene_fragen": [
-     "Wer hat die Nachricht verschickt und warum?",
-     "Warum brauchte Jonas die Note so dringend?"
+     "Wer hat die Nachricht geschickt?",
+     "Warum wurde sie geschickt?"
     ]
    },
-   "zusammenfassung": "Eine Gruppe von Schülern erhält eine mysteriöse Nachricht über eine Mathearbeit. Mia beobachtet, wie Jonas die Hausaufgaben klaut, was zu einem Konflikt führt. Jonas gesteht schließlich, entschuldigt sich und schreibt die Arbeit neu.",
+   "zusammenfassung": "Die Schüler erhalten eine mysteriöse Nachricht und versuchen herauszufinden, wer sie geschickt hat. Dabei entdecken sie, dass Jonas einen Lehrer erpresst hat. Sie müssen sich entscheiden, ob sie die Schulleitung informieren oder Jonas eine zweite Chance geben.",
    "anweisungen": [
-    "Zeile 2, 4, 17, 21: Ersetze den übermäßigen Slang durch natürlichere Formulierungen, die dem Alter der Charaktere entsprechen, ohne auf Klischees zurückzugreifen.",
-    "Zeile 6: Gib Nex einen stärkeren Grund für seine Ermittlungen. Vielleicht hat er selbst Probleme mit der Arbeit und will sichergehen, dass alles fair abläuft.",
-    "Zeile 15: Füge eine kurze Erklärung hinzu, warum Jonas so unter Druck steht. Eine Andeutung auf familiäre Probleme oder hohe Erwartungen könnte helfen.",
-    "Zeile 23: Entwickle das Ende weiter. Zeige, wie Jonas seine Entschuldigung umsetzt und die Konsequenzen seiner Tat erfährt. Vielleicht eine Strafe, die ihn dazu bringt, sich zu verbessern.",
-    "Zeile 24: Überarbeite das Outro. Es ist zu generisch. Formuliere es so, dass es die Moral der Geschichte widerspiegelt."
+    "Verändere die Einleitung, um einen stärkeren Anreiz zu schaffen, die Geschichte weiterzuverfolgen.",
+    "Kläre die Motivation von Mia in Zeile 10 auf.",
+    "Füge eine überraschende Wendung ein, die die Identität des Nachrichtenschickers enthüllt.",
+    "Entscheide dich für ein Ende, das entweder eine klare Pointe enthält oder die Geschichte offen genug lässt, um eine Fortsetzung zu ermöglichen.",
+    "Arbeite an der Straffheit der Geschichte, um sicherzustellen, dass jede Zeile die Handlung vorantreibt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 405.8
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wallah, was ist das denn?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Was glotzt ihr so?",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist platt und wenig informativ. Jonas' Reaktion ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Jonas, was hast du mit Herrn Berg zu tun?",
+     "Kriterium": "konflikt",
+     "problem": "Die Konfrontation ist abrupt und wenig spannend. Nex' Vorwurf kommt ohne Vorbereitung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Herr Berg hat einen Fehler in der Klausur gemacht.",
+     "Kriterium": "logik",
+     "problem": "Die Erpressung erscheint unglaubwürdig. Ein Fehler in der Klausur ist kein ausreichender Grund für Erpressung.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Nein, das war... das war jemand anderes.",
+     "Kriterium": "figuren",
+     "problem": "Jonas' Aussage wirkt unaufrichtig und wenig überzeugend. Seine plötzliche Aussagekraft ist nicht nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Bruder, das ist doch krank!",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich... ich gestehe alles Herr Berg.",
+     "Kriterium": "ende",
+     "problem": "Die Lösung ist unbefriedigend. Jonas gesteht Herrn Berg, aber die eigentliche Frage nach dem Absender der Nachricht bleibt offen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein mysteriöse Nachricht wird an alle Schüler der Klasse verteilt, die sie einschüchtern soll. Jonas gesteht, Herrn Berg erpresst zu haben, um von einer Nachschreibeklausur befreit zu werden.",
+    "wer_ist_verantwortlich": "Jonas hat Herrn Berg erpresst. Die mysteriöse Nachricht wurde von jemand anderem verschickt.",
+    "motiv": "Jonas wollte von der Nachschreibeklausur befreit werden. Das Motiv des Absenders der Nachricht ist unklar.",
+    "wendung": "Jonas gesteht die Erpressung, aber behauptet, die Droh-Nachricht nicht verschickt zu haben.",
+    "offene_fragen": [
+     "Wer hat die Nachricht verschickt?",
+     "Warum wurde die Nachricht verschickt?",
+     "Warum wollte jemand die Schüler einschüchtern?"
+    ]
+   },
+   "zusammenfassung": "Die Schüler erhalten eine mysteriöse Drohung. Nex, Mia, Can und Jonas versuchen herauszufinden, wer die Nachricht geschickt hat und was dahinter steckt. Jonas gesteht, Herrn Berg erpresst zu haben, aber behauptet, nicht die Drohung verschickt zu haben, was zu weiteren Fragen und einem ungelösten Rätsel führt.",
+   "anweisungen": [
+    "Zeile 10: Überarbeite die Szene, in der Jonas die Erpressung gesteht. Ein Fehler in der Klausur ist kein stichhaltiger Grund. Erfinde eine plausiblere Situation, die Jonas in Schwierigkeiten bringt.",
+    "Zeile 13: Gib Jonas einen glaubwürdigeren Grund, warum er die Nachricht nicht geschickt hat. Vielleicht wurde er von jemand anderem dazu gedrängt.",
+    "Zeile 17: Lass Jonas nicht nur Herrn Berg gestehen, sondern auch einen Teil der Wahrheit über den Absender der Nachricht enthüllen. Das würde die Spannung erhöhen.",
+    "Zeile 2: Vermeide Slang wie 'Wallah'. Verwende stattdessen eine natürlichere Formulierung.",
+    "Zeile 4: Überarbeite Jonas' Dialog, um ihn weniger provokant und mehr nachvollziehbar zu gestalten.",
+    "Zeile 16: Ersetze 'Bruder, das ist doch krank!' durch einen passenderen Ausdruck, der zum Charakter von Nex passt."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 574.4
+   "dauer_s": 579.4
   }
  ],
+ "dauer_s": 1994.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 476.5,
+  "dialog_s": 878.4,
+  "lektorat_s": 639.8,
+  "wiederholungen_entfernt": 0,
+  "ueberarbeitung_s": 1195.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 3.5,
-   "logik": 5.5,
+   "hook": 4.0,
+   "logik": 4.0,
    "figuren": 5.5,
    "konflikt": 5.5,
-   "dialog": 4.5,
-   "wendung": 5.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
    "ende": 3.0,
    "straffheit": 6.0
   },
-  "gesamt": 4.78,
+  "gesamt": 4.54,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -347,94 +500,99 @@
    {
     "noten": {
      "hook": 3,
-     "logik": 6,
+     "logik": 4,
      "figuren": 6,
-     "konflikt": 5,
+     "konflikt": 6,
      "dialog": 6,
      "wendung": 3,
      "ende": 3,
      "straffheit": 6
     },
-    "gesamt": 4.66,
+    "gesamt": 4.37,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
      "hook": 3,
      "logik": 6,
      "figuren": 6,
-     "konflikt": 5,
+     "konflikt": 6,
      "dialog": 6,
      "wendung": 3,
      "ende": 3,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
-    "abzuege": [],
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
     "code_fehler": [],
     "code_hinweise": [],
     "maengel": [
      {
       "zeile": 1,
-      "zitat": "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
+      "zitat": "Sag niemandem, was du heute gesehen hast",
       "kriterium": "hook",
-      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
       "schwere": "mittel"
      },
      {
-      "zeile": 15,
-      "zitat": "Safe. Die Arbeit wird neu geschrieben.",
-      "kriterium": "konflikt",
-      "problem": "Der Konflikt wird zu schnell gelöst, ohne dass Jonas für seine Tat zur Rechenschaft gezogen wird.",
-      "schwere": "mittel"
+      "zeile": 10,
+      "zitat": "Doch, Herr Berg. Und ich glaube, Jonas weiß mehr, als er sagt.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Mia plötzlich sicher ist, dass Jonas mehr weiß.",
+      "schwere": "leicht"
      },
      {
-      "zeile": 23,
-      "zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+      "zeile": 19,
+      "zitat": "Aber wer hat die Nachricht wirklich geschickt? Und warum?",
       "kriterium": "ende",
-      "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+      "problem": "Das Ende bricht ab und lässt zu viele Fragen offen.",
       "schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas hat die Hausaufgaben geklaut, um seine Note zu verbessern.",
-     "wer_ist_verantwortlich": "Jonas",
-     "motiv": "Angst vor dem Schulverweis",
+     "was_ist_passiert": "Die Schüler erhalten eine mysteriöse Nachricht und müssen herausfinden, wer sie geschickt hat.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
      "wendung": "keine",
-     "offene_fragen": []
+     "offene_fragen": [
+      "Wer hat die Nachricht geschickt?",
+      "Warum wurde sie geschickt?"
+     ]
     },
-    "zusammenfassung": "Die Gruppe erhält eine mysteriöse Nachricht vor der Mathearbeit. Nex und Mia entdecken, dass Jonas die Hausaufgaben geklaut hat, um seine Note zu verbessern. Jonas gibt zu, dass er es aus Angst vor dem Schulverweis getan hat, und verspricht, die Arbeit neu zu schreiben.",
+    "zusammenfassung": "Die Schüler erhalten eine mysteriöse Nachricht und versuchen herauszufinden, wer sie geschickt hat. Dabei entdecken sie, dass Jonas einen Lehrer erpresst hat. Sie müssen sich entscheiden, ob sie die Schulleitung informieren oder Jonas eine zweite Chance geben.",
     "anweisungen": [
-     "In der Einleitung sollte ein Konflikt oder eine Spannung aufgebaut werden, um das Interesse der Zuschauer zu wecken.",
-     "Der Konflikt zwischen Jonas und der Gruppe sollte länger und intensiver ausgetragen werden, um eine bessere Auflösung zu ermöglichen.",
-     "Das Ende sollte eine klare Auflösung des Konflikts bieten und eine Pointe oder eine Entscheidung enthalten, die nachwirkt.",
-     "Die Charaktere sollten konsequenter nach ihren Motiven und Persönlichkeiten handeln.",
-     "Die Dialoge sollten natürlicher und weniger gestelzt sein, um echter zu wirken."
+     "Verändere die Einleitung, um einen stärkeren Anreiz zu schaffen, die Geschichte weiterzuverfolgen.",
+     "Kläre die Motivation von Mia in Zeile 10 auf.",
+     "Füge eine überraschende Wendung ein, die die Identität des Nachrichtenschickers enthüllt.",
+     "Entscheide dich für ein Ende, das entweder eine klare Pointe enthält oder die Geschichte offen genug lässt, um eine Fortsetzung zu ermöglichen.",
+     "Arbeite an der Straffheit der Geschichte, um sicherzustellen, dass jede Zeile die Handlung vorantreibt."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 416.6
+    "dauer_s": 405.8
    },
    {
     "noten": {
-     "hook": 4,
-     "logik": 5,
+     "hook": 5,
+     "logik": 4,
      "figuren": 5,
-     "konflikt": 6,
-     "dialog": 3,
-     "wendung": 7,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
      "ende": 3,
      "straffheit": 6
     },
-    "gesamt": 4.9,
+    "gesamt": 4.71,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 4,
-     "logik": 5,
+     "hook": 5,
+     "logik": 4,
      "figuren": 5,
-     "konflikt": 6,
-     "dialog": 3,
-     "wendung": 7,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
      "ende": 3,
      "straffheit": 6
     },
@@ -445,192 +603,183 @@
     "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Digga, habt ihr das auch gekriegt?",
-      "kriterium": "dialog",
-      "problem": "Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
-      "schwere": "mittel"
+      "Zitat": "Wallah, was ist das denn?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und passt nicht zum Ton der Geschichte.",
+      "schwere": "leicht"
      },
      {
       "zeile": 4,
-      "Zitat": "Wallah, Bruder, hier ist doch was faul!",
-      "kriterium": "dialog",
-      "problem": "Wie bei Zeile 2 wirkt der Slang unnatürlich und erzwungen.",
+      "Zitat": "Was glotzt ihr so?",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist platt und wenig informativ. Jonas' Reaktion ist übertrieben.",
       "schwere": "mittel"
      },
      {
       "zeile": 6,
-      "Zitat": "Ich find das raus! Wer hat was gesehen?",
-      "kriterium": "figuren",
-      "problem": "Nex's plötzliche Ermittlungsbereitschaft wirkt unmotiviert. Er handelt 'zuerst und denkt danach', aber hier ist es einfach nur impulsiv.",
+      "Zitat": "Jonas, was hast du mit Herrn Berg zu tun?",
+      "Kriterium": "konflikt",
+      "problem": "Die Konfrontation ist abrupt und wenig spannend. Nex' Vorwurf kommt ohne Vorbereitung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Herr Berg hat einen Fehler in der Klausur gemacht.",
+      "Kriterium": "logik",
+      "problem": "Die Erpressung erscheint unglaubwürdig. Ein Fehler in der Klausur ist kein ausreichender Grund für Erpressung.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Nein, das war... das war jemand anderes.",
+      "Kriterium": "figuren",
+      "problem": "Jonas' Aussage wirkt unaufrichtig und wenig überzeugend. Seine plötzliche Aussagekraft ist nicht nachvollziehbar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Bruder, das ist doch krank!",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und passt nicht zum Ton der Geschichte.",
       "schwere": "leicht"
      },
      {
-      "zeile": 11,
-      "Zitat": "Mia, du bist so was von tot!",
-      "kriterium": "dialog",
-      "problem": "Die Drohung wirkt übertrieben und unrealistisch für die Situation. Es ist eine schwache Reaktion.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 15,
-      "Zitat": "Ich brauche die Note, sonst flieg ich von der Schule!",
-      "kriterium": "logik",
-      "problem": "Die Aussage ist zu abrupt und liefert keine Erklärung, warum Jonas so unter Druck steht. Es fehlt Kontext.",
-      "schwere": "mittel"
-     },
-     {
       "zeile": 17,
-      "Zitat": "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
-      "kriterium": "dialog",
-      "problem": "Wiederholter Slang, wirkt unnatürlich.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 21,
-      "Zitat": "Wallah, Bruder, du musst dich bei allen entschuldigen",
-      "kriterium": "dialog",
-      "problem": "Wiederholter Slang, wirkt unnatürlich.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 23,
-      "Zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
-      "kriterium": "ende",
-      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+      "Zitat": "Ich... ich gestehe alles Herr Berg.",
+      "Kriterium": "ende",
+      "problem": "Die Lösung ist unbefriedigend. Jonas gesteht Herrn Berg, aber die eigentliche Frage nach dem Absender der Nachricht bleibt offen.",
       "schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas hat die Hausaufgaben für die Mathearbeit geklaut.",
-     "wer_ist_verantwortlich": "Jonas hat die Hausaufgaben geklaut und die Nachricht verschickt.",
-     "motiv": "Jonas wollte die Note unbedingt, um nicht von der Schule geflogen zu werden.",
-     "wendung": "Mia enthüllt, dass Jonas die Hausaufgaben geklaut hat.",
+     "was_ist_passiert": "Ein mysteriöse Nachricht wird an alle Schüler der Klasse verteilt, die sie einschüchtern soll. Jonas gesteht, Herrn Berg erpresst zu haben, um von einer Nachschreibeklausur befreit zu werden.",
+     "wer_ist_verantwortlich": "Jonas hat Herrn Berg erpresst. Die mysteriöse Nachricht wurde von jemand anderem verschickt.",
+     "motiv": "Jonas wollte von der Nachschreibeklausur befreit werden. Das Motiv des Absenders der Nachricht ist unklar.",
+     "wendung": "Jonas gesteht die Erpressung, aber behauptet, die Droh-Nachricht nicht verschickt zu haben.",
      "offene_fragen": [
-      "Wer hat die Nachricht verschickt und warum?",
-      "Warum brauchte Jonas die Note so dringend?"
+      "Wer hat die Nachricht verschickt?",
+      "Warum wurde die Nachricht verschickt?",
+      "Warum wollte jemand die Schüler einschüchtern?"
      ]
     },
-    "zusammenfassung": "Eine Gruppe von Schülern erhält eine mysteriöse Nachricht über eine Mathearbeit. Mia beobachtet, wie Jonas die Hausaufgaben klaut, was zu einem Konflikt führt. Jonas gesteht schließlich, entschuldigt sich und schreibt die Arbeit neu.",
+    "zusammenfassung": "Die Schüler erhalten eine mysteriöse Drohung. Nex, Mia, Can und Jonas versuchen herauszufinden, wer die Nachricht geschickt hat und was dahinter steckt. Jonas gesteht, Herrn Berg erpresst zu haben, aber behauptet, nicht die Drohung verschickt zu haben, was zu weiteren Fragen und einem ungelösten Rätsel führt.",
     "anweisungen": [
-     "Zeile 2, 4, 17, 21: Ersetze den übermäßigen Slang durch natürlichere Formulierungen, die dem Alter der Charaktere entsprechen, ohne auf Klischees zurückzugreifen.",
-     "Zeile 6: Gib Nex einen stärkeren Grund für seine Ermittlungen. Vielleicht hat er selbst Probleme mit der Arbeit und will sichergehen, dass alles fair abläuft.",
-     "Zeile 15: Füge eine kurze Erklärung hinzu, warum Jonas so unter Druck steht. Eine Andeutung auf familiäre Probleme oder hohe Erwartungen könnte helfen.",
-     "Zeile 23: Entwickle das Ende weiter. Zeige, wie Jonas seine Entschuldigung umsetzt und die Konsequenzen seiner Tat erfährt. Vielleicht eine Strafe, die ihn dazu bringt, sich zu verbessern.",
-     "Zeile 24: Überarbeite das Outro. Es ist zu generisch. Formuliere es so, dass es die Moral der Geschichte widerspiegelt."
+     "Zeile 10: Überarbeite die Szene, in der Jonas die Erpressung gesteht. Ein Fehler in der Klausur ist kein stichhaltiger Grund. Erfinde eine plausiblere Situation, die Jonas in Schwierigkeiten bringt.",
+     "Zeile 13: Gib Jonas einen glaubwürdigeren Grund, warum er die Nachricht nicht geschickt hat. Vielleicht wurde er von jemand anderem dazu gedrängt.",
+     "Zeile 17: Lass Jonas nicht nur Herrn Berg gestehen, sondern auch einen Teil der Wahrheit über den Absender der Nachricht enthüllen. Das würde die Spannung erhöhen.",
+     "Zeile 2: Vermeide Slang wie 'Wallah'. Verwende stattdessen eine natürlichere Formulierung.",
+     "Zeile 4: Überarbeite Jonas' Dialog, um ihn weniger provokant und mehr nachvollziehbar zu gestalten.",
+     "Zeile 16: Ersetze 'Bruder, das ist doch krank!' durch einen passenderen Ausdruck, der zum Charakter von Nex passt."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 574.4
+    "dauer_s": 579.4
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.66",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.71",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
   ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
     "zeile": 1,
-    "zitat": "Heute ist die Mathearbeit, und wir bekommen alle dieselbe Nachricht...",
+    "zitat": "Sag niemandem, was du heute gesehen hast",
     "kriterium": "hook",
-    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
     "schwere": "mittel"
    },
    {
-    "zeile": 15,
-    "zitat": "Safe. Die Arbeit wird neu geschrieben.",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt wird zu schnell gelöst, ohne dass Jonas für seine Tat zur Rechenschaft gezogen wird.",
-    "schwere": "mittel"
+    "zeile": 10,
+    "zitat": "Doch, Herr Berg. Und ich glaube, Jonas weiß mehr, als er sagt.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Mia plötzlich sicher ist, dass Jonas mehr weiß.",
+    "schwere": "leicht"
    },
    {
-    "zeile": 23,
-    "zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
+    "zeile": 19,
+    "zitat": "Aber wer hat die Nachricht wirklich geschickt? Und warum?",
     "kriterium": "ende",
-    "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+    "problem": "Das Ende bricht ab und lässt zu viele Fragen offen.",
     "schwere": "schwer"
    },
    {
     "zeile": 2,
-    "Zitat": "Digga, habt ihr das auch gekriegt?",
-    "kriterium": "dialog",
-    "problem": "Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
-    "schwere": "mittel"
+    "Zitat": "Wallah, was ist das denn?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und passt nicht zum Ton der Geschichte.",
+    "schwere": "leicht"
    },
    {
     "zeile": 4,
-    "Zitat": "Wallah, Bruder, hier ist doch was faul!",
-    "kriterium": "dialog",
-    "problem": "Wie bei Zeile 2 wirkt der Slang unnatürlich und erzwungen.",
+    "Zitat": "Was glotzt ihr so?",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist platt und wenig informativ. Jonas' Reaktion ist übertrieben.",
     "schwere": "mittel"
    },
    {
     "zeile": 6,
-    "Zitat": "Ich find das raus! Wer hat was gesehen?",
-    "kriterium": "figuren",
-    "problem": "Nex's plötzliche Ermittlungsbereitschaft wirkt unmotiviert. Er handelt 'zuerst und denkt danach', aber hier ist es einfach nur impulsiv.",
+    "Zitat": "Jonas, was hast du mit Herrn Berg zu tun?",
+    "Kriterium": "konflikt",
+    "problem": "Die Konfrontation ist abrupt und wenig spannend. Nex' Vorwurf kommt ohne Vorbereitung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Herr Berg hat einen Fehler in der Klausur gemacht.",
+    "Kriterium": "logik",
+    "problem": "Die Erpressung erscheint unglaubwürdig. Ein Fehler in der Klausur ist kein ausreichender Grund für Erpressung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Nein, das war... das war jemand anderes.",
+    "Kriterium": "figuren",
+    "problem": "Jonas' Aussage wirkt unaufrichtig und wenig überzeugend. Seine plötzliche Aussagekraft ist nicht nachvollziehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Bruder, das ist doch krank!",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und passt nicht zum Ton der Geschichte.",
     "schwere": "leicht"
    },
    {
-    "zeile": 11,
-    "Zitat": "Mia, du bist so was von tot!",
-    "kriterium": "dialog",
-    "problem": "Die Drohung wirkt übertrieben und unrealistisch für die Situation. Es ist eine schwache Reaktion.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 15,
-    "Zitat": "Ich brauche die Note, sonst flieg ich von der Schule!",
-    "kriterium": "logik",
-    "problem": "Die Aussage ist zu abrupt und liefert keine Erklärung, warum Jonas so unter Druck steht. Es fehlt Kontext.",
-    "schwere": "mittel"
-   },
-   {
     "zeile": 17,
-    "Zitat": "Digga, das ist echt krank. Was hast du dir dabei gedacht?",
-    "kriterium": "dialog",
-    "problem": "Wiederholter Slang, wirkt unnatürlich.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 21,
-    "Zitat": "Wallah, Bruder, du musst dich bei allen entschuldigen",
-    "kriterium": "dialog",
-    "problem": "Wiederholter Slang, wirkt unnatürlich.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 23,
-    "Zitat": "Und du, Jonas, bleibst uns erstmal vom Hals.",
-    "kriterium": "ende",
-    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+    "Zitat": "Ich... ich gestehe alles Herr Berg.",
+    "Kriterium": "ende",
+    "problem": "Die Lösung ist unbefriedigend. Jonas gesteht Herrn Berg, aber die eigentliche Frage nach dem Absender der Nachricht bleibt offen.",
     "schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Jonas hat die Hausaufgaben für die Mathearbeit geklaut.",
-   "wer_ist_verantwortlich": "Jonas hat die Hausaufgaben geklaut und die Nachricht verschickt.",
-   "motiv": "Jonas wollte die Note unbedingt, um nicht von der Schule geflogen zu werden.",
-   "wendung": "Mia enthüllt, dass Jonas die Hausaufgaben geklaut hat.",
+   "was_ist_passiert": "Ein mysteriöse Nachricht wird an alle Schüler der Klasse verteilt, die sie einschüchtern soll. Jonas gesteht, Herrn Berg erpresst zu haben, um von einer Nachschreibeklausur befreit zu werden.",
+   "wer_ist_verantwortlich": "Jonas hat Herrn Berg erpresst. Die mysteriöse Nachricht wurde von jemand anderem verschickt.",
+   "motiv": "Jonas wollte von der Nachschreibeklausur befreit werden. Das Motiv des Absenders der Nachricht ist unklar.",
+   "wendung": "Jonas gesteht die Erpressung, aber behauptet, die Droh-Nachricht nicht verschickt zu haben.",
    "offene_fragen": [
-    "Wer hat die Nachricht verschickt und warum?",
-    "Warum brauchte Jonas die Note so dringend?"
+    "Wer hat die Nachricht verschickt?",
+    "Warum wurde die Nachricht verschickt?",
+    "Warum wollte jemand die Schüler einschüchtern?"
    ]
   },
-  "zusammenfassung": "Eine Gruppe von Schülern erhält eine mysteriöse Nachricht über eine Mathearbeit. Mia beobachtet, wie Jonas die Hausaufgaben klaut, was zu einem Konflikt führt. Jonas gesteht schließlich, entschuldigt sich und schreibt die Arbeit neu.",
+  "zusammenfassung": "Die Schüler erhalten eine mysteriöse Drohung. Nex, Mia, Can und Jonas versuchen herauszufinden, wer die Nachricht geschickt hat und was dahinter steckt. Jonas gesteht, Herrn Berg erpresst zu haben, aber behauptet, nicht die Drohung verschickt zu haben, was zu weiteren Fragen und einem ungelösten Rätsel führt.",
   "anweisungen": [
-   "In der Einleitung sollte ein Konflikt oder eine Spannung aufgebaut werden, um das Interesse der Zuschauer zu wecken.",
-   "Der Konflikt zwischen Jonas und der Gruppe sollte länger und intensiver ausgetragen werden, um eine bessere Auflösung zu ermöglichen.",
-   "Das Ende sollte eine klare Auflösung des Konflikts bieten und eine Pointe oder eine Entscheidung enthalten, die nachwirkt.",
-   "Die Charaktere sollten konsequenter nach ihren Motiven und Persönlichkeiten handeln.",
-   "Die Dialoge sollten natürlicher und weniger gestelzt sein, um echter zu wirken.",
-   "Zeile 2, 4, 17, 21: Ersetze den übermäßigen Slang durch natürlichere Formulierungen, die dem Alter der Charaktere entsprechen, ohne auf Klischees zurückzugreifen.",
-   "Zeile 6: Gib Nex einen stärkeren Grund für seine Ermittlungen. Vielleicht hat er selbst Probleme mit der Arbeit und will sichergehen, dass alles fair abläuft.",
-   "Zeile 15: Füge eine kurze Erklärung hinzu, warum Jonas so unter Druck steht. Eine Andeutung auf familiäre Probleme oder hohe Erwartungen könnte helfen.",
-   "Zeile 23: Entwickle das Ende weiter. Zeige, wie Jonas seine Entschuldigung umsetzt und die Konsequenzen seiner Tat erfährt. Vielleicht eine Strafe, die ihn dazu bringt, sich zu verbessern.",
-   "Zeile 24: Überarbeite das Outro. Es ist zu generisch. Formuliere es so, dass es die Moral der Geschichte widerspiegelt."
+   "Verändere die Einleitung, um einen stärkeren Anreiz zu schaffen, die Geschichte weiterzuverfolgen.",
+   "Kläre die Motivation von Mia in Zeile 10 auf.",
+   "Füge eine überraschende Wendung ein, die die Identität des Nachrichtenschickers enthüllt.",
+   "Entscheide dich für ein Ende, das entweder eine klare Pointe enthält oder die Geschichte offen genug lässt, um eine Fortsetzung zu ermöglichen.",
+   "Arbeite an der Straffheit der Geschichte, um sicherzustellen, dass jede Zeile die Handlung vorantreibt.",
+   "Zeile 10: Überarbeite die Szene, in der Jonas die Erpressung gesteht. Ein Fehler in der Klausur ist kein stichhaltiger Grund. Erfinde eine plausiblere Situation, die Jonas in Schwierigkeiten bringt.",
+   "Zeile 13: Gib Jonas einen glaubwürdigeren Grund, warum er die Nachricht nicht geschickt hat. Vielleicht wurde er von jemand anderem dazu gedrängt.",
+   "Zeile 17: Lass Jonas nicht nur Herrn Berg gestehen, sondern auch einen Teil der Wahrheit über den Absender der Nachricht enthüllen. Das würde die Spannung erhöhen.",
+   "Zeile 2: Vermeide Slang wie 'Wallah'. Verwende stattdessen eine natürlichere Formulierung.",
+   "Zeile 4: Überarbeite Jonas' Dialog, um ihn weniger provokant und mehr nachvollziehbar zu gestalten.",
+   "Zeile 16: Ersetze 'Bruder, das ist doch krank!' durch einen passenderen Ausdruck, der zum Charakter von Nex passt."
   ]
  },
- "werkstatt_lauf": "12"
+ "werkstatt_lauf": "13"
 }

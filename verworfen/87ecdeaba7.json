@@ -1,86 +1,51 @@
 {
  "saetze": [
-  "Can, wir müssen reden. Über deinen Abschied.",
-  "Hey, Can, wir wollen dir was Besonderes bieten. Was wünschst du dir?",
-  "Echt jetzt? Einfach Zeit mit euch.",
-  "Can, du bist heute so still. Alles okay?",
-  "Ja, ja. Ich denk nur nach.",
-  "Hoffentlich wird das keine langweilige Abschiedsparty.",
-  "Langweilig? Never! Wir planen was Großes!",
-  "Aber was, wenn Can was anderes will?",
-  "Wir fragen ihn doch gerade.",
-  "Okay, wir brauchen Luftballons, Musik, Snacks! Alles, was bombig ist!",
-  "Und was, wenn Can keine große Sache will?",
-  "Dann machen wir was Kleines. Hauptsache, es kommt von Herzen.",
-  "Ja, Hauptsache, es ist nicht lame!",
-  "Hey, was plant ihr?",
-  "Nichts! Alles easy!",
-  "Okay... Ich geh dann mal.",
-  "Nein, bleib! Wir haben was zu besprechen.",
-  "Can, wir haben eine Überraschung für dich.",
-  "Muss nicht sein, Leute.",
-  "Aber wir wollen es. Zeig uns dein Album.",
-  "Album? Wie...?",
-  "Ich hab gesehen, wie du es versteckt hast. Ich dachte, es ist was anderes.",
-  "Ich auch! Aber ich wollte dich nicht verraten.",
-  "Ich wollte euch nie vergessen. Deshalb hab ich es gemacht.",
-  "Digga, das ist ja krass!",
-  "Ich wusste, dass du was versteckst. Aber nicht das.",
-  "Und ich dachte, es ist was Schlimmes!",
-  "Moment mal, du hast die ganze Zeit gewusst, dass ich deine neue Adresse herausgefunden habe?",
-  "Was? Nein, wie denn?",
-  "Nex, du hast doch gesagt, du willst Can überraschen.",
-  "Und ich dachte, Can will uns überraschen! Das ist ja wie ein Abschieds-Doppelspiel!",
-  "Leute, beruhigt euch. Es ist doch egal, wer was wusste.",
-  "Nein, Digga, das ist nicht egal! Wir wollten dich doch überraschen!",
-  "Und plötzlich war alles anders. Wie geht es jetzt weiter? Folg NEXUS für mehr Storys."
+  "Can hat ein Geheimnis, das alles verändert.",
+  "Alter, Can, du klingst komisch. Freust du dich echt auf den Umzug?",
+  "Ja, nein... es ist halt neu. Ich werde euch alle vermissen, aber es ist auch eine Chance.",
+  "Can, du siehst nicht so aus, als würdest du dich freuen. Was ist los?",
+  "Komplett lost, Can! Was geht ab? Du bist doch sonst nicht so.",
+  "Alles gut, echt. Ich bin nur nervös.",
+  "Okay, dann machen wir dir einen Abschied, den du nie vergisst! Lea, hast du Ideen?",
+  "Yes! Wir planen eine Mega-Party! Mit Musik, Essen, allem!",
+  "Can, bist du sicher, dass du das willst? Du wirkst nicht begeistert.",
+  "Ja, klar. Alles gut.",
+  "So, Can, morgen ist es soweit. Bist du bereit?",
+  "Ja, ja... alles cool.",
+  "Can, was ist das in deiner Hand?",
+  "Das... das ist ein Brief. Für euch.",
+  "Ein Brief? Was steht drin?",
+  "Can, du siehst so traurig aus. Was ist los?",
+  "Ich... ich wollte euch nicht belasten. Ich hab Angst vor dem Umzug, aber ich wollte nicht, dass ihr denkt, ich bin schwach.",
+  "Warum hast du nichts gesagt, Can?",
+  "Can, du musst nicht stark tun. Wir sind für dich da.",
+  "Lass uns einfach einen letzten Abend zusammen verbringen, wie immer. Keine große Sache.",
+  "Wer hätte gedacht, dass Cans Umzug so eine Wendung nimmt? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "nex",
   "can",
   "mia",
-  "can",
   "lea",
-  "nex",
-  "mia",
+  "can",
   "nex",
   "lea",
   "mia",
-  "nex",
-  "lea",
   "can",
-  "lea",
-  "can",
-  "nex",
   "nex",
   "can",
   "mia",
   "can",
-  "mia",
-  "lea",
-  "can",
   "nex",
   "mia",
-  "lea",
-  "nex",
   "can",
+  "lea",
   "mia",
-  "lea",
-  "can",
   "nex",
   "erzaehler"
  ],
  "orte": [
-  "park",
-  "park",
-  "park",
-  "park",
-  "park",
-  "park",
-  "park",
-  "park",
-  "park",
   "jugendzimmer",
   "jugendzimmer",
   "jugendzimmer",
@@ -89,12 +54,8 @@
   "jugendzimmer",
   "jugendzimmer",
   "jugendzimmer",
-  "park",
-  "park",
-  "park",
-  "park",
-  "park",
-  "park",
+  "jugendzimmer",
+  "jugendzimmer",
   "park",
   "park",
   "park",
@@ -111,63 +72,50 @@
   "neutral",
   "aufgeregt",
   "neutral",
-  "neutral",
-  "neutral",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
   "nervoes",
   "aufgeregt",
-  "neutral",
-  "neutral",
-  "aufgeregt",
-  "neutral",
-  "aufgeregt",
-  "aufgeregt",
-  "neutral",
+  "traurig",
   "nervoes",
-  "neutral",
-  "aufgeregt",
-  "aufgeregt",
-  "neutral",
-  "neutral",
-  "neutral",
-  "neutral",
-  "aufgeregt",
-  "neutral",
-  "aufgeregt",
-  "neutral",
-  "aufgeregt",
-  "aufgeregt",
-  "neutral",
-  "neutral",
-  "aufgeregt",
-  "neutral",
-  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
   "neutral"
  ],
  "schluesselwoerter": [
+  "Can",
   "Abschied",
   "Geheimnis",
-  "Album",
-  "Überraschung",
-  "Erinnerungen",
+  "Angst",
   "Freundschaft",
-  "Ehrlichkeit",
-  "Reaktion"
+  "Brief",
+  "Park",
+  "Abend"
  ],
  "hashtags": [
-  "#Freundschaft",
-  "#Abschied",
-  "#Geheimnis",
-  "#Erinnerungen",
-  "#NEXUS",
-  "#TikTok",
-  "#Storytime",
-  "#Jugendliche"
+  "#freundschaft",
+  "#geheimnis",
+  "#abschied",
+  "#nexus",
+  "#kurzgeschichte",
+  "#animation",
+  "#tiktok",
+  "#emotional"
  ],
- "titel": "Cans geheimes Album",
+ "titel": "Cans Abschiedsgeheimnis",
  "stimmung": "emotional",
- "beschreibung": "Can zieht um und die Gruppe plant einen besonderen Abschied. Doch Can hat ein Geheimnis, das alles verändert.",
+ "beschreibung": "Can verrät ein letztes Geheimnis vor seinem Umzug. Die Gruppe will ihn mit einem unvergesslichen Abschied überraschen, doch alles kommt anders. Wie reagieren sie auf seine Wahrheit?",
  "pruef_fehler": [],
- "woerter": 267,
+ "woerter": 217,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -177,212 +125,222 @@
  ],
  "idee": "Can zieht in eine andere Stadt. Die anderen wollen ihm einen Abschied machen, den er nie vergisst, aber er verrät ein letztes Geheimnis.",
  "kategorie": "Freundschaft",
- "plan": "**WAHRHEIT:** Can hat heimlich ein Album mit Fotos und Erinnerungen der Gruppe gemacht, weil er Angst hatte, sie zu vergessen.\n\n**MOTIVE:**\n- **Nex:** Will Can einen unvergesslichen Abschied bereiten, verbirgt aber, dass sie heimlich Cans neuen Wohnort herausgefunden hat.\n- **Can:** Will die Gruppe überraschen, verbirgt das Album.\n- **Mia:** Will ehrlich sein, verbirgt, dass sie weiß, warum Can das Album gemacht hat.\n- **Lea:** Will dramatisch sein, verbirgt, dass sie das Album schon gesehen hat.\n\n**HOOK:** \"Leute, das wird der krasseste Abschied aller Zeiten!\"\n\n**KONFLIKT:** Nex will Can einen perfekten Abschied schenken, aber Can hat ein Geheimnis, das alles verändert.\n\n**HINWEISE:**\n1. Mia: \"Can, du bist schon den ganzen Tag so... nachdenklich.\"\n2. Lea: \"Ich hoffe, das wird nicht so langweilig wie letztes Mal.\"\n\n**FALSCHE_FAEHRTE:** Man denkt, Can hat einen geheimen Plan, um sich zu verabschieden, vielleicht sogar, um nicht zu gehen.\n\n**ESKALATION:** Die Gruppe plant eine riesige Überraschungsparty, aber Can wirkt immer abwesender.\n\n**WENDUNG:** Bei der Party enthüllt Can das Album und sagt, dass er die Gruppe nie vergessen will.\n\n**AUFLOESUNG:** Mia: \"Ich wusste, dass du etwas versteckst. Aber ich wusste nicht, dass es das ist.\" (Zeile 60)\n\n**ENDE:** Die Gruppe verspricht, in Kontakt zu bleiben, und Nex verrät, dass sie schon Cans neue Adresse kennt. (Cliffhanger: Wie reagiert Can?)\n\n**STIMMUNG:** emotional\n\n**ORTE:** park, jugendzimmer",
+ "plan": "WAHRHEIT: Can hat heimlich einen Abschiedsbrief an die Gruppe geschrieben, weil er eigentlich Angst vor dem Umzug hat, es aber nicht zugeben wollte.\n\nMOTIVE:\n- Nex: Will Can einen unvergesslichen Abschied schenken, weil er ihn nicht verlieren will.\n- Can: Will stark erscheinen und seine Angst vor dem Umzug verbergen.\n- Mia: Will die Wahrheit über Cans Gefühle ans Licht bringen, weil sie weiß, dass Lügen die Freundschaft belastet.\n- Lea: Will ein großes Abschiedsfest organisieren, um im Rampenlicht zu stehen.\n\nHOOK: \"Ich kann nicht glauben, was Can gerade gesagt hat!\"\n\nKONFLIKT: Die Gruppe will Can einen unvergesslichen Abschied bereiten, während Can seine wahren Gefühle versteckt.\n\nHINWEISE:\n1. Can sagt: \"Ich werde euch alle total vermissen, aber ich bin auch irgendwie erleichtert.\"\n2. Mia bemerkt: \"Can, du siehst gar nicht glücklich aus. Bist du sicher, dass du weg willst?\"\n\nFALSCHE_FAEHRTE: Man denkt, Can hat ein Geheimnis, das mit seiner neuen Stadt zu tun hat, vielleicht sogar etwas Illegales.\n\nESKALATION: Die Gruppe plant immer größere Abschiedsaktionen, während Can immer nervöser wird und versucht, sie zu bremsen.\n\nWENDUNG: Als sie den Abschiedsbrief finden, in dem Can seine Angst vor dem Umzug gesteht.\n\nAUFLOESUNG: Mia sagt: \"Can, du musst nicht stark tun. Wir sind doch hier, um uns gegenseitig zu unterstützen.\"\n\nENDE: Die Gruppe beschließt, den Abschied einfacher zu gestalten und Can zu zeigen, dass sie immer für ihn da sind. Nex sagt: \"Lass uns einfach einen letzten Abend zusammen verbringen, wie immer.\"\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, park",
  "id": "87ecdeaba7",
  "bewertungen": [
   {
    "noten": {
     "hook": 6,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 3,
-    "dialog": 6,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 7
-   },
-   "gesamt": 5.8,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 6,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 3,
-    "dialog": 6,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 7
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
-   "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [
-    {
-     "zeile": 11,
-     "zitat": "Und was, wenn Can was anderes will?",
-     "kriterium": "konflikt",
-     "problem": "Die Frage nach Cans Wünschen wird nicht beantwortet und es gibt keinen Konflikt, ob die Überraschungsparty seinen Erwartungen entspricht.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 13,
-     "zitat": "Ich hab es gegoogelt.",
-     "kriterium": "logik",
-     "problem": "Es ist unklar, wie Nex Cans neuen Wohnort herausgefunden hat.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 23,
-     "zitat": "Ein Album. Mit allen unseren Erinnerungen.",
-     "kriterium": "wendung",
-     "problem": "Die Enthüllung des Albums ist vorhersehbar und es gibt keine überraschende Wendung.",
-     "schwere": "mittel"
-    }
-   ],
-   "maengel_unbelegt": [],
-   "verstaendnis": {
-    "was_ist_passiert": "Can hat ein Album mit Erinnerungen an seine Freunde gemacht, bevor er wegzieht.",
-    "wer_ist_verantwortlich": "Can",
-    "motiv": "Er will seine Freunde nicht vergessen.",
-    "wendung": "keine",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Nex und seine Freunde planen eine Überraschungsparty für Can, der bald wegzieht. Can ist jedoch abwesend und verheimlicht etwas. Am Ende enthüllt er ein Album mit gemeinsamen Erinnerungen.",
-   "anweisungen": [
-    "Füge mehr Konflikte hinzu, um die Geschichte spannender zu gestalten.",
-    "Kläre auf, wie Nex Cans neuen Wohnort herausgefunden hat.",
-    "Füge eine überraschende Wendung hinzu, um das Ende interessanter zu machen.",
-    "Entwickle die Charaktere weiter, um sie authentischer zu gestalten.",
-    "Verwende mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog realistischer zu machen."
-   ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 302.9
-  },
-  {
-   "noten": {
-    "hook": 6,
     "logik": 4,
-    "figuren": 5,
-    "konflikt": 4,
+    "figuren": 6,
+    "konflikt": 5,
     "dialog": 3,
-    "wendung": 6,
+    "wendung": 3,
     "ende": 6,
-    "straffheit": 5
+    "straffheit": 7
    },
-   "gesamt": 4.93,
+   "gesamt": 4.88,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
     "hook": 6,
-    "logik": 4,
-    "figuren": 5,
-    "konflikt": 4,
-    "dialog": 3,
-    "wendung": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
     "ende": 6,
-    "straffheit": 5
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
-   "code_fehler": [],
-   "code_hinweise": [],
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "lea spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
    "maengel": [
     {
-     "zeile": 2,
-     "Zitat": "Digga, Can, wir machen dir",
-     "Kriterium": "dialog",
-     "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Zeile ist zu viel.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 7,
-     "Zitat": "Langweilig? Wir planen",
-     "Kriterium": "dialog",
-     "problem": "Die Reaktion von Nex wirkt übertrieben und unpassend.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 9,
-     "Zitat": "Ich kenn ihn, Bruder.",
-     "Kriterium": "figuren",
-     "problem": "Nex' Behauptung, Can zu kennen, ist unbegründet und wirkt unglaubwürdig. Wie kann er wissen, dass Can 'ausflippen' würde?",
+     "zeile": 3,
+     "zitat": "Digga, Can, was soll der Scheiß?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht authentisch für 17-jährige Freunde.",
      "schwere": "mittel"
     },
     {
-     "zeile": 12,
-     "Zitat": "Er wird überrascht sein.",
-     "Kriterium": "logik",
-     "problem": "Nex' Annahme, Can würde überrascht sein, ist naiv und widerspricht der Idee, dass Can Überraschungen mag.",
+     "zeile": 10,
+     "zitat": "Äh... ja, klar. Klingt gut.",
+     "kriterium": "logik",
+     "problem": "Can ändert seine Meinung zu schnell und ohne Erklärung.",
      "schwere": "mittel"
     },
     {
-     "zeile": 14,
-     "Zitat": "Ja, ich hab es gegoogelt.",
-     "Kriterium": "logik",
-     "problem": "Das Googeln des neuen Wohnorts wirkt unlogisch und unrealistisch. Es ist ein unnötiger Detail, das die Glaubwürdigkeit untergräbt.",
-     "schwere": "schwer"
-    },
-    {
-     "zeile": 16,
-     "Zitat": "NIX! Alles chill!",
-     "Kriterium": "dialog",
-     "problem": "Die Reaktion von Lea ist klischeehaft und wenig originell.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 20,
-     "Zitat": "Ja, und es ist KRANK!",
-     "Kriterium": "dialog",
-     "problem": "Wiederholte Verwendung von übertriebenem Slang ('krank') wirkt aufgesetzt.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 26,
-     "Zitat": "Ich hab es schon gesehen!",
-     "Kriterium": "straffheit",
-     "problem": "Diese Zeile ist unnötig und verzögert das Tempo der Geschichte.",
+     "zeile": 15,
+     "zitat": "Can... was ist das?",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Can und seinen Freunden wird nicht ausreichend entwickelt.",
      "schwere": "leicht"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Can erhält ein Album mit Erinnerungen von seinen Freunden.",
-    "wer_ist_verantwortlich": "Can hat das Album erstellt.",
-    "motiv": "Can wollte seine Freunde nicht vergessen.",
-    "wendung": "Can überrascht die Freunde mit dem Album, nachdem sie ihm eine Überraschungsparty geplant hatten.",
-    "offene_fragen": [
-     "Warum zieht Can weg?",
-     "Was genau ist Can's neuer Wohnort, den Nex gegoogelt hat?",
-     "Wie reagiert Can auf die Überraschungsparty, nachdem er das Album gegeben hat?"
-    ]
+    "was_ist_passiert": "Can hat beschlossen, wegzugehen, aber er ist nicht glücklich darüber.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
    },
-   "zusammenfassung": "Eine Gruppe von Freunden plant einen Abschiedsparty für Can, der wegzieht. Nex organisiert die Party, ohne Can's Vorlieben zu berücksichtigen. Can überrascht die Freunde stattdessen mit einem Album voller gemeinsamer Erinnerungen, was die Stimmung verändert.",
+   "zusammenfassung": "Can verkündet, dass er weggeht, was seine Freunde traurig macht. Lea organisiert eine Abschiedsparty, aber Can gibt zu, dass er nicht gehen will. Mia und Nex merken, dass Can nicht glücklich ist, und sie verbringen einen letzten Abend zusammen.",
    "anweisungen": [
-    "Zeile 2: Ersetze 'Digga, Can' durch eine natürlichere Anrede. Vermeide übermäßigen Slang.",
-    "Zeile 9: Entferne die Behauptung, Nex kenne Can so gut, dass er seine Reaktion vorhersagen kann. Das wirkt unglaubwürdig.",
-    "Zeile 12: Streiche die Zeile über Can's neuen Wohnort und Nex' Googeln. Das ist ein unnötiges und unrealistisches Detail.",
-    "Zeile 14: Entferne die Zeile komplett. Sie ist nicht relevant für die Handlung.",
-    "Zeile 26: Entferne diese Zeile, da sie keinen Mehrwert bietet und das Tempo verlangsamt.",
-    "Überprüfe den gesamten Dialog auf übertriebenen Slang und mache ihn authentischer für die Zielgruppe."
+    "In Zeile 3 den Dialog anpassen, um authentischer zu klingen.",
+    "In Zeile 10 Can eine bessere Erklärung für seine Meinung geben lassen.",
+    "Den Konflikt zwischen Can und seinen Freunden weiterentwickeln, um ihn packender zu gestalten."
    ],
-   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 455.2
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 188.2
   },
   {
    "noten": {
-    "hook": 3,
-    "logik": 6,
+    "hook": 6,
+    "logik": 5,
     "figuren": 6,
     "konflikt": 6,
-    "dialog": 6,
-    "wendung": 3,
+    "dialog": 3,
+    "wendung": 6,
     "ende": 6,
-    "straffheit": 6
+    "straffheit": 5
    },
-   "gesamt": 5.12,
+   "gesamt": 5.41,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 3,
-    "logik": 6,
+    "hook": 6,
+    "logik": 5,
     "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "lea spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Du klingst, als würdest du dich freuen",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog wirkt unnatürlich und überdramatisiert. Die Reaktion auf Cans Aussage ist übertrieben.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Wild, dass du so redest, Bruder!",
+     "Kriterium": "dialog",
+     "Problem": "Slang wirkt erzwungen und unpassend für die Situation. 'Bruder' wird zu oft verwendet.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Was willst du? Feuerwerk?",
+     "Kriterium": "straffheit",
+     "Problem": "Die Frage ist unnötig und wiederholt Cans vorherige Aussage. Es ist offensichtlich, dass Nex nach Ideen für eine Party fragt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Äh... ja, klar. Klingt gut.",
+     "Kriterium": "figuren",
+     "Problem": "Cans Zustimmung wirkt unaufrichtig und unlogisch, nachdem er zuvor so nervös gewirkt hat. Es verstärkt den Eindruck, dass er etwas verheimlicht, aber ohne klare Motivation.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Alles gut. Ehrlich.",
+     "Kriterium": "dialog",
+     "Problem": "Die wiederholte Behauptung 'Alles gut' wirkt abgedroschen und wenig überzeugend. Es verstärkt den Eindruck, dass Can etwas verheimlicht.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Can... was ist das?",
+     "Kriterium": "logik",
+     "Problem": "Die Frage ist ohne Kontext unlogisch. Was ist 'das'? Es wird nicht erwähnt, was Can in der Hand hält.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Ich hab Angst, euch zu verlassen.",
+     "Kriterium": "figuren",
+     "Problem": "Die Enthüllung kommt zu spät und wirkt erzwungen. Die vorherigen Hinweise auf Cans Unbehagen wurden nicht effektiv genutzt, um diese Enthüllung zu motivieren.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Can kündigt an, dass er weggehen wird, was zu einem Abschiedsplan der Freunde führt, der aber von Cans innerem Konflikt überschattet wird.",
+    "wer_ist_verantwortlich": "Can hat die Entscheidung getroffen, zu gehen, und löst damit die Reaktion der anderen aus.",
+    "motiv": "Can möchte nicht, dass seine Freunde ihn als schwach wahrnehmen, was ihn dazu bringt, seine wahren Gefühle zu verbergen.",
+    "wendung": "Can gesteht, dass er Angst hat, zu gehen, und nicht wegen der Abreise selbst traurig ist.",
+    "offene_fragen": [
+     "Warum geht Can weg? (unklar)",
+     "Wohin geht Can? (unklar)"
+    ]
+   },
+   "zusammenfassung": "Can kündigt unerwartet seine Abreise an, was bei seinen Freunden Nex, Mia und Lea für Aufregung sorgt. Sie wollen ihm einen Abschied feiern, doch Can wirkt niedergeschlagen und verbirgt ein Geheimnis. Am Ende gesteht er, Angst zu haben, schwach zu wirken, und die Freunde versichern ihm ihre Unterstützung.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger dramatisch zu gestalten. Vermeide übertriebene Reaktionen.",
+    "Zeile 6: Reduziere die Verwendung von Slang und achte darauf, dass der Dialog authentisch klingt.",
+    "Zeile 7: Entferne die unnötige Frage nach Feuerwerk. Lass Nex direkt nach Ideen für die Party fragen.",
+    "Zeile 10: Gib Can eine stärkere Motivation für seine unaufrichtige Zustimmung. Zeige, dass er versucht, seine Freunde zu beschwichtigen.",
+    "Zeile 15: Füge eine Beschreibung von 'das' hinzu, das Can in der Hand hält. Erkläre, was es ist und warum es wichtig ist.",
+    "Zeile 18: Baue subtile Hinweise auf Cans Angst vor Schwäche früher in die Geschichte ein, um die Enthüllung glaubwürdiger zu machen.",
+    "Zeile 22: Ersetze das Outro durch einen Cliffhanger, der die Frage aufwirft, warum Can geht, oder was er vorhat."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 375.1
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
     "konflikt": 6,
     "dialog": 6,
     "wendung": 3,
     "ende": 6,
-    "straffheit": 6
+    "straffheit": 7
+   },
+   "gesamt": 5.61,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
@@ -391,68 +349,68 @@
    "maengel": [
     {
      "zeile": 1,
-     "zitat": "Can, wir müssen reden. Über deinen Abschied.",
+     "zitat": "Can hat ein Geheimnis, das alles verändert.",
      "kriterium": "hook",
-     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "problem": "Die Geschichte fängt mit einer vagen Ankündigung an, die nicht genug Interesse weckt.",
      "schwere": "mittel"
     },
     {
-     "zeile": 15,
-     "zitat": "Nichts! Alles easy!",
+     "zeile": 10,
+     "zitat": "Ja, klar. Alles gut.",
      "kriterium": "dialog",
-     "problem": "Der Dialog klingt nicht authentisch für Teenager.",
+     "problem": "Can klingt nicht überzeugend, als er behauptet, alles sei gut.",
      "schwere": "leicht"
     },
     {
-     "zeile": 32,
-     "zitat": "Leute, beruhigt euch. Es ist doch egal, wer was wusste.",
-     "kriterium": "konflikt",
-     "problem": "Can schaltet den Konflikt zu früh ab, bevor er richtig eskaliert ist.",
+     "zeile": 17,
+     "zitat": "Ich... ich wollte euch nicht belasten. Ich hab Angst vor dem Umzug, aber ich wollte nicht, dass ihr denkt, ich bin schwach.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Can seine Freunde nicht um Hilfe bitten wollte.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Can hat ein Album über seine Freunde gemacht und wollte es ihnen nicht zeigen.",
+    "was_ist_passiert": "Can hat ein Geheimnis, das er seinen Freunden nicht verrät, und sie planen eine Abschiedsparty für ihn.",
     "wer_ist_verantwortlich": "Can",
-    "motiv": "Er wollte seine Freunde nicht vergessen.",
+    "motiv": "Can hat Angst vor dem Umzug und will seine Freunde nicht belasten.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Can möchte sich von seinen Freunden verabschieden, aber Nex und die anderen planen eine Überraschungsparty für ihn. Als Can sein Geheimnis enthüllt, das er ein Album über seine Freunde gemacht hat, eskaliert die Situation.",
+   "zusammenfassung": "Can hat ein Geheimnis, das er seinen Freunden nicht verrät. Sie planen eine Abschiedsparty für ihn, aber als sie herausfinden, dass er Angst vor dem Umzug hat, ändern sie ihre Pläne und verbringen einen letzten Abend zusammen.",
    "anweisungen": [
-    "Bearbeite die Einleitung, um einen stärkeren Anreiz zu schaffen, die Geschichte weiterzuverfolgen.",
-    "Arbeite an der Authentizität des Dialogs, insbesondere bei Can.",
-    "Lasse den Konflikt zwischen den Freunden weiter escalieren, bevor Can ihn abschaltet.",
-    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
-    "Stelle sicher, dass das Ende der Geschichte eine nachhaltige Pointe oder Entscheidung enthält."
+    "Zeile 1: Füge mehr Informationen hinzu, um das Interesse der Zuschauer zu wecken.",
+    "Zeile 10: Überarbeite Cans Dialog, damit er glaubwürdiger klingt.",
+    "Zeile 17: Kläre Cans Motiv auf, damit es für die Zuschauer nachvollziehbar ist.",
+    "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+    "Entwickle den Konflikt zwischen Can und seinen Freunden weiter, um die Geschichte packender zu machen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 318.7
+   "dauer_s": 204.3
   },
   {
    "noten": {
-    "hook": 5,
-    "logik": 5,
+    "hook": 3,
+    "logik": 6,
     "figuren": 6,
-    "konflikt": 5,
+    "konflikt": 4,
     "dialog": 4,
-    "wendung": 6,
+    "wendung": 5,
     "ende": 3,
-    "straffheit": 6
+    "straffheit": 5
    },
-   "gesamt": 5.0,
+   "gesamt": 4.56,
    "bestanden": false,
-   "entscheidung": "ueberarbeiten",
+   "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 5,
-    "logik": 5,
+    "hook": 3,
+    "logik": 6,
     "figuren": 6,
-    "konflikt": 5,
+    "konflikt": 4,
     "dialog": 4,
-    "wendung": 6,
+    "wendung": 5,
     "ende": 3,
-    "straffheit": 6
+    "straffheit": 5
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
@@ -460,103 +418,102 @@
    "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 2,
-     "Zitat": "Was wünschst du dir?",
-     "kriterium": "dialog",
-     "problem": "Der Dialog wirkt unnatürlich und steif. 'Was wünschst du dir?' ist eine sehr formelle Formulierung für eine Gruppe von Freunden.",
-     "schwere": "mittel"
+     "zeile": 1,
+     "Zitat": "Can hat ein Geheimnis, das alles verändert.",
+     "Kriterium": "hook",
+     "Problem": "Die Eröffnung ist zu generisch und weckt kein Interesse. Es ist eine Klischee.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ich werde euch alle vermissen, aber es ist auch eine Chance.",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist zu formell und wenig authentisch für die Zielgruppe. Es klingt nach einer schlecht übersetzten Szene.",
+     "Schwere": "mittel"
     },
     {
      "zeile": 6,
-     "Zitat": "Hoffentlich wird das keine langweilige Abschiedsparty.",
-     "kriterium": "dialog",
-     "problem": "Leas Kommentar ist klischeehaft und wenig originell. Es ist eine vorhersehbare Reaktion.",
-     "schwere": "leicht"
+     "Zitat": "Alles gut, echt. Ich bin nur nervös.",
+     "Kriterium": "figuren",
+     "Problem": "Cans wiederholte Behauptung, alles sei 'gut', wirkt unnatürlich und blockiert die emotionale Entwicklung.",
+     "Schwere": "leicht"
     },
     {
-     "zeile": 13,
-     "Zitat": "Ja, Hauptsache, es ist nicht lame!",
-     "kriterium": "dialog",
-     "problem": "Die Sprache ist zu abgenutzt und wenig authentisch für die Zielgruppe. 'Lame' ist veraltet.",
-     "schwere": "mittel"
+     "zeile": 10,
+     "Zitat": "Ja, klar. Alles gut.",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholung von Zeile 6. Kann man das nicht besser ausdrücken?",
+     "Schwere": "leicht"
     },
     {
-     "zeile": 15,
-     "Zitat": "Nichts! Alles easy!",
-     "kriterium": "dialog",
-     "problem": "Leas Reaktion wirkt unplausibel und widerspricht ihrem vorherigen nervösen Verhalten. Es ist eine plötzliche und unmotivierte Veränderung.",
-     "schwere": "mittel"
+     "zeile": 16,
+     "Zitat": "Can, du siehst so traurig aus. Was ist los?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist redundant, da Can gerade seine Angst gesteht.",
+     "Schwere": "leicht"
     },
     {
-     "zeile": 28,
-     "Zitat": "Moment mal, du hast die ganze Zeit gewusst",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt entsteht abrupt und ohne ausreichende Vorbereitung. Nex's Reaktion ist übertrieben und wirkt unlogisch.",
-     "schwere": "schwer"
+     "zeile": 17,
+     "Zitat": "Ich... ich wollte euch nicht belasten.",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist zu umständlich und wirkt unnatürlich. Jugendliche würden so nicht sprechen.",
+     "Schwere": "mittel"
     },
     {
-     "zeile": 33,
-     "Zitat": "Nein, Digga, das ist nicht egal!",
-     "kriterium": "dialog",
-     "problem": "Die Verwendung von 'Digga' wirkt erzwungen und unnatürlich in diesem Kontext. Es ist ein Versuch, Slang zu verwenden, der nicht funktioniert.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 34,
-     "Zitat": "Und plötzlich war alles anders.",
-     "kriterium": "ende",
-     "problem": "Das Ende ist abrupt und unbefriedigend. Es lässt viele Fragen offen und bietet keine Auflösung.",
-     "schwere": "schwer"
+     "zeile": 21,
+     "Zitat": "Wer hätte gedacht, dass Cans Umzug so eine Wendung nimmt?",
+     "Kriterium": "ende",
+     "Problem": "Die Wendung ist vorhersehbar und nicht wirklich überraschend. Die Geschichte endet abrupt ohne Auflösung oder wirkliche emotionale Wirkung.",
+     "Schwere": "schwer"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Can hat ein Fotoalbum angefertigt, das seine Freunde entdeckt haben, was zu einem Missverständnis über die Absichten der Gruppe führt.",
-    "wer_ist_verantwortlich": "Nex hat Can's neue Adresse herausgefunden, aber niemand weiß, wie.",
-    "motiv": "Can wollte das Album als Erinnerung für seine Freunde erstellen, bevor er geht. Nex wollte Can überraschen, Lea wollte eine coole Abschiedsparty organisieren und Mia wollte herausfinden, was Can versteckt.",
-    "wendung": "Die Entdeckung des Fotoalbums und die Enthüllung, dass Nex Can's Adresse herausgefunden hat, verändern die Stimmung der Gruppe.",
+    "was_ist_passiert": "Can plant, weg zu ziehen und gesteht seinen Freunden seine Angst davor.",
+    "wer_ist_verantwortlich": "Can hat den Umzug geplant und seine Angst vor ihm verheimlicht.",
+    "motiv": "Can wollte nicht als schwach wahrgenommen werden und hat seine Angst daher verborgen.",
+    "wendung": "Can gesteht seine Angst und die Freunde reagieren mit Verständnis und Unterstützung.",
     "offene_fragen": [
-     "Wie hat Nex Can's neue Adresse herausgefunden?",
-     "Warum hat Can das Album angefertigt?"
+     "Warum plant Can einen Umzug? Wohin zieht er?",
+     "Was genau ist das Problem mit dem Umzug, das Can so ängstigt?"
     ]
    },
-   "zusammenfassung": "Can steht kurz vor seinem Abschied und seine Freunde Nex, Mia, Lea und Can wollen ihm eine Überraschung bereiten. Dabei entdecken sie ein verstecktes Fotoalbum, das Can angefertigt hat, um seine Freunde zu erinnern. Es stellt sich heraus, dass Nex Can's neue Adresse herausgefunden hat, was zu einem Missverständnis und einem Streit führt.",
+   "zusammenfassung": "Can plant, weg zu ziehen, was seine Freunde beunruhigt. Er gesteht, dass er Angst hat, aber nicht zugeben wollte, um stark zu wirken. Die Freunde versichern ihm ihre Unterstützung und beschließen, einen entspannten letzten Abend miteinander zu verbringen.",
    "anweisungen": [
-    "Zeile 2: Ersetze 'Was wünschst du dir?' durch eine natürlichere Formulierung wie 'Was möchtest du machen?' oder 'Was stellst du dir vor?'",
-    "Zeile 13: Ersetze 'lame' durch eine modernere und authentischere Ausdrucksweise.",
-    "Zeile 15: Überarbeite Leas Reaktion, um sie glaubwürdiger zu gestalten. Vielleicht könnte sie nervös stottern oder versuchen, die Situation herunterzuspielen.",
-    "Zeile 28: Füge eine Szene hinzu, die Nex's Motivation für das Herausfinden der Adresse erklärt (z.B. ein misslungenes Geschenk, das er vorbereiten wollte).",
-    "Zeile 34: Schreibe ein oder zwei zusätzliche Zeilen, um den Konflikt zu entschärfen und eine vorläufige Lösung anzudeuten. Zum Beispiel: 'Can seufzte. 'Okay, wir reden das später.''",
-    "Überprüfe den gesamten Dialog auf Authentizität und vermeide erzwungenen Slang. Versuche, die Sprache der Zielgruppe widerzuspiegeln."
+    "Zeile 1: Schreibe eine packendere Eröffnung, die direkt in die Handlung eintaucht und Neugier weckt. Vermeide Klischees.",
+    "Zeile 3-10: Überarbeite den Dialog, um ihn authentischer und jugendlicheren klingen zu lassen. Vermeide Wiederholungen und formelle Ausdrücke.",
+    "Zeile 17: Vereinfache den Dialog. Statt 'Ich wollte euch nicht belasten', könnte Can direkter sagen: 'Ich hatte Angst, euch damit zu beunruhigen.'",
+    "Zeile 21: Ersetze die Erzählerzeile durch eine konkretere Aussage, die die Geschichte abschließt. Zum Beispiel: 'Can atmete tief durch. Er wusste, dass er nicht allein war.'",
+    "Füge eine Andeutung hinzu, warum Can umzieht. Ein kurzer Hinweis auf die Gründe könnte die Geschichte interessanter machen.",
+    "Entwickle den Konflikt weiter. Warum hat Can Angst vor dem Umzug? Gibt es konkrete Probleme, die er befürchtet?"
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 534.3
+   "dauer_s": 333.2
   }
  ],
- "dauer_s": 1351.4,
+ "dauer_s": 970.8,
  "versuch": 2,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 303.5,
-  "dialog_s": 540.9,
-  "lektorat_s": 507.0,
+  "plan_s": 233.5,
+  "dialog_s": 371.1,
+  "lektorat_s": 366.1,
   "wiederholungen_entfernt": 0,
-  "erweitert": true,
-  "ueberarbeitung_s": 821.3,
+  "ueberarbeitung_s": 455.5,
   "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
  },
  "bewertung": {
   "noten": {
    "hook": 4.0,
-   "logik": 5.5,
-   "figuren": 6.0,
-   "konflikt": 5.5,
+   "logik": 6.0,
+   "figuren": 6.5,
+   "konflikt": 5.0,
    "dialog": 5.0,
-   "wendung": 4.5,
+   "wendung": 4.0,
    "ende": 4.5,
    "straffheit": 6.0
   },
-  "gesamt": 5.06,
+  "gesamt": 5.09,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
   "kombiniert": true,
@@ -564,27 +521,27 @@
   "einzeln": [
    {
     "noten": {
-     "hook": 3,
+     "hook": 5,
      "logik": 6,
-     "figuren": 6,
+     "figuren": 7,
      "konflikt": 6,
      "dialog": 6,
      "wendung": 3,
      "ende": 6,
-     "straffheit": 6
+     "straffheit": 7
     },
-    "gesamt": 5.12,
+    "gesamt": 5.61,
     "bestanden": false,
     "entscheidung": "ueberarbeiten",
     "modell_noten": {
-     "hook": 3,
+     "hook": 5,
      "logik": 6,
-     "figuren": 6,
+     "figuren": 7,
      "konflikt": 6,
      "dialog": 6,
      "wendung": 3,
      "ende": 6,
-     "straffheit": 6
+     "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [],
@@ -593,68 +550,68 @@
     "maengel": [
      {
       "zeile": 1,
-      "zitat": "Can, wir müssen reden. Über deinen Abschied.",
+      "zitat": "Can hat ein Geheimnis, das alles verändert.",
       "kriterium": "hook",
-      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+      "problem": "Die Geschichte fängt mit einer vagen Ankündigung an, die nicht genug Interesse weckt.",
       "schwere": "mittel"
      },
      {
-      "zeile": 15,
-      "zitat": "Nichts! Alles easy!",
+      "zeile": 10,
+      "zitat": "Ja, klar. Alles gut.",
       "kriterium": "dialog",
-      "problem": "Der Dialog klingt nicht authentisch für Teenager.",
+      "problem": "Can klingt nicht überzeugend, als er behauptet, alles sei gut.",
       "schwere": "leicht"
      },
      {
-      "zeile": 32,
-      "zitat": "Leute, beruhigt euch. Es ist doch egal, wer was wusste.",
-      "kriterium": "konflikt",
-      "problem": "Can schaltet den Konflikt zu früh ab, bevor er richtig eskaliert ist.",
+      "zeile": 17,
+      "zitat": "Ich... ich wollte euch nicht belasten. Ich hab Angst vor dem Umzug, aber ich wollte nicht, dass ihr denkt, ich bin schwach.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Can seine Freunde nicht um Hilfe bitten wollte.",
       "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Can hat ein Album über seine Freunde gemacht und wollte es ihnen nicht zeigen.",
+     "was_ist_passiert": "Can hat ein Geheimnis, das er seinen Freunden nicht verrät, und sie planen eine Abschiedsparty für ihn.",
      "wer_ist_verantwortlich": "Can",
-     "motiv": "Er wollte seine Freunde nicht vergessen.",
+     "motiv": "Can hat Angst vor dem Umzug und will seine Freunde nicht belasten.",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Can möchte sich von seinen Freunden verabschieden, aber Nex und die anderen planen eine Überraschungsparty für ihn. Als Can sein Geheimnis enthüllt, das er ein Album über seine Freunde gemacht hat, eskaliert die Situation.",
+    "zusammenfassung": "Can hat ein Geheimnis, das er seinen Freunden nicht verrät. Sie planen eine Abschiedsparty für ihn, aber als sie herausfinden, dass er Angst vor dem Umzug hat, ändern sie ihre Pläne und verbringen einen letzten Abend zusammen.",
     "anweisungen": [
-     "Bearbeite die Einleitung, um einen stärkeren Anreiz zu schaffen, die Geschichte weiterzuverfolgen.",
-     "Arbeite an der Authentizität des Dialogs, insbesondere bei Can.",
-     "Lasse den Konflikt zwischen den Freunden weiter escalieren, bevor Can ihn abschaltet.",
-     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
-     "Stelle sicher, dass das Ende der Geschichte eine nachhaltige Pointe oder Entscheidung enthält."
+     "Zeile 1: Füge mehr Informationen hinzu, um das Interesse der Zuschauer zu wecken.",
+     "Zeile 10: Überarbeite Cans Dialog, damit er glaubwürdiger klingt.",
+     "Zeile 17: Kläre Cans Motiv auf, damit es für die Zuschauer nachvollziehbar ist.",
+     "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+     "Entwickle den Konflikt zwischen Can und seinen Freunden weiter, um die Geschichte packender zu machen."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 318.7
+    "dauer_s": 204.3
    },
    {
     "noten": {
-     "hook": 5,
-     "logik": 5,
+     "hook": 3,
+     "logik": 6,
      "figuren": 6,
-     "konflikt": 5,
+     "konflikt": 4,
      "dialog": 4,
-     "wendung": 6,
+     "wendung": 5,
      "ende": 3,
-     "straffheit": 6
+     "straffheit": 5
     },
-    "gesamt": 5.0,
+    "gesamt": 4.56,
     "bestanden": false,
-    "entscheidung": "ueberarbeiten",
+    "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 5,
-     "logik": 5,
+     "hook": 3,
+     "logik": 6,
      "figuren": 6,
-     "konflikt": 5,
+     "konflikt": 4,
      "dialog": 4,
-     "wendung": 6,
+     "wendung": 5,
      "ende": 3,
-     "straffheit": 6
+     "straffheit": 5
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [],
@@ -662,181 +619,181 @@
     "code_hinweise": [],
     "maengel": [
      {
-      "zeile": 2,
-      "Zitat": "Was wünschst du dir?",
-      "kriterium": "dialog",
-      "problem": "Der Dialog wirkt unnatürlich und steif. 'Was wünschst du dir?' ist eine sehr formelle Formulierung für eine Gruppe von Freunden.",
-      "schwere": "mittel"
+      "zeile": 1,
+      "Zitat": "Can hat ein Geheimnis, das alles verändert.",
+      "Kriterium": "hook",
+      "Problem": "Die Eröffnung ist zu generisch und weckt kein Interesse. Es ist eine Klischee.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Ich werde euch alle vermissen, aber es ist auch eine Chance.",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist zu formell und wenig authentisch für die Zielgruppe. Es klingt nach einer schlecht übersetzten Szene.",
+      "Schwere": "mittel"
      },
      {
       "zeile": 6,
-      "Zitat": "Hoffentlich wird das keine langweilige Abschiedsparty.",
-      "kriterium": "dialog",
-      "problem": "Leas Kommentar ist klischeehaft und wenig originell. Es ist eine vorhersehbare Reaktion.",
-      "schwere": "leicht"
+      "Zitat": "Alles gut, echt. Ich bin nur nervös.",
+      "Kriterium": "figuren",
+      "Problem": "Cans wiederholte Behauptung, alles sei 'gut', wirkt unnatürlich und blockiert die emotionale Entwicklung.",
+      "Schwere": "leicht"
      },
      {
-      "zeile": 13,
-      "Zitat": "Ja, Hauptsache, es ist nicht lame!",
-      "kriterium": "dialog",
-      "problem": "Die Sprache ist zu abgenutzt und wenig authentisch für die Zielgruppe. 'Lame' ist veraltet.",
-      "schwere": "mittel"
+      "zeile": 10,
+      "Zitat": "Ja, klar. Alles gut.",
+      "Kriterium": "dialog",
+      "Problem": "Wiederholung von Zeile 6. Kann man das nicht besser ausdrücken?",
+      "Schwere": "leicht"
      },
      {
-      "zeile": 15,
-      "Zitat": "Nichts! Alles easy!",
-      "kriterium": "dialog",
-      "problem": "Leas Reaktion wirkt unplausibel und widerspricht ihrem vorherigen nervösen Verhalten. Es ist eine plötzliche und unmotivierte Veränderung.",
-      "schwere": "mittel"
+      "zeile": 16,
+      "Zitat": "Can, du siehst so traurig aus. Was ist los?",
+      "Kriterium": "dialog",
+      "Problem": "Die Frage ist redundant, da Can gerade seine Angst gesteht.",
+      "Schwere": "leicht"
      },
      {
-      "zeile": 28,
-      "Zitat": "Moment mal, du hast die ganze Zeit gewusst",
-      "kriterium": "konflikt",
-      "problem": "Der Konflikt entsteht abrupt und ohne ausreichende Vorbereitung. Nex's Reaktion ist übertrieben und wirkt unlogisch.",
-      "schwere": "schwer"
+      "zeile": 17,
+      "Zitat": "Ich... ich wollte euch nicht belasten.",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist zu umständlich und wirkt unnatürlich. Jugendliche würden so nicht sprechen.",
+      "Schwere": "mittel"
      },
      {
-      "zeile": 33,
-      "Zitat": "Nein, Digga, das ist nicht egal!",
-      "kriterium": "dialog",
-      "problem": "Die Verwendung von 'Digga' wirkt erzwungen und unnatürlich in diesem Kontext. Es ist ein Versuch, Slang zu verwenden, der nicht funktioniert.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 34,
-      "Zitat": "Und plötzlich war alles anders.",
-      "kriterium": "ende",
-      "problem": "Das Ende ist abrupt und unbefriedigend. Es lässt viele Fragen offen und bietet keine Auflösung.",
-      "schwere": "schwer"
+      "zeile": 21,
+      "Zitat": "Wer hätte gedacht, dass Cans Umzug so eine Wendung nimmt?",
+      "Kriterium": "ende",
+      "Problem": "Die Wendung ist vorhersehbar und nicht wirklich überraschend. Die Geschichte endet abrupt ohne Auflösung oder wirkliche emotionale Wirkung.",
+      "Schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Can hat ein Fotoalbum angefertigt, das seine Freunde entdeckt haben, was zu einem Missverständnis über die Absichten der Gruppe führt.",
-     "wer_ist_verantwortlich": "Nex hat Can's neue Adresse herausgefunden, aber niemand weiß, wie.",
-     "motiv": "Can wollte das Album als Erinnerung für seine Freunde erstellen, bevor er geht. Nex wollte Can überraschen, Lea wollte eine coole Abschiedsparty organisieren und Mia wollte herausfinden, was Can versteckt.",
-     "wendung": "Die Entdeckung des Fotoalbums und die Enthüllung, dass Nex Can's Adresse herausgefunden hat, verändern die Stimmung der Gruppe.",
+     "was_ist_passiert": "Can plant, weg zu ziehen und gesteht seinen Freunden seine Angst davor.",
+     "wer_ist_verantwortlich": "Can hat den Umzug geplant und seine Angst vor ihm verheimlicht.",
+     "motiv": "Can wollte nicht als schwach wahrgenommen werden und hat seine Angst daher verborgen.",
+     "wendung": "Can gesteht seine Angst und die Freunde reagieren mit Verständnis und Unterstützung.",
      "offene_fragen": [
-      "Wie hat Nex Can's neue Adresse herausgefunden?",
-      "Warum hat Can das Album angefertigt?"
+      "Warum plant Can einen Umzug? Wohin zieht er?",
+      "Was genau ist das Problem mit dem Umzug, das Can so ängstigt?"
      ]
     },
-    "zusammenfassung": "Can steht kurz vor seinem Abschied und seine Freunde Nex, Mia, Lea und Can wollen ihm eine Überraschung bereiten. Dabei entdecken sie ein verstecktes Fotoalbum, das Can angefertigt hat, um seine Freunde zu erinnern. Es stellt sich heraus, dass Nex Can's neue Adresse herausgefunden hat, was zu einem Missverständnis und einem Streit führt.",
+    "zusammenfassung": "Can plant, weg zu ziehen, was seine Freunde beunruhigt. Er gesteht, dass er Angst hat, aber nicht zugeben wollte, um stark zu wirken. Die Freunde versichern ihm ihre Unterstützung und beschließen, einen entspannten letzten Abend miteinander zu verbringen.",
     "anweisungen": [
-     "Zeile 2: Ersetze 'Was wünschst du dir?' durch eine natürlichere Formulierung wie 'Was möchtest du machen?' oder 'Was stellst du dir vor?'",
-     "Zeile 13: Ersetze 'lame' durch eine modernere und authentischere Ausdrucksweise.",
-     "Zeile 15: Überarbeite Leas Reaktion, um sie glaubwürdiger zu gestalten. Vielleicht könnte sie nervös stottern oder versuchen, die Situation herunterzuspielen.",
-     "Zeile 28: Füge eine Szene hinzu, die Nex's Motivation für das Herausfinden der Adresse erklärt (z.B. ein misslungenes Geschenk, das er vorbereiten wollte).",
-     "Zeile 34: Schreibe ein oder zwei zusätzliche Zeilen, um den Konflikt zu entschärfen und eine vorläufige Lösung anzudeuten. Zum Beispiel: 'Can seufzte. 'Okay, wir reden das später.''",
-     "Überprüfe den gesamten Dialog auf Authentizität und vermeide erzwungenen Slang. Versuche, die Sprache der Zielgruppe widerzuspiegeln."
+     "Zeile 1: Schreibe eine packendere Eröffnung, die direkt in die Handlung eintaucht und Neugier weckt. Vermeide Klischees.",
+     "Zeile 3-10: Überarbeite den Dialog, um ihn authentischer und jugendlicheren klingen zu lassen. Vermeide Wiederholungen und formelle Ausdrücke.",
+     "Zeile 17: Vereinfache den Dialog. Statt 'Ich wollte euch nicht belasten', könnte Can direkter sagen: 'Ich hatte Angst, euch damit zu beunruhigen.'",
+     "Zeile 21: Ersetze die Erzählerzeile durch eine konkretere Aussage, die die Geschichte abschließt. Zum Beispiel: 'Can atmete tief durch. Er wusste, dass er nicht allein war.'",
+     "Füge eine Andeutung hinzu, warum Can umzieht. Ein kurzer Hinweis auf die Gründe könnte die Geschichte interessanter machen.",
+     "Entwickle den Konflikt weiter. Warum hat Can Angst vor dem Umzug? Gibt es konkrete Probleme, die er befürchtet?"
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 534.3
+    "dauer_s": 333.2
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.0"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.61",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.56"
   ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
     "zeile": 1,
-    "zitat": "Can, wir müssen reden. Über deinen Abschied.",
+    "zitat": "Can hat ein Geheimnis, das alles verändert.",
     "kriterium": "hook",
-    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+    "problem": "Die Geschichte fängt mit einer vagen Ankündigung an, die nicht genug Interesse weckt.",
     "schwere": "mittel"
    },
    {
-    "zeile": 15,
-    "zitat": "Nichts! Alles easy!",
+    "zeile": 10,
+    "zitat": "Ja, klar. Alles gut.",
     "kriterium": "dialog",
-    "problem": "Der Dialog klingt nicht authentisch für Teenager.",
+    "problem": "Can klingt nicht überzeugend, als er behauptet, alles sei gut.",
     "schwere": "leicht"
    },
    {
-    "zeile": 32,
-    "zitat": "Leute, beruhigt euch. Es ist doch egal, wer was wusste.",
-    "kriterium": "konflikt",
-    "problem": "Can schaltet den Konflikt zu früh ab, bevor er richtig eskaliert ist.",
+    "zeile": 17,
+    "zitat": "Ich... ich wollte euch nicht belasten. Ich hab Angst vor dem Umzug, aber ich wollte nicht, dass ihr denkt, ich bin schwach.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Can seine Freunde nicht um Hilfe bitten wollte.",
     "schwere": "mittel"
    },
    {
-    "zeile": 2,
-    "Zitat": "Was wünschst du dir?",
-    "kriterium": "dialog",
-    "problem": "Der Dialog wirkt unnatürlich und steif. 'Was wünschst du dir?' ist eine sehr formelle Formulierung für eine Gruppe von Freunden.",
-    "schwere": "mittel"
+    "zeile": 1,
+    "Zitat": "Can hat ein Geheimnis, das alles verändert.",
+    "Kriterium": "hook",
+    "Problem": "Die Eröffnung ist zu generisch und weckt kein Interesse. Es ist eine Klischee.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Ich werde euch alle vermissen, aber es ist auch eine Chance.",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist zu formell und wenig authentisch für die Zielgruppe. Es klingt nach einer schlecht übersetzten Szene.",
+    "Schwere": "mittel"
    },
    {
     "zeile": 6,
-    "Zitat": "Hoffentlich wird das keine langweilige Abschiedsparty.",
-    "kriterium": "dialog",
-    "problem": "Leas Kommentar ist klischeehaft und wenig originell. Es ist eine vorhersehbare Reaktion.",
-    "schwere": "leicht"
+    "Zitat": "Alles gut, echt. Ich bin nur nervös.",
+    "Kriterium": "figuren",
+    "Problem": "Cans wiederholte Behauptung, alles sei 'gut', wirkt unnatürlich und blockiert die emotionale Entwicklung.",
+    "Schwere": "leicht"
    },
    {
-    "zeile": 13,
-    "Zitat": "Ja, Hauptsache, es ist nicht lame!",
-    "kriterium": "dialog",
-    "problem": "Die Sprache ist zu abgenutzt und wenig authentisch für die Zielgruppe. 'Lame' ist veraltet.",
-    "schwere": "mittel"
+    "zeile": 10,
+    "Zitat": "Ja, klar. Alles gut.",
+    "Kriterium": "dialog",
+    "Problem": "Wiederholung von Zeile 6. Kann man das nicht besser ausdrücken?",
+    "Schwere": "leicht"
    },
    {
-    "zeile": 15,
-    "Zitat": "Nichts! Alles easy!",
-    "kriterium": "dialog",
-    "problem": "Leas Reaktion wirkt unplausibel und widerspricht ihrem vorherigen nervösen Verhalten. Es ist eine plötzliche und unmotivierte Veränderung.",
-    "schwere": "mittel"
+    "zeile": 16,
+    "Zitat": "Can, du siehst so traurig aus. Was ist los?",
+    "Kriterium": "dialog",
+    "Problem": "Die Frage ist redundant, da Can gerade seine Angst gesteht.",
+    "Schwere": "leicht"
    },
    {
-    "zeile": 28,
-    "Zitat": "Moment mal, du hast die ganze Zeit gewusst",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt entsteht abrupt und ohne ausreichende Vorbereitung. Nex's Reaktion ist übertrieben und wirkt unlogisch.",
-    "schwere": "schwer"
+    "zeile": 17,
+    "Zitat": "Ich... ich wollte euch nicht belasten.",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist zu umständlich und wirkt unnatürlich. Jugendliche würden so nicht sprechen.",
+    "Schwere": "mittel"
    },
    {
-    "zeile": 33,
-    "Zitat": "Nein, Digga, das ist nicht egal!",
-    "kriterium": "dialog",
-    "problem": "Die Verwendung von 'Digga' wirkt erzwungen und unnatürlich in diesem Kontext. Es ist ein Versuch, Slang zu verwenden, der nicht funktioniert.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 34,
-    "Zitat": "Und plötzlich war alles anders.",
-    "kriterium": "ende",
-    "problem": "Das Ende ist abrupt und unbefriedigend. Es lässt viele Fragen offen und bietet keine Auflösung.",
-    "schwere": "schwer"
+    "zeile": 21,
+    "Zitat": "Wer hätte gedacht, dass Cans Umzug so eine Wendung nimmt?",
+    "Kriterium": "ende",
+    "Problem": "Die Wendung ist vorhersehbar und nicht wirklich überraschend. Die Geschichte endet abrupt ohne Auflösung oder wirkliche emotionale Wirkung.",
+    "Schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Can hat ein Fotoalbum angefertigt, das seine Freunde entdeckt haben, was zu einem Missverständnis über die Absichten der Gruppe führt.",
-   "wer_ist_verantwortlich": "Nex hat Can's neue Adresse herausgefunden, aber niemand weiß, wie.",
-   "motiv": "Can wollte das Album als Erinnerung für seine Freunde erstellen, bevor er geht. Nex wollte Can überraschen, Lea wollte eine coole Abschiedsparty organisieren und Mia wollte herausfinden, was Can versteckt.",
-   "wendung": "Die Entdeckung des Fotoalbums und die Enthüllung, dass Nex Can's Adresse herausgefunden hat, verändern die Stimmung der Gruppe.",
+   "was_ist_passiert": "Can plant, weg zu ziehen und gesteht seinen Freunden seine Angst davor.",
+   "wer_ist_verantwortlich": "Can hat den Umzug geplant und seine Angst vor ihm verheimlicht.",
+   "motiv": "Can wollte nicht als schwach wahrgenommen werden und hat seine Angst daher verborgen.",
+   "wendung": "Can gesteht seine Angst und die Freunde reagieren mit Verständnis und Unterstützung.",
    "offene_fragen": [
-    "Wie hat Nex Can's neue Adresse herausgefunden?",
-    "Warum hat Can das Album angefertigt?"
+    "Warum plant Can einen Umzug? Wohin zieht er?",
+    "Was genau ist das Problem mit dem Umzug, das Can so ängstigt?"
    ]
   },
-  "zusammenfassung": "Can steht kurz vor seinem Abschied und seine Freunde Nex, Mia, Lea und Can wollen ihm eine Überraschung bereiten. Dabei entdecken sie ein verstecktes Fotoalbum, das Can angefertigt hat, um seine Freunde zu erinnern. Es stellt sich heraus, dass Nex Can's neue Adresse herausgefunden hat, was zu einem Missverständnis und einem Streit führt.",
+  "zusammenfassung": "Can plant, weg zu ziehen, was seine Freunde beunruhigt. Er gesteht, dass er Angst hat, aber nicht zugeben wollte, um stark zu wirken. Die Freunde versichern ihm ihre Unterstützung und beschließen, einen entspannten letzten Abend miteinander zu verbringen.",
   "anweisungen": [
-   "Bearbeite die Einleitung, um einen stärkeren Anreiz zu schaffen, die Geschichte weiterzuverfolgen.",
-   "Arbeite an der Authentizität des Dialogs, insbesondere bei Can.",
-   "Lasse den Konflikt zwischen den Freunden weiter escalieren, bevor Can ihn abschaltet.",
-   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
-   "Stelle sicher, dass das Ende der Geschichte eine nachhaltige Pointe oder Entscheidung enthält.",
-   "Zeile 2: Ersetze 'Was wünschst du dir?' durch eine natürlichere Formulierung wie 'Was möchtest du machen?' oder 'Was stellst du dir vor?'",
-   "Zeile 13: Ersetze 'lame' durch eine modernere und authentischere Ausdrucksweise.",
-   "Zeile 15: Überarbeite Leas Reaktion, um sie glaubwürdiger zu gestalten. Vielleicht könnte sie nervös stottern oder versuchen, die Situation herunterzuspielen.",
-   "Zeile 28: Füge eine Szene hinzu, die Nex's Motivation für das Herausfinden der Adresse erklärt (z.B. ein misslungenes Geschenk, das er vorbereiten wollte).",
-   "Zeile 34: Schreibe ein oder zwei zusätzliche Zeilen, um den Konflikt zu entschärfen und eine vorläufige Lösung anzudeuten. Zum Beispiel: 'Can seufzte. 'Okay, wir reden das später.''",
-   "Überprüfe den gesamten Dialog auf Authentizität und vermeide erzwungenen Slang. Versuche, die Sprache der Zielgruppe widerzuspiegeln."
+   "Zeile 1: Füge mehr Informationen hinzu, um das Interesse der Zuschauer zu wecken.",
+   "Zeile 10: Überarbeite Cans Dialog, damit er glaubwürdiger klingt.",
+   "Zeile 17: Kläre Cans Motiv auf, damit es für die Zuschauer nachvollziehbar ist.",
+   "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+   "Entwickle den Konflikt zwischen Can und seinen Freunden weiter, um die Geschichte packender zu machen.",
+   "Zeile 1: Schreibe eine packendere Eröffnung, die direkt in die Handlung eintaucht und Neugier weckt. Vermeide Klischees.",
+   "Zeile 3-10: Überarbeite den Dialog, um ihn authentischer und jugendlicheren klingen zu lassen. Vermeide Wiederholungen und formelle Ausdrücke.",
+   "Zeile 17: Vereinfache den Dialog. Statt 'Ich wollte euch nicht belasten', könnte Can direkter sagen: 'Ich hatte Angst, euch damit zu beunruhigen.'",
+   "Zeile 21: Ersetze die Erzählerzeile durch eine konkretere Aussage, die die Geschichte abschließt. Zum Beispiel: 'Can atmete tief durch. Er wusste, dass er nicht allein war.'",
+   "Füge eine Andeutung hinzu, warum Can umzieht. Ein kurzer Hinweis auf die Gründe könnte die Geschichte interessanter machen.",
+   "Entwickle den Konflikt weiter. Warum hat Can Angst vor dem Umzug? Gibt es konkrete Probleme, die er befürchtet?"
   ]
  },
- "werkstatt_lauf": "11"
+ "werkstatt_lauf": "13"
 }

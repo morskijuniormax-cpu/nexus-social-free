@@ -1,72 +1,56 @@
 {
  "saetze": [
-  "Yo, habt ihr gesehen, wie Lukas da was eingesteckt hat?",
-  "Das war doch gerade im Supermarkt! Ein Portemonnaie!",
-  "Der hat's einfach eingesteckt. Klarer Fall.",
-  "Bruder, lass uns erst checken, was los ist.",
-  "Wir müssen das melden! Das ist Diebstahl!",
-  "Und dann? Sitzt er im Knast?",
-  "Safe. Wir reden erst mit ihm.",
-  "Aber er hat gestohlen! Das ist falsch!",
-  "Er war in letzter Zeit total gestresst. Vielleicht hat er Schulden.",
-  "Kiki hat recht. Wir checken das erst.",
-  "Und wenn er's wieder macht? Wir können nicht einfach zuschauen!",
-  "Cringe. Wir sind keine Bullen.",
-  "Doch dann taucht ein Typ auf. Mit einer Warnung.",
-  "Okay, das ist wild. Was machen wir jetzt?",
-  "Ich wusste, dass er unschuldig ist. Der Typ hat ihn reingelegt.",
-  "Aber wie können wir das beweisen? Wir brauchen Beweise!",
-  "Klar, Sherlock. Und woher willst du die nehmen?",
-  "Wir müssen mit Lukas reden. Allein.",
-  "Und wenn er nicht mit uns redet? Was dann?",
-  "Dann müssen wir es selbst herausfinden.",
-  "Safe. Aber vorsichtig.",
-  "Und was ist mit dem Erpresser? Der hat gesagt, wir sollen uns raushalten!",
-  "Digga, bitte. Der hat Angst, dass wir ihn überführen.",
-  "Dann geben wir ihm einen Grund dazu.",
-  "Aber wie? Das ist doch gefährlich!",
-  "Nicht, wenn wir schlauer sind als er.",
-  "Also, was ist der Plan?",
-  "Wir locken ihn in eine Falle.",
-  "Und dann? Rufen wir die Polizei?",
-  "Nein. Wir holen uns die Beweise. Und dann entscheiden wir, was wir tun.",
-  "Safe. Das klingt nach einem Plan.",
-  "Dann wissen wir, was zu tun ist.",
-  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+  "Ich hab’s gesehen, er hat was eingesteckt!",
+  "Digga, hast du das gesehen? Der Typ da hat gerade was eingesteckt!",
+  "Bist du sicher, Nex? Das sieht ihm nicht ähnlich.",
+  "Tom, du siehst aus wie ein Reh im Scheinwerferlicht.",
+  "Dann erklär es uns.",
+  "Der hat was geklaut! Das ist klar.",
+  "Aber warum? Das macht doch keinen Sinn.",
+  "Vielleicht hat er einfach Bock auf Adrenalin.",
+  "Wallah, das wusste ich nicht.",
+  "Wir finden eine Lösung.",
+  "Klar, wir helfen dir! Ich frag gleich in der Klasse rum.",
+  "Wild. Endlich mal was Gutes.",
+  "Wir müssen das melden, Digga. Das ist Diebstahl!",
+  "Chill. Vielleicht gibt es einen Grund.",
+  "Ja, vielleicht braucht er das Geld für was Wichtiges!",
+  "Oder er ist einfach ein Arsch.",
+  "Doch, du kannst! Warum hast du das getan?",
+  "Bruder, hör zu. Wir wollen dir helfen.",
+  "Ja, bitte, sag uns, was los ist!",
+  "Oder wir rufen die Bullen.",
+  "Wallah, das ist hart.",
+  "Okay, dann lösen wir das anders.",
+  "Klar, wir machen eine Sammelaktion!",
+  "Cringe, aber irgendwie sweet.",
+  "Manchmal ist die Wahrheit komplizierter, als man denkt. Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
+  "nex",
   "robin",
   "kiki",
   "can",
+  "nex",
   "robin",
   "kiki",
+  "nex",
   "can",
   "robin",
   "kiki",
+  "nex",
   "can",
   "robin",
   "kiki",
-  "erzaehler",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
+  "nex",
   "can",
   "robin",
   "kiki",
+  "nex",
   "can",
   "robin",
   "kiki",
-  "can",
-  "robin",
-  "kiki",
-  "can",
-  "kiki",
-  "robin",
-  "kiki",
-  "can",
-  "can",
   "erzaehler"
  ],
  "orte": [
@@ -77,108 +61,95 @@
   "stadt",
   "stadt",
   "stadt",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer"
+  "stadt",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
  ],
  "emotionen": [
   "neutral",
+  "wuetend",
   "aufgeregt",
   "neutral",
   "neutral",
-  "nervoes",
-  "ironisch",
-  "neutral",
+  "wuetend",
   "nervoes",
   "neutral",
+  "traurig",
   "neutral",
   "aufgeregt",
-  "ironisch",
   "neutral",
-  "nervoes",
-  "neutral",
-  "aufgeregt",
-  "ironisch",
-  "neutral",
-  "nervoes",
-  "neutral",
+  "wuetend",
   "neutral",
   "aufgeregt",
-  "ironisch",
   "neutral",
-  "nervoes",
+  "wuetend",
   "neutral",
-  "neutral",
-  "ironisch",
   "aufgeregt",
   "neutral",
+  "traurig",
   "neutral",
+  "aufgeregt",
   "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "<Diebstahl",
-  "Erpresser",
-  "Lukas",
+  "Diebstahl",
+  "Gerechtigkeit",
+  "Mitleid",
   "Wahrheit",
+  "Medikamente",
   "Hilfe",
-  "Geheimnis",
-  "Konfrontation",
-  "Entscheidung>"
+  "Sammeleaktion"
  ],
  "hashtags": [
-  "#TikTokStory",
-  "#MoralischeEntscheidung",
-  "#Jugendliche",
-  "#Geheimnis",
+  "#NEXUS",
+  "#Gerechtigkeit",
+  "#Mitleid",
   "#Wahrheit",
-  "#Loyalität",
-  "#Konflikt>"
+  "#Hilfe",
+  "#Schule",
+  "#Freundschaft",
+  "#Entscheidung"
  ],
- "titel": "<Was tun, wenn man Unrecht sieht?>",
- "stimmung": "spannung",
- "beschreibung": "Can, Robin und Kiki sehen, wie ihr Mitschüler Lukas etwas stiehlt. Sie müssen entscheiden, ob sie ihn verpetzen oder ihm helfen. Doch die Wahrheit ist komplizierter als gedacht.",
- "pruef_fehler": [],
- "woerter": 254,
+ "titel": "Verpetzen oder Schweigen?",
+ "stimmung": "emotional",
+ "beschreibung": "Nex und seine Freunde entdecken, dass Mitschüler Tom etwas klaut. Doch die Wahrheit ist anders, als sie denken. Eine berührende Geschichte über Gerechtigkeit und Mitgefühl.",
+ "pruef_fehler": [
+  "zu kurz: 175 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 175,
  "modus": "story",
  "besetzung": [
+  "nex",
   "can",
   "robin",
   "kiki"
  ],
  "idee": "Jemand sieht, wie ein Mitschüler im Laden etwas einsteckt. Verpetzen oder schweigen?",
  "kategorie": "Moralische Entscheidung",
- "plan": "WAHRHEIT: <Lukas hat das Portemonnaie seines Bruders gestohlen, um Schulden bei einem Erpresser zu bezahlen, aber der Erpresser hat ihn reingelegt.>\n\nMOTIVE: <Can will verhindern, dass Robin und Kiki in Schwierigkeiten geraten. Robin will helfen, aber er hat Angst, etwas falsch zu machen. Kiki will die Wahrheit herausfinden, aber sie hat ein Geheimnis: Sie weiß, wer der Erpresser ist.>\n\nHOOK: <\"Yo, habt ihr gesehen, wie Lukas da was eingesteckt hat?\">>\n\nKONFLIKT: <Robin will es melden, weil er ehrlich sein will. Can will erst mehr wissen, bevor sie handeln. Kiki will beweisen, dass Lukas unschuldig ist.>\n\nHINWEISE: <Robin erwähnt, dass Lukas in letzter Zeit sehr gestresst war. Kiki sagt beiläufig, dass sie weiß, dass Lukas Schulden hat.>\n\nFALSCHE_FAEHRTE: <Sie verdächtigen Lukas, weil sie ihn beim Stehlen gesehen haben.>\n\nESKALATION: <Die drei werden von einem geheimnisvollen Erpresser bedroht, der sagt, dass sie sich raushalten sollen.>\n\nWENDUNG: <Kiki enthüllt, dass sie den Erpresser kennt und dass er Lukas hereingelegt hat.>\n\nAUFLOESUNG: <In der Zeile \"Ich wusste, dass er unschuldig ist, aber ich konnte es nicht beweisen, bis jetzt\" erklärt Kiki, wie sie den Erpresser überführt hat.>\n\nENDE: <Die drei beschließen, Lukas zu helfen, die gestohlenen Sachen zurückzugeben und den Erpresser zu stoppen.>\n\nSTIMMUNG: <spannung>\n\nORTE: <stadt, klassenzimmer>",
+ "plan": "WAHRHEIT: Tom klaut, weil seine Mutter krank ist und er das Geld für Medikamente braucht.\n\nMOTIVE:\n- Nex: Will Gerechtigkeit, aber hat Mitleid.\n- Can: Will das Richtige tun, ohne jemandem zu schaden.\n- Robin: Will allen helfen, aber versteht die Situation nicht.\n- Kiki: Will die Wahrheit wissen, egal was passiert.\n- Tom: Klaut aus Verzweiflung.\n\nHOOK: \"Ich hab’s gesehen, er hat was eingesteckt!\"\n\nKONFLIKT: Nex will Tom verpetzen, Can will eine Lösung finden, Robin ist verwirrt, Kiki will die Wahrheit.\n\nHINWEISE:\n- Tom wirkt nervös und sagt: \"Es ist nicht so, wie ihr denkt.\"\n- Kiki bemerkt: \"Tom, du hast seit Tagen nicht gelacht.\"\n\nFALSCHE_FAEHRTE: Man denkt, Tom klaut aus Spaß oder weil er ein Dieb ist.\n\nESKALATION: Die Gruppe diskutiert laut im Laden, die Kassiererin wird misstrauisch.\n\nWENDUNG: Tom gesteht, dass er das Geld für Medikamente für seine Mutter braucht.\n\nAUFLOESUNG: \"Meine Mutter ist krank, und ich wusste nicht, was ich sonst tun soll.\" – Tom\n\nENDE: Die Gruppe sammelt Geld für Toms Mutter und lässt ihn gehen. Nex sagt: \"Manchmal ist die Wahrheit komplizierter, als man denkt.\"\n\nSTIMMUNG: emotional\n\nORTE: stadt, jugendzimmer",
  "versuch": 1,
- "dauer_s": 1309.3,
+ "dauer_s": 1849.5,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 287.8,
-  "dialog_s": 428.9,
-  "lektorat_s": 364.9,
+  "plan_s": 384.2,
+  "dialog_s": 683.4,
+  "lektorat_s": 511.2,
   "wiederholungen_entfernt": 0,
   "erweitert": true
  },
@@ -186,213 +157,217 @@
  "bewertungen": [
   {
    "noten": {
-    "hook": 6,
+    "hook": 3,
     "logik": 4,
-    "figuren": 7,
+    "figuren": 6,
     "konflikt": 6,
-    "dialog": 6,
-    "wendung": 4,
-    "ende": 3,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
     "straffheit": 6
    },
-   "gesamt": 5.05,
+   "gesamt": 4.63,
    "bestanden": false,
-   "entscheidung": "ueberarbeiten",
+   "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 6,
+    "hook": 3,
     "logik": 5,
-    "figuren": 7,
+    "figuren": 6,
     "konflikt": 6,
-    "dialog": 7,
-    "wendung": 4,
-    "ende": 3,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-    "dialog −1 (Code-Prüfung): „safe“ 3-mal – wirkt wie Füllwort"
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
    ],
-   "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "dialog",
-     "problem": "„safe“ 3-mal – wirkt wie Füllwort"
-    }
+   "code_fehler": [
+    "zu kurz: 175 Wörter, nötig mindestens 215"
    ],
+   "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 14,
-     "zitat": "Doch dann taucht ein Typ auf. Mit einer Warnung.",
-     "kriterium": "wendung",
-     "problem": "Die Warnung ist plötzlich da, ohne dass vorher angedeutet wurde, dass Lukas erpresst wird.",
+     "zeile": 1,
+     "zitat": "Ich hab’s gesehen, er hat was eingesteckt!",
+     "kriterium": "hook",
+     "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die nicht interessant genug ist, um das Publikum anzuziehen.",
      "schwere": "mittel"
     },
     {
-     "zeile": 22,
-     "zitat": "Und was ist mit dem Erpresser? Der hat gesagt, wir sollen uns raushalten!",
+     "zeile": 15,
+     "zitat": "Ja, vielleicht braucht er das Geld für was Wichtiges!",
      "kriterium": "logik",
-     "problem": "Es ist unklar, wie der Erpresser von den Plänen der Freunde erfahren hat.",
-     "schwere": "leicht"
+     "problem": "Die Annahme, dass derjenige das Geld für etwas Wichtiges braucht, ist ohne weitere Informationen spekulativ und nicht logisch.",
+     "schwere": "mittel"
     },
     {
-     "zeile": 33,
-     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
-     "kriterium": "ende",
-     "problem": "Das Ende bricht abrupt ab und gibt keine Auflösung des Konflikts.",
-     "schwere": "schwer"
+     "zeile": 21,
+     "zitat": "Wallah, das ist hart.",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile klingt nicht wie ein echter 16- bis 18-Jähriger und ist zu gestelzt.",
+     "schwere": "leicht"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Lukas wurde beim Stehlen erwischt und erpresst.",
+    "was_ist_passiert": "Jemand hat etwas eingesteckt.",
     "wer_ist_verantwortlich": "unklar",
     "motiv": "unklar",
     "wendung": "keine",
     "offene_fragen": [
-     "Wer ist der Erpresser?",
-     "Was will er?",
-     "Wieso hat Lukas gestohlen?"
+     "Wer hat etwas eingesteckt?",
+     "Warum wurde es eingesteckt?"
     ]
    },
-   "zusammenfassung": "Lukas wird beim Stehlen erwischt, aber es stellt sich heraus, dass er erpresst wurde. Can, Robin und Kiki versuchen, den Erpresser zu überführen.",
+   "zusammenfassung": "Nex und seine Freunde beobachten, wie jemand etwas einsteckt. Nex will den Diebstahl melden, aber Can und Robin wollen erst herausfinden, warum derjenige das getan hat. Kiki ist skeptisch. Am Ende beschließen sie, eine Sammelaktion zu starten.",
    "anweisungen": [
-    "In Zeile 14: Besser wäre es, wenn die Warnung bereits vorher angedeutet würde, um die plötzliche Wendung zu erklären.",
-    "In Zeile 22: Es sollte klarer gemacht werden, wie der Erpresser von den Plänen der Freunde erfahren hat.",
-    "In Zeile 33: Das Ende sollte eine Auflösung des Konflikts bieten, um die Geschichte abzuschließen.",
-    "Fügen Sie mehr Informationen über den Erpresser und seine Motivation ein, um die Geschichte verständlicher zu machen.",
-    "Entwickeln Sie die Charaktere weiter, um ihre Entscheidungen und Handlungen besser nachvollziehbar zu machen."
+    "Die Einstiegsszene sollte interessanter gestaltet werden, um das Publikum anzuziehen.",
+    "Die Annahme, dass derjenige das Geld für etwas Wichtiges braucht, sollte durch weitere Informationen gestützt werden.",
+    "Die Dialoge sollten natürlicher und weniger gestelzt klingen.",
+    "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu machen.",
+    "Die offenen Fragen sollten am Ende der Geschichte beantwortet werden, um eine befriedigende Auflösung zu bieten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 326.2
+   "dauer_s": 397.8
   },
   {
    "noten": {
     "hook": 4,
     "logik": 4,
     "figuren": 4,
-    "konflikt": 5,
-    "dialog": 2,
-    "wendung": 6,
+    "konflikt": 3,
+    "dialog": 3,
+    "wendung": 2,
     "ende": 3,
-    "straffheit": 5
+    "straffheit": 4
    },
-   "gesamt": 4.17,
+   "gesamt": 3.39,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
     "hook": 4,
-    "logik": 5,
+    "logik": 4,
     "figuren": 4,
-    "konflikt": 5,
+    "konflikt": 3,
     "dialog": 3,
-    "wendung": 6,
+    "wendung": 2,
     "ende": 3,
-    "straffheit": 5
+    "straffheit": 4
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-    "dialog −1 (Code-Prüfung): „safe“ 3-mal – wirkt wie Füllwort"
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 175 Wörter, nötig mindestens 215"
    ],
-   "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "dialog",
-     "problem": "„safe“ 3-mal – wirkt wie Füllwort"
-    }
-   ],
-   "maengel": [],
-   "maengel_unbelegt": [
+   "code_hinweise": [],
+   "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Das war doch gerade im Supermarkt!",
-     "kriterium": "logik",
-     "problem": "Die Aufregung wirkt unmotiviert. Warum ist das so wichtig?",
+     "Zitat": "Digga, hast du das gesehen?",
+     "kriterium": "dialog",
+     "problem": "Übertriebener Slang, wirkt unnatürlich und erzwungen.",
      "schwere": "mittel"
     },
     {
-     "zeile": 6,
-     "Zitat": "Und dann? Sitzt er im Knast?",
-     "kriterium": "dialog",
-     "problem": "Die Frage ist zu direkt und unpassend für den Kontext. Es wirkt wie eine billige Gagschaltung.",
+     "zeile": 4,
+     "Zitat": "Tom, du siehst aus wie ein Reh im Scheinwerferlicht.",
+     "kriterium": "figuren",
+     "problem": "Kiki's Kommentar ist unpassend und dient nur der Selbstdarstellung, ohne die Handlung voranzutreiben. Wer ist Tom?",
      "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Vielleicht hat er einfach Bock auf Adrenalin.",
+     "kriterium": "logik",
+     "problem": "Diese Erklärung ist unplausibel und trivialisiert den Diebstahl.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Wallah, das wusste ich nicht.",
+     "kriterium": "figuren",
+     "problem": "Nex's plötzliche Akzeptanz des Diebstahls ist unmotiviert und wirkt unlogisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Klar, wir helfen dir!",
+     "kriterium": "dialog",
+     "problem": "Robin's enthusiastische Zustimmung wirkt übertrieben und unauthentisch.",
+     "schwere": "leicht"
     },
     {
      "zeile": 12,
-     "Zitat": "Cringe. Wir sind keine Bullen.",
-     "kriterium": "dialog",
-     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Die Aussage ist auch unnötig.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 14,
-     "Zitat": "Okay, das ist wild. Was machen wir jetzt?",
+     "Zitat": "Wild. Endlich mal was Gutes.",
      "kriterium": "figuren",
-     "problem": "Robin reagiert übertrieben auf die Situation. Seine Reaktionen sind oft unpassend und wirken unlogisch.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 17,
-     "Zitat": "Klar, Sherlock.",
-     "kriterium": "dialog",
-     "problem": "Der Kommentar ist abwertend und trägt nicht zur Geschichte bei. Er wirkt unnötig sarkastisch.",
+     "problem": "Kiki's Kommentar ist sarkastisch, aber ohne erkennbaren Grund und trägt nicht zur Geschichte bei.",
      "schwere": "leicht"
     },
     {
-     "zeile": 22,
-     "Zitat": "Der hat gesagt, wir sollen uns raushalten!",
-     "kriterium": "straffheit",
-     "problem": "Die Information wird abrupt eingeführt und erklärt nicht, warum der Erpresser Lukas und seine Freunde zur Aufgabe auffordert.",
+     "zeile": 16,
+     "Zitat": "Oder er ist einfach ein Arsch.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar ist unnötig und abwertend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Klar, wir machen eine Sammelaktion!",
+     "kriterium": "logik",
+     "problem": "Die plötzliche Entscheidung für eine Sammelaktion ist unlogisch und nicht vorbereitet.",
      "schwere": "mittel"
     },
     {
-     "zeile": 26,
-     "Zitat": "Nicht, wenn wir schlauer sind als er.",
-     "kriterium": "ende",
-     "problem": "Die Aussage ist klischeehaft und lässt die Geschichte unbefriedigend enden. Es fehlt eine konkrete Handlung.",
-     "schwere": "mittel"
+     "zeile": 24,
+     "Zitat": "Cringe, aber irgendwie sweet.",
+     "kriterium": "dialog",
+     "problem": "Kiki's Kommentar ist unpassend und lenkt von der Handlung ab.",
+     "schwere": "leicht"
     }
    ],
+   "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Lukas hat ein Portemonnaie im Supermarkt eingesteckt.",
-    "wer_ist_verantwortlich": "Unklar, ob Lukas der Täter ist oder ob er von jemandem reingelegt wurde. Der Erpresser ist für die Drohung verantwortlich.",
-    "motiv": "Lukas' Motiv für das Stehlen ist unklar (Schulden). Der Erpresser will offenbar Lukas zum Schweigen bringen.",
-    "wendung": "Das Auftauchen des Erpressers, der Lukas in eine Falle lockt.",
+    "was_ist_passiert": "Jemand hat etwas gestohlen.",
+    "wer_ist_verantwortlich": "Ein unbekannter Typ, der als 'der Typ da' bezeichnet wird.",
+    "motiv": "Unklar. Möglicherweise Adrenalin, Geldnot oder schlichtweg Bosheit.",
+    "wendung": "keine",
     "offene_fragen": [
-     "Warum hat Lukas das Portemonnaie eingesteckt?",
-     "Was genau ist Lukas' Verbindung zum Erpresser?",
-     "Was ist der Plan der Gruppe, um den Erpresser zu überlisten?",
-     "Was wollen sie mit den Beweisen tun, die sie sammeln?"
+     "Was genau wurde gestohlen?",
+     "Warum hat der Typ es gestohlen?",
+     "Was ist das Ziel der Sammelaktion?",
+     "Wer ist 'Tom'?"
     ]
    },
-   "zusammenfassung": "Eine Gruppe von Jugendlichen entdeckt, dass ihr Freund Lukas ein Portemonnaie im Supermarkt eingesteckt hat. Sie wollen ihn konfrontieren, doch ein Erpresser taucht auf und deutet auf eine Falle hin. Die Freunde beschließen, den Erpresser zu überlisten und Beweise zu sammeln, um die Wahrheit ans Licht zu bringen.",
+   "zusammenfassung": "Eine Gruppe von Jugendlichen beobachtet, wie jemand etwas stiehlt. Sie diskutieren, ob sie den Dieb melden oder ihm helfen sollen, und beschließen, eine Sammelaktion zu starten, um ihm zu helfen. Die Geschichte endet mit der Feststellung, dass die Wahrheit oft komplizierter ist, als man denkt.",
    "anweisungen": [
-    "Zeile 2: Robin's Reaktion auf das Portemonnaie sollte subtiler sein. Zeige, dass er besorgt ist, aber nicht sofort in Panik gerät.",
-    "Zeile 6: Ersetze die Frage nach dem Gefängnis durch eine realistischere Reaktion, z.B. 'Was wollen wir jetzt tun?'.",
-    "Zeile 12: Entferne die Zeile komplett. Sie ist unnötig und wirkt aufgesetzt.",
-    "Zeile 14: Robin's Reaktion sollte weniger übertrieben sein. Er sollte eher nachdenklich wirken.",
-    "Zeile 17: Ersetze den Kommentar durch eine konstruktive Bemerkung, die zur Lösung des Problems beiträgt.",
-    "Zeile 22: Füge eine Erklärung hinzu, warum der Erpresser Lukas und seine Freunde zur Aufgabe auffordert. Was hat Lukas, das der Erpresser will?",
-    "Zeile 26: Konkretisiere den Plan. Was genau wollen sie tun, um den Erpresser zu überlisten? Zeige eine konkrete Aktion."
+    "Zeile 2: Ersetze \"Digga, hast du das gesehen?\" durch eine neutralere Formulierung, z.B. \"Schau mal, da hat jemand was eingesteckt!\"",
+    "Zeile 4: Entferne Kiki's Kommentar komplett oder ersetze ihn durch einen Kommentar, der zur Handlung beiträgt (z.B. \"Der sieht echt panisch aus.\")",
+    "Zeile 8: Ersetze \"Vielleicht hat er einfach Bock auf Adrenalin\" durch eine plausiblere Erklärung oder lasse diese Zeile weg.",
+    "Zeile 9: Gib Nex einen stärkeren Grund für seine Akzeptanz, z.B. \"Ich weiß nicht... vielleicht hat er einen guten Grund.\"",
+    "Zeile 11: Robin's Zustimmung sollte weniger enthusiastisch sein, z.B. \"Okay, das könnten wir versuchen.\"",
+    "Zeile 16: Entferne den Kommentar \"Oder er ist einfach ein Arsch.\"",
+    "Zeile 23: Füge eine kurze Erklärung hinzu, warum die Gruppe eine Sammelaktion startet, z.B. \"Wir könnten ihm helfen, das wieder gut zu machen.\"",
+    "Zeile 24: Entferne Kiki's Kommentar \"Cringe, aber irgendwie sweet.\"",
+    "Füge eine Wendung hinzu, z.B. dass der Dieb etwas gestohlen hat, um es jemandem zu helfen, der in Not ist."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 477.8
+   "dauer_s": 614.4
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 5.0,
+   "hook": 3.5,
    "logik": 4.0,
-   "figuren": 5.5,
-   "konflikt": 5.5,
+   "figuren": 5.0,
+   "konflikt": 4.5,
    "dialog": 4.0,
-   "wendung": 5.0,
-   "ende": 3.0,
-   "straffheit": 5.5
+   "wendung": 2.5,
+   "ende": 4.5,
+   "straffheit": 5.0
   },
-  "gesamt": 4.61,
+  "gesamt": 4.01,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -400,267 +375,329 @@
   "einzeln": [
    {
     "noten": {
-     "hook": 6,
+     "hook": 3,
      "logik": 4,
-     "figuren": 7,
+     "figuren": 6,
      "konflikt": 6,
-     "dialog": 6,
-     "wendung": 4,
-     "ende": 3,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
      "straffheit": 6
     },
-    "gesamt": 5.05,
+    "gesamt": 4.63,
     "bestanden": false,
-    "entscheidung": "ueberarbeiten",
+    "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 6,
+     "hook": 3,
      "logik": 5,
-     "figuren": 7,
+     "figuren": 6,
      "konflikt": 6,
-     "dialog": 7,
-     "wendung": 4,
-     "ende": 3,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-     "dialog −1 (Code-Prüfung): „safe“ 3-mal – wirkt wie Füllwort"
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
     ],
-    "code_fehler": [],
-    "code_hinweise": [
-     {
-      "kriterium": "dialog",
-      "problem": "„safe“ 3-mal – wirkt wie Füllwort"
-     }
+    "code_fehler": [
+     "zu kurz: 175 Wörter, nötig mindestens 215"
     ],
+    "code_hinweise": [],
     "maengel": [
      {
-      "zeile": 14,
-      "zitat": "Doch dann taucht ein Typ auf. Mit einer Warnung.",
-      "kriterium": "wendung",
-      "problem": "Die Warnung ist plötzlich da, ohne dass vorher angedeutet wurde, dass Lukas erpresst wird.",
+      "zeile": 1,
+      "zitat": "Ich hab’s gesehen, er hat was eingesteckt!",
+      "kriterium": "hook",
+      "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die nicht interessant genug ist, um das Publikum anzuziehen.",
       "schwere": "mittel"
      },
      {
-      "zeile": 22,
-      "zitat": "Und was ist mit dem Erpresser? Der hat gesagt, wir sollen uns raushalten!",
+      "zeile": 15,
+      "zitat": "Ja, vielleicht braucht er das Geld für was Wichtiges!",
       "kriterium": "logik",
-      "problem": "Es ist unklar, wie der Erpresser von den Plänen der Freunde erfahren hat.",
-      "schwere": "leicht"
+      "problem": "Die Annahme, dass derjenige das Geld für etwas Wichtiges braucht, ist ohne weitere Informationen spekulativ und nicht logisch.",
+      "schwere": "mittel"
      },
      {
-      "zeile": 33,
-      "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
-      "kriterium": "ende",
-      "problem": "Das Ende bricht abrupt ab und gibt keine Auflösung des Konflikts.",
-      "schwere": "schwer"
+      "zeile": 21,
+      "zitat": "Wallah, das ist hart.",
+      "kriterium": "dialog",
+      "problem": "Diese Zeile klingt nicht wie ein echter 16- bis 18-Jähriger und ist zu gestelzt.",
+      "schwere": "leicht"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Lukas wurde beim Stehlen erwischt und erpresst.",
+     "was_ist_passiert": "Jemand hat etwas eingesteckt.",
      "wer_ist_verantwortlich": "unklar",
      "motiv": "unklar",
      "wendung": "keine",
      "offene_fragen": [
-      "Wer ist der Erpresser?",
-      "Was will er?",
-      "Wieso hat Lukas gestohlen?"
+      "Wer hat etwas eingesteckt?",
+      "Warum wurde es eingesteckt?"
      ]
     },
-    "zusammenfassung": "Lukas wird beim Stehlen erwischt, aber es stellt sich heraus, dass er erpresst wurde. Can, Robin und Kiki versuchen, den Erpresser zu überführen.",
+    "zusammenfassung": "Nex und seine Freunde beobachten, wie jemand etwas einsteckt. Nex will den Diebstahl melden, aber Can und Robin wollen erst herausfinden, warum derjenige das getan hat. Kiki ist skeptisch. Am Ende beschließen sie, eine Sammelaktion zu starten.",
     "anweisungen": [
-     "In Zeile 14: Besser wäre es, wenn die Warnung bereits vorher angedeutet würde, um die plötzliche Wendung zu erklären.",
-     "In Zeile 22: Es sollte klarer gemacht werden, wie der Erpresser von den Plänen der Freunde erfahren hat.",
-     "In Zeile 33: Das Ende sollte eine Auflösung des Konflikts bieten, um die Geschichte abzuschließen.",
-     "Fügen Sie mehr Informationen über den Erpresser und seine Motivation ein, um die Geschichte verständlicher zu machen.",
-     "Entwickeln Sie die Charaktere weiter, um ihre Entscheidungen und Handlungen besser nachvollziehbar zu machen."
+     "Die Einstiegsszene sollte interessanter gestaltet werden, um das Publikum anzuziehen.",
+     "Die Annahme, dass derjenige das Geld für etwas Wichtiges braucht, sollte durch weitere Informationen gestützt werden.",
+     "Die Dialoge sollten natürlicher und weniger gestelzt klingen.",
+     "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu machen.",
+     "Die offenen Fragen sollten am Ende der Geschichte beantwortet werden, um eine befriedigende Auflösung zu bieten."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 326.2
+    "dauer_s": 397.8
    },
    {
     "noten": {
      "hook": 4,
      "logik": 4,
      "figuren": 4,
-     "konflikt": 5,
-     "dialog": 2,
-     "wendung": 6,
+     "konflikt": 3,
+     "dialog": 3,
+     "wendung": 2,
      "ende": 3,
-     "straffheit": 5
+     "straffheit": 4
     },
-    "gesamt": 4.17,
+    "gesamt": 3.39,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
      "hook": 4,
-     "logik": 5,
+     "logik": 4,
      "figuren": 4,
-     "konflikt": 5,
+     "konflikt": 3,
      "dialog": 3,
-     "wendung": 6,
+     "wendung": 2,
      "ende": 3,
-     "straffheit": 5
+     "straffheit": 4
     },
     "modell_urteil": "ueberarbeiten",
-    "abzuege": [
-     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-     "dialog −1 (Code-Prüfung): „safe“ 3-mal – wirkt wie Füllwort"
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 175 Wörter, nötig mindestens 215"
     ],
-    "code_fehler": [],
-    "code_hinweise": [
-     {
-      "kriterium": "dialog",
-      "problem": "„safe“ 3-mal – wirkt wie Füllwort"
-     }
-    ],
-    "maengel": [],
-    "maengel_unbelegt": [
+    "code_hinweise": [],
+    "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Das war doch gerade im Supermarkt!",
-      "kriterium": "logik",
-      "problem": "Die Aufregung wirkt unmotiviert. Warum ist das so wichtig?",
+      "Zitat": "Digga, hast du das gesehen?",
+      "kriterium": "dialog",
+      "problem": "Übertriebener Slang, wirkt unnatürlich und erzwungen.",
       "schwere": "mittel"
      },
      {
-      "zeile": 6,
-      "Zitat": "Und dann? Sitzt er im Knast?",
-      "kriterium": "dialog",
-      "problem": "Die Frage ist zu direkt und unpassend für den Kontext. Es wirkt wie eine billige Gagschaltung.",
+      "zeile": 4,
+      "Zitat": "Tom, du siehst aus wie ein Reh im Scheinwerferlicht.",
+      "kriterium": "figuren",
+      "problem": "Kiki's Kommentar ist unpassend und dient nur der Selbstdarstellung, ohne die Handlung voranzutreiben. Wer ist Tom?",
       "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Vielleicht hat er einfach Bock auf Adrenalin.",
+      "kriterium": "logik",
+      "problem": "Diese Erklärung ist unplausibel und trivialisiert den Diebstahl.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Wallah, das wusste ich nicht.",
+      "kriterium": "figuren",
+      "problem": "Nex's plötzliche Akzeptanz des Diebstahls ist unmotiviert und wirkt unlogisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Klar, wir helfen dir!",
+      "kriterium": "dialog",
+      "problem": "Robin's enthusiastische Zustimmung wirkt übertrieben und unauthentisch.",
+      "schwere": "leicht"
      },
      {
       "zeile": 12,
-      "Zitat": "Cringe. Wir sind keine Bullen.",
-      "kriterium": "dialog",
-      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Die Aussage ist auch unnötig.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 14,
-      "Zitat": "Okay, das ist wild. Was machen wir jetzt?",
+      "Zitat": "Wild. Endlich mal was Gutes.",
       "kriterium": "figuren",
-      "problem": "Robin reagiert übertrieben auf die Situation. Seine Reaktionen sind oft unpassend und wirken unlogisch.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 17,
-      "Zitat": "Klar, Sherlock.",
-      "kriterium": "dialog",
-      "problem": "Der Kommentar ist abwertend und trägt nicht zur Geschichte bei. Er wirkt unnötig sarkastisch.",
+      "problem": "Kiki's Kommentar ist sarkastisch, aber ohne erkennbaren Grund und trägt nicht zur Geschichte bei.",
       "schwere": "leicht"
      },
      {
-      "zeile": 22,
-      "Zitat": "Der hat gesagt, wir sollen uns raushalten!",
-      "kriterium": "straffheit",
-      "problem": "Die Information wird abrupt eingeführt und erklärt nicht, warum der Erpresser Lukas und seine Freunde zur Aufgabe auffordert.",
+      "zeile": 16,
+      "Zitat": "Oder er ist einfach ein Arsch.",
+      "kriterium": "dialog",
+      "problem": "Der Kommentar ist unnötig und abwertend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Klar, wir machen eine Sammelaktion!",
+      "kriterium": "logik",
+      "problem": "Die plötzliche Entscheidung für eine Sammelaktion ist unlogisch und nicht vorbereitet.",
       "schwere": "mittel"
      },
      {
-      "zeile": 26,
-      "Zitat": "Nicht, wenn wir schlauer sind als er.",
-      "kriterium": "ende",
-      "problem": "Die Aussage ist klischeehaft und lässt die Geschichte unbefriedigend enden. Es fehlt eine konkrete Handlung.",
-      "schwere": "mittel"
+      "zeile": 24,
+      "Zitat": "Cringe, aber irgendwie sweet.",
+      "kriterium": "dialog",
+      "problem": "Kiki's Kommentar ist unpassend und lenkt von der Handlung ab.",
+      "schwere": "leicht"
      }
     ],
+    "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Lukas hat ein Portemonnaie im Supermarkt eingesteckt.",
-     "wer_ist_verantwortlich": "Unklar, ob Lukas der Täter ist oder ob er von jemandem reingelegt wurde. Der Erpresser ist für die Drohung verantwortlich.",
-     "motiv": "Lukas' Motiv für das Stehlen ist unklar (Schulden). Der Erpresser will offenbar Lukas zum Schweigen bringen.",
-     "wendung": "Das Auftauchen des Erpressers, der Lukas in eine Falle lockt.",
+     "was_ist_passiert": "Jemand hat etwas gestohlen.",
+     "wer_ist_verantwortlich": "Ein unbekannter Typ, der als 'der Typ da' bezeichnet wird.",
+     "motiv": "Unklar. Möglicherweise Adrenalin, Geldnot oder schlichtweg Bosheit.",
+     "wendung": "keine",
      "offene_fragen": [
-      "Warum hat Lukas das Portemonnaie eingesteckt?",
-      "Was genau ist Lukas' Verbindung zum Erpresser?",
-      "Was ist der Plan der Gruppe, um den Erpresser zu überlisten?",
-      "Was wollen sie mit den Beweisen tun, die sie sammeln?"
+      "Was genau wurde gestohlen?",
+      "Warum hat der Typ es gestohlen?",
+      "Was ist das Ziel der Sammelaktion?",
+      "Wer ist 'Tom'?"
      ]
     },
-    "zusammenfassung": "Eine Gruppe von Jugendlichen entdeckt, dass ihr Freund Lukas ein Portemonnaie im Supermarkt eingesteckt hat. Sie wollen ihn konfrontieren, doch ein Erpresser taucht auf und deutet auf eine Falle hin. Die Freunde beschließen, den Erpresser zu überlisten und Beweise zu sammeln, um die Wahrheit ans Licht zu bringen.",
+    "zusammenfassung": "Eine Gruppe von Jugendlichen beobachtet, wie jemand etwas stiehlt. Sie diskutieren, ob sie den Dieb melden oder ihm helfen sollen, und beschließen, eine Sammelaktion zu starten, um ihm zu helfen. Die Geschichte endet mit der Feststellung, dass die Wahrheit oft komplizierter ist, als man denkt.",
     "anweisungen": [
-     "Zeile 2: Robin's Reaktion auf das Portemonnaie sollte subtiler sein. Zeige, dass er besorgt ist, aber nicht sofort in Panik gerät.",
-     "Zeile 6: Ersetze die Frage nach dem Gefängnis durch eine realistischere Reaktion, z.B. 'Was wollen wir jetzt tun?'.",
-     "Zeile 12: Entferne die Zeile komplett. Sie ist unnötig und wirkt aufgesetzt.",
-     "Zeile 14: Robin's Reaktion sollte weniger übertrieben sein. Er sollte eher nachdenklich wirken.",
-     "Zeile 17: Ersetze den Kommentar durch eine konstruktive Bemerkung, die zur Lösung des Problems beiträgt.",
-     "Zeile 22: Füge eine Erklärung hinzu, warum der Erpresser Lukas und seine Freunde zur Aufgabe auffordert. Was hat Lukas, das der Erpresser will?",
-     "Zeile 26: Konkretisiere den Plan. Was genau wollen sie tun, um den Erpresser zu überlisten? Zeige eine konkrete Aktion."
+     "Zeile 2: Ersetze \"Digga, hast du das gesehen?\" durch eine neutralere Formulierung, z.B. \"Schau mal, da hat jemand was eingesteckt!\"",
+     "Zeile 4: Entferne Kiki's Kommentar komplett oder ersetze ihn durch einen Kommentar, der zur Handlung beiträgt (z.B. \"Der sieht echt panisch aus.\")",
+     "Zeile 8: Ersetze \"Vielleicht hat er einfach Bock auf Adrenalin\" durch eine plausiblere Erklärung oder lasse diese Zeile weg.",
+     "Zeile 9: Gib Nex einen stärkeren Grund für seine Akzeptanz, z.B. \"Ich weiß nicht... vielleicht hat er einen guten Grund.\"",
+     "Zeile 11: Robin's Zustimmung sollte weniger enthusiastisch sein, z.B. \"Okay, das könnten wir versuchen.\"",
+     "Zeile 16: Entferne den Kommentar \"Oder er ist einfach ein Arsch.\"",
+     "Zeile 23: Füge eine kurze Erklärung hinzu, warum die Gruppe eine Sammelaktion startet, z.B. \"Wir könnten ihm helfen, das wieder gut zu machen.\"",
+     "Zeile 24: Entferne Kiki's Kommentar \"Cringe, aber irgendwie sweet.\"",
+     "Füge eine Wendung hinzu, z.B. dass der Dieb etwas gestohlen hat, um es jemandem zu helfen, der in Not ist."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 477.8
+    "dauer_s": 614.4
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.05",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.17",
-   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-   "dialog −1 (Code-Prüfung): „safe“ 3-mal – wirkt wie Füllwort",
-   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-   "dialog −1 (Code-Prüfung): „safe“ 3-mal – wirkt wie Füllwort"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.63",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.39",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
   ],
-  "code_fehler": [],
-  "code_hinweise": [
-   {
-    "kriterium": "dialog",
-    "problem": "„safe“ 3-mal – wirkt wie Füllwort"
-   }
+  "code_fehler": [
+   "zu kurz: 175 Wörter, nötig mindestens 215"
   ],
+  "code_hinweise": [],
   "maengel": [
    {
-    "zeile": 14,
-    "zitat": "Doch dann taucht ein Typ auf. Mit einer Warnung.",
-    "kriterium": "wendung",
-    "problem": "Die Warnung ist plötzlich da, ohne dass vorher angedeutet wurde, dass Lukas erpresst wird.",
+    "zeile": 1,
+    "zitat": "Ich hab’s gesehen, er hat was eingesteckt!",
+    "kriterium": "hook",
+    "problem": "Die Geschichte fängt mit einer neutralen Beschreibung an, die nicht interessant genug ist, um das Publikum anzuziehen.",
     "schwere": "mittel"
    },
    {
-    "zeile": 22,
-    "zitat": "Und was ist mit dem Erpresser? Der hat gesagt, wir sollen uns raushalten!",
+    "zeile": 15,
+    "zitat": "Ja, vielleicht braucht er das Geld für was Wichtiges!",
     "kriterium": "logik",
-    "problem": "Es ist unklar, wie der Erpresser von den Plänen der Freunde erfahren hat.",
+    "problem": "Die Annahme, dass derjenige das Geld für etwas Wichtiges braucht, ist ohne weitere Informationen spekulativ und nicht logisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Wallah, das ist hart.",
+    "kriterium": "dialog",
+    "problem": "Diese Zeile klingt nicht wie ein echter 16- bis 18-Jähriger und ist zu gestelzt.",
     "schwere": "leicht"
    },
    {
-    "zeile": 33,
-    "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
-    "kriterium": "ende",
-    "problem": "Das Ende bricht abrupt ab und gibt keine Auflösung des Konflikts.",
-    "schwere": "schwer"
+    "zeile": 2,
+    "Zitat": "Digga, hast du das gesehen?",
+    "kriterium": "dialog",
+    "problem": "Übertriebener Slang, wirkt unnatürlich und erzwungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Tom, du siehst aus wie ein Reh im Scheinwerferlicht.",
+    "kriterium": "figuren",
+    "problem": "Kiki's Kommentar ist unpassend und dient nur der Selbstdarstellung, ohne die Handlung voranzutreiben. Wer ist Tom?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Vielleicht hat er einfach Bock auf Adrenalin.",
+    "kriterium": "logik",
+    "problem": "Diese Erklärung ist unplausibel und trivialisiert den Diebstahl.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Wallah, das wusste ich nicht.",
+    "kriterium": "figuren",
+    "problem": "Nex's plötzliche Akzeptanz des Diebstahls ist unmotiviert und wirkt unlogisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Klar, wir helfen dir!",
+    "kriterium": "dialog",
+    "problem": "Robin's enthusiastische Zustimmung wirkt übertrieben und unauthentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Wild. Endlich mal was Gutes.",
+    "kriterium": "figuren",
+    "problem": "Kiki's Kommentar ist sarkastisch, aber ohne erkennbaren Grund und trägt nicht zur Geschichte bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Oder er ist einfach ein Arsch.",
+    "kriterium": "dialog",
+    "problem": "Der Kommentar ist unnötig und abwertend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Klar, wir machen eine Sammelaktion!",
+    "kriterium": "logik",
+    "problem": "Die plötzliche Entscheidung für eine Sammelaktion ist unlogisch und nicht vorbereitet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Cringe, aber irgendwie sweet.",
+    "kriterium": "dialog",
+    "problem": "Kiki's Kommentar ist unpassend und lenkt von der Handlung ab.",
+    "schwere": "leicht"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Lukas hat ein Portemonnaie im Supermarkt eingesteckt.",
-   "wer_ist_verantwortlich": "Unklar, ob Lukas der Täter ist oder ob er von jemandem reingelegt wurde. Der Erpresser ist für die Drohung verantwortlich.",
-   "motiv": "Lukas' Motiv für das Stehlen ist unklar (Schulden). Der Erpresser will offenbar Lukas zum Schweigen bringen.",
-   "wendung": "Das Auftauchen des Erpressers, der Lukas in eine Falle lockt.",
+   "was_ist_passiert": "Jemand hat etwas gestohlen.",
+   "wer_ist_verantwortlich": "Ein unbekannter Typ, der als 'der Typ da' bezeichnet wird.",
+   "motiv": "Unklar. Möglicherweise Adrenalin, Geldnot oder schlichtweg Bosheit.",
+   "wendung": "keine",
    "offene_fragen": [
-    "Warum hat Lukas das Portemonnaie eingesteckt?",
-    "Was genau ist Lukas' Verbindung zum Erpresser?",
-    "Was ist der Plan der Gruppe, um den Erpresser zu überlisten?",
-    "Was wollen sie mit den Beweisen tun, die sie sammeln?"
+    "Was genau wurde gestohlen?",
+    "Warum hat der Typ es gestohlen?",
+    "Was ist das Ziel der Sammelaktion?",
+    "Wer ist 'Tom'?"
    ]
   },
-  "zusammenfassung": "Eine Gruppe von Jugendlichen entdeckt, dass ihr Freund Lukas ein Portemonnaie im Supermarkt eingesteckt hat. Sie wollen ihn konfrontieren, doch ein Erpresser taucht auf und deutet auf eine Falle hin. Die Freunde beschließen, den Erpresser zu überlisten und Beweise zu sammeln, um die Wahrheit ans Licht zu bringen.",
+  "zusammenfassung": "Eine Gruppe von Jugendlichen beobachtet, wie jemand etwas stiehlt. Sie diskutieren, ob sie den Dieb melden oder ihm helfen sollen, und beschließen, eine Sammelaktion zu starten, um ihm zu helfen. Die Geschichte endet mit der Feststellung, dass die Wahrheit oft komplizierter ist, als man denkt.",
   "anweisungen": [
-   "In Zeile 14: Besser wäre es, wenn die Warnung bereits vorher angedeutet würde, um die plötzliche Wendung zu erklären.",
-   "In Zeile 22: Es sollte klarer gemacht werden, wie der Erpresser von den Plänen der Freunde erfahren hat.",
-   "In Zeile 33: Das Ende sollte eine Auflösung des Konflikts bieten, um die Geschichte abzuschließen.",
-   "Fügen Sie mehr Informationen über den Erpresser und seine Motivation ein, um die Geschichte verständlicher zu machen.",
-   "Entwickeln Sie die Charaktere weiter, um ihre Entscheidungen und Handlungen besser nachvollziehbar zu machen.",
-   "Zeile 2: Robin's Reaktion auf das Portemonnaie sollte subtiler sein. Zeige, dass er besorgt ist, aber nicht sofort in Panik gerät.",
-   "Zeile 6: Ersetze die Frage nach dem Gefängnis durch eine realistischere Reaktion, z.B. 'Was wollen wir jetzt tun?'.",
-   "Zeile 12: Entferne die Zeile komplett. Sie ist unnötig und wirkt aufgesetzt.",
-   "Zeile 14: Robin's Reaktion sollte weniger übertrieben sein. Er sollte eher nachdenklich wirken.",
-   "Zeile 17: Ersetze den Kommentar durch eine konstruktive Bemerkung, die zur Lösung des Problems beiträgt.",
-   "Zeile 22: Füge eine Erklärung hinzu, warum der Erpresser Lukas und seine Freunde zur Aufgabe auffordert. Was hat Lukas, das der Erpresser will?",
-   "Zeile 26: Konkretisiere den Plan. Was genau wollen sie tun, um den Erpresser zu überlisten? Zeige eine konkrete Aktion."
+   "Die Einstiegsszene sollte interessanter gestaltet werden, um das Publikum anzuziehen.",
+   "Die Annahme, dass derjenige das Geld für etwas Wichtiges braucht, sollte durch weitere Informationen gestützt werden.",
+   "Die Dialoge sollten natürlicher und weniger gestelzt klingen.",
+   "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu machen.",
+   "Die offenen Fragen sollten am Ende der Geschichte beantwortet werden, um eine befriedigende Auflösung zu bieten.",
+   "Zeile 2: Ersetze \"Digga, hast du das gesehen?\" durch eine neutralere Formulierung, z.B. \"Schau mal, da hat jemand was eingesteckt!\"",
+   "Zeile 4: Entferne Kiki's Kommentar komplett oder ersetze ihn durch einen Kommentar, der zur Handlung beiträgt (z.B. \"Der sieht echt panisch aus.\")",
+   "Zeile 8: Ersetze \"Vielleicht hat er einfach Bock auf Adrenalin\" durch eine plausiblere Erklärung oder lasse diese Zeile weg.",
+   "Zeile 9: Gib Nex einen stärkeren Grund für seine Akzeptanz, z.B. \"Ich weiß nicht... vielleicht hat er einen guten Grund.\"",
+   "Zeile 11: Robin's Zustimmung sollte weniger enthusiastisch sein, z.B. \"Okay, das könnten wir versuchen.\"",
+   "Zeile 16: Entferne den Kommentar \"Oder er ist einfach ein Arsch.\"",
+   "Zeile 23: Füge eine kurze Erklärung hinzu, warum die Gruppe eine Sammelaktion startet, z.B. \"Wir könnten ihm helfen, das wieder gut zu machen.\"",
+   "Zeile 24: Entferne Kiki's Kommentar \"Cringe, aber irgendwie sweet.\"",
+   "Füge eine Wendung hinzu, z.B. dass der Dieb etwas gestohlen hat, um es jemandem zu helfen, der in Not ist."
   ]
  },
- "werkstatt_lauf": "9"
+ "werkstatt_lauf": "13"
 }

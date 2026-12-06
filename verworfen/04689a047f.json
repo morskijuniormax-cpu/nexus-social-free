@@ -1,62 +1,56 @@
 {
  "saetze": [
-  "Heute lacht niemand mehr über mich!\" Mia betritt das Klassenzimmer.",
-  "Oh, schau mal, die Streberin will uns beeindrucken.",
-  "Ja, die denkt, sie ist was Besseres, nur wegen einer guten Note.",
-  "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.",
-  "Bruder, du träumst doch.",
-  "Wir wissen alle, warum ihr mich auslacht.",
-  "Was laberst du da?",
-  "Ihr habt Angst, dass ich euch überhole.",
-  "Meine Präsentation wird alles ändern.",
-  "Wallah, die ist komplett durch.",
-  "Die denkt, sie kann uns was vormachen.",
-  "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
-  "Aber wisst ihr was? Ich will gar nicht besser sein. Ich will nur respektiert werden.",
-  "Ihr denkt, ich bin dumm, nur weil ich nicht so laut bin wie ihr.",
-  "Digga, du bist doch nur neidisch, weil wir beliebt sind.",
-  "Ja, die will nur Aufmerksamkeit, weil sie sonst keiner beachtet.",
-  "Das ist nicht wahr! Ihr habt keine Ahnung, warum ich das tue.",
-  "Ach, erzähl uns doch deine traurige Geschichte, Mia.",
-  "Ja, bitte, wir sind ganz Ohr, Streberin.",
-  "Ihr werdet schon sehen, wenn ich meine Präsentation halte.",
-  "Die denkt echt, sie kann uns beeindrucken. So lächerlich.",
-  "Wallah, die ist komplett durch. Die Note wird ein Desaster.",
-  "Wir werden sehen, wer am Ende lacht.",
-  "Bruder, du nervst. Halt doch einfach die Klappe.",
-  "Ja, die soll mal lieber lernen, statt so einen Quatsch zu labern.",
-  "Ihr werdet noch merken, dass ich recht habe.",
-  "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
-  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+  "Heute wird Jonas sein größter Fehler machen.",
+  "Mia, ich verstehe nicht, warum du das über mich verbreiten willst.",
+  "Weil es die Wahrheit ist, Jonas. Du hast die Hausaufgaben gefälscht.",
+  "Das ist eine Lüge! Wenn du das weitererzählst, wird niemand dir glauben.",
+  "Digga, was laberst du da, Jonas? Lass Mia in Ruhe!",
+  "Ich werde die Wahrheit sagen, egal was passiert.",
+  "Bruder, was hat Jonas gegen dich?",
+  "Er hat Angst, dass seine Lügen auffliegen. Er hat die Hausaufgaben gefälscht und mich beschuldigt.",
+  "Das ist nicht wahr! Ich habe nie gelogen.",
+  "Warum hast du mich manipuliert, Jonas? Du hast gesagt, Mia will nur Aufmerksamkeit.",
+  "Ich wollte nicht, dass sie mich falsch darstellt.",
+  "Jonas hat mich die ganze Zeit belogen. Er hat die Hausaufgaben gefälscht und mich beschuldigt, um seine Beliebtheit zu schützen.",
+  "Das ist nicht fair! Ich habe nur versucht, mich zu verteidigen.",
+  "Du hast Lea manipuliert, um Mia zum Schweigen zu bringen. Das ist nicht cool, Bruder.",
+  "Es geht nicht um Fairness, Jonas. Es geht darum, die Wahrheit zu sagen.",
+  "Ich fühle mich benutzt. Warum hast du mich angelogen?",
+  "Ich wollte nicht, dass alle denken, ich sei ein Lügner.",
+  "Lügen machen alles nur schlimmer. Die Wahrheit wird dich frei machen.",
+  "Komm schon, Jonas. Steh zu deinen Fehlern.",
+  "Ich kann nicht. Alle werden mich hassen.",
+  "Es ist nie zu spät, die Wahrheit zu sagen. Lass uns das gemeinsam durchziehen.",
+  "Ich werde mit allen reden. Sie müssen die Wahrheit wissen.",
+  "Ihr denkt, ihr seid so perfekt? Ha!",
+  "Es geht nicht um Perfektion, sondern um Ehrlichkeit.",
+  "Wer hätte gedacht, dass die Wahrheit so mächtig sein kann? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "jonas",
-  "lea",
   "mia",
   "jonas",
+  "nex",
   "mia",
-  "lea",
-  "mia",
-  "mia",
-  "jonas",
-  "lea",
-  "mia",
-  "mia",
+  "nex",
   "mia",
   "jonas",
   "lea",
+  "jonas",
   "mia",
   "jonas",
-  "lea",
+  "nex",
   "mia",
+  "lea",
   "jonas",
-  "lea",
   "mia",
+  "nex",
   "jonas",
-  "lea",
   "mia",
-  "erzaehler",
+  "lea",
+  "jonas",
+  "mia",
   "erzaehler"
  ],
  "orte": [
@@ -66,9 +60,6 @@
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "schulhof",
   "schulhof",
   "schulhof",
   "schulhof",
@@ -91,282 +82,440 @@
  ],
  "emotionen": [
   "neutral",
-  "frech",
-  "lustig",
+  "nervoes",
   "traurig",
-  "frech",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
   "neutral",
   "nervoes",
-  "neutral",
-  "neutral",
-  "frech",
-  "lustig",
-  "neutral",
+  "aufgeregt",
   "neutral",
   "traurig",
-  "frech",
-  "lustig",
-  "wütend",
-  "frech",
-  "lustig",
-  "nervös",
-  "frech",
-  "lustig",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
   "neutral",
-  "wütend",
-  "lustig",
-  "neutral",
-  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
   "neutral"
  ],
  "schluesselwoerter": [
-  "<Lachen",
   "Wahrheit",
-  "Respekt",
-  "Präsentation",
-  "Angst",
-  "Klassenzimmer",
-  "Schulhof",
-  "Enthüllung>"
+  "Manipulation",
+  "Freundschaft",
+  "Gerechtigkeit",
+  "Geheimnis",
+  "Enthüllung"
  ],
  "hashtags": [
   "#Rache",
   "#Wahrheit",
-  "#Respekt",
-  "#Präsentation",
-  "#Klassenzimmer",
-  "#Schulhof",
-  "#Drama>"
+  "#Manipulation",
+  "#Freundschaft",
+  "#Gerechtigkeit",
+  "#Geheimnis",
+  "#Enthüllung",
+  "#NEXUS"
  ],
- "titel": "<Die Wahrheit kommt raus!>",
- "stimmung": "drama",
- "beschreibung": "Mia wird ständig ausgelacht, doch am Tag der Präsentation dreht sie den Spieß um. Wer hat am Ende das letzte Wort?",
+ "titel": "Die Wahrheit kommt ans Licht",
+ "stimmung": "spannung",
+ "beschreibung": "In dieser spannenden Geschichte enthüllt Mia die Wahrheit über Jonas' Manipulation. Wer wird am Ende gewinnen?",
  "pruef_fehler": [],
- "woerter": 259,
+ "woerter": 266,
  "modus": "story",
  "besetzung": [
+  "nex",
   "mia",
   "jonas",
   "lea"
  ],
  "idee": "Eine Klassenkameradin wird ständig ausgelacht. Am Tag der Präsentation dreht sie den Spieß um.",
  "kategorie": "Rache",
- "plan": "WAHRHEIT: <Mia wurde nicht wegen ihres Aussehens oder ihrer Art ausgelacht, sondern weil Jonas und Lea herausgefunden hatten, dass sie die beste Note im letzten Test schreiben wollte. Sie wollten verhindern, dass sie ihnen die Spitzenposition wegnimmt.>\n\nMOTIVE: <Mia: Sie will die Wahrheit über die Auslache sagen, auch wenn es sie selbst trifft. Jonas: Er will der Klassendominante bleiben und seine Position nicht gefährden. Lea: Sie will im Mittelpunkt stehen und Gerüchte verbreiten, um beliebt zu sein.>\n\nHOOK: <\"Heute lacht niemand mehr über mich!\" Mia betritt das Klassenzimmer.>\n\nKONFLIKT: <Mia will, dass die Auslache aufhört, Jonas und Lea wollen ihre Machtposition in der Klasse behalten. Persönlich steht für Mia ihre Selbstachtung auf dem Spiel, für Jonas und Lea ihre Beliebtheit.>\n\nHINWEISE: <1. Jonas: \"Du denkst, du bist besser als wir, nur weil du mal 'ne gute Note hast.\" 2. Lea: \"Alle wissen, dass du nur Aufmerksamkeit willst.\">\n\nFALSCHE_FAEHRTE: <Man verdächtigt zunächst Mia, dass sie selbst etwas getan hat, was die Auslache rechtfertigt, weil sie so emotional reagiert.>\n\nESKALATION: <Jonas und Lea machen immer frechere Sprüche, bis Mia endlich ihre Präsentation hält und alle zum Schweigen bringt.>\n\nWENDUNG: <Mia enthüllt, dass Jonas und Lea sie wegen ihrer guten Note auslachen, nicht wegen ihres Aussehens oder ihrer Art.>\n\nAUFLOESUNG: <Mia: \"Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch!\" (Pause) \"Aber wisst ihr was? Ich will gar nicht besser sein. Ich will nur respektiert werden.\">\n\nENDE: <Die Klasse ist schockiert und starrt Jonas und Lea an, die plötzlich kleinlaut sind. Mia geht ruhig aus dem Klassenzimmer, während die anderen noch diskutieren.>\n\nSTIMMUNG: <drama|spannung>\n\nORTE: <klassenzimmer|schulhof>",
- "versuch": 1,
- "dauer_s": 1388.4,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 364.2,
-  "dialog_s": 432.6,
-  "lektorat_s": 361.3,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "plan": "WAHRHEIT: Jonas hat Lea manipuliert, um Mia auszulachen, weil er Angst hatte, dass ihre Wahrheit über ihn seine Beliebtheit zerstört.\n\nMOTIVE:\n- Nex: Will Mia verteidigen und Jonas stoppen, weil sie Freundschaften wertschätzt.\n- Mia: Will die Wahrheit sagen, um Jonas zu stoppen, weil sie Gerechtigkeit will.\n- Jonas: Will Mia zum Schweigen bringen, weil er seine Lügen schützen will.\n- Lea: Will Klatsch verbreiten, weil sie Aufmerksamkeit liebt, aber weiß nicht, dass sie manipuliert wird.\n\nHOOK: \"Heute wird Jonas sein größter Fehler machen.\"\n\nKONFLIKT: Jonas will Mia zum Schweigen bringen, um seine Lügen zu schützen. Mia will die Wahrheit sagen, um Jonas zu stoppen. Nex will Mia verteidigen und Jonas stoppen.\n\nHINWEISE:\n- Lea sagt: \"Jonas hat mir erzählt, dass Mia das nur sagt, um Aufmerksamkeit zu bekommen.\"\n- Jonas sagt: \"Mia, du solltest besser aufpassen, was du sagst.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt zuerst Lea, weil sie die Gerüchte verbreitet, aber sie weiß nicht, dass sie manipuliert wird.\n\nESKALATION: Jonas wird aggressiver und droht Mia, während Nex versucht, ihn zu stoppen. Mia bereitet ihre Präsentation vor, in der sie die Wahrheit enthüllen wird.\n\nWENDUNG: Mia enthüllt in ihrer Präsentation, dass Jonas die ganze Zeit gelogen hat und Lea manipuliert hat.\n\nAUFLOESUNG: Mia sagt: \"Jonas hat mich die ganze Zeit belogen und Lea manipuliert, um mich zum Schweigen zu bringen.\"\n\nENDE: Jonas wird rot und verlässt den Raum, während Nex und Mia lächeln. Lea entschuldigt sich bei Mia.\n\nSTIMMUNG: spannung\n\nORTE: klassenzimmer, schulhof",
  "id": "04689a047f",
  "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.71,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": " Weil du nur Ärger machst!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Dialog wirkt unglaubwürdig und unsympathisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Jonas hat mich die ganze Zeit belogen und Lea manipuliert, um mich zum Schweigen zu bringen.",
+     "kriterium": "logik",
+     "problem": "Das Motiv von Jonas bleibt unklar.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Ihr denkt, ihr seid so perfekt? Ha!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Dialog wirkt unglaubwürdig und unsympathisch.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Mia belogen und manipuliert, um sie zum Schweigen zu bringen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas belügt und manipuliert Mia, um sie zum Schweigen zu bringen. Als Mia die Wahrheit enthüllt, eskaliert der Konflikt und Jonas muss mit den Konsequenzen seiner Taten umgehen.",
+   "anweisungen": [
+    "Klarstellen, warum Jonas Mia belogen und manipuliert hat.",
+    "Jonas' Dialoge überarbeiten, um sie glaubwürdiger und sympathischer zu gestalten.",
+    "Die Emotionen der Figuren besser herausarbeiten, um den Konflikt zu vertiefen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 172.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 4.39,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "du solltest besser aufpassen",
+     "kriterium": "dialog",
+     "problem": "Drohung wirkt übertrieben und unpassend für den Kontext.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Jonas hat mir erzählt",
+     "kriterium": "logik",
+     "problem": "Warum erzählt Jonas Lea etwas, das Mia zum Schweigen bringen soll? Das ist unlogisch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Jonas hat mich die ganze Zeit belogen",
+     "kriterium": "straffheit",
+     "problem": "Die Aussage ist zu allgemein. Was genau hat Jonas gelogen?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Siehst du, Jonas? Die Wahrheit kommt",
+     "kriterium": "dialog",
+     "problem": "Die Zeile ist klischeehaft und unnötig. Nex könnte einfach die Reaktion von Jonas kommentieren.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Sie hat es verdient!",
+     "kriterium": "figuren",
+     "problem": "Jonas' Aussage ist ohne Kontext unmotiviert und macht ihn unsympathisch, ohne dass wir seine Beweggründe verstehen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Ihr denkt, ihr seid so perfekt?",
+     "kriterium": "dialog",
+     "problem": "Die Zeile ist ein billiger Spruch und passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 32,
+     "Zitat": "Folge NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro ist nicht Teil der Geschichte und unterbricht den Fluss.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia enthüllt eine Lüge von Jonas, die Lea manipuliert hat, um Mia zum Schweigen zu bringen.",
+    "wer_ist_verantwortlich": "Jonas hat gelogen und Lea manipuliert, um Mia zum Schweigen zu bringen.",
+    "motiv": "unklar",
+    "wendung": "Mia enthüllt Jonas' Lügen und Leas Manipulation.",
+    "offene_fragen": [
+     "Warum hat Jonas Mia gelogen und Lea manipuliert?",
+     "Was ist die genaue Lüge, die Mia enthüllt?"
+    ]
+   },
+   "zusammenfassung": "Jonas droht Mia, weil sie die Wahrheit sagen will. Lea verbreitet Gerüchte, die Jonas gestreut hat, um Mia zum Schweigen zu bringen. Nex unterstützt Mia dabei, die Wahrheit aufzudecken, und Jonas' Lügen werden schließlich entlarvt.",
+   "anweisungen": [
+    "Zeile 5: Lösche die Zeile. Es ist unklar, warum Jonas Lea etwas erzählt, das Mia zum Schweigen bringen soll. Das wirkt konstruiert.",
+    "Zeile 12: Konkretisiere, was Jonas gelogen hat. Gib der Geschichte Substanz.",
+    "Zeile 19: Entferne die Zeile. Jonas' Aussage ist unmotiviert und macht ihn unsympathisch.",
+    "Zeile 26: Ersetze die Zeile durch einen Kommentar von Jonas, der seine Verzweiflung oder Wut ausdrückt, anstatt einen billigen Spruch zu verwenden.",
+    "Zeile 32: Verschiebe das Outro ans Ende des Videos, aber nicht als Teil der Geschichte.",
+    "Füge eine Szene hinzu, die Jonas' Motiv für die Lüge und Manipulation enthüllt. Warum hat er Mia zum Schweigen bringen wollen?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 296.8
+  },
   {
    "noten": {
     "hook": 3,
     "logik": 6,
     "figuren": 6,
-    "konflikt": 6,
+    "konflikt": 7,
     "dialog": 5,
     "wendung": 3,
-    "ende": 3,
-    "straffheit": 5
+    "ende": 6,
+    "straffheit": 6
    },
-   "gesamt": 4.56,
+   "gesamt": 5.12,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 3,
     "logik": 6,
     "figuren": 6,
-    "konflikt": 6,
+    "konflikt": 7,
     "dialog": 5,
     "wendung": 3,
-    "ende": 3,
-    "straffheit": 6
+    "ende": 6,
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+     "problem": "Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
     }
    ],
    "maengel": [
     {
      "zeile": 1,
-     "zitat": "Heute lacht niemand mehr über mich!",
+     "zitat": "Heute wird Jonas sein größter Fehler machen.",
      "kriterium": "hook",
-     "problem": "Die Einleitung ist zu schwach und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
      "schwere": "mittel"
     },
     {
-     "zeile": 12,
-     "zitat": "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
-     "kriterium": "dialog",
-     "problem": "Mias Dialoge sind zu direkt und sagen dem Zuschauer, was er denken soll, anstatt es ihm zu zeigen.",
+     "zeile": 11,
+     "zitat": "Ich wollte nicht, dass sie mich falsch darstellt.",
+     "kriterium": "logik",
+     "problem": "Jonas' Motiv ist unklar. Wenn er wirklich nur seine Beliebtheit schützen wollte, warum hat er dann Mia beschuldigt?",
      "schwere": "leicht"
     },
     {
-     "zeile": 27,
-     "zitat": "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
-     "kriterium": "ende",
-     "problem": "Das Ende ist zu offen und gibt dem Zuschauer keine befriedigende Auflösung.",
-     "schwere": "schwer"
+     "zeile": 23,
+     "zitat": "Ihr denkt, ihr seid so perfekt? Ha!",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht authentisch für einen 17-jährigen und passt nicht zum Charakter von Jonas.",
+     "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Mia wird von Jonas und Lea gemobbt.",
-    "wer_ist_verantwortlich": "Jonas und Lea",
-    "motiv": "Neid auf Mias gute Noten und Angst, dass sie besser sein könnte als sie.",
+    "was_ist_passiert": "Jonas wird beschuldigt, Hausaufgaben gefälscht zu haben.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Angst um seine Beliebtheit",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Mia, eine stillere Schülerin, wird von ihren Mitschülern Jonas und Lea wegen ihrer guten Noten gemobbt. Sie versucht, ihnen zu sagen, dass sie nicht besser sein will, sondern nur respektiert werden möchte, aber Jonas und Lea machen weiter Witze auf ihre Kosten. Mia kündigt an, dass ihre Präsentation alles ändern wird.",
+   "zusammenfassung": "Jonas wird von Mia beschuldigt, Hausaufgaben gefälscht zu haben. Jonas leugnet und versucht, Mia und Lea zu manipulieren, um seine Beliebtheit zu schützen. Nex und Mia stehen zu ihrer Wahrheit und Jonas muss schließlich die Konsequenzen seiner Lügen tragen.",
    "anweisungen": [
-    "Bearbeite die Einleitung, um eine stärkere Einführung in die Geschichte zu geben.",
-    "Arbeite an Mias Dialogen, um sie natürlicher und weniger direkt zu gestalten.",
-    "Finde ein befriedigenderes Ende, das dem Zuschauer eine Auflösung gibt.",
-    "Entwickle die Charaktere von Jonas und Lea, um ihre Motivationen besser zu verstehen.",
-    "Füge mehr Konflikte und Spannung hinzu, um die Geschichte packender zu machen."
+    "Verändere die Einleitung, um einen stärkeren Hook zu schaffen.",
+    "Kläre Jonas' Motiv und Handlungen auf, um die Logik der Geschichte zu verbessern.",
+    "Passe den Dialog an, um authentischer zu sein und besser zum Charakter von Jonas zu passen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 306.9
+   "dauer_s": 183.0
   },
   {
    "noten": {
-    "hook": 4,
+    "hook": 5,
     "logik": 6,
-    "figuren": 4,
+    "figuren": 5,
     "konflikt": 6,
-    "dialog": 3,
-    "wendung": 3,
-    "ende": 2,
-    "straffheit": 5
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 4
    },
-   "gesamt": 4.2,
+   "gesamt": 5.37,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 4,
+    "hook": 5,
     "logik": 6,
-    "figuren": 4,
+    "figuren": 5,
     "konflikt": 6,
-    "dialog": 3,
-    "wendung": 3,
-    "ende": 2,
-    "straffheit": 6
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+     "problem": "Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
     }
    ],
-   "maengel": [],
-   "maengel_unbelegt": [
+   "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Oh, schau mal, die Streberin",
+     "Zitat": "Mia, ich verstehe nicht, warum du das",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und gestelzt. Die Formulierung ist zu förmlich für eine Teenager-Konversation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Digga, was laberst du da, Jonas?",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und wenig authentisch. Es passt nicht zum Gesamtton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Warum hast du mich manipuliert, Jonas?",
+     "kriterium": "konflikt",
+     "problem": "Die Enthüllung der Manipulation durch Lea wirkt abrupt und wenig dramatisch. Es fehlt eine Vorbereitung oder Andeutung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich wollte nicht, dass alle denken, ich sei",
      "kriterium": "figuren",
-     "problem": "Der Spruch ist klischeehaft und wenig originell. Jonas wirkt dadurch eindimensional.",
+     "problem": "Jonas' Begründung, seine Lügen zu vertuschen, ist schwach und wenig überzeugend. Es fehlt eine tiefere Motivation.",
      "schwere": "mittel"
     },
     {
-     "zeile": 3,
-     "Zitat": "Die denkt, sie ist was Besseres",
+     "zeile": 23,
+     "Zitat": "Ihr denkt, ihr seid so perfekt? Ha!",
      "kriterium": "dialog",
-     "problem": "Der Dialog ist unnatürlich und klingt wie eine billige Parodie. Lea spricht nicht wie eine 17-Jährige.",
-     "schwere": "schwer"
-    },
+     "problem": "Jonas' Reaktion ist übertrieben und wirkt klischeehaft. Es verstärkt das Bild eines eindimensionalen Bösewichts.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
     {
-     "zeile": 4,
-     "Zitat": "Ihr lacht mich aus, weil ihr Angst habt",
-     "kriterium": "dialog",
-     "problem": "Mias Antwort ist zu direkt und unnatürlich. Sie wirkt wie eine billige Antwort auf eine Anklage.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 15,
-     "Zitat": "Digga, du bist doch nur neidisch",
-     "kriterium": "dialog",
-     "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zu Jonas' Charakter. Der Spruch ist zudem eine plumpe Unterstellung.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 22,
-     "Zitat": "Wallah, die ist komplett durch.",
-     "kriterium": "dialog",
-     "problem": "Die Verwendung von 'Wallah' wirkt unpassend und könnte für manche Zuschauer anstößig sein. Es wirkt wie ein billiger Versuch, Slang zu imitieren.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 27,
-     "Zitat": "Die Klasse ist schockiert.",
-     "kriterium": "ende",
-     "problem": "Die Aussage ist unbegründet und wirkt wie eine billige Cliffhanger-Einleitung. Es gibt keinen Grund, warum die Klasse schockiert sein sollte.",
-     "schwere": "schwer"
-    },
-    {
-     "zeile": 28,
-     "Zitat": "Was hättet ihr gemacht?",
-     "kriterium": "ende",
-     "problem": "Die Frage ist generisch und wenig inspirierend. Sie bietet keine echte Möglichkeit zur Interaktion.",
+     "kriterium": "straffheit",
+     "problem": "Wiederholungen von Jonas' Ängsten und Mia's Betonung der Wahrheit machen die Geschichte unnötig lang.",
      "schwere": "leicht"
     }
    ],
    "verstaendnis": {
-    "was_ist_passiert": "Mia wird von Jonas und Lea ausgelacht und verteidigt sich, indem sie eine Präsentation ankündigt.",
-    "wer_ist_verantwortlich": "Jonas und Lea lachen Mia aus.",
-    "motiv": "Jonas und Lea lachen Mia aus, weil sie Angst haben, von ihr überholt zu werden und weil sie sie als Streberin sehen. Mia verteidigt sich, weil sie Respekt möchte.",
-    "wendung": "keine",
-    "offene_fragen": [
-     "Was ist der Inhalt der Präsentation?",
-     "Warum lachen Jonas und Lea Mia aus?",
-     "Warum ist Mia so sicher, dass ihre Präsentation alles ändern wird?"
-    ]
+    "was_ist_passiert": "Jonas hat die Hausaufgaben gefälscht und Mia beschuldigt.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Um seine Beliebtheit zu schützen und zu verhindern, dass seine Lügen auffliegen.",
+    "wendung": "Lea enthüllt, dass Jonas sie manipuliert hat, um Mia zum Schweigen zu bringen.",
+    "offene_fragen": []
    },
-   "zusammenfassung": "Mia, eine Schülerin, wird von ihren Klassenkameraden Jonas und Lea ausgelacht, weil sie vermeintlich besser ist. Mia verteidigt sich und behauptet, sie wolle nicht besser sein, sondern nur Respekt. Sie kündigt eine Präsentation an, die alles ändern wird, und provoziert damit ihre Peiniger, die weiterhin spöttisch reagieren. Die Geschichte endet mit der Frage, wer am Ende das letzte Wort hat.",
+   "zusammenfassung": "Jonas hat die Hausaufgaben gefälscht und Mia beschuldigt, um seine Beliebtheit zu schützen. Als die Wahrheit ans Licht kommt, konfrontieren ihn seine Freunde, und er steht schließlich zu seinen Lügen. Am Ende ermutigt Mia ihn, die Wahrheit zu sagen, und Jonas erkennt, dass Ehrlichkeit der beste Weg ist.",
    "anweisungen": [
-    "Zeile 2-4: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Anklagen und übertriebene Reaktionen.",
-    "Zeile 15: Ersetze 'Digga' durch eine passendere Formulierung, die zu Jonas' Charakter passt. Vermeide plumpe Unterstellungen.",
-    "Zeile 22: Entferne 'Wallah' oder finde eine natürlichere Formulierung, die nicht anstößig ist.",
-    "Zeile 27-28: Überarbeite das Ende, um es weniger generisch und mehr auf die Handlung bezogen zu gestalten. Vermeide die Frage 'Was hättet ihr gemacht?' und finde eine stärkere Pointe.",
-    "Zeile 4, 12: Vermeide die Wiederholung 'Ihr lacht mich aus, weil ihr Angst habt...'. Finde eine elegantere Formulierung, um Mias Motivation zu erklären.",
-    "Zeile 17: Zeige Mias Wut subtiler. Ein innerer Monolog oder eine kurze, prägnante Reaktion wäre wirkungsvoller als ein Ausbruch."
+    "Zeile 2: Überarbeite den Dialog. Formuliere die Frage von Mia natürlicher und weniger förmlich.",
+    "Zeile 5: Ersetze 'Digga' durch eine passendere, authentischere Redewendung oder lasse es weg.",
+    "Zeile 10: Baue eine subtile Andeutung der Manipulation durch Jonas vor der Enthüllung ein, um die Überraschung zu verstärken.",
+    "Zeile 17: Gib Jonas eine tiefere, nachvollziehbarere Motivation für seine Lügen. Was genau hat er Angst vor?",
+    "Zeile 23: Reduziere Jonas' Reaktion auf eine weniger theatralische und übertriebene Form.",
+    "Zeile 12 & 18: Vermeide die wiederholte Betonung der Wahrheit durch Mia. Zeige stattdessen, wie die Wahrheit die Situation verändert."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 565.3
+   "dauer_s": 297.7
   }
  ],
+ "dauer_s": 891.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 221.9,
+  "dialog_s": 295.5,
+  "lektorat_s": 235.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 446.5,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 3.5,
+   "hook": 4.0,
    "logik": 6.0,
-   "figuren": 5.0,
-   "konflikt": 6.0,
-   "dialog": 4.0,
-   "wendung": 3.0,
-   "ende": 2.5,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 6.0,
    "straffheit": 5.0
   },
-  "gesamt": 4.38,
+  "gesamt": 5.24,
   "bestanden": false,
-  "entscheidung": "verworfen",
+  "entscheidung": "ueberarbeiten",
   "kombiniert": true,
   "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
   "einzeln": [
@@ -375,252 +524,267 @@
      "hook": 3,
      "logik": 6,
      "figuren": 6,
-     "konflikt": 6,
+     "konflikt": 7,
      "dialog": 5,
      "wendung": 3,
-     "ende": 3,
-     "straffheit": 5
+     "ende": 6,
+     "straffheit": 6
     },
-    "gesamt": 4.56,
+    "gesamt": 5.12,
     "bestanden": false,
-    "entscheidung": "verworfen",
+    "entscheidung": "ueberarbeiten",
     "modell_noten": {
      "hook": 3,
      "logik": 6,
      "figuren": 6,
-     "konflikt": 6,
+     "konflikt": 7,
      "dialog": 5,
      "wendung": 3,
-     "ende": 3,
-     "straffheit": 6
+     "ende": 6,
+     "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+      "problem": "Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
      }
     ],
     "maengel": [
      {
       "zeile": 1,
-      "zitat": "Heute lacht niemand mehr über mich!",
+      "zitat": "Heute wird Jonas sein größter Fehler machen.",
       "kriterium": "hook",
-      "problem": "Die Einleitung ist zu schwach und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
       "schwere": "mittel"
      },
      {
-      "zeile": 12,
-      "zitat": "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
-      "kriterium": "dialog",
-      "problem": "Mias Dialoge sind zu direkt und sagen dem Zuschauer, was er denken soll, anstatt es ihm zu zeigen.",
+      "zeile": 11,
+      "zitat": "Ich wollte nicht, dass sie mich falsch darstellt.",
+      "kriterium": "logik",
+      "problem": "Jonas' Motiv ist unklar. Wenn er wirklich nur seine Beliebtheit schützen wollte, warum hat er dann Mia beschuldigt?",
       "schwere": "leicht"
      },
      {
-      "zeile": 27,
-      "zitat": "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
-      "kriterium": "ende",
-      "problem": "Das Ende ist zu offen und gibt dem Zuschauer keine befriedigende Auflösung.",
-      "schwere": "schwer"
+      "zeile": 23,
+      "zitat": "Ihr denkt, ihr seid so perfekt? Ha!",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt nicht authentisch für einen 17-jährigen und passt nicht zum Charakter von Jonas.",
+      "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Mia wird von Jonas und Lea gemobbt.",
-     "wer_ist_verantwortlich": "Jonas und Lea",
-     "motiv": "Neid auf Mias gute Noten und Angst, dass sie besser sein könnte als sie.",
+     "was_ist_passiert": "Jonas wird beschuldigt, Hausaufgaben gefälscht zu haben.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Angst um seine Beliebtheit",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Mia, eine stillere Schülerin, wird von ihren Mitschülern Jonas und Lea wegen ihrer guten Noten gemobbt. Sie versucht, ihnen zu sagen, dass sie nicht besser sein will, sondern nur respektiert werden möchte, aber Jonas und Lea machen weiter Witze auf ihre Kosten. Mia kündigt an, dass ihre Präsentation alles ändern wird.",
+    "zusammenfassung": "Jonas wird von Mia beschuldigt, Hausaufgaben gefälscht zu haben. Jonas leugnet und versucht, Mia und Lea zu manipulieren, um seine Beliebtheit zu schützen. Nex und Mia stehen zu ihrer Wahrheit und Jonas muss schließlich die Konsequenzen seiner Lügen tragen.",
     "anweisungen": [
-     "Bearbeite die Einleitung, um eine stärkere Einführung in die Geschichte zu geben.",
-     "Arbeite an Mias Dialogen, um sie natürlicher und weniger direkt zu gestalten.",
-     "Finde ein befriedigenderes Ende, das dem Zuschauer eine Auflösung gibt.",
-     "Entwickle die Charaktere von Jonas und Lea, um ihre Motivationen besser zu verstehen.",
-     "Füge mehr Konflikte und Spannung hinzu, um die Geschichte packender zu machen."
+     "Verändere die Einleitung, um einen stärkeren Hook zu schaffen.",
+     "Kläre Jonas' Motiv und Handlungen auf, um die Logik der Geschichte zu verbessern.",
+     "Passe den Dialog an, um authentischer zu sein und besser zum Charakter von Jonas zu passen."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 306.9
+    "dauer_s": 183.0
    },
    {
     "noten": {
-     "hook": 4,
+     "hook": 5,
      "logik": 6,
-     "figuren": 4,
+     "figuren": 5,
      "konflikt": 6,
-     "dialog": 3,
-     "wendung": 3,
-     "ende": 2,
-     "straffheit": 5
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 4
     },
-    "gesamt": 4.2,
+    "gesamt": 5.37,
     "bestanden": false,
-    "entscheidung": "verworfen",
+    "entscheidung": "ueberarbeiten",
     "modell_noten": {
-     "hook": 4,
+     "hook": 5,
      "logik": 6,
-     "figuren": 4,
+     "figuren": 5,
      "konflikt": 6,
-     "dialog": 3,
-     "wendung": 3,
-     "ende": 2,
-     "straffheit": 6
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 5
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+      "problem": "Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
      }
     ],
-    "maengel": [],
-    "maengel_unbelegt": [
+    "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Oh, schau mal, die Streberin",
+      "Zitat": "Mia, ich verstehe nicht, warum du das",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und gestelzt. Die Formulierung ist zu förmlich für eine Teenager-Konversation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Digga, was laberst du da, Jonas?",
+      "kriterium": "dialog",
+      "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und wenig authentisch. Es passt nicht zum Gesamtton der Geschichte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Warum hast du mich manipuliert, Jonas?",
+      "kriterium": "konflikt",
+      "problem": "Die Enthüllung der Manipulation durch Lea wirkt abrupt und wenig dramatisch. Es fehlt eine Vorbereitung oder Andeutung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich wollte nicht, dass alle denken, ich sei",
       "kriterium": "figuren",
-      "problem": "Der Spruch ist klischeehaft und wenig originell. Jonas wirkt dadurch eindimensional.",
+      "problem": "Jonas' Begründung, seine Lügen zu vertuschen, ist schwach und wenig überzeugend. Es fehlt eine tiefere Motivation.",
       "schwere": "mittel"
      },
      {
-      "zeile": 3,
-      "Zitat": "Die denkt, sie ist was Besseres",
+      "zeile": 23,
+      "Zitat": "Ihr denkt, ihr seid so perfekt? Ha!",
       "kriterium": "dialog",
-      "problem": "Der Dialog ist unnatürlich und klingt wie eine billige Parodie. Lea spricht nicht wie eine 17-Jährige.",
-      "schwere": "schwer"
-     },
+      "problem": "Jonas' Reaktion ist übertrieben und wirkt klischeehaft. Es verstärkt das Bild eines eindimensionalen Bösewichts.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [
      {
-      "zeile": 4,
-      "Zitat": "Ihr lacht mich aus, weil ihr Angst habt",
-      "kriterium": "dialog",
-      "problem": "Mias Antwort ist zu direkt und unnatürlich. Sie wirkt wie eine billige Antwort auf eine Anklage.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 15,
-      "Zitat": "Digga, du bist doch nur neidisch",
-      "kriterium": "dialog",
-      "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zu Jonas' Charakter. Der Spruch ist zudem eine plumpe Unterstellung.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 22,
-      "Zitat": "Wallah, die ist komplett durch.",
-      "kriterium": "dialog",
-      "problem": "Die Verwendung von 'Wallah' wirkt unpassend und könnte für manche Zuschauer anstößig sein. Es wirkt wie ein billiger Versuch, Slang zu imitieren.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 27,
-      "Zitat": "Die Klasse ist schockiert.",
-      "kriterium": "ende",
-      "problem": "Die Aussage ist unbegründet und wirkt wie eine billige Cliffhanger-Einleitung. Es gibt keinen Grund, warum die Klasse schockiert sein sollte.",
-      "schwere": "schwer"
-     },
-     {
-      "zeile": 28,
-      "Zitat": "Was hättet ihr gemacht?",
-      "kriterium": "ende",
-      "problem": "Die Frage ist generisch und wenig inspirierend. Sie bietet keine echte Möglichkeit zur Interaktion.",
+      "kriterium": "straffheit",
+      "problem": "Wiederholungen von Jonas' Ängsten und Mia's Betonung der Wahrheit machen die Geschichte unnötig lang.",
       "schwere": "leicht"
      }
     ],
     "verstaendnis": {
-     "was_ist_passiert": "Mia wird von Jonas und Lea ausgelacht und verteidigt sich, indem sie eine Präsentation ankündigt.",
-     "wer_ist_verantwortlich": "Jonas und Lea lachen Mia aus.",
-     "motiv": "Jonas und Lea lachen Mia aus, weil sie Angst haben, von ihr überholt zu werden und weil sie sie als Streberin sehen. Mia verteidigt sich, weil sie Respekt möchte.",
-     "wendung": "keine",
-     "offene_fragen": [
-      "Was ist der Inhalt der Präsentation?",
-      "Warum lachen Jonas und Lea Mia aus?",
-      "Warum ist Mia so sicher, dass ihre Präsentation alles ändern wird?"
-     ]
+     "was_ist_passiert": "Jonas hat die Hausaufgaben gefälscht und Mia beschuldigt.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Um seine Beliebtheit zu schützen und zu verhindern, dass seine Lügen auffliegen.",
+     "wendung": "Lea enthüllt, dass Jonas sie manipuliert hat, um Mia zum Schweigen zu bringen.",
+     "offene_fragen": []
     },
-    "zusammenfassung": "Mia, eine Schülerin, wird von ihren Klassenkameraden Jonas und Lea ausgelacht, weil sie vermeintlich besser ist. Mia verteidigt sich und behauptet, sie wolle nicht besser sein, sondern nur Respekt. Sie kündigt eine Präsentation an, die alles ändern wird, und provoziert damit ihre Peiniger, die weiterhin spöttisch reagieren. Die Geschichte endet mit der Frage, wer am Ende das letzte Wort hat.",
+    "zusammenfassung": "Jonas hat die Hausaufgaben gefälscht und Mia beschuldigt, um seine Beliebtheit zu schützen. Als die Wahrheit ans Licht kommt, konfrontieren ihn seine Freunde, und er steht schließlich zu seinen Lügen. Am Ende ermutigt Mia ihn, die Wahrheit zu sagen, und Jonas erkennt, dass Ehrlichkeit der beste Weg ist.",
     "anweisungen": [
-     "Zeile 2-4: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Anklagen und übertriebene Reaktionen.",
-     "Zeile 15: Ersetze 'Digga' durch eine passendere Formulierung, die zu Jonas' Charakter passt. Vermeide plumpe Unterstellungen.",
-     "Zeile 22: Entferne 'Wallah' oder finde eine natürlichere Formulierung, die nicht anstößig ist.",
-     "Zeile 27-28: Überarbeite das Ende, um es weniger generisch und mehr auf die Handlung bezogen zu gestalten. Vermeide die Frage 'Was hättet ihr gemacht?' und finde eine stärkere Pointe.",
-     "Zeile 4, 12: Vermeide die Wiederholung 'Ihr lacht mich aus, weil ihr Angst habt...'. Finde eine elegantere Formulierung, um Mias Motivation zu erklären.",
-     "Zeile 17: Zeige Mias Wut subtiler. Ein innerer Monolog oder eine kurze, prägnante Reaktion wäre wirkungsvoller als ein Ausbruch."
+     "Zeile 2: Überarbeite den Dialog. Formuliere die Frage von Mia natürlicher und weniger förmlich.",
+     "Zeile 5: Ersetze 'Digga' durch eine passendere, authentischere Redewendung oder lasse es weg.",
+     "Zeile 10: Baue eine subtile Andeutung der Manipulation durch Jonas vor der Enthüllung ein, um die Überraschung zu verstärken.",
+     "Zeile 17: Gib Jonas eine tiefere, nachvollziehbarere Motivation für seine Lügen. Was genau hat er Angst vor?",
+     "Zeile 23: Reduziere Jonas' Reaktion auf eine weniger theatralische und übertriebene Form.",
+     "Zeile 12 & 18: Vermeide die wiederholte Betonung der Wahrheit durch Mia. Zeige stattdessen, wie die Wahrheit die Situation verändert."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 565.3
+    "dauer_s": 297.7
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.56",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.2",
-   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“",
-   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.37",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
   ],
   "code_fehler": [],
   "code_hinweise": [
    {
     "kriterium": "straffheit",
-    "problem": "1 fast gleiche Zeilen, z. B. „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr.“ / „Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.“"
+    "problem": "Floskel wiederholt: „die hausaufgaben gefälscht“, „das ist nicht“"
    }
   ],
   "maengel": [
    {
     "zeile": 1,
-    "zitat": "Heute lacht niemand mehr über mich!",
+    "zitat": "Heute wird Jonas sein größter Fehler machen.",
     "kriterium": "hook",
-    "problem": "Die Einleitung ist zu schwach und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
     "schwere": "mittel"
    },
    {
-    "zeile": 12,
-    "zitat": "Ihr lacht mich aus, weil ihr Angst habt, dass ich besser bin als ihr. Und das stimmt auch.",
-    "kriterium": "dialog",
-    "problem": "Mias Dialoge sind zu direkt und sagen dem Zuschauer, was er denken soll, anstatt es ihm zu zeigen.",
+    "zeile": 11,
+    "zitat": "Ich wollte nicht, dass sie mich falsch darstellt.",
+    "kriterium": "logik",
+    "problem": "Jonas' Motiv ist unklar. Wenn er wirklich nur seine Beliebtheit schützen wollte, warum hat er dann Mia beschuldigt?",
     "schwere": "leicht"
    },
    {
-    "zeile": 27,
-    "zitat": "Die Klasse ist schockiert. Wer hat jetzt das letzte Wort?",
-    "kriterium": "ende",
-    "problem": "Das Ende ist zu offen und gibt dem Zuschauer keine befriedigende Auflösung.",
-    "schwere": "schwer"
+    "zeile": 23,
+    "zitat": "Ihr denkt, ihr seid so perfekt? Ha!",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt nicht authentisch für einen 17-jährigen und passt nicht zum Charakter von Jonas.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Mia, ich verstehe nicht, warum du das",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und gestelzt. Die Formulierung ist zu förmlich für eine Teenager-Konversation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Digga, was laberst du da, Jonas?",
+    "kriterium": "dialog",
+    "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und wenig authentisch. Es passt nicht zum Gesamtton der Geschichte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Warum hast du mich manipuliert, Jonas?",
+    "kriterium": "konflikt",
+    "problem": "Die Enthüllung der Manipulation durch Lea wirkt abrupt und wenig dramatisch. Es fehlt eine Vorbereitung oder Andeutung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich wollte nicht, dass alle denken, ich sei",
+    "kriterium": "figuren",
+    "problem": "Jonas' Begründung, seine Lügen zu vertuschen, ist schwach und wenig überzeugend. Es fehlt eine tiefere Motivation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Ihr denkt, ihr seid so perfekt? Ha!",
+    "kriterium": "dialog",
+    "problem": "Jonas' Reaktion ist übertrieben und wirkt klischeehaft. Es verstärkt das Bild eines eindimensionalen Bösewichts.",
+    "schwere": "leicht"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Mia wird von Jonas und Lea ausgelacht und verteidigt sich, indem sie eine Präsentation ankündigt.",
-   "wer_ist_verantwortlich": "Jonas und Lea lachen Mia aus.",
-   "motiv": "Jonas und Lea lachen Mia aus, weil sie Angst haben, von ihr überholt zu werden und weil sie sie als Streberin sehen. Mia verteidigt sich, weil sie Respekt möchte.",
-   "wendung": "keine",
-   "offene_fragen": [
-    "Was ist der Inhalt der Präsentation?",
-    "Warum lachen Jonas und Lea Mia aus?",
-    "Warum ist Mia so sicher, dass ihre Präsentation alles ändern wird?"
-   ]
+   "was_ist_passiert": "Jonas hat die Hausaufgaben gefälscht und Mia beschuldigt.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Um seine Beliebtheit zu schützen und zu verhindern, dass seine Lügen auffliegen.",
+   "wendung": "Lea enthüllt, dass Jonas sie manipuliert hat, um Mia zum Schweigen zu bringen.",
+   "offene_fragen": []
   },
-  "zusammenfassung": "Mia, eine Schülerin, wird von ihren Klassenkameraden Jonas und Lea ausgelacht, weil sie vermeintlich besser ist. Mia verteidigt sich und behauptet, sie wolle nicht besser sein, sondern nur Respekt. Sie kündigt eine Präsentation an, die alles ändern wird, und provoziert damit ihre Peiniger, die weiterhin spöttisch reagieren. Die Geschichte endet mit der Frage, wer am Ende das letzte Wort hat.",
+  "zusammenfassung": "Jonas hat die Hausaufgaben gefälscht und Mia beschuldigt, um seine Beliebtheit zu schützen. Als die Wahrheit ans Licht kommt, konfrontieren ihn seine Freunde, und er steht schließlich zu seinen Lügen. Am Ende ermutigt Mia ihn, die Wahrheit zu sagen, und Jonas erkennt, dass Ehrlichkeit der beste Weg ist.",
   "anweisungen": [
-   "Bearbeite die Einleitung, um eine stärkere Einführung in die Geschichte zu geben.",
-   "Arbeite an Mias Dialogen, um sie natürlicher und weniger direkt zu gestalten.",
-   "Finde ein befriedigenderes Ende, das dem Zuschauer eine Auflösung gibt.",
-   "Entwickle die Charaktere von Jonas und Lea, um ihre Motivationen besser zu verstehen.",
-   "Füge mehr Konflikte und Spannung hinzu, um die Geschichte packender zu machen.",
-   "Zeile 2-4: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Anklagen und übertriebene Reaktionen.",
-   "Zeile 15: Ersetze 'Digga' durch eine passendere Formulierung, die zu Jonas' Charakter passt. Vermeide plumpe Unterstellungen.",
-   "Zeile 22: Entferne 'Wallah' oder finde eine natürlichere Formulierung, die nicht anstößig ist.",
-   "Zeile 27-28: Überarbeite das Ende, um es weniger generisch und mehr auf die Handlung bezogen zu gestalten. Vermeide die Frage 'Was hättet ihr gemacht?' und finde eine stärkere Pointe.",
-   "Zeile 4, 12: Vermeide die Wiederholung 'Ihr lacht mich aus, weil ihr Angst habt...'. Finde eine elegantere Formulierung, um Mias Motivation zu erklären.",
-   "Zeile 17: Zeige Mias Wut subtiler. Ein innerer Monolog oder eine kurze, prägnante Reaktion wäre wirkungsvoller als ein Ausbruch."
+   "Verändere die Einleitung, um einen stärkeren Hook zu schaffen.",
+   "Kläre Jonas' Motiv und Handlungen auf, um die Logik der Geschichte zu verbessern.",
+   "Passe den Dialog an, um authentischer zu sein und besser zum Charakter von Jonas zu passen.",
+   "Zeile 2: Überarbeite den Dialog. Formuliere die Frage von Mia natürlicher und weniger förmlich.",
+   "Zeile 5: Ersetze 'Digga' durch eine passendere, authentischere Redewendung oder lasse es weg.",
+   "Zeile 10: Baue eine subtile Andeutung der Manipulation durch Jonas vor der Enthüllung ein, um die Überraschung zu verstärken.",
+   "Zeile 17: Gib Jonas eine tiefere, nachvollziehbarere Motivation für seine Lügen. Was genau hat er Angst vor?",
+   "Zeile 23: Reduziere Jonas' Reaktion auf eine weniger theatralische und übertriebene Form.",
+   "Zeile 12 & 18: Vermeide die wiederholte Betonung der Wahrheit durch Mia. Zeige stattdessen, wie die Wahrheit die Situation verändert."
   ]
  },
- "werkstatt_lauf": "9"
+ "werkstatt_lauf": "13"
 }

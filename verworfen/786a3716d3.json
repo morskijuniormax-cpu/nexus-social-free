@@ -1,29 +1,31 @@
 {
  "saetze": [
-  "Unser WLAN ist tot – und das ist erst der Anfang!",
-  "Was passiert hier gerade? Mein Handy zeigt kein Signal mehr.",
-  "Alle Router sind gleichzeitig ausgefallen! Komplett lost!",
-  "Ich hab gehört, ein Hacker hat alle Router lahmgelegt.",
-  "Endlich mal Stille.",
-  "Spinnst du? Das ist nicht lustig!",
-  "Lea checkt ständig ihr Handy. Ihre Finger fliegen über den Bildschirm.",
-  "Wir müssen zum Treffpunkt! Vielleicht gibt’s da noch Internet.",
-  "Warte, was? Die Karte zeigt, wir müssen da lang.",
-  "Bruder, du hältst die Karte verkehrt rum.",
-  "Wir haben uns verlaufen!",
-  "Cringe.",
-  "Okay, Plan B. Wir fragen jemanden nach dem Weg.",
-  "Aber wer? Alle sind so verwirrt wie wir.",
-  "Das ist alles deine Schuld, Robin!",
-  "Ich hab doch nur das Gerücht gehört.",
-  "Ihr wart so beschäftigt mit euren Handys, dass ihr nicht mal mehr eine Karte lesen könnt. Das musste aufhören.",
-  "Digga, was?",
-  "Ich hab die Router deaktiviert. Ich wollte euch eine Lektion erteilen. Ihr seid zu abhängig von eurer Technik.",
-  "Krank! Das ist ja noch schlimmer als ein Hackerangriff!",
-  "Ohne Spaß jetzt? Warum hast du das gemacht?",
-  "Weil ich euch retten wollte. Ihr hättet sonst nie gemerkt, wie sehr ihr euch verliert, wenn ihr nicht aufpasst.",
-  "Okay, Katze, dann zeig uns mal, wie man das richtig macht!",
-  "Und so führte Kiki die Clique sicher zum Treffpunkt. Wer hätte gedacht, dass eine Katze mehr Ahnung von Karten hat als wir alle zusammen? Folg NEXUS für mehr Storys."
+  "Unser Internet ist weg – und das ist erst der Anfang.",
+  "Bruder, checkt das! Kein Netz, kein Signal, nichts!",
+  "Oh mein Gott, was ist hier los? Das gibt’s doch nicht!",
+  "Vielleicht ist es nur ein kurzer Ausfall. Das passiert doch manchmal.",
+  "Oder jemand hat was angestellt.",
+  "Okay, Leute, wir müssen zum Supermarkt. Da gibt’s bestimmt WLAN.",
+  "Aber was, wenn das nicht nur ein Zufall ist? Vielleicht steckt mehr dahinter.",
+  "Ich hatte neulich ein neues Projekt... aber das ist sicher nicht der Grund.",
+  "Du hast doch was angestellt, Robin.",
+  "Nein, echt nicht! Der Provider ist schuld!",
+  "Ja, der Provider! Oder die Regierung!",
+  "Leute, wir drehen uns im Kreis. Wer kann eine Karte lesen?",
+  "Das hier ist 2024, Nex.",
+  "Wir sind komplett verloren. Was machen wir jetzt?",
+  "Warte, was? Vielleicht haben wir falsch abgebogen.",
+  "(hält Notizbuch hoch) Was ist das denn?",
+  "Das... das ist nichts! Gebt her!",
+  "Huh, was ist da drin? (liest) \"Spieltest: WLAN-Störung simulieren\"?",
+  "Okay, okay. Ich wollte nur das Spiel testen. Es sollte nur für ein paar Straßen das WLAN stören, nicht die ganze Stadt.",
+  "Du hast die Stadt abgestürzt? Das ist ja krass!",
+  "Und jetzt?",
+  "Ich weiß, ich hätte es nicht tun sollen. Ich wollte nur beweisen, dass ich ein guter Programmierer bin.",
+  "Okay, nächste Mission: Ohne Karte zum Supermarkt finden – und ohne Internet!",
+  "Und ohne Aliens!",
+  "Das wird ja immer besser.",
+  "Und ihr? Wärt ihr ohne Technik verloren? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
@@ -34,24 +36,31 @@
   "nex",
   "lea",
   "robin",
-  "robin",
-  "nex",
-  "lea",
   "kiki",
-  "nex",
   "robin",
   "lea",
-  "robin",
-  "kiki",
   "nex",
   "kiki",
   "lea",
   "robin",
   "kiki",
+  "robin",
   "nex",
+  "robin",
+  "lea",
+  "kiki",
+  "robin",
+  "nex",
+  "lea",
+  "kiki",
   "erzaehler"
  ],
  "orte": [
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
   "park",
   "park",
   "park",
@@ -60,22 +69,19 @@
   "park",
   "park",
   "park",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt",
-  "stadt"
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
  ],
  "emotionen": [
   "neutral",
@@ -83,51 +89,53 @@
   "aufgeregt",
   "nervoes",
   "neutral",
-  "wuetend",
   "nervoes",
   "aufgeregt",
   "nervoes",
   "neutral",
+  "wütend",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
   "nervoes",
   "neutral",
-  "neutral",
-  "nervoes",
-  "wuetend",
+  "wütend",
+  "aufgeregt",
   "traurig",
-  "neutral",
-  "neutral",
-  "neutral",
   "aufgeregt",
-  "nervoes",
   "neutral",
+  "traurig",
+  "lacht",
+  "aufgeregt",
   "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "WLAN",
-  "Chaos",
+  "WLAN-Chaos",
+  "Spieltest",
   "Karte",
-  "Katze",
-  "Hacker",
-  "Park",
-  "Stadt",
-  "Gerücht"
+  "Supermarkt",
+  "Wahrheit",
+  "Mission",
+  "Entschuldigung",
+  "Teamwork"
  ],
  "hashtags": [
   "#WLANChaos",
-  "#KarteLesen",
-  "#KikiDieRetterin",
   "#NEXUS",
-  "#TikTokStory",
-  "#Jugendliche",
-  "#Abenteuer",
-  "#TechnikFail"
+  "#Storytime",
+  "#Spieltest",
+  "#KarteLesen",
+  "#SupermarktMission",
+  "#Wahrheit",
+  "#Teamwork"
  ],
- "titel": "Kein WLAN? Katastrophe!",
+ "titel": "Das große WLAN-Chaos",
  "stimmung": "lustig",
- "beschreibung": "Als das WLAN in der ganzen Stadt ausfällt, müssen Nex, Lea, Robin und Kiki zum ersten Mal eine echte Karte lesen. Doch Kiki hat ein Geheimnis.",
+ "beschreibung": "Als das WLAN in der ganzen Stadt ausfällt, gerät die Clique in Panik. Aber die Wahrheit ist noch verrückter als gedacht!",
  "pruef_fehler": [],
- "woerter": 232,
+ "woerter": 237,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -137,358 +145,388 @@
  ],
  "idee": "Die WLAN-Verbindung fällt in der ganzen Stadt aus. Die Clique muss zum ersten Mal eine echte Karte lesen.",
  "kategorie": "Lustig und absurd",
- "plan": "WAHRHEIT: Kiki hat heimlich alle WLAN-Router in der Stadt deaktiviert, weil sie die ständige Ablenkung der Clique durch ihre Handys satt hatte.\n\nMOTIVE:\n- Nex: Will die Gruppe zum Treffpunkt führen, beweist Führung.\n- Lea: Nutzt die Situation für Drama und Aufmerksamkeit.\n- Robin: Versucht verzweifelt, eine Lösung zu finden, und glaubt an Gerüchte.\n- Kiki: Findet menschliche Abhängigkeit von Technik lächerlich und will die Clique „erziehen“.\n\nHOOK: \"Unser WLAN ist tot – und das ist erst der Anfang!\"\n\nKONFLIKT:\n- Nex will die Gruppe sicher zum Treffpunkt bringen.\n- Lea übertreibt die Krise und verbreitet Panik.\n- Robin sucht verzweifelt nach einer technischen Lösung.\n- Kiki genießt das Chaos und gibt keine Hinweise.\n\nHINWEISE:\n- Kiki kommentiert trocken: „Endlich mal Stille.“\n- Robin entdeckt, dass alle Router in der Stadt gleichzeitig ausgefallen sind.\n\nFALSCHE_FAEHRTE: Zuerst verdächtigen sie einen Hackerangriff, weil Robin ein Gerücht über einen „WLAN-Killer“ aufgeschnappt hat.\n\nESKALATION:\n- Die Gruppe verliert sich im Park, weil sie keine Navi-Apps nutzen können.\n- Lea fängt an, über „das Ende der Zivilisation“ zu reden.\n- Robin versucht verzweifelt, eine Karte zu lesen, und führt sie im Kreis.\n\nWENDUNG: Kiki gibt zu, die Router deaktiviert zu haben, und zeigt ihnen ihre selbstgebastelte Karte.\n\nAUFLOESUNG: Kiki: „Ihr wart so beschäftigt mit euren Handys, dass ihr nicht mal mehr eine Karte lesen könnt. Das musste aufhören.“\n\nENDE: Nex lacht und sagt: „Okay, Katze, dann zeig uns mal, wie man das richtig macht!“ – sie folgen Kiki, die sie sicher zum Treffpunkt führt.\n\nSTIMMUNG: lustig\n\nORTE: park, stadt",
+ "plan": "WAHRHEIT: Robin hat heimlich alle WLAN-Router in der Stadt manipuliert, um ein neues Spiel zu testen, das aber einen Fehler hatte.\nMOTIVE: Nex will die Gruppe retten und beweisen, dass sie auch ohne Technik klarkommen. Lea will die Panik nutzen, um eine neue Story zu verbreiten. Robin will das Spiel erfolgreich testen und streitet alles ab. Kiki weiß die Wahrheit und will Robin bloßstellen.\nHOOK: \"Unser Internet ist weg – und das ist erst der Anfang.\"\nKONFLIKT: Nex will die Gruppe zum Supermarkt führen, während Lea behauptet, es sei eine Alien-Invasion.\nHINWEISE: Robin erwähnt \"neues Projekt\", Kiki sagt \"Du hast doch was angestellt, Robin.\"\nFALSCHE_FAEHRTE: Alle verdächtigen den Provider, weil die Stadt komplett betroffen ist.\nESKALATION: Die Gruppe verliert sich im Park, weil sie keine Karte lesen können.\nWENDUNG: Kiki findet Robins Notizbuch mit den Plänen für das Spiel.\nAUFLOESUNG: Robin gesteht: \"Ich wollte nur das Spiel testen, nicht die ganze Stadt lahmlegen!\"\nENDE: Nex lacht und sagt: \"Okay, nächste Mission: Ohne Karte zum Supermarkt finden – und ohne Internet!\"\nSTIMMUNG: lustig\nORTE: stadt, park",
  "id": "786a3716d3",
  "bewertungen": [
   {
    "noten": {
-    "hook": 3,
+    "hook": 5,
     "logik": 6,
     "figuren": 6,
-    "konflikt": 4,
-    "dialog": 6,
-    "wendung": 5,
+    "konflikt": 7,
+    "dialog": 4,
+    "wendung": 6,
     "ende": 6,
-    "straffheit": 6
+    "straffheit": 7
    },
-   "gesamt": 5.22,
+   "gesamt": 5.85,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 3,
+    "hook": 5,
     "logik": 6,
     "figuren": 6,
-    "konflikt": 4,
-    "dialog": 6,
-    "wendung": 5,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
     "ende": 6,
-    "straffheit": 6
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort"
+   ],
    "code_fehler": [],
-   "code_hinweise": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„wild“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
    "maengel": [
     {
      "zeile": 1,
-     "zitat": "Unser WLAN ist tot – und das ist erst der Anfang!",
+     "zitat": "Unser Internet ist weg – und das ist erst der Anfang.",
      "kriterium": "hook",
-     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Vorstellung davon, was passieren wird.",
      "schwere": "mittel"
     },
     {
-     "zeile": 17,
-     "zitat": "Ich hab die Router deaktiviert.",
-     "kriterium": "wendung",
-     "problem": "Die Enthüllung, dass Kiki die Router deaktiviert hat, kommt zu spät in der Geschichte und ist nicht ausreichend vorbereitet.",
-     "schwere": "schwer"
+     "zeile": 14,
+     "zitat": "Wir sind komplett lost! Das ist das Ende!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog von Lea ist übertrieben und unrealistisch.",
+     "schwere": "leicht"
     },
     {
-     "zeile": 24,
-     "zitat": "Und was machen wir jetzt, wenn wir da sind? Ohne WLAN sind wir komplett aufgeschmissen!",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen den Figuren wird nicht ausreichend entwickelt und bleibt surface-level.",
+     "zeile": 27,
+     "zitat": "Ich wollte doch nur beweisen, dass ich ein guter Programmierer bin...",
+     "kriterium": "motiv",
+     "problem": "Robins Motiv ist unklar und nicht nachvollziehbar.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Alle WLAN-Router sind ausgefallen und haben die Freunde in Panik versetzt.",
-    "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Um die Freunde dazu zu bringen, ihre Abhängigkeit von den Handys zu überwinden.",
-    "wendung": "Kiki führt die Clique sicher zum Treffpunkt.",
+    "was_ist_passiert": "Das Internet in der Stadt ist ausgefallen.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte beweisen, dass er ein guter Programmierer ist.",
+    "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Die Freunde Nex, Lea, Robin und Kiki erleben einen Blackout, bei dem alle WLAN-Router ausfallen. Sie geraten in Panik und versuchen, den Ursprung des Problems zu finden. Kiki, die freche Katze mit Fliegerbrille, gesteht schließlich, dass sie die Router deaktiviert hat, um die Freunde dazu zu bringen, ihre Abhängigkeit von den Handys zu überwinden.",
+   "zusammenfassung": "Das Internet in der Stadt ist ausgefallen, was Nex und ihre Freunde in Chaos stürzt. Robin gibt zu, dass er ein Spiel entwickelt hat, das das WLAN stört, und dass er damit die ganze Stadt betroffen hat. Nex und ihre Freunde müssen nun zusammenarbeiten, um das Problem zu lösen.",
    "anweisungen": [
-    "Verstärke den Einstieg, um die Zuschauer von Anfang an zu fesseln.",
-    "Entwickle den Konflikt zwischen den Figuren weiter, um die Geschichte packender zu machen.",
-    "Vorbereite die Enthüllung, dass Kiki die Router deaktiviert hat, besser, indem du Anzeichen oder Hinweise in der Geschichte einbaust.",
-    "Entwickle die Charaktere weiter, um sie authentischer und nachvollziehbarer zu machen.",
-    "Verwende mehr Slang oder umgangssprachliche Ausdrücke im Dialog, um ihn realistischer zu gestalten."
+    "Die Einleitung sollte klarer und interessanter gestaltet werden.",
+    "Der Dialog von Lea sollte realistischer und weniger übertrieben sein.",
+    "Robins Motiv sollte klarer und nachvollziehbarer dargestellt werden.",
+    "Es wäre hilfreich, wenn die Figuren mehr über ihre Pläne und Absichten sprechen würden.",
+    "Es sollte eine klarere Wendung geben, die die Geschichte vorantreibt."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 440.9
+   "dauer_s": 411.9
   },
   {
    "noten": {
     "hook": 6,
     "logik": 4,
     "figuren": 5,
-    "konflikt": 5,
-    "dialog": 4,
-    "wendung": 7,
-    "ende": 6,
-    "straffheit": 5
-   },
-   "gesamt": 5.27,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 6,
-    "logik": 4,
-    "figuren": 5,
-    "konflikt": 5,
-    "dialog": 4,
-    "wendung": 7,
-    "ende": 6,
-    "straffheit": 5
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
-   "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [
-    {
-     "zeile": 2,
-     "Zitat": "Digga, was geht hier ab?",
-     "kriterium": "dialog",
-     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile wirkt schnell abgenutzt.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 7,
-     "Zitat": "Was, wenn das ein Terroranschlag ist?",
-     "kriterium": "logik",
-     "problem": "Die Reaktion ist übertrieben und unpassend für den Kontext. Ein fehlendes WLAN wird nicht als Terroranschlag wahrgenommen.",
-     "schwere": "schwer"
-    },
-    {
-     "zeile": 11,
-     "Zitat": "Wir sind komplett verloren! Wild!",
-     "kriterium": "dialog",
-     "problem": "Die Formulierung 'Wild!' ist unpassend und wirkt aufgesetzt. Der Satz ist unnötig dramatisch.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 17,
-     "Zitat": "Ihr wart so beschäftigt mit euren Handys",
-     "kriterium": "figuren",
-     "problem": "Die Aussage von Kiki wirkt wie eine Moralpredigt und kommt ohne Vorbereitung. Die Figuren haben vorher nicht gezeigt, dass sie *ständig* auf ihren Handys waren.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 22,
-     "Zitat": "Weil ihr alle zu abhängig seid.",
-     "kriterium": "dialog",
-     "problem": "Die Begründung ist platt und unbefriedigend. Es fehlt eine subtilere Andeutung oder eine nachvollziehbarere Motivation für Kiki.",
-     "schwere": "schwer"
-    },
-    {
-     "zeile": 24,
-     "Zitat": "Und was machen wir jetzt, wenn wir da sind?",
-     "kriterium": "straffheit",
-     "problem": "Die Frage ist unnötig und wiederholt die vorherige Sorge um das Fehlen von WLAN. Sie verzögert die Handlung.",
-     "schwere": "leicht"
-    }
-   ],
-   "maengel_unbelegt": [],
-   "verstaendnis": {
-    "was_ist_passiert": "Das WLAN fällt aus und die Gruppe versucht, einen Ort mit Internet zu finden.",
-    "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Die Gruppe ist zu abhängig von ihren Handys.",
-    "wendung": "Kiki hat das WLAN deaktiviert.",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Die Gruppe Nex, Lea, Robin und die Katze Kiki verliert plötzlich das WLAN. Sie vermuten zunächst einen Hackerangriff oder gar einen Terroranschlag, geraten in Panik und verirren sich. Schließlich stellt sich heraus, dass Kiki das WLAN absichtlich deaktiviert hat, um die Abhängigkeit der Gruppe von ihren Handys zu demonstrieren. Am Ende führt Kiki sie zum Treffpunkt, wo sie hoffen, wieder Internet zu haben.",
-   "anweisungen": [
-    "Zeile 2: Ersetze 'Digga, was geht hier ab?' durch eine neutralere Formulierung wie 'Was ist los hier?' oder 'Was passiert hier gerade?'.",
-    "Zeile 7: Entferne die Zeile 'Was, wenn das ein Terroranschlag ist?'. Sie ist übertrieben und lenkt von der eigentlichen Problematik ab.",
-    "Zeile 11: Formuliere 'Wir sind komplett verloren! Wild!' um. Besser: 'Wir haben uns verlaufen!'",
-    "Zeile 17: Gib Kiki einen subtileren Hinweis auf die Abhängigkeit der Gruppe von ihren Handys, bevor sie die Wahrheit enthüllt. Vielleicht eine kurze Beobachtung, wie Lea ständig auf ihr Handy schaut.",
-    "Zeile 22: Gib Kiki eine überzeugendere Motivation für ihre Handlung. Vielleicht hat sie Angst um die Gruppe oder will ihnen eine Lektion erteilen.",
-    "Zeile 24: Entferne die Frage 'Und was machen wir jetzt, wenn wir da sind?'. Die Sorge um das WLAN ist bereits deutlich ausgedrückt."
-   ],
-   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 576.2
-  },
-  {
-   "noten": {
-    "hook": 3,
-    "logik": 6,
-    "figuren": 6,
     "konflikt": 6,
-    "dialog": 6,
-    "wendung": 9,
-    "ende": 6,
-    "straffheit": 6
-   },
-   "gesamt": 6.0,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 3,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 9,
-    "ende": 6,
-    "straffheit": 6
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
-   "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [
-    {
-     "zeile": 1,
-     "zitat": "Unser WLAN ist tot – und das ist erst der Anfang!",
-     "kriterium": "hook",
-     "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 15,
-     "zitat": "Das ist alles deine Schuld, Robin!",
-     "kriterium": "konflikt",
-     "problem": "Der Konflikt zwischen den Figuren ist vorhersehbar und nicht persönlich.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 24,
-     "zitat": "Folg NEXUS für mehr Storys.",
-     "kriterium": "ende",
-     "problem": "Das Outro ist nicht Teil der Geschichte und bricht die Spannung ab.",
-     "schwere": "leicht"
-    }
-   ],
-   "maengel_unbelegt": [],
-   "verstaendnis": {
-    "was_ist_passiert": "Die Gruppe hat das WLAN-Signal verloren und Kiki hat die Router deaktiviert.",
-    "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Um den Gruppenmitgliedern eine Lektion zu erteilen und sie auf ihre Abhängigkeit von Technik aufmerksam zu machen.",
-    "wendung": "Kiki führt die Gruppe zum Treffpunkt.",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Die Gruppe um Nex verliert das WLAN-Signal und gerät in Panik. Sie versuchen, den Weg zum Treffpunkt zu finden, aber Kiki, die Katze, hat die Router absichtlich deaktiviert, um ihnen eine Lektion zu erteilen. Am Ende führt Kiki sie sicher zum Treffpunkt.",
-   "anweisungen": [
-    "Zeile 1: Füge ein interessantes oder spannendes Element hinzu, um das Interesse der Zuschauer zu wecken.",
-    "Zeile 15: Entwickle den Konflikt zwischen den Figuren weiter, um ihn persönlicher und packender zu gestalten.",
-    "Zeile 24: Füge eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um die Geschichte besser abzuschließen.",
-    "Entwickle die Charaktere weiter, um ihre Entscheidungen und Handlungen besser nachvollziehbar zu machen.",
-    "Füge mehr Interaktionen und Dialoge zwischen den Figuren hinzu, um das Geschehen realistischer zu gestalten."
-   ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 413.7
-  },
-  {
-   "noten": {
-    "hook": 6,
-    "logik": 4,
-    "figuren": 5,
-    "konflikt": 4,
-    "dialog": 4,
+    "dialog": 3,
     "wendung": 7,
     "ende": 3,
     "straffheit": 6
    },
-   "gesamt": 4.9,
+   "gesamt": 5.0,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
     "logik": 4,
     "figuren": 5,
-    "konflikt": 4,
+    "konflikt": 6,
     "dialog": 4,
     "wendung": 7,
     "ende": 3,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort"
+   ],
    "code_fehler": [],
-   "code_hinweise": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„wild“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
    "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Was passiert hier gerade?",
+     "Zitat": "Digga, was geht ab? Kein Netz",
      "kriterium": "dialog",
-     "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex' Frage ist klischeehaft.",
-     "schwere": "leicht"
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile wirkt repetitiv.",
+     "schwere": "mittel"
     },
     {
      "zeile": 3,
-     "Zitat": "Alle Router sind gleichzeitig ausgefallen!",
-     "kriterium": "logik",
-     "problem": "Die plötzliche, gleichzeitige Ausfall aller Router wirkt unglaubwürdig und unmotiviert, selbst für eine Geschichte.",
+     "Zitat": "Komplett lost! Die Welt geht unter!",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion ist übertrieben und unrealistisch. Es verstärkt das Klischee der hysterischen Person.",
      "schwere": "mittel"
     },
     {
-     "zeile": 15,
-     "Zitat": "Das ist alles deine Schuld, Robin!",
-     "kriterium": "konflikt",
-     "problem": "Der Streit zwischen Lea und Robin wirkt erzwungen und unpassend. Die Schuldzuweisung ist ohne tieferen Konflikt unbefriedigend.",
+     "zeile": 13,
+     "Zitat": "Das hier ist 2024, Nex.",
+     "kriterium": "dialog",
+     "problem": "Die Bemerkung ist unnötig und dient nicht der Handlung. Sie wirkt wie eine billige Pointe.",
      "schwere": "leicht"
     },
     {
-     "zeile": 17,
-     "Zitat": "Ihr wart so beschäftigt mit euren Handys",
-     "kriterium": "figuren",
-     "problem": "Die Aussage von Kiki ist ein plötzlicher, moralischer Kommentar, der nicht organisch aus ihrer bisherigen Darstellung entsteht. Sie wirkt wie eine Predigt.",
+     "zeile": 23,
+     "Zitat": "Ihr versteht das nicht! Das Spiel",
+     "kriterium": "konflikt",
+     "problem": "Robins Verteidigung wirkt schwach und unentschlossen. Es fehlt an echter Reue oder dem Versuch, die Situation zu erklären.",
      "schwere": "mittel"
     },
     {
-     "zeile": 22,
-     "Zitat": "Weil ich euch retten wollte.",
-     "kriterium": "motiv",
-     "problem": "Das Motiv ist schwach und unzureichend erklärt. Es ist schwer zu glauben, dass Kiki so drastische Maßnahmen ergreifen würde, um seine Freunde zu 'retten'.",
+     "zeile": 26,
+     "Zitat": "Zu spät, Nex. Die Nachrichten",
+     "kriterium": "logik",
+     "problem": "Die Nachrichten sind sofort voll mit Panikmeldungen, obwohl die Störung erst gerade entdeckt wurde. Das ist unplausibel.",
      "schwere": "schwer"
     },
     {
-     "zeile": 24,
-     "Zitat": "Und so führte Kiki die Clique sicher zum Treffpunkt.",
+     "zeile": 30,
+     "Zitat": "Na, das wird ja wild.",
      "kriterium": "ende",
-     "problem": "Das Ende ist abrupt und unbefriedigend. Die Lösung des Problems ist zu einfach und es fehlt eine echte Konsequenz oder Reflexion.",
+     "problem": "Kikis Kommentar ist ein billiger Witz und bietet keine echte Auflösung oder Pointe. Es ist ein schwaches Ende.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Internetverbindung in der Stadt ist ausgefallen.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte ein Spiel testen, um seine Programmierfähigkeiten zu beweisen.",
+    "wendung": "Robin hat die Stadt mit seinem Spiel versehentlich lahmgelegt.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Internetverbindung fällt in der Stadt aus, und Nex, Lea, Robin und Kiki versuchen herauszufinden, was passiert ist. Sie entdecken, dass Robin heimlich ein Spiel getestet hat, das die Störung verursacht hat. Nex organisiert die Gruppe, um gemeinsam eine Lösung zu finden und zum Supermarkt zu gelangen, um Hilfe zu holen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, was geht ab?' durch eine natürlichere Reaktion, die zum Charakter von Nex passt. Vermeide übermäßigen Slang.",
+    "Zeile 3: Reduziere Leas Reaktion. Eine leicht übertriebene, aber nicht hysterische Reaktion wäre glaubwürdiger.",
+    "Zeile 13: Entferne diese Zeile komplett. Sie trägt nichts zur Geschichte bei.",
+    "Zeile 23: Gib Robin eine stärkere Motivation und eine glaubwürdigere Entschuldigung. Zeige, dass er die Konsequenzen seines Handelns versteht.",
+    "Zeile 26: Überarbeite diese Zeile, um die Zeitlinie realistischer zu gestalten. Vielleicht hat sich die Nachricht bereits vor dem Gespräch verbreitet, aber die Reaktion der Bevölkerung ist noch nicht so extrem.",
+    "Zeile 30: Ersetze Kiki's Kommentar durch eine subtile Bemerkung oder eine Handlung, die die Situation zusammenfasst, anstatt einen billigen Witz zu machen. Ein ironischer Blick oder ein Seufzer wären besser."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 567.0
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.1,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Unser Internet ist weg – und das ist erst der Anfang.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Das hier ist 2024, Nex.",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile klingt nicht wie eine echte 16- bis 18-Jährige.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Und ihr? Wärt ihr ohne Technik verloren? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro bricht die Geschichte ab und gibt keine Pointe oder Entscheidung, die nachwirkt.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Alle Router sind gleichzeitig ausgefallen, wodurch die Gruppe keinen Internetzugang mehr hat.",
-    "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Kiki wollte die Gruppe dazu bringen, ihre Technikabhängigkeit zu erkennen.",
-    "wendung": "Kiki gesteht, die Router deaktiviert zu haben, um die Gruppe zu retten.",
+    "was_ist_passiert": "Das Internet ist in der Stadt ausgefallen.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte das Spiel testen, um zu beweisen, dass er ein guter Programmierer ist.",
+    "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Die Gruppe Nex, Lea, Robin und Kiki verliert plötzlich das WLAN. Sie versuchen, zum Treffpunkt zu gelangen, verirren sich aber und geraten in Streit. Kiki gesteht, die Router deaktiviert zu haben, um ihnen eine Lektion über ihre Technikabhängigkeit zu erteilen, und führt sie schließlich zum Ziel.",
+   "zusammenfassung": "Das Internet ist in der Stadt ausgefallen, was Nex und ihre Freunde dazu zwingt, ohne technische Hilfe zum Supermarkt zu gelangen. Robin gibt zu, dass er das WLAN absichtlich gestört hat, um ein Spiel zu testen. Sie machen sich auf den Weg zum Supermarkt, ohne zu wissen, was sie dort erwarten wird.",
    "anweisungen": [
-    "Zeile 3: Ersetze die Aussage über den Routerausfall durch eine konkretere, spannendere Ursache (z.B. ein mysteriöses Signal, das alle Geräte stört).",
-    "Zeile 15: Entferne den Streit zwischen Lea und Robin. Er lenkt von der eigentlichen Handlung ab und wirkt unnatürlich.",
-    "Zeile 17: Lass Kiki ihre Motivation subtiler andeuten. Zeige, wie die Gruppe in der Vergangenheit von ihren Handys abgelenkt wurde, anstatt es direkt zu sagen.",
-    "Zeile 22: Gib Kiki eine überzeugendere Begründung für ihre Aktion. Vielleicht hat sie Angst vor den Konsequenzen ihrer Technikabhängigkeit oder will sie vor einer größeren Gefahr bewahren.",
-    "Zeile 24: Erweitere das Ende. Lass die Gruppe über ihre Technikabhängigkeit nachdenken und eine neue Regel aufstellen, um bewusster mit ihren Geräten umzugehen.",
-    "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Fragen wie 'Was passiert hier gerade?'"
+    "Verändere die Einleitung, um mehr Spannung und Neugierde zu erzeugen.",
+    "Pass auf, dass die Dialoge realistisch klingen und wie echte 16- bis 18-Jährige sprechen.",
+    "Finde eine bessere Art, das Outro zu gestalten, das die Geschichte abschließt und eine Pointe oder Entscheidung enthält, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 404.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Bruder, checkt das! Kein Netz",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Bruder' und die Formulierung wirken nicht authentisch für die Zielgruppe.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Oh mein Gott, was ist hier los?",
+     "Kriterium": "dialog",
+     "problem": "Die Reaktion ist klischeehaft und wenig originell. Es fehlt an Individualität.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Vielleicht ist es nur ein kurzer Ausfall.",
+     "Kriterium": "logik",
+     "problem": "Diese Aussage wirkt in der Situation unpassend, da die Reaktion der anderen Figuren bereits auf ein größeres Problem hindeutet.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Vielleicht steckt mehr dahinter.",
+     "Kriterium": "konflikt",
+     "problem": "Die Andeutung eines tieferliegenden Problems kommt zu früh und wird nicht weiter verfolgt. Es ist eine verpasste Chance für einen spannenderen Handlungsbogen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Das hier ist 2024, Nex.",
+     "Kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und lenkt von der Handlung ab. Sie ist eine billige Art, auf die Abhängigkeit von Technologie anzuspielen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Das... das ist nichts! Gebt her!",
+     "Kriterium": "figuren",
+     "problem": "Robins Reaktion wirkt widersprüchlich und unmotiviert. Warum versteckt er das Notizbuch und reagiert dann so wütend?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und ohne Aliens!",
+     "Kriterium": "dialog",
+     "problem": "Die Zeile ist unpassend und lenkt von der Ernsthaftigkeit der Situation ab. Sie wirkt wie ein billiger Witz.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Und ihr? Wärt ihr ohne Technik verloren?",
+     "Kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist zwar ein Standard-Outro, aber sie passt hier nicht gut zur Handlung. Es fehlt eine stärkere Auflösung des Konflikts.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Das Internet ist in der Stadt ausgefallen.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte ein Spiel testen, das das WLAN in einigen Straßen stören sollte, um seine Programmierfähigkeiten zu demonstrieren.",
+    "wendung": "Robin hat die Stadt abgestürzt, nicht nur ein paar Straßen.",
+    "offene_fragen": [
+     "Warum hat Robin das Spiel ohne Genehmigung getestet?",
+     "Wie genau funktioniert das Spiel, das das WLAN stört?"
+    ]
+   },
+   "zusammenfassung": "Ein Internetausfall stürzt eine Gruppe von Teenagern in Panik, als sie feststellen, dass sie ohne Internet hilflos sind. Es stellt sich heraus, dass Robin, ein begabter Programmierer, das Problem durch einen fehlgeschlagenen Spieltest verursacht hat. Die Gruppe muss nun ohne Karte und Internet zum Supermarkt navigieren, um WLAN zu bekommen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Bruder, checkt das!' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+    "Zeile 4: Entferne die Zeile oder ersetze sie durch eine realistischere Reaktion, die besser zur Situation passt.",
+    "Zeile 7: Entwickle die Andeutung eines tieferliegenden Problems weiter. Füge einen kurzen Hinweis auf eine mögliche Verschwörung hinzu.",
+    "Zeile 13: Entferne die Zeile. Sie ist unnötig und lenkt ab.",
+    "Zeile 17: Gib Robin einen plausibleren Grund, das Notizbuch zu verstecken und wütend zu reagieren. Vielleicht hat er Angst vor den Konsequenzen.",
+    "Zeile 24: Entferne die Zeile mit den Aliens. Sie passt nicht zum Ton der Geschichte.",
+    "Zeile 26: Formuliere die Frage an die Zuschauer um, um sie besser an die Handlung anzupassen. Zum Beispiel: 'Wie würdet ihr vorgehen, wenn plötzlich alles ausfällt?'"
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 566.2
+   "dauer_s": 594.4
   }
  ],
- "dauer_s": 2039.4,
+ "dauer_s": 1948.4,
  "versuch": 2,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 461.8,
-  "dialog_s": 801.0,
-  "lektorat_s": 556.8,
+  "plan_s": 355.0,
+  "dialog_s": 760.9,
+  "lektorat_s": 577.4,
   "wiederholungen_entfernt": 0,
   "erweitert": true,
-  "ueberarbeitung_s": 1208.4,
+  "ueberarbeitung_s": 1195.4,
   "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
  },
  "bewertung": {
   "noten": {
    "hook": 4.5,
-   "logik": 5.0,
+   "logik": 6.0,
    "figuren": 5.5,
-   "konflikt": 5.0,
-   "dialog": 5.0,
-   "wendung": 8.0,
-   "ende": 4.5,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 6.0,
+   "ende": 3.5,
    "straffheit": 6.0
   },
-  "gesamt": 5.45,
+  "gesamt": 5.23,
   "bestanden": false,
   "entscheidung": "ueberarbeiten",
   "kombiniert": true,
@@ -500,12 +538,12 @@
      "logik": 6,
      "figuren": 6,
      "konflikt": 6,
-     "dialog": 6,
-     "wendung": 9,
-     "ende": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
      "straffheit": 6
     },
-    "gesamt": 6.0,
+    "gesamt": 5.1,
     "bestanden": false,
     "entscheidung": "ueberarbeiten",
     "modell_noten": {
@@ -513,9 +551,9 @@
      "logik": 6,
      "figuren": 6,
      "konflikt": 6,
-     "dialog": 6,
-     "wendung": 9,
-     "ende": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
@@ -525,67 +563,65 @@
     "maengel": [
      {
       "zeile": 1,
-      "zitat": "Unser WLAN ist tot – und das ist erst der Anfang!",
+      "zitat": "Unser Internet ist weg – und das ist erst der Anfang.",
       "kriterium": "hook",
-      "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
       "schwere": "mittel"
      },
      {
-      "zeile": 15,
-      "zitat": "Das ist alles deine Schuld, Robin!",
-      "kriterium": "konflikt",
-      "problem": "Der Konflikt zwischen den Figuren ist vorhersehbar und nicht persönlich.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 24,
-      "zitat": "Folg NEXUS für mehr Storys.",
-      "kriterium": "ende",
-      "problem": "Das Outro ist nicht Teil der Geschichte und bricht die Spannung ab.",
+      "zeile": 14,
+      "zitat": "Das hier ist 2024, Nex.",
+      "kriterium": "dialog",
+      "problem": "Diese Zeile klingt nicht wie eine echte 16- bis 18-Jährige.",
       "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Und ihr? Wärt ihr ohne Technik verloren? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Outro bricht die Geschichte ab und gibt keine Pointe oder Entscheidung, die nachwirkt.",
+      "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Die Gruppe hat das WLAN-Signal verloren und Kiki hat die Router deaktiviert.",
-     "wer_ist_verantwortlich": "Kiki",
-     "motiv": "Um den Gruppenmitgliedern eine Lektion zu erteilen und sie auf ihre Abhängigkeit von Technik aufmerksam zu machen.",
-     "wendung": "Kiki führt die Gruppe zum Treffpunkt.",
+     "was_ist_passiert": "Das Internet ist in der Stadt ausgefallen.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte das Spiel testen, um zu beweisen, dass er ein guter Programmierer ist.",
+     "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Die Gruppe um Nex verliert das WLAN-Signal und gerät in Panik. Sie versuchen, den Weg zum Treffpunkt zu finden, aber Kiki, die Katze, hat die Router absichtlich deaktiviert, um ihnen eine Lektion zu erteilen. Am Ende führt Kiki sie sicher zum Treffpunkt.",
+    "zusammenfassung": "Das Internet ist in der Stadt ausgefallen, was Nex und ihre Freunde dazu zwingt, ohne technische Hilfe zum Supermarkt zu gelangen. Robin gibt zu, dass er das WLAN absichtlich gestört hat, um ein Spiel zu testen. Sie machen sich auf den Weg zum Supermarkt, ohne zu wissen, was sie dort erwarten wird.",
     "anweisungen": [
-     "Zeile 1: Füge ein interessantes oder spannendes Element hinzu, um das Interesse der Zuschauer zu wecken.",
-     "Zeile 15: Entwickle den Konflikt zwischen den Figuren weiter, um ihn persönlicher und packender zu gestalten.",
-     "Zeile 24: Füge eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um die Geschichte besser abzuschließen.",
-     "Entwickle die Charaktere weiter, um ihre Entscheidungen und Handlungen besser nachvollziehbar zu machen.",
-     "Füge mehr Interaktionen und Dialoge zwischen den Figuren hinzu, um das Geschehen realistischer zu gestalten."
+     "Verändere die Einleitung, um mehr Spannung und Neugierde zu erzeugen.",
+     "Pass auf, dass die Dialoge realistisch klingen und wie echte 16- bis 18-Jährige sprechen.",
+     "Finde eine bessere Art, das Outro zu gestalten, das die Geschichte abschließt und eine Pointe oder Entscheidung enthält, die nachwirkt."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 413.7
+    "dauer_s": 404.5
    },
    {
     "noten": {
      "hook": 6,
-     "logik": 4,
+     "logik": 6,
      "figuren": 5,
-     "konflikt": 4,
+     "konflikt": 5,
      "dialog": 4,
-     "wendung": 7,
-     "ende": 3,
+     "wendung": 6,
+     "ende": 4,
      "straffheit": 6
     },
-    "gesamt": 4.9,
+    "gesamt": 5.37,
     "bestanden": false,
-    "entscheidung": "verworfen",
+    "entscheidung": "ueberarbeiten",
     "modell_noten": {
      "hook": 6,
-     "logik": 4,
+     "logik": 6,
      "figuren": 5,
-     "konflikt": 4,
+     "konflikt": 5,
      "dialog": 4,
-     "wendung": 7,
-     "ende": 3,
+     "wendung": 6,
+     "ende": 4,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
@@ -595,160 +631,194 @@
     "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Was passiert hier gerade?",
-      "kriterium": "dialog",
-      "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex' Frage ist klischeehaft.",
-      "schwere": "leicht"
+      "Zitat": "Bruder, checkt das! Kein Netz",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Bruder' und die Formulierung wirken nicht authentisch für die Zielgruppe.",
+      "Schwere": "leicht"
      },
      {
       "zeile": 3,
-      "Zitat": "Alle Router sind gleichzeitig ausgefallen!",
-      "kriterium": "logik",
-      "problem": "Die plötzliche, gleichzeitige Ausfall aller Router wirkt unglaubwürdig und unmotiviert, selbst für eine Geschichte.",
-      "schwere": "mittel"
+      "Zitat": "Oh mein Gott, was ist hier los?",
+      "Kriterium": "dialog",
+      "problem": "Die Reaktion ist klischeehaft und wenig originell. Es fehlt an Individualität.",
+      "Schwere": "leicht"
      },
      {
-      "zeile": 15,
-      "Zitat": "Das ist alles deine Schuld, Robin!",
-      "kriterium": "konflikt",
-      "problem": "Der Streit zwischen Lea und Robin wirkt erzwungen und unpassend. Die Schuldzuweisung ist ohne tieferen Konflikt unbefriedigend.",
-      "schwere": "leicht"
+      "zeile": 4,
+      "Zitat": "Vielleicht ist es nur ein kurzer Ausfall.",
+      "Kriterium": "logik",
+      "problem": "Diese Aussage wirkt in der Situation unpassend, da die Reaktion der anderen Figuren bereits auf ein größeres Problem hindeutet.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Vielleicht steckt mehr dahinter.",
+      "Kriterium": "konflikt",
+      "problem": "Die Andeutung eines tieferliegenden Problems kommt zu früh und wird nicht weiter verfolgt. Es ist eine verpasste Chance für einen spannenderen Handlungsbogen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Das hier ist 2024, Nex.",
+      "Kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und lenkt von der Handlung ab. Sie ist eine billige Art, auf die Abhängigkeit von Technologie anzuspielen.",
+      "Schwere": "leicht"
      },
      {
       "zeile": 17,
-      "Zitat": "Ihr wart so beschäftigt mit euren Handys",
-      "kriterium": "figuren",
-      "problem": "Die Aussage von Kiki ist ein plötzlicher, moralischer Kommentar, der nicht organisch aus ihrer bisherigen Darstellung entsteht. Sie wirkt wie eine Predigt.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 22,
-      "Zitat": "Weil ich euch retten wollte.",
-      "kriterium": "motiv",
-      "problem": "Das Motiv ist schwach und unzureichend erklärt. Es ist schwer zu glauben, dass Kiki so drastische Maßnahmen ergreifen würde, um seine Freunde zu 'retten'.",
-      "schwere": "schwer"
+      "Zitat": "Das... das ist nichts! Gebt her!",
+      "Kriterium": "figuren",
+      "problem": "Robins Reaktion wirkt widersprüchlich und unmotiviert. Warum versteckt er das Notizbuch und reagiert dann so wütend?",
+      "Schwere": "mittel"
      },
      {
       "zeile": 24,
-      "Zitat": "Und so führte Kiki die Clique sicher zum Treffpunkt.",
-      "kriterium": "ende",
-      "problem": "Das Ende ist abrupt und unbefriedigend. Die Lösung des Problems ist zu einfach und es fehlt eine echte Konsequenz oder Reflexion.",
-      "schwere": "mittel"
+      "Zitat": "Und ohne Aliens!",
+      "Kriterium": "dialog",
+      "problem": "Die Zeile ist unpassend und lenkt von der Ernsthaftigkeit der Situation ab. Sie wirkt wie ein billiger Witz.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Und ihr? Wärt ihr ohne Technik verloren?",
+      "Kriterium": "ende",
+      "problem": "Die Frage an die Zuschauer ist zwar ein Standard-Outro, aber sie passt hier nicht gut zur Handlung. Es fehlt eine stärkere Auflösung des Konflikts.",
+      "Schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Alle Router sind gleichzeitig ausgefallen, wodurch die Gruppe keinen Internetzugang mehr hat.",
-     "wer_ist_verantwortlich": "Kiki",
-     "motiv": "Kiki wollte die Gruppe dazu bringen, ihre Technikabhängigkeit zu erkennen.",
-     "wendung": "Kiki gesteht, die Router deaktiviert zu haben, um die Gruppe zu retten.",
-     "offene_fragen": []
+     "was_ist_passiert": "Das Internet ist in der Stadt ausgefallen.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte ein Spiel testen, das das WLAN in einigen Straßen stören sollte, um seine Programmierfähigkeiten zu demonstrieren.",
+     "wendung": "Robin hat die Stadt abgestürzt, nicht nur ein paar Straßen.",
+     "offene_fragen": [
+      "Warum hat Robin das Spiel ohne Genehmigung getestet?",
+      "Wie genau funktioniert das Spiel, das das WLAN stört?"
+     ]
     },
-    "zusammenfassung": "Die Gruppe Nex, Lea, Robin und Kiki verliert plötzlich das WLAN. Sie versuchen, zum Treffpunkt zu gelangen, verirren sich aber und geraten in Streit. Kiki gesteht, die Router deaktiviert zu haben, um ihnen eine Lektion über ihre Technikabhängigkeit zu erteilen, und führt sie schließlich zum Ziel.",
+    "zusammenfassung": "Ein Internetausfall stürzt eine Gruppe von Teenagern in Panik, als sie feststellen, dass sie ohne Internet hilflos sind. Es stellt sich heraus, dass Robin, ein begabter Programmierer, das Problem durch einen fehlgeschlagenen Spieltest verursacht hat. Die Gruppe muss nun ohne Karte und Internet zum Supermarkt navigieren, um WLAN zu bekommen.",
     "anweisungen": [
-     "Zeile 3: Ersetze die Aussage über den Routerausfall durch eine konkretere, spannendere Ursache (z.B. ein mysteriöses Signal, das alle Geräte stört).",
-     "Zeile 15: Entferne den Streit zwischen Lea und Robin. Er lenkt von der eigentlichen Handlung ab und wirkt unnatürlich.",
-     "Zeile 17: Lass Kiki ihre Motivation subtiler andeuten. Zeige, wie die Gruppe in der Vergangenheit von ihren Handys abgelenkt wurde, anstatt es direkt zu sagen.",
-     "Zeile 22: Gib Kiki eine überzeugendere Begründung für ihre Aktion. Vielleicht hat sie Angst vor den Konsequenzen ihrer Technikabhängigkeit oder will sie vor einer größeren Gefahr bewahren.",
-     "Zeile 24: Erweitere das Ende. Lass die Gruppe über ihre Technikabhängigkeit nachdenken und eine neue Regel aufstellen, um bewusster mit ihren Geräten umzugehen.",
-     "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Fragen wie 'Was passiert hier gerade?'"
+     "Zeile 2: Ersetze 'Bruder, checkt das!' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+     "Zeile 4: Entferne die Zeile oder ersetze sie durch eine realistischere Reaktion, die besser zur Situation passt.",
+     "Zeile 7: Entwickle die Andeutung eines tieferliegenden Problems weiter. Füge einen kurzen Hinweis auf eine mögliche Verschwörung hinzu.",
+     "Zeile 13: Entferne die Zeile. Sie ist unnötig und lenkt ab.",
+     "Zeile 17: Gib Robin einen plausibleren Grund, das Notizbuch zu verstecken und wütend zu reagieren. Vielleicht hat er Angst vor den Konsequenzen.",
+     "Zeile 24: Entferne die Zeile mit den Aliens. Sie passt nicht zum Ton der Geschichte.",
+     "Zeile 26: Formuliere die Frage an die Zuschauer um, um sie besser an die Handlung anzupassen. Zum Beispiel: 'Wie würdet ihr vorgehen, wenn plötzlich alles ausfällt?'"
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 566.2
+    "dauer_s": 594.4
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.0",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.1",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.37"
   ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
     "zeile": 1,
-    "zitat": "Unser WLAN ist tot – und das ist erst der Anfang!",
+    "zitat": "Unser Internet ist weg – und das ist erst der Anfang.",
     "kriterium": "hook",
-    "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
     "schwere": "mittel"
    },
    {
-    "zeile": 15,
-    "zitat": "Das ist alles deine Schuld, Robin!",
-    "kriterium": "konflikt",
-    "problem": "Der Konflikt zwischen den Figuren ist vorhersehbar und nicht persönlich.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 24,
-    "zitat": "Folg NEXUS für mehr Storys.",
-    "kriterium": "ende",
-    "problem": "Das Outro ist nicht Teil der Geschichte und bricht die Spannung ab.",
+    "zeile": 14,
+    "zitat": "Das hier ist 2024, Nex.",
+    "kriterium": "dialog",
+    "problem": "Diese Zeile klingt nicht wie eine echte 16- bis 18-Jährige.",
     "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Und ihr? Wärt ihr ohne Technik verloren? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Outro bricht die Geschichte ab und gibt keine Pointe oder Entscheidung, die nachwirkt.",
+    "schwere": "mittel"
    },
    {
     "zeile": 2,
-    "Zitat": "Was passiert hier gerade?",
-    "kriterium": "dialog",
-    "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex' Frage ist klischeehaft.",
-    "schwere": "leicht"
+    "Zitat": "Bruder, checkt das! Kein Netz",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Bruder' und die Formulierung wirken nicht authentisch für die Zielgruppe.",
+    "Schwere": "leicht"
    },
    {
     "zeile": 3,
-    "Zitat": "Alle Router sind gleichzeitig ausgefallen!",
-    "kriterium": "logik",
-    "problem": "Die plötzliche, gleichzeitige Ausfall aller Router wirkt unglaubwürdig und unmotiviert, selbst für eine Geschichte.",
-    "schwere": "mittel"
+    "Zitat": "Oh mein Gott, was ist hier los?",
+    "Kriterium": "dialog",
+    "problem": "Die Reaktion ist klischeehaft und wenig originell. Es fehlt an Individualität.",
+    "Schwere": "leicht"
    },
    {
-    "zeile": 15,
-    "Zitat": "Das ist alles deine Schuld, Robin!",
-    "kriterium": "konflikt",
-    "problem": "Der Streit zwischen Lea und Robin wirkt erzwungen und unpassend. Die Schuldzuweisung ist ohne tieferen Konflikt unbefriedigend.",
-    "schwere": "leicht"
+    "zeile": 4,
+    "Zitat": "Vielleicht ist es nur ein kurzer Ausfall.",
+    "Kriterium": "logik",
+    "problem": "Diese Aussage wirkt in der Situation unpassend, da die Reaktion der anderen Figuren bereits auf ein größeres Problem hindeutet.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Vielleicht steckt mehr dahinter.",
+    "Kriterium": "konflikt",
+    "problem": "Die Andeutung eines tieferliegenden Problems kommt zu früh und wird nicht weiter verfolgt. Es ist eine verpasste Chance für einen spannenderen Handlungsbogen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Das hier ist 2024, Nex.",
+    "Kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und lenkt von der Handlung ab. Sie ist eine billige Art, auf die Abhängigkeit von Technologie anzuspielen.",
+    "Schwere": "leicht"
    },
    {
     "zeile": 17,
-    "Zitat": "Ihr wart so beschäftigt mit euren Handys",
-    "kriterium": "figuren",
-    "problem": "Die Aussage von Kiki ist ein plötzlicher, moralischer Kommentar, der nicht organisch aus ihrer bisherigen Darstellung entsteht. Sie wirkt wie eine Predigt.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 22,
-    "Zitat": "Weil ich euch retten wollte.",
-    "kriterium": "motiv",
-    "problem": "Das Motiv ist schwach und unzureichend erklärt. Es ist schwer zu glauben, dass Kiki so drastische Maßnahmen ergreifen würde, um seine Freunde zu 'retten'.",
-    "schwere": "schwer"
+    "Zitat": "Das... das ist nichts! Gebt her!",
+    "Kriterium": "figuren",
+    "problem": "Robins Reaktion wirkt widersprüchlich und unmotiviert. Warum versteckt er das Notizbuch und reagiert dann so wütend?",
+    "Schwere": "mittel"
    },
    {
     "zeile": 24,
-    "Zitat": "Und so führte Kiki die Clique sicher zum Treffpunkt.",
-    "kriterium": "ende",
-    "problem": "Das Ende ist abrupt und unbefriedigend. Die Lösung des Problems ist zu einfach und es fehlt eine echte Konsequenz oder Reflexion.",
-    "schwere": "mittel"
+    "Zitat": "Und ohne Aliens!",
+    "Kriterium": "dialog",
+    "problem": "Die Zeile ist unpassend und lenkt von der Ernsthaftigkeit der Situation ab. Sie wirkt wie ein billiger Witz.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Und ihr? Wärt ihr ohne Technik verloren?",
+    "Kriterium": "ende",
+    "problem": "Die Frage an die Zuschauer ist zwar ein Standard-Outro, aber sie passt hier nicht gut zur Handlung. Es fehlt eine stärkere Auflösung des Konflikts.",
+    "Schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Alle Router sind gleichzeitig ausgefallen, wodurch die Gruppe keinen Internetzugang mehr hat.",
-   "wer_ist_verantwortlich": "Kiki",
-   "motiv": "Kiki wollte die Gruppe dazu bringen, ihre Technikabhängigkeit zu erkennen.",
-   "wendung": "Kiki gesteht, die Router deaktiviert zu haben, um die Gruppe zu retten.",
-   "offene_fragen": []
+   "was_ist_passiert": "Das Internet ist in der Stadt ausgefallen.",
+   "wer_ist_verantwortlich": "Robin",
+   "motiv": "Robin wollte ein Spiel testen, das das WLAN in einigen Straßen stören sollte, um seine Programmierfähigkeiten zu demonstrieren.",
+   "wendung": "Robin hat die Stadt abgestürzt, nicht nur ein paar Straßen.",
+   "offene_fragen": [
+    "Warum hat Robin das Spiel ohne Genehmigung getestet?",
+    "Wie genau funktioniert das Spiel, das das WLAN stört?"
+   ]
   },
-  "zusammenfassung": "Die Gruppe Nex, Lea, Robin und Kiki verliert plötzlich das WLAN. Sie versuchen, zum Treffpunkt zu gelangen, verirren sich aber und geraten in Streit. Kiki gesteht, die Router deaktiviert zu haben, um ihnen eine Lektion über ihre Technikabhängigkeit zu erteilen, und führt sie schließlich zum Ziel.",
+  "zusammenfassung": "Ein Internetausfall stürzt eine Gruppe von Teenagern in Panik, als sie feststellen, dass sie ohne Internet hilflos sind. Es stellt sich heraus, dass Robin, ein begabter Programmierer, das Problem durch einen fehlgeschlagenen Spieltest verursacht hat. Die Gruppe muss nun ohne Karte und Internet zum Supermarkt navigieren, um WLAN zu bekommen.",
   "anweisungen": [
-   "Zeile 1: Füge ein interessantes oder spannendes Element hinzu, um das Interesse der Zuschauer zu wecken.",
-   "Zeile 15: Entwickle den Konflikt zwischen den Figuren weiter, um ihn persönlicher und packender zu gestalten.",
-   "Zeile 24: Füge eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um die Geschichte besser abzuschließen.",
-   "Entwickle die Charaktere weiter, um ihre Entscheidungen und Handlungen besser nachvollziehbar zu machen.",
-   "Füge mehr Interaktionen und Dialoge zwischen den Figuren hinzu, um das Geschehen realistischer zu gestalten.",
-   "Zeile 3: Ersetze die Aussage über den Routerausfall durch eine konkretere, spannendere Ursache (z.B. ein mysteriöses Signal, das alle Geräte stört).",
-   "Zeile 15: Entferne den Streit zwischen Lea und Robin. Er lenkt von der eigentlichen Handlung ab und wirkt unnatürlich.",
-   "Zeile 17: Lass Kiki ihre Motivation subtiler andeuten. Zeige, wie die Gruppe in der Vergangenheit von ihren Handys abgelenkt wurde, anstatt es direkt zu sagen.",
-   "Zeile 22: Gib Kiki eine überzeugendere Begründung für ihre Aktion. Vielleicht hat sie Angst vor den Konsequenzen ihrer Technikabhängigkeit oder will sie vor einer größeren Gefahr bewahren.",
-   "Zeile 24: Erweitere das Ende. Lass die Gruppe über ihre Technikabhängigkeit nachdenken und eine neue Regel aufstellen, um bewusster mit ihren Geräten umzugehen.",
-   "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Fragen wie 'Was passiert hier gerade?'"
+   "Verändere die Einleitung, um mehr Spannung und Neugierde zu erzeugen.",
+   "Pass auf, dass die Dialoge realistisch klingen und wie echte 16- bis 18-Jährige sprechen.",
+   "Finde eine bessere Art, das Outro zu gestalten, das die Geschichte abschließt und eine Pointe oder Entscheidung enthält, die nachwirkt.",
+   "Zeile 2: Ersetze 'Bruder, checkt das!' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+   "Zeile 4: Entferne die Zeile oder ersetze sie durch eine realistischere Reaktion, die besser zur Situation passt.",
+   "Zeile 7: Entwickle die Andeutung eines tieferliegenden Problems weiter. Füge einen kurzen Hinweis auf eine mögliche Verschwörung hinzu.",
+   "Zeile 13: Entferne die Zeile. Sie ist unnötig und lenkt ab.",
+   "Zeile 17: Gib Robin einen plausibleren Grund, das Notizbuch zu verstecken und wütend zu reagieren. Vielleicht hat er Angst vor den Konsequenzen.",
+   "Zeile 24: Entferne die Zeile mit den Aliens. Sie passt nicht zum Ton der Geschichte.",
+   "Zeile 26: Formuliere die Frage an die Zuschauer um, um sie besser an die Handlung anzupassen. Zum Beispiel: 'Wie würdet ihr vorgehen, wenn plötzlich alles ausfällt?'"
   ]
  },
- "werkstatt_lauf": "11"
+ "werkstatt_lauf": "13"
 }
