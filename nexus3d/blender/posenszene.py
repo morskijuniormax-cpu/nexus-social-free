@@ -34,7 +34,7 @@ ABLAUF = [
     (3.0, "zeigen", "freude", "halbnah"),
     (4.2, "haende_hoch_schock", "schock", "nah"),
     (5.2, "jubeln", "begeistert", "halbnah"),
-    (6.6, "drehen_umschauen", "skeptisch", "nah"),
+    (6.6, "drehen_umschauen", "skeptisch", "halbnah"),
     (7.4, "rennen", "freude", "verfolgung"),
 ]
 ENDE = 9.0
@@ -48,6 +48,8 @@ kopf_z = (hy_figur.Z_SHOULDER + 0.05 + 0.13 + hy_figur.HEAD_H / 2) * g
 W = hy_welten.WELTEN["schulhof"](["nex"], {"nex": kopf_z})
 mx, my = W["mitte"]
 richtung = math.radians(90)          # läuft von links nach rechts (Blick nach +X)
+ZUR_KAMERA = math.radians(25)        # beim Stehen/Gestikulieren dreht sich Nex zu Dreiviertel zur Kamera (-Y-Seite)
+DREH_S = 0.45                        # Dauer der Körperdrehung beim Anhalten/Loslaufen
 start = Vector((mx - 2.2, my - 0.6, 0.0))
 F = hy_figur.baue("nex", FIG["nex"], ort=tuple(start), yaw=richtung, groesse=g)
 basis = HP.Basis(F)
@@ -91,27 +93,48 @@ spur = HP.P.Spur([(s, c) for s, c, *_ in ABLAUF], ueberblendung=UEB)
 glatt_cam = None
 
 
+def blick_bei(t):
+    """Körperrichtung: beim Gehen/Rennen in Laufrichtung, sonst zur Kamera gedreht; weiche Drehung an Wechseln."""
+    i = max(k for k, (s, *_ ) in enumerate(ABLAUF) if s <= t)
+    s, clip = ABLAUF[i][0], ABLAUF[i][1]
+    ziel = richtung if clip in ("gehen", "rennen") else ZUR_KAMERA
+    if i == 0:
+        return ziel
+    vorher = richtung if ABLAUF[i - 1][1] in ("gehen", "rennen") else ZUR_KAMERA
+    dauer = DREH_S if clip not in ("gehen", "rennen") else 0.3
+    w = HP.P._ease_in_out(min(1.0, (t - s) / dauer))
+    return vorher + (ziel - vorher) * w
+
+
 def figur_pos(t):
     v = vorwaerts_bis(t) * HP.LEG_H * g
     return start + Vector((math.sin(richtung), -math.cos(richtung), 0)) * v
 
 
+def _richtung(yaw):
+    return Vector((math.sin(yaw), -math.cos(yaw), 0))
+
+
 def kamera_setzen(t, modus, pos):
+    """Verfolgung: seitlich-vorn zur Laufrichtung (Gesicht im Dreiviertel-Profil).
+    Halbnah/nah: vor dem Gesicht, leicht von der linken Körperseite, damit Gesten (rechter Arm) das Gesicht nicht verdecken."""
     global glatt_cam
-    vor = Vector((math.sin(richtung), -math.cos(richtung), 0))
-    seite = Vector((math.cos(richtung), math.sin(richtung), 0))   # rechts der Laufrichtung = zur Kamera hin (-Y-Seite)
+    vor = _richtung(richtung)
+    seite = Vector((math.cos(richtung), math.sin(richtung), 0))
     if modus == "verfolgung":
-        ziel = pos + Vector((0, 0, kopf_z * 0.55))
-        loc = pos + seite * -3.6 + vor * 0.9 + Vector((0, 0, kopf_z * 0.75))
+        ziel = pos + vor * 0.35 + Vector((0, 0, kopf_z * 0.55))
+        loc = pos + seite * -3.4 + vor * 1.9 + Vector((0, 0, kopf_z * 0.7))
         lens = 32
-    elif modus == "halbnah":
-        ziel = pos + Vector((0, 0, kopf_z * 0.7))
-        loc = pos + seite * -2.4 + vor * 0.9 + Vector((0, 0, kopf_z * 0.8))
-        lens = 45
-    else:  # nah
-        ziel = pos + Vector((0, 0, kopf_z * 0.88))
-        loc = pos + seite * -1.5 + vor * 0.7 + Vector((0, 0, kopf_z * 0.9))
-        lens = 55
+    else:
+        blick = _richtung(ZUR_KAMERA + math.radians(22))   # 22° zu Nex' linker Seite (Gesicht frei bei Gesten mit rechts)
+        if modus == "halbnah":
+            ziel = pos + Vector((0, 0, kopf_z * 0.62))
+            loc = pos + blick * 3.3 + Vector((0, 0, kopf_z * 0.78))
+            lens = 40
+        else:  # nah
+            ziel = pos + Vector((0, 0, kopf_z * 0.82))
+            loc = pos + blick * 2.3 + Vector((0, 0, kopf_z * 0.88))
+            lens = 45
     # weiche Verfolgung innerhalb einer Einstellung, harter Schnitt beim Moduswechsel
     if glatt_cam is None or glatt_cam[0] != modus:
         glatt_cam = (modus, loc.copy())
@@ -134,6 +157,8 @@ for i in range(0, BIS):
     p = spur.bei(t)
     p["wurzel_vor"] = 0.0
     basis.loc = pos.copy()
+    basis.yaw = blick_bei(t)
+    F["root"].rotation_euler.z = basis.yaw
     HP.anwenden(F, p, basis, mit_vorwaerts=False)
     # Mimik: 0,2 s weich in die neue Mimik
     neu = HP.mimik_werte(mim)
