@@ -1,0 +1,50 @@
+name: NEXUS Inbox Dev – Code in nexus-universe einspielen
+
+# Wie nexus-inbox.yml, aber nur für den Entwicklungs-Branch "nexus-universe".
+# main und die tägliche Pipeline werden davon nicht berührt.
+
+on:
+  push:
+    branches: [nexus-universe]
+    paths: [".nexus-inbox/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paket prüfen und einspielen
+        run: |
+          set -euo pipefail
+          f=.nexus-inbox/payload.b64
+          if [ ! -f "$f" ]; then echo "Kein Paket."; exit 0; fi
+          base64 -d "$f" > /tmp/pk.txz
+          sha256sum /tmp/pk.txz
+          tar -tJf /tmp/pk.txz > /tmp/list.txt
+          if grep -E '(^/|\.\./)' /tmp/list.txt; then echo "::error::Unerlaubter Pfad"; exit 1; fi
+          if grep -vE '^(\./)?$|^(\./)?(nexus3d|nexus|tests|docs|_nexus)(/|$)|^(\./)?(README\.md|requirements\.txt|\.gitignore)$' /tmp/list.txt; then
+            echo "::error::Paket enthält Pfade außerhalb der erlaubten Bereiche"; exit 1
+          fi
+          mkdir -p /tmp/pk && tar -xJf /tmp/pk.txz -C /tmp/pk
+          msg="$(cat /tmp/pk/_nexus/message 2>/dev/null || echo 'NEXUS Universe: Code-Update')"
+          # Optional: Liste zu löschender Dateien (nur erlaubte Bereiche), eine pro Zeile
+          if [ -f /tmp/pk/_nexus/remove ]; then
+            while IFS= read -r p; do
+              [ -z "$p" ] && continue
+              if echo "$p" | grep -qE '(^/|\.\./)' || ! echo "$p" | grep -qE '^(nexus3d|tests|docs)/'; then
+                echo "::error::Löschpfad nicht erlaubt: $p"; exit 1; fi
+              git rm -q -r --ignore-unmatch "$p"
+            done < /tmp/pk/_nexus/remove
+          fi
+          rm -rf /tmp/pk/_nexus
+          cp -a /tmp/pk/. .
+          git rm -q -r .nexus-inbox
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git add -A
+          git diff --cached --stat
+          git commit -q -m "$msg"
+          git push -q origin HEAD:nexus-universe
