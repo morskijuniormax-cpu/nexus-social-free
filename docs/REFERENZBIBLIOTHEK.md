@@ -55,4 +55,7 @@ Referenzvideos selbst werden **nicht** ins Repository gelegt.
 | `untertitel_stil.py` | Untertitel im Referenzstil als ASS | Testbild neben Referenzbild |
 | `stimmanalyse.py`, `stimmabgleich.py` | Stimm-Messung und Kandidatentest | Workflow `nexus-stimmabgleich.yml` |
 
-Noch offen: Posen und Kamerakurven in den Blender-Renderer einbauen (eigener Testlauf), CC0-Geräusche als Ersatz für synthetische.
+| `blender/hy_posen.py` | Adapter: wendet die Bewegungen auf die Blockfiguren an (Rumpf, Kopf, Beine, Arme per Quaternion, Hüpfen, Hocke); `hy_anim.py` bleibt unverändert | Render-Test `nexus-posentest.yml` |
+| `stimmfix.py` | Hörvergleich mit identischem Text und Fixierung der Stimme: eigene Aufnahme als feste Vorlage (Qwen3-TTS-Base), feste Nachbearbeitung, Wiederholbarkeit über 3 Seeds | Workflow `nexus-stimmfix.yml` |
+
+Noch offen: Kamerakurven in den Renderer, CC0-Geräusche als Ersatz für synthetische.
