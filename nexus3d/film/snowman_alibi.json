@@ -178,7 +178,7 @@
    "geste": "zeigen",
    "shots": [
     {
-     "typ": "ots",
+     "typ": "zwei",
      "an": [
       "jonas",
       "nex"
@@ -196,11 +196,11 @@
    "geste": "achselzucken",
    "shots": [
     {
-     "typ": "ots",
+     "typ": "halbnah",
      "an": [
-      "nex",
       "jonas"
      ],
+     "von": "rechts",
      "anteil": 0.0
     },
     {
@@ -445,7 +445,7 @@
       9.0,
       1.4
      ],
-     "lens": 28,
+     "lens": 40,
      "anteil": 0.35
     },
     {
@@ -524,16 +524,16 @@
     {
      "typ": "total",
      "pos": [
-      26.0,
-      -6.0,
-      7.5
+      27.0,
+      -0.5,
+      3.0
      ],
      "blick": [
-      27.0,
-      8.0,
-      1.5
+      27.6,
+      8.5,
+      1.4
      ],
-     "lens": 26,
+     "lens": 30,
      "anteil": 0.72
     }
    ]

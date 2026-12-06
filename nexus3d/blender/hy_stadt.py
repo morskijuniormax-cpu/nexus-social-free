@@ -188,7 +188,7 @@ def _tanne(loc, h, lichter=True, schnee=True):
 
 def _fussspuren(weg, schritt=0.95, spur=0.17):
     """Big footprints in the snow along a polyline (story beat: 'Footprints! Big ones. Leading into the park.')."""
-    M = _m("Fussspur", "#9eabbb", rough=0.85)
+    M = _m("Fussspur", "#6f7f96", rough=0.9)   # darker: v3 QC - prints were barely visible
     M2 = _m("Fussspur_Rand", "#e6ecf3", rough=0.6)
     n = 0
     for (x0, y0), (x1, y1) in zip(weg, weg[1:]):
@@ -200,8 +200,8 @@ def _fussspuren(weg, schritt=0.95, spur=0.17):
             seite = 1 if n % 2 == 0 else -1
             x = x0 + (x1 - x0) * d / L + nx * spur * seite
             y = y0 + (y1 - y0) * d / L + ny * spur * seite
-            rbox(f"Spur_{n}", (0.46, 0.2, 0.012), (x, y, 0.178), M, bevel=0.005, subsurf=0, rot=(0, 0, a))
-            rbox(f"Spurrand_{n}", (0.52, 0.26, 0.01), (x, y, 0.174), M2, bevel=0.005, subsurf=0, rot=(0, 0, a))
+            rbox(f"Spur_{n}", (0.5, 0.24, 0.012), (x, y, 0.19), M, bevel=0.005, subsurf=0, rot=(0, 0, a))
+            rbox(f"Spurrand_{n}", (0.6, 0.33, 0.03), (x, y, 0.172), M2, bevel=0.005, subsurf=0, rot=(0, 0, a))
             d += schritt
             n += 1
 
