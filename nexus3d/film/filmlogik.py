@@ -333,14 +333,31 @@ class Film:
         s = self.shot_bei(t)
         if s["typ"] != "verfolgung":
             return self._kamera_roh(t)
-        a, b = max(s["t0"], t - 1.2), min(s["t1"] - 1e-3, t + 1.2)
-        n = 25
-        P = [self._kamera_roh(a + (b - a) * i / (n - 1)) for i in range(n)]
-        w = [1.0 - abs(i - (n - 1) / 2) / ((n - 1) / 2 + 1) for i in range(n)]
-        W = sum(w)
-        pos = [sum(w[i] * P[i][0][j] for i in range(n)) / W for j in range(3)]
-        ziel = [sum(w[i] * P[i][1][j] for i in range(n)) / W for j in range(3)]
-        return pos, ziel, P[n // 2][2]
+        # run 12 QC: the old 25 samples were spread over a window that moved with t, so a jump in the raw camera
+        # was picked up in steps every 2-3 frames (visible judder). Now: samples on a fixed grid anchored to the
+        # shot start, weighted with a smooth Hann kernel around t -> the average changes continuously.
+        R, dt = 1.2, 1.0 / 48
+        cache = s.setdefault("_roh", {})
+        j0 = max(0, int(math.ceil((t - R - s["t0"]) / dt)))
+        j1 = int(math.floor((min(t + R, s["t1"] - 1e-3) - s["t0"]) / dt))
+        sp, sz, W = [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], 0.0
+        lens = None
+        for j in range(j0, j1 + 1):
+            tj = s["t0"] + j * dt
+            w = 0.5 + 0.5 * math.cos(math.pi * (tj - t) / R)
+            if w <= 0:
+                continue
+            if j not in cache:
+                cache[j] = self._kamera_roh(tj)
+            p_, z_, l_ = cache[j]
+            lens = lens or l_
+            for i in range(3):
+                sp[i] += w * p_[i]
+                sz[i] += w * z_[i]
+            W += w
+        if W <= 0:
+            return self._kamera_roh(t)
+        return [v / W for v in sp], [v / W for v in sz], lens
 
     def _kamera_roh(self, t):
         """Camera position, look-at target and lens for time t (cuts at shot boundaries, gentle push-in inside a shot)."""

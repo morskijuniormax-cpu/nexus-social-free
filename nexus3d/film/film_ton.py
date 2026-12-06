@@ -30,7 +30,8 @@ EMOTION_INSTRUCT = {"excited": "super excited and fast", "suspicious": "suspicio
                     "nervous": "nervous, talking too fast, little forced laugh", "shocked": "caught off guard, defensive",
                     "surprised": "totally surprised, voice going up", "embarrassed": "embarrassed, quick and awkward",
                     "funny": "joking, cheeky, laugh in the voice", "proud": "proud and confident", "happy": "happy and touched",
-                    "neutral": "natural and relaxed"}
+                    "neutral": "natural and relaxed",
+                    "scared": "scared, voice getting quiet and shaky", "angry": "annoyed and loud", "sad": "sad and quiet"}
 TEMPO = {"nex": 1.04, "jonas": 1.03, "mia": 1.0}
 
 
