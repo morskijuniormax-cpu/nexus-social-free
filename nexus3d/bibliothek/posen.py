@@ -58,8 +58,13 @@ def _schluessel(t, keys, schnapp=True):
 def gehen(t, tempo=1.0):
     ph = 2 * math.pi * t / (1.1 / tempo)
     s = math.sin(ph)
-    return _p(wurzel_z=0.035 * abs(math.cos(ph)), wurzel_vor=1.70 * t * tempo, rumpf_x=3, rumpf_z=4 * s,
-              kopf_z=-2 * s, armR_x=-24 * s, armL_x=24 * s, armR_y=6, armL_y=6, beinR_x=28 * s, beinL_x=-28 * s)
+    # Arme schwingen gegengleich zu den Beinen, etwas weiter nach vorn als nach hinten und leicht verzögert
+    # (Pendel an der Schulter); Rumpf dreht gegen die Hüfte, Kopf bleibt ruhig.
+    a = math.sin(ph - 0.25)
+    vor = lambda w: w if w > 0 else 0.75 * w      # arm_x > 0 = nach vorn; nach hinten schwingt der Arm kürzer
+    return _p(wurzel_z=0.035 * abs(math.cos(ph)), wurzel_vor=1.70 * t * tempo, rumpf_x=3, rumpf_z=5 * s,
+              kopf_z=-3 * s, armR_x=vor(-36 * a), armL_x=vor(36 * a), armR_y=8, armL_y=8,
+              beinR_x=28 * s, beinL_x=-28 * s)
 
 
 def rennen(t, tempo=1.0):
