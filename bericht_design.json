@@ -1,0 +1,974 @@
+{
+ "gruppe": "design",
+ "modell": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "revision": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+ "laden_s": 31.8,
+ "text": "At our school there's one rule: if you're late, you have to dance in front of everyone. And me? I've never been late. Until today. My alarm just decided to take a vacation. I sprint out the door, no shoes, toothbrush still in my mouth, and right at the school gate stands the principal. With a speaker! Bro, I swear, that was the most embarrassing Monday of my entire life.",
+ "sprache": "en",
+ "kandidaten": [
+  {
+   "id": "en_design_teen_us_s11",
+   "seed": 11,
+   "instruct": "American teenage boy, about 15, bright and clear high voice, native General American accent. Telling his own funny story, super energetic and fast, big pitch jumps on punchlines, exaggerated emphasis on key words, playful and cheeky.",
+   "synth_s": 190.1,
+   "dauer_s": 25.28,
+   "varianten": [
+    {
+     "datei": "en_design_teen_us_s11__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.992,
+     "abweichung": {
+      "f0_median": 0.61,
+      "f0_spanne_halbtoene": -1.32,
+      "F1_median": 0.42,
+      "F2_median": -1.18,
+      "schwerpunkt_hz": 0.45,
+      "silben_pro_s": -0.93,
+      "pause_median_s": 1.0,
+      "betonung_anteil": 0.5,
+      "dynamik_db": 2.23
+     },
+     "messung": {
+      "f0_median": 290.9,
+      "f0_spanne_halbtoene": 11.3,
+      "F1_median": 688,
+      "F2_median": 2010,
+      "schwerpunkt_hz": 1992,
+      "silben_pro_s": 4.53,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.132,
+      "dynamik_db": 24.6,
+      "dauer_s": 23.75
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s11__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.077,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.887,
+     "abweichung": {
+      "f0_median": 0.61,
+      "f0_spanne_halbtoene": -1.2,
+      "F1_median": 0.44,
+      "F2_median": -1.21,
+      "schwerpunkt_hz": 0.45,
+      "silben_pro_s": -0.23,
+      "pause_median_s": 0.4,
+      "betonung_anteil": 0.62,
+      "dynamik_db": 2.2
+     },
+     "messung": {
+      "f0_median": 290.9,
+      "f0_spanne_halbtoene": 11.6,
+      "F1_median": 690,
+      "F2_median": 2005,
+      "schwerpunkt_hz": 1992,
+      "silben_pro_s": 4.79,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.138,
+      "dynamik_db": 24.5,
+      "dauer_s": 22.06
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s11__tempo_hoeher_halb.mp3",
+     "stufe": "tempo_hoeher_halb",
+     "tempo": 1.077,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.887,
+     "abweichung": {
+      "f0_median": 0.61,
+      "f0_spanne_halbtoene": -1.2,
+      "F1_median": 0.44,
+      "F2_median": -1.21,
+      "schwerpunkt_hz": 0.45,
+      "silben_pro_s": -0.23,
+      "pause_median_s": 0.4,
+      "betonung_anteil": 0.62,
+      "dynamik_db": 2.2
+     },
+     "messung": {
+      "f0_median": 290.9,
+      "f0_spanne_halbtoene": 11.6,
+      "F1_median": 690,
+      "F2_median": 2005,
+      "schwerpunkt_hz": 1992,
+      "silben_pro_s": 4.79,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.138,
+      "dynamik_db": 24.5,
+      "dauer_s": 22.06
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s11__tempo_hoeher.mp3",
+     "stufe": "tempo_hoeher",
+     "tempo": 1.077,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.887,
+     "abweichung": {
+      "f0_median": 0.61,
+      "f0_spanne_halbtoene": -1.2,
+      "F1_median": 0.44,
+      "F2_median": -1.21,
+      "schwerpunkt_hz": 0.45,
+      "silben_pro_s": -0.23,
+      "pause_median_s": 0.4,
+      "betonung_anteil": 0.62,
+      "dynamik_db": 2.2
+     },
+     "messung": {
+      "f0_median": 290.9,
+      "f0_spanne_halbtoene": 11.6,
+      "F1_median": 690,
+      "F2_median": 2005,
+      "schwerpunkt_hz": 1992,
+      "silben_pro_s": 4.79,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.138,
+      "dynamik_db": 24.5,
+      "dauer_s": 22.06
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s11__tempo_hoeher_halb_hell.mp3",
+     "stufe": "tempo_hoeher_halb_hell",
+     "tempo": 1.077,
+     "halbtoene": 0.0,
+     "eq_hell": true,
+     "verfahren": null,
+     "abstand": 1.203,
+     "abweichung": {
+      "f0_median": 0.61,
+      "f0_spanne_halbtoene": -1.4,
+      "F1_median": 2.11,
+      "F2_median": 0.8,
+      "schwerpunkt_hz": 1.47,
+      "silben_pro_s": -0.44,
+      "pause_median_s": 0.4,
+      "betonung_anteil": 0.64,
+      "dynamik_db": 1.8
+     },
+     "messung": {
+      "f0_median": 290.9,
+      "f0_spanne_halbtoene": 11.1,
+      "F1_median": 815,
+      "F2_median": 2355,
+      "schwerpunkt_hz": 2252,
+      "silben_pro_s": 4.71,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.139,
+      "dynamik_db": 23.3,
+      "dauer_s": 22.06
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s11__tempo_hoeher_hell.mp3",
+     "stufe": "tempo_hoeher_hell",
+     "tempo": 1.077,
+     "halbtoene": 0.0,
+     "eq_hell": true,
+     "verfahren": null,
+     "abstand": 1.203,
+     "abweichung": {
+      "f0_median": 0.61,
+      "f0_spanne_halbtoene": -1.4,
+      "F1_median": 2.11,
+      "F2_median": 0.8,
+      "schwerpunkt_hz": 1.47,
+      "silben_pro_s": -0.44,
+      "pause_median_s": 0.4,
+      "betonung_anteil": 0.64,
+      "dynamik_db": 1.8
+     },
+     "messung": {
+      "f0_median": 290.9,
+      "f0_spanne_halbtoene": 11.1,
+      "F1_median": 815,
+      "F2_median": 2355,
+      "schwerpunkt_hz": 2252,
+      "silben_pro_s": 4.71,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.139,
+      "dynamik_db": 23.3,
+      "dauer_s": 22.06
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_teen_us_s23",
+   "seed": 23,
+   "instruct": "American teenage boy, about 15, bright and clear high voice, native General American accent. Telling his own funny story, super energetic and fast, big pitch jumps on punchlines, exaggerated emphasis on key words, playful and cheeky.",
+   "synth_s": 175.8,
+   "dauer_s": 23.28,
+   "varianten": [
+    {
+     "datei": "en_design_teen_us_s23__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.942,
+     "abweichung": {
+      "f0_median": 0.45,
+      "f0_spanne_halbtoene": -0.96,
+      "F1_median": 0.83,
+      "F2_median": -0.3,
+      "schwerpunkt_hz": -0.26,
+      "silben_pro_s": 0.23,
+      "pause_median_s": 1.0,
+      "betonung_anteil": 0.9,
+      "dynamik_db": 2.83
+     },
+     "messung": {
+      "f0_median": 285.7,
+      "f0_spanne_halbtoene": 12.2,
+      "F1_median": 717,
+      "F2_median": 2157,
+      "schwerpunkt_hz": 1829,
+      "silben_pro_s": 4.97,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.152,
+      "dynamik_db": 26.4,
+      "dauer_s": 22.36
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s23__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.961,
+     "abweichung": {
+      "f0_median": 0.45,
+      "f0_spanne_halbtoene": -0.96,
+      "F1_median": 0.86,
+      "F2_median": -0.32,
+      "schwerpunkt_hz": -0.3,
+      "silben_pro_s": 0.2,
+      "pause_median_s": 0.8,
+      "betonung_anteil": 1.02,
+      "dynamik_db": 2.93
+     },
+     "messung": {
+      "f0_median": 285.7,
+      "f0_spanne_halbtoene": 12.2,
+      "F1_median": 719,
+      "F2_median": 2154,
+      "schwerpunkt_hz": 1820,
+      "silben_pro_s": 4.96,
+      "pause_median_s": 0.14,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.158,
+      "dynamik_db": 26.7,
+      "dauer_s": 22.34
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_teen_us_s37",
+   "seed": 37,
+   "instruct": "American teenage boy, about 15, bright and clear high voice, native General American accent. Telling his own funny story, super energetic and fast, big pitch jumps on punchlines, exaggerated emphasis on key words, playful and cheeky.",
+   "synth_s": 176.5,
+   "dauer_s": 23.28,
+   "varianten": [
+    {
+     "datei": "en_design_teen_us_s37__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.965,
+     "abweichung": {
+      "f0_median": -1.6,
+      "f0_spanne_halbtoene": -0.08,
+      "F1_median": 1.02,
+      "F2_median": 0.82,
+      "schwerpunkt_hz": -0.76,
+      "silben_pro_s": -0.08,
+      "pause_median_s": 0.4,
+      "betonung_anteil": 1.04,
+      "dynamik_db": 1.5
+     },
+     "messung": {
+      "f0_median": 225.4,
+      "f0_spanne_halbtoene": 14.4,
+      "F1_median": 731,
+      "F2_median": 2358,
+      "schwerpunkt_hz": 1722,
+      "silben_pro_s": 4.85,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.159,
+      "dynamik_db": 22.4,
+      "dauer_s": 22.05
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s37__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.006,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 0.943,
+     "abweichung": {
+      "f0_median": -1.6,
+      "f0_spanne_halbtoene": -0.08,
+      "F1_median": 0.8,
+      "F2_median": 0.74,
+      "schwerpunkt_hz": -0.79,
+      "silben_pro_s": 0.25,
+      "pause_median_s": 0.4,
+      "betonung_anteil": 1.04,
+      "dynamik_db": 1.5
+     },
+     "messung": {
+      "f0_median": 225.4,
+      "f0_spanne_halbtoene": 14.4,
+      "F1_median": 715,
+      "F2_median": 2343,
+      "schwerpunkt_hz": 1716,
+      "silben_pro_s": 4.98,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.159,
+      "dynamik_db": 22.4,
+      "dauer_s": 21.92
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s37__tempo_hoeher_halb.mp3",
+     "stufe": "tempo_hoeher_halb",
+     "tempo": 1.006,
+     "halbtoene": 1.6,
+     "eq_hell": false,
+     "verfahren": "rubberband",
+     "abstand": 0.833,
+     "abweichung": {
+      "f0_median": -0.84,
+      "f0_spanne_halbtoene": -0.48,
+      "F1_median": -0.14,
+      "F2_median": -1.27,
+      "schwerpunkt_hz": -0.23,
+      "silben_pro_s": 0.72,
+      "pause_median_s": 0.8,
+      "betonung_anteil": 0.88,
+      "dynamik_db": 1.73
+     },
+     "messung": {
+      "f0_median": 246.2,
+      "f0_spanne_halbtoene": 13.4,
+      "F1_median": 651,
+      "F2_median": 1996,
+      "schwerpunkt_hz": 1835,
+      "silben_pro_s": 5.17,
+      "pause_median_s": 0.14,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.151,
+      "dynamik_db": 23.1,
+      "dauer_s": 21.92
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s37__tempo_hoeher.mp3",
+     "stufe": "tempo_hoeher",
+     "tempo": 1.006,
+     "halbtoene": 3.2,
+     "eq_hell": false,
+     "verfahren": "rubberband",
+     "abstand": 0.683,
+     "abweichung": {
+      "f0_median": -0.14,
+      "f0_spanne_halbtoene": -0.56,
+      "F1_median": 0.59,
+      "F2_median": -0.3,
+      "schwerpunkt_hz": 0.33,
+      "silben_pro_s": 0.53,
+      "pause_median_s": 0.8,
+      "betonung_anteil": 0.84,
+      "dynamik_db": 1.87
+     },
+     "messung": {
+      "f0_median": 266.7,
+      "f0_spanne_halbtoene": 13.2,
+      "F1_median": 700,
+      "F2_median": 2157,
+      "schwerpunkt_hz": 1964,
+      "silben_pro_s": 5.09,
+      "pause_median_s": 0.14,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.149,
+      "dynamik_db": 23.5,
+      "dauer_s": 21.92
+     },
+     "warnung": "starke Tonhöhenverschiebung, Natürlichkeit prüfen"
+    },
+    {
+     "datei": "en_design_teen_us_s37__tempo_hoeher_halb_hell.mp3",
+     "stufe": "tempo_hoeher_halb_hell",
+     "tempo": 1.006,
+     "halbtoene": 1.6,
+     "eq_hell": true,
+     "verfahren": "rubberband",
+     "abstand": 0.809,
+     "abweichung": {
+      "f0_median": -0.84,
+      "f0_spanne_halbtoene": -0.52,
+      "F1_median": 1.04,
+      "F2_median": -0.18,
+      "schwerpunkt_hz": 0.84,
+      "silben_pro_s": 0.43,
+      "pause_median_s": 1.0,
+      "betonung_anteil": 0.96,
+      "dynamik_db": 1.3
+     },
+     "messung": {
+      "f0_median": 246.2,
+      "f0_spanne_halbtoene": 13.3,
+      "F1_median": 732,
+      "F2_median": 2178,
+      "schwerpunkt_hz": 2087,
+      "silben_pro_s": 5.05,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.155,
+      "dynamik_db": 21.8,
+      "dauer_s": 21.92
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_us_s37__tempo_hoeher_hell.mp3",
+     "stufe": "tempo_hoeher_hell",
+     "tempo": 1.006,
+     "halbtoene": 3.2,
+     "eq_hell": true,
+     "verfahren": "rubberband",
+     "abstand": 0.891,
+     "abweichung": {
+      "f0_median": 0.0,
+      "f0_spanne_halbtoene": -0.64,
+      "F1_median": 1.29,
+      "F2_median": 0.08,
+      "schwerpunkt_hz": 1.37,
+      "silben_pro_s": 0.25,
+      "pause_median_s": 0.8,
+      "betonung_anteil": 0.32,
+      "dynamik_db": 1.77
+     },
+     "messung": {
+      "f0_median": 271.2,
+      "f0_spanne_halbtoene": 13.0,
+      "F1_median": 751,
+      "F2_median": 2224,
+      "schwerpunkt_hz": 2225,
+      "silben_pro_s": 4.98,
+      "pause_median_s": 0.14,
+      "pause_max_s": 0.15,
+      "betonung_anteil": 0.123,
+      "dynamik_db": 23.2,
+      "dauer_s": 21.92
+     },
+     "warnung": "starke Tonhöhenverschiebung, Natürlichkeit prüfen"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_teen_bright_s11",
+   "seed": 11,
+   "instruct": "Native English-speaking teen narrator, youthful, bright and light timbre, quick and breathless delivery with no pauses, dramatic emphasis, sounds like an excited student telling his friends what just happened.",
+   "synth_s": 184.9,
+   "dauer_s": 25.2,
+   "varianten": [
+    {
+     "datei": "en_design_teen_bright_s11__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.363,
+     "abweichung": {
+      "f0_median": 1.09,
+      "f0_spanne_halbtoene": -1.72,
+      "F1_median": -0.34,
+      "F2_median": -0.06,
+      "schwerpunkt_hz": -2.17,
+      "silben_pro_s": 0.82,
+      "pause_median_s": 1.2,
+      "betonung_anteil": 0.08,
+      "dynamik_db": 2.4
+     },
+     "messung": {
+      "f0_median": 307.7,
+      "f0_spanne_halbtoene": 10.3,
+      "F1_median": 638,
+      "F2_median": 2199,
+      "schwerpunkt_hz": 1454,
+      "silben_pro_s": 5.21,
+      "pause_median_s": 0.16,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.111,
+      "dynamik_db": 25.1,
+      "dauer_s": 21.66
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_bright_s11__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.367,
+     "abweichung": {
+      "f0_median": 1.09,
+      "f0_spanne_halbtoene": -1.72,
+      "F1_median": -0.32,
+      "F2_median": -0.06,
+      "schwerpunkt_hz": -2.29,
+      "silben_pro_s": 0.62,
+      "pause_median_s": 1.0,
+      "betonung_anteil": 0.1,
+      "dynamik_db": 2.4
+     },
+     "messung": {
+      "f0_median": 307.7,
+      "f0_spanne_halbtoene": 10.3,
+      "F1_median": 639,
+      "F2_median": 2198,
+      "schwerpunkt_hz": 1434,
+      "silben_pro_s": 5.13,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.112,
+      "dynamik_db": 25.1,
+      "dauer_s": 21.66
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_teen_bright_s23",
+   "seed": 23,
+   "instruct": "Native English-speaking teen narrator, youthful, bright and light timbre, quick and breathless delivery with no pauses, dramatic emphasis, sounds like an excited student telling his friends what just happened.",
+   "synth_s": 157.6,
+   "dauer_s": 22.0,
+   "varianten": [
+    {
+     "datei": "en_design_teen_bright_s23__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.61,
+     "abweichung": {
+      "f0_median": 2.94,
+      "f0_spanne_halbtoene": -1.36,
+      "F1_median": 0.5,
+      "F2_median": -0.93,
+      "schwerpunkt_hz": -0.08,
+      "silben_pro_s": 1.47,
+      "pause_median_s": 1.2,
+      "dynamik_db": 2.03
+     },
+     "messung": {
+      "f0_median": 381.0,
+      "f0_spanne_halbtoene": 11.2,
+      "F1_median": 694,
+      "F2_median": 2050,
+      "schwerpunkt_hz": 1868,
+      "silben_pro_s": 5.49,
+      "pause_median_s": 0.16,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 24.0,
+      "dauer_s": 18.8
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_bright_s23__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.569,
+     "abweichung": {
+      "f0_median": 2.94,
+      "f0_spanne_halbtoene": -1.36,
+      "F1_median": 0.59,
+      "F2_median": -0.95,
+      "schwerpunkt_hz": -0.11,
+      "silben_pro_s": 1.38,
+      "pause_median_s": 1.0,
+      "dynamik_db": 1.77
+     },
+     "messung": {
+      "f0_median": 381.0,
+      "f0_spanne_halbtoene": 11.2,
+      "F1_median": 700,
+      "F2_median": 2047,
+      "schwerpunkt_hz": 1863,
+      "silben_pro_s": 5.45,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 23.2,
+      "dauer_s": 18.79
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_teen_bright_s37",
+   "seed": 37,
+   "instruct": "Native English-speaking teen narrator, youthful, bright and light timbre, quick and breathless delivery with no pauses, dramatic emphasis, sounds like an excited student telling his friends what just happened.",
+   "synth_s": 166.3,
+   "dauer_s": 23.12,
+   "varianten": [
+    {
+     "datei": "en_design_teen_bright_s37__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.693,
+     "abweichung": {
+      "f0_median": 2.94,
+      "f0_spanne_halbtoene": -1.76,
+      "F1_median": 0.97,
+      "F2_median": -0.08,
+      "schwerpunkt_hz": -0.45,
+      "silben_pro_s": 1.03,
+      "pause_median_s": 1.2,
+      "dynamik_db": 2.87
+     },
+     "messung": {
+      "f0_median": 381.0,
+      "f0_spanne_halbtoene": 10.2,
+      "F1_median": 727,
+      "F2_median": 2195,
+      "schwerpunkt_hz": 1788,
+      "silben_pro_s": 5.3,
+      "pause_median_s": 0.16,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 26.5,
+      "dauer_s": 19.39
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_teen_bright_s37__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.649,
+     "abweichung": {
+      "f0_median": 2.94,
+      "f0_spanne_halbtoene": -1.76,
+      "F1_median": 0.87,
+      "F2_median": -0.26,
+      "schwerpunkt_hz": -0.47,
+      "silben_pro_s": 0.91,
+      "pause_median_s": 1.0,
+      "dynamik_db": 2.7
+     },
+     "messung": {
+      "f0_median": 381.0,
+      "f0_spanne_halbtoene": 10.2,
+      "F1_median": 720,
+      "F2_median": 2164,
+      "schwerpunkt_hz": 1784,
+      "silben_pro_s": 5.25,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 26.0,
+      "dauer_s": 19.38
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_comedy_us_s11",
+   "seed": 11,
+   "instruct": "Young American comedy storyteller voice, high and bright, bubbly, very expressive, fast pace, stretches words for comic effect, clean pronunciation without any foreign accent.",
+   "synth_s": 168.2,
+   "dauer_s": 22.64,
+   "varianten": [
+    {
+     "datei": "en_design_comedy_us_s11__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.404,
+     "abweichung": {
+      "f0_median": 1.97,
+      "f0_spanne_halbtoene": -1.68,
+      "F1_median": 1.14,
+      "F2_median": -0.99,
+      "schwerpunkt_hz": -0.76,
+      "silben_pro_s": 0.91,
+      "pause_median_s": 1.2,
+      "dynamik_db": 2.27
+     },
+     "messung": {
+      "f0_median": 340.4,
+      "f0_spanne_halbtoene": 10.4,
+      "F1_median": 740,
+      "F2_median": 2040,
+      "schwerpunkt_hz": 1723,
+      "silben_pro_s": 5.25,
+      "pause_median_s": 0.16,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 24.7,
+      "dauer_s": 20.64
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_comedy_us_s11__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.363,
+     "abweichung": {
+      "f0_median": 1.97,
+      "f0_spanne_halbtoene": -1.68,
+      "F1_median": 0.99,
+      "F2_median": -1.01,
+      "schwerpunkt_hz": -0.77,
+      "silben_pro_s": 0.72,
+      "pause_median_s": 1.0,
+      "dynamik_db": 2.27
+     },
+     "messung": {
+      "f0_median": 340.4,
+      "f0_spanne_halbtoene": 10.4,
+      "F1_median": 729,
+      "F2_median": 2038,
+      "schwerpunkt_hz": 1720,
+      "silben_pro_s": 5.17,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 24.7,
+      "dauer_s": 20.63
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_comedy_us_s23",
+   "seed": 23,
+   "instruct": "Young American comedy storyteller voice, high and bright, bubbly, very expressive, fast pace, stretches words for comic effect, clean pronunciation without any foreign accent.",
+   "synth_s": 187.0,
+   "dauer_s": 24.88,
+   "varianten": [
+    {
+     "datei": "en_design_comedy_us_s23__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.353,
+     "abweichung": {
+      "f0_median": 1.97,
+      "f0_spanne_halbtoene": -1.76,
+      "F1_median": 0.05,
+      "F2_median": -0.1,
+      "schwerpunkt_hz": -0.66,
+      "silben_pro_s": 0.58,
+      "pause_median_s": 1.0,
+      "dynamik_db": 2.9
+     },
+     "messung": {
+      "f0_median": 340.4,
+      "f0_spanne_halbtoene": 10.2,
+      "F1_median": 663,
+      "F2_median": 2191,
+      "schwerpunkt_hz": 1743,
+      "silben_pro_s": 5.11,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 26.6,
+      "dauer_s": 22.09
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_comedy_us_s23__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.376,
+     "abweichung": {
+      "f0_median": 1.97,
+      "f0_spanne_halbtoene": -1.76,
+      "F1_median": -0.05,
+      "F2_median": -0.19,
+      "schwerpunkt_hz": -0.72,
+      "silben_pro_s": 0.4,
+      "pause_median_s": 1.0,
+      "dynamik_db": 3.07
+     },
+     "messung": {
+      "f0_median": 340.4,
+      "f0_spanne_halbtoene": 10.2,
+      "F1_median": 657,
+      "F2_median": 2175,
+      "schwerpunkt_hz": 1731,
+      "silben_pro_s": 5.04,
+      "pause_median_s": 0.15,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 27.1,
+      "dauer_s": 22.09
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  },
+  {
+   "id": "en_design_comedy_us_s37",
+   "seed": 37,
+   "instruct": "Young American comedy storyteller voice, high and bright, bubbly, very expressive, fast pace, stretches words for comic effect, clean pronunciation without any foreign accent.",
+   "synth_s": 169.8,
+   "dauer_s": 23.84,
+   "varianten": [
+    {
+     "datei": "en_design_comedy_us_s37__trocken.mp3",
+     "stufe": "trocken",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.521,
+     "abweichung": {
+      "f0_median": 2.54,
+      "f0_spanne_halbtoene": -2.0,
+      "F1_median": 1.17,
+      "F2_median": -0.18,
+      "schwerpunkt_hz": 0.41,
+      "silben_pro_s": 0.0,
+      "pause_median_s": 0.4,
+      "dynamik_db": 2.73
+     },
+     "messung": {
+      "f0_median": 363.6,
+      "f0_spanne_halbtoene": 9.6,
+      "F1_median": 742,
+      "F2_median": 2177,
+      "schwerpunkt_hz": 1981,
+      "silben_pro_s": 4.88,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.17,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 26.1,
+      "dauer_s": 21.27
+     },
+     "warnung": null
+    },
+    {
+     "datei": "en_design_comedy_us_s37__tempo.mp3",
+     "stufe": "tempo",
+     "tempo": 1.0,
+     "halbtoene": 0.0,
+     "eq_hell": false,
+     "verfahren": null,
+     "abstand": 1.52,
+     "abweichung": {
+      "f0_median": 2.54,
+      "f0_spanne_halbtoene": -2.0,
+      "F1_median": 1.17,
+      "F2_median": -0.18,
+      "schwerpunkt_hz": 0.37,
+      "silben_pro_s": -0.03,
+      "pause_median_s": 0.4,
+      "dynamik_db": 2.73
+     },
+     "messung": {
+      "f0_median": 363.6,
+      "f0_spanne_halbtoene": 9.6,
+      "F1_median": 742,
+      "F2_median": 2177,
+      "schwerpunkt_hz": 1973,
+      "silben_pro_s": 4.87,
+      "pause_median_s": 0.12,
+      "pause_max_s": 0.16,
+      "betonung_anteil": 0.0,
+      "dynamik_db": 26.1,
+      "dauer_s": 21.27
+     },
+     "warnung": null
+    }
+   ],
+   "ok": true
+  }
+ ]
+}
