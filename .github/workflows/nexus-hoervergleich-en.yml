@@ -1,0 +1,48 @@
+name: NEXUS Hörvergleich EN – eine Aufnahme pro Stimme
+
+# Testlauf (Entwicklung, Branch nexus-universe). Baut aus den Rohaufnahmen des englischen Stimmabgleichs
+# einen fairen Hörvergleich: je Stimme eine Aufnahme, gleicher Text, gleiche Nachbearbeitung.
+# Ergebnis: Branch "nexus-hoervergleich-en". Keine Veröffentlichung, tägliche Pipeline unberührt.
+
+on:
+  workflow_dispatch:
+    inputs:
+      abgleich_lauf:
+        description: "Run-ID des englischen Stimmabgleichs"
+        default: "47596113579"
+      stufe:
+        description: "Nachbearbeitungsstufe (für alle Stimmen gleich)"
+        default: "tempo"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  vergleich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: abgleich-en-*
+          path: roh
+          run-id: ${{ inputs.abgleich_lauf }}
+          github-token: ${{ github.token }}
+      - name: Hörvergleich bauen
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          python3 -m nexus3d.bibliothek.hoervergleich_en --roh roh --out hoervergleich_en --stufe "${{ inputs.stufe }}"
+          cat hoervergleich_en/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Ergebnis in Branch nexus-hoervergleich-en
+        run: |
+          mkdir -p /tmp/erg && cp -r hoervergleich_en/. /tmp/erg/
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-hoervergleich-en
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/erg/. .
+          git add -A
+          git commit -qm "Hörvergleich EN Lauf ${{ github.run_number }}"
+          git push -f -q origin nexus-hoervergleich-en
