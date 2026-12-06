@@ -1,0 +1,87 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Wort,Montserrat Black,104,&H00FAFBF7,&H00FAFBF7,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,8,0,2,60,60,672,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.45,0:00:01.13,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}TWO DAYS BEFORE
+Dialogue: 0,0:00:01.13,0:00:01.57,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}CHRISTMAS,{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:01.95,0:00:03.15,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}MIA'S PRESENT {\1c&H001EEDE8\fscx112\fscy112}DISAPPEARED{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:03.15,0:00:04.05,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}FROM MY PORCH.
+Dialogue: 0,0:00:04.05,0:00:04.71,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}AND I HAD
+Dialogue: 0,0:00:04.71,0:00:05.77,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}EXACTLY ONE SUSPECT.
+Dialogue: 0,0:00:06.38,0:00:06.84,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}JONAS.
+Dialogue: 0,0:00:07.12,0:00:07.70,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}BECAUSE JONAS HAS
+Dialogue: 0,0:00:07.70,0:00:08.32,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}BEEN ACTING WEIRD
+Dialogue: 0,0:00:08.32,0:00:08.92,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}ALL WEEK.
+Dialogue: 0,0:00:09.34,0:00:09.78,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}HEY,
+Dialogue: 0,0:00:09.78,0:00:09.92,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}NEX!{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:10.40,0:00:11.56,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}NICE {\1c&H001EEDE8\fscx112\fscy112}SNOW{\1c&H00FAFBF7\fscx100\fscy100} TODAY,
+Dialogue: 0,0:00:11.56,0:00:11.80,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}RIGHT?
+Dialogue: 0,0:00:12.66,0:00:13.44,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}TOTALLY NORMAL {\1c&H001EEDE8\fscx112\fscy112}SNOW.{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:13.93,0:00:14.51,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THEN {\1c&H001EEDE8\fscx112\fscy112}WHY{\1c&H00FAFBF7\fscx100\fscy100} ARE
+Dialogue: 0,0:00:14.51,0:00:15.25,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}YOUR GLOVES COVERED
+Dialogue: 0,0:00:15.25,0:00:15.89,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}IN GLITTER AND
+Dialogue: 0,0:00:15.89,0:00:16.59,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}WRAPPING PAPER?
+Dialogue: 0,0:00:17.06,0:00:18.18,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THAT'S CRAFT GLITTER.
+Dialogue: 0,0:00:18.70,0:00:19.40,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}I DO CRAFTS
+Dialogue: 0,0:00:19.40,0:00:19.74,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}NOW.
+Dialogue: 0,0:00:20.20,0:00:20.86,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}IT'S A WHOLE
+Dialogue: 0,0:00:20.86,0:00:21.34,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THING.
+Dialogue: 0,0:00:21.79,0:00:22.27,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}FOOTPRINTS!{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:22.53,0:00:22.91,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}BIG ONES.
+Dialogue: 0,0:00:23.17,0:00:23.81,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}LEADING STRAIGHT INTO
+Dialogue: 0,0:00:23.81,0:00:24.19,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THE PARK.
+Dialogue: 0,0:00:24.60,0:00:25.50,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}FOOTPRINTS?{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:26.00,0:00:27.20,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}COULD BE ANYBODY'S.
+Dialogue: 0,0:00:27.56,0:00:27.90,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}COULD BE
+Dialogue: 0,0:00:27.90,0:00:28.24,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}A BEAR.
+Dialogue: 0,0:00:28.73,0:00:29.25,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}WHY{\1c&H00FAFBF7\fscx100\fscy100} ARE YOU
+Dialogue: 0,0:00:29.25,0:00:29.75,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}TWO STARING
+Dialogue: 0,0:00:29.75,0:00:30.23,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}AT THE {\1c&H001EEDE8\fscx112\fscy112}SNOW{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:30.23,0:00:30.75,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}LIKE {\1c&H001EEDE8\fscx112\fscy112}DETECTIVES?{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:31.53,0:00:32.07,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}NOTHING!{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:32.75,0:00:33.13,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}TOTALLY NOTHING.
+Dialogue: 0,0:00:33.69,0:00:33.95,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}JUST,
+Dialogue: 0,0:00:33.95,0:00:34.47,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}YOU KNOW,
+Dialogue: 0,0:00:34.47,0:00:35.01,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}WINTER STUFF.
+Dialogue: 0,0:00:35.44,0:00:36.34,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}WE'RE HUNTING A
+Dialogue: 0,0:00:36.34,0:00:36.88,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}GIFT{\1c&H00FAFBF7\fscx100\fscy100} THIEF.
+Dialogue: 0,0:00:37.38,0:00:38.06,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}AND NEX THINKS
+Dialogue: 0,0:00:38.06,0:00:38.78,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}IT'S ME.
+Dialogue: 0,0:00:39.23,0:00:39.51,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}WAIT.{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:40.15,0:00:40.45,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}IS THAT
+Dialogue: 0,0:00:40.45,0:00:41.55,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THE GIANT SNOWMAN
+Dialogue: 0,0:00:41.55,0:00:42.83,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}EVERYBODY'S{\1c&H00FAFBF7\fscx100\fscy100} BEEN POSTING
+Dialogue: 0,0:00:42.83,0:00:43.13,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}ABOUT?
+Dialogue: 0,0:00:45.21,0:00:46.09,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THE {\1c&H001EEDE8\fscx112\fscy112}FOOTPRINTS{\1c&H00FAFBF7\fscx100\fscy100} {\1c&H001EEDE8\fscx112\fscy112}STOP{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:46.09,0:00:46.73,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}RIGHT IN FRONT
+Dialogue: 0,0:00:46.73,0:00:47.21,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}OF IT.
+Dialogue: 0,0:00:47.21,0:00:47.65,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}I PULL OFF
+Dialogue: 0,0:00:47.65,0:00:48.35,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}ITS SCARF,
+Dialogue: 0,0:00:48.35,0:00:48.97,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}AND INSIDE THE
+Dialogue: 0,0:00:48.97,0:00:49.61,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}SNOWMAN IS
+Dialogue: 0,0:00:49.61,0:00:50.11,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THE {\1c&H001EEDE8\fscx112\fscy112}PRESENT!{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:50.64,0:00:51.20,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}I HID IT
+Dialogue: 0,0:00:51.20,0:00:51.68,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}THERE,
+Dialogue: 0,0:00:51.68,0:00:52.50,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}SO MIA WOULDN'T
+Dialogue: 0,0:00:52.50,0:00:53.16,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}FIND IT BEFORE
+Dialogue: 0,0:00:53.16,0:00:53.86,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}CHRISTMAS{\1c&H00FAFBF7\fscx100\fscy100} EVE.
+Dialogue: 0,0:00:54.21,0:00:54.55,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}{\1c&H001EEDE8\fscx112\fscy112}WAIT,{\1c&H00FAFBF7\fscx100\fscy100}
+Dialogue: 0,0:00:55.01,0:00:55.67,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}IT'S FOR ME?
+Dialogue: 0,0:00:56.19,0:00:56.55,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}YOU BUILT
+Dialogue: 0,0:00:56.55,0:00:57.43,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}A SNOWMAN TO
+Dialogue: 0,0:00:57.43,0:00:58.19,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}PROTECT MY PRESENT?
+Dialogue: 0,0:00:58.81,0:00:59.37,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}SO THE THIEF
+Dialogue: 0,0:00:59.37,0:01:00.27,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}WAS A SNOWMAN
+Dialogue: 0,0:01:00.27,0:01:00.87,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}AND A GUY
+Dialogue: 0,0:01:00.87,0:01:01.75,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}WHO DOES CRAFTS
+Dialogue: 0,0:01:01.75,0:01:02.61,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}NOW.
+Dialogue: 0,0:01:02.61,0:01:03.07,Wort,,0,0,0,,{\fscx88\fscy88\t(0,80,\fscx103\fscy103)\t(80,150,\fscx100\fscy100)}MERRY {\1c&H001EEDE8\fscx112\fscy112}CHRISTMAS.{\1c&H00FAFBF7\fscx100\fscy100}
