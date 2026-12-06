@@ -1,5 +1,5 @@
-"""Tests für die Referenzbibliothek (nexus3d/bibliothek): Kataloge stimmig, Zusammenstellung deterministisch
-und nah an den Zielwerten der Stilprofile."""
+"""Tests for the NEXUS Universe production library (English only): catalogues consistent, planning
+deterministic and close to the style targets; world and season system; diversity control."""
 import os, sys, unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -9,23 +9,23 @@ FIGUREN = {
     "nex": {"name": "Nex"}, "robin": {"name": "Robin"}, "mia": {"name": "Mia"}, "jonas": {"name": "Jonas"},
 }
 ZEILEN = [
-    ("erzaehler", "neutral", "schulhof", "Robin hat auf dem Schulhof ein Handy gefunden – und alle drehen durch!"),
-    ("robin", "aufgeregt", "schulhof", "Boah, schaut mal, was ich gefunden habe! Da sind alle Lösungen drauf!"),
-    ("nex", "neutral", "schulhof", "Digga, das ist ja krass. Was machen wir jetzt damit?"),
-    ("jonas", "nachdenklich", "schulhof", "Das könnte uns helfen, aber wir sollten vorsichtig sein, Leute."),
-    ("mia", "genervt", "schulhof", "Nein, auf keinen Fall. Das ist Betrug, und das wisst ihr auch."),
-    ("robin", "ängstlich", "schulhof", "Vielleicht hat jemand es verloren? Soll ich das Handy abgeben?"),
-    ("nex", "stolz", "klassenzimmer", "Okay, hört zu. Wir gehen jetzt zum Lehrer und geben es ab."),
-    ("jonas", "überrascht", "klassenzimmer", "Was? Ernsthaft, Bruder? Die Chance kommt nie wieder!"),
-    ("mia", "fröhlich", "klassenzimmer", "Danke, Nex. Ich wusste, dass du das Richtige tust."),
-    ("erzaehler", "lustig", "klassenzimmer", "Aber dann stellte sich heraus: Das Handy gehörte Jonas selbst. Was hättet ihr getan?"),
+    ("erzaehler", "neutral", "schulhof", "Robin found a phone in the schoolyard – and everybody's freaking out!"),
+    ("robin", "excited", "schulhof", "Whoa, look what I found! It's got all the answers on it!"),
+    ("nex", "neutral", "schulhof", "Bro, that's insane. So what do we do with it now?"),
+    ("jonas", "thoughtful", "schulhof", "This could save us, but we gotta be careful, guys."),
+    ("mia", "annoyed", "schulhof", "Nope, no way. That's cheating, and you know it."),
+    ("robin", "scared", "schulhof", "Maybe somebody lost it? Should I turn the phone in?"),
+    ("nex", "proud", "klassenzimmer", "Okay, listen up. We're walking to the teacher right now and handing it in."),
+    ("jonas", "surprised", "klassenzimmer", "What? Seriously, bro? We'll never get a chance like this again!"),
+    ("mia", "happy", "klassenzimmer", "Thanks, Nex. I knew you'd do the right thing."),
+    ("erzaehler", "funny", "klassenzimmer", "But then it turned out: the phone was Jonas's all along. What would you have done?"),
 ]
 
 
 def saetze():
     out, t = [], 0.2
     for sp, emo, ort, txt in ZEILEN:
-        d = 0.36 * len(txt.split()) + 0.3
+        d = 0.32 * len(txt.split()) + 0.3
         out.append({"text": txt, "sprecher": sp, "emotion": emo, "ort": ort, "t0": round(t, 3), "t1": round(t + d, 3)})
         t += d + 0.15
     return out
@@ -100,10 +100,10 @@ class TestZusammenstellen(unittest.TestCase):
         for e in es:
             for f in e["figuren"]:
                 self.assertEqual(f["lippensync"] == "rhubarb", f["rolle"] == "sprecher")
-        # "Nein, auf keinen Fall" -> Kopfschütteln bei Mia
+        # "Nope, no way" -> head shake for Mia
         mia = [f for e in es if e["satz"] == 4 for f in e["figuren"] if f["figur"] == "mia" and f["rolle"] == "sprecher"]
         self.assertTrue(any(f["animation"] == "kopfschuetteln" for f in mia))
-        # "Wir gehen jetzt" -> Gehen kommt vor
+        # "We're walking" -> walking appears
         self.assertTrue(any(f["animation"] == "gehen" for e in es if e["satz"] == 6 for f in e["figuren"]))
 
     def test_ton(self):
@@ -112,7 +112,7 @@ class TestZusammenstellen(unittest.TestCase):
         self.assertIn("whoosh", arten)
         self.assertTrue(all(p["atmosphaere"][w] for w in p["welten"]))
         self.assertEqual(len(p["stimmen"]), len(ZEILEN))
-        self.assertIn("aufgeregt", p["stimmen"][1]["instruct"])
+        self.assertEqual(p["stimmen"][1]["instruct"], "super excited, fast, high voice")
 
 
 if __name__ == "__main__":
@@ -142,13 +142,13 @@ class TestUntertitelStil(unittest.TestCase):
     def test_ass(self):
         from nexus3d.bibliothek import untertitel_stil as U
         p = Z.zusammenstellen(saetze(), FIGUREN)
-        a = U.ass(p["untertitel"], "nexus_schnell")
+        a = U.ass(p["untertitel"])
         zeilen = [z for z in a.splitlines() if z.startswith("Dialogue:")]
         self.assertEqual(len(zeilen), len(p["untertitel"]))
         self.assertIn("PlayResY: 1920", a)
-        self.assertTrue(any("\\frz" in z for z in zeilen))  # betonte Wörter schräg
-        b = U.ass(p["untertitel"], "nexus_welt")
-        self.assertIn("&H001EEDE8", b)  # gelb (232,237,30) als ASS-Farbe
+        gelb = [z for z in zeilen if "&H001EEDE8" in z]   # yellow (232,237,30) keyword highlight
+        self.assertTrue(0 < len(gelb) < len(zeilen))      # selective, not every cue
+        self.assertFalse(any("\\frz" in z for z in zeilen))  # no rotating words in the standard style
 
 
 class TestPosen(unittest.TestCase):
@@ -234,91 +234,136 @@ class TestEffekte(unittest.TestCase):
         self.assertNotEqual(E.speedlines(bg, 1.0).convert("RGB").tobytes(), bg.tobytes())
 
 
-class TestSprachen(unittest.TestCase):
-    """Sprachumschaltung: Deutsch unverändert, Englisch zusätzlich, gleiches Bild in beiden Sprachen."""
+class TestEnglishOnly(unittest.TestCase):
+    """English is the only production language: no German output, no bilingual stage."""
 
-    def setUp(self):
-        import json
-        from nexus3d.bibliothek import sprache as SP
-        self.SP = SP
-        pfad = os.path.join(os.path.dirname(__file__), "..", "nexus3d", "bibliothek", "beispiele", "handy_zweisprachig.json")
-        with open(pfad, encoding="utf-8") as f:
-            self.d = json.load(f)["saetze"]
-
-    def test_deutsch_unveraendert(self):
-        alt = Z.zusammenstellen(saetze(), FIGUREN)
-        de = Z.zusammenstellen(self.d, FIGUREN, sprache="de")
-        self.assertEqual(alt["einstellungen"], de["einstellungen"])
-        self.assertEqual(alt["untertitel"], de["untertitel"])
-
-    def test_gleiches_bild_in_beiden_sprachen(self):
-        de = Z.zusammenstellen(self.d, FIGUREN, sprache="de")
-        en = Z.zusammenstellen(self.d, FIGUREN, sprache="en")
-        self.assertEqual(Z.bildfolge(de), Z.bildfolge(en))
-        self.assertEqual(de["besetzung"], en["besetzung"])
-        self.assertEqual(de["musikbett"], en["musikbett"])
-        # Zeiten folgen der englischen Aufnahme, Einstellungen lückenlos und positiv
-        for a, b in zip(en["einstellungen"], en["einstellungen"][1:]):
-            self.assertAlmostEqual(a["t1"], b["t0"], places=3)
-        self.assertGreater(min(e["dauer"] for e in en["einstellungen"]), 0.3)
-
-    def test_englische_untertitel_und_stimme(self):
-        en = Z.zusammenstellen(self.d, FIGUREN, sprache="en")
-        text = " ".join(u["text"] for u in en["untertitel"]).lower()
-        for wort in ("schulhof", "digga", "krass", "handy", "ä", "ö", "ü"):
+    def test_keine_deutsche_ausgabe(self):
+        p = Z.zusammenstellen(saetze(), FIGUREN)
+        text = " ".join(u["text"] for u in p["untertitel"]).lower() + " " + \
+            " ".join(s["instruct"] for s in p["stimmen"]).lower()
+        for wort in (" und ", "digga", "krass", "deutsch", "schule", "ä", "ö", "ü", "ß"):
             self.assertNotIn(wort, text)
-        self.assertIn("bro", text)
-        self.assertTrue(all(len(u["text"].split()) <= 2 for u in en["untertitel"]))
-        # kein Artikel allein am Ende einer Einblendung, wenn noch ein Wort folgt
-        for u in en["untertitel"][:-1]:
+        self.assertEqual(p["sprache"], "en")
+
+    def test_keine_zweisprachige_architektur(self):
+        import importlib.util
+        bib = os.path.join(os.path.dirname(__file__), "..", "nexus3d", "bibliothek")
+        self.assertIsNone(importlib.util.find_spec("nexus3d.bibliothek.sprache"))
+        self.assertFalse(os.path.exists(os.path.join(bib, "katalog", "sprachen.json")))
+        self.assertFalse(os.path.exists(os.path.join(bib, "stimmfix.py")))
+        k = Z.lade_katalog()
+        for clip in k["animationen"]["clips"].values():
+            for w in clip["schluessel"]:
+                self.assertFalse(any(c in w for c in "äöüß"), w)
+
+    def test_untertitel_regeln(self):
+        p = Z.zusammenstellen(saetze(), FIGUREN)
+        cues = p["untertitel"]
+        self.assertTrue(all(1 <= len(u["text"].split()) <= 3 for u in cues))
+        self.assertGreater(sum(len(u["text"].split()) for u in cues) / len(cues), 1.5)  # not one giant word per cue
+        for u in cues[:-1]:
             w = u["text"].lower().split()
-            if len(w) == 2 and w[0] not in ("a", "the", "in", "to"):
+            if len(w) >= 2 and w[0] not in ("a", "the", "in", "to", "of", "on", "at"):
                 self.assertNotIn(w[-1], ("a", "an", "the"))
-        st = en["stimmen"][1]
-        self.assertEqual(st["sprache"], "en")
-        self.assertEqual(st["instruct"], "super excited, fast, high voice")
-        self.assertEqual(self.SP.uebertragungs_pruefung(self.d, "en"), [])
 
-    def test_fehlende_sprache_meldet_fehler(self):
-        nur_de = [dict(s, texte={"de": s["texte"]["de"]}) for s in self.d]
-        with self.assertRaises(ValueError):
-            Z.zusammenstellen(nur_de, FIGUREN, sprache="en")
-        with self.assertRaises(ValueError):
-            Z.zusammenstellen(self.d, FIGUREN, sprache="fr")
-
-    def test_englisch_ohne_deutsches_vorbild(self):
-        nur_en = [{"text_en": s["texte"]["en"], "t0_en": s["zeiten"]["en"][0], "t1_en": s["zeiten"]["en"][1],
-                   "sprecher": s["sprecher"], "emotion": s["emotion"], "ort": s["ort"]} for s in self.d]
-        p = Z.zusammenstellen(nur_en, FIGUREN, sprache="en")
+    def test_englische_ausloeser(self):
+        p = Z.zusammenstellen(saetze(), FIGUREN)
         anims = {f["animation"] for e in p["einstellungen"] for f in e["figuren"] if f["rolle"] != "zuhoerer"}
-        self.assertIn("haende_hoch_schock", anims)   # "Whoa", "insane"
-        self.assertIn("kopfschuetteln", anims)       # "Nope, no way"
-        objekte = {e["objekt"] for e in p["einstellungen"]}
-        self.assertIn("handy", objekte)
-        self.assertNotIn("auto", objekte)            # "careful" darf nicht als "car" zählen
+        self.assertIn("haende_hoch_schock", anims)
+        self.assertIn("kopfschuetteln", anims)
+        self.assertNotIn("auto", {e["objekt"] for e in p["einstellungen"]})  # "careful" is not "car"
 
-    def test_pruefung_und_redewendungen(self):
-        schlecht = [{"texte": {"en": "Digga, that's krass."}}]
-        self.assertTrue(any("digga" in h for h in self.SP.uebertragungs_pruefung(schlecht, "en")))
-        v = self.SP.redewendung_vorschlag("Digga, das ist krass. Ich so: Wie bitte?!")
-        self.assertEqual(v["digga"], "bro")
-        self.assertEqual(v["ich so:"], "and I'm like:")
-
-    def test_sprachgebundene_geraeusche(self):
-        from nexus3d.bibliothek import klang as K
-        self.assertEqual(self.SP.geraeusch_fuer("glocke_schule", "en"), "glocke_schule_us")
-        self.assertEqual(self.SP.geraeusch_fuer("glocke_schule", "de"), "glocke_schule")
-        self.assertIn("glocke_schule_us", K.GERAEUSCHE)
-        self.assertEqual(self.SP.lautmalerei("aufprall", "en"), "BAM")
+    def test_emotionen_englisch(self):
+        self.assertEqual(Z.emotion_id("excited"), "aufgeregt")
+        self.assertEqual(Z.emotion_id("Surprised"), "überrascht")
 
     def test_aussprache_wortfehler(self):
         from nexus3d.bibliothek import aussprache as A
         self.assertEqual(A.wer("I swear, that was insane", "I swear that was insane"), 0.0)
         self.assertAlmostEqual(A.wer("my life is over", "my wife is over"), 0.25)
 
-    def test_stimmabgleich_englisch(self):
+    def test_stimmabgleich_nur_englisch(self):
         from nexus3d.bibliothek import stimmabgleich as S
-        cfg = S.sprach_setup("en")
+        cfg = S.sprach_setup()
         self.assertEqual(cfg["language"], "English")
         self.assertEqual(cfg["custom"], ["Ryan", "Aiden"])
-        self.assertEqual(S.sprach_setup("de")["text"], S.TEXT)
+        self.assertTrue(cfg["text"].startswith("At our school"))
+
+    def test_hoervergleich_auswahl(self):
+        from nexus3d.bibliothek import hoervergleich_en as H
+        k = [{"id": "en_custom_ryan_s11", "seed": 11, "datei": "a.mp3", "stufe": "tempo", "abstand": 1.4},
+             {"id": "en_custom_ryan_s37", "seed": 37, "datei": "b.mp3", "stufe": "tempo", "abstand": 1.1},
+             {"id": "en_design_teen_us_s11", "seed": 11, "datei": "c.mp3", "stufe": "tempo", "abstand": 0.9},
+             {"id": "en_design_teen_us_s11", "seed": 11, "datei": "d.mp3", "stufe": "trocken", "abstand": 0.5}]
+        w = H.auswaehlen(k, "tempo")
+        self.assertEqual([(x["buchstabe"], x["datei"]) for x in w], [("A", "b.mp3"), ("C", "c.mp3")])
+
+
+class TestWelt(unittest.TestCase):
+    """One persistent city, four seasons, automatic season/weather/time/location choice, diversity."""
+
+    def setUp(self):
+        import json
+        from nexus3d.welt import welt as W, diversitaet as D
+        self.W, self.D = W, D
+        with open(os.path.join(os.path.dirname(__file__), "..", "nexus3d", "welt", "beispiele_en.json"), encoding="utf-8") as f:
+            self.g = json.load(f)["geschichten"]
+
+    def test_stadt_und_saisons_vollstaendig(self):
+        self.assertEqual(self.W.pruefen(), [])
+        self.assertGreaterEqual(len(self.W.ORTE), 40)
+        kategorien = {o["kategorie"] for o in self.W.ORTE.values()}
+        self.assertTrue({"residential", "city", "entertainment", "nature", "travel", "school", "sports"} <= kategorien)
+        self.assertEqual(self.W.SAISONEN["reihenfolge"], ["winter", "spring", "summer", "autumn"])
+
+    def test_gleicher_ort_in_allen_saisons(self):
+        varianten = [self.W.ort_in_saison("market_square", s) for s in self.W.SAISONEN["reihenfolge"]]
+        for v in varianten:  # identity and layout stay
+            self.assertEqual((v["id"], v["position"], v["district"]), (varianten[0]["id"], varianten[0]["position"], varianten[0]["district"]))
+        self.assertEqual(len({v["vegetation"]["laubbaum"] for v in varianten}), 4)  # the season changes the look
+
+    def test_saison_aus_geschichte(self):
+        import datetime as dt
+        erwartet = {"The Christmas Market Bet": "winter", "Pool Day Disaster": "summer", "The Haunted Leaf Pile": "autumn",
+                    "Allergy Season Date": "spring", "Snow Day Business": "winter"}
+        for g in self.g:
+            p = self.W.szenenplan(g["saetze"], dt.date.fromisoformat(g["datum"]))
+            if g["titel"] in erwartet:
+                self.assertEqual(p["saison"], erwartet[g["titel"]], g["titel"])
+        p = self.W.szenenplan(self.g[0]["saetze"], dt.date(2026, 12, 12))
+        self.assertTrue(p["weihnachten"])
+        self.assertIn("Christmas market stalls", p["szenen"][0]["dekoration"])
+        p2 = self.W.szenenplan(self.g[6]["saetze"], dt.date(2027, 1, 15))   # winter, after Christmas
+        self.assertEqual(p2["saison"], "winter")
+        self.assertFalse(p2["weihnachten"])
+        self.assertNotIn("Christmas market stalls", p2["szenen"][0]["dekoration"])
+
+    def test_winter_ist_kein_standard(self):
+        import datetime as dt
+        ohne = [{"text": "I lost my keys again and had to climb through the window."}]
+        self.assertEqual(self.W.szenenplan(ohne, dt.date(2026, 7, 1))["saison"], "summer")
+        verlauf = [{"saison": "winter"}, {"saison": "winter"}, {"saison": "summer"}]
+        self.assertEqual(self.W.waehle_saison(ohne[0]["text"], None, verlauf)[0], "spring")
+
+    def test_orte_ohne_sprunghafte_wechsel(self):
+        import datetime as dt
+        for g in self.g:
+            orte = self.W.szenenplan(g["saetze"], dt.date.fromisoformat(g["datum"]))["orte"]
+            self.assertLessEqual(len(set(orte)), 2, g["titel"])
+
+    def test_diversitaet(self):
+        import datetime as dt
+        verlauf = []
+        for g in self.g:
+            p = self.W.szenenplan(g["saetze"], dt.date.fromisoformat(g["datum"]), verlauf)
+            verlauf.append({"titel": g["titel"], "themen": g["themen"], "orte": p["orte"], "saison": p["saison"],
+                            "konflikt": g["konflikt"], "struktur": g["struktur"], "setpiece": g["setpiece"]})
+        b = self.D.bericht(verlauf)
+        self.assertLessEqual(b["schul_anteil"], self.D.SCHUL_MAX_ANTEIL)
+        self.assertEqual(len(b["saisons"]), 4)
+        self.assertGreaterEqual(len(b["distrikte"]), 5)
+        schule = {"themen": ["school situations"], "orte": ["classroom", "classroom"], "saison": "autumn",
+                  "konflikt": "temptation", "struktur": "setup-conflict-moral", "setpiece": "found phone"}
+        punkte, gruende = self.D.bewerten(schule, verlauf + [verlauf[-1]])
+        self.assertGreater(punkte, 2)
+        self.assertTrue(any("school share" in x for x in gruende))

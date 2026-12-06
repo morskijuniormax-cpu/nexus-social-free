@@ -1,0 +1,458 @@
+{
+ "hinweis": "Seasonal layers on top of the shared city. Each season has its own complete collection: ground cover, vegetation, weather, light per time of day, decorations, clothing, props, ambience and effects. Winter is implemented first in Blender (hy_saison.py); the structure is identical for all four.",
+ "reihenfolge": [
+  "winter",
+  "spring",
+  "summer",
+  "autumn"
+ ],
+ "saisons": {
+  "winter": {
+   "monate": [
+    12,
+    1,
+    2
+   ],
+   "boden": {
+    "strasse": "wet dark asphalt with slush at the curbs",
+    "gehweg": "packed snow",
+    "wiese": "snow, 15 cm",
+    "dach": "snow caps",
+    "fahrzeuge": "snow on roofs and hoods"
+   },
+   "vegetation": {
+    "laubbaum": "bare branches with snow",
+    "nadelbaum": "dark green with snow",
+    "busch": "snow-covered",
+    "blumen": "none"
+   },
+   "wetter": {
+    "klar_kalt": 0.35,
+    "leichter_schneefall": 0.4,
+    "schneesturm": 0.1,
+    "grau_bedeckt": 0.15
+   },
+   "licht": {
+    "morgen": "low cold sun, long blue shadows",
+    "tag": "bright white overcast, soft shadows",
+    "nachmittag": "early golden hour at 15:30",
+    "abend": "blue hour, warm windows and string lights dominate",
+    "nacht": "dark blue sky, all lights on, snow glowing"
+   },
+   "dekoration": {
+    "immer": [
+     "warm window light",
+     "icicles on gutters",
+     "snowmen in yards",
+     "salt bins",
+     "winter shop displays"
+    ],
+    "weihnachten": [
+     "string lights across streets",
+     "lit Christmas tree on the square",
+     "Christmas market stalls",
+     "wreaths on doors",
+     "decorated shop windows",
+     "roof lights on houses",
+     "candy cane lamp wraps",
+     "star on the tree"
+    ]
+   },
+   "weihnachten_zeitraum": {
+    "von": "11-25",
+    "bis": "01-06"
+   },
+   "kleidung": {
+    "nex": "dark winter jacket open over the orange hoodie, grey knit beanie, orange-grey scarf, gloves",
+    "freunde": "puffer jackets, beanies, scarves",
+    "erwachsene": "long coats, scarves"
+   },
+   "props": [
+    "sled",
+    "snowballs",
+    "hot chocolate cups",
+    "shovel",
+    "gift boxes",
+    "ice skates"
+   ],
+   "atmosphaere": [
+    "soft wind",
+    "footsteps crunching in snow",
+    "distant sleigh bells (Christmas only)",
+    "muffled city"
+   ],
+   "effekte": [
+    "snowfall particles",
+    "breath vapor",
+    "snow puffs at footsteps",
+    "frost on windows"
+   ],
+   "palette": {
+    "himmel": "#b9cde0",
+    "schnee": "#f2f6fb",
+    "schatten": "#7d93b5",
+    "akzent_warm": "#ffb35c",
+    "akzent_rot": "#c8323c"
+   }
+  },
+  "spring": {
+   "monate": [
+    3,
+    4,
+    5
+   ],
+   "boden": {
+    "strasse": "clean asphalt, occasional puddles",
+    "gehweg": "light paving",
+    "wiese": "fresh bright grass",
+    "dach": "clean",
+    "fahrzeuge": "clean, some pollen"
+   },
+   "vegetation": {
+    "laubbaum": "fresh light-green leaves, some blossoming pink/white",
+    "nadelbaum": "green",
+    "busch": "fresh green",
+    "blumen": "tulips, daffodils in planters and beds"
+   },
+   "wetter": {
+    "sonnig_mild": 0.4,
+    "wechselhaft": 0.3,
+    "regenschauer": 0.25,
+    "gewitter": 0.05
+   },
+   "licht": {
+    "morgen": "fresh cool light",
+    "tag": "bright soft sun, light clouds",
+    "nachmittag": "warm soft sun",
+    "abend": "pastel sunset",
+    "nacht": "clear, cool"
+   },
+   "dekoration": {
+    "immer": [
+     "flower planters",
+     "open windows",
+     "bunting",
+     "garden tools"
+    ],
+    "ostern": [
+     "painted eggs in shop windows",
+     "spring sale signs"
+    ]
+   },
+   "kleidung": {
+    "nex": "orange hoodie, light jeans, sneakers; light rain jacket when raining",
+    "freunde": "hoodies, light jackets",
+    "erwachsene": "trench coats, umbrellas when raining"
+   },
+   "props": [
+    "umbrella",
+    "bicycle",
+    "kite",
+    "watering can"
+   ],
+   "atmosphaere": [
+    "birdsong",
+    "light breeze",
+    "rain on umbrellas (rainy days)"
+   ],
+   "effekte": [
+    "falling blossom petals",
+    "rain streaks",
+    "puddle splashes"
+   ],
+   "palette": {
+    "himmel": "#a9d4f5",
+    "gras": "#7ccd4f",
+    "bluete": "#f6b9cf",
+    "akzent": "#ffe066"
+   }
+  },
+  "summer": {
+   "monate": [
+    6,
+    7,
+    8
+   ],
+   "boden": {
+    "strasse": "sunlit dry asphalt",
+    "gehweg": "warm paving",
+    "wiese": "deep green grass",
+    "dach": "clean",
+    "fahrzeuge": "shiny, sunlit"
+   },
+   "vegetation": {
+    "laubbaum": "full dark-green canopy",
+    "nadelbaum": "green",
+    "busch": "dense green",
+    "blumen": "sunflowers, roses"
+   },
+   "wetter": {
+    "sonnig_heiss": 0.55,
+    "leicht_bewoelkt": 0.25,
+    "gewitter_abends": 0.15,
+    "schwuel": 0.05
+   },
+   "licht": {
+    "morgen": "early bright sun",
+    "tag": "strong high sun, hard short shadows",
+    "nachmittag": "warm saturated light",
+    "abend": "long golden evening, late sunset",
+    "nacht": "warm night, string lights on terraces"
+   },
+   "dekoration": {
+    "immer": [
+     "parasols",
+     "outdoor café tables",
+     "ice cream signs",
+     "sprinklers",
+     "pool floats"
+    ],
+    "festival": [
+     "festival stage",
+     "food trucks",
+     "fairy lights"
+    ]
+   },
+   "kleidung": {
+    "nex": "orange t-shirt with hoodie tied around the waist, shorts, sneakers, sunglasses on the head",
+    "freunde": "t-shirts, shorts, caps",
+    "erwachsene": "shirts, sundresses, sun hats"
+   },
+   "props": [
+    "ice cream",
+    "water gun",
+    "beach ball",
+    "barbecue",
+    "sunscreen",
+    "towel"
+   ],
+   "atmosphaere": [
+    "cicadas/crickets",
+    "kids playing",
+    "splashing water",
+    "ice cream truck jingle"
+   ],
+   "effekte": [
+    "heat shimmer",
+    "water splashes",
+    "lens flare"
+   ],
+   "palette": {
+    "himmel": "#6ec1ff",
+    "gras": "#3f9a2f",
+    "sonne": "#fff1b8",
+    "akzent": "#ff8a3d"
+   }
+  },
+  "autumn": {
+   "monate": [
+    9,
+    10,
+    11
+   ],
+   "boden": {
+    "strasse": "wet reflective asphalt",
+    "gehweg": "scattered leaves",
+    "wiese": "leaf-covered grass",
+    "dach": "leaves in gutters",
+    "fahrzeuge": "leaves on windshields"
+   },
+   "vegetation": {
+    "laubbaum": "orange, red and yellow foliage, thinning",
+    "nadelbaum": "green",
+    "busch": "red-brown",
+    "blumen": "chrysanthemums, pumpkins"
+   },
+   "wetter": {
+    "goldener_oktober": 0.3,
+    "nieselregen": 0.3,
+    "nebel": 0.2,
+    "sturm": 0.2
+   },
+   "licht": {
+    "morgen": "fog, diffuse light",
+    "tag": "soft overcast",
+    "nachmittag": "low golden sun",
+    "abend": "early darkness at 17:00, warm windows",
+    "nacht": "dark, wet reflections"
+   },
+   "dekoration": {
+    "immer": [
+     "leaf piles",
+     "pumpkins on steps",
+     "harvest displays",
+     "rakes"
+    ],
+    "halloween": [
+     "jack-o'-lanterns",
+     "spider webs",
+     "costume shop windows"
+    ]
+   },
+   "halloween_zeitraum": {
+    "von": "10-20",
+    "bis": "10-31"
+   },
+   "kleidung": {
+    "nex": "brown/olive jacket over the orange hoodie, jeans, boots",
+    "freunde": "flannel shirts, light coats",
+    "erwachsene": "coats, umbrellas"
+   },
+   "props": [
+    "rake",
+    "umbrella",
+    "hot apple cider",
+    "pumpkin"
+   ],
+   "atmosphaere": [
+    "wind gusts",
+    "rustling leaves",
+    "rain on windows"
+   ],
+   "effekte": [
+    "falling leaves",
+    "fog",
+    "drizzle",
+    "wet reflections"
+   ],
+   "palette": {
+    "himmel": "#c9c2b5",
+    "laub_1": "#e2711d",
+    "laub_2": "#c1292e",
+    "laub_3": "#f4b33b",
+    "boden_nass": "#3b3a3a"
+   }
+  }
+ },
+ "schluessel": {
+  "winter": [
+   "snow",
+   "snowball",
+   "snowman",
+   "christmas",
+   "xmas",
+   "santa",
+   "gift",
+   "present",
+   "sled",
+   "ice skating",
+   "frozen",
+   "freezing",
+   "cold",
+   "winter",
+   "new year",
+   "hot chocolate",
+   "scarf",
+   "mittens",
+   "december",
+   "january"
+  ],
+  "spring": [
+   "spring",
+   "blossom",
+   "flowers",
+   "easter",
+   "april",
+   "may",
+   "rain jacket",
+   "allergy",
+   "garden",
+   "bike ride"
+  ],
+  "summer": [
+   "summer",
+   "pool",
+   "beach",
+   "swim",
+   "ice cream",
+   "sunscreen",
+   "heat",
+   "hot day",
+   "vacation",
+   "barbecue",
+   "bbq",
+   "water gun",
+   "festival",
+   "july",
+   "august"
+  ],
+  "autumn": [
+   "autumn",
+   "fall",
+   "leaves",
+   "halloween",
+   "pumpkin",
+   "costume",
+   "thanksgiving",
+   "fog",
+   "october",
+   "november",
+   "back to school"
+  ]
+ },
+ "tageszeit_schluessel": {
+  "morgen": [
+   "morning",
+   "breakfast",
+   "alarm",
+   "woke up",
+   "before school",
+   "sunrise"
+  ],
+  "tag": [
+   "lunch",
+   "noon",
+   "afternoon",
+   "after school",
+   "today"
+  ],
+  "abend": [
+   "evening",
+   "dinner",
+   "sunset",
+   "tonight",
+   "after dark"
+  ],
+  "nacht": [
+   "night",
+   "midnight",
+   "2 am",
+   "3 am",
+   "sleep",
+   "dark"
+  ]
+ },
+ "wetter_schluessel": {
+  "leichter_schneefall": [
+   "snowing",
+   "snowflakes",
+   "snowfall"
+  ],
+  "schneesturm": [
+   "blizzard",
+   "snowstorm"
+  ],
+  "regenschauer": [
+   "rain",
+   "raining",
+   "umbrella",
+   "soaked"
+  ],
+  "gewitter": [
+   "thunder",
+   "lightning",
+   "storm"
+  ],
+  "nebel": [
+   "fog",
+   "foggy",
+   "mist"
+  ],
+  "sonnig_heiss": [
+   "hot",
+   "heatwave",
+   "sunburn",
+   "sunny"
+  ]
+ }
+}

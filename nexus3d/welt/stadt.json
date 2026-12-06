@@ -1,0 +1,1063 @@
+{
+ "name": "Nexton",
+ "hinweis": "One persistent city. Every location keeps its id, district, position and layout in all four seasons; only the seasonal layer (vegetation, ground cover, weather, light, decorations, clothing, ambience) changes.",
+ "districts": {
+  "old_town": {
+   "name": "Old Town",
+   "zentrum": [
+    0,
+    0
+   ],
+   "charakter": "historic shopping streets, market square, cafés"
+  },
+  "riverside": {
+   "name": "Riverside",
+   "zentrum": [
+    -600,
+    250
+   ],
+   "charakter": "river, park, lake, boathouse, bridge"
+  },
+  "northside": {
+   "name": "Northside",
+   "zentrum": [
+    0,
+    700
+   ],
+   "charakter": "family houses, apartments, quiet streets"
+  },
+  "downtown": {
+   "name": "Downtown",
+   "zentrum": [
+    700,
+    100
+   ],
+   "charakter": "mall, office towers, train station, hospital, police"
+  },
+  "campus": {
+   "name": "Campus",
+   "zentrum": [
+    -300,
+    -600
+   ],
+   "charakter": "school, sports field, library"
+  },
+  "eastside": {
+   "name": "Eastside",
+   "zentrum": [
+    900,
+    -500
+   ],
+   "charakter": "arcade, bowling, cinema, pool, amusement pier"
+  },
+  "outskirts": {
+   "name": "Outskirts",
+   "zentrum": [
+    -1500,
+    -900
+   ],
+   "charakter": "forest, camping, beach, lake shore, airport"
+  }
+ },
+ "locations": [
+  {
+   "id": "market_square",
+   "name": "Market Square",
+   "district": "old_town",
+   "kategorie": "city",
+   "innen": false,
+   "position": [
+    -90,
+    -60
+   ],
+   "render_basis": "hy_stadt.marktplatz",
+   "tags": [
+    "square",
+    "market",
+    "fountain",
+    "shops",
+    "outside",
+    "christmas market",
+    "festival"
+   ],
+   "nachbarn": [
+    "main_street",
+    "cafe_luna",
+    "bakery"
+   ],
+   "saison_highlights": {
+    "winter": "Christmas market with stalls, big tree, string lights",
+    "spring": "flower market",
+    "summer": "café tables outside, street musicians",
+    "autumn": "harvest stalls, pumpkins"
+   }
+  },
+  {
+   "id": "main_street",
+   "name": "Main Street",
+   "district": "old_town",
+   "kategorie": "city",
+   "innen": false,
+   "position": [
+    -30,
+    -60
+   ],
+   "render_basis": "hy_stadt.marktplatz",
+   "tags": [
+    "street",
+    "sidewalk",
+    "shops",
+    "shop window",
+    "bus",
+    "traffic",
+    "crosswalk"
+   ],
+   "nachbarn": [
+    "market_square",
+    "barbershop"
+   ],
+   "saison_highlights": {}
+  },
+  {
+   "id": "cafe_luna",
+   "name": "Café Luna",
+   "district": "old_town",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    30,
+    -60
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "café",
+    "coffee",
+    "cake",
+    "date",
+    "table"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "bakery",
+   "name": "Nexton Bakery",
+   "district": "old_town",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    90,
+    -60
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "bakery",
+    "bread",
+    "donut",
+    "cookies"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "barbershop",
+   "name": "Fade Factory Barbershop",
+   "district": "old_town",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    -90,
+    0
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "barber",
+    "haircut",
+    "hair",
+    "mirror"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "pizza_place",
+   "name": "Tony's Pizza",
+   "district": "old_town",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    -30,
+    0
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "pizza",
+    "restaurant",
+    "dinner",
+    "food"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "convenience_store",
+   "name": "24/7 Corner Store",
+   "district": "old_town",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    30,
+    0
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "store",
+    "snacks",
+    "shop",
+    "cashier",
+    "energy drink"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "riverside_park",
+   "name": "Riverside Park",
+   "district": "riverside",
+   "kategorie": "nature",
+   "innen": false,
+   "position": [
+    -690,
+    190
+   ],
+   "render_basis": "hy_stadt.park",
+   "tags": [
+    "park",
+    "grass",
+    "trees",
+    "bench",
+    "dog",
+    "picnic",
+    "path",
+    "pond"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {
+    "winter": "snowy paths, frozen pond, snowman",
+    "spring": "blossoms, ducks",
+    "summer": "picnics, sprinklers",
+    "autumn": "leaf piles, fog over the pond"
+   }
+  },
+  {
+   "id": "lake_shore",
+   "name": "Silver Lake",
+   "district": "riverside",
+   "kategorie": "nature",
+   "innen": false,
+   "position": [
+    -630,
+    190
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "lake",
+    "water",
+    "boat",
+    "swim",
+    "pier",
+    "ice skating"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "bridge",
+   "name": "Old Stone Bridge",
+   "district": "riverside",
+   "kategorie": "city",
+   "innen": false,
+   "position": [
+    -570,
+    190
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "bridge",
+    "river",
+    "railing",
+    "view"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "playground",
+   "name": "Riverside Playground",
+   "district": "riverside",
+   "kategorie": "city",
+   "innen": false,
+   "position": [
+    -510,
+    190
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "playground",
+    "slide",
+    "swing",
+    "sandbox"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "nex_house",
+   "name": "Nex's House",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": false,
+   "position": [
+    -90,
+    640
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "home",
+    "house",
+    "front door",
+    "garden",
+    "driveway"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {
+    "winter": "lights on the roof, snowman in the yard",
+    "summer": "sprinkler, barbecue",
+    "autumn": "leaves in the gutter, pumpkin on the steps",
+    "spring": "flower beds"
+   }
+  },
+  {
+   "id": "nex_bedroom",
+   "name": "Nex's Bedroom",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": true,
+   "position": [
+    -30,
+    640
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "bedroom",
+    "bed",
+    "gaming",
+    "desk",
+    "console",
+    "alarm"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "nex_kitchen",
+   "name": "Kitchen",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": true,
+   "position": [
+    30,
+    640
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "kitchen",
+    "fridge",
+    "breakfast",
+    "cooking",
+    "mom",
+    "dad"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "nex_living_room",
+   "name": "Living Room",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": true,
+   "position": [
+    90,
+    640
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "living room",
+    "couch",
+    "sofa",
+    "tv",
+    "family",
+    "christmas tree"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "bathroom",
+   "name": "Bathroom",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": true,
+   "position": [
+    -90,
+    700
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "bathroom",
+    "mirror",
+    "shower",
+    "toothbrush"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "garage",
+   "name": "Garage",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": true,
+   "position": [
+    -30,
+    700
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "garage",
+    "car",
+    "tools",
+    "bike"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "apartment_hallway",
+   "name": "Apartment Hallway",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": true,
+   "position": [
+    30,
+    700
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "hallway",
+    "neighbor",
+    "stairs",
+    "elevator",
+    "door"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "neighborhood_street",
+   "name": "Maple Street",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": false,
+   "position": [
+    90,
+    700
+   ],
+   "render_basis": "hy_stadt.marktplatz",
+   "tags": [
+    "neighborhood",
+    "street",
+    "neighbor",
+    "mailbox",
+    "sidewalk",
+    "front yard"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "backyard",
+   "name": "Backyard",
+   "district": "northside",
+   "kategorie": "residential",
+   "innen": false,
+   "position": [
+    -90,
+    760
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "backyard",
+    "barbecue",
+    "fence",
+    "trampoline",
+    "garden"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "mall",
+   "name": "Nexton Mall",
+   "district": "downtown",
+   "kategorie": "entertainment",
+   "innen": true,
+   "position": [
+    610,
+    40
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "mall",
+    "shopping",
+    "escalator",
+    "food court",
+    "store"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {
+    "winter": "giant decorated tree, Santa's corner, gift wrapping"
+   }
+  },
+  {
+   "id": "supermarket",
+   "name": "FreshMart",
+   "district": "downtown",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    670,
+    40
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "supermarket",
+    "groceries",
+    "cart",
+    "checkout",
+    "aisle"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "train_station",
+   "name": "Central Station",
+   "district": "downtown",
+   "kategorie": "travel",
+   "innen": false,
+   "position": [
+    730,
+    40
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "train",
+    "station",
+    "platform",
+    "ticket",
+    "travel"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "hospital",
+   "name": "St. Clara Hospital",
+   "district": "downtown",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    790,
+    40
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "hospital",
+    "doctor",
+    "nurse",
+    "waiting room"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "police_station",
+   "name": "Police Station",
+   "district": "downtown",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    610,
+    100
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "police",
+    "officer",
+    "desk",
+    "report"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "office_tower",
+   "name": "Skyline Tower",
+   "district": "downtown",
+   "kategorie": "city",
+   "innen": false,
+   "position": [
+    670,
+    100
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "office",
+    "skyscraper",
+    "elevator",
+    "rich",
+    "boss"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "bus_stop",
+   "name": "Downtown Bus Stop",
+   "district": "downtown",
+   "kategorie": "city",
+   "innen": false,
+   "position": [
+    730,
+    100
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "bus",
+    "bus stop",
+    "waiting",
+    "ride"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "gym",
+   "name": "Iron Gym",
+   "district": "downtown",
+   "kategorie": "city",
+   "innen": true,
+   "position": [
+    790,
+    100
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "gym",
+    "workout",
+    "weights",
+    "treadmill"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "schoolyard",
+   "name": "Schoolyard",
+   "district": "campus",
+   "kategorie": "school",
+   "innen": false,
+   "position": [
+    -390,
+    -660
+   ],
+   "render_basis": "hy_welten.schulhof",
+   "tags": [
+    "schoolyard",
+    "recess",
+    "school"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "classroom",
+   "name": "Classroom",
+   "district": "campus",
+   "kategorie": "school",
+   "innen": true,
+   "position": [
+    -330,
+    -660
+   ],
+   "render_basis": "hy_welten.klassenzimmer",
+   "tags": [
+    "classroom",
+    "teacher",
+    "test",
+    "exam",
+    "board"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "school_hallway",
+   "name": "School Hallway",
+   "district": "campus",
+   "kategorie": "school",
+   "innen": true,
+   "position": [
+    -270,
+    -660
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "hallway",
+    "locker",
+    "lockers"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "cafeteria",
+   "name": "Cafeteria",
+   "district": "campus",
+   "kategorie": "school",
+   "innen": true,
+   "position": [
+    -210,
+    -660
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "cafeteria",
+    "lunch",
+    "tray"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "sports_field",
+   "name": "Sports Field",
+   "district": "campus",
+   "kategorie": "sports",
+   "innen": false,
+   "position": [
+    -390,
+    -600
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "soccer",
+    "football",
+    "field",
+    "track",
+    "goal",
+    "match"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "school_gym",
+   "name": "School Gym",
+   "district": "campus",
+   "kategorie": "school",
+   "innen": true,
+   "position": [
+    -330,
+    -600
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "gym class",
+    "basketball",
+    "dodgeball"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "arcade",
+   "name": "Pixel Arcade",
+   "district": "eastside",
+   "kategorie": "entertainment",
+   "innen": true,
+   "position": [
+    810,
+    -560
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "arcade",
+    "games",
+    "claw machine",
+    "high score"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "bowling",
+   "name": "Strike Zone Bowling",
+   "district": "eastside",
+   "kategorie": "entertainment",
+   "innen": true,
+   "position": [
+    870,
+    -560
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "bowling",
+    "strike",
+    "lane"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "cinema",
+   "name": "Galaxy Cinema",
+   "district": "eastside",
+   "kategorie": "entertainment",
+   "innen": true,
+   "position": [
+    930,
+    -560
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "cinema",
+    "movie",
+    "popcorn",
+    "screen"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "swimming_pool",
+   "name": "Splash Pool",
+   "district": "eastside",
+   "kategorie": "entertainment",
+   "innen": false,
+   "position": [
+    990,
+    -560
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "pool",
+    "swim",
+    "diving board",
+    "slide",
+    "lifeguard"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {
+    "summer": "open-air pool full of people",
+    "winter": "closed, covered in snow (indoor hall open)"
+   }
+  },
+  {
+   "id": "amusement_pier",
+   "name": "Nexton Pier",
+   "district": "eastside",
+   "kategorie": "entertainment",
+   "innen": false,
+   "position": [
+    810,
+    -500
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "amusement park",
+    "roller coaster",
+    "ferris wheel",
+    "cotton candy"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "concert_hall",
+   "name": "Echo Hall",
+   "district": "eastside",
+   "kategorie": "entertainment",
+   "innen": true,
+   "position": [
+    870,
+    -500
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "concert",
+    "stage",
+    "band",
+    "crowd"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "ice_rink",
+   "name": "Frost Rink",
+   "district": "eastside",
+   "kategorie": "entertainment",
+   "innen": false,
+   "position": [
+    930,
+    -500
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "ice skating",
+    "rink",
+    "skates"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {
+    "winter": "main season, music and lights"
+   }
+  },
+  {
+   "id": "forest",
+   "name": "Whispering Woods",
+   "district": "outskirts",
+   "kategorie": "nature",
+   "innen": false,
+   "position": [
+    -1590,
+    -960
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "forest",
+    "woods",
+    "trail",
+    "trees",
+    "hiking"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "campground",
+   "name": "Pine Camp",
+   "district": "outskirts",
+   "kategorie": "travel",
+   "innen": false,
+   "position": [
+    -1530,
+    -960
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "camping",
+    "tent",
+    "campfire",
+    "marshmallow"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "beach",
+   "name": "Sunset Beach",
+   "district": "outskirts",
+   "kategorie": "nature",
+   "innen": false,
+   "position": [
+    -1470,
+    -960
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "beach",
+    "sand",
+    "sea",
+    "waves",
+    "sunscreen"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "airport",
+   "name": "Nexton Airport",
+   "district": "outskirts",
+   "kategorie": "travel",
+   "innen": true,
+   "position": [
+    -1410,
+    -960
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "airport",
+    "flight",
+    "plane",
+    "gate",
+    "suitcase"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "hotel",
+   "name": "Seaview Hotel",
+   "district": "outskirts",
+   "kategorie": "travel",
+   "innen": true,
+   "position": [
+    -1590,
+    -900
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "hotel",
+    "vacation",
+    "room service",
+    "lobby"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  },
+  {
+   "id": "holiday_cabin",
+   "name": "Holiday Cabin",
+   "district": "outskirts",
+   "kategorie": "travel",
+   "innen": true,
+   "position": [
+    -1530,
+    -900
+   ],
+   "render_basis": "neu",
+   "tags": [
+    "cabin",
+    "fireplace",
+    "holiday home",
+    "ski"
+   ],
+   "nachbarn": [],
+   "saison_highlights": {}
+  }
+ ]
+}

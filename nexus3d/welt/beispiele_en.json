@@ -1,0 +1,432 @@
+{
+ "hinweis": "English test stories across seasons and locations (timing estimated; in production it comes from the English voice recording).",
+ "geschichten": [
+  {
+   "titel": "The Christmas Market Bet",
+   "themen": [
+    "competition",
+    "friendship"
+   ],
+   "konflikt": "bet",
+   "struktur": "hook-escalation-twist",
+   "setpiece": "giant pretzel",
+   "datum": "2026-12-12",
+   "besetzung": [
+    "nex",
+    "robin",
+    "mia"
+   ],
+   "saetze": [
+    {
+     "sprecher": "nex",
+     "emotion": "excited",
+     "text": "So Robin bet me I couldn't eat a pretzel the size of my head at the Christmas market.",
+     "t0": 0.3,
+     "t1": 6.13
+    },
+    {
+     "sprecher": "robin",
+     "emotion": "funny",
+     "text": "Bro, the guy at the stall literally needed two hands to give it to you.",
+     "t0": 6.25,
+     "t1": 11.15
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "proud",
+     "text": "First bite. Easy. Second bite. Still easy. Third bite? My jaw filed a complaint.",
+     "t0": 11.27,
+     "t1": 15.86
+    },
+    {
+     "sprecher": "mia",
+     "emotion": "annoyed",
+     "text": "You're dropping crumbs all over the snow, the pigeons are lining up.",
+     "t0": 15.98,
+     "t1": 19.95
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "surprised",
+     "text": "And then the whole market starts chanting my name under the big Christmas tree!",
+     "t0": 20.07,
+     "t1": 24.66
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "funny",
+     "text": "Turns out Robin bet the stall owner too. He won a free pretzel. I won a stomachache.",
+     "t0": 24.78,
+     "t1": 30.3
+    }
+   ]
+  },
+  {
+   "titel": "Pool Day Disaster",
+   "themen": [
+    "embarrassment",
+    "summer activities"
+   ],
+   "konflikt": "show-off",
+   "struktur": "hook-setup-fail",
+   "setpiece": "belly flop",
+   "datum": "2026-07-18",
+   "besetzung": [
+    "nex",
+    "jonas"
+   ],
+   "saetze": [
+    {
+     "sprecher": "nex",
+     "emotion": "excited",
+     "text": "It was the hottest day of the summer and the pool was packed.",
+     "t0": 0.3,
+     "t1": 4.58
+    },
+    {
+     "sprecher": "jonas",
+     "emotion": "funny",
+     "text": "Watch this, I'm doing a backflip off the high diving board.",
+     "t0": 4.7,
+     "t1": 8.36
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "scared",
+     "text": "The lifeguard just stood up. The lifeguard never stands up.",
+     "t0": 8.48,
+     "t1": 11.83
+    },
+    {
+     "sprecher": "jonas",
+     "emotion": "shocked",
+     "text": "Wait, wait, I changed my mind, it's way higher up here!",
+     "t0": 11.95,
+     "t1": 15.61
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "funny",
+     "text": "Biggest belly flop in Nexton history. Even the ice cream truck stopped playing music.",
+     "t0": 15.73,
+     "t1": 20.32
+    }
+   ]
+  },
+  {
+   "titel": "The Haunted Leaf Pile",
+   "themen": [
+    "mystery",
+    "neighborhood drama"
+   ],
+   "konflikt": "prank",
+   "struktur": "mystery-reveal",
+   "setpiece": "leaf pile explosion",
+   "datum": "2026-10-24",
+   "besetzung": [
+    "nex",
+    "robin"
+   ],
+   "saetze": [
+    {
+     "sprecher": "nex",
+     "emotion": "thoughtful",
+     "text": "Every morning there's a new leaf pile in front of our house, and nobody admits doing it.",
+     "t0": 0.3,
+     "t1": 5.82
+    },
+    {
+     "sprecher": "robin",
+     "emotion": "suspicious",
+     "text": "It's Halloween week, man. Maybe the pumpkins are doing it.",
+     "t0": 5.94,
+     "t1": 9.29
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "scared",
+     "text": "Then the pile started moving. In the fog. At seven in the morning.",
+     "t0": 9.41,
+     "t1": 13.69
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "surprised",
+     "text": "Out jumps my neighbor's dog with a pumpkin bucket on his head!",
+     "t0": 13.81,
+     "t1": 17.78
+    },
+    {
+     "sprecher": "robin",
+     "emotion": "happy",
+     "text": "Best Halloween costume this year, and he didn't even try.",
+     "t0": 17.9,
+     "t1": 21.25
+    }
+   ]
+  },
+  {
+   "titel": "Allergy Season Date",
+   "themen": [
+    "relationships",
+    "funny misunderstandings"
+   ],
+   "konflikt": "misunderstanding",
+   "struktur": "setup-escalation-punchline",
+   "setpiece": "sneezing fit",
+   "datum": "2026-04-20",
+   "besetzung": [
+    "nex",
+    "mia"
+   ],
+   "saetze": [
+    {
+     "sprecher": "nex",
+     "emotion": "nervous",
+     "text": "I finally asked Mia to get coffee at Café Luna.",
+     "t0": 0.3,
+     "t1": 3.65
+    },
+    {
+     "sprecher": "mia",
+     "emotion": "happy",
+     "text": "She shows up with a giant bouquet of spring flowers. For me.",
+     "t0": 3.77,
+     "t1": 7.74
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "embarrassed",
+     "text": "I'm allergic to literally every flower that blooms in April.",
+     "t0": 7.86,
+     "t1": 11.21
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "funny",
+     "text": "I sneezed so hard the barista asked if I needed a doctor.",
+     "t0": 11.33,
+     "t1": 15.3
+    },
+    {
+     "sprecher": "mia",
+     "emotion": "funny",
+     "text": "Next time I'm bringing you a cactus.",
+     "t0": 15.42,
+     "t1": 17.84
+    }
+   ]
+  },
+  {
+   "titel": "Mall Escalator Chase",
+   "themen": [
+    "shopping",
+    "unexpected situations"
+   ],
+   "konflikt": "chase",
+   "struktur": "hook-escalation-twist",
+   "setpiece": "escalator chase",
+   "datum": "2026-03-07",
+   "besetzung": [
+    "nex",
+    "jonas"
+   ],
+   "saetze": [
+    {
+     "sprecher": "nex",
+     "emotion": "excited",
+     "text": "A kid grabbed my phone at the mall food court and ran for the escalator.",
+     "t0": 0.3,
+     "t1": 5.2
+    },
+    {
+     "sprecher": "jonas",
+     "emotion": "shocked",
+     "text": "He's going up the down escalator! Who does that?",
+     "t0": 5.32,
+     "t1": 8.36
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "angry",
+     "text": "So now I'm running up the down escalator too, in front of the entire mall.",
+     "t0": 8.48,
+     "t1": 13.38
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "surprised",
+     "text": "At the top he just hands it back and says: your mom is calling.",
+     "t0": 13.5,
+     "t1": 18.09
+    },
+    {
+     "sprecher": "jonas",
+     "emotion": "funny",
+     "text": "Bro got phone-jacked by a delivery service.",
+     "t0": 18.21,
+     "t1": 20.63
+    }
+   ]
+  },
+  {
+   "titel": "Camping Without Signal",
+   "themen": [
+    "travel",
+    "friendship"
+   ],
+   "konflikt": "survival",
+   "struktur": "setup-escalation-twist",
+   "setpiece": "tent collapse",
+   "datum": "2026-08-02",
+   "besetzung": [
+    "nex",
+    "robin",
+    "jonas"
+   ],
+   "saetze": [
+    {
+     "sprecher": "robin",
+     "emotion": "excited",
+     "text": "Camping trip, three days, no phones, just nature.",
+     "t0": 0.3,
+     "t1": 3.03
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "nervous",
+     "text": "Day one: the tent collapses. Day one, hour one.",
+     "t0": 3.15,
+     "t1": 6.19
+    },
+    {
+     "sprecher": "jonas",
+     "emotion": "funny",
+     "text": "I found signal on top of a rock, but only if you stand on one leg.",
+     "t0": 6.31,
+     "t1": 11.52
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "surprised",
+     "text": "Then a family drives up with a camper that has a TV and a pizza oven.",
+     "t0": 11.64,
+     "t1": 16.85
+    },
+    {
+     "sprecher": "robin",
+     "emotion": "happy",
+     "text": "We spent the rest of the trip watching movies at their campfire.",
+     "t0": 16.97,
+     "t1": 20.94
+    }
+   ]
+  },
+  {
+   "titel": "Snow Day Business",
+   "themen": [
+    "money",
+    "neighborhood drama"
+   ],
+   "konflikt": "competition",
+   "struktur": "hook-escalation-twist",
+   "setpiece": "snowball fight",
+   "datum": "2027-01-15",
+   "besetzung": [
+    "nex",
+    "mia"
+   ],
+   "saetze": [
+    {
+     "sprecher": "nex",
+     "emotion": "excited",
+     "text": "Snow day! I started a driveway shoveling business on Maple Street.",
+     "t0": 0.3,
+     "t1": 3.96
+    },
+    {
+     "sprecher": "mia",
+     "emotion": "funny",
+     "text": "Ten dollars a driveway. I opened a competing business across the street for nine.",
+     "t0": 4.08,
+     "t1": 8.67
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "angry",
+     "text": "So I lowered my price to eight and threw in a free snowman.",
+     "t0": 8.79,
+     "t1": 13.07
+    },
+    {
+     "sprecher": "mia",
+     "emotion": "proud",
+     "text": "I offered hot chocolate. Game over.",
+     "t0": 13.19,
+     "t1": 15.3
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "funny",
+     "text": "By noon we were both broke, freezing, and the snowplow did every driveway for free.",
+     "t0": 15.42,
+     "t1": 20.32
+    }
+   ]
+  },
+  {
+   "titel": "Exam Cheat Sheet",
+   "themen": [
+    "school situations",
+    "secrets"
+   ],
+   "konflikt": "temptation",
+   "struktur": "setup-conflict-moral",
+   "setpiece": "found phone",
+   "datum": "2026-09-15",
+   "besetzung": [
+    "nex",
+    "robin",
+    "jonas",
+    "mia"
+   ],
+   "saetze": [
+    {
+     "sprecher": "robin",
+     "emotion": "excited",
+     "text": "Robin found a phone in the schoolyard with all the test answers on it.",
+     "t0": 0.3,
+     "t1": 4.89
+    },
+    {
+     "sprecher": "jonas",
+     "emotion": "excited",
+     "text": "This could save us, but we gotta be careful, guys.",
+     "t0": 5.01,
+     "t1": 8.36
+    },
+    {
+     "sprecher": "mia",
+     "emotion": "annoyed",
+     "text": "Nope, no way. That's cheating, and you know it.",
+     "t0": 8.48,
+     "t1": 11.52
+    },
+    {
+     "sprecher": "nex",
+     "emotion": "proud",
+     "text": "Okay, listen up. We're handing it to the teacher right now.",
+     "t0": 11.64,
+     "t1": 15.3
+    },
+    {
+     "sprecher": "robin",
+     "emotion": "funny",
+     "text": "Turned out the phone was Jonas's all along, and the answers were wrong.",
+     "t0": 15.42,
+     "t1": 19.7
+    }
+   ]
+  }
+ ]
+}
