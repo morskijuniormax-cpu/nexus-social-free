@@ -1,0 +1,100 @@
+name: NEXUS Posentest – neue Bewegungen in Blender
+
+# Testlauf, nicht Teil der täglichen Pipeline. Rendert Nex mit den neuen Bewegungen aus
+# nexus3d/bibliothek/posen.py (über nexus3d/blender/hy_posen.py) und baut Video + Kontaktbogen.
+# Ergebnisse: Branch "nexus-posentest". Keine Veröffentlichung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: "Cycles-Samples"
+        default: "16"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexus-posentest
+  cancel-in-progress: true
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender aus Cache
+        id: bc
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden
+        if: steps.bc.outputs.cache-hit != 'true'
+        run: mkdir -p blender && curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: Texturen aus Cache
+        uses: actions/cache/restore@v4
+        with:
+          path: assets
+          key: polyhaven-v1
+      - name: Bibliotheken
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq --no-install-recommends \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 ffmpeg >/dev/null && break; sleep 5; done
+      - name: Bewegungen rendern
+        run: |
+          ./blender/blender -b --factory-startup -noaudio -P nexus3d/blender/posentest.py -- --figuren nexus/studio/figuren.json \
+            --assets assets --out posen --samples "${{ inputs.samples }}" 2>&1 | tee blender.txt | grep -E "CLIP|FERTIG|WARNUNG|Error|Traceback" || true
+          grep -q "^FERTIG" blender.txt || { tail -80 blender.txt; exit 1; }
+      - name: Video und Kontaktbogen
+        run: |
+          pip install -q pillow
+          python3 - <<'EOF'
+          import glob, json, os
+          from PIL import Image, ImageDraw
+          bilder = sorted(glob.glob("posen/*.png"))
+          clips = {}
+          for b in bilder:
+              n = os.path.basename(b).rsplit("_", 1)[0]
+              clips.setdefault(n, []).append(b)
+          os.makedirs("ergebnis", exist_ok=True)
+          # beschriftete Einzelbilder fürs Video
+          os.makedirs("video", exist_ok=True)
+          i = 0
+          for n, bs in clips.items():
+              for b in bs:
+                  im = Image.open(b).convert("RGB")
+                  ImageDraw.Draw(im).text((12, 12), n.split("_", 1)[1], fill=(255, 255, 255))
+                  im.save(f"video/{i:05d}.png"); i += 1
+          # Kontaktbogen: je Clip 6 Bilder
+          zeilen = list(clips.items())
+          w, h = 180, 320
+          sheet = Image.new("RGB", (6 * w, len(zeilen) * (h + 20)), "white")
+          d = ImageDraw.Draw(sheet)
+          for r, (n, bs) in enumerate(zeilen):
+              d.text((4, r * (h + 20) + 4), n, fill="black")
+              for c in range(6):
+                  b = bs[min(len(bs) - 1, round(c * (len(bs) - 1) / 5))]
+                  sheet.paste(Image.open(b).convert("RGB").resize((w, h)), (c * w, r * (h + 20) + 18))
+          sheet.save("ergebnis/posen_kontakt.jpg", quality=85)
+          EOF
+          ffmpeg -v error -y -framerate 12 -i video/%05d.png -c:v libx264 -pix_fmt yuv420p -crf 23 ergebnis/posen.mp4
+          cp posen/posentest.json ergebnis/
+          cat ergebnis/posentest.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Ergebnis in Branch nexus-posentest
+        run: |
+          mkdir -p /tmp/erg && cp -r ergebnis/. /tmp/erg/
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-posentest
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/erg/. .
+          git add -A
+          git commit -qm "Posentest Lauf ${{ github.run_number }}"
+          git push -f -q origin nexus-posentest
