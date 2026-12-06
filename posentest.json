@@ -1,0 +1,67 @@
+{
+ "fps": 12,
+ "samples": 16,
+ "breite": 540,
+ "clips": [
+  {
+   "clip": "gehen",
+   "bilder": 14,
+   "s_pro_bild": 13.75
+  },
+  {
+   "clip": "rennen",
+   "bilder": 14,
+   "s_pro_bild": 13.69
+  },
+  {
+   "clip": "springen",
+   "bilder": 14,
+   "s_pro_bild": 13.69
+  },
+  {
+   "clip": "zeigen",
+   "bilder": 14,
+   "s_pro_bild": 13.73
+  },
+  {
+   "clip": "winken",
+   "bilder": 17,
+   "s_pro_bild": 13.49
+  },
+  {
+   "clip": "jubeln",
+   "bilder": 19,
+   "s_pro_bild": 13.65
+  },
+  {
+   "clip": "haende_hoch_schock",
+   "bilder": 12,
+   "s_pro_bild": 13.62
+  },
+  {
+   "clip": "achselzucken",
+   "bilder": 13,
+   "s_pro_bild": 13.61
+  },
+  {
+   "clip": "kopfschuetteln",
+   "bilder": 13,
+   "s_pro_bild": 13.52
+  },
+  {
+   "clip": "facepalm",
+   "bilder": 17,
+   "s_pro_bild": 13.76
+  },
+  {
+   "clip": "objekt_geben",
+   "bilder": 17,
+   "s_pro_bild": 13.88
+  },
+  {
+   "clip": "hinfallen",
+   "bilder": 17,
+   "s_pro_bild": 12.0
+  }
+ ]
+}
