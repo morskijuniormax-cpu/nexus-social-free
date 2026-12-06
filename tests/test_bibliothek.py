@@ -149,3 +149,66 @@ class TestUntertitelStil(unittest.TestCase):
         self.assertTrue(any("\\frz" in z for z in zeilen))  # betonte Wörter schräg
         b = U.ass(p["untertitel"], "nexus_welt")
         self.assertIn("&H001EEDE8", b)  # gelb (232,237,30) als ASS-Farbe
+
+
+class TestPosen(unittest.TestCase):
+    def test_alle_clips_im_katalog(self):
+        from nexus3d.bibliothek import posen as P
+        clips = Z.lade_katalog()["animationen"]["clips"]
+        for name in clips:
+            self.assertIn(name, P.ALLE, name)
+
+    def test_bewegungen(self):
+        from nexus3d.bibliothek import posen as P
+        # Gehen: Beine gegenphasig, Vorwärtsweg wächst
+        p = P.pose("gehen", 0.275)
+        self.assertAlmostEqual(p["beinR_x"], -p["beinL_x"], places=5)
+        self.assertGreater(P.pose("gehen", 1.0)["wurzel_vor"], P.pose("gehen", 0.5)["wurzel_vor"])
+        # Springen: Hocke vor dem Sprung, Luftphase hoch
+        self.assertLess(P.pose("springen", 0.18)["wurzel_z"], 0)
+        self.assertGreater(P.pose("springen", 0.5)["wurzel_z"], 0.4)
+        # Jubeln: Arme oben
+        self.assertGreater(P.pose("jubeln", 0.4)["armR_x"], 150)
+        # Spur: Überblendung ohne Sprung beim Wechsel
+        s = P.Spur([(0, "gehen"), (1.0, "jubeln")])
+        a, b = s.bei(0.999), s.bei(1.001)
+        self.assertLess(abs(a["armR_x"] - b["armR_x"]), 5)
+
+
+class TestKlang(unittest.TestCase):
+    def test_mischung_zielwerte(self):
+        import numpy as np
+        from nexus3d.bibliothek import klang as K
+        for name, fn in K.GERAEUSCHE.items():
+            x = fn()
+            self.assertTrue(len(x) > 100 and np.isfinite(x).all() and np.abs(x).max() > 0.01, name)
+        # 6 s "Sprache": modulierter Ton mit Pausen
+        t = np.arange(int(K.SR * 6)) / K.SR
+        sprache = 0.3 * np.sin(2 * np.pi * 180 * t) * (np.sin(2 * np.pi * 2 * t) > -0.3)
+        plan = {"musikbett": "verspielt", "geraeusche": [{"t": 1.0, "geraeusch": "whoosh"}, {"t": 2.0, "geraeusch": "pop"}]}
+        mix, info = K.mischen(sprache, plan, Z.lade_katalog()["ton"], 16.0)
+        self.assertEqual(mix.shape[1], 2)
+        self.assertEqual(info["geraeusche"], 2)
+        self.assertAlmostEqual(info["musik_unter_sprache_db"], 16.0, delta=1.5)
+        seite = (mix[:, 0] - mix[:, 1]) / 2
+        self.assertGreater(np.abs(seite).max(), 0.001)  # Musik/Geräusche breit, nicht mono
+
+
+class TestKamerabewegung(unittest.TestCase):
+    def test_staerken_und_plan(self):
+        from nexus3d.bibliothek import kamera_bewegung as KB
+        leicht = KB.kurve("ranfahrt_leicht", 1.5)
+        self.assertAlmostEqual(leicht[-1]["zoom"] / leicht[0]["zoom"], 1.08, places=2)
+        stark = KB.kurve("ranfahrt_stark", 1.0)
+        self.assertGreater(stark[int(0.4 * len(stark))]["zoom"], 1.25)  # schnell am Anfang
+        rueck = KB.kurve("rueckfahrt", 1.2)
+        self.assertLess(rueck[-1]["zoom"], rueck[0]["zoom"])
+        flug = KB.kurve("flug_schwenk", 2.0, nr=1)
+        self.assertAlmostEqual(abs(flug[-1]["dx"] - flug[0]["dx"]), 0.18, places=2)
+        p = Z.zusammenstellen(saetze(), FIGUREN)
+        kurven = KB.plan_kurven(p)
+        self.assertEqual(len(kurven), len(p["einstellungen"]))
+        gesamt = sum(len(k["bilder"]) for k in kurven)
+        self.assertAlmostEqual(gesamt / KB.FPS, p["einstellungen"][-1]["t1"] - p["einstellungen"][0]["t0"], delta=1.0)
+        l, o, b, h = KB.ausschnitt(stark[-1], 1080, 1920, 1350, 2400)
+        self.assertTrue(0 <= l and l + b <= 1350 and 0 <= o and o + h <= 2400)

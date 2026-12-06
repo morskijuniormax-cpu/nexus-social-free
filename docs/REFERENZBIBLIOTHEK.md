@@ -43,3 +43,15 @@ Referenzvideos selbst werden **nicht** ins Repository gelegt.
 - Gespeichert werden nur Messwerte und eigene Regeln, keine Bilder, Töne, Texte, Stimmen oder Figuren der Referenz.
 - Wortzeiten werden noch aus der Satzdauer geschätzt; später echte Wortzeiten (faster-whisper/WhisperX).
 - Der Plan ist die Grundlage für den nächsten Rendertest; der Renderer liest ihn noch nicht.
+
+## Bausteine (Stand 6. Dezember 2026, getestet in `tests/test_bibliothek.py`)
+
+| Modul | Zweck | Prüfung |
+|---|---|---|
+| `posen.py` | 24 Bewegungen (Gehen, Rennen, Springen, Zeigen, Winken, Jubeln, Schock, Achselzucken, Kopfschütteln, Facepalm, Hinfallen, Sitzen, Geben, Husten …) im Pose-zu-Pose-Stil mit Ausholen und Überschwingen; `Spur` blendet Clipwechsel weich über | Test + 2D-Vorschau aller Bewegungen |
+| `klang.py` | Eigene Geräusche (Whoosh, Pop, Boing, Aufprall, Schock, UI-Piep, Schritte, Konfetti, Menge) und Musikbetten (verspielt, Spannung, Triumph, traurig), synthetisch, lizenzfrei; Mischung mit Ducking und Lautheit | Probe-Mix: −14,6 LUFS, Musik 16,0 dB unter Sprache, Mitte/Seite-Abstand 18,4 dB (Referenz A: 17,5 dB) |
+| `kamera_bewegung.py` | Zoom-/Schwenkkurve je Einstellung mit gemessenen Stärken, Ruck bei Schock | Test der Stärken und Gesamtdauer |
+| `untertitel_stil.py` | Untertitel im Referenzstil als ASS | Testbild neben Referenzbild |
+| `stimmanalyse.py`, `stimmabgleich.py` | Stimm-Messung und Kandidatentest | Workflow `nexus-stimmabgleich.yml` |
+
+Noch offen: Posen und Kamerakurven in den Blender-Renderer einbauen (eigener Testlauf), CC0-Geräusche als Ersatz für synthetische.
