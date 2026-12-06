@@ -51,6 +51,7 @@ Referenzvideos selbst werden **nicht** ins Repository gelegt.
 | `posen.py` | 24 Bewegungen (Gehen, Rennen, Springen, Zeigen, Winken, Jubeln, Schock, Achselzucken, Kopfschütteln, Facepalm, Hinfallen, Sitzen, Geben, Husten …) im Pose-zu-Pose-Stil mit Ausholen und Überschwingen; `Spur` blendet Clipwechsel weich über | Test + 2D-Vorschau aller Bewegungen |
 | `klang.py` | Eigene Geräusche (Whoosh, Pop, Boing, Aufprall, Schock, UI-Piep, Schritte, Konfetti, Menge) und Musikbetten (verspielt, Spannung, Triumph, traurig), synthetisch, lizenzfrei; Mischung mit Ducking und Lautheit | Probe-Mix: −14,6 LUFS, Musik 16,0 dB unter Sprache, Mitte/Seite-Abstand 18,4 dB (Referenz A: 17,5 dB) |
 | `kamera_bewegung.py` | Zoom-/Schwenkkurve je Einstellung mit gemessenen Stärken, Ruck bei Schock | Test der Stärken und Gesamtdauer |
+| `effekte.py` | Comic-Effekte über dem Bild: Schweißtropfen, Ausrufe-/Fragezeichen, Zzz, Sterne, Herz, Dampf, Speedlines, Aufprall-Blitz; Zuordnung Mimik → Effekt | Test + Vorschaubild |
 | `untertitel_stil.py` | Untertitel im Referenzstil als ASS | Testbild neben Referenzbild |
 | `stimmanalyse.py`, `stimmabgleich.py` | Stimm-Messung und Kandidatentest | Workflow `nexus-stimmabgleich.yml` |
 

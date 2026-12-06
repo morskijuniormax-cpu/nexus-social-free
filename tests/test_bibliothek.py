@@ -212,3 +212,18 @@ class TestKamerabewegung(unittest.TestCase):
         self.assertAlmostEqual(gesamt / KB.FPS, p["einstellungen"][-1]["t1"] - p["einstellungen"][0]["t0"], delta=1.0)
         l, o, b, h = KB.ausschnitt(stark[-1], 1080, 1920, 1350, 2400)
         self.assertTrue(0 <= l and l + b <= 1350 and 0 <= o and o + h <= 2400)
+
+
+class TestEffekte(unittest.TestCase):
+    def test_effekte_zeichnen(self):
+        from PIL import Image
+        from nexus3d.bibliothek import effekte as E
+        bg = Image.new("RGB", (540, 960), (74, 144, 217))
+        for name, fn in E.EFFEKTE.items():
+            im = fn(bg.copy(), 270, 400, 80, 0.3).convert("RGB")
+            self.assertNotEqual(im.tobytes(), bg.tobytes(), name)
+        mimik = Z.lade_katalog()["figuren"]["mimik"]
+        for m, eff in E.MIMIK_EFFEKT.items():
+            self.assertIn(m, mimik)
+            self.assertIn(eff, E.EFFEKTE)
+        self.assertNotEqual(E.speedlines(bg, 1.0).convert("RGB").tobytes(), bg.tobytes())
