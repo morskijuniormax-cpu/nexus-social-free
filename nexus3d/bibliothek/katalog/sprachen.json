@@ -1,0 +1,481 @@
+{
+ "hinweis": "Sprachschicht der Produktionsbibliothek. Figuren, Animationen, Welten, Kamera und Bildstil sind sprachneutral und kommen aus den übrigen Katalogen. Hier steht nur, was sich je Sprache ändert: Schlüsselwörter für die Auswahl-Regeln, Stimme, Untertitel-Regeln, Redewendungen, Humor, sprachgebundene Geräusche und Lautmalerei. Deutsch ist der Bestand und bleibt Standard; Englisch kommt dazu.",
+ "standard": "de",
+ "inszenierung_aus": "de",
+ "inszenierung_hinweis": "Bildentscheidungen (Welt, Kamera, Figuren, Animation, Mimik, Requisit, Zahl der Einstellungen) werden aus dem Text der Inszenierungssprache abgeleitet, wenn der Satz ihn enthält. So bleibt das Video in jeder Sprache Bild für Bild gleich; nur Zeiten, Untertitel, Stimme und sprachgebundene Geräusche folgen der Zielsprache.",
+ "sprachen": {
+  "de": {
+   "name": "Deutsch",
+   "qwen_language": "German",
+   "whisper": "de",
+   "untertitel": {
+    "betont_ab_buchstaben": 11,
+    "nicht_allein_am_ende": [
+     "der",
+     "die",
+     "das",
+     "den",
+     "dem",
+     "ein",
+     "eine",
+     "einen",
+     "mein",
+     "meine",
+     "zu",
+     "im",
+     "am",
+     "mit",
+     "und"
+    ]
+   },
+   "ausruf_regex": "\\b(boah|krass|was\\?|oh nein|wartet|wallah)\\b",
+   "gruppe_regex": "\\b(alle|wir|leute|ihr|uns)\\b",
+   "gehen_regex": "\\b(geh|ging|lauf|lief|renn|rann|komm|kam)\\w*",
+   "wendung_regex": "\\b(aber dann|plötzlich|auf einmal|doch|eigentlich)\\b",
+   "gross_regex": "\\b(riesig|groß|hoch|turm|hochhaus)\\w*"
+  },
+  "en": {
+   "name": "English",
+   "qwen_language": "English",
+   "whisper": "en",
+   "untertitel": {
+    "betont_ab_buchstaben": 9,
+    "nicht_allein_am_ende": [
+     "a",
+     "an",
+     "the",
+     "to",
+     "of",
+     "in",
+     "on",
+     "at",
+     "my",
+     "your",
+     "and",
+     "i",
+     "i'm",
+     "we're",
+     "so"
+    ]
+   },
+   "ausruf_regex": "\\b(whoa|woah|no way|what\\?|oh no|wait|bro|dude|omg|yo)\\b",
+   "gruppe_regex": "\\b(all|everyone|everybody|we|guys|you guys|us)\\b",
+   "gehen_regex": "\\b(walk\\w*|went|go|goes|going|gone|run|runs|running|ran|come|comes|coming|came|head(?:s|ed|ing)? (?:to|over|out|home))\\b",
+   "wendung_regex": "\\b(but then|suddenly|out of nowhere|turns out|turned out|actually)\\b",
+   "gross_regex": "\\b(huge|giant|massive|tall|tower|skyscraper)\\w*",
+   "clip_schluessel": {
+    "gehen": [
+     "walk",
+     "went",
+     "head over",
+     "come",
+     "came",
+     "stroll"
+    ],
+    "rennen": [
+     "run",
+     "ran",
+     "sprint",
+     "flee",
+     "bolt",
+     "get out of here"
+    ],
+    "springen": [
+     "jump",
+     "hop",
+     "leap"
+    ],
+    "drehen_umschauen": [
+     "turn around",
+     "behind",
+     "who was that",
+     "look around"
+    ],
+    "zeigen": [
+     "look",
+     "check it",
+     "over there",
+     "right here",
+     "see that"
+    ],
+    "winken": [
+     "hello",
+     "hey",
+     "hi",
+     "bye",
+     "thanks",
+     "see ya"
+    ],
+    "jubeln": [
+     "yes!",
+     "we did it",
+     "won",
+     "party",
+     "let's go",
+     "finally"
+    ],
+    "kopfschuetteln": [
+     "no",
+     "nope",
+     "never",
+     "no way",
+     "not right"
+    ],
+    "nicken": [
+     "yeah",
+     "okay",
+     "right",
+     "exactly",
+     "true"
+    ],
+    "achselzucken": [
+     "i don't know",
+     "no idea",
+     "maybe",
+     "whatever",
+     "idk"
+    ],
+    "arme_verschraenken": [
+     "pfft",
+     "offended",
+     "anyway",
+     "the audacity"
+    ],
+    "haende_hoch_schock": [
+     "what?!",
+     "what?",
+     "excuse me",
+     "insane",
+     "oh no",
+     "whoa",
+     "wait what"
+    ],
+    "facepalm": [
+     "seriously",
+     "cringe",
+     "oh man",
+     "bro",
+     "embarrassing"
+    ],
+    "lachen_koerper": [
+     "haha",
+     "laugh",
+     "funny",
+     "lmao"
+    ],
+    "weinen": [
+     "cry",
+     "cried",
+     "tears",
+     "sob"
+    ],
+    "husten_niesen": [
+     "cough",
+     "sneeze",
+     "achoo"
+    ],
+    "hinfallen": [
+     "fell",
+     "fall",
+     "trip",
+     "slipped"
+    ],
+    "sitzen": [
+     "sit",
+     "sat"
+    ],
+    "tanzen": [
+     "dance",
+     "danced",
+     "celebrate"
+    ],
+    "objekt_geben": [
+     "give",
+     "gave",
+     "take it",
+     "hand it",
+     "turn it in",
+     "here you go"
+    ],
+    "telefonieren": [
+     "call",
+     "phone call",
+     "dial"
+    ],
+    "schlafen": [
+     "sleep",
+     "snore",
+     "tired"
+    ]
+   },
+   "welt_schluessel": {
+    "vorstadt_strasse": [
+     "street",
+     "town",
+     "neighbor",
+     "outside",
+     "sidewalk"
+    ],
+    "bushaltestelle": [
+     "bus",
+     "bus stop",
+     "ride"
+    ],
+    "schulhof": [
+     "schoolyard",
+     "recess",
+     "school",
+     "playground"
+    ],
+    "klassenzimmer": [
+     "class",
+     "classroom",
+     "teacher",
+     "board",
+     "exam",
+     "test"
+    ],
+    "kinderzimmer": [
+     "room",
+     "bed",
+     "home",
+     "woke up",
+     "sleep"
+    ],
+    "wohnhaus_fassade": [
+     "house",
+     "window",
+     "door",
+     "yard",
+     "trash can"
+    ],
+    "spielplatz_freibad": [
+     "slide",
+     "pool",
+     "swim",
+     "water park"
+    ],
+    "festplatz_abend": [
+     "party",
+     "festival",
+     "birthday",
+     "tonight"
+    ],
+    "hochhausstadt": [
+     "skyscraper",
+     "rich",
+     "tower",
+     "floor",
+     "elevator",
+     "city"
+    ],
+    "armenviertel_boden": [
+     "poor",
+     "trash",
+     "shack",
+     "box",
+     "ground"
+    ],
+    "luxus_halle": [
+     "mansion",
+     "palace",
+     "gold",
+     "hall",
+     "luxury"
+    ],
+    "weltall": [
+     "space",
+     "moon",
+     "rocket",
+     "planet"
+    ],
+    "park": [
+     "park",
+     "grass",
+     "tree"
+    ]
+   },
+   "objekt_schluessel": {
+    "handy": [
+     "phone",
+     "smartphone",
+     "app",
+     "text",
+     "message"
+    ],
+    "schild": [
+     "sign",
+     "poster",
+     "zip code",
+     "banner"
+    ],
+    "essen": [
+     "pizza",
+     "food",
+     "pea",
+     "melon",
+     "burger"
+    ],
+    "geld": [
+     "money",
+     "dollar",
+     "cash",
+     "coin",
+     "rich"
+    ],
+    "schluessel": [
+     "key",
+     "keys"
+    ],
+    "ball": [
+     "ball",
+     "basketball",
+     "soccer"
+    ],
+    "tuer": [
+     "door",
+     "doorbell"
+    ],
+    "auto": [
+     "car",
+     "bus",
+     "bike"
+    ],
+    "brief": [
+     "letter",
+     "note",
+     "answers",
+     "test",
+     "exam"
+    ]
+   },
+   "ganze_woerter": true
+  }
+ },
+ "stimme": {
+  "de": {
+   "fest_vergeben": "siehe stimmen.json (Deutsch unverändert)"
+  },
+  "en": {
+   "status": "Kandidaten, Hörvergleich ausstehend – noch nicht festgelegt",
+   "modell": "Qwen3-TTS (Apache 2.0), CPU im GitHub-Runner, kostenlos",
+   "begruendung": "Ryan und Aiden sind laut Modellkarte englische Muttersprachler-Stimmen des Modells; Muttersprache gibt die beste Aussprache. Keine Referenzaufnahme als Vorlage (kein Klonen fremder Sprecher).",
+   "kandidaten_custom": [
+    "Ryan",
+    "Aiden"
+   ],
+   "designs": {
+    "design_teen_us": "American teenage boy, about 15, bright and clear high voice, native General American accent. Telling his own funny story, super energetic and fast, big pitch jumps on punchlines, exaggerated emphasis on key words, playful and cheeky.",
+    "design_teen_bright": "Native English-speaking teen narrator, youthful, bright and light timbre, quick and breathless delivery with no pauses, dramatic emphasis, sounds like an excited student telling his friends what just happened.",
+    "design_comedy_us": "Young American comedy storyteller voice, high and bright, bubbly, very expressive, fast pace, stretches words for comic effect, clean pronunciation without any foreign accent."
+   },
+   "stil_instruct": "Very energetic teenage boy telling his own funny story, fast pace, bright and high young voice, strong exaggerated emphasis on key words, playful, no pauses between sentences.",
+   "emotion_zu_instruct": {
+    "neutral": "natural and relaxed",
+    "aufgeregt": "super excited, fast, high voice",
+    "fröhlich": "happy, laughing while talking",
+    "lustig": "cheeky, with a laugh in the voice",
+    "wütend": "angry and loud, hitting every word",
+    "traurig": "sad and quiet, slower",
+    "überrascht": "totally shocked, voice cracking upward",
+    "ängstlich": "scared, whispering and shaky",
+    "genervt": "annoyed and drawn out",
+    "nachdenklich": "thoughtful, a little slower",
+    "stolz": "proud and confident",
+    "erleichtert": "relieved, breathing out"
+   },
+   "rollen_instruct": {
+    "ich_erzaehler": "Young native English narrator telling his own story, very lively and fast, strong emphasis on key words, exaggerated emotion, clear pronunciation",
+    "erzaehler_kommentar": "Native English narrator, laid-back and slightly ironic, medium to fast pace",
+    "figur_jugendlich": "Native English-speaking teenager, natural, casual, emotional",
+    "figur_erwachsen": "Adult native English voice, clear, full of character"
+   },
+   "ziel_hinweis": "Klangziele (Tonlage, Helligkeit, Spanne, Dynamik) wie Referenz A. Tempo in Silben/s gilt sprachübergreifend nur grob; Englisch wird zusätzlich nach Wörtern pro Minute (190–230) geprüft.",
+   "ziel_wpm": [
+    190,
+    230
+   ]
+  }
+ },
+ "redewendungen": {
+  "hinweis": "Anpassung statt Wort-für-Wort-Übersetzung: Jugendsprache und Ausrufe werden durch das gängige englische Gegenstück ersetzt. Sprache.uebertragungs_pruefung meldet deutsche Reste im englischen Text.",
+  "de_zu_en": {
+   "digga": "bro",
+   "alter": "dude",
+   "bruder": "bro",
+   "wallah": "I swear",
+   "ich schwöre": "I swear",
+   "krass": "insane",
+   "boah": "whoa",
+   "ehrenmann": "legend",
+   "peinlich": "cringe",
+   "ich so:": "and I'm like:",
+   "er so:": "and he's like:",
+   "sie so:": "and she's like:",
+   "läuft bei dir": "you're killing it",
+   "chillen": "chill",
+   "oh mann": "oh man",
+   "wie bitte?!": "excuse me?!",
+   "auf keinen fall": "no way",
+   "ernsthaft?": "seriously?",
+   "ich bin raus": "I'm out",
+   "mein leben ist vorbei": "my life is over",
+   "lehrer": "teacher",
+   "direktor": "principal",
+   "klausur": "test",
+   "schulhof": "schoolyard",
+   "pause": "recess",
+   "euro": "dollars"
+  },
+  "humor_regeln": [
+   "Pointe ans Satzende stellen; englische Comedy lebt vom letzten Wort.",
+   "Zitierte Rede mit 'and I'm like:' / 'he goes:' statt 'Ich so:' einleiten.",
+   "Übertreibung über Superlative und Zahlen ('like a thousand times', 'the worst Monday of my entire life').",
+   "Kurze Reaktionen als eigener Satz: 'Nope.' 'Bro.' 'Dead.'",
+   "Deutsche Kulturbezüge nur ersetzen, wenn sie das Bild nicht verändern (Euro -> dollars ist erlaubt, Döner bleibt Döner, wenn er im Bild ist).",
+   "Gleiche Satzzahl und Reihenfolge wie im Deutschen, damit jede Einstellung ihr Gegenstück hat."
+  ],
+  "deutsche_reste": [
+   "digga",
+   "wallah",
+   "krass",
+   "boah",
+   "und",
+   "ich",
+   "nicht",
+   "aber",
+   "mein",
+   "jetzt",
+   "schule",
+   "ä",
+   "ö",
+   "ü",
+   "ß"
+  ]
+ },
+ "geraeusche": {
+  "hinweis": "Die Geräuschbibliothek ist sprachneutral (synthetisch, ohne Sprache). Sprachgebunden sind nur Geräusche, die kulturell anders klingen, und Lautmalerei in Bild-Effekten.",
+  "ersatz": {
+   "de": {},
+   "en": {
+    "glocke_schule": "glocke_schule_us"
+   }
+  },
+  "lautmalerei": {
+   "de": {
+    "aufprall": "BUMM",
+    "schock": "WAS?!",
+    "lachen": "HAHA",
+    "schlaf": "Zzz",
+    "niesen": "HATSCHI"
+   },
+   "en": {
+    "aufprall": "BAM",
+    "schock": "WHAT?!",
+    "lachen": "LOL",
+    "schlaf": "Zzz",
+    "niesen": "ACHOO"
+   }
+  }
+ }
+}

@@ -112,9 +112,18 @@ def menge_jubel(d=1.2):
     return 0.5 * x * mod * np.minimum(1, t / 0.15) * np.minimum(1, (d - t) / 0.4) / (np.abs(x).max() + 1e-9)
 
 
+def glocke_schule_us(d=1.3):
+    """Amerikanische Schulklingel: elektrische Klöppelglocke (~20 Schläge/s auf einer Metallschale), kein Gong."""
+    t = _t(d)
+    teil = sum(a * np.sin(2 * np.pi * f * t) for f, a in ((2100, 1.0), (3350, 0.55), (5200, 0.3)))
+    kloeppel = 0.55 + 0.45 * (np.sin(2 * np.pi * 20 * t) > 0)
+    return 0.3 * teil / 1.85 * kloeppel * np.minimum(1, t / 0.01) * np.minimum(1, (d - t) / 0.15)
+
+
 GERAEUSCHE = {"whoosh": whoosh, "pop": pop, "boing": boing, "aufprall": aufprall, "schock_stich": schock_stich,
               "ui_piep": ui_piep, "schritte": schritte, "konfetti": konfetti, "menge_jubel": menge_jubel,
-              "menge_lachen": menge_jubel, "tuer": aufprall, "rumpeln": aufprall, "glocke_schule": schock_stich}
+              "menge_lachen": menge_jubel, "tuer": aufprall, "rumpeln": aufprall, "glocke_schule": schock_stich,
+              "glocke_schule_us": glocke_schule_us}
 
 
 # ---------------------------------------------------------------- Musik
