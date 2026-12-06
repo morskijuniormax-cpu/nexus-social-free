@@ -58,14 +58,14 @@ def _schluessel(t, keys, schnapp=True):
 def gehen(t, tempo=1.0):
     ph = 2 * math.pi * t / (1.1 / tempo)
     s = math.sin(ph)
-    return _p(wurzel_z=0.035 * abs(math.cos(ph)), wurzel_vor=0.62 * t * tempo, rumpf_x=3, rumpf_z=4 * s,
+    return _p(wurzel_z=0.035 * abs(math.cos(ph)), wurzel_vor=1.70 * t * tempo, rumpf_x=3, rumpf_z=4 * s,
               kopf_z=-2 * s, armR_x=-24 * s, armL_x=24 * s, armR_y=6, armL_y=6, beinR_x=28 * s, beinL_x=-28 * s)
 
 
 def rennen(t, tempo=1.0):
     ph = 2 * math.pi * t / (0.7 / tempo)
     s = math.sin(ph)
-    return _p(wurzel_z=0.09 * abs(math.cos(ph)), wurzel_vor=1.5 * t * tempo, rumpf_x=12, rumpf_z=7 * s,
+    return _p(wurzel_z=0.09 * abs(math.cos(ph)), wurzel_vor=4.0 * t * tempo, rumpf_x=12, rumpf_z=7 * s,
               kopf_x=-6, armR_x=-50 * s, armL_x=50 * s, armR_y=10, armL_y=10, beinR_x=45 * s, beinL_x=-45 * s, knie=0.15)
 
 

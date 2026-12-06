@@ -55,7 +55,8 @@ Referenzvideos selbst werden **nicht** ins Repository gelegt.
 | `untertitel_stil.py` | Untertitel im Referenzstil als ASS | Testbild neben Referenzbild |
 | `stimmanalyse.py`, `stimmabgleich.py` | Stimm-Messung und Kandidatentest | Workflow `nexus-stimmabgleich.yml` |
 
-| `blender/hy_posen.py` | Adapter: wendet die Bewegungen auf die Blockfiguren an (Rumpf, Kopf, Beine, Arme per Quaternion, Hüpfen, Hocke); `hy_anim.py` bleibt unverändert | Render-Test `nexus-posentest.yml` |
+| `blender/hy_posen.py` | Adapter: wendet die Bewegungen auf die Blockfiguren an (Rumpf, Kopf, Beine, Arme per Quaternion, Hüpfen, Hocke) und die 12 Mimiken (Mundwinkel, Mundöffnung, Brauen, Augen) mit weicher Überblendung; `hy_anim.py` bleibt unverändert | Render-Test `nexus-posentest.yml` |
+| `blender/posenszene.py` | Szenentest: Nex läuft über den Schulhof, stoppt, zeigt, erschrickt, jubelt, schaut sich um und rennt los; Vorwärtsweg passend zur Schrittlänge (kein Fußrutschen), Tempo wird mit derselben Überblendung wie die Beine an- und abgebremst; Mimik je Abschnitt; Kamera Verfolgung/halbnah/nah mit weichem Nachführen und harten Schnitten; teilbar mit `--von/--bis` | Render-Test `nexus-posenszene.yml` (Branch `nexus-posenszene`) |
 | `stimmfix.py` | Hörvergleich mit identischem Text und Fixierung der Stimme: eigene Aufnahme als feste Vorlage (Qwen3-TTS-Base), feste Nachbearbeitung, Wiederholbarkeit über 3 Seeds | Workflow `nexus-stimmfix.yml` |
 
 Noch offen: Kamerakurven in den Renderer, CC0-Geräusche als Ersatz für synthetische.

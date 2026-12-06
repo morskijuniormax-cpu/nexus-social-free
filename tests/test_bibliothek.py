@@ -164,6 +164,11 @@ class TestPosen(unittest.TestCase):
         p = P.pose("gehen", 0.275)
         self.assertAlmostEqual(p["beinR_x"], -p["beinL_x"], places=5)
         self.assertGreater(P.pose("gehen", 1.0)["wurzel_vor"], P.pose("gehen", 0.5)["wurzel_vor"])
+        # Kein Fußrutschen: Vorwärtsweg pro Zyklus = zwei Schrittlängen (2 * 2 * L * sin(Schwung))
+        import math
+        for clip, zyklus, schwung in (("gehen", 1.1, 28), ("rennen", 0.7, 45)):
+            weg = P.pose(clip, zyklus)["wurzel_vor"]
+            self.assertAlmostEqual(weg, 4 * math.sin(math.radians(schwung)), delta=0.1, msg=clip)
         # Springen: Hocke vor dem Sprung, Luftphase hoch
         self.assertLess(P.pose("springen", 0.18)["wurzel_z"], 0)
         self.assertGreater(P.pose("springen", 0.5)["wurzel_z"], 0.4)

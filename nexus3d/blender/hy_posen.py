@@ -63,3 +63,38 @@ def anwenden(F, p, basis, mit_vorwaerts=True):
 def spur_anwenden(F, spur, t, basis, mit_vorwaerts=True):
     """spur: posen.Spur; setzt die Pose zur Zeit t."""
     anwenden(F, spur.bei(t), basis, mit_vorwaerts)
+
+
+# ---------------------------------------------------------------- Mimik (Namen wie in katalog/figuren.json)
+# kurve: Mundbogen (+ Lächeln, − traurig), offen: Mund offen 0..1, br: Brauen hoch/runter, tilt: Brauen schräg,
+# auge: Augenhöhe (1 = normal, >1 aufgerissen, <1 zugekniffen)
+MIMIK = {
+    "neutral": (0.5, 0.0, 0.0, 0.0, 1.0), "freude": (1.0, 0.05, 0.0, 0.0, 1.0),
+    "lachen": (1.0, 0.06, 0.0, 0.7, 0.45), "schock": (0.1, 0.09, 0.15, 0.85, 1.25),
+    "wut": (-0.2, -0.04, -0.25, 0.25, 0.85), "traurig": (-0.6, 0.02, 0.2, 0.0, 0.8),
+    "verlegen": (0.3, 0.03, 0.18, 0.0, 0.5), "cool": (0.6, -0.01, -0.1, 0.0, 0.7),
+    "begeistert": (1.0, 0.08, 0.0, 0.75, 1.15), "muede": (0.2, -0.01, 0.0, 0.15, 0.15),
+    "skeptisch": (0.15, 0.03, 0.12, 0.0, 0.85), "angst": (-0.3, 0.07, 0.22, 0.4, 1.2),
+}
+
+
+def mimik_werte(name):
+    return MIMIK.get(name, MIMIK["neutral"])
+
+
+def mimik_mischen(a, b, w):
+    return tuple(x + (y - x) * w for x, y in zip(a, b))
+
+
+def mimik_anwenden(F, werte, sprech_offen=0.0):
+    """werte: Tupel aus MIMIK (ggf. gemischt); sprech_offen: zusätzliche Mundöffnung beim Sprechen (0..1)."""
+    kurve, br, tilt, offen, auge = werte
+    offen = max(0.0, min(1.0, max(offen, sprech_offen)))
+    F["laecheln"].scale = (1.0, 1.0, kurve * (1.0 - 0.55 * offen) if abs(kurve) > 0.05 else 0.05)
+    s = 0.0001 if offen < 0.06 else 1.0
+    F["mund_offen"].scale = (s * (0.85 + 0.25 * offen), s, s * max(0.05, offen * 1.15))
+    for bp, base, sx in F["brauen"]:
+        bp.location = (base[0], base[1], base[2] + br)
+        bp.rotation_euler = (0, tilt * (1 if sx < 0 else -1), 0)
+    for eye in F["augen"]:
+        eye.scale = (1.0, 1.0, max(0.08, auge))
