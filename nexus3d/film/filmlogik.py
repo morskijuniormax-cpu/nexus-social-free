@@ -116,7 +116,8 @@ class Film:
             if u < ramp:
                 s = u * u / (2 * ramp)
             elif u > 1 - ramp:
-                s = 1 - (1 - u) ** 2 / (2 * ramp)
+                # (full render v2 QC: the old formula jumped by ramp*distance at the start of the slow-down = teleport)
+                s = (1 - ramp) - (1 - u) ** 2 / (2 * ramp)
             else:
                 s = u - ramp / 2
             s /= (1 - ramp)
