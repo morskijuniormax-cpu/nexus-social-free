@@ -43,6 +43,38 @@ def front(yaw):
     return (math.sin(yaw), -math.cos(yaw))
 
 
+# Full render QC (run #3): gestures came in and went out within 3-4 frames (arms flying into close-ups).
+# One-shot clips now play slower (tempo < 1), held gestures stay until the line ends, blends last 0.45 s.
+GESTEN_TEMPO = {"haende_hoch_schock": 1.0, "nicken": 1.0, "kopfschuetteln": 0.85, "jubeln": 0.6, "lachen_koerper": 0.75}
+HALTEN = {"arme_verschraenken"}
+
+
+class _RuhigeSpur(P.Spur):
+    def bei(self, t):
+        idx = -1
+        for i, (s_, _) in enumerate(self.e):
+            if s_ <= t:
+                idx = i
+        if idx < 0:
+            return P.pose("stehen_idle", t)
+
+        def clip_pose(i):
+            s_, clip = self.e[i]
+            if clip not in P.EINMAL:
+                return P.pose(clip, t - s_, ruhe_t=t)
+            tempo = GESTEN_TEMPO.get(clip, 0.65)
+            keys, schnapp = P.EINMAL[clip]()
+            # overshoot ("schnapp") only for the shock jolt; everything else eases in and out
+            q = P._schluessel((t - s_) * tempo, keys, schnapp and clip == "haende_hoch_schock")
+            basis = P.atmen(t)
+            return {g: q[g] + basis[g] for g in P.GELENKE}
+        s_, _ = self.e[idx]
+        neu = clip_pose(idx)
+        if idx > 0 and t - s_ < self.ub:
+            return P.ueberblenden(clip_pose(idx - 1), neu, t - s_, self.ub)
+        return neu
+
+
 class Film:
     def __init__(self, film, zeilen, fps=24):
         self.f = film
@@ -156,7 +188,10 @@ class Film:
                     geste = zl.get("geste", "stehen_idle")
                     e.append((tg, geste))
                     if P.clip_dauer(geste) < 1e6:
-                        e.append((tg + P.clip_dauer(geste) + 0.15, "stehen_idle"))
+                        ende = tg + P.clip_dauer(geste) / GESTEN_TEMPO.get(geste, 0.65) + 0.15
+                        if geste in HALTEN:            # held gestures stay until shortly before the line ends
+                            ende = max(ende, zl["t1"] - 0.25)
+                        e.append((ende, "stehen_idle"))
                     self.mimik_plan[k].append((zl["t0"] - 0.1, EMOTION_MIMIK.get(zl["emotion"], "neutral")))
                 else:
                     # listeners: small nod on roughly every third line, otherwise breathing idle
@@ -170,7 +205,7 @@ class Film:
                 e = [x for x in e if not (w["t0"] - 0.05 <= x[0] < w["t1"])]
                 e.append((w["t0"], "gehen"))
                 e.append((w["t1"], "stehen_idle"))
-            self.spur[k] = P.Spur(sorted(e), ueberblendung=0.25)
+            self.spur[k] = _RuhigeSpur(sorted(e), ueberblendung=0.45)
             self.mimik_plan[k].sort()
 
     def pose(self, k, t):
@@ -326,12 +361,19 @@ class Film:
             tan_v = 18.0 / lens
             d = (hoehe / 2) * 1.12 / tan_v
             ziel_z = KOPF_OBEN + 0.12 - hoehe / 2          # a little headroom above the hat
-            for seite in (seite0, seite0 + 0.6, seite0 - 0.6, seite0 + 1.1, seite0 - 1.1):
-                fx, fy = front(yw + seite + 0.18)
-                pos = [x + fx * d, y + fy * d, ziel_z + 0.06]
-                ziel = [x, y, ziel_z]
-                if not self._verdeckt(pos, ziel, t, ausser=(k,)):
-                    break
+            seiten = (seite0, seite0 + 0.6, seite0 - 0.6, seite0 + 1.1, seite0 - 1.1)
+            if "_seite" not in s:          # one side per shot, free over the whole shot (no jump inside a shot)
+                s["_seite"] = seite0
+                for seite in seiten:
+                    fx, fy = front(yw + seite + 0.18)
+                    pos = [x + fx * d, y + fy * d, ziel_z + 0.06]
+                    if not any(self._verdeckt(pos, [x, y, ziel_z], s["t0"] + (s["t1"] - s["t0"]) * j / 6, ausser=(k,))
+                               for j in range(7)):
+                        s["_seite"] = seite
+                        break
+            fx, fy = front(yw + s["_seite"] + 0.18)
+            pos = [x + fx * d, y + fy * d, ziel_z + 0.06]
+            ziel = [x, y, ziel_z]
         elif typ == "ots":
             # camera on a circle around the listener b, rotated ~14 deg away from the axis b->a and 1.5 m behind a:
             # the foreground shoulder of a then stays at the frame edge instead of covering the middle (probe 1+2)
