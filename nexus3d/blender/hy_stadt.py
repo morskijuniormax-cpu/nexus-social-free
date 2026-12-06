@@ -188,8 +188,9 @@ def _tanne(loc, h, lichter=True, schnee=True):
 
 def _fussspuren(weg, schritt=0.95, spur=0.17):
     """Big footprints in the snow along a polyline (story beat: 'Footprints! Big ones. Leading into the park.')."""
-    M = _m("Fussspur", "#6f7f96", rough=0.9)   # darker: v3 QC - prints were barely visible
-    M2 = _m("Fussspur_Rand", "#e6ecf3", rough=0.6)
+    # soft impressions (Quality Phase 1): shaded hollow in a cool snow tone, slightly raised packed rim
+    M = _m("Fussspur", "#aebcd0", rough=0.95, sss=0.2)
+    M2 = _m("Fussspur_Rand", "#f3f6fa", rough=0.85, sss=0.2)
     n = 0
     for (x0, y0), (x1, y1) in zip(weg, weg[1:]):
         L = math.hypot(x1 - x0, y1 - y0)
@@ -200,8 +201,8 @@ def _fussspuren(weg, schritt=0.95, spur=0.17):
             seite = 1 if n % 2 == 0 else -1
             x = x0 + (x1 - x0) * d / L + nx * spur * seite
             y = y0 + (y1 - y0) * d / L + ny * spur * seite
-            rbox(f"Spur_{n}", (0.5, 0.24, 0.012), (x, y, 0.19), M, bevel=0.005, subsurf=0, rot=(0, 0, a))
-            rbox(f"Spurrand_{n}", (0.6, 0.33, 0.03), (x, y, 0.172), M2, bevel=0.005, subsurf=0, rot=(0, 0, a))
+            rbox(f"Spur_{n}", (0.46, 0.22, 0.01), (x, y, 0.186), M, bevel=0.004, seg=3, subsurf=2, rot=(0, 0, a))
+            rbox(f"Spurrand_{n}", (0.58, 0.32, 0.03), (x, y, 0.174), M2, bevel=0.012, seg=3, subsurf=2, rot=(0, 0, a))
             d += schritt
             n += 1
 
@@ -429,9 +430,10 @@ def baue_strasse(saison="winter", weihnachten=True, rnd_seed=11, schneefall=True
                 ob.data.materials.clear(); ob.data.materials.append(_m(f"Laub_{saison}", c, rough=0.65))
     # ---- light: winter late afternoon, low warm sun + cool sky; lights on
     if winter:
-        himmel(sonne_elev=7, sonne_rot=-62, staerke=0.22)
-        sonne(energy=2.6, elev=7, rot=-62, color=(1.0, 0.72, 0.48), angle=3.0)
-        flaechenlicht("Himmelsfuell", 260, 30, (5, -18, 22), (math.radians(40), 0, 0), color=(0.62, 0.74, 1.0))
+        # reference look: bright, sunny, saturated (not a grey evening)
+        himmel(sonne_elev=34, sonne_rot=-48, staerke=0.30)
+        sonne(energy=3.6, elev=34, rot=-48, color=(1.0, 0.93, 0.82), angle=2.5)
+        flaechenlicht("Himmelsfuell", 320, 30, (5, -18, 22), (math.radians(40), 0, 0), color=(0.80, 0.88, 1.0))
     else:
         el = {"spring": 38, "summer": 55, "autumn": 18}[saison]
         himmel(sonne_elev=el, sonne_rot=-40, staerke=0.3)
@@ -439,5 +441,5 @@ def baue_strasse(saison="winter", weihnachten=True, rnd_seed=11, schneefall=True
     if winter and schneefall:
         S["schneefall"] = Schneefall()
     S["marks"] = {"A": (-4.0, 5.6), "B": (26.0, 7.0)}
-    S["exposure"] = 0.35 if winter else 0.15
+    S["exposure"] = 0.05 if winter else 0.15
     return S

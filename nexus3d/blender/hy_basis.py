@@ -419,7 +419,7 @@ def compositor(mit_nebel):
     cb = T.nodes.new("CompositorNodeColorBalance"); cb.correction_method = "LIFT_GAMMA_GAIN"
     cb.lift = (0.985, 1.0, 1.03); cb.gain = (1.05, 1.0, 0.94)
     T.links.new(src, cb.inputs[1])
-    hs = T.nodes.new("CompositorNodeHueSat"); hs.inputs["Saturation"].default_value = 1.12
+    hs = T.nodes.new("CompositorNodeHueSat"); hs.inputs["Saturation"].default_value = 1.22
     T.links.new(cb.outputs[0], hs.inputs["Image"])
     if mit_nebel:
         T.links.new(hs.outputs[0], comp.inputs["Image"])

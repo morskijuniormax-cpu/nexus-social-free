@@ -34,6 +34,9 @@ FPS = film.fps
 GESAMT = int(math.ceil(film.dauer * FPS))
 VON = int(arg("--von", "0"))
 BIS = min(GESAMT, int(arg("--bis", str(GESAMT))))
+LISTE = [int(x) for x in (arg("--liste", "") or "").split(",") if x.strip()]
+if LISTE:   # probe: only these frames, split over the probe jobs
+    LISTE = LISTE[int(arg("--teil", "0"))::max(1, int(arg("--teile", "1")))]
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 S = hy_stadt.baue_strasse(film.f.get("saison", "winter"), film.f.get("weihnachten", True))
@@ -112,7 +115,7 @@ def frame(t):
 
 
 log = {"von": VON, "bis": BIS, "fps": FPS, "breite": BREITE, "samples": SAMPLES, "bilder": []}
-for i in range(VON, BIS, JEDER):
+for i in (LISTE or range(VON, BIS, JEDER)):
     t = i / FPS
     frame(t)
     bpy.context.view_layer.update()
@@ -121,5 +124,5 @@ for i in range(VON, BIS, JEDER):
     bpy.ops.render.render(write_still=True)
     log["bilder"].append({"i": i, "s": round(time.time() - t0, 2), "shot": film.shot_bei(t)["typ"]})
     print("BILD", i, log["bilder"][-1]["shot"], log["bilder"][-1]["s"], flush=True)
-json.dump(log, open(os.path.join(OUT, f"log_{VON:05d}.json"), "w"), indent=1)
+json.dump(log, open(os.path.join(OUT, f"log_{(LISTE[0] if LISTE else VON):05d}.json"), "w"), indent=1)
 print("FERTIG", flush=True)
