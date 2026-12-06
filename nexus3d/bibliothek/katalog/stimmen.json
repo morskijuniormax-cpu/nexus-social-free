@@ -1,16 +1,96 @@
 {
  "hinweis": "Stimmprofile als Zielwerte, abgeleitet aus Messungen (Grundfrequenz, Tonhöhenspanne, Tempo, Pausen). Es werden keine Stimmen der Referenz geklont. Umsetzung mit Qwen3-TTS (Apache 2.0): eingebaute Sprecher oder selbst entworfene Stimmen, Steuerung über 'instruct'. Neue Stimmen gelten erst nach Freigabe durch den Nutzer.",
  "referenz_messung": {
-  "A": {"f0_median_hz": 258, "spanne_halbtoene": 15.6, "wpm_ca": 233, "pause_median_s": 0.1, "charakter": "junge, hohe, sehr lebhafte Ich-Erzählstimme mit starken Betonungen"},
-  "B": {"f0_median_hz": 208, "spanne_halbtoene": 17.5, "wpm_ca": 192, "pause_median_s": 0.1, "charakter": "jugendliche, energische Ich-Erzählstimme, dramatisch betont"},
-  "hybrid_lauf3": {"f0_median_hz": 155, "spanne_halbtoene": 19.1, "pause_median_s": 0.13, "charakter": "tiefer, ruhiger; keine Musik, keine Geräusche"}
+  "A": {
+   "f0_median_hz": 258,
+   "spanne_halbtoene": 15.6,
+   "wpm_ca": 233,
+   "pause_median_s": 0.1,
+   "charakter": "junge, hohe, sehr lebhafte Ich-Erzählstimme mit starken Betonungen"
+  },
+  "B": {
+   "f0_median_hz": 208,
+   "spanne_halbtoene": 17.5,
+   "wpm_ca": 192,
+   "pause_median_s": 0.1,
+   "charakter": "jugendliche, energische Ich-Erzählstimme, dramatisch betont"
+  },
+  "hybrid_lauf3": {
+   "f0_median_hz": 155,
+   "spanne_halbtoene": 19.1,
+   "pause_median_s": 0.13,
+   "charakter": "tiefer, ruhiger; keine Musik, keine Geräusche"
+  }
  },
  "rollenprofile": {
-  "ich_erzaehler": {"ziel_f0_hz": [190, 260], "ziel_spanne_halbtoene": [14, 18], "ziel_wpm": [190, 230], "pause_max_s": 0.15, "instruct": "Junger deutscher Erzähler, erzählt seine eigene Geschichte, sehr lebhaft und schnell, starke Betonung auf Schlüsselwörtern, übertriebene Emotion, klare Aussprache"},
-  "erzaehler_kommentar": {"ziel_f0_hz": [110, 160], "ziel_spanne_halbtoene": [10, 14], "ziel_wpm": [170, 200], "pause_max_s": 0.2, "instruct": "Deutscher Erzähler, locker und leicht ironisch, mittleres bis schnelles Tempo"},
-  "figur_jugendlich": {"ziel_f0_hz": [150, 240], "ziel_spanne_halbtoene": [12, 18], "ziel_wpm": [180, 220], "pause_max_s": 0.15, "instruct": "Deutscher Jugendlicher, natürlich, umgangssprachlich, emotional"},
-  "figur_erwachsen": {"ziel_f0_hz": [95, 180], "ziel_spanne_halbtoene": [8, 14], "ziel_wpm": [150, 190], "pause_max_s": 0.2, "instruct": "Erwachsene deutsche Stimme, deutlich, charakterstark"},
-  "ausruf": {"instruct": "Kurzer, lauter, übertriebener Ausruf", "dauer_max_s": 1.0}
+  "ich_erzaehler": {
+   "ziel_f0_hz": [
+    190,
+    260
+   ],
+   "ziel_spanne_halbtoene": [
+    14,
+    18
+   ],
+   "ziel_wpm": [
+    190,
+    230
+   ],
+   "pause_max_s": 0.15,
+   "instruct": "Junger deutscher Erzähler, erzählt seine eigene Geschichte, sehr lebhaft und schnell, starke Betonung auf Schlüsselwörtern, übertriebene Emotion, klare Aussprache"
+  },
+  "erzaehler_kommentar": {
+   "ziel_f0_hz": [
+    110,
+    160
+   ],
+   "ziel_spanne_halbtoene": [
+    10,
+    14
+   ],
+   "ziel_wpm": [
+    170,
+    200
+   ],
+   "pause_max_s": 0.2,
+   "instruct": "Deutscher Erzähler, locker und leicht ironisch, mittleres bis schnelles Tempo"
+  },
+  "figur_jugendlich": {
+   "ziel_f0_hz": [
+    150,
+    240
+   ],
+   "ziel_spanne_halbtoene": [
+    12,
+    18
+   ],
+   "ziel_wpm": [
+    180,
+    220
+   ],
+   "pause_max_s": 0.15,
+   "instruct": "Deutscher Jugendlicher, natürlich, umgangssprachlich, emotional"
+  },
+  "figur_erwachsen": {
+   "ziel_f0_hz": [
+    95,
+    180
+   ],
+   "ziel_spanne_halbtoene": [
+    8,
+    14
+   ],
+   "ziel_wpm": [
+    150,
+    190
+   ],
+   "pause_max_s": 0.2,
+   "instruct": "Erwachsene deutsche Stimme, deutlich, charakterstark"
+  },
+  "ausruf": {
+   "instruct": "Kurzer, lauter, übertriebener Ausruf",
+   "dauer_max_s": 1.0
+  }
  },
  "emotion_zu_instruct": {
   "neutral": "natürlich und locker",
@@ -26,6 +106,56 @@
   "stolz": "stolz und selbstbewusst",
   "erleichtert": "erleichtert ausatmend"
  },
- "nachbearbeitung": {"pausen_kuerzen_auf_s": 0.12, "lautheit_angleichen": true, "tempo_faktor_max": 1.12, "hinweis": "Tempo höchstens per Zeitstreckung ohne Tonhöhenänderung anheben"},
- "fest_vergeben": {"erzaehler": "Qwen3 Kandidat C (stimme.json) – Freigabe ausstehend", "nex": "Stimme A (freigegeben 2026-12-05)"}
+ "nachbearbeitung": {
+  "pausen_kuerzen_auf_s": 0.12,
+  "lautheit_angleichen": true,
+  "tempo_faktor_max": 1.12,
+  "hinweis": "Tempo höchstens per Zeitstreckung ohne Tonhöhenänderung anheben"
+ },
+ "fest_vergeben": {
+  "erzaehler": "Qwen3 Kandidat C (stimme.json) – Freigabe ausstehend",
+  "nex": "Stimme A (freigegeben 2026-12-05)"
+ },
+ "ziel_messung": {
+  "hinweis": "Gleiche Messung (stimmanalyse.messen) auf der Tonspur der Referenzen (Mischung inkl. leiser Musik) und unseres Hybrid-Laufs 3. Ziel für den Ich-Erzähler ist A (deutsch).",
+  "A": {
+   "f0_median": 271.2,
+   "f0_spanne_halbtoene": 14.6,
+   "F1_median": 660,
+   "F2_median": 2209,
+   "schwerpunkt_hz": 1887,
+   "silben_pro_s": 4.88,
+   "pause_median_s": 0.0,
+   "pause_max_s": 0.0,
+   "betonung_anteil": 0.107,
+   "dynamik_db": 17.9,
+   "dauer_s": 97.57
+  },
+  "B": {
+   "f0_median": 216.2,
+   "f0_spanne_halbtoene": 15.5,
+   "F1_median": 682,
+   "F2_median": 2390,
+   "schwerpunkt_hz": 1531,
+   "silben_pro_s": 4.9,
+   "pause_median_s": 0.0,
+   "pause_max_s": 0.0,
+   "betonung_anteil": 0.216,
+   "dynamik_db": 15.5,
+   "dauer_s": 119.5
+  },
+  "hybrid_lauf3": {
+   "f0_median": 164.9,
+   "f0_spanne_halbtoene": 17.8,
+   "F1_median": 446,
+   "F2_median": 1834,
+   "schwerpunkt_hz": 979,
+   "silben_pro_s": 4.28,
+   "pause_median_s": 0.0,
+   "pause_max_s": 0.0,
+   "betonung_anteil": 0.247,
+   "dynamik_db": 19.3,
+   "dauer_s": 117.59
+  }
+ }
 }

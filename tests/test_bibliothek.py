@@ -117,3 +117,22 @@ class TestZusammenstellen(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestStimmanalyse(unittest.TestCase):
+    def test_grundfrequenz_und_abstand(self):
+        import numpy as np
+        from nexus3d.bibliothek import stimmanalyse as SA
+        sr = SA.SR
+        t = np.arange(int(sr * 3)) / sr
+        # Silbenartiges Signal: 220 Hz mit Obertönen, 5 Hz Amplitudenmodulation
+        sig = sum(np.sin(2 * np.pi * 220 * k * t) / k for k in range(1, 8)) * (0.55 + 0.45 * np.sin(2 * np.pi * 5 * t))
+        m = SA.messen(sig)
+        self.assertAlmostEqual(m["f0_median"], 220, delta=8)
+        self.assertGreater(m["silben_pro_s"], 3.5)
+        d0, _ = SA.abstand(m, m)
+        self.assertEqual(d0, 0.0)
+        hoeher = dict(m, f0_median=m["f0_median"] * 2 ** (4 / 12))
+        d1, teile = SA.abstand(hoeher, m)
+        self.assertAlmostEqual(teile["f0_median"], 2.0, places=1)
+        self.assertGreater(d1, 0)
