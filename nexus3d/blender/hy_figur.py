@@ -218,8 +218,42 @@ def baue(key, spec, ort=(0, 0, 0), yaw=0.0, groesse=None):
             cyl("Muschel", 0.22, 0.22, 0.16, _sub((sx, -0.05, Z_SHOULDER + 0.12), T0), M_KH, parent=torso, rot=(0, math.radians(90), 0))
             cyl("Polster", 0.18, 0.18, 0.06, _sub((sx * 0.86, -0.05, Z_SHOULDER + 0.12), T0), mat("Polster", "#2a2a2e", rough=0.8),
                 parent=torso, rot=(0, math.radians(90), 0))
+    # ---- Winterkleidung (NEXUS Universe, Saison-Ebene): offene Jacke, Mütze, Schal
+    if "jacke" in extras:
+        jf = look.get("jackenfarbe", "#26324a")
+        M_J = mat(f"Jacke_{K}", jf, rough=0.55, sheen=0.25, coat=0.15, bump_noise=0.08, scale=2.0)
+        M_JR = mat(f"JackeRand_{K}", shade(jf, 0.7), rough=0.6, sheen=0.2)
+        zm = Z_HIP + 0.05 + (TORSO_H - 0.1) / 2
+        for sx in (-1, 1):   # zwei Vorderteile, offen über dem Oberteil, Rücken, Seiten
+            rbox("Jacke_vorn", (0.62, 0.1, TORSO_H - 0.05), _sub((sx * 0.72, -0.53, zm), T0), M_J, bevel=0.05, parent=torso)
+            rbox("Jacke_Kante", (0.07, 0.12, TORSO_H - 0.1), _sub((sx * 0.42, -0.56, zm), T0), M_JR, bevel=0.02, parent=torso, subsurf=0)
+            rbox("Jacke_Seite", (0.1, 1.12, TORSO_H - 0.05), _sub((sx * 1.04, 0, zm), T0), M_J, bevel=0.05, parent=torso)
+            rbox("Jacke_Tasche", (0.42, 0.04, 0.05), _sub((sx * 0.75, -0.59, Z_HIP + 0.7), T0), M_JR, bevel=0.015, parent=torso, subsurf=0)
+        rbox("Jacke_Ruecken", (2.12, 0.1, TORSO_H - 0.05), _sub((0, 0.53, zm), T0), M_J, bevel=0.05, parent=torso)
+        rbox("Jacke_Saum", (2.14, 1.14, 0.14), _sub((0, 0, Z_HIP + 0.08), T0), M_JR, bevel=0.05, parent=torso)
+        tube("Jacke_Kragen", [_sub(q, T0) for q in [(-0.75, 0.0, Z_SHOULDER), (-0.45, -0.5, Z_SHOULDER - 0.05), (-0.42, -0.58, Z_SHOULDER - 0.5)]],
+             0.08, M_J, parent=torso)
+        tube("Jacke_Kragen2", [_sub(q, T0) for q in [(0.75, 0.0, Z_SHOULDER), (0.45, -0.5, Z_SHOULDER - 0.05), (0.42, -0.58, Z_SHOULDER - 0.5)]],
+             0.08, M_J, parent=torso)
+        for side in ("R", "L"):
+            rbox("Jacke_Aermel", (0.98, 0.98, 1.5), (0, 0, -0.72), M_J, bevel=0.15, seg=4, parent=F["arm" + side])
+            rbox("Jacke_Buendchen", (0.9, 0.9, 0.14), (0, 0, -1.5), M_JR, bevel=0.05, parent=F["arm" + side])
+    if "muetze" in extras:
+        mf = look.get("muetzenfarbe", "#8a8f99")
+        M_M = mat(f"Muetze_{K}", mf, rough=0.9, sheen=0.5, slot="hoodie", scale=4.0, tint=0.9, nstr=1.0)
+        sphere("Muetze", 0.66, (0, 0.04, 0.5), M_M, parent=head, scale=(0.95, 0.92, 0.72))
+        rbox("Muetze_Umschlag", (1.24, 1.14, 0.26), (0, 0.04, 0.42), M_M, bevel=0.1, seg=3, parent=head)
+        sphere("Bommel", 0.17, (0, 0.06, 1.0), M_M, parent=head)
+    if "schal" in extras:
+        sf_ = look.get("schalfarbe", "#d9622b")
+        M_S = mat(f"Schal_{K}", sf_, rough=0.92, sheen=0.5, slot="hoodie", scale=3.0, tint=0.9, nstr=1.0)
+        M_S2 = mat(f"Schal2_{K}", shade(sf_, 0.6), rough=0.92, sheen=0.5)
+        rbox("Schal_Ring", (1.25, 1.12, 0.3), _sub((0, 0, Z_SHOULDER + 0.08), T0), M_S, bevel=0.13, seg=3, parent=torso)
+        rbox("Schal_Ende", (0.34, 0.1, 0.95), _sub((0.38, -0.6, Z_SHOULDER - 0.45), T0), M_S, bevel=0.04, parent=torso, rot=(0.08, 0, 0.05))
+        for i in range(3):
+            rbox("Schal_Streifen", (0.35, 0.11, 0.06), _sub((0.38, -0.61, Z_SHOULDER - 0.2 - i * 0.25), T0), M_S2, bevel=0.01, parent=torso, subsurf=0)
     for e in extras:
-        if e not in ("hoodie", "guertel", "cap_hinten", "kopfhoerer"):
+        if e not in ("hoodie", "guertel", "cap_hinten", "kopfhoerer", "jacke", "muetze", "schal"):
             warn(f"{K}: Extra '{e}' im Hybrid-Baukasten noch nicht gebaut")
 
     # ---- Handy (Requisit, an der rechten Hand; per Animation sichtbar/unsichtbar)
