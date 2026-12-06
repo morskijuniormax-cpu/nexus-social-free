@@ -96,6 +96,7 @@ def frame(t):
             for eye in f["augen"]:
                 eye.scale = (1.0, 1.0, max(0.06, eye.scale[2] * (1 - bl)))
         setze_sichtbar(f["root"], film.anwesend(k, t))
+        setze_sichtbar(f["handy"], False)       # the phone prop is not part of this story (setze_sichtbar re-shows children)
     if film.t_enthuellung is not None:
         offen = t >= film.t_enthuellung
         setze_sichtbar(geschenk, offen)

@@ -186,6 +186,26 @@ def _tanne(loc, h, lichter=True, schnee=True):
     return t
 
 
+def _fussspuren(weg, schritt=0.95, spur=0.17):
+    """Big footprints in the snow along a polyline (story beat: 'Footprints! Big ones. Leading into the park.')."""
+    M = _m("Fussspur", "#9eabbb", rough=0.85)
+    M2 = _m("Fussspur_Rand", "#e6ecf3", rough=0.6)
+    n = 0
+    for (x0, y0), (x1, y1) in zip(weg, weg[1:]):
+        L = math.hypot(x1 - x0, y1 - y0)
+        a = math.atan2(y1 - y0, x1 - x0)
+        nx, ny = -math.sin(a), math.cos(a)
+        d = 0.3
+        while d < L:
+            seite = 1 if n % 2 == 0 else -1
+            x = x0 + (x1 - x0) * d / L + nx * spur * seite
+            y = y0 + (y1 - y0) * d / L + ny * spur * seite
+            rbox(f"Spur_{n}", (0.46, 0.2, 0.012), (x, y, 0.178), M, bevel=0.005, subsurf=0, rot=(0, 0, a))
+            rbox(f"Spurrand_{n}", (0.52, 0.26, 0.01), (x, y, 0.174), M2, bevel=0.005, subsurf=0, rot=(0, 0, a))
+            d += schritt
+            n += 1
+
+
 def _laterne(loc, licht=True):
     l_ = empty("Laterne", loc)
     M = _m("Laternenmetall", "#1b2a24", rough=0.35, metal=0.8)
@@ -339,6 +359,7 @@ def baue_strasse(saison="winter", weihnachten=True, rnd_seed=11, schneefall=True
     if winter:   # slush strips at the curbs, footprints toward the park
         for y in (3.55, -2.75):
             rbox("Matsch", (200, 0.5, 0.06), (0, y, 0.02), _m("Matsch", "#c9ced4", rough=0.5), bevel=0.02, subsurf=0)
+        _fussspuren([(-3.2, 7.4), (-2.6, 5.4), (15.5, 5.2), (21.0, 7.0), (27.4, 8.7)])
     gras = _schnee() if winter else _m(f"Rasen_{saison}", {"spring": "#7cc84f", "summer": "#4f9a32", "autumn": "#8a8a3a"}[saison],
                                        rough=0.9, slot="boden", scale=0.5, tint=0.9, nstr=0.6)
     plane("Vorgaerten", 200, 7.0, (0, 10.5, 0.15), gras, sub=8)

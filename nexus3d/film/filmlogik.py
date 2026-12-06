@@ -333,17 +333,19 @@ class Film:
                 if not self._verdeckt(pos, ziel, t, ausser=(k,)):
                     break
         elif typ == "ots":
+            # camera on a circle around the listener b, rotated ~14 deg away from the axis b->a and 1.5 m behind a:
+            # the foreground shoulder of a then stays at the frame edge instead of covering the middle (probe 1+2)
             a, b = figs[0], figs[1]
             pa, pb = self.pos(a, tt), self.pos(b, tt)
             dx, dy = pa[0] - pb[0], pa[1] - pb[1]
-            n = math.hypot(dx, dy) or 1.0
-            ux, uy = dx / n, dy / n
-            sx, sy = -uy, ux
-            if sy > 0:                     # stay on the street side
-                sx, sy = -sx, -sy
-            # further back and higher than in probe 1, so the foreground shoulder stays small at the frame edge
-            pos = [pa[0] + ux * 1.7 + sx * 0.8, pa[1] + uy * 1.7 + sy * 0.8, KOPF_OBEN + 0.15]
-            ziel = [pb[0], pb[1], KOPF_Z - 0.1]
+            L = math.hypot(dx, dy) or 1.0
+            ang = math.atan2(dy, dx)
+            D = L + 1.5
+            for th in (0.24, -0.24, 0.4, -0.4):
+                pos = [pb[0] + math.cos(ang + th) * D, pb[1] + math.sin(ang + th) * D, KOPF_Z + 0.12]
+                if pos[1] < pb[1] + 1.0 or abs(th) > 0.3:          # prefer the street side
+                    break
+            ziel = [pb[0], pb[1], KOPF_Z - 0.08]
             lens = 45
         else:                              # zwei, drei, verfolgung
             pts = []
