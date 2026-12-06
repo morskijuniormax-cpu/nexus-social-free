@@ -1,0 +1,559 @@
+{
+ "titel": "The Snowman Alibi",
+ "beschreibung": "Two days before Christmas, Mia's present vanishes from Nex's porch. Nex suspects Jonas – until the footprints lead to the giant snowman in the park.",
+ "sprache": "en",
+ "saison": "winter",
+ "weihnachten": true,
+ "tageszeit": "nachmittag",
+ "wetter": "leichter_schneefall",
+ "set": "maple_street_winter",
+ "fps": 24,
+ "besetzung": {
+  "nex": {
+   "look_basis": "nex",
+   "extras_plus": [
+    "jacke",
+    "muetze",
+    "schal"
+   ],
+   "extras_minus": [],
+   "jackenfarbe": "#2a3448",
+   "muetzenfarbe": "#8d939c",
+   "schalfarbe": "#e0772a",
+   "stimme": {
+    "typ": "klon",
+    "vorlage": "en_design_teen_us_s37",
+    "vorlage_lauf": "47596113579",
+    "hinweis": "own original voice (VoiceDesign draft 'American teen', seed 37) fixed by cloning our own recording"
+   }
+  },
+  "jonas": {
+   "look_basis": "jonas",
+   "extras_plus": [
+    "jacke",
+    "muetze"
+   ],
+   "extras_minus": [
+    "cap_hinten"
+   ],
+   "jackenfarbe": "#1c1c22",
+   "muetzenfarbe": "#c0392b",
+   "stimme": {
+    "typ": "custom",
+    "sprecher": "Ryan",
+    "seed": 37,
+    "stil": "Cocky American teenage boy, fast, playful, a little defensive, natural casual conversation"
+   }
+  },
+  "mia": {
+   "look_basis": "mia",
+   "extras_plus": [
+    "jacke",
+    "schal"
+   ],
+   "extras_minus": [],
+   "jackenfarbe": "#5b4b8a",
+   "schalfarbe": "#f2efe9",
+   "stimme": {
+    "typ": "design_klon",
+    "seed": 7,
+    "design": "American teenage girl, 16, calm and warm clear voice, natural General American accent, slightly dry humor, relaxed pace, friendly",
+    "vorlage_text": "Okay, so I just got here, and honestly, I have no idea what you two are doing. It's freezing, it's snowing, and you're both staring at the ground like detectives."
+   }
+  }
+ },
+ "zeilen": [
+  {
+   "id": 1,
+   "sprecher": "nex",
+   "emotion": "excited",
+   "text": "Two days before Christmas, Mia's present disappeared from my porch. And I had exactly one suspect.",
+   "zone": "A",
+   "geste": "zeigen",
+   "gehen": [
+    {
+     "figur": "nex",
+     "von": [
+      -9.6,
+      5.4
+     ],
+     "nach": [
+      -4.2,
+      5.6
+     ],
+     "start": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "typ": "total",
+     "pos": [
+      -1.0,
+      -9.0,
+      9.5
+     ],
+     "blick": [
+      -6.0,
+      7.0,
+      1.0
+     ],
+     "lens": 24,
+     "anteil": 0.0
+    },
+    {
+     "typ": "verfolgung",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.45
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "sprecher": "nex",
+   "emotion": "suspicious",
+   "text": "Jonas. Because Jonas has been acting weird all week.",
+   "zone": "A",
+   "geste": "arme_verschraenken",
+   "blick_zur_kamera": [
+    "nex"
+   ],
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "von": "vorne",
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "sprecher": "jonas",
+   "emotion": "nervous",
+   "text": "Hey, Nex! Nice snow today, right? Totally normal snow.",
+   "zone": "A",
+   "geste": "winken",
+   "gehen": [
+    {
+     "figur": "jonas",
+     "von": [
+      2.8,
+      5.3
+     ],
+     "nach": [
+      -2.0,
+      5.6
+     ],
+     "start": -1.5
+    }
+   ],
+   "shots": [
+    {
+     "typ": "verfolgung",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "zwei",
+     "an": [
+      "nex",
+      "jonas"
+     ],
+     "anteil": 0.55
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "sprecher": "nex",
+   "emotion": "suspicious",
+   "text": "Then why are your gloves covered in glitter and wrapping paper?",
+   "zone": "A",
+   "geste": "zeigen",
+   "shots": [
+    {
+     "typ": "ots",
+     "an": [
+      "jonas",
+      "nex"
+     ],
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "sprecher": "jonas",
+   "emotion": "shocked",
+   "text": "That's craft glitter. I do crafts now. It's a whole thing.",
+   "zone": "A",
+   "geste": "achselzucken",
+   "shots": [
+    {
+     "typ": "ots",
+     "an": [
+      "nex",
+      "jonas"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "von": "vorne",
+     "anteil": 0.7
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "sprecher": "nex",
+   "emotion": "excited",
+   "text": "Footprints! Big ones. Leading straight into the park.",
+   "zone": "A",
+   "geste": "zeigen",
+   "zeigt_auf": [
+    30.0,
+    8.0
+   ],
+   "shots": [
+    {
+     "typ": "halbnah",
+     "an": [
+      "nex"
+     ],
+     "von": "links",
+     "anteil": 0.0
+    },
+    {
+     "typ": "boden",
+     "pos": [
+      -1.0,
+      4.4,
+      0.45
+     ],
+     "blick": [
+      4.0,
+      6.0,
+      0.0
+     ],
+     "lens": 28,
+     "anteil": 0.5
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "sprecher": "jonas",
+   "emotion": "nervous",
+   "text": "Footprints? Could be anybody's. Could be a bear.",
+   "zone": "A",
+   "geste": "kopfschuetteln",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "jonas"
+     ],
+     "von": "vorne",
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "sprecher": "mia",
+   "emotion": "surprised",
+   "text": "Why are you two staring at the snow like detectives?",
+   "zone": "A",
+   "geste": "achselzucken",
+   "gehen": [
+    {
+     "figur": "mia",
+     "von": [
+      -11.0,
+      5.2
+     ],
+     "nach": [
+      -6.4,
+      5.9
+     ],
+     "start": -1.6
+    }
+   ],
+   "shots": [
+    {
+     "typ": "total",
+     "pos": [
+      -3.6,
+      -4.2,
+      2.6
+     ],
+     "blick": [
+      -5.0,
+      6.2,
+      1.0
+     ],
+     "lens": 30,
+     "anteil": 0.0
+    },
+    {
+     "typ": "nah",
+     "an": [
+      "mia"
+     ],
+     "von": "vorne",
+     "anteil": 0.6
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "sprecher": "nex",
+   "emotion": "embarrassed",
+   "text": "Nothing! Totally nothing. Just, you know, winter stuff.",
+   "zone": "A",
+   "geste": "facepalm",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "von": "vorne",
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "sprecher": "jonas",
+   "emotion": "funny",
+   "text": "We're hunting a gift thief. And Nex thinks it's me.",
+   "zone": "A",
+   "geste": "zeigen",
+   "zeigt_auf_figur": "nex",
+   "shots": [
+    {
+     "typ": "drei",
+     "an": [
+      "mia",
+      "nex",
+      "jonas"
+     ],
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "sprecher": "mia",
+   "emotion": "suspicious",
+   "text": "Wait. Is that the giant snowman everybody's been posting about?",
+   "zone": "A",
+   "geste": "zeigen",
+   "zeigt_auf": [
+    28.0,
+    9.0
+   ],
+   "pause_danach": 1.6,
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "mia"
+     ],
+     "von": "vorne",
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "sprecher": "nex",
+   "emotion": "surprised",
+   "text": "The footprints stop right in front of it. I pull off its scarf, and inside the snowman is the present!",
+   "zone": "B",
+   "geste": "haende_hoch_schock",
+   "geste_anteil": 0.62,
+   "enthuellung_anteil": 0.6,
+   "gehen": [
+    {
+     "figur": "nex",
+     "von": [
+      22.6,
+      6.2
+     ],
+     "nach": [
+      26.0,
+      7.4
+     ],
+     "start": -3.0
+    },
+    {
+     "figur": "jonas",
+     "von": [
+      21.6,
+      5.4
+     ],
+     "nach": [
+      24.6,
+      6.4
+     ],
+     "start": -3.0
+    },
+    {
+     "figur": "mia",
+     "von": [
+      23.4,
+      5.0
+     ],
+     "nach": [
+      27.1,
+      6.2
+     ],
+     "start": -3.0
+    }
+   ],
+   "shots": [
+    {
+     "typ": "verfolgung",
+     "an": [
+      "nex",
+      "jonas",
+      "mia"
+     ],
+     "anteil": -0.25
+    },
+    {
+     "typ": "total",
+     "pos": [
+      26.4,
+      1.0,
+      3.2
+     ],
+     "blick": [
+      27.4,
+      9.0,
+      1.4
+     ],
+     "lens": 28,
+     "anteil": 0.35
+    },
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "von": "vorne",
+     "anteil": 0.75
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "sprecher": "jonas",
+   "emotion": "proud",
+   "text": "I hid it there, so Mia wouldn't find it before Christmas Eve.",
+   "zone": "B",
+   "geste": "arme_verschraenken",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "jonas"
+     ],
+     "von": "vorne",
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.7
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "sprecher": "mia",
+   "emotion": "happy",
+   "text": "Wait, it's for me? You built a snowman to protect my present?",
+   "zone": "B",
+   "geste": "jubeln",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "mia"
+     ],
+     "von": "vorne",
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "sprecher": "nex",
+   "emotion": "funny",
+   "text": "So the thief was a snowman and a guy who does crafts now. Merry Christmas.",
+   "zone": "B",
+   "geste": "lachen_koerper",
+   "blick_zur_kamera": [
+    "nex"
+   ],
+   "shots": [
+    {
+     "typ": "drei",
+     "an": [
+      "jonas",
+      "nex",
+      "mia"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "total",
+     "pos": [
+      26.0,
+      -6.0,
+      7.5
+     ],
+     "blick": [
+      27.0,
+      8.0,
+      1.5
+     ],
+     "lens": 26,
+     "anteil": 0.72
+    }
+   ]
+  }
+ ],
+ "start_positionen": {
+  "nex": [
+   -9.6,
+   5.4
+  ],
+  "jonas": [
+   60.0,
+   -60.0
+  ],
+  "mia": [
+   -60.0,
+   -60.0
+  ]
+ },
+ "musikbett": "winter",
+ "nachlauf_s": 1.4,
+ "zwischenpause_s": 0.32
+}
