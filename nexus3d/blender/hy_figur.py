@@ -158,9 +158,9 @@ def baue(key, spec, ort=(0, 0, 0), yaw=0.0, groesse=None):
     for sx in (-0.24, 0.24):
         eye = empty("Auge", (sx, FY + 0.03, 0.08), head)
         # reference look: painted oval eyes (black, glossy) with one small highlight, no white of the eye
-        sphere("Augapfel", 0.08, (0, 0.01, 0), M_PUPIL, parent=eye, scale=(0.78, 0.32, 1.38))
+        sphere("Augapfel", 0.08, (0, -0.024, 0), M_PUPIL, parent=eye, scale=(0.78, 0.32, 1.38))   # in front of the face surface (run 8: hidden)
         bl = empty("Blick", (0, 0, 0), eye)
-        sphere("Glanz", 0.021, (0.02, -0.02, 0.045), M_SHINE, parent=bl, scale=(1, 0.5, 1.15))
+        sphere("Glanz", 0.021, (0.02, -0.045, 0.045), M_SHINE, parent=bl, scale=(1, 0.5, 1.15))
         bp = empty("Braue", (sx, FY - 0.01, 0.3 + (0.02 if sx > 0 else 0)), head)
         rbox("Braue", (0.20, 0.045, 0.042), (0, 0, 0), M_BROW, bevel=0.018, parent=bp, rot=(0, (-0.12 if sx < 0 else 0.18), 0), subsurf=1)
         F["augen"].append(eye); F["blick"].append(bl); F["brauen"].append((bp, tuple(bp.location), sx))

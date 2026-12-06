@@ -45,7 +45,7 @@ def front(yaw):
 
 # Full render QC (run #3): gestures came in and went out within 3-4 frames (arms flying into close-ups).
 # One-shot clips now play slower (tempo < 1), held gestures stay until the line ends, blends last 0.45 s.
-GESTEN_TEMPO = {"haende_hoch_schock": 0.8, "nicken": 0.85, "kopfschuetteln": 0.7, "jubeln": 0.45, "lachen_koerper": 0.6}
+GESTEN_TEMPO = {"haende_hoch_schock": 0.6, "nicken": 0.85, "kopfschuetteln": 0.7, "jubeln": 0.45, "lachen_koerper": 0.6}
 HALTEN = {"arme_verschraenken"}
 
 
@@ -65,7 +65,7 @@ class _RuhigeSpur(P.Spur):
             tempo = GESTEN_TEMPO.get(clip, 0.5)
             keys, schnapp = P.EINMAL[clip]()
             # overshoot ("schnapp") only for the shock jolt; everything else eases in and out
-            q = P._schluessel((t - s_) * tempo, keys, schnapp and clip == "haende_hoch_schock")
+            q = P._schluessel((t - s_) * tempo, keys, False)          # no overshoot snaps (run 8 QC)
             basis = P.atmen(t)
             return {g: q[g] + basis[g] for g in P.GELENKE}
         s_, _ = self.e[idx]
