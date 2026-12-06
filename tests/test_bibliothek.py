@@ -136,3 +136,16 @@ class TestStimmanalyse(unittest.TestCase):
         d1, teile = SA.abstand(hoeher, m)
         self.assertAlmostEqual(teile["f0_median"], 2.0, places=1)
         self.assertGreater(d1, 0)
+
+
+class TestUntertitelStil(unittest.TestCase):
+    def test_ass(self):
+        from nexus3d.bibliothek import untertitel_stil as U
+        p = Z.zusammenstellen(saetze(), FIGUREN)
+        a = U.ass(p["untertitel"], "nexus_schnell")
+        zeilen = [z for z in a.splitlines() if z.startswith("Dialogue:")]
+        self.assertEqual(len(zeilen), len(p["untertitel"]))
+        self.assertIn("PlayResY: 1920", a)
+        self.assertTrue(any("\\frz" in z for z in zeilen))  # betonte Wörter schräg
+        b = U.ass(p["untertitel"], "nexus_welt")
+        self.assertIn("&H001EEDE8", b)  # gelb (232,237,30) als ASS-Farbe
