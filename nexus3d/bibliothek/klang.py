@@ -122,7 +122,7 @@ def glocke_schule_us(d=1.3):
 
 GERAEUSCHE = {"whoosh": whoosh, "pop": pop, "boing": boing, "aufprall": aufprall, "schock_stich": schock_stich,
               "ui_piep": ui_piep, "schritte": schritte, "konfetti": konfetti, "menge_jubel": menge_jubel,
-              "menge_lachen": menge_jubel, "tuer": aufprall, "rumpeln": aufprall, "glocke_schule": schock_stich,
+              "menge_lachen": menge_jubel, "tuer": aufprall, "rumpeln": aufprall, "glocke_schule": glocke_schule_us,
               "glocke_schule_us": glocke_schule_us}
 
 
@@ -148,12 +148,23 @@ def _glocke(f, d):
 AKKORDE = {"verspielt": [(60, 64, 67), (67, 71, 74), (69, 72, 76), (65, 69, 72)],   # C G Am F
            "spannung": [(57, 60, 64), (57, 60, 65), (55, 59, 62), (56, 59, 64)],
            "triumph": [(60, 64, 67), (65, 69, 72), (67, 71, 74), (60, 64, 67)],
-           "traurig": [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)]}
-TEMPO = {"verspielt": 118, "spannung": 92, "triumph": 120, "traurig": 76}
+           "traurig": [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)],
+           "winter": [(62, 66, 69), (67, 71, 74), (64, 67, 71), (69, 73, 76)]}   # D G Em A – festive, playful
+TEMPO = {"verspielt": 118, "spannung": 92, "triumph": 120, "traurig": 76, "winter": 112}
 
 
 def _hz(m):
     return 440 * 2 ** ((m - 69) / 12)
+
+
+def _schelle(d):
+    """Sleigh-bell-like burst: bright band-limited noise with fast decay and a few metallic partials."""
+    t = _t(d)
+    rng = np.random.default_rng(int(d * 1000))
+    rausch = rng.standard_normal(len(t))
+    rausch = np.diff(np.r_[0, rausch])          # crude high-pass
+    teil = sum(np.sin(2 * np.pi * f * t) for f in (5200, 6900, 8300)) / 3
+    return (0.6 * rausch / 3 + 0.4 * teil) * np.exp(-t / (d * 0.35))
 
 
 def musik(stil, dauer):
@@ -186,6 +197,15 @@ def musik(stil, dauer):
             g = _glocke(_hz(ch[2] + 24), 0.6) * 0.06
             L[s:s + len(g)] -= 0.5 * g[:max(0, len(L) - s)]
             R[s:s + len(g)] += g[:max(0, len(R) - s)]
+        if stil == "winter":   # sleigh-bell shaker on every quarter (filtered noise bursts, original synthesis)
+            for q in range(4):
+                s = int((t + q * 2 * achtel) * SR)
+                if s >= n:
+                    break
+                L[s:s + 1] += 0
+                jb = _schelle(0.09 if q % 2 else 0.14) * (0.05 if q % 2 else 0.07)
+                L[s:s + len(jb)] += jb[:max(0, len(L) - s)] * 0.8
+                R[s:s + len(jb)] += jb[:max(0, len(R) - s)]
         t += 8 * achtel
         takt += 1
     d = int(SR * 0.012)  # Breite: rechter Kanal leicht verzögert (Haas-Effekt), Sprache bleibt mittig

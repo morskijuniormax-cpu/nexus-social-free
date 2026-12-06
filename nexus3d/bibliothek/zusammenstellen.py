@@ -1,26 +1,20 @@
-"""NEXUS Referenzbibliothek: stellt aus einem fertigen Drehbuch automatisch einen Produktionsplan zusammen.
+"""NEXUS Universe: turns a finished English story into a complete production plan.
 
-Eingabe: sprache.json (Sätze mit text, sprecher, emotion, ort, t0, t1) und figuren.json (Besetzung).
-Ausgabe: plan mit Einstellungen (Welt, Licht, Kamera, Figuren im Bild, Animation und Mimik je Figur),
-Untertitel-Einblendungen, Geräuschen, Atmosphäre, Musikbett und Stimm-Anweisungen je Satz.
+Input: story.json (sentences with text, speaker, emotion, place/ort, t0, t1 – English only) and the cast.
+Output: plan with shots (world, light, camera, characters in frame, animation and facial expression per
+character), subtitle cues, sound effects, ambience, music bed and voice instructions per sentence.
 
-Alle Entscheidungen kommen aus den Katalogen in katalog/*.json und sind deterministisch
-(gleiche Eingabe -> gleicher Plan). Die Messwerte der Referenz dienen als Zielwerte; der Plan
-meldet am Ende, wie nah er an diesen Zielwerten liegt.
+English is the only production language (blueprint section 13): one English script drives dialogue, voice,
+subtitle timing, expressions, gestures, reactions, scene timing and sound effects. All decisions come from the
+catalogues in katalog/*.json and are deterministic (same input -> same plan).
 
-Sprachen: Deutsch (Standard, unverändert) und Englisch. Mit --lang en entsteht derselbe Film auf Englisch:
-gleiche Einstellungen, Figuren, Animationen und Mimik (aus dem deutschen Text abgeleitet), aber englische
-Zeiten, Untertitel, Stimm-Anweisungen und sprachgebundene Geräusche. Siehe sprache.py und katalog/sprachen.json.
+Emotion labels may be given in English (excited, happy, surprised, ...); they are mapped to the internal
+catalogue ids. Internal identifiers stay as they are; no German text is produced.
 
-Aufruf: python3 -m nexus3d.bibliothek.zusammenstellen --sprache sprache.json --figuren figuren.json
-        [--stil nexus_schnell] [--lang de|en] --out plan.json
+Usage: python3 -m nexus3d.bibliothek.zusammenstellen --story story.json --figuren figuren.json
+       [--stil nexus_schnell] --out plan.json
 """
 import argparse, hashlib, json, os, re, statistics
-
-try:
-    from . import sprache as SP
-except ImportError:  # Aufruf als Skript
-    import sprache as SP
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 KATALOG = os.path.join(HIER, "katalog")
@@ -28,7 +22,7 @@ KATALOG = os.path.join(HIER, "katalog")
 
 def lade_katalog(pfad=KATALOG):
     k = {}
-    for name in ("stil", "kamera", "figuren", "animationen", "welten", "ton", "stimmen", "referenz_messung"):
+    for name in ("stil", "kamera", "figuren", "animationen", "welten", "ton", "stimmen", "referenz_messung", "sprache_en"):
         with open(os.path.join(pfad, name + ".json"), encoding="utf-8") as f:
             k[name] = json.load(f)
     return k
@@ -134,13 +128,24 @@ def objekt_im_text(text, k):
     return None
 
 
-_DE_REGELN = {"ausruf_regex": r"\b(boah|krass|was\?|oh nein|wartet|wallah)\b", "gruppe_regex": r"\b(alle|wir|leute|ihr|uns)\b",
-              "gehen_regex": r"\b(geh|ging|lauf|lief|renn|rann|komm|kam)\w*",
-              "wendung_regex": r"\b(aber dann|plötzlich|auf einmal|doch|eigentlich)\b", "gross_regex": r"\b(riesig|groß|hoch|turm|hochhaus)\w*"}
+def _regeln(k=None):
+    return (k or lade_katalog())["sprache_en"]["regeln"]
+
+
+# English emotion labels -> internal catalogue ids (the catalogues predate the English-only switch)
+EMOTION_EN = {"neutral": "neutral", "excited": "aufgeregt", "happy": "fröhlich", "funny": "lustig", "joking": "lustig",
+              "angry": "wütend", "sad": "traurig", "surprised": "überrascht", "shocked": "überrascht",
+              "scared": "ängstlich", "afraid": "ängstlich", "nervous": "ängstlich", "annoyed": "genervt",
+              "thoughtful": "nachdenklich", "proud": "stolz", "relieved": "erleichtert", "confident": "stolz",
+              "embarrassed": "verlegen", "suspicious": "skeptisch", "confused": "nachdenklich", "jealous": "genervt"}
+
+
+def emotion_id(e):
+    return EMOTION_EN.get((e or "neutral").lower(), e or "neutral")
 
 
 def klassifiziere(text, emotion, regeln=None):
-    r = regeln or _DE_REGELN
+    r = regeln or _regeln()
     t = _norm(text)
     merkmale = set()
     if "!" in text or re.search(r["ausruf_regex"], t):
@@ -303,44 +308,45 @@ def genannte_figuren(text, figuren):
     return out
 
 
-def untertitel(woerter, stil, regeln=None):
-    """regeln (aus sprachen.json) nur für weitere Sprachen; ohne regeln gilt das bisherige deutsche Verhalten."""
+def untertitel(woerter, stil, regeln=None, k=None):
+    """English subtitle cues: short groups, never ending on a lone article/preposition, selected keywords
+    marked for the yellow highlight (betont)."""
+    kat = (k or lade_katalog())["sprache_en"]["untertitel"]
     n = stil["untertitel"]["woerter_pro_einblendung"]
-    betont_ab = regeln["untertitel"]["betont_ab_buchstaben"] if regeln else 11
-    klein = set(regeln["untertitel"]["nicht_allein_am_ende"]) if regeln else set()
+    betont_ab = kat["betont_ab_buchstaben"]
+    klein = set(kat["nicht_allein_am_ende"])
+    schluessel = set(kat.get("schluesselwoerter", []))
     out = []
     i = 0
     while i < len(woerter):
         grp = woerter[i:i + n]
-        if len(grp) > 1 and re.search(r"[.!?,]$", grp[0]["wort"]):
-            grp = grp[:1]
+        schnitt = next((j for j in range(len(grp) - 1) if re.search(r"[.!?,:;]$", grp[j]["wort"])), None)
+        if schnitt is not None:   # a cue never runs across punctuation
+            grp = grp[:schnitt + 1]
         # Englisch: kleines Funktionswort (a, the, to …) nicht allein am Ende einer Einblendung stehen lassen
         elif klein and len(grp) == n and n > 1 and i + n < len(woerter) and _norm(grp[-1]["wort"]).strip(",") in klein \
                 and _norm(grp[0]["wort"]).strip(",") not in klein and not re.search(r"[.!?,]$", grp[-1]["wort"]):
             grp = grp[:-1]
         text = " ".join(w["wort"] for w in grp)
-        betont = bool(re.search(r"!$", text)) or len(re.sub(r"\W", "", text)) >= betont_ab
-        out.append({"t0": grp[0]["t0"], "t1": grp[-1]["t1"], "text": text.upper() if "Groß" in stil["untertitel"]["schrift"] else text,
-                    "betont": betont})
+        woerter_klein = {re.sub(r"[^\w']", "", x["wort"].lower()) for x in grp}
+        betont = bool(re.search(r"!$", text)) or any(len(re.sub(r"\W", "", x["wort"])) >= betont_ab for x in grp) \
+            or bool(woerter_klein & schluessel)
+        hervor = [j for j, x in enumerate(grp) if re.sub(r"[^\w']", "", x["wort"].lower()) in schluessel
+                  or len(re.sub(r"\W", "", x["wort"])) >= betont_ab or x["wort"].endswith("!")]
+        out.append({"t0": grp[0]["t0"], "t1": grp[-1]["t1"],
+                    "text": text.upper() if stil["untertitel"].get("grossbuchstaben", True) else text,
+                    "betont": betont, "hervorheben": hervor})
         i += len(grp)
     return out
 
 
 # ---------------------------------------------------------------- Hauptfunktion
 
-def _an_wortgrenze(t, grenzen):
-    """Schnittzeit auf die nächste Wortgrenze der Zielsprache legen (Schnitt nie mitten im Wort)."""
-    return min(grenzen, key=lambda g: abs(g - t)) if grenzen else t
-
-
-def zusammenstellen(saetze, figuren, stil_name=None, katalog=None, seed="nexus", sprache=None):
-    """sprache=None: bisheriges Verhalten (deutsches Drehbuch mit text/t0/t1).
-    sprache='de'|'en': mehrsprachiges Drehbuch; Bild aus der Inszenierungssprache, Ton/Untertitel aus der Zielsprache."""
-    k_basis = katalog or lade_katalog()
-    if sprache is not None:
-        saetze = SP.fuer_sprache(saetze, sprache)
-    ziel_regeln = SP.regeln(sprache) if sprache not in (None, "de") else None
-    k = k_basis
+def zusammenstellen(saetze, figuren, stil_name=None, katalog=None, seed="nexus"):
+    """English story -> production plan."""
+    k = katalog or lade_katalog()
+    regeln = k["sprache_en"]["regeln"]
+    saetze = [dict(s, emotion=emotion_id(s.get("emotion"))) for s in saetze]
     stil_name = stil_name or k["stil"]["standard"]
     stil = k["stil"]["profile"][stil_name]
     figuren_namen = list(figuren.keys())
@@ -354,16 +360,12 @@ def zusammenstellen(saetze, figuren, stil_name=None, katalog=None, seed="nexus",
     takt_nr = 0
     bew_zaehler = {}
     for si, s in enumerate(saetze):
-        # Bildseite: Text und Regeln der Inszenierungssprache; Tonseite: Zielsprache
-        m_code = s.get("sprache_inszenierung", "de")
-        text_bild = s.get("text_inszenierung", s["text"])
-        k = SP.katalog_fuer_sprache(k_basis, m_code) if m_code != "de" else k_basis
-        bild_regeln = SP.regeln(m_code) if m_code != "de" else None
+        text_bild = s["text"]
         welt = welt_fuer(s.get("ort", ""), text_bild, k)
         w = woerter_mit_zeiten(s)
-        alle_untertitel += untertitel(w, stil, ziel_regeln)
+        alle_untertitel += untertitel(w, stil, k=k)
         emotion = s.get("emotion", "neutral")
-        merkmale = klassifiziere(text_bild, emotion, bild_regeln)
+        merkmale = klassifiziere(text_bild, emotion, regeln)
         erzaehler = s["sprecher"] not in figuren_namen
         # Adressat: nächster andere Sprecher, sonst voriger
         adressat = None
@@ -373,34 +375,14 @@ def zusammenstellen(saetze, figuren, stil_name=None, katalog=None, seed="nexus",
                 break
         rolle_stimme = "erzaehler_kommentar" if erzaehler else "figur_jugendlich"
         eintrag = {"satz": si, "sprecher": s["sprecher"], "profil": rolle_stimme,
-                   "instruct": SP.stimm_anweisung(sprache or "de", emotion, k_basis)}
-        if sprache is not None:
-            eintrag.update({"sprache": sprache, "text": s["text"]})
+                   "instruct": k["stimmen"]["emotion_zu_instruct"].get(emotion, k["stimmen"]["emotion_zu_instruct"]["neutral"]),
+                   "text": s["text"]}
         stimmen.append(eintrag)
         objekt = objekt_im_text(text_bild, k)
-        if text_bild == s["text"]:
-            w_bild = w
-        else:
-            # Takte aus dem Inszenierungstext mit dessen eigenen Zeiten bilden (gleicher Schnitt in jeder Sprache),
-            # dann anteilig auf die Dauer der Zielsprache abbilden und Schnitte auf deren Wortgrenzen legen.
-            m0, m1 = s.get("t0_inszenierung", s["t0"]), s.get("t1_inszenierung", s["t1"])
-            w_bild = woerter_mit_zeiten({"text": text_bild, "t0": m0, "t1": m1})
-        alle_takte = takte(w_bild, stil)
-        if text_bild != s["text"]:
-            grenzen = sorted({x["t0"] for x in w} | {w[-1]["t1"]}) if w else []
-            abb = lambda t: s["t0"] + (t - m0) / max(1e-6, m1 - m0) * (s["t1"] - s["t0"])
-            starts = [abb(tk[0]["t0"]) for tk in alle_takte]
-            for j in range(1, len(starts)):  # auf Wortgrenzen legen, ohne zwei Schnitte zusammenfallen zu lassen
-                kand = [g for g in grenzen if starts[j - 1] + 0.05 < g < s["t1"] - 0.05]
-                starts[j] = _an_wortgrenze(starts[j], kand) if kand else starts[j]
-            starts[0] = s["t0"]
-            for j, tk in enumerate(alle_takte):
-                ende = starts[j + 1] if j + 1 < len(starts) else s["t1"]
-                tk[0] = dict(tk[0], t0=round(starts[j], 3))
-                tk[-1] = dict(tk[-1], t1=round(ende, 3))
+        alle_takte = takte(w, stil)
         for ti, takt in enumerate(alle_takte):
             text_takt = " ".join(x["wort"] for x in takt)
-            m_takt = merkmale | klassifiziere(text_takt, emotion)
+            m_takt = merkmale | klassifiziere(text_takt, emotion, regeln)
             ctx = dict(seed=seed, takt_nr=takt_nr, merkmale=m_takt, ort_neu=(welt != letzte_welt),
                        letzter=(si == len(saetze) - 1 and ti == len(alle_takte) - 1),
                        objekt=objekt if objekt and _treffer(text_takt, k["welten"]["objekte"][objekt]) else None,
@@ -451,8 +433,7 @@ def zusammenstellen(saetze, figuren, stil_name=None, katalog=None, seed="nexus",
             if any(f["animation"] in ("gehen", "rennen") for f in figs):
                 geraeusche.append({"t": t0, "geraeusch": "schritte", "grund": "gehen"})
             einstellungen.append({"nr": takt_nr, "satz": si, "t0": t0, "t1": t1, "dauer": round(t1 - t0, 3),
-                                  "text": text_takt if text_bild == s["text"] else " ".join(
-                                      x["wort"] for x in w if x["t0"] >= t0 - 1e-6 and x["t0"] < t1 - 1e-6), "welt": welt, "licht": k["welten"]["welten"][welt]["licht"],
+                                  "text": text_takt, "welt": welt, "licht": k["welten"]["welten"][welt]["licht"],
                                   "kamera": kam, "objektiv": kdef["objektiv"], "winkel": kdef["winkel"],
                                   "bewegung": bewegung, "objekt": ctx["objekt"], "figuren": figs})
             letzte_kameras.append(kam)
@@ -463,24 +444,18 @@ def zusammenstellen(saetze, figuren, stil_name=None, katalog=None, seed="nexus",
         a["t1"] = b["t0"]
         a["dauer"] = round(a["t1"] - a["t0"], 3)
     welten = sorted({e["welt"] for e in einstellungen})
-    if sprache not in (None, "de"):
-        for g in geraeusche:
-            g["geraeusch"] = SP.geraeusch_fuer(g["geraeusch"], sprache)
-    k = k_basis
     plan = {"stil": stil_name, "besetzung": besetzung, "welten": welten,
             "atmosphaere": {w: k["ton"]["atmosphaere"].get(w) for w in welten},
             "musikbett": musikbett(saetze, k), "einstellungen": einstellungen,
             "untertitel": alle_untertitel, "geraeusche": sorted(geraeusche, key=lambda g: g["t"]),
             "stimmen": stimmen}
-    if sprache is not None:
-        plan["sprache"] = sprache
-        plan["sprache_inszenierung"] = sorted({s.get("sprache_inszenierung", sprache) for s in saetze})
+    plan["sprache"] = "en"
     plan["abgleich"] = abgleich(plan, k)
     return plan
 
 
 def bildfolge(plan):
-    """Sprachunabhängiger Fingerabdruck des Bildes: gleiche Liste = gleicher Film (bis auf Zeiten)."""
+    """Fingerprint of the picture (independent of timing)."""
     return [(e["satz"], e["welt"], e["kamera"], e["bewegung"], e["objekt"],
              tuple((f["figur"], f["rolle"], f["animation"], f["mimik"], f["requisit"]) for f in e["figuren"]))
             for e in plan["einstellungen"]]
@@ -512,19 +487,18 @@ def abgleich(plan, k):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sprache", required=True)
+    ap.add_argument("--story", required=True)
     ap.add_argument("--figuren", required=True)
     ap.add_argument("--stil", default=None)
-    ap.add_argument("--lang", default=None, help="de oder en (mehrsprachiges Drehbuch); ohne Angabe bisheriges Verhalten")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
-    with open(a.sprache, encoding="utf-8") as f:
+    with open(a.story, encoding="utf-8") as f:
         sp = json.load(f)
     saetze = sp["saetze"] if isinstance(sp, dict) else sp
     with open(a.figuren, encoding="utf-8") as f:
         fg = json.load(f)
     figuren = fg.get("figuren", fg)
-    plan = zusammenstellen(saetze, figuren, a.stil, sprache=a.lang)
+    plan = zusammenstellen(saetze, figuren, a.stil)
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(plan, f, ensure_ascii=False, indent=1)
     print(json.dumps(plan["abgleich"], ensure_ascii=False, indent=1))

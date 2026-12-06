@@ -1,5 +1,6 @@
-"""Untertitel im Stil der Referenz: 1–2 Wörter je Einblendung, dicke schwarze Kontur, Pop-Animation,
-betonte Wörter größer und schräg. Erzeugt eine ASS-Datei für FFmpeg/libass aus plan["untertitel"].
+"""English subtitles in the reference style: short cues, thick black outline, light pop animation,
+keywords in yellow and slightly larger (style "nexus_en", the standard). Writes an ASS file for FFmpeg/libass
+from plan["untertitel"]. Older styles "nexus_schnell"/"nexus_welt" remain available.
 
 Gemessen an den Referenzen: Position 65 % Bildhöhe, Textfarbe A weiß (247,251,250), B gelb (232,237,30),
 Großbuchstaben (A) bzw. Kleinbuchstaben (B), Schrift sehr fett, keine Box, kein Schatten.
@@ -12,7 +13,10 @@ import json
 
 BREITE, HOEHE = 1080, 1920
 
+GELB = (232, 237, 30)
 STILE = {
+    "nexus_en": {"farbe": (247, 251, 250), "gross": True, "groesse": 104, "kontur": 8, "betont_faktor": 1.12, "betont_winkel": 0,
+                 "hervor_farbe": GELB, "hervor_faktor": 1.12},
     "nexus_schnell": {"farbe": (247, 251, 250), "gross": True, "groesse": 116, "kontur": 8, "betont_faktor": 1.35, "betont_winkel": 7},
     "nexus_welt": {"farbe": (232, 237, 30), "gross": False, "groesse": 150, "kontur": 10, "betont_faktor": 1.2, "betont_winkel": 0},
 }
@@ -31,7 +35,7 @@ def _zeit(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def ass(untertitel, stil_name="nexus_schnell", position_y=0.65, schrift="Montserrat Black"):
+def ass(untertitel, stil_name="nexus_en", position_y=0.65, schrift="Montserrat Black"):
     s = STILE[stil_name]
     margin_v = int(HOEHE * (1 - position_y))
     kopf = [
@@ -49,6 +53,16 @@ def ass(untertitel, stil_name="nexus_schnell", position_y=0.65, schrift="Montser
         t1 = untertitel[i + 1]["t0"] if i + 1 < len(untertitel) and untertitel[i + 1]["t0"] - u["t1"] < 0.25 else u["t1"]
         text = u["text"].upper() if s["gross"] else u["text"].lower()
         text = text.replace("{", "(").replace("}", ")")
+        if s.get("hervor_farbe") is not None:
+            # keywords yellow and slightly larger, the rest white; one gentle pop for the whole cue
+            woerter = text.split(" ")
+            hv = set(u.get("hervorheben", []))
+            f = int(100 * s["hervor_faktor"])
+            teile = [(f"{{\\1c{_ass_farbe(s['hervor_farbe'])}\\fscx{f}\\fscy{f}}}{w_}{{\\1c{_ass_farbe(s['farbe'])}\\fscx100\\fscy100}}"
+                      if j in hv else w_) for j, w_ in enumerate(woerter)]
+            anim = "{\\fscx88\\fscy88\\t(0,80,\\fscx103\\fscy103)\\t(80,150,\\fscx100\\fscy100)}"
+            zeilen.append(f"Dialogue: 0,{_zeit(t0)},{_zeit(t1)},Wort,,0,0,0,,{anim}{' '.join(teile)}")
+            continue
         if u.get("betont"):
             f = int(100 * s["betont_faktor"])
             winkel = s["betont_winkel"] * (1 if i % 2 else -1)
@@ -68,7 +82,7 @@ def main():
     with open(a.plan, encoding="utf-8") as f:
         p = json.load(f)
     with open(a.out, "w", encoding="utf-8") as f:
-        f.write(ass(p["untertitel"], p.get("stil", "nexus_schnell")))
+        f.write(ass(p["untertitel"], "nexus_en"))
 
 
 if __name__ == "__main__":
