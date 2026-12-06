@@ -31,8 +31,25 @@ Inputs: `film` (story JSON), `ton_lauf` (reuse audio of an earlier run), `breite
 |---|---|---|
 | #1 probe (every 12th frame) | first render | close-ups cut the head; OTS foreground covered the frame; camera inside Mia in a 3-person tracking shot; opening shot too far; phone prop visible; 58 s/frame |
 | #2 probe | framing (head + shoulders), occlusion check, smoothed tracking camera, no light sampling for emissive meshes, no snow subsurface | close-ups OK, purple frame gone; OTS still dominated by foreground; phone still visible; no footprints although the story needs them; 42 s/frame |
-| #3 full | OTS rebuilt, phone hidden every frame, footprints added, closer opening shot | see result section |
+| #3 full = v1 | OTS rebuilt, phone hidden every frame, footprints added, closer opening shot | all 1554 frames decoded and diffed: gestures snapped in 3–4 frames; camera jump inside Mia's close-up (30.9 s) |
+| #4 full = v2 | slower held gestures, 0.45 s blends, no overshoot, close-up side fixed per shot | camera fine, but the jump at 30.9 s remained: **walk slow-down formula teleported characters ~0.36 m at the end of every walk** |
+| #5 full = v3 | walk formula fixed + regression test (`tests/test_film.py`) | no teleports; OTS foreground still a dark block, footprints barely visible, reveal/end shots too far |
+| #6 full = v4 (current) | two-shot instead of OTS, darker footprints, closer reveal and end shots | no in-shot jumps except gesture motion; see open problems |
 
-## Result
+## Result (v4)
 
-(filled in after the full render – see bottom of this file)
+- `film.mp4` on branch `nexus-film-en` (copies of v1–v3 on `nexus-film-en-v1/-v2/-v3`)
+- 64.8 s, 1080×1920, 24 fps, H.264 + AAC, burned-in English subtitles, music bed + SFX, −14.5 LUFS
+- automatic QC ok (1555/1555 frames, no black frames, ASR word error 0 for all 15 lines)
+- render cost per full run: ~1 h 30 min on 20 free runners (≈ 42 s per frame at 810×1440, 16 samples)
+
+## Open problems (honest)
+
+- Crossed arms / jump-for-joy still move fast in close-ups (about 0.4 s); readable, not smooth.
+- Footprints read as flat dark slabs, not real footprints.
+- Opening shot: a bare tree grows out of Nex's head; composition weak for a hook.
+- Walk cycle legs are not locked to the ground speed ramp (possible slight foot sliding at walk start/end) – not measured.
+- Lip sync is Rhubarb on a blocky mouth: works, but simple shapes; faces have few expressions.
+- Only Maple Street exists as a 3D set (no interiors, no shopping street interior, no other locations yet).
+- Characters are blocky toy figures, not the requested detailed look (beard shadow etc. not visible).
+- Render speed (42 s/frame) means ~1.5 h per film; three videos per day need either lower resolution/samples or shorter films.
