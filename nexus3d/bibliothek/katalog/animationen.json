@@ -1,0 +1,32 @@
+{
+ "hinweis": "Bewegungskatalog. 'quelle' sagt, woher die Bewegung kommt: prozedural = schon in hy_anim.py berechenbar; mocap = aus der CMU-Bewegungsdatenbank (frei für alle Zwecke, nur nicht weiterverkaufen) auf das Blockskelett übertragen; handanimiert = eigene Keyframes. 'schluessel' sind deutsche Wortstämme, die die Bewegung im Text auslösen.",
+ "clips": {
+  "stehen_idle": {"quelle": "prozedural", "schleife": true, "dauer_s": 2.0, "schluessel": []},
+  "atmen_wippen": {"quelle": "prozedural", "schleife": true, "dauer_s": 1.6, "schluessel": []},
+  "gehen": {"quelle": "mocap", "cmu_kategorie": "walk", "schleife": true, "dauer_s": 1.1, "schluessel": ["geh", "ging", "lauf", "kommt", "kam", "spazier", "lief"]},
+  "rennen": {"quelle": "mocap", "cmu_kategorie": "run", "schleife": true, "dauer_s": 0.7, "schluessel": ["renn", "rann", "flieh", "sprint", "hau ab", "schnell weg"]},
+  "springen": {"quelle": "mocap", "cmu_kategorie": "jump", "schleife": false, "dauer_s": 0.9, "schluessel": ["spring", "sprang", "hüpf"]},
+  "drehen_umschauen": {"quelle": "prozedural", "schleife": false, "dauer_s": 0.8, "schluessel": ["dreh", "umschau", "hinter", "wer war"]},
+  "zeigen": {"quelle": "prozedural", "schleife": false, "dauer_s": 1.0, "schluessel": ["schau", "guck", "da ist", "dort", "hier", "sieh"]},
+  "winken": {"quelle": "prozedural", "schleife": false, "dauer_s": 1.2, "schluessel": ["hallo", "hey", "tschüss", "danke", "bye"]},
+  "jubeln": {"quelle": "mocap", "cmu_kategorie": "cheer / celebrate", "schleife": false, "dauer_s": 1.4, "schluessel": ["ja!", "geschafft", "gewonnen", "party", "yes", "endlich"]},
+  "kopfschuetteln": {"quelle": "prozedural", "schleife": false, "dauer_s": 0.9, "schluessel": ["nein", "nö", "niemals", "auf keinen", "nicht richtig"]},
+  "nicken": {"quelle": "prozedural", "schleife": false, "dauer_s": 0.7, "schluessel": ["ja", "okay", "stimmt", "genau", "recht"]},
+  "achselzucken": {"quelle": "prozedural", "schleife": false, "dauer_s": 0.9, "schluessel": ["weiß nicht", "keine ahnung", "vielleicht", "egal"]},
+  "arme_verschraenken": {"quelle": "prozedural", "schleife": false, "dauer_s": 1.0, "schluessel": ["pff", "beleidigt", "sowieso", "dreist"]},
+  "haende_hoch_schock": {"quelle": "prozedural", "schleife": false, "dauer_s": 0.8, "schluessel": ["was?!", "wie bitte", "krass", "oh nein", "boah"]},
+  "facepalm": {"quelle": "handanimiert", "schleife": false, "dauer_s": 1.2, "schluessel": ["ernsthaft", "peinlich", "oh mann", "bruder"]},
+  "lachen_koerper": {"quelle": "prozedural", "schleife": false, "dauer_s": 1.4, "schluessel": ["haha", "lach", "witzig", "auslach"]},
+  "weinen": {"quelle": "handanimiert", "schleife": true, "dauer_s": 1.5, "schluessel": ["wein", "heul", "trän"]},
+  "husten_niesen": {"quelle": "handanimiert", "schleife": false, "dauer_s": 0.8, "schluessel": ["hust", "nies", "hatschi"]},
+  "hinfallen": {"quelle": "mocap", "cmu_kategorie": "fall", "schleife": false, "dauer_s": 1.2, "schluessel": ["fiel", "fall", "stolper", "ausrutsch"]},
+  "sitzen": {"quelle": "mocap", "cmu_kategorie": "sit", "schleife": true, "dauer_s": 2.0, "schluessel": ["sitz", "setz", "saß"]},
+  "tanzen": {"quelle": "mocap", "cmu_kategorie": "dance", "schleife": true, "dauer_s": 2.0, "schluessel": ["tanz", "feier"]},
+  "objekt_geben": {"quelle": "prozedural", "schleife": false, "dauer_s": 1.2, "schluessel": ["gib", "gab", "nimm", "abgeben", "hier hast"]},
+  "telefonieren": {"quelle": "handanimiert", "schleife": true, "dauer_s": 2.0, "schluessel": ["ruf", "anruf", "telefon"]},
+  "schlafen": {"quelle": "handanimiert", "schleife": true, "dauer_s": 2.4, "schluessel": ["schlaf", "schnarch", "müde"]}
+ },
+ "emotion_zu_geste": {"aufgeregt": "haende_hoch_schock", "wütend": "arme_verschraenken", "traurig": "weinen", "fröhlich": "jubeln", "lustig": "lachen_koerper", "überrascht": "haende_hoch_schock", "genervt": "facepalm", "nachdenklich": "achselzucken"},
+ "zuhoerer_reaktion": {"frage": "achselzucken", "ausruf": "haende_hoch_schock", "pointe": "lachen_koerper", "streit": "arme_verschraenken", "standard": "nicken"},
+ "uebergang_s": 0.2
+}

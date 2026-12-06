@@ -1,0 +1,27 @@
+{
+ "hinweis": "Wiederverwendbare Kameraeinstellungen. Objektiv in mm (Vollformat-Äquivalent), Höhe relativ zur Figurengröße (1.0 = Scheitel), Abstand in Figurengrößen. 'bewegung' nutzt die Klassen aus referenz_messung.json.",
+ "einstellungen": {
+  "flug_einfuehrung": {"zweck": "Ort einführen", "objektiv": 18, "hoehe": 6.0, "abstand": 14, "winkel": "aufsicht", "bewegung": "flug_schwenk", "dauer_s": [1.6, 3.4], "ausloeser": ["ort_neu", "story_start"]},
+  "vogel_totale": {"zweck": "Überblick, Menge, Wege", "objektiv": 24, "hoehe": 10.0, "abstand": 12, "winkel": "steile_aufsicht", "bewegung": "ranfahrt_leicht", "dauer_s": [1.0, 2.4], "ausloeser": ["menge", "stadt", "weg"]},
+  "totale": {"zweck": "Ort und alle Figuren", "objektiv": 24, "hoehe": 1.6, "abstand": 7, "winkel": "augenhoehe", "bewegung": "ranfahrt_leicht", "dauer_s": [1.0, 2.4], "ausloeser": ["ort_neu", "schluss", "gruppe"]},
+  "untersicht_held": {"zweck": "Größe, Macht, Staunen", "objektiv": 18, "hoehe": 0.2, "abstand": 2.2, "winkel": "untersicht", "bewegung": "ranfahrt_leicht", "dauer_s": [0.8, 2.0], "ausloeser": ["gross", "riesig", "boss", "stolz", "hoch"]},
+  "gebaeude_untersicht": {"zweck": "Hohes Objekt zeigen", "objektiv": 16, "hoehe": 0.1, "abstand": 4, "winkel": "steile_untersicht", "bewegung": "flug_schwenk", "dauer_s": [1.2, 2.8], "ausloeser": ["hochhaus", "turm", "himmel", "oben"]},
+  "halbnah_sprecher": {"zweck": "Sprecher mit Gestik", "objektiv": 50, "hoehe": 0.85, "abstand": 2.6, "winkel": "augenhoehe", "bewegung": "statisch", "dauer_s": [0.8, 2.0], "ausloeser": ["sprecher"]},
+  "nah_gesicht": {"zweck": "Mimik, Pointe, Gefühl", "objektiv": 65, "hoehe": 0.9, "abstand": 1.4, "winkel": "augenhoehe", "bewegung": "ranfahrt_leicht", "dauer_s": [0.5, 1.5], "ausloeser": ["gefuehl", "pointe", "schock"]},
+  "punch_in": {"zweck": "Schock oder Ausruf", "objektiv": 50, "hoehe": 0.9, "abstand": 1.2, "winkel": "augenhoehe", "bewegung": "ranfahrt_stark", "dauer_s": [0.4, 1.0], "ausloeser": ["ausruf", "schock", "aufgeregt"]},
+  "reaktion_nah": {"zweck": "Zuhörer reagiert", "objektiv": 65, "hoehe": 0.9, "abstand": 1.6, "winkel": "augenhoehe", "bewegung": "statisch", "dauer_s": [0.5, 1.2], "ausloeser": ["frage", "pointe", "nach_ausruf"]},
+  "zweier": {"zweck": "Zwei Figuren im Gespräch", "objektiv": 35, "hoehe": 0.9, "abstand": 3.4, "winkel": "augenhoehe", "bewegung": "ranfahrt_leicht", "dauer_s": [1.0, 2.2], "ausloeser": ["dialog", "streit"]},
+  "ueber_schulter": {"zweck": "Blickrichtung, Konfrontation", "objektiv": 50, "hoehe": 0.95, "abstand": 1.8, "winkel": "augenhoehe", "bewegung": "statisch", "dauer_s": [0.8, 1.8], "ausloeser": ["streit", "konfrontation", "anschauen"]},
+  "gruppe": {"zweck": "Mehrere Figuren, Stimmung der Gruppe", "objektiv": 28, "hoehe": 1.1, "abstand": 4.5, "winkel": "leichte_untersicht", "bewegung": "ranfahrt_leicht", "dauer_s": [1.0, 2.2], "ausloeser": ["alle", "wir", "leute", "gruppe"]},
+  "objekt_insert": {"zweck": "Gegenstand oder Schild zeigen", "objektiv": 85, "hoehe": 0.6, "abstand": 0.7, "winkel": "leichte_aufsicht", "bewegung": "ranfahrt_leicht", "dauer_s": [0.6, 1.4], "ausloeser": ["objekt"]},
+  "verfolgung": {"zweck": "Gehen oder Rennen begleiten", "objektiv": 28, "hoehe": 1.0, "abstand": 3.0, "winkel": "augenhoehe", "bewegung": "flug_schwenk", "dauer_s": [1.0, 2.6], "ausloeser": ["gehen", "rennen", "kommen", "weg"]},
+  "pov": {"zweck": "Sicht der Hauptfigur", "objektiv": 24, "hoehe": 0.95, "abstand": 0, "winkel": "augenhoehe", "bewegung": "statisch", "dauer_s": [0.8, 1.6], "ausloeser": ["sehen", "schauen", "plötzlich"]},
+  "rueckfahrt_enthuellung": {"zweck": "Überraschung enthüllen", "objektiv": 28, "hoehe": 1.2, "abstand": 2.0, "winkel": "augenhoehe", "bewegung": "rueckfahrt", "dauer_s": [1.0, 2.4], "ausloeser": ["wendung", "aber dann", "auf einmal"]}
+ },
+ "schnittregeln": {
+  "nie_zweimal_gleich": true,
+  "achse": "180-Grad-Regel je Szene; Achse wechselt nur über Totale oder Flug",
+  "uebergaenge": {"hart": 0.92, "wisch_mit_whoosh": 0.06, "blitz": 0.02},
+  "bewegung_endet_vor_schnitt_s": 0.0
+ }
+}

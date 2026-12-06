@@ -1,0 +1,123 @@
+{
+ "hinweis": "Nur Messwerte (Zahlen) aus zwei vom Nutzer bereitgestellten Referenzvideos. Keine Bilder, Töne, Texte oder Figuren der Referenz werden gespeichert oder wiederverwendet.",
+ "quellen": {
+  "A": "TikTok-Video mit Wasserzeichen @verstaendlichoder (deutsch, 97,5 s)",
+  "B": "TikTok-Video mit Wasserzeichen @zaylento.yt (englisch, 119,6 s Inhalt + 4 s TikTok-Abspann)"
+ },
+ "methode": {
+  "schnitte": "Farbhistogramm-Sprung (Bhattacharyya>0,35) + Pixeldifferenz, mind. 4 Bilder Abstand",
+  "kamera": "Farnebäck-Optical-Flow je Einstellung: Median-Verschiebung (Schwenk) und radiale Divergenz (Zoom)",
+  "ton": "Mitte/Seite-Zerlegung (L+R / L−R), Sprechanteil, Pausen, Grundfrequenz per Autokorrelation, EBU-R128",
+  "untertitel": "Tesseract-OCR je 3. Bild, Wortwechsel gezählt (Werte ±20 %)",
+  "bild": "HSV-Mittel, Graustufen-Std, Canny-Kantendichte, 1 Bild/s"
+ },
+ "videos": {
+  "A": {
+   "einstellungen": 77,
+   "schnitte_pro_minute": 47.4,
+   "einstellung_s": {
+    "p10": 0.57,
+    "p25": 0.8,
+    "median": 1.1,
+    "p75": 1.47,
+    "p90": 1.9
+   },
+   "kamera_anteile": {
+    "ranfahrt_stark": 0.091,
+    "statisch": 0.481,
+    "ranfahrt_leicht": 0.338,
+    "flug_schwenk": 0.026,
+    "rueckfahrt": 0.065
+   },
+   "ton": {
+    "sprechanteil": 0.873,
+    "pausen_anzahl": 35,
+    "pause_median_s": 0.1,
+    "pause_max_s": 3.32,
+    "f0_median": 258.1,
+    "f0_p10": 147.9,
+    "f0_p90": 363.6,
+    "f0_halbtoene_spanne": 15.6,
+    "side_pegel_db": -40.4,
+    "mid_pegel_db": -22.9,
+    "side_tempo_bpm": 61.9
+   },
+   "untertitel": {
+    "woerter_pro_einblendung": 1.96,
+    "y_median": 0.65,
+    "woerter_pro_s_ca": 3.9,
+    "woerter_pro_minute_ca": 233,
+    "hinweis": "OCR-Schätzung, ±20 %"
+   },
+   "bild": {
+    "saettigung": 44.7,
+    "helligkeit": 71.5,
+    "kontrast_std": 52.2,
+    "kantendichte": 7.78
+   }
+  },
+  "B": {
+   "einstellungen": 65,
+   "schnitte_pro_minute": 32.6,
+   "einstellung_s": {
+    "p10": 0.97,
+    "p25": 1.37,
+    "median": 1.8,
+    "p75": 2.23,
+    "p90": 2.82
+   },
+   "kamera_anteile": {
+    "flug_schwenk": 0.246,
+    "rueckfahrt": 0.031,
+    "statisch": 0.215,
+    "ranfahrt_leicht": 0.308,
+    "ranfahrt_stark": 0.2
+   },
+   "ton": {
+    "sprechanteil": 0.876,
+    "pausen_anzahl": 29,
+    "pause_median_s": 0.1,
+    "pause_max_s": 3.31,
+    "f0_median": 207.8,
+    "f0_p10": 124.0,
+    "f0_p90": 340.4,
+    "f0_halbtoene_spanne": 17.5,
+    "side_pegel_db": -35.3,
+    "mid_pegel_db": -20.5,
+    "side_tempo_bpm": 73.2
+   },
+   "untertitel": {
+    "woerter_pro_einblendung": 1.16,
+    "y_median": 0.65,
+    "woerter_pro_s_ca": 3.2,
+    "woerter_pro_minute_ca": 192,
+    "hinweis": "OCR-Schätzung, ±20 %"
+   },
+   "bild": {
+    "saettigung": 40.0,
+    "helligkeit": 71.8,
+    "kontrast_std": 53.4,
+    "kantendichte": 6.64
+   }
+  }
+ },
+ "vergleich_hybrid_lauf3": {
+  "einstellungen": 33,
+  "dauer_s": 117.6,
+  "einstellung_median_s": 3.56,
+  "bild": {
+   "saettigung": 42.9,
+   "helligkeit": 62.0,
+   "kontrast_std": 42.5,
+   "kantendichte": 4.8
+  },
+  "ton": {
+   "sprechanteil": 0.976,
+   "pause_median_s": 0.13,
+   "f0_median": 155.3,
+   "f0_halbtoene_spanne": 19.1,
+   "stereo_seitensignal": 0.0,
+   "lufs": -15.5
+  }
+ }
+}

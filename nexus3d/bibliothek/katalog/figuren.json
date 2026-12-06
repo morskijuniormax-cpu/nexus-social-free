@@ -1,0 +1,35 @@
+{
+ "hinweis": "Bauplan für eigene Blockfiguren nach den beobachteten Proportionen. Keine Roblox-Assets, keine Figuren der Referenz.",
+ "proportionen": {
+  "cartoon_grosskopf": {"quelle": "wie Referenz A", "kopf_zu_koerper": 0.42, "kopf_form": "abgerundeter Würfel, breiter als Rumpf", "rumpf": [1.0, 1.0, 0.5], "arm": [0.5, 1.0, 0.5], "bein": [0.5, 1.0, 0.5], "kanten_radius": 0.08, "gesicht": "3D-Cartoon: große Augen mit Glanzpunkt, Brauen als Balken, Mund als Form, Wangenröte"},
+  "block_standard": {"quelle": "wie Referenz B", "kopf_zu_koerper": 0.24, "kopf_form": "abgerundeter Würfel", "rumpf": [1.0, 1.0, 0.5], "arm": [0.5, 1.0, 0.5], "bein": [0.5, 1.0, 0.5], "kanten_radius": 0.04, "gesicht": "flaches Gesichtsbild (Augen, Brauen, Mund) auf der Kopffront, wechselbar je Mimik"}
+ },
+ "standard_proportion": "cartoon_grosskopf",
+ "kleidung": {
+  "regeln": ["Kleidung als Textur auf den Blöcken plus wenige Zusatzteile (Kapuze, Kordeln, Taschen)", "Stoff wirkt durch leichte Normal-/Rauheitsvariation, Nähte und Gebrauchsspuren", "Hosen mit Bündchen, Schuhe als eigener Block"],
+  "teile": ["hoodie", "tshirt", "hemd_krawatte", "anzug", "uniform", "pyjama", "jeansjacke", "schuerze", "kleid", "trainingsjacke"]
+ },
+ "haare_und_kopfbedeckung": {
+  "regeln": ["Haare als eigenes, grob gestuftes Volumen (Strähnenblöcke, keine Partikelhaare)", "Haarvolumen überragt den Kopf leicht und hat 2–3 Farbabstufungen", "Kopfbedeckung ersetzt Haaroberseite"],
+  "teile": ["kurz_struppig", "kurz_glatt", "locken", "lang_glatt", "zopf", "dutt", "stacheln", "glatze", "zipfelmuetze", "cap", "zylinder", "polizeimuetze", "helm", "schwimmbrille", "brille", "kopfhoerer"]
+ },
+ "mimik": {
+  "neutral": {"augen": "offen", "brauen": "gerade", "mund": "klein_geschlossen"},
+  "freude": {"augen": "offen", "brauen": "hoch", "mund": "laecheln"},
+  "lachen": {"augen": "zugekniffen_bogen", "brauen": "hoch", "mund": "offen_lachen", "extra": "wangenroete"},
+  "schock": {"augen": "weit_klein_pupille", "brauen": "sehr_hoch", "mund": "o_offen", "extra": "schweisstropfen"},
+  "wut": {"augen": "schmal", "brauen": "schraeg_innen_runter", "mund": "zaehne", "extra": "dampf"},
+  "traurig": {"augen": "halb", "brauen": "schraeg_innen_hoch", "mund": "bogen_runter"},
+  "verlegen": {"augen": "zugekniffen", "brauen": "schraeg_innen_hoch", "mund": "wellig", "extra": "wangenroete"},
+  "cool": {"augen": "halb", "brauen": "eine_hoch", "mund": "schiefes_grinsen"},
+  "begeistert": {"augen": "sterne", "brauen": "hoch", "mund": "offen_lachen"},
+  "muede": {"augen": "zu", "brauen": "gerade", "mund": "klein_offen", "extra": "zzz"},
+  "skeptisch": {"augen": "halb", "brauen": "eine_hoch", "mund": "gerade_seitlich"},
+  "angst": {"augen": "weit", "brauen": "schraeg_innen_hoch", "mund": "zittrig", "extra": "schweisstropfen"}
+ },
+ "emotion_zu_mimik": {"neutral": "neutral", "froh": "freude", "fröhlich": "freude", "aufgeregt": "begeistert", "überrascht": "schock", "schockiert": "schock", "wütend": "wut", "genervt": "skeptisch", "traurig": "traurig", "ängstlich": "angst", "verlegen": "verlegen", "stolz": "cool", "lustig": "lachen", "müde": "muede", "nachdenklich": "skeptisch", "erleichtert": "freude", "ernst": "neutral"},
+ "mundformen_rhubarb": {
+  "hinweis": "Rhubarb Lip Sync (MIT) liefert je Zeitpunkt eine der Formen A–H oder X. Jede Form ist ein eigenes Mundbild bzw. Shape-Key.",
+  "A": "geschlossen (M, B, P)", "B": "leicht offen, Zähne (K, S, T, E)", "C": "offen (Ä, E)", "D": "weit offen (A)", "E": "gerundet (O)", "F": "gespitzt (U, W)", "G": "Oberzähne auf Unterlippe (F, V)", "H": "Zunge sichtbar (L)", "X": "Ruhe"
+ }
+}

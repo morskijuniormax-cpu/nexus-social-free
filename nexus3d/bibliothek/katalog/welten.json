@@ -1,0 +1,29 @@
+{
+ "hinweis": "Umgebungskatalog nach den in den Referenzen beobachteten Ortstypen. Bausteine stammen aus eigenen Modellen (hy_welten.py) oder aus CC0-Baukästen (Kenney, KayKit, Quaternius). 'schluessel' sind deutsche Wortstämme aus Drehbuch-Orten oder Sätzen.",
+ "licht_presets": {
+  "tag_klar": {"sonne_hoehe": 50, "himmel": "kräftiges Blau, Kumuluswolken", "schatten": "weich", "belichtung": 0.3, "beispiel": "Straße, Spielplatz, Schulhof"},
+  "abend_lila": {"sonne_hoehe": 6, "himmel": "Violett nach Orange, beleuchtete Wolken", "schatten": "lang, warm", "belichtung": 0.0, "extras": ["Lichterketten", "warme Fenster"], "beispiel": "Party, Ende der Geschichte"},
+  "innen_hell": {"sonne_hoehe": 40, "himmel": "durch Fenster", "schatten": "kaum", "belichtung": 0.6, "extras": ["Deckenlampen"], "beispiel": "Zimmer, Klasse, Halle"},
+  "nacht": {"sonne_hoehe": -10, "himmel": "Dunkelblau mit Mond", "schatten": "kühl, blau", "belichtung": -0.4, "extras": ["Straßenlaternen"], "beispiel": "Spuk, Flucht"},
+  "weltall": {"sonne_hoehe": 20, "himmel": "Sterne, Erde/Mond groß im Bild", "schatten": "hart", "belichtung": 0.2, "beispiel": "Übertreibung, Fantasie"}
+ },
+ "welten": {
+  "vorstadt_strasse": {"schluessel": ["straße", "stadt", "nachbar", "draußen", "gehweg"], "licht": "tag_klar", "bausteine": ["bunte Reihenhäuser", "Straße mit Markierung", "Gehweg aus Platten", "weiße Zäune", "runde Bäume", "Laternen", "Autos"], "quelle": "Kenney City Kit (Suburban/Roads), Car Kit", "statisten": [6, 20]},
+  "bushaltestelle": {"schluessel": ["bus", "haltestelle", "fahr"], "licht": "tag_klar", "bausteine": ["Bus mit Anzeige", "Haltestellenschild", "Wartehäuschen"], "quelle": "eigenes Modell + Kenney Car Kit", "statisten": [3, 8]},
+  "schulhof": {"schluessel": ["schulhof", "pause", "schule"], "licht": "tag_klar", "bausteine": ["Schulgebäude", "Basketballkorb", "Bänke", "Fahrräder", "Bäume"], "quelle": "hy_welten.schulhof", "statisten": [4, 12]},
+  "klassenzimmer": {"schluessel": ["klasse", "unterricht", "lehrer", "tafel", "klausur"], "licht": "innen_hell", "bausteine": ["Tafel", "Tische", "Stühle", "Fenster", "Regal", "Poster"], "quelle": "hy_welten.klassenzimmer + KayKit Furniture Bits", "statisten": [4, 12]},
+  "kinderzimmer": {"schluessel": ["zimmer", "bett", "zuhause", "aufwachen", "schlaf"], "licht": "innen_hell", "bausteine": ["Bett mit bunter Decke", "gepunktete Tapete", "Bilderrahmen", "Nachttisch mit Lampe", "Fenster"], "quelle": "KayKit Furniture Bits + eigene Texturen", "statisten": [0, 1]},
+  "wohnhaus_fassade": {"schluessel": ["haus", "fenster", "tür", "garten", "tonne"], "licht": "tag_klar", "bausteine": ["Holzhaus mit Giebel", "Fensterläden", "Mülltonnen", "Zaun", "Briefkasten"], "quelle": "Kenney City Kit (Suburban)", "statisten": [0, 3]},
+  "spielplatz_freibad": {"schluessel": ["rutsche", "spielplatz", "freibad", "schwimm", "pool"], "licht": "tag_klar", "bausteine": ["Wasserrutsche/Röhre", "Treppenturm", "Becken", "Schwimmringe", "Bänke"], "quelle": "eigene Modelle + KayKit Platformer", "statisten": [6, 30]},
+  "festplatz_abend": {"schluessel": ["party", "feier", "fest", "geburtstag", "abends"], "licht": "abend_lila", "bausteine": ["Bühne", "Banner mit Text", "Lichterketten", "Konfetti", "Partyhüte"], "quelle": "eigene Modelle", "statisten": [10, 40]},
+  "hochhausstadt": {"schluessel": ["hochhaus", "reich", "turm", "stockwerk", "aufzug", "city"], "licht": "tag_klar", "bausteine": ["sehr hohe Türme mit Fensterraster", "Glasaufzüge", "Dachterrassen mit Pool", "Palmen"], "quelle": "KayKit City Builder Bits + eigene Türme", "statisten": [4, 20]},
+  "armenviertel_boden": {"schluessel": ["arm", "müll", "hütte", "kiste", "boden"], "licht": "tag_klar", "bausteine": ["Holzhütten", "Müllhaufen", "Erdboden", "Leiter", "Kisten"], "quelle": "Kenney Retro Urban Kit + eigene Modelle", "statisten": [2, 8]},
+  "luxus_halle": {"schluessel": ["villa", "palast", "gold", "halle", "luxus"], "licht": "innen_hell", "bausteine": ["Goldwände", "weiße Säulen", "roter Teppich", "Kronleuchter", "großer Bildschirm"], "quelle": "eigene Modelle", "statisten": [0, 4]},
+  "weltall": {"schluessel": ["weltall", "mond", "rakete", "planet", "space"], "licht": "weltall", "bausteine": ["Sternenhimmel", "Mond", "Erdkugel", "Kuppel"], "quelle": "eigene Modelle", "statisten": [0, 2]},
+  "park": {"schluessel": ["park", "wiese", "baum"], "licht": "tag_klar", "bausteine": ["Wiese", "Bäume", "Weg", "Bänke", "Teich"], "quelle": "Quaternius Stylized Nature MegaKit", "statisten": [3, 10]}
+ },
+ "objekte": {
+  "hinweis": "Gegenstände, die als Insert gezeigt werden, wenn sie im Satz vorkommen.",
+  "handy": ["handy", "smartphone", "app", "nachricht"], "schild": ["schild", "plakat", "postleitzahl", "banner"], "essen": ["pizza", "essen", "erbse", "melone", "döner"], "geld": ["geld", "euro", "reich", "münze"], "schluessel": ["schlüssel"], "ball": ["ball", "basketball", "fußball"], "tuer": ["tür", "klingel"], "auto": ["auto", "bus", "fahrrad"], "brief": ["brief", "zettel", "lösung", "test", "klausur"]
+ }
+}

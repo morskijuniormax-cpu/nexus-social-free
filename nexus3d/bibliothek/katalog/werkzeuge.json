@@ -1,0 +1,19 @@
+{
+ "hinweis": "Kostenlose Werkzeuge und Bausteine, die wir einbinden statt selbst zu bauen. 'status': geprueft = Lizenz an der Quelle gesehen; einzubinden = geplant; nicht_empfohlen = Lizenz oder Automatisierung passt nicht.",
+ "werkzeuge": [
+  {"name": "Rhubarb Lip Sync", "zweck": "Mundformen A–H/X aus Audio (+ Text) für präzise Lippensynchronität", "lizenz": "MIT", "lauf": "Kommandozeile, offline; Linux-Build vor Einbau im Runner testen", "status": "einzubinden", "ersetzt": "Lautstärke-Hüllkurve in hybrid_plan.py"},
+  {"name": "CMU Graphics Lab Motion Capture Database (BVH)", "zweck": "Gehen, Rennen, Springen, Sitzen, Jubeln, Tanzen als echte Bewegungsdaten", "lizenz": "frei für alle Zwecke, Daten selbst nicht weiterverkaufen", "lauf": "BVH in Blender importieren, auf das Blockskelett übertragen", "status": "geprueft"},
+  {"name": "Quaternius Universal Animation Library", "zweck": "über 120 fertige, übertragbare Animationen", "lizenz": "CC0 (laut Sammlung des Autors)", "lauf": "glTF/FBX in Blender", "status": "einzubinden"},
+  {"name": "KayKit (Character Animations, City Builder, Furniture, Platformer Bits)", "zweck": "Low-Poly-Bausteine und Animationen im passenden Comicstil", "lizenz": "CC0", "status": "geprueft"},
+  {"name": "Kenney 3D-Kits (City Kit Suburban/Roads/Commercial, Car Kit, Retro Urban)", "zweck": "Vorstadt, Straßen, Autos im Stil der Referenz A", "lizenz": "CC0", "status": "geprueft"},
+  {"name": "Kenney Audio", "zweck": "Impact-, UI- und Cartoon-Geräusche", "lizenz": "CC0", "status": "geprueft"},
+  {"name": "Sonniss GDC Game Audio Bundles", "zweck": "große Geräusch- und Atmosphäre-Sammlung", "lizenz": "lizenzfrei, kommerziell, ohne Namensnennung (kein KI-Training)", "status": "geprueft", "hinweis": "nur einzelne benötigte Dateien übernehmen, nicht das ganze Paket ins Repo"},
+  {"name": "Qwen3-TTS CustomVoice/VoiceDesign", "zweck": "Stimmen mit Emotionssteuerung per Anweisung (instruct)", "lizenz": "Apache 2.0", "status": "im Einsatz", "verbesserung": "instruct je Satz aus emotion_zu_instruct, Pausen kürzen, Tempo anheben"},
+  {"name": "faster-whisper / WhisperX", "zweck": "Wortzeiten aus der fertigen Tonspur für wortgenaue Untertitel und Schnitte", "lizenz": "MIT / BSD", "status": "einzubinden"},
+  {"name": "Blender (Rigify, Eevee, Geometry Nodes)", "zweck": "Skelett, schnelle Comic-Ausleuchtung, Haar- und Kleidungsdetails", "lizenz": "GPL", "status": "im Einsatz", "hinweis": "Comicstil der Referenz braucht keine Fototexturen; Eevee reicht und ist deutlich schneller als Cycles"},
+  {"name": "FFmpeg (loudnorm, sidechaincompress, xfade)", "zweck": "Mischung mit Ducking, Lautheit, Übergänge", "lizenz": "LGPL/GPL", "status": "im Einsatz"},
+  {"name": "Mixamo", "zweck": "Animationen", "lizenz": "kostenlos mit Adobe-Konto", "status": "nicht_empfohlen", "grund": "nur mit Anmeldung im Browser, nicht automatisierbar"},
+  {"name": "Text-zu-Bewegung-Modelle (MDM, MoMask, T2M-GPT)", "zweck": "Bewegung aus Text", "status": "nicht_empfohlen", "grund": "trainiert auf HumanML3D/AMASS mit nicht-kommerziellen Bedingungen; auf CPU langsam"},
+  {"name": "Roblox Studio / Moon Animator", "zweck": "vermutliches Werkzeug ähnlicher Kanäle", "status": "nicht_empfohlen", "grund": "nicht headless in GitHub Actions; Vorgabe: keine Roblox-Assets außerhalb von Roblox"}
+ ]
+}

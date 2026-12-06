@@ -1,0 +1,45 @@
+# NEXUS Referenzbibliothek
+
+Stand: 6. Dezember 2026. Testbaustein, **nicht** Teil der täglichen Pipeline (`nexus-studio.yml` bleibt unverändert).
+
+## Zweck
+
+Aus einem fertigen Drehbuch (`sprache.json` mit Sätzen, Sprechern, Emotionen, Orten und Zeiten) stellt
+`nexus3d/bibliothek/zusammenstellen.py` automatisch einen Produktionsplan zusammen:
+
+- Einstellungen im Takt der Referenz (Schnitt an Phrasengrenzen, Dauer nach Stilprofil)
+- Welt und Licht je Ort, Einführung jedes neuen Orts mit Flug oder Totale
+- Kamera (Einstellung, Objektiv, Winkel) und Kamerabewegung, verteilt nach den gemessenen Anteilen
+- Figuren im Bild mit Rolle (Sprecher, Zuhörer, Darsteller), Animation, Mimik, Requisit, Lippensynchronität
+- Untertitel-Einblendungen (1–2 Wörter), Geräusche, Atmosphäre, Musikbett, Stimm-Anweisung je Satz
+- Abgleich mit den Zielwerten (`plan["abgleich"]`)
+
+```
+python3 -m nexus3d.bibliothek.zusammenstellen --sprache sprache.json --figuren nexus/studio/figuren.json \
+        --stil nexus_schnell --out plan.json
+```
+
+## Kataloge (`nexus3d/bibliothek/katalog/`)
+
+| Datei | Inhalt |
+|---|---|
+| `referenz_messung.json` | Nur Messwerte der zwei Referenzvideos (Schnitte, Kamera, Ton, Untertitel, Bild) und des Hybrid-Laufs 3 |
+| `stil.json` | Stilprofile `nexus_schnell` (nah an Referenz A) und `nexus_welt` (nah an Referenz B), Erzählregeln |
+| `kamera.json` | 16 Kameraeinstellungen mit Auslösern, Schnittregeln |
+| `figuren.json` | Proportionen der Blockfiguren, Kleidung, Haare, 12 Mimiken, Mundformen nach Rhubarb |
+| `animationen.json` | 25 Bewegungen mit Quelle (prozedural, CMU-Mocap, handanimiert) und deutschen Auslösewörtern |
+| `welten.json` | 13 Welten, 5 Lichtstimmungen, Objekte für Inserts |
+| `ton.json` | Geräusche mit Auslösern, Atmosphären, Musikbetten, Mischwerte |
+| `stimmen.json` | Stimmprofile (Zielwerte), Emotion → Qwen3-TTS-Anweisung |
+| `werkzeuge.json` | Kostenlose Werkzeuge mit Lizenzstatus |
+
+## Analysewerkzeuge (`nexus3d/bibliothek/analyse/`)
+
+`schnitte.py`, `ton.py`, `ocr.py`, `bogen.py` vermessen weitere Referenzvideos lokal (OpenCV, SciPy, Tesseract).
+Referenzvideos selbst werden **nicht** ins Repository gelegt.
+
+## Grenzen
+
+- Gespeichert werden nur Messwerte und eigene Regeln, keine Bilder, Töne, Texte, Stimmen oder Figuren der Referenz.
+- Wortzeiten werden noch aus der Satzdauer geschätzt; später echte Wortzeiten (faster-whisper/WhisperX).
+- Der Plan ist die Grundlage für den nächsten Rendertest; der Renderer liest ihn noch nicht.

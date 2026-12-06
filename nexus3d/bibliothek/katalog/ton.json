@@ -1,0 +1,40 @@
+{
+ "hinweis": "Geräusch- und Musikkatalog. Gemessen: Musik liegt 15–17 dB unter der Sprache und ist im Stereobild breit, die Sprache mittig; melodisches, leichtes Musikbett; viele kurze Geräusche (Whoosh, Pop, Aufprall). Quellen nur CC0 oder lizenzfrei ohne Namensnennung.",
+ "quellen": {
+  "kenney_audio": {"lizenz": "CC0 1.0", "inhalt": "Impact, Interface, UI, Digital, Sci-fi, Music Jingles", "url": "https://kenney.nl/assets/category:Audio"},
+  "sonniss_gdc": {"lizenz": "lizenzfrei, kommerziell, ohne Namensnennung; seit 2024 kein KI-Training", "inhalt": "große WAV-Sammlungen (Foley, Ambience, Cartoon)", "url": "https://sonniss.com"},
+  "freesound_cc0": {"lizenz": "nur Dateien mit CC0-Filter", "inhalt": "Einzelgeräusche", "url": "https://freesound.org"},
+  "musik": {"lizenz": "nur CC0 oder selbst erzeugt", "hinweis": "Jeden Titel einzeln prüfen; Plattform-Content-ID-Konflikte vermeiden"}
+ },
+ "geraeusche": {
+  "whoosh": {"ausloeser": ["ranfahrt_stark", "flug_schwenk", "wisch_mit_whoosh"], "pegel_db": -18, "versatz_s": -0.08},
+  "pop": {"ausloeser": ["mimik_wechsel", "objekt_erscheint", "untertitel_betonung"], "pegel_db": -20, "versatz_s": 0.0},
+  "boing": {"ausloeser": ["springen", "lustig"], "pegel_db": -20, "versatz_s": 0.0},
+  "aufprall": {"ausloeser": ["hinfallen", "landen", "schlag"], "pegel_db": -16, "versatz_s": 0.0},
+  "schock_stich": {"ausloeser": ["schock", "ausruf"], "pegel_db": -18, "versatz_s": 0.0},
+  "menge_jubel": {"ausloeser": ["jubeln", "party", "gruppe_froh"], "pegel_db": -22, "versatz_s": 0.0},
+  "menge_lachen": {"ausloeser": ["auslachen", "pointe_gruppe"], "pegel_db": -22, "versatz_s": 0.0},
+  "konfetti": {"ausloeser": ["party", "geschafft"], "pegel_db": -24, "versatz_s": 0.0},
+  "schritte": {"ausloeser": ["gehen", "rennen"], "pegel_db": -26, "versatz_s": 0.0},
+  "ui_piep": {"ausloeser": ["handy", "bildschirm", "scan"], "pegel_db": -22, "versatz_s": 0.0},
+  "tuer": {"ausloeser": ["tuer"], "pegel_db": -20, "versatz_s": 0.0},
+  "rumpeln": {"ausloeser": ["erdbeben", "einsturz"], "pegel_db": -16, "versatz_s": 0.0},
+  "glocke_schule": {"ausloeser": ["schulhof_start"], "pegel_db": -22, "versatz_s": 0.0}
+ },
+ "atmosphaere": {
+  "vorstadt_strasse": "Vögel, entfernte Autos", "bushaltestelle": "Motor im Leerlauf, Straße", "schulhof": "Kinderstimmen entfernt, Vögel", "klassenzimmer": "leises Raumrauschen, Stuhlrücken", "kinderzimmer": "Raumruhe, Uhr", "wohnhaus_fassade": "Vögel, Wind", "spielplatz_freibad": "Wasser, Kinder, Pfiff", "festplatz_abend": "Menge, Musik gedämpft", "hochhausstadt": "Wind in der Höhe, Verkehr tief", "armenviertel_boden": "Wind, Fliegen", "luxus_halle": "Hall, leises Summen", "weltall": "tiefes Brummen", "park": "Vögel, Blätter"
+ },
+ "atmosphaere_pegel_db": -32,
+ "musik": {
+  "betten": {
+   "verspielt": {"stimmung": ["lustig", "fröhlich", "aufgeregt"], "tempo_bpm": [100, 130], "instrumente": "Pizzicato, Marimba, Glockenspiel, leichte Percussion"},
+   "spannung": {"stimmung": ["nachdenklich", "ernst", "ängstlich"], "tempo_bpm": [80, 100], "instrumente": "tiefe Synth-Flächen, Uhrticken, Pizzicato-Bass"},
+   "triumph": {"stimmung": ["stolz", "erleichtert"], "tempo_bpm": [110, 128], "instrumente": "Bläser, Trommeln, heller Synth"},
+   "traurig": {"stimmung": ["traurig"], "tempo_bpm": [70, 85], "instrumente": "Klavier, Streicher"}
+  },
+  "pegel_unter_sprache_db": 16,
+  "ducking": {"schwelle_db": -30, "verhaeltnis": 4, "attack_ms": 15, "release_ms": 250},
+  "stereo_breite": 0.8
+ },
+ "mischung": {"ziel_lufs": -14.5, "true_peak_db": -1.0, "sprache_mitte": true}
+}
