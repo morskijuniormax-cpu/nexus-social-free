@@ -1,0 +1,109 @@
+name: NEXUS Posenszene – Laufen, Übergänge, Mimik, Kamera
+
+# Testlauf, nicht Teil der täglichen Pipeline. Nex läuft über den Schulhof, bleibt stehen, zeigt, erschrickt,
+# jubelt, schaut sich um und rennt los; die Kamera begleitet. 6 Teile parallel, danach Video.
+# Ergebnisse: Branch "nexus-posenszene". Keine Veröffentlichung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: "Cycles-Samples"
+        default: "12"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexus-posenszene
+  cancel-in-progress: true
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+
+jobs:
+  teile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        teil: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender aus Cache
+        id: bc
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden
+        if: steps.bc.outputs.cache-hit != 'true'
+        run: mkdir -p blender && curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: Texturen aus Cache
+        uses: actions/cache/restore@v4
+        with:
+          path: assets
+          key: polyhaven-v1
+      - name: Bibliotheken
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq --no-install-recommends \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 >/dev/null && break; sleep 5; done
+      - name: Teil rendern
+        run: |
+          V=$(( ${{ matrix.teil }} * 18 )); B=$(( V + 18 ))
+          ./blender/blender -b --factory-startup -noaudio -P nexus3d/blender/posenszene.py -- --figuren nexus/studio/figuren.json \
+            --assets assets --out szene --von $V --bis $B --samples "${{ inputs.samples }}" > blender.txt 2>&1 || true
+          grep -E "BILD|FERTIG|WARNUNG|Error|Traceback" blender.txt | tail -30
+          grep -q "^FERTIG" blender.txt || { tail -80 blender.txt; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: szene-${{ matrix.teil }}
+          path: szene/
+          retention-days: 3
+
+  video:
+    needs: teile
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: szene-*
+          path: szene
+          merge-multiple: true
+      - name: Video und Kontaktbogen
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q pillow
+          mkdir -p ergebnis
+          ffmpeg -v error -y -framerate 12 -i szene/szene_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 ergebnis/posenszene.mp4
+          python3 - <<'EOF'
+          import glob, json
+          from PIL import Image
+          b = sorted(glob.glob("szene/szene_*.png"))
+          w, h = 180, 320
+          auswahl = b[::max(1, len(b) // 24)][:24]
+          sheet = Image.new("RGB", (6 * w, ((len(auswahl) + 5) // 6) * h), "white")
+          for i, p in enumerate(auswahl):
+              sheet.paste(Image.open(p).convert("RGB").resize((w, h)), ((i % 6) * w, (i // 6) * h))
+          sheet.save("ergebnis/posenszene_kontakt.jpg", quality=85)
+          logs = [json.load(open(p)) for p in glob.glob("szene/szene_log_*.json")]
+          zeiten = [x["s"] for l in logs for x in l["bilder"]]
+          json.dump({"bilder": len(zeiten), "s_pro_bild_mittel": round(sum(zeiten) / max(1, len(zeiten)), 2),
+                     "s_pro_bild_max": max(zeiten) if zeiten else None}, open("ergebnis/posenszene.json", "w"), indent=1)
+          EOF
+          cat ergebnis/posenszene.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Ergebnis in Branch nexus-posenszene
+        run: |
+          mkdir -p /tmp/erg && cp -r ergebnis/. /tmp/erg/
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-posenszene
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/erg/. .
+          git add -A
+          git commit -qm "Posenszene Lauf ${{ github.run_number }}"
+          git push -f -q origin nexus-posenszene
