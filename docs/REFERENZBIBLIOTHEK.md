@@ -60,3 +60,24 @@ Referenzvideos selbst werden **nicht** ins Repository gelegt.
 | `stimmfix.py` | Hörvergleich mit identischem Text und Fixierung der Stimme: eigene Aufnahme als feste Vorlage (Qwen3-TTS-Base), feste Nachbearbeitung, Wiederholbarkeit über 3 Seeds | Workflow `nexus-stimmfix.yml` |
 
 Noch offen: Kamerakurven in den Renderer, CC0-Geräusche als Ersatz für synthetische.
+
+## Sprachen: Deutsch und Englisch
+
+Deutsch bleibt der Bestand und der Standard; Englisch kommt als zusätzliche Sprache dazu. Dieselbe Geschichte kann in beiden Sprachen produziert werden, ohne Figuren, Animationen oder Bildstil zu ändern.
+
+| Baustein | Aufgabe |
+|---|---|
+| `katalog/sprachen.json` | Alles, was sich je Sprache ändert: Schlüsselwörter für Gesten, Welten und Requisiten; Regeln für Ausrufe, Gruppen, Gehen, Wendungen; Untertitel-Regeln; englische Stimm-Anweisungen und Stimmkandidaten; Redewendungen und Humor-Regeln (de → en); sprachgebundene Geräusche und Lautmalerei |
+| `sprache.py` | Sprachumschaltung: liest mehrsprachige Drehbücher, liefert die Satzliste je Sprache, prüft Übertragungen auf deutsche Reste, schlägt englische Gegenstücke für Jugendsprache vor |
+| `zusammenstellen.py --lang de\|en` | Bild aus dem Text der Inszenierungssprache (Deutsch), Zeiten, Untertitel, Stimm-Anweisungen und Geräusche aus der Zielsprache; Schnitte liegen auf Wortgrenzen der Zielsprache. `bildfolge(plan)` prüft, dass beide Fassungen Bild für Bild gleich sind |
+| `stimmabgleich.py --sprache en` | englische Erzählstimme: Muttersprachler-Stimmen des Modells (Ryan, Aiden) und drei englische VoiceDesign-Entwürfe, gleiche Messung wie Deutsch |
+| `aussprache.py` | Aussprache-Prüfung mit faster-whisper (MIT): Sprachsicherheit und Wortfehlerrate je Kandidat, als Hilfe zum Finden von Akzenten |
+| `klang.py` | zusätzlich `glocke_schule_us` (amerikanische Schulklingel), wird in englischen Fassungen statt der deutschen Schulglocke benutzt |
+| `beispiele/handy_zweisprachig.json` | Beispiel-Drehbuch in beiden Sprachen |
+| Workflow `nexus-stimmabgleich-en.yml` | Hörvergleich der englischen Stimmkandidaten, Ergebnis im Branch `nexus-stimmabgleich-en` |
+
+Drehbuchformat je Satz: `{"texte": {"de": "…", "en": "…"}, "zeiten": {"de": [t0, t1], "en": [t0, t1]}, "sprecher", "emotion", "ort"}`.
+Die bisherige Form (`text`, `t0`, `t1`) bleibt gültig und ergibt genau denselben Plan wie vorher (Test `test_deutsch_unveraendert`).
+
+Übertragen heißt anpassen, nicht wörtlich übersetzen: gleiche Satzzahl und Reihenfolge, Pointe ans Satzende, englische Jugendsprache („Digga“ → „bro“, „Ich so:“ → „and I'm like:“). Die tägliche Pipeline ist davon nicht berührt.
+

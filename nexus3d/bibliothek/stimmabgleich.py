@@ -6,8 +6,11 @@ Ablauf (läuft im GitHub-Runner auf CPU, alles kostenlos):
 2. Jede Aufnahme nachbearbeiten: Pausen kürzen, Tempo anheben, Tonlage anheben (mehrere Stufen).
 3. Jede Variante mit stimmanalyse.messen vermessen und nach Abstand zur Referenz A sortieren.
 
+Englisch (zusätzlich, --sprache en): gleiche Geschichte als natürliches Englisch, englische Muttersprachler-Stimmen
+des Modells (Ryan, Aiden) und drei englische VoiceDesign-Entwürfe aus katalog/sprachen.json. Deutsch bleibt Standard.
+
 Aufruf:
-  python -m nexus3d.bibliothek.stimmabgleich erzeugen --gruppe custom|design --out abgleich
+  python -m nexus3d.bibliothek.stimmabgleich erzeugen --gruppe custom|design [--sprache en] --out abgleich
   python -m nexus3d.bibliothek.stimmabgleich auswerten --ein abgleich --out ergebnis
 """
 import argparse
@@ -38,6 +41,23 @@ DESIGNS = {
 }
 CUSTOM_SPRECHER = ["Aiden", "Dylan", "Ryan", "Eric"]
 SEEDS = [11, 23]
+# Englisch: dieselbe Geschichte, angepasst statt wörtlich übersetzt (Redewendungen und Pointe englisch)
+TEXT_EN = ("At our school there's one rule: if you're late, you have to dance in front of everyone. "
+           "And me? I've never been late. Until today. My alarm just decided to take a vacation. "
+           "I sprint out the door, no shoes, toothbrush still in my mouth, and right at the school gate stands the principal. "
+           "With a speaker! Bro, I swear, that was the most embarrassing Monday of my entire life.")
+SEEDS_EN = [11, 23, 37]
+
+
+def sprach_setup(sprache: str):
+    """Text, Sprecher, Entwürfe, Seeds und Qwen-Sprachname je Sprache. Deutsch = bisherige Werte."""
+    if sprache == "de":
+        return {"text": TEXT, "custom": CUSTOM_SPRECHER, "designs": DESIGNS, "seeds": SEEDS, "language": "German",
+                "instruct": STIL_EN}
+    sp = json.loads((HIER / "katalog" / "sprachen.json").read_text(encoding="utf-8"))
+    st = sp["stimme"][sprache]
+    return {"text": TEXT_EN, "custom": st["kandidaten_custom"], "designs": st["designs"], "seeds": SEEDS_EN,
+            "language": sp["sprachen"][sprache]["qwen_language"], "instruct": st["stil_instruct"]}
 MODELLE = {"custom": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "design": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"}
 
 
@@ -103,31 +123,34 @@ def varianten(roh: Path, ziel_werte: dict, out: Path):
     return erg
 
 
-def erzeugen(gruppe: str, out: Path):
+def erzeugen(gruppe: str, out: Path, sprache: str = "de"):
     import torch
     from huggingface_hub import snapshot_download
     from qwen_tts import Qwen3TTSModel
     import soundfile as sf
     out.mkdir(parents=True, exist_ok=True)
     z = ziel()
+    cfg = sprach_setup(sprache)
     t0 = time.time()
     pfad = snapshot_download(MODELLE[gruppe])
     modell = Qwen3TTSModel.from_pretrained(pfad, device_map="cpu", dtype=torch.float32)
     bericht = {"gruppe": gruppe, "modell": MODELLE[gruppe], "revision": Path(pfad).name, "laden_s": round(time.time() - t0, 1),
-               "text": TEXT, "kandidaten": []}
+               "text": cfg["text"], "sprache": sprache, "kandidaten": []}
+    pre = "" if sprache == "de" else f"{sprache}_"
     if gruppe == "custom":
-        jobs = [(f"custom_{s.lower()}_s{seed}", seed, dict(speaker=s, instruct=STIL_EN)) for s in CUSTOM_SPRECHER for seed in SEEDS]
+        jobs = [(f"{pre}custom_{s.lower()}_s{seed}", seed, dict(speaker=s, instruct=cfg["instruct"]))
+                for s in cfg["custom"] for seed in cfg["seeds"]]
     else:
-        jobs = [(f"{k}_s{seed}", seed, dict(instruct=v)) for k, v in DESIGNS.items() for seed in SEEDS]
+        jobs = [(f"{pre}{k}_s{seed}", seed, dict(instruct=v)) for k, v in cfg["designs"].items() for seed in cfg["seeds"]]
     for name, seed, kw in jobs:
         torch.manual_seed(seed)
         t = time.time()
         eintrag = {"id": name, "seed": seed, **kw}
         try:
             if gruppe == "custom":
-                wavs, sr = modell.generate_custom_voice(text=TEXT, language="German", **kw)
+                wavs, sr = modell.generate_custom_voice(text=cfg["text"], language=cfg["language"], **kw)
             else:
-                wavs, sr = modell.generate_voice_design(text=TEXT, language="German", **kw)
+                wavs, sr = modell.generate_voice_design(text=cfg["text"], language=cfg["language"], **kw)
             roh = out / f"{name}.wav"
             sf.write(str(roh), wavs[0], sr)
             eintrag["synth_s"] = round(time.time() - t, 1)
@@ -178,13 +201,14 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     e = sub.add_parser("erzeugen")
     e.add_argument("--gruppe", choices=["custom", "design"], required=True)
+    e.add_argument("--sprache", choices=["de", "en"], default="de")
     e.add_argument("--out", default="abgleich")
     a = sub.add_parser("auswerten")
     a.add_argument("--ein", default="abgleich")
     a.add_argument("--out", default="ergebnis")
     args = ap.parse_args()
     if args.cmd == "erzeugen":
-        erzeugen(args.gruppe, Path(args.out))
+        erzeugen(args.gruppe, Path(args.out), args.sprache)
     else:
         auswerten(Path(args.ein), Path(args.out))
 

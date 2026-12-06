@@ -232,3 +232,93 @@ class TestEffekte(unittest.TestCase):
             self.assertIn(m, mimik)
             self.assertIn(eff, E.EFFEKTE)
         self.assertNotEqual(E.speedlines(bg, 1.0).convert("RGB").tobytes(), bg.tobytes())
+
+
+class TestSprachen(unittest.TestCase):
+    """Sprachumschaltung: Deutsch unverändert, Englisch zusätzlich, gleiches Bild in beiden Sprachen."""
+
+    def setUp(self):
+        import json
+        from nexus3d.bibliothek import sprache as SP
+        self.SP = SP
+        pfad = os.path.join(os.path.dirname(__file__), "..", "nexus3d", "bibliothek", "beispiele", "handy_zweisprachig.json")
+        with open(pfad, encoding="utf-8") as f:
+            self.d = json.load(f)["saetze"]
+
+    def test_deutsch_unveraendert(self):
+        alt = Z.zusammenstellen(saetze(), FIGUREN)
+        de = Z.zusammenstellen(self.d, FIGUREN, sprache="de")
+        self.assertEqual(alt["einstellungen"], de["einstellungen"])
+        self.assertEqual(alt["untertitel"], de["untertitel"])
+
+    def test_gleiches_bild_in_beiden_sprachen(self):
+        de = Z.zusammenstellen(self.d, FIGUREN, sprache="de")
+        en = Z.zusammenstellen(self.d, FIGUREN, sprache="en")
+        self.assertEqual(Z.bildfolge(de), Z.bildfolge(en))
+        self.assertEqual(de["besetzung"], en["besetzung"])
+        self.assertEqual(de["musikbett"], en["musikbett"])
+        # Zeiten folgen der englischen Aufnahme, Einstellungen lückenlos und positiv
+        for a, b in zip(en["einstellungen"], en["einstellungen"][1:]):
+            self.assertAlmostEqual(a["t1"], b["t0"], places=3)
+        self.assertGreater(min(e["dauer"] for e in en["einstellungen"]), 0.3)
+
+    def test_englische_untertitel_und_stimme(self):
+        en = Z.zusammenstellen(self.d, FIGUREN, sprache="en")
+        text = " ".join(u["text"] for u in en["untertitel"]).lower()
+        for wort in ("schulhof", "digga", "krass", "handy", "ä", "ö", "ü"):
+            self.assertNotIn(wort, text)
+        self.assertIn("bro", text)
+        self.assertTrue(all(len(u["text"].split()) <= 2 for u in en["untertitel"]))
+        # kein Artikel allein am Ende einer Einblendung, wenn noch ein Wort folgt
+        for u in en["untertitel"][:-1]:
+            w = u["text"].lower().split()
+            if len(w) == 2 and w[0] not in ("a", "the", "in", "to"):
+                self.assertNotIn(w[-1], ("a", "an", "the"))
+        st = en["stimmen"][1]
+        self.assertEqual(st["sprache"], "en")
+        self.assertEqual(st["instruct"], "super excited, fast, high voice")
+        self.assertEqual(self.SP.uebertragungs_pruefung(self.d, "en"), [])
+
+    def test_fehlende_sprache_meldet_fehler(self):
+        nur_de = [dict(s, texte={"de": s["texte"]["de"]}) for s in self.d]
+        with self.assertRaises(ValueError):
+            Z.zusammenstellen(nur_de, FIGUREN, sprache="en")
+        with self.assertRaises(ValueError):
+            Z.zusammenstellen(self.d, FIGUREN, sprache="fr")
+
+    def test_englisch_ohne_deutsches_vorbild(self):
+        nur_en = [{"text_en": s["texte"]["en"], "t0_en": s["zeiten"]["en"][0], "t1_en": s["zeiten"]["en"][1],
+                   "sprecher": s["sprecher"], "emotion": s["emotion"], "ort": s["ort"]} for s in self.d]
+        p = Z.zusammenstellen(nur_en, FIGUREN, sprache="en")
+        anims = {f["animation"] for e in p["einstellungen"] for f in e["figuren"] if f["rolle"] != "zuhoerer"}
+        self.assertIn("haende_hoch_schock", anims)   # "Whoa", "insane"
+        self.assertIn("kopfschuetteln", anims)       # "Nope, no way"
+        objekte = {e["objekt"] for e in p["einstellungen"]}
+        self.assertIn("handy", objekte)
+        self.assertNotIn("auto", objekte)            # "careful" darf nicht als "car" zählen
+
+    def test_pruefung_und_redewendungen(self):
+        schlecht = [{"texte": {"en": "Digga, that's krass."}}]
+        self.assertTrue(any("digga" in h for h in self.SP.uebertragungs_pruefung(schlecht, "en")))
+        v = self.SP.redewendung_vorschlag("Digga, das ist krass. Ich so: Wie bitte?!")
+        self.assertEqual(v["digga"], "bro")
+        self.assertEqual(v["ich so:"], "and I'm like:")
+
+    def test_sprachgebundene_geraeusche(self):
+        from nexus3d.bibliothek import klang as K
+        self.assertEqual(self.SP.geraeusch_fuer("glocke_schule", "en"), "glocke_schule_us")
+        self.assertEqual(self.SP.geraeusch_fuer("glocke_schule", "de"), "glocke_schule")
+        self.assertIn("glocke_schule_us", K.GERAEUSCHE)
+        self.assertEqual(self.SP.lautmalerei("aufprall", "en"), "BAM")
+
+    def test_aussprache_wortfehler(self):
+        from nexus3d.bibliothek import aussprache as A
+        self.assertEqual(A.wer("I swear, that was insane", "I swear that was insane"), 0.0)
+        self.assertAlmostEqual(A.wer("my life is over", "my wife is over"), 0.25)
+
+    def test_stimmabgleich_englisch(self):
+        from nexus3d.bibliothek import stimmabgleich as S
+        cfg = S.sprach_setup("en")
+        self.assertEqual(cfg["language"], "English")
+        self.assertEqual(cfg["custom"], ["Ryan", "Aiden"])
+        self.assertEqual(S.sprach_setup("de")["text"], S.TEXT)
