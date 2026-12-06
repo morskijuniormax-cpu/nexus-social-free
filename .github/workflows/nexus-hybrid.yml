@@ -204,7 +204,8 @@ jobs:
       - name: Ein Beispielbild behalten
         run: |
           mkdir -p seg/beispiel
-          f=$(ls fig/*.png | head -1); [ -n "$f" ] && cp "$f" seg/beispiel/ || true
+          f=$(ls fig/*.png | head -1)
+          [ -n "$f" ] && python3 -c "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGBA');bg=Image.new('RGBA',im.size,(255,0,255,255));bg.alpha_composite(im);bg.convert('RGB').resize((im.size[0]//2,im.size[1]//2)).save(sys.argv[2],quality=85)" "$f" "seg/beispiel/$(basename "$f" .png).jpg" || true
           cp fig/log_*.json seg/ || true
       - uses: actions/upload-artifact@v4
         with:
@@ -246,7 +247,7 @@ jobs:
           mkdir -p /tmp/erg/$D
           cp zeiten.json hybrid_qc.json /tmp/erg/$D/ 2>/dev/null || true
           cp plan/plan.json /tmp/erg/$D/ || true
-          cp seg/beispiel/*.png /tmp/erg/$D/ 2>/dev/null || true
+          cp seg/beispiel/*.jpg /tmp/erg/$D/ 2>/dev/null || true
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('hybrid_qc.json')).get('bestanden') else 1)" 2>/dev/null; then
             cp hybrid.mp4 hybrid_kontakt.jpg /tmp/erg/$D/
           else
