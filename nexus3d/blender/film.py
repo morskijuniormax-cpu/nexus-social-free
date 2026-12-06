@@ -104,9 +104,9 @@ def frame(t):
         offen = t >= film.t_enthuellung
         setze_sichtbar(geschenk, offen)
         setze_sichtbar(S["schneemann_schal"], not offen)
-    if "schneefall" in S:
-        S["schneefall"].setze(t)
     pos, ziel, lens = film.kamera(t)
+    if "schneefall" in S:
+        S["schneefall"].setze(t, kamera=pos)
     cam.location = Vector(pos)
     cam.rotation_euler = (Vector(ziel) - Vector(pos)).to_track_quat("-Z", "Y").to_euler()
     cam.data.lens = lens

@@ -330,10 +330,13 @@ class Schneefall:
         self.ob.visible_shadow = False
         self.me = me
 
-    def setze(self, t):
+    def setze(self, t, kamera=None):
         z = (self.p0[:, 2] - self.v * t) % self.h
         x = self.p0[:, 0] + 0.25 * np.sin(self.w * t + self.ph)
         y = self.p0[:, 1] + 0.2 * np.cos(self.w * 0.8 * t + self.ph)
+        if kamera is not None:   # run 10 QC: flakes right in front of the lens rendered as huge white blurred wedges
+            nah = (x - kamera[0]) ** 2 + (y - kamera[1]) ** 2 + (z - kamera[2]) ** 2 < 2.5 ** 2
+            z = np.where(nah, -50.0, z)
         c = np.c_[x, y, z].astype(np.float32)
         v = (c[:, None, :] + self.tet[None, :, :] * self.s[:, None, None]).reshape(-1, 3)
         self.me.vertices.foreach_set("co", v.ravel())

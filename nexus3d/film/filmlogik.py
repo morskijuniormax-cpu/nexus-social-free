@@ -17,7 +17,7 @@ G = 0.34                         # figure scale (hy_figur): standing height abou
 GEH_TEMPO = 1.70 * LEG_H * G     # m/s, matches the stride of posen.gehen (no foot sliding)
 KOPF_Z = (4.0 + 0.05 + 0.13 + 1.05 / 2) * G      # head centre height
 KOPF_OBEN = KOPF_Z + 0.42
-DREH_S = 0.45
+DREH_S = 0.9          # integration window for turning (run 10 QC: 0.45 s + fast walk factor snapped the first turn)
 ARM_HOCH = {"jubeln", "haende_hoch_schock", "winken", "lachen_koerper", "facepalm"}
 MUND = {"A": 0.04, "B": 0.22, "C": 0.42, "D": 0.78, "E": 0.5, "F": 0.28, "G": 0.18, "H": 0.38, "X": 0.0}
 EMOTION_MIMIK = {"excited": "begeistert", "suspicious": "skeptisch", "nervous": "verlegen", "shocked": "schock",
@@ -168,13 +168,15 @@ class Film:
         """Smooth turning: follows the target with a 0.45 s ease after every change."""
         schritt = 1.0 / self.fps
         t_a = max(0.0, t - DREH_S)
-        y = self._ziel_yaw(k, t_a)
+        y = y2 = self._ziel_yaw(k, t_a)
         n = max(1, int(round((t - t_a) / schritt)))
-        for i in range(1, n + 1):
+        for i in range(1, n + 1):        # two cascaded filters: the turn eases in and out (run 10 QC)
             tt = t_a + i * schritt
             ziel = self._ziel_yaw(k, tt)
-            y = y + _winkel_diff(y, ziel) * (0.22 if not self.geht(k, tt) else 0.5)
-        return y
+            a = 0.3 if not self.geht(k, tt) else 0.38
+            y = y + _winkel_diff(y, ziel) * a
+            y2 = y2 + _winkel_diff(y2, y) * a
+        return y2
 
     # ------------------------------------------------------------- motion clips + face
     def _spuren(self):
@@ -293,6 +295,10 @@ class Film:
         zl = next(z for z in self.zeilen if z["id"] == s["zeile"])
         return zl["sprecher"] == k and zl.get("geste") in ARM_HOCH
 
+    def _arme_vorn(self, k, s):
+        zl = next(z for z in self.zeilen if z["id"] == s["zeile"])
+        return zl["sprecher"] == k and zl.get("geste") in HALTEN
+
     def _verdeckt(self, pos, ziel, t, ausser=()):
         """True if the camera sits inside another present character or one blocks the view to the target."""
         for k in self.figuren:
@@ -347,8 +353,8 @@ class Film:
             return [pos[i] + vor[i] for i in range(3)], ziel, s.get("lens", 26)
         figs = [k for k in s["an"] if k in self.figuren]
         tt = t if typ == "verfolgung" else s["t0"] + 0.5 * (s["t1"] - s["t0"])   # framing fixed per shot, except tracking
-        if typ == "nah" and any(self._arme_hoch(k, s) for k in figs):
-            typ = "halbnah"
+        if typ == "nah" and any(self._arme_hoch(k, s) or self._arme_vorn(k, s) for k in figs):
+            typ = "halbnah"            # run 10 QC: crossed arms filled the close-up with two huge hands
         if typ in ("nah", "reaktion", "halbnah"):
             k = figs[0]
             x, y = self.pos(k, tt)
