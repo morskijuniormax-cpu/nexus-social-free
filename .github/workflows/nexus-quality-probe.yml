@@ -1,0 +1,139 @@
+name: NEXUS Quality Probe – Standbilder (Figuren, einzelne Filmbilder)
+
+# Quality Phase 1: schnelle Prüfbilder statt ganzer Film. Nur Branch nexus-quality-phase1.
+# Ergebnis (PNG/JPG + Übersicht) nur auf Branch "nexus-quality-probe". Nichts wird veröffentlicht.
+# Die eigentliche Logik steckt im Repo (nexus3d/blender/probe.py, nexus3d/film/probe_sammeln.py),
+# damit Änderungen keine Workflow-Änderung brauchen.
+
+on:
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "portraet | bilder"
+        default: "portraet"
+      liste:
+        description: "bilder: Bildnummern (kommagetrennt); portraet: Ansichten (leer = alle)"
+        default: ""
+      film:
+        description: "Filmdatei"
+        default: "nexus3d/film/snowman_alibi.json"
+      ton_lauf:
+        description: "Run-ID mit fertigem Ton"
+        default: "47616481588"
+      breite:
+        description: "Renderbreite"
+        default: "810"
+      samples:
+        description: "Cycles-Samples"
+        default: "16"
+      teile:
+        description: "Parallele Jobs (1-12)"
+        default: "4"
+      extra:
+        description: "Zusätzliche Argumente für probe.py"
+        default: ""
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: nexus-quality-probe
+  cancel-in-progress: false
+
+env:
+  BLENDER_VERSION: "4.2.23"
+  BLENDER_URL: https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.p.outputs.m }}
+    steps:
+      - id: p
+        run: |
+          n=$(( ${{ inputs.teile }} )); [ $n -lt 1 ] && n=1; [ $n -gt 12 ] && n=12
+          echo "m=[$(seq -s, 0 $((n-1)))]" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        teil: ${{ fromJSON(needs.plan.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ton
+          path: ton
+          run-id: ${{ inputs.ton_lauf }}
+          github-token: ${{ github.token }}
+      - name: Blender aus Cache
+        id: bc
+        uses: actions/cache@v4
+        with:
+          path: blender
+          key: blender-${{ env.BLENDER_VERSION }}
+      - name: Blender laden
+        if: steps.bc.outputs.cache-hit != 'true'
+        run: mkdir -p blender && curl -fsSL --retry 3 "$BLENDER_URL" | tar -xJ -C blender --strip-components=1
+      - name: Texturen aus Cache
+        id: tx
+        uses: actions/cache@v4
+        with:
+          path: assets
+          key: polyhaven-v1
+      - name: Texturen laden (CC0, Poly Haven)
+        if: steps.tx.outputs.cache-hit != 'true'
+        run: python3 nexus3d/assets_polyhaven.py assets || true
+      - name: Bibliotheken
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq --no-install-recommends \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 >/dev/null && break; sleep 5; done
+      - name: Rendern
+        run: |
+          ./blender/blender -b --factory-startup -noaudio -P nexus3d/blender/probe.py -- --modus "${{ inputs.modus }}" \
+            --liste "${{ inputs.liste }}" --teil ${{ matrix.teil }} --teile "${{ inputs.teile }}" --film "${{ inputs.film }}" \
+            --zeilen ton/zeilen.json --figuren nexus/studio/figuren.json --assets assets --out frames \
+            --breite "${{ inputs.breite }}" --samples "${{ inputs.samples }}" ${{ inputs.extra }} > blender.txt 2>&1 || true
+          grep -E "BILD|FERTIG|WARNUNG|INFO|Error|Traceback" blender.txt | tail -40
+          grep -q "^FERTIG" blender.txt || { tail -80 blender.txt; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: probe-${{ matrix.teil }}
+          path: |
+            frames/
+            blender.txt
+          retention-days: 5
+
+  sammeln:
+    needs: [plan, render]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: probe-*
+          path: roh
+      - name: Übersicht
+        run: |
+          pip install -q pillow numpy
+          python3 -m nexus3d.film.probe_sammeln --roh roh --out /tmp/erg --titel "Probe ${{ github.run_number }} (${{ inputs.modus }})"
+          cat /tmp/erg/README.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Ergebnis in Branch nexus-quality-probe
+        run: |
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-quality-probe
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/erg/. .
+          git add -A
+          git commit -qm "Quality Probe ${{ github.run_number }} (${{ inputs.modus }})"
+          git push -f -q origin nexus-quality-probe
