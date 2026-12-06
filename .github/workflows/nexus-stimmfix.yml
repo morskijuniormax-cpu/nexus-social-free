@@ -1,0 +1,67 @@
+name: NEXUS Stimmfix – Hörvergleich und feste Stimme
+
+# Testlauf, nicht Teil der täglichen Pipeline. Nimmt die Rohaufnahmen aus dem Stimmabgleich als feste
+# eigene Vorlage, erzeugt einen identischen neuen Text für alle vier Kandidaten (Qwen3-TTS-Base, Apache 2.0)
+# und misst, ob die Stimme bei jeder Erzeugung gleich klingt. Ergebnisse: Branch "nexus-stimmfix".
+# Keine Veröffentlichung.
+
+on:
+  workflow_dispatch:
+    inputs:
+      abgleich_lauf:
+        description: "Run-ID des Stimmabgleichs (Rohaufnahmen)"
+        default: "47588636646"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: nexus-stimmfix
+  cancel-in-progress: true
+
+jobs:
+  fixieren:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Speicherplatz schaffen
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - uses: actions/download-artifact@v4
+        with:
+          name: abgleich-custom
+          path: roh
+          run-id: ${{ inputs.abgleich_lauf }}
+          github-token: ${{ github.token }}
+      - name: Rangliste aus dem Stimmabgleich
+        run: git show origin/nexus-stimmabgleich:rangliste.json > rangliste.json && ls -R roh | head -20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pakete (CPU-PyTorch, Qwen3-TTS)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile huggingface_hub scipy numpy
+      - name: Hörvergleich und Wiederholbarkeit
+        run: |
+          python -m nexus3d.bibliothek.stimmfix --roh roh --rangliste rangliste.json --out stimmfix
+          cat stimmfix/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Ergebnis in Branch nexus-stimmfix
+        if: always()
+        run: |
+          rm -f stimmfix/wiederholbarkeit/*.wav
+          mkdir -p /tmp/erg && cp -r stimmfix/. /tmp/erg/
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot"
+          git switch -q --orphan nexus-stimmfix
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/erg/. .
+          git add -A
+          git commit -qm "Stimmfix Lauf ${{ github.run_number }}"
+          git push -f -q origin nexus-stimmfix
