@@ -1,7 +1,7 @@
-name: NEXUS Film EN – erstes englisches Video (Winter)
+name: NEXUS Film EN Quality – Snowman Alibi (Quality Phase 1)
 
-# Entwicklung (Branch nexus-universe), getrennt von der täglichen Pipeline. Ergebnis nur auf Branch
-# "nexus-film-en". Nichts wird veröffentlicht.
+# Quality Phase 1 (Branch nexus-quality-phase1), getrennt von der täglichen Pipeline. Ergebnis nur auf Branch
+# "nexus-film-en-quality" (v1-v4 bleiben unberührt). Nichts wird veröffentlicht.
 # ton: englische Stimmen (Qwen3-TTS, feste Stimme je Figur), Wortzeiten (faster-whisper), Mundformen (Rhubarb)
 # render: Maple Street im Winter, 20 Runner parallel; schnitt: Musik, Geräusche, Untertitel, MP4, Prüfung.
 
@@ -29,7 +29,7 @@ permissions:
   actions: read
 
 concurrency:
-  group: nexus-film-en
+  group: nexus-film-en-quality
   cancel-in-progress: false
 
 env:
@@ -172,17 +172,17 @@ jobs:
           fi
           cp ton/zeilen.json ton/README.md ergebnis/ 2>/dev/null || true
           cat ergebnis/*.json | head -60 >> "$GITHUB_STEP_SUMMARY"
-      - name: Ergebnis in Branch nexus-film-en
+      - name: Ergebnis in Branch nexus-film-en-quality
         if: always()
         run: |
           rm -f ergebnis/mix_roh.wav
           mkdir -p /tmp/erg && cp -r ergebnis/. /tmp/erg/
           git config user.name "nexus-bot"
           git config user.email "nexus-bot"
-          git switch -q --orphan nexus-film-en
+          git switch -q --orphan nexus-film-en-quality
           git rm -rq --cached . 2>/dev/null || true
           find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           cp -r /tmp/erg/. .
           git add -A
-          git commit -qm "Film EN Lauf ${{ github.run_number }} (probe=${{ inputs.probe }})"
-          git push -f -q origin nexus-film-en
+          git commit -qm "Film EN Quality Lauf ${{ github.run_number }} (probe=${{ inputs.probe }})"
+          git push -f -q origin nexus-film-en-quality
