@@ -57,11 +57,19 @@ def main():
     K.lautheit(str(out / "mix_roh.wav"), str(out / "mix.wav"), -14.5)
 
     # ---- subtitles from the final English voice timing
-    stil = kat["stil"]["profile"]["nexus_schnell"]
+    # reference style: exactly one word on screen at a time, shown from its start until the next word starts
+    # (short gaps are bridged, never across two lines / speakers)
     cues = []
-    for e in zeilen["zeilen"]:          # never let a cue run across two lines (speakers)
-        cues += Z.untertitel(e.get("woerter", []), stil, k=kat)
-    (out / "untertitel.ass").write_text(U.ass(cues, "nexus_en"), encoding="utf-8")
+    for e in zeilen["zeilen"]:
+        ws = [w for w in e.get("woerter", []) if w.get("wort", "").strip()]
+        for i, w in enumerate(ws):
+            t1 = w["t1"]
+            if i + 1 < len(ws) and ws[i + 1]["t0"] - w["t1"] < 0.35:
+                t1 = ws[i + 1]["t0"]
+            wort = w["wort"].strip().strip('"')
+            wort = wort.rstrip(",.;:") if not wort.endswith(("!", "?")) else wort
+            cues.append({"t0": w["t0"], "t1": max(t1, w["t0"] + 0.12), "text": wort})
+    (out / "untertitel.ass").write_text(U.ass(cues, "nexus_ref", position_y=0.72), encoding="utf-8")
 
     # ---- video
     frames = sorted(Path(a.frames).glob("f_*.png"))

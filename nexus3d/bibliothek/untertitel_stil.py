@@ -18,6 +18,8 @@ STILE = {
     "nexus_en": {"farbe": (247, 251, 250), "gross": True, "groesse": 104, "kontur": 8, "betont_faktor": 1.12, "betont_winkel": 0,
                  "hervor_farbe": GELB, "hervor_faktor": 1.12},
     "nexus_schnell": {"farbe": (247, 251, 250), "gross": True, "groesse": 116, "kontur": 8, "betont_faktor": 1.35, "betont_winkel": 7},
+    # TikTok reference (Quality Phase 1): one word at a time, yellow fill, thick black outline, lowercase, centre
+    "nexus_ref": {"farbe": (250, 240, 62), "gross": False, "groesse": 124, "kontur": 11, "betont_faktor": 1.0, "betont_winkel": 0},
     "nexus_welt": {"farbe": (232, 237, 30), "gross": False, "groesse": 150, "kontur": 10, "betont_faktor": 1.2, "betont_winkel": 0},
 }
 

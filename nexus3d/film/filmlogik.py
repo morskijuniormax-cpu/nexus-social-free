@@ -45,7 +45,7 @@ def front(yaw):
 
 # Full render QC (run #3): gestures came in and went out within 3-4 frames (arms flying into close-ups).
 # One-shot clips now play slower (tempo < 1), held gestures stay until the line ends, blends last 0.45 s.
-GESTEN_TEMPO = {"haende_hoch_schock": 1.0, "nicken": 1.0, "kopfschuetteln": 0.85, "jubeln": 0.6, "lachen_koerper": 0.75}
+GESTEN_TEMPO = {"haende_hoch_schock": 0.8, "nicken": 0.85, "kopfschuetteln": 0.7, "jubeln": 0.45, "lachen_koerper": 0.6}
 HALTEN = {"arme_verschraenken"}
 
 
@@ -62,7 +62,7 @@ class _RuhigeSpur(P.Spur):
             s_, clip = self.e[i]
             if clip not in P.EINMAL:
                 return P.pose(clip, t - s_, ruhe_t=t)
-            tempo = GESTEN_TEMPO.get(clip, 0.65)
+            tempo = GESTEN_TEMPO.get(clip, 0.5)
             keys, schnapp = P.EINMAL[clip]()
             # overshoot ("schnapp") only for the shock jolt; everything else eases in and out
             q = P._schluessel((t - s_) * tempo, keys, schnapp and clip == "haende_hoch_schock")
@@ -189,7 +189,7 @@ class Film:
                     geste = zl.get("geste", "stehen_idle")
                     e.append((tg, geste))
                     if P.clip_dauer(geste) < 1e6:
-                        ende = tg + P.clip_dauer(geste) / GESTEN_TEMPO.get(geste, 0.65) + 0.15
+                        ende = tg + P.clip_dauer(geste) / GESTEN_TEMPO.get(geste, 0.5) + 0.15
                         if geste in HALTEN:            # held gestures stay until shortly before the line ends
                             ende = max(ende, zl["t1"] - 0.25)
                         e.append((ende, "stehen_idle"))
@@ -206,7 +206,7 @@ class Film:
                 e = [x for x in e if not (w["t0"] - 0.05 <= x[0] < w["t1"])]
                 e.append((w["t0"], "gehen"))
                 e.append((w["t1"], "stehen_idle"))
-            self.spur[k] = _RuhigeSpur(sorted(e), ueberblendung=0.45)
+            self.spur[k] = _RuhigeSpur(sorted(e), ueberblendung=0.6)
             self.mimik_plan[k].sort()
 
     def pose(self, k, t):
