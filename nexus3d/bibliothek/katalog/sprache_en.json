@@ -1,0 +1,90 @@
+{
+ "hinweis": "English is the only production language of NEXUS Universe. Rules used by the planner for English text: exclamations, groups, movement, twists, size words; subtitle rules; humour and dialogue guidance; onomatopoeia.",
+ "sprache": "en",
+ "qwen_language": "English",
+ "whisper": "en",
+ "regeln": {
+  "ausruf_regex": "\\b(whoa|woah|no way|what\\?|oh no|wait|bro|dude|omg|yo)\\b",
+  "gruppe_regex": "\\b(all|everyone|everybody|we|guys|you guys|us)\\b",
+  "gehen_regex": "\\b(walk\\w*|went|go|goes|going|gone|run|runs|running|ran|come|comes|coming|came|head(?:s|ed|ing)? (?:to|over|out|home))\\b",
+  "wendung_regex": "\\b(but then|suddenly|out of nowhere|turns out|turned out|actually)\\b",
+  "gross_regex": "\\b(huge|giant|massive|tall|tower|skyscraper)\\w*"
+ },
+ "untertitel": {
+  "betont_ab_buchstaben": 9,
+  "nicht_allein_am_ende": [
+   "a",
+   "an",
+   "the",
+   "to",
+   "of",
+   "in",
+   "on",
+   "at",
+   "my",
+   "your",
+   "and",
+   "i",
+   "i'm",
+   "we're",
+   "so"
+  ],
+  "schluesselwoerter": [
+   "never",
+   "always",
+   "nobody",
+   "everyone",
+   "everybody",
+   "money",
+   "secret",
+   "winner",
+   "won",
+   "lost",
+   "insane",
+   "crazy",
+   "worst",
+   "best",
+   "first",
+   "last",
+   "free",
+   "million",
+   "thousand",
+   "dead",
+   "seriously",
+   "what",
+   "why",
+   "no",
+   "yes",
+   "finally",
+   "suddenly",
+   "christmas",
+   "snow",
+   "gift",
+   "boss",
+   "police",
+   "fire",
+   "help",
+   "stop",
+   "run",
+   "wait"
+  ],
+  "regel": "2-3 words per cue, white uppercase, keywords in yellow (232,237,30) and slightly larger; never a lone article/preposition at the end of a cue; cues come from the final English voice timing."
+ },
+ "dialog": {
+  "regeln": [
+   "Natural modern English; no literal translations, no forced internet slang.",
+   "Punchline at the end of the sentence; the last word carries the joke.",
+   "Quoted speech with 'and I'm like:' / 'he goes:' when the narrator retells a moment.",
+   "Exaggeration through superlatives and numbers ('the worst Monday of my entire life').",
+   "Short reactions as their own sentence: 'Nope.' 'Bro.' 'Dead.'",
+   "143-215 spoken words for 60-90 seconds, adjusted to the chosen voice."
+  ],
+  "lautmalerei": {
+   "aufprall": "BAM",
+   "schock": "WHAT?!",
+   "lachen": "LOL",
+   "schlaf": "Zzz",
+   "niesen": "ACHOO"
+  }
+ }
+}

@@ -4,23 +4,105 @@
  "profile": {
   "nexus_schnell": {
    "beschreibung": "Nah an Referenz A: sehr schnelle Schnitte, jede Phrase wird wörtlich bebildert, große Köpfe und starke Mimik.",
-   "einstellung_s": {"min": 0.5, "p25": 0.8, "median": 1.1, "p75": 1.5, "max": 2.6},
-   "woerter_pro_einstellung": {"min": 2, "ziel": 4, "max": 7},
-   "kamera_anteile": {"statisch": 0.45, "ranfahrt_leicht": 0.33, "ranfahrt_stark": 0.1, "rueckfahrt": 0.07, "flug_schwenk": 0.05},
-   "untertitel": {"woerter_pro_einblendung": 2, "position_y": 0.65, "schrift": "fett, Großbuchstaben, weiß", "kontur_px": 6, "betonung": "Ausrufe groß, schräg gestellt, mit Pop-Animation", "farbe": "&H00FFFFFF&"},
-   "bild": {"saettigung": 45, "helligkeit": 72, "kontrast_std": 52, "kantendichte": 7.8},
+   "einstellung_s": {
+    "min": 0.5,
+    "p25": 0.8,
+    "median": 1.1,
+    "p75": 1.5,
+    "max": 2.6
+   },
+   "woerter_pro_einstellung": {
+    "min": 2,
+    "ziel": 4,
+    "max": 7
+   },
+   "kamera_anteile": {
+    "statisch": 0.45,
+    "ranfahrt_leicht": 0.33,
+    "ranfahrt_stark": 0.1,
+    "rueckfahrt": 0.07,
+    "flug_schwenk": 0.05
+   },
+   "untertitel": {
+    "woerter_pro_einblendung": 3,
+    "position_y": 0.65,
+    "schrift": "bold uppercase white, keywords yellow",
+    "kontur_px": 6,
+    "betonung": "keywords yellow and slightly larger, light pop",
+    "farbe": "&H00FFFFFF&",
+    "grossbuchstaben": true
+   },
+   "bild": {
+    "saettigung": 45,
+    "helligkeit": 72,
+    "kontrast_std": 52,
+    "kantendichte": 7.8
+   },
    "licht": "hell, gesättigt, weiche Schatten, Himmelsblau mit Kumuluswolken, Toon-artige Materialien ohne Fototexturen",
-   "ton": {"lufs": -15, "musik_unter_sprache_db": 17, "sprechtempo_wpm": [200, 235], "pause_max_s": 0.15, "sfx_pro_minute": [20, 40]}
+   "ton": {
+    "lufs": -15,
+    "musik_unter_sprache_db": 17,
+    "sprechtempo_wpm": [
+     200,
+     235
+    ],
+    "pause_max_s": 0.15,
+    "sfx_pro_minute": [
+     20,
+     40
+    ]
+   }
   },
   "nexus_welt": {
    "beschreibung": "Nah an Referenz B: größere Welten, mehr Kamerafahrten und Flüge, etwas längere Einstellungen, gelbe Wort-für-Wort-Untertitel.",
-   "einstellung_s": {"min": 0.8, "p25": 1.4, "median": 1.8, "p75": 2.25, "max": 3.2},
-   "woerter_pro_einstellung": {"min": 3, "ziel": 6, "max": 10},
-   "kamera_anteile": {"statisch": 0.22, "ranfahrt_leicht": 0.31, "ranfahrt_stark": 0.2, "rueckfahrt": 0.03, "flug_schwenk": 0.24},
-   "untertitel": {"woerter_pro_einblendung": 1, "position_y": 0.65, "schrift": "fett, Kleinbuchstaben, gelb", "kontur_px": 6, "betonung": "Schlüsselwort größer", "farbe": "&H0000F0FF&"},
-   "bild": {"saettigung": 40, "helligkeit": 72, "kontrast_std": 53, "kantendichte": 6.6},
+   "einstellung_s": {
+    "min": 0.8,
+    "p25": 1.4,
+    "median": 1.8,
+    "p75": 2.25,
+    "max": 3.2
+   },
+   "woerter_pro_einstellung": {
+    "min": 3,
+    "ziel": 6,
+    "max": 10
+   },
+   "kamera_anteile": {
+    "statisch": 0.22,
+    "ranfahrt_leicht": 0.31,
+    "ranfahrt_stark": 0.2,
+    "rueckfahrt": 0.03,
+    "flug_schwenk": 0.24
+   },
+   "untertitel": {
+    "woerter_pro_einblendung": 2,
+    "position_y": 0.65,
+    "schrift": "bold uppercase white, keywords yellow",
+    "kontur_px": 6,
+    "betonung": "keywords yellow and slightly larger",
+    "farbe": "&H00FFFFFF&",
+    "grossbuchstaben": true
+   },
+   "bild": {
+    "saettigung": 40,
+    "helligkeit": 72,
+    "kontrast_std": 53,
+    "kantendichte": 6.6
+   },
    "licht": "Tageslicht mit Himmel und weichen Schatten; Abend in Violett/Orange; Innenräume sehr hell",
-   "ton": {"lufs": -14, "musik_unter_sprache_db": 15, "sprechtempo_wpm": [175, 200], "pause_max_s": 0.15, "sfx_pro_minute": [15, 30]}
+   "ton": {
+    "lufs": -14,
+    "musik_unter_sprache_db": 15,
+    "sprechtempo_wpm": [
+     175,
+     200
+    ],
+    "pause_max_s": 0.15,
+    "sfx_pro_minute": [
+     15,
+     30
+    ]
+   }
   }
  },
  "erzaehlweise": {

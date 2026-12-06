@@ -1,16 +1,15 @@
-"""Stimmabgleich: eigene Ich-Erzählstimme so nah wie möglich an den gemessenen Stil der Referenz A bringen.
+"""English voice match: bring our own original narrator voice as close as possible to the measured style of
+reference A (pitch, range, brightness, tempo, dynamics) – English only.
 
-Ablauf (läuft im GitHub-Runner auf CPU, alles kostenlos):
-1. Kandidaten erzeugen mit Qwen3-TTS (Apache 2.0): eingebaute Sprecher mit Stil-Anweisung und
-   selbst entworfene Stimmen (VoiceDesign). Es wird keine Referenzaufnahme als Vorlage benutzt (kein Klonen).
-2. Jede Aufnahme nachbearbeiten: Pausen kürzen, Tempo anheben, Tonlage anheben (mehrere Stufen).
-3. Jede Variante mit stimmanalyse.messen vermessen und nach Abstand zur Referenz A sortieren.
+Steps (CPU in the GitHub runner, free):
+1. Generate candidates with Qwen3-TTS (Apache 2.0): the model's native English speakers (Ryan, Aiden) with a
+   style instruction and three original VoiceDesign drafts. No reference recording is used (no cloning).
+2. Post-process every recording: shorten pauses, raise tempo, raise pitch (several stages).
+3. Measure every variant with stimmanalyse.messen and rank by distance to reference A.
+The ranking supports the listening comparison (hoervergleich_en.py); the voice is chosen by ear.
 
-Englisch (zusätzlich, --sprache en): gleiche Geschichte als natürliches Englisch, englische Muttersprachler-Stimmen
-des Modells (Ryan, Aiden) und drei englische VoiceDesign-Entwürfe aus katalog/sprachen.json. Deutsch bleibt Standard.
-
-Aufruf:
-  python -m nexus3d.bibliothek.stimmabgleich erzeugen --gruppe custom|design [--sprache en] --out abgleich
+Usage:
+  python -m nexus3d.bibliothek.stimmabgleich erzeugen --gruppe custom|design --out abgleich
   python -m nexus3d.bibliothek.stimmabgleich auswerten --ein abgleich --out ergebnis
 """
 import argparse
@@ -25,40 +24,19 @@ from pathlib import Path
 from . import stimmanalyse as SA
 
 HIER = Path(__file__).resolve().parent
-TEXT = ("Bei uns an der Schule gibt es eine Regel: Wer zu spät kommt, muss vor allen tanzen. "
-        "Und ich? Ich war noch nie zu spät. Bis heute. Mein Wecker hat einfach beschlossen, Urlaub zu machen. "
-        "Ich renne los, ohne Schuhe, mit der Zahnbürste im Mund, und genau vor dem Schultor steht der Direktor. "
-        "Mit einem Lautsprecher! Digga, ich schwöre, das war der peinlichste Montag meines Lebens.")
-STIL_EN = ("Very energetic teenage boy telling his own funny story, fast pace, bright and high young voice, "
-           "strong exaggerated emphasis on key words, playful, no pauses between sentences.")
-DESIGNS = {
-    "design_hell14": "Deutscher Junge, etwa 14 Jahre, sehr helle, hohe und klare Stimme. Er erzählt seine eigene lustige "
-                     "Geschichte, extrem lebhaft und schnell, übertriebene Betonung auf Schlüsselwörtern, frech, Hochdeutsch.",
-    "design_teen16": "Deutscher Teenager, 16 Jahre, heller jugendlicher Klang, sehr energisch und schnell, große Tonhöhensprünge "
-                     "bei Pointen, witzig und schlagfertig, klare Aussprache ohne Dialekt.",
-    "design_comedy": "Junge deutsche Comedy-Erzählstimme, hoch und hell, quirlig, spricht atemlos schnell ohne Pausen, "
-                     "betont jedes wichtige Wort laut und übertrieben, wirkt wie ein aufgeregter Schüler.",
-}
-CUSTOM_SPRECHER = ["Aiden", "Dylan", "Ryan", "Eric"]
-SEEDS = [11, 23]
-# Englisch: dieselbe Geschichte, angepasst statt wörtlich übersetzt (Redewendungen und Pointe englisch)
 TEXT_EN = ("At our school there's one rule: if you're late, you have to dance in front of everyone. "
            "And me? I've never been late. Until today. My alarm just decided to take a vacation. "
            "I sprint out the door, no shoes, toothbrush still in my mouth, and right at the school gate stands the principal. "
            "With a speaker! Bro, I swear, that was the most embarrassing Monday of my entire life.")
+TEXT = TEXT_EN
 SEEDS_EN = [11, 23, 37]
 
 
-def sprach_setup(sprache: str):
-    """Text, Sprecher, Entwürfe, Seeds und Qwen-Sprachname je Sprache. Deutsch = bisherige Werte."""
-    if sprache == "de":
-        return {"text": TEXT, "custom": CUSTOM_SPRECHER, "designs": DESIGNS, "seeds": SEEDS, "language": "German",
-                "instruct": STIL_EN}
-    sp = json.loads((HIER / "katalog" / "sprachen.json").read_text(encoding="utf-8"))
-    st = sp["stimme"][sprache]
-    return {"text": TEXT_EN, "custom": st["kandidaten_custom"], "designs": st["designs"], "seeds": SEEDS_EN,
-            "language": sp["sprachen"][sprache]["qwen_language"], "instruct": st["stil_instruct"]}
-MODELLE = {"custom": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "design": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"}
+def sprach_setup(sprache: str = "en"):
+    """Script, speakers, drafts, seeds and Qwen language name (English only)."""
+    st = json.loads((HIER / "katalog" / "stimmen.json").read_text(encoding="utf-8"))["kandidaten_en"]
+    return {"text": TEXT_EN, "custom": st["custom"], "designs": st["designs"], "seeds": SEEDS_EN,
+            "language": "English", "instruct": st["stil_instruct"]}
 
 
 def ziel():
@@ -123,7 +101,7 @@ def varianten(roh: Path, ziel_werte: dict, out: Path):
     return erg
 
 
-def erzeugen(gruppe: str, out: Path, sprache: str = "de"):
+def erzeugen(gruppe: str, out: Path, sprache: str = "en"):
     import torch
     from huggingface_hub import snapshot_download
     from qwen_tts import Qwen3TTSModel
@@ -136,7 +114,7 @@ def erzeugen(gruppe: str, out: Path, sprache: str = "de"):
     modell = Qwen3TTSModel.from_pretrained(pfad, device_map="cpu", dtype=torch.float32)
     bericht = {"gruppe": gruppe, "modell": MODELLE[gruppe], "revision": Path(pfad).name, "laden_s": round(time.time() - t0, 1),
                "text": cfg["text"], "sprache": sprache, "kandidaten": []}
-    pre = "" if sprache == "de" else f"{sprache}_"
+    pre = "en_"
     if gruppe == "custom":
         jobs = [(f"{pre}custom_{s.lower()}_s{seed}", seed, dict(speaker=s, instruct=cfg["instruct"]))
                 for s in cfg["custom"] for seed in cfg["seeds"]]
@@ -201,7 +179,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     e = sub.add_parser("erzeugen")
     e.add_argument("--gruppe", choices=["custom", "design"], required=True)
-    e.add_argument("--sprache", choices=["de", "en"], default="de")
+    e.add_argument("--sprache", choices=["en"], default="en")
     e.add_argument("--out", default="abgleich")
     a = sub.add_parser("auswerten")
     a.add_argument("--ein", default="abgleich")
