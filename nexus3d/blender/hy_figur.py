@@ -158,9 +158,9 @@ def baue(key, spec, ort=(0, 0, 0), yaw=0.0, groesse=None):
     for sx in (-0.24, 0.24):
         eye = empty("Auge", (sx, FY + 0.03, 0.08), head)
         # reference look: painted oval eyes (black, glossy) with one small highlight, no white of the eye
-        sphere("Augapfel", 0.072, (0, 0.01, 0), M_PUPIL, parent=eye, scale=(0.78, 0.32, 1.22))
+        sphere("Augapfel", 0.08, (0, 0.01, 0), M_PUPIL, parent=eye, scale=(0.78, 0.32, 1.38))
         bl = empty("Blick", (0, 0, 0), eye)
-        sphere("Glanz", 0.019, (0.018, -0.018, 0.035), M_SHINE, parent=bl, scale=(1, 0.5, 1.15))
+        sphere("Glanz", 0.021, (0.02, -0.02, 0.045), M_SHINE, parent=bl, scale=(1, 0.5, 1.15))
         bp = empty("Braue", (sx, FY - 0.01, 0.3 + (0.02 if sx > 0 else 0)), head)
         rbox("Braue", (0.20, 0.045, 0.042), (0, 0, 0), M_BROW, bevel=0.018, parent=bp, rot=(0, (-0.12 if sx < 0 else 0.18), 0), subsurf=1)
         F["augen"].append(eye); F["blick"].append(bl); F["brauen"].append((bp, tuple(bp.location), sx))
@@ -189,7 +189,7 @@ def baue(key, spec, ort=(0, 0, 0), yaw=0.0, groesse=None):
                     rot=(0.15, 0.2, 0.5))
 
     if haar_stil == "kurz":
-        kurz(top="cap_hinten" not in extras)
+        kurz(top="cap_hinten" not in extras and "muetze" not in extras)   # no hair poking through a beanie
     elif haar_stil in ("lang", "zopf"):
         rbox("Haarkappe", (1.2, 1.1, 0.34), (0, 0.04, 0.56), M_HAIR, bevel=0.16, seg=4, parent=head)
         rbox("Pony", (1.1, 0.22, 0.26), (0.06, -0.48, 0.48), M_HAIR, bevel=0.1, seg=4, parent=head, rot=(0.25, 0.0, -0.08))
