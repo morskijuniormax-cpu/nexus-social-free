@@ -34,9 +34,7 @@ def _schnee():
     b.inputs["Base Color"].default_value = hexrgb("#f3f7fc")
     b.inputs["Roughness"].default_value = 0.55
     try:
-        b.inputs["Subsurface Weight"].default_value = 0.12
-        b.inputs["Subsurface Radius"].default_value = (0.6, 0.75, 1.0)
-        b.inputs["Coat Weight"].default_value = 0.05
+        b.inputs["Coat Weight"].default_value = 0.05      # no subsurface: on large ground areas it costs a lot of render time
     except KeyError:
         pass
     nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 3.5; nz.inputs["Detail"].default_value = 6

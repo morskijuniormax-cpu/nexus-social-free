@@ -60,6 +60,13 @@ B.compositor(mit_nebel=True)
 sc = bpy.context.scene
 sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 1
 sc.cycles.light_sampling_threshold = 0.02
+# Emissive meshes (snowflakes, bulbs, windows) are only seen, they do not need to be sampled as lights:
+# thousands of emissive triangles in the light tree made probe frames take ~58 s. Real lighting comes from lamps.
+for m_ in bpy.data.materials:
+    try:
+        m_.cycles.emission_sampling = "NONE"
+    except AttributeError:
+        pass
 sc.world.mist_settings.start = 18; sc.world.mist_settings.depth = 110
 
 # gift hidden until the reveal

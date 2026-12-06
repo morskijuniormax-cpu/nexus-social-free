@@ -257,7 +257,50 @@ class Film:
         zl = next(z for z in self.zeilen if z["id"] == s["zeile"])
         return zl["sprecher"] == k and zl.get("geste") in ARM_HOCH
 
+    def _verdeckt(self, pos, ziel, t, ausser=()):
+        """True if the camera sits inside another present character or one blocks the view to the target."""
+        for k in self.figuren:
+            if k in ausser or not self.anwesend(k, t):
+                continue
+            x, y = self.pos(k, t)
+            if math.hypot(pos[0] - x, pos[1] - y) < 0.7:
+                return True
+            dx, dy = ziel[0] - pos[0], ziel[1] - pos[1]
+            L = dx * dx + dy * dy
+            if L < 1e-6:
+                continue
+            u = ((x - pos[0]) * dx + (y - pos[1]) * dy) / L
+            if 0.05 < u < 0.95:
+                z = pos[2] + (ziel[2] - pos[2]) * u
+                if z < KOPF_OBEN and math.hypot(pos[0] + dx * u - x, pos[1] + dy * u - y) < 0.42:
+                    return True
+        return False
+
+    def _gruppe_verdeckt(self, s, t):
+        pos, _, _ = self._kamera_roh(t)
+        for k in s["an"]:
+            if self.anwesend(k, t):
+                x, y = self.pos(k, t)
+                if self._verdeckt(pos, [x, y, KOPF_Z], t, ausser=(k,)):
+                    return 1
+        return 0
+
     def kamera(self, t):
+        """Tracking shots are averaged over a short time window (deterministic, so every render job gets the
+        same camera) - the raw tracking camera jumps when a walk segment ends or the lead turns."""
+        s = self.shot_bei(t)
+        if s["typ"] != "verfolgung":
+            return self._kamera_roh(t)
+        a, b = max(s["t0"], t - 1.2), min(s["t1"] - 1e-3, t + 1.2)
+        n = 25
+        P = [self._kamera_roh(a + (b - a) * i / (n - 1)) for i in range(n)]
+        w = [1.0 - abs(i - (n - 1) / 2) / ((n - 1) / 2 + 1) for i in range(n)]
+        W = sum(w)
+        pos = [sum(w[i] * P[i][0][j] for i in range(n)) / W for j in range(3)]
+        ziel = [sum(w[i] * P[i][1][j] for i in range(n)) / W for j in range(3)]
+        return pos, ziel, P[n // 2][2]
+
+    def _kamera_roh(self, t):
         """Camera position, look-at target and lens for time t (cuts at shot boundaries, gentle push-in inside a shot)."""
         s = self.shot_bei(t)
         u = (t - s["t0"]) / max(0.01, s["t1"] - s["t0"])
@@ -274,17 +317,21 @@ class Film:
             k = figs[0]
             x, y = self.pos(k, tt)
             yw = self.yaw(k, tt) if typ != "reaktion" else self._ziel_yaw(k, tt)
-            seite = {"vorne": 0.0, "links": 0.55, "rechts": -0.55}.get(s.get("von", "vorne"), 0.0)
-            fx, fy = front(yw + seite + 0.18)
+            seite0 = {"vorne": 0.0, "links": 0.55, "rechts": -0.55}.get(s.get("von", "vorne"), 0.0)
             lens = {"nah": 50, "reaktion": 50, "halbnah": 38}[typ]
-            hoehe = 0.62 if typ != "halbnah" else 1.25
+            # visible frame height: close-up = head and shoulders, medium = to the waist (probe 1: 0.62 m cut the head)
+            hoehe = 1.2 if typ != "halbnah" else 1.75
             if typ == "halbnah" and self._arme_hoch(k, s):
-                hoehe = 1.75
+                hoehe = 2.15
             tan_v = 18.0 / lens
-            d = (hoehe / 2) * 1.18 / tan_v
-            ziel_z = KOPF_OBEN - hoehe / 2
-            pos = [x + fx * d, y + fy * d, ziel_z + 0.06]
-            ziel = [x, y, ziel_z]
+            d = (hoehe / 2) * 1.12 / tan_v
+            ziel_z = KOPF_OBEN + 0.12 - hoehe / 2          # a little headroom above the hat
+            for seite in (seite0, seite0 + 0.6, seite0 - 0.6, seite0 + 1.1, seite0 - 1.1):
+                fx, fy = front(yw + seite + 0.18)
+                pos = [x + fx * d, y + fy * d, ziel_z + 0.06]
+                ziel = [x, y, ziel_z]
+                if not self._verdeckt(pos, ziel, t, ausser=(k,)):
+                    break
         elif typ == "ots":
             a, b = figs[0], figs[1]
             pa, pb = self.pos(a, tt), self.pos(b, tt)
@@ -294,9 +341,10 @@ class Film:
             sx, sy = -uy, ux
             if sy > 0:                     # stay on the street side
                 sx, sy = -sx, -sy
-            pos = [pa[0] + ux * 0.85 + sx * 0.55, pa[1] + uy * 0.85 + sy * 0.55, KOPF_Z + 0.08]
-            ziel = [pb[0], pb[1], KOPF_Z - 0.05]
-            lens = 40
+            # further back and higher than in probe 1, so the foreground shoulder stays small at the frame edge
+            pos = [pa[0] + ux * 1.7 + sx * 0.8, pa[1] + uy * 1.7 + sy * 0.8, KOPF_OBEN + 0.15]
+            ziel = [pb[0], pb[1], KOPF_Z - 0.1]
+            lens = 45
         else:                              # zwei, drei, verfolgung
             pts = []
             for k in figs:
@@ -309,7 +357,19 @@ class Film:
                 rx, ry = fy, -fx           # right of walking direction
                 if ry > 0:
                     rx, ry = -rx, -ry
-                richt = (rx * 0.85 + fx * 0.52, ry * 0.85 + fy * 0.52)
+                kands = [(rx * 0.85 + fx * 0.52, ry * 0.85 + fy * 0.52), (rx * 0.55 + fx * 0.85, ry * 0.55 + fy * 0.85),
+                         (rx * 0.95 - fx * 0.3, ry * 0.95 - fy * 0.3), (-rx * 0.85 + fx * 0.52, -ry * 0.85 + fy * 0.52)]
+                if "_wahl" not in s:       # one direction per shot (no jumps): the one where nobody blocks the lead
+                    best = None
+                    for i in range(len(kands)):
+                        s["_wahl"] = i
+                        n = sum(self._gruppe_verdeckt(s, s["t0"] + (s["t1"] - s["t0"]) * (j + 0.5) / 8) for j in range(8))
+                        if best is None or n < best[0]:
+                            best = (n, i)
+                        if n == 0:
+                            break
+                    s["_wahl"] = best[1]
+                richt = kands[s["_wahl"]]
                 lens = 30
             else:
                 if len(figs) >= 2:
