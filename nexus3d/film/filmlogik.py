@@ -305,7 +305,8 @@ class Film:
             if k in ausser or not self.anwesend(k, t):
                 continue
             x, y = self.pos(k, t)
-            if math.hypot(pos[0] - x, pos[1] - y) < 0.7:
+            # run 13 QC: 0.7 m let a raised arm of a neighbour cover the lens (8 black frames)
+            if math.hypot(pos[0] - x, pos[1] - y) < 1.1:
                 return True
             dx, dy = ziel[0] - pos[0], ziel[1] - pos[1]
             L = dx * dx + dy * dy
