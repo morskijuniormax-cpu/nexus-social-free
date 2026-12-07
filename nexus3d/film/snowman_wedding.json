@@ -1,0 +1,617 @@
+{
+ "titel": "The Snowman Wedding",
+ "beschreibung": "In Nex's town your snowman decides your grades. He builds the biggest one ever - and breaks rule seven.",
+ "sprache": "en",
+ "saison": "winter",
+ "weihnachten": true,
+ "tageszeit": "nachmittag",
+ "wetter": "leichter_schneefall",
+ "set": "maple_street_winter",
+ "fps": 24,
+ "besetzung": {
+  "nex": {
+   "look_basis": "nex",
+   "extras_plus": [
+    "jacke",
+    "schal"
+   ],
+   "extras_minus": [],
+   "jackenfarbe": "#2a3448",
+   "muetzenfarbe": "#8d939c",
+   "schalfarbe": "#e0772a",
+   "stimme": {
+    "typ": "klon",
+    "vorlage": "en_design_teen_us_s37",
+    "vorlage_lauf": "47596113579",
+    "hinweis": "own original voice (VoiceDesign draft 'American teen', seed 37) fixed by cloning our own recording"
+   }
+  },
+  "jonas": {
+   "look_basis": "jonas",
+   "extras_plus": [
+    "jacke",
+    "muetze"
+   ],
+   "extras_minus": [
+    "cap_hinten"
+   ],
+   "jackenfarbe": "#1c1c22",
+   "muetzenfarbe": "#c0392b",
+   "stimme": {
+    "typ": "custom",
+    "sprecher": "Ryan",
+    "seed": 37,
+    "stil": "Cocky American teenage boy, fast, playful, a little defensive, natural casual conversation"
+   }
+  },
+  "mia": {
+   "look_basis": "mia",
+   "extras_plus": [
+    "jacke",
+    "schal"
+   ],
+   "extras_minus": [],
+   "jackenfarbe": "#5b4b8a",
+   "schalfarbe": "#f2efe9",
+   "stimme": {
+    "typ": "design_klon",
+    "seed": 7,
+    "design": "American teenage girl, 16, calm and warm clear voice, natural General American accent, slightly dry humor, relaxed pace, friendly",
+    "vorlage_text": "Okay, so I just got here, and honestly, I have no idea what you two are doing. It's freezing, it's snowing, and you're both staring at the ground like detectives."
+   }
+  }
+ },
+ "zeilen": [
+  {
+   "id": 1,
+   "sprecher": "nex",
+   "emotion": "excited",
+   "text": "In my town, the size of your snowman decides your grades. Tiny snowman? You fail math. Giant snowman? Straight A's.",
+   "zone": "B",
+   "geste": "zeigen",
+   "shots": [
+    {
+     "typ": "halbnah",
+     "an": [
+      "nex"
+     ],
+     "von": "vorne",
+     "anteil": 0.0
+    },
+    {
+     "typ": "total",
+     "pos": [
+      25.6,
+      0.8,
+      2.4
+     ],
+     "blick": [
+      27.2,
+      8.6,
+      1.5
+     ],
+     "lens": 32,
+     "anteil": 0.2
+    },
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.62
+    }
+   ],
+   "blick_zur_kamera": [
+    "nex"
+   ],
+   "geste_anteil": 0.7
+  },
+  {
+   "id": 2,
+   "sprecher": "nex",
+   "emotion": "funny",
+   "text": "Last year, Jonas built a snowman so small, they made him repeat kindergarten. Twice.",
+   "zone": "B",
+   "geste": "achselzucken",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.55
+    }
+   ],
+   "blick_zur_kamera": [
+    "nex"
+   ]
+  },
+  {
+   "id": 3,
+   "sprecher": "jonas",
+   "emotion": "embarrassed",
+   "text": "It was a minimalist snowman, okay? The teachers just didn't get it.",
+   "zone": "B",
+   "geste": "kopfschuetteln",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.7
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "sprecher": "nex",
+   "emotion": "suspicious",
+   "text": "So this year, I built the biggest snowman in history. Finals are tomorrow. I literally can't lose.",
+   "zone": "B",
+   "geste": "zeigen",
+   "shots": [
+    {
+     "typ": "zwei",
+     "an": [
+      "jonas",
+      "nex"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.5
+    }
+   ],
+   "blick_zur_kamera": [
+    "nex"
+   ]
+  },
+  {
+   "id": 5,
+   "sprecher": "jonas",
+   "emotion": "excited",
+   "text": "Bro, that thing is huge. You're gonna be a genius. Like, a scary genius!",
+   "zone": "B",
+   "geste": "jubeln",
+   "shots": [
+    {
+     "typ": "verfolgung",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "halbnah",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.5
+    }
+   ],
+   "gehen": [
+    {
+     "figur": "jonas",
+     "von": [
+      25.6,
+      6.9
+     ],
+     "nach": [
+      27.4,
+      8.5
+     ],
+     "start": -0.3
+    }
+   ],
+   "geste_anteil": 0.45
+  },
+  {
+   "id": 6,
+   "sprecher": "nex",
+   "emotion": "embarrassed",
+   "text": "Exactly. What could possibly go wrong?",
+   "zone": "B",
+   "geste": "facepalm",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.0
+    }
+   ],
+   "pause_danach": 0.5
+  },
+  {
+   "id": 7,
+   "sprecher": "mia",
+   "emotion": "suspicious",
+   "text": "Why is the principal measuring your snowman with a ruler?",
+   "zone": "B",
+   "geste": "achselzucken",
+   "shots": [
+    {
+     "typ": "total",
+     "pos": [
+      25.4,
+      0.6,
+      2.4
+     ],
+     "blick": [
+      26.4,
+      7.4,
+      1.4
+     ],
+     "lens": 30,
+     "anteil": -0.3
+    },
+    {
+     "typ": "nah",
+     "an": [
+      "mia"
+     ],
+     "anteil": 0.5
+    }
+   ],
+   "gehen": [
+    {
+     "figur": "mia",
+     "von": [
+      22.6,
+      4.5
+     ],
+     "nach": [
+      26.2,
+      5.6
+     ],
+     "start": -2.0
+    }
+   ],
+   "geste_anteil": 0.6
+  },
+  {
+   "id": 8,
+   "sprecher": "nex",
+   "emotion": "nervous",
+   "text": "Wait. The principal is here? Right now?",
+   "zone": "B",
+   "geste": "achselzucken",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.62
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "sprecher": "jonas",
+   "emotion": "funny",
+   "text": "He says it's too big. That's cheating.",
+   "zone": "B",
+   "geste": "zeigen",
+   "shots": [
+    {
+     "typ": "halbnah",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "mia"
+     ],
+     "anteil": 0.65
+    }
+   ],
+   "zeigt_auf_figur": "nex"
+  },
+  {
+   "id": 10,
+   "sprecher": "nex",
+   "emotion": "shocked",
+   "text": "Cheating?! It's snow!",
+   "zone": "B",
+   "geste": "haende_hoch_schock",
+   "shots": [
+    {
+     "typ": "halbnah",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.0
+    }
+   ],
+   "geste_anteil": 0.05
+  },
+  {
+   "id": 11,
+   "sprecher": "mia",
+   "emotion": "proud",
+   "text": "Rule seven. Any snowman taller than the principal counts as bribery. Everybody knows that.",
+   "zone": "B",
+   "geste": "achselzucken",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "mia"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.42
+    },
+    {
+     "typ": "nah",
+     "an": [
+      "mia"
+     ],
+     "anteil": 0.68
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "sprecher": "jonas",
+   "emotion": "shocked",
+   "text": "Wait. So now he fails everything?",
+   "zone": "B",
+   "geste": "haende_hoch_schock",
+   "shots": [
+    {
+     "typ": "halbnah",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.0
+    }
+   ],
+   "geste_anteil": 0.1
+  },
+  {
+   "id": 13,
+   "sprecher": "mia",
+   "emotion": "funny",
+   "text": "Worse. He has to marry the snowman. Rule nine.",
+   "zone": "B",
+   "geste": "lachen_koerper",
+   "shots": [
+    {
+     "typ": "halbnah",
+     "an": [
+      "mia"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.62
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "sprecher": "jonas",
+   "emotion": "embarrassed",
+   "text": "I knew building small was the smart move!",
+   "zone": "B",
+   "geste": "facepalm",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "sprecher": "nex",
+   "emotion": "surprised",
+   "text": "Then why is there a present inside it?!",
+   "zone": "B",
+   "geste": "haende_hoch_schock",
+   "shots": [
+    {
+     "typ": "total",
+     "pos": [
+      29.8,
+      3.4,
+      1.9
+     ],
+     "blick": [
+      28.6,
+      8.6,
+      1.3
+     ],
+     "lens": 34,
+     "anteil": 0.0
+    },
+    {
+     "typ": "total",
+     "pos": [
+      27.8,
+      5.4,
+      1.5
+     ],
+     "blick": [
+      28.5,
+      9.2,
+      1.1
+     ],
+     "lens": 36,
+     "anteil": 0.55
+    }
+   ],
+   "gehen": [
+    {
+     "figur": "nex",
+     "von": [
+      27.7,
+      6.3
+     ],
+     "nach": [
+      29.0,
+      8.3
+     ],
+     "start": -0.6
+    }
+   ],
+   "geste_anteil": 0.78,
+   "enthuellung_anteil": 0.75,
+   "blick_zur_kamera": [
+    "nex"
+   ]
+  },
+  {
+   "id": 16,
+   "sprecher": "mia",
+   "emotion": "scared",
+   "text": "Okay. That's not in the rulebook.",
+   "zone": "B",
+   "geste": "kopfschuetteln",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "mia"
+     ],
+     "anteil": 0.0
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "sprecher": "nex",
+   "emotion": "surprised",
+   "text": "The tag says: For my future husband. Love, the snowman.",
+   "zone": "B",
+   "geste": "zeigen",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "nex"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "reaktion",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.74
+    }
+   ],
+   "blick_zur_kamera": [
+    "nex"
+   ],
+   "pause_danach": 0.5
+  },
+  {
+   "id": 18,
+   "sprecher": "jonas",
+   "emotion": "scared",
+   "text": "Congrats, man. I'm out.",
+   "zone": "B",
+   "geste": "kopfschuetteln",
+   "shots": [
+    {
+     "typ": "nah",
+     "an": [
+      "jonas"
+     ],
+     "anteil": 0.0
+    },
+    {
+     "typ": "total",
+     "pos": [
+      24.0,
+      0.4,
+      2.4
+     ],
+     "blick": [
+      25.6,
+      7.4,
+      1.3
+     ],
+     "lens": 28,
+     "anteil": 0.55
+    }
+   ],
+   "gehen": [
+    {
+     "figur": "jonas",
+     "von": [
+      27.4,
+      8.5
+     ],
+     "nach": [
+      20.6,
+      4.8
+     ],
+     "start": 1.4
+    }
+   ]
+  }
+ ],
+ "start_positionen": {
+  "nex": [
+   27.7,
+   6.3
+  ],
+  "jonas": [
+   25.6,
+   6.9
+  ],
+  "mia": [
+   -60.0,
+   -60.0
+  ]
+ },
+ "musikbett": "winter",
+ "nachlauf_s": 2.2,
+ "zwischenpause_s": 0.32
+}
