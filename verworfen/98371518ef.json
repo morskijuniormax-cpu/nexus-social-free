@@ -1,58 +1,82 @@
 {
  "saetze": [
-  "Nex hat heute noch kein einziges 'Digga' gesagt – und das ist erst der Anfang der Hölle.",
-  "Was ist denn los, Bruder? Alle reden so komisch heute.",
-  "Ja, wild! Alle sagen plötzlich 'Mann' und 'Alter' – wie komisch!",
-  "Ich hab doch nur gesagt, dass es einfach sein würde.",
-  "Chill mal. Das ist doch nicht normal.",
-  "Even Lehrer, Digga... äh, also... Mann, das ist ja krank.",
-  "Nex, du schaffst das schon. Oder gibst du schon auf?",
-  "Aufgeben? Nein, Digga... äh, ich meine, nein, Mann!",
-  "Der Hund reagiert auch nicht mehr auf 'Digga'! Komplett lost!",
-  "Bruder, hör zu. Ich hab was gefunden.",
-  "Jonas, du hast alle 'Digga's aus euren Chats gelöscht, um Nex zu sabotieren.",
-  "Okay, Jonas, du hast gewonnen. Aber nächste Wette mach ich mit dir – und ich lass dich nicht so einfach gewinnen.",
-  "Ich wusste, du packst das nicht, Nex.",
-  "Ach, halt doch die Klappe, Jonas! Du hast doch was damit zu tun!",
-  "Leute, ich glaub, Jonas hat Nex reingelegt! Das ist ja krass!",
-  "Lea, beruhig dich. Wir wissen noch nichts.",
-  "Was? Ich? Das ist doch lächerlich!",
-  "Can, du musst mir helfen. Ich kann so nicht weitermachen.",
-  "Safe. Ich schau mal, was ich rausfinden kann.",
-  "Und ich spreche mal mit den anderen. Vielleicht wissen die was!",
-  "Immer diese Verschwörungen. Ich mach da nicht mit.",
-  "Jonas, deine Nachrichten... die sehen sehr verdächtig aus.",
-  "Das sind nur Witze, Mann! Regt euch nicht so auf!",
-  "Witze? Das ist Betrug, Jonas! Das ist nicht fair!",
-  "Fair? Du hast die Wette angenommen, Nex. Das ist dein Problem.",
-  "Was plant Nex als nächstes? Folg NEXUS für mehr Storys."
+  "Jonas sagt kein einziges \"Digga\" mehr – und das Chaos bricht aus.",
+  "Alter, Jonas, was ist los mit dir?",
+  "Nichts, Bruder. Alles easy.",
+  "Jonas, sag doch mal \"Digga\". Einfach so.",
+  "Wozu?",
+  "Nur so. Zur Übung.",
+  "Bruder, du bist ja komplett durch.",
+  "Ich schwöre, ich bin cool.",
+  "Die Situation eskaliert im Unterricht.",
+  "Ähm... also...",
+  "Chill, Bruder.",
+  "Ich kann nicht, Leute. Ich kann nicht.",
+  "Was ist los? Warum so nervös?",
+  "Alter, Jonas, sag doch einfach was.",
+  "Ich kann nicht, Nex. Ich kann nicht.",
+  "Wild, oder? Ich wette, du schaffst nicht mal einen Tag ohne dein Lieblingswort.",
+  "Das ist eine Falle, ich kenne Lea.",
+  "Jonas stolpert über seine eigenen Worte.",
+  "Alter, Jonas, pass auf!",
+  "Ich kann nicht, Nex. Ich falle!",
+  "Bruder, alles gut?",
+  "Ja, ja. Alles gut.",
+  "Okay, okay, ich geb's zu. Ich wollte dich bloßstellen, weil du mich bei der letzten Wette verraten hast.",
+  "Alter, das war echt mean. Aber ich gebe zu, ich hätte das gleiche gemacht.",
+  "Alles gut, Bruder.",
+  "Safe. Alles chill.",
+  "Alter, Jonas, du bist echt am Ende.",
+  "Quatsch, Nex. Ich hab alles unter Kontrolle.",
+  "Klar, deshalb zitterst du wie ein Blatt im Wind.",
+  "Chill, Leute. Das ist doch albern.",
+  "Albern? Jonas kann nicht mal \"Digga\" sagen!",
+  "Ich kann das, Nex. Ich kann das wirklich.",
+  "Dann sag es doch, Jonas. Einfach so.",
+  "Ich... ich kann nicht.",
+  "Warum nicht, Bruder? Was ist so schlimm an einem Wort?",
+  "Es ist nicht das Wort, es ist... alles.",
+  "Wer hätte gedacht, dass ein einfaches Wort so viel Chaos anrichten kann?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "nex",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "nex",
+  "jonas",
+  "erzaehler",
+  "jonas",
+  "can",
+  "jonas",
+  "lea",
+  "nex",
+  "jonas",
+  "lea",
+  "jonas",
+  "erzaehler",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "can",
+  "nex",
+  "jonas",
+  "lea",
+  "can",
+  "nex",
+  "jonas",
   "lea",
   "jonas",
   "can",
-  "nex",
   "jonas",
-  "nex",
-  "lea",
-  "can",
-  "can",
-  "nex",
-  "jonas",
-  "nex",
-  "lea",
-  "can",
-  "jonas",
-  "nex",
-  "can",
-  "lea",
-  "jonas",
-  "can",
-  "jonas",
-  "nex",
-  "jonas",
+  "erzaehler",
   "erzaehler"
  ],
  "orte": [
@@ -61,6 +85,9 @@
   "schulhof",
   "schulhof",
   "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
@@ -70,44 +97,65 @@
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer",
-  "klassenzimmer"
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
  ],
  "emotionen": [
   "neutral",
+  "aufgeregt",
   "wuetend",
   "aufgeregt",
-  "neutral",
+  "nervoes",
+  "laughs",
+  "aufgeregt",
+  "wuetend",
   "neutral",
   "nervoes",
   "neutral",
   "wuetend",
   "aufgeregt",
-  "neutral",
-  "neutral",
   "aufgeregt",
-  "neutral",
-  "wuetend",
-  "aufgeregt",
-  "neutral",
-  "wuetend",
   "nervoes",
+  "laughs",
+  "wuetend",
   "neutral",
   "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "laughs",
+  "laughs",
   "neutral",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
   "neutral",
+  "aufgeregt",
+  "nervoes",
+  "laughs",
   "wuetend",
-  "wuetend",
+  "neutral",
+  "nervoes",
   "neutral",
   "neutral"
  ],
@@ -115,29 +163,23 @@
   "Wette",
   "Digga",
   "Chaos",
-  "Jonas",
-  "Nex",
-  "Can",
-  "Lea",
-  "Schule"
+  "Schulhof",
+  "Unterricht",
+  "Provokation",
+  "Geständnis",
+  "Verzeihung"
  ],
  "hashtags": [
-  "#NEXUS",
-  "#Wette",
-  "#Chaos",
-  "#Schule",
-  "#Freunde",
-  "#TikTok",
-  "#Storytime",
-  "#Lachen"
+  "#DiggaDrama",
+  "#SchulhofChaos",
+  "#WetteGewonnen",
+  "#NexusStories"
  ],
- "titel": "Nex' Digga-Drama: Die Wette geht schief",
+ "titel": "Digga-Drama am Schulhof",
  "stimmung": "lustig",
- "beschreibung": "Nex nimmt eine Wette an, die sein ganzes Leben auf den Kopf stellt. Kann er einen Tag ohne \"Digga\" überstehen? Die Gruppe gerät in Chaos.",
- "pruef_fehler": [
-  "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
- ],
- "woerter": 263,
+ "beschreibung": "Jonas wettet, dass er einen Tag ohne \"Digga\" auskommt, doch das Chaos bricht aus. Wer steckt dahinter? Folge NEXUS für die ganze Story.",
+ "pruef_fehler": [],
+ "woerter": 256,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -147,14 +189,14 @@
  ],
  "idee": "Jonas wettet, dass er einen ganzen Tag lang nicht Digga sagt. Der Tag wird zur Hölle.",
  "kategorie": "Lustig und absurd",
- "plan": "WAHRHEIT: Jonas hat heimlich das Wort \"Digga\" aus allen Gesprächen der Gruppe entfernt, um Nex zu dem Wetteinsatz zu provozieren. Er wollte, dass Nex scheitert, um ihn zu demütigen.\n\nMOTIVE:\n- Nex: Will beweisen, dass er die Wette gewinnen kann, ohne zu wissen, dass Jonas sie manipuliert hat.\n- Jonas: Will Nex demütigen, um seine eigene Überlegenheit zu beweisen.\n- Can: Will den Frieden in der Gruppe bewahren und Jonas' Manipulation aufdecken.\n- Lea: Will das Drama genießen und verbreitet absichtlich Gerüchte, um die Situation anzuheizen.\n\nHOOK: \"Nex hat heute noch kein einziges 'Digga' gesagt – und das ist erst der Anfang der Hölle.\"\n\nKONFLIKT: Nex will die Wette gewinnen, während Jonas versucht, ihn zum Scheitern zu bringen. Nex steht sein Stolz und sein Ruf auf dem Spiel.\n\nHINWEISE:\n1. Jonas: \"Ich hab doch nur gesagt, dass es einfach sein würde.\"\n2. Lea: \"Alle sagen plötzlich 'Mann' und 'Alter' – wie komisch!\"\n\nFALSCHE_FAEHRTE: Man verdächtigt erst Lea, weil sie die Gerüchte verbreitet und die Situation anheizt. Es scheint, als würde sie Jonas unterstützen, um Chaos zu stiften.\n\nESKALATION: Nex beginnt, unter dem Druck zu leiden, als selbst seine Lehrer und Freunde das Wort \"Digga\" vermeiden. Die Situation wird absurder, als sogar ein Schulhund aufhört, auf \"Digga\" zu reagieren.\n\nWENDUNG: Can entdeckt zufällig, dass Jonas heimlich alle \"Digga\"-Ausdrücke in ihren Gesprächen gelöscht hat, um Nex zu sabotieren.\n\nAUFLOESUNG: Can: \"Jonas, ich hab deine Nachrichten gesehen – du hast alle 'Digga's rausgelöscht!\"\n\nENDE: Nex lacht und sagt: \"Okay, Jonas, du hast gewonnen. Aber nächste Wette mach ich mit dir – und ich lass dich nicht so einfach gewinnen.\" (Cliffhanger: Was plant Nex als nächstes?)\n\nSTIMMUNG: lustig\n\nORTE: schulhof, klassenzimmer",
+ "plan": "**WAHRHEIT:** Jonas hat heimlich mit Lea gewettet, dass er \"Digga\" nicht sagen kann. Sie hat ihn provoziert, um ihn bloßzustellen, weil er sie bei einer Wette zuvor verraten hat.\n\n**MOTIVE:**\n- Nex: Will Jonas helfen, weil er seinen besten Freund nicht leiden sehen will.\n- Jonas: Will die Wette gewinnen, weil er sein Image als Großmaul nicht verlieren will. Verbirgt, dass er Lea eigentlich nicht traut.\n- Can: Will den Frieden in der Gruppe wahren und schlichten.\n- Lea: Will Jonas bloßstellen, weil er sie bei einer Wette zuvor verraten hat. Verbirgt ihre Rachepläne.\n\n**HOOK:** Jonas sagt kein einziges \"Digga\" mehr – und das Chaos bricht aus.\n\n**KONFLIKT:** Jonas will die Wette gewinnen, um sein Image zu bewahren. Nex will Jonas helfen, Lea will Jonas bloßstellen.\n\n**HINWEISE:**\n1. Lea sagt: \"Ich wette, du schaffst nicht mal einen Tag ohne dein Lieblingswort.\"\n2. Jonas flüstert: \"Das ist eine Falle, ich kenne Lea.\"\n\n**FALSCHE_FAEHRTE:** Man denkt, Can hat Jonas reingelegt, weil er immer der Vernünftige ist und Jonas oft zügelt.\n\n**ESKALATION:**\n- Jonas kann nicht antworten, als Nex ihn \"Digga\" nennt.\n- Im Unterricht schreibt Jonas \"Digga\" 100 Mal auf, um sich abzulenken.\n- Auf dem Schulhof stolpert Jonas über seine eigenen Worte und fällt hin.\n\n**WENDUNG:** Lea gesteht, dass sie die Wette erfunden hat, um Jonas zu provozieren.\n\n**AUFLOESUNG:** Lea: \"Okay, okay, ich geb's zu. Ich wollte dich bloßstellen, weil du mich bei der letzten Wette verraten hast.\"\n\n**ENDE:** Jonas lacht und sagt: \"Digga, das war echt mean. Aber ich gebe zu, ich hätte das gleiche gemacht.\" Alle lachen und verzeihen sich.\n\n**STIMMUNG:** lustig\n\n**ORTE:** schulhof, klassenzimmer",
  "versuch": 1,
- "dauer_s": 988.2,
+ "dauer_s": 1177.2,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 263.1,
-  "dialog_s": 295.5,
-  "lektorat_s": 275.1,
+  "plan_s": 259.5,
+  "dialog_s": 395.9,
+  "lektorat_s": 391.9,
   "wiederholungen_entfernt": 0,
   "erweitert": true
  },
@@ -162,262 +204,244 @@
  "bewertungen": [
   {
    "noten": {
-    "hook": 2,
+    "hook": 6,
     "logik": 4,
-    "figuren": 5,
-    "konflikt": 6,
-    "dialog": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 2,
     "wendung": 3,
     "ende": 6,
     "straffheit": 5
    },
-   "gesamt": 4.2,
+   "gesamt": 4.78,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 3,
+    "hook": 6,
     "logik": 5,
-    "figuren": 5,
-    "konflikt": 6,
-    "dialog": 6,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
     "wendung": 3,
     "ende": 6,
-    "straffheit": 6
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas du hast“",
-    "dialog −1 (Code-Prüfung): Slang in 10 von 24 Zeilen – wirkt aufgesetzt",
-    "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
-    "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): 3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich kann nicht“",
+    "dialog −1 (Code-Prüfung): Slang in 17 von 33 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „chill“ 3-mal – wirkt wie Füllwort"
    ],
-   "code_fehler": [
-    "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
-   ],
+   "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „jonas du hast“"
+     "problem": "3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich kann nicht“"
     },
     {
      "kriterium": "dialog",
-     "problem": "Slang in 10 von 24 Zeilen – wirkt aufgesetzt"
+     "problem": "Slang in 17 von 33 Zeilen – wirkt aufgesetzt"
     },
     {
      "kriterium": "dialog",
-     "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+     "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
     },
     {
-     "kriterium": "hook",
-     "problem": "Hook zu lang (16 Wörter)"
+     "kriterium": "dialog",
+     "problem": "„chill“ 3-mal – wirkt wie Füllwort"
     }
    ],
    "maengel": [
     {
-     "zeile": 1,
-     "zitat": "Nex hat heute noch kein einziges 'Digga' gesagt",
-     "kriterium": "hook",
-     "problem": "Die Einführung der Geschichte ist langweilig und uninteressant.",
+     "zeile": 3,
+     "zitat": "Alter, Jonas, was ist los mit dir?",
+     "kriterium": "dialog",
+     "problem": "Die Frage von Nex an Jonas ist zu direkt und passt nicht zum Tonfall von Teenagern.",
      "schwere": "mittel"
     },
     {
-     "zeile": 11,
-     "zitat": "Jonas, du hast alle 'Digga's aus euren Chats gelöscht",
+     "zeile": 23,
+     "zitat": "Okay, okay, ich geb's zu. Ich wollte dich bloßstellen, weil du mich bei der letzten Wette verraten hast.",
      "kriterium": "logik",
-     "problem": "Es ist unklar, wie Jonas alle 'Digga's aus den Chats gelöscht hat.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 25,
-     "zitat": "Fair? Du hast die Wette angenommen, Nex. Das ist dein Problem.",
-     "kriterium": "figuren",
-     "problem": "Jonas' Verhalten ist unlogisch und unsympathisch.",
+     "problem": "Der Grund für Leas Provokation wird erst spät offenbart und erscheint unlogisch im Vergleich zu ihrem vorherigen Verhalten.",
      "schwere": "mittel"
     }
    ],
-   "maengel_unbelegt": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 11,
+     "zitat": "Chill, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Can's Antwort ist zu kurz und passt nicht zum Kontext der Szene.",
+     "schwere": "leicht"
+    }
+   ],
    "verstaendnis": {
-    "was_ist_passiert": "Nex hat Schwierigkeiten, sich an eine neue Sprache anzupassen.",
-    "wer_ist_verantwortlich": "unklar",
+    "was_ist_passiert": "Jonas' Versuch, kein 'Digga' mehr zu sagen, führt zu Chaos und Konflikten.",
+    "wer_ist_verantwortlich": "Jonas",
     "motiv": "unklar",
     "wendung": "keine",
-    "offene_fragen": [
-     "Wer hat Nex sabotiert?",
-     "Was hat Jonas damit zu tun?"
-    ]
+    "offene_fragen": []
    },
-   "zusammenfassung": "Nex hat Schwierigkeiten, sich an eine neue Sprache anzupassen, was zu Konflikten mit seinen Freunden führt. Jonas wird verdächtigt, Nex zu sabotieren, und Can versucht, die Wahrheit herauszufinden.",
+   "zusammenfassung": "Jonas' Entscheidung, kein 'Digga' mehr zu sagen, löst Chaos aus. Er gerät unter Druck, das Wort zu sagen, und gibt schließlich zu, dass er es nicht kann. Lea gibt zu, dass sie ihn nur provozieren wollte.",
    "anweisungen": [
-    "Zeile 1: Füge eine interessantere Einführung hinzu, um das Interesse der Zuschauer zu wecken.",
-    "Zeile 11: Kläre auf, wie Jonas die 'Digga's aus den Chats gelöscht hat, um die Logik der Geschichte zu verbessern.",
-    "Zeile 25: Passe Jonas' Verhalten an, um es logischer und sympathischer zu gestalten.",
-    "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
-    "Entscheide, wer Nex sabotiert hat, und füge dies der Geschichte hinzu, um die offenen Fragen zu beantworten."
+    "Entscheide dich für ein klareres Motiv für Jonas' Entscheidung, kein 'Digga' mehr zu sagen.",
+    "Entwickle den Konflikt zwischen Jonas und den anderen Figuren langsamer und organischer.",
+    "Passe den Dialog an, um natürlicher und typischer für Teenager zu klingen.",
+    "Kläre Leas Motiv für ihre Provokation frühzeitig auf, um die Logik der Geschichte zu verbessern.",
+    "Füge eine überraschende Wendung hinzu, um das Ende interessanter zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 215.9
+   "dauer_s": 224.6
   },
   {
    "noten": {
-    "hook": 2,
+    "hook": 4,
     "logik": 4,
-    "figuren": 5,
-    "konflikt": 6,
-    "dialog": 2,
-    "wendung": 6,
-    "ende": 3,
-    "straffheit": 4
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 1,
+    "wendung": 5,
+    "ende": 4,
+    "straffheit": 3
    },
-   "gesamt": 3.98,
+   "gesamt": 3.66,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 3,
+    "hook": 4,
     "logik": 4,
-    "figuren": 5,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 6,
-    "ende": 3,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 3,
+    "wendung": 5,
+    "ende": 4,
     "straffheit": 5
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas du hast“",
-    "dialog −1 (Code-Prüfung): Slang in 10 von 24 Zeilen – wirkt aufgesetzt",
-    "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
-    "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+    "straffheit −1 (Code-Prüfung): 3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich kann nicht“",
+    "dialog −1 (Code-Prüfung): Slang in 17 von 33 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
    ],
-   "code_fehler": [
-    "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
-   ],
+   "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „jonas du hast“"
+     "problem": "3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich kann nicht“"
     },
     {
      "kriterium": "dialog",
-     "problem": "Slang in 10 von 24 Zeilen – wirkt aufgesetzt"
+     "problem": "Slang in 17 von 33 Zeilen – wirkt aufgesetzt"
     },
     {
      "kriterium": "dialog",
-     "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+     "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
     },
     {
-     "kriterium": "hook",
-     "problem": "Hook zu lang (16 Wörter)"
+     "kriterium": "dialog",
+     "problem": "„chill“ 3-mal – wirkt wie Füllwort"
     }
    ],
    "maengel": [
     {
-     "zeile": 0,
-     "zitat": "Nex hat heute noch kein einziges 'Digga' gesagt",
-     "kriterium": "hook",
-     "problem": "Der Einstieg ist schwach und wenig fesselnd. 'Digga' als Auslöser wirkt konstruiert.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 1,
-     "zitat": "Was ist denn los, Bruder?",
+     "zeile": 2,
+     "Zitat": "Alter, Jonas, was ist los mit dir?",
      "kriterium": "dialog",
-     "problem": "Der Dialog wirkt unnatürlich und überladen mit Slang. Es wirkt, als würde man Slang erzwingen.",
+     "problem": "Der Dialog wirkt unnatürlich und repetitiv. Die Anrede 'Alter' wird zu oft verwendet.",
      "schwere": "mittel"
     },
     {
      "zeile": 3,
-     "zitat": "Ja, wild! Alle sagen plötzlich 'Mann' und 'Alter'",
-     "kriterium": "logik",
-     "problem": "Die plötzliche Veränderung der Sprache wirkt unglaubwürdig und unlogisch. Warum ändern alle plötzlich ihre Sprache?",
+     "Zitat": "Nichts, Bruder. Alles easy.",
+     "kriterium": "dialog",
+     "problem": "Wie bei Zeile 2 wirkt der Dialog unnatürlich und repetitiv. Die Anrede 'Bruder' wird zu oft verwendet.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich kann nicht, Leute.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Verhalten wirkt inkonsistent und unmotiviert. Seine plötzliche Blockade und die wiederholte Aussage 'Ich kann nicht' sind nicht überzeugend.",
      "schwere": "schwer"
     },
     {
-     "zeile": 6,
-     "zitat": "Even Lehrer, Digga... äh, also... Mann",
-     "kriterium": "figuren",
-     "problem": "Nex' Zögern und die falsche Verwendung von Slang wirken unauthentisch und widersprechen seiner Beschreibung als 'witzig'.",
+     "zeile": 16,
+     "Zitat": "Wild, oder? Ich wette, du schaffst nicht mal einen Tag ohne dein Lieblingswort.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell. Leas Aussage ist vorhersehbar.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Alter, Jonas, du bist echt am Ende.",
+     "kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von 'Alter' macht den Dialog eintönig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Albern? Jonas kann nicht mal \"Digga\" sagen!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt ist schwach und wenig überzeugend. Die Situation ist trivial und wenig dramatisch.",
      "schwere": "mittel"
     },
     {
-     "zeile": 7,
-     "zitat": "Nex, du schaffst das schon. Oder gibst du schon auf?",
-     "kriterium": "dialog",
-     "problem": "Der Dialog ist klischeehaft und wenig originell. Jonas' Kommentar ist unnötig provokativ.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 9,
-     "zitat": "Der Hund reagiert auch nicht mehr auf 'Digga'! Komplett lost!",
-     "kriterium": "straffheit",
-     "problem": "Die Szene mit dem Hund ist irrelevant und lenkt von der Handlung ab.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 11,
-     "zitat": "Jonas, du hast alle 'Digga's aus euren Chats gelöscht",
+     "zeile": 36,
+     "Zitat": "Es ist nicht das Wort, es ist... alles.",
      "kriterium": "logik",
-     "problem": "Es ist unklar, warum Jonas das tun sollte, um Nex zu sabotieren. Was ist das Ziel?",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 15,
-     "zitat": "Leute, ich glaub, Jonas hat Nex reingelegt! Das ist ja krass!",
-     "kriterium": "dialog",
-     "problem": "Leas Ausruf ist übertrieben und wirkt unnatürlich.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 23,
-     "zitat": "Das sind nur Witze, Mann! Regt euch nicht so auf!",
-     "kriterium": "dialog",
-     "problem": "Jonas' Antwort wirkt unaufrichtig und wenig überzeugend.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 26,
-     "zitat": "Was plant Nex als nächstes? Folg NEXUS",
-     "kriterium": "ende",
-     "problem": "Das Ende ist abrupt und lässt den Zuschauer mit einer Frage zurück, die nicht wirklich spannend ist. Es ist ein Cliffhanger ohne Substanz.",
-     "schwere": "mittel"
+     "problem": "Diese Aussage ist vage und unbefriedigend. Sie erklärt nicht, warum Jonas plötzlich kein 'Digga' mehr sagen kann.",
+     "schwere": "schwer"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat alle 'Digga's aus den Chats gelöscht, um Nex zu sabotieren.",
-    "wer_ist_verantwortlich": "Jonas",
-    "motiv": "Eine Wette, die Nex nicht gewinnen sollte.",
-    "wendung": "Can findet heraus, dass Jonas die 'Digga's gelöscht hat.",
+    "was_ist_passiert": "Jonas kann plötzlich kein 'Digga' mehr sagen, was zu einem Streit und peinlichen Situationen führt.",
+    "wer_ist_verantwortlich": "Lea hat die Situation inszeniert.",
+    "motiv": "Lea wollte Jonas bloßstellen, weil er sie bei einer Wette verraten hat.",
+    "wendung": "Lea gesteht, dass sie Jonas bloßstellen wollte.",
     "offene_fragen": [
-     "Was war die ursprüngliche Wette?",
-     "Warum sollte Nex die Wette verlieren?",
-     "Was plant Nex als Nächstes?"
+     "Warum kann Jonas plötzlich kein 'Digga' mehr sagen? Was steckt wirklich hinter seiner Blockade?"
     ]
    },
-   "zusammenfassung": "Nex bemerkt, dass sich die Sprache in seinem Umfeld plötzlich ändert. Jonas gesteht, alle 'Digga's aus den Chats gelöscht zu haben, um Nex zu sabotieren. Nex plant eine Gegenmaßnahme, um Jonas zurückzupacken.",
+   "zusammenfassung": "Jonas weigert sich plötzlich, das Wort \"Digga\" zu sagen, was zu Verwirrung und Frustration bei seinen Freunden Nex, Lea und Can führt. Die Situation eskaliert im Unterricht, und Jonas stolpert über seine eigenen Worte. Schließlich stellt sich heraus, dass Lea die Situation inszeniert hat, um Jonas zu bloßstellen, nachdem er sie bei einer Wette verraten hat.",
    "anweisungen": [
-    "Zeile 0: Schreibe einen fesselnden Einstieg, der die Aufmerksamkeit des Zuschauers sofort gewinnt. Vermeide den Fokus auf 'Digga' als Auslöser.",
-    "Zeile 3: Erkläre die plötzliche Sprachveränderung auf logische Weise. Vielleicht ein Trend, ein Virus, eine Challenge – etwas, das plausibel ist.",
-    "Zeile 6: Überarbeite Nex' Dialog, um ihn authentischer und witziger zu gestalten. Vermeide die Zögerlichkeit und die falsche Verwendung von Slang.",
-    "Zeile 11: Gib einen klaren Grund an, warum Jonas Nex sabotieren will. Was ist das Ziel der Wette?",
-    "Zeile 26: Entwickle ein spannenderes Ende, das eine konkrete Handlung von Nex zeigt und den Zuschauer wirklich neugierig auf die nächste Folge macht. Vermeide den generischen Cliffhanger."
+    "Zeile 2-3: Überarbeite den Dialog, um die wiederholte Verwendung von 'Alter' und 'Bruder' zu vermeiden. Verwende natürlichere Ausdrücke.",
+    "Zeile 12: Gib Jonas einen glaubwürdigen Grund für seine Blockade. Was steckt wirklich hinter seiner Angst, das Wort 'Digga' zu sagen?",
+    "Zeile 36: Ersetze die vage Aussage 'Es ist nicht das Wort, es ist... alles' durch eine konkrete Erklärung. Was genau ist das Problem?",
+    "Zeile 16: Überarbeite Leas Aussage, um sie weniger klischeehaft und überraschender zu gestalten.",
+    "Zeile 31: Steigere den Konflikt, indem du die Konsequenzen von Jonas' Blockade verdeutlichst.",
+    "Zeile 18: Füge eine kurze Szene hinzu, die zeigt, wie Jonas versucht, das Wort 'Digga' zu sagen, um seine innere Zerrissenheit zu verdeutlichen."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 395.9
+   "dauer_s": 370.7
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 2.0,
+   "hook": 5.0,
    "logik": 4.0,
    "figuren": 5.0,
-   "konflikt": 6.0,
-   "dialog": 3.0,
-   "wendung": 4.5,
-   "ende": 4.5,
-   "straffheit": 4.5
+   "konflikt": 5.0,
+   "dialog": 1.5,
+   "wendung": 4.0,
+   "ende": 5.0,
+   "straffheit": 4.0
   },
-  "gesamt": 4.09,
+  "gesamt": 4.22,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -425,401 +449,358 @@
   "einzeln": [
    {
     "noten": {
-     "hook": 2,
+     "hook": 6,
      "logik": 4,
-     "figuren": 5,
-     "konflikt": 6,
-     "dialog": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 2,
      "wendung": 3,
      "ende": 6,
      "straffheit": 5
     },
-    "gesamt": 4.2,
+    "gesamt": 4.78,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 3,
+     "hook": 6,
      "logik": 5,
-     "figuren": 5,
-     "konflikt": 6,
-     "dialog": 6,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
      "wendung": 3,
      "ende": 6,
-     "straffheit": 6
+     "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas du hast“",
-     "dialog −1 (Code-Prüfung): Slang in 10 von 24 Zeilen – wirkt aufgesetzt",
-     "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
-     "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): 3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich kann nicht“",
+     "dialog −1 (Code-Prüfung): Slang in 17 von 33 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „chill“ 3-mal – wirkt wie Füllwort"
     ],
-    "code_fehler": [
-     "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
-    ],
+    "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „jonas du hast“"
+      "problem": "3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich kann nicht“"
      },
      {
       "kriterium": "dialog",
-      "problem": "Slang in 10 von 24 Zeilen – wirkt aufgesetzt"
+      "problem": "Slang in 17 von 33 Zeilen – wirkt aufgesetzt"
      },
      {
       "kriterium": "dialog",
-      "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+      "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
      },
      {
-      "kriterium": "hook",
-      "problem": "Hook zu lang (16 Wörter)"
+      "kriterium": "dialog",
+      "problem": "„chill“ 3-mal – wirkt wie Füllwort"
      }
     ],
     "maengel": [
      {
-      "zeile": 1,
-      "zitat": "Nex hat heute noch kein einziges 'Digga' gesagt",
-      "kriterium": "hook",
-      "problem": "Die Einführung der Geschichte ist langweilig und uninteressant.",
+      "zeile": 3,
+      "zitat": "Alter, Jonas, was ist los mit dir?",
+      "kriterium": "dialog",
+      "problem": "Die Frage von Nex an Jonas ist zu direkt und passt nicht zum Tonfall von Teenagern.",
       "schwere": "mittel"
      },
      {
-      "zeile": 11,
-      "zitat": "Jonas, du hast alle 'Digga's aus euren Chats gelöscht",
+      "zeile": 23,
+      "zitat": "Okay, okay, ich geb's zu. Ich wollte dich bloßstellen, weil du mich bei der letzten Wette verraten hast.",
       "kriterium": "logik",
-      "problem": "Es ist unklar, wie Jonas alle 'Digga's aus den Chats gelöscht hat.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 25,
-      "zitat": "Fair? Du hast die Wette angenommen, Nex. Das ist dein Problem.",
-      "kriterium": "figuren",
-      "problem": "Jonas' Verhalten ist unlogisch und unsympathisch.",
+      "problem": "Der Grund für Leas Provokation wird erst spät offenbart und erscheint unlogisch im Vergleich zu ihrem vorherigen Verhalten.",
       "schwere": "mittel"
      }
     ],
-    "maengel_unbelegt": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 11,
+      "zitat": "Chill, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Can's Antwort ist zu kurz und passt nicht zum Kontext der Szene.",
+      "schwere": "leicht"
+     }
+    ],
     "verstaendnis": {
-     "was_ist_passiert": "Nex hat Schwierigkeiten, sich an eine neue Sprache anzupassen.",
-     "wer_ist_verantwortlich": "unklar",
+     "was_ist_passiert": "Jonas' Versuch, kein 'Digga' mehr zu sagen, führt zu Chaos und Konflikten.",
+     "wer_ist_verantwortlich": "Jonas",
      "motiv": "unklar",
      "wendung": "keine",
-     "offene_fragen": [
-      "Wer hat Nex sabotiert?",
-      "Was hat Jonas damit zu tun?"
-     ]
+     "offene_fragen": []
     },
-    "zusammenfassung": "Nex hat Schwierigkeiten, sich an eine neue Sprache anzupassen, was zu Konflikten mit seinen Freunden führt. Jonas wird verdächtigt, Nex zu sabotieren, und Can versucht, die Wahrheit herauszufinden.",
+    "zusammenfassung": "Jonas' Entscheidung, kein 'Digga' mehr zu sagen, löst Chaos aus. Er gerät unter Druck, das Wort zu sagen, und gibt schließlich zu, dass er es nicht kann. Lea gibt zu, dass sie ihn nur provozieren wollte.",
     "anweisungen": [
-     "Zeile 1: Füge eine interessantere Einführung hinzu, um das Interesse der Zuschauer zu wecken.",
-     "Zeile 11: Kläre auf, wie Jonas die 'Digga's aus den Chats gelöscht hat, um die Logik der Geschichte zu verbessern.",
-     "Zeile 25: Passe Jonas' Verhalten an, um es logischer und sympathischer zu gestalten.",
-     "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
-     "Entscheide, wer Nex sabotiert hat, und füge dies der Geschichte hinzu, um die offenen Fragen zu beantworten."
+     "Entscheide dich für ein klareres Motiv für Jonas' Entscheidung, kein 'Digga' mehr zu sagen.",
+     "Entwickle den Konflikt zwischen Jonas und den anderen Figuren langsamer und organischer.",
+     "Passe den Dialog an, um natürlicher und typischer für Teenager zu klingen.",
+     "Kläre Leas Motiv für ihre Provokation frühzeitig auf, um die Logik der Geschichte zu verbessern.",
+     "Füge eine überraschende Wendung hinzu, um das Ende interessanter zu gestalten."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 215.9
+    "dauer_s": 224.6
    },
    {
     "noten": {
-     "hook": 2,
+     "hook": 4,
      "logik": 4,
-     "figuren": 5,
-     "konflikt": 6,
-     "dialog": 2,
-     "wendung": 6,
-     "ende": 3,
-     "straffheit": 4
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 1,
+     "wendung": 5,
+     "ende": 4,
+     "straffheit": 3
     },
-    "gesamt": 3.98,
+    "gesamt": 3.66,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 3,
+     "hook": 4,
      "logik": 4,
-     "figuren": 5,
-     "konflikt": 6,
-     "dialog": 4,
-     "wendung": 6,
-     "ende": 3,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 3,
+     "wendung": 5,
+     "ende": 4,
      "straffheit": 5
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas du hast“",
-     "dialog −1 (Code-Prüfung): Slang in 10 von 24 Zeilen – wirkt aufgesetzt",
-     "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
-     "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+     "straffheit −1 (Code-Prüfung): 3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich kann nicht“",
+     "dialog −1 (Code-Prüfung): Slang in 17 von 33 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
     ],
-    "code_fehler": [
-     "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
-    ],
+    "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „jonas du hast“"
+      "problem": "3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich kann nicht“"
      },
      {
       "kriterium": "dialog",
-      "problem": "Slang in 10 von 24 Zeilen – wirkt aufgesetzt"
+      "problem": "Slang in 17 von 33 Zeilen – wirkt aufgesetzt"
      },
      {
       "kriterium": "dialog",
-      "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+      "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
      },
      {
-      "kriterium": "hook",
-      "problem": "Hook zu lang (16 Wörter)"
+      "kriterium": "dialog",
+      "problem": "„chill“ 3-mal – wirkt wie Füllwort"
      }
     ],
     "maengel": [
      {
-      "zeile": 0,
-      "zitat": "Nex hat heute noch kein einziges 'Digga' gesagt",
-      "kriterium": "hook",
-      "problem": "Der Einstieg ist schwach und wenig fesselnd. 'Digga' als Auslöser wirkt konstruiert.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 1,
-      "zitat": "Was ist denn los, Bruder?",
+      "zeile": 2,
+      "Zitat": "Alter, Jonas, was ist los mit dir?",
       "kriterium": "dialog",
-      "problem": "Der Dialog wirkt unnatürlich und überladen mit Slang. Es wirkt, als würde man Slang erzwingen.",
+      "problem": "Der Dialog wirkt unnatürlich und repetitiv. Die Anrede 'Alter' wird zu oft verwendet.",
       "schwere": "mittel"
      },
      {
       "zeile": 3,
-      "zitat": "Ja, wild! Alle sagen plötzlich 'Mann' und 'Alter'",
-      "kriterium": "logik",
-      "problem": "Die plötzliche Veränderung der Sprache wirkt unglaubwürdig und unlogisch. Warum ändern alle plötzlich ihre Sprache?",
+      "Zitat": "Nichts, Bruder. Alles easy.",
+      "kriterium": "dialog",
+      "problem": "Wie bei Zeile 2 wirkt der Dialog unnatürlich und repetitiv. Die Anrede 'Bruder' wird zu oft verwendet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ich kann nicht, Leute.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Verhalten wirkt inkonsistent und unmotiviert. Seine plötzliche Blockade und die wiederholte Aussage 'Ich kann nicht' sind nicht überzeugend.",
       "schwere": "schwer"
      },
      {
-      "zeile": 6,
-      "zitat": "Even Lehrer, Digga... äh, also... Mann",
-      "kriterium": "figuren",
-      "problem": "Nex' Zögern und die falsche Verwendung von Slang wirken unauthentisch und widersprechen seiner Beschreibung als 'witzig'.",
+      "zeile": 16,
+      "Zitat": "Wild, oder? Ich wette, du schaffst nicht mal einen Tag ohne dein Lieblingswort.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig originell. Leas Aussage ist vorhersehbar.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Alter, Jonas, du bist echt am Ende.",
+      "kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von 'Alter' macht den Dialog eintönig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Albern? Jonas kann nicht mal \"Digga\" sagen!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt ist schwach und wenig überzeugend. Die Situation ist trivial und wenig dramatisch.",
       "schwere": "mittel"
      },
      {
-      "zeile": 7,
-      "zitat": "Nex, du schaffst das schon. Oder gibst du schon auf?",
-      "kriterium": "dialog",
-      "problem": "Der Dialog ist klischeehaft und wenig originell. Jonas' Kommentar ist unnötig provokativ.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 9,
-      "zitat": "Der Hund reagiert auch nicht mehr auf 'Digga'! Komplett lost!",
-      "kriterium": "straffheit",
-      "problem": "Die Szene mit dem Hund ist irrelevant und lenkt von der Handlung ab.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 11,
-      "zitat": "Jonas, du hast alle 'Digga's aus euren Chats gelöscht",
+      "zeile": 36,
+      "Zitat": "Es ist nicht das Wort, es ist... alles.",
       "kriterium": "logik",
-      "problem": "Es ist unklar, warum Jonas das tun sollte, um Nex zu sabotieren. Was ist das Ziel?",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 15,
-      "zitat": "Leute, ich glaub, Jonas hat Nex reingelegt! Das ist ja krass!",
-      "kriterium": "dialog",
-      "problem": "Leas Ausruf ist übertrieben und wirkt unnatürlich.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 23,
-      "zitat": "Das sind nur Witze, Mann! Regt euch nicht so auf!",
-      "kriterium": "dialog",
-      "problem": "Jonas' Antwort wirkt unaufrichtig und wenig überzeugend.",
-      "schwere": "leicht"
-     },
-     {
-      "zeile": 26,
-      "zitat": "Was plant Nex als nächstes? Folg NEXUS",
-      "kriterium": "ende",
-      "problem": "Das Ende ist abrupt und lässt den Zuschauer mit einer Frage zurück, die nicht wirklich spannend ist. Es ist ein Cliffhanger ohne Substanz.",
-      "schwere": "mittel"
+      "problem": "Diese Aussage ist vage und unbefriedigend. Sie erklärt nicht, warum Jonas plötzlich kein 'Digga' mehr sagen kann.",
+      "schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas hat alle 'Digga's aus den Chats gelöscht, um Nex zu sabotieren.",
-     "wer_ist_verantwortlich": "Jonas",
-     "motiv": "Eine Wette, die Nex nicht gewinnen sollte.",
-     "wendung": "Can findet heraus, dass Jonas die 'Digga's gelöscht hat.",
+     "was_ist_passiert": "Jonas kann plötzlich kein 'Digga' mehr sagen, was zu einem Streit und peinlichen Situationen führt.",
+     "wer_ist_verantwortlich": "Lea hat die Situation inszeniert.",
+     "motiv": "Lea wollte Jonas bloßstellen, weil er sie bei einer Wette verraten hat.",
+     "wendung": "Lea gesteht, dass sie Jonas bloßstellen wollte.",
      "offene_fragen": [
-      "Was war die ursprüngliche Wette?",
-      "Warum sollte Nex die Wette verlieren?",
-      "Was plant Nex als Nächstes?"
+      "Warum kann Jonas plötzlich kein 'Digga' mehr sagen? Was steckt wirklich hinter seiner Blockade?"
      ]
     },
-    "zusammenfassung": "Nex bemerkt, dass sich die Sprache in seinem Umfeld plötzlich ändert. Jonas gesteht, alle 'Digga's aus den Chats gelöscht zu haben, um Nex zu sabotieren. Nex plant eine Gegenmaßnahme, um Jonas zurückzupacken.",
+    "zusammenfassung": "Jonas weigert sich plötzlich, das Wort \"Digga\" zu sagen, was zu Verwirrung und Frustration bei seinen Freunden Nex, Lea und Can führt. Die Situation eskaliert im Unterricht, und Jonas stolpert über seine eigenen Worte. Schließlich stellt sich heraus, dass Lea die Situation inszeniert hat, um Jonas zu bloßstellen, nachdem er sie bei einer Wette verraten hat.",
     "anweisungen": [
-     "Zeile 0: Schreibe einen fesselnden Einstieg, der die Aufmerksamkeit des Zuschauers sofort gewinnt. Vermeide den Fokus auf 'Digga' als Auslöser.",
-     "Zeile 3: Erkläre die plötzliche Sprachveränderung auf logische Weise. Vielleicht ein Trend, ein Virus, eine Challenge – etwas, das plausibel ist.",
-     "Zeile 6: Überarbeite Nex' Dialog, um ihn authentischer und witziger zu gestalten. Vermeide die Zögerlichkeit und die falsche Verwendung von Slang.",
-     "Zeile 11: Gib einen klaren Grund an, warum Jonas Nex sabotieren will. Was ist das Ziel der Wette?",
-     "Zeile 26: Entwickle ein spannenderes Ende, das eine konkrete Handlung von Nex zeigt und den Zuschauer wirklich neugierig auf die nächste Folge macht. Vermeide den generischen Cliffhanger."
+     "Zeile 2-3: Überarbeite den Dialog, um die wiederholte Verwendung von 'Alter' und 'Bruder' zu vermeiden. Verwende natürlichere Ausdrücke.",
+     "Zeile 12: Gib Jonas einen glaubwürdigen Grund für seine Blockade. Was steckt wirklich hinter seiner Angst, das Wort 'Digga' zu sagen?",
+     "Zeile 36: Ersetze die vage Aussage 'Es ist nicht das Wort, es ist... alles' durch eine konkrete Erklärung. Was genau ist das Problem?",
+     "Zeile 16: Überarbeite Leas Aussage, um sie weniger klischeehaft und überraschender zu gestalten.",
+     "Zeile 31: Steigere den Konflikt, indem du die Konsequenzen von Jonas' Blockade verdeutlichst.",
+     "Zeile 18: Füge eine kurze Szene hinzu, die zeigt, wie Jonas versucht, das Wort 'Digga' zu sagen, um seine innere Zerrissenheit zu verdeutlichen."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 395.9
+    "dauer_s": 370.7
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.2",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.98",
-   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas du hast“",
-   "dialog −1 (Code-Prüfung): Slang in 10 von 24 Zeilen – wirkt aufgesetzt",
-   "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
-   "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas du hast“",
-   "dialog −1 (Code-Prüfung): Slang in 10 von 24 Zeilen – wirkt aufgesetzt",
-   "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
-   "hook −1 (Code-Prüfung): Hook zu lang (16 Wörter)"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.78",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.66",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): 3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich kann nicht“",
+   "dialog −1 (Code-Prüfung): Slang in 17 von 33 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „chill“ 3-mal – wirkt wie Füllwort",
+   "straffheit −1 (Code-Prüfung): 3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich kann nicht“",
+   "dialog −1 (Code-Prüfung): Slang in 17 von 33 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
   ],
-  "code_fehler": [
-   "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
-  ],
+  "code_fehler": [],
   "code_hinweise": [
    {
     "kriterium": "straffheit",
-    "problem": "Floskel wiederholt: „jonas du hast“"
+    "problem": "3 fast gleiche Zeilen, z. B. „Ich kann nicht, Leute. Ich kann nicht.“ / „Ich... ich kann nicht.“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich kann nicht“"
    },
    {
     "kriterium": "dialog",
-    "problem": "Slang in 10 von 24 Zeilen – wirkt aufgesetzt"
+    "problem": "Slang in 17 von 33 Zeilen – wirkt aufgesetzt"
    },
    {
     "kriterium": "dialog",
-    "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+    "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
    },
    {
-    "kriterium": "hook",
-    "problem": "Hook zu lang (16 Wörter)"
+    "kriterium": "dialog",
+    "problem": "„chill“ 3-mal – wirkt wie Füllwort"
    }
   ],
   "maengel": [
    {
-    "zeile": 1,
-    "zitat": "Nex hat heute noch kein einziges 'Digga' gesagt",
-    "kriterium": "hook",
-    "problem": "Die Einführung der Geschichte ist langweilig und uninteressant.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 11,
-    "zitat": "Jonas, du hast alle 'Digga's aus euren Chats gelöscht",
-    "kriterium": "logik",
-    "problem": "Es ist unklar, wie Jonas alle 'Digga's aus den Chats gelöscht hat.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 25,
-    "zitat": "Fair? Du hast die Wette angenommen, Nex. Das ist dein Problem.",
-    "kriterium": "figuren",
-    "problem": "Jonas' Verhalten ist unlogisch und unsympathisch.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 0,
-    "zitat": "Nex hat heute noch kein einziges 'Digga' gesagt",
-    "kriterium": "hook",
-    "problem": "Der Einstieg ist schwach und wenig fesselnd. 'Digga' als Auslöser wirkt konstruiert.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 1,
-    "zitat": "Was ist denn los, Bruder?",
+    "zeile": 3,
+    "zitat": "Alter, Jonas, was ist los mit dir?",
     "kriterium": "dialog",
-    "problem": "Der Dialog wirkt unnatürlich und überladen mit Slang. Es wirkt, als würde man Slang erzwingen.",
+    "problem": "Die Frage von Nex an Jonas ist zu direkt und passt nicht zum Tonfall von Teenagern.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Okay, okay, ich geb's zu. Ich wollte dich bloßstellen, weil du mich bei der letzten Wette verraten hast.",
+    "kriterium": "logik",
+    "problem": "Der Grund für Leas Provokation wird erst spät offenbart und erscheint unlogisch im Vergleich zu ihrem vorherigen Verhalten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Alter, Jonas, was ist los mit dir?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und repetitiv. Die Anrede 'Alter' wird zu oft verwendet.",
     "schwere": "mittel"
    },
    {
     "zeile": 3,
-    "zitat": "Ja, wild! Alle sagen plötzlich 'Mann' und 'Alter'",
-    "kriterium": "logik",
-    "problem": "Die plötzliche Veränderung der Sprache wirkt unglaubwürdig und unlogisch. Warum ändern alle plötzlich ihre Sprache?",
+    "Zitat": "Nichts, Bruder. Alles easy.",
+    "kriterium": "dialog",
+    "problem": "Wie bei Zeile 2 wirkt der Dialog unnatürlich und repetitiv. Die Anrede 'Bruder' wird zu oft verwendet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ich kann nicht, Leute.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Verhalten wirkt inkonsistent und unmotiviert. Seine plötzliche Blockade und die wiederholte Aussage 'Ich kann nicht' sind nicht überzeugend.",
     "schwere": "schwer"
    },
    {
-    "zeile": 6,
-    "zitat": "Even Lehrer, Digga... äh, also... Mann",
-    "kriterium": "figuren",
-    "problem": "Nex' Zögern und die falsche Verwendung von Slang wirken unauthentisch und widersprechen seiner Beschreibung als 'witzig'.",
+    "zeile": 16,
+    "Zitat": "Wild, oder? Ich wette, du schaffst nicht mal einen Tag ohne dein Lieblingswort.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig originell. Leas Aussage ist vorhersehbar.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Alter, Jonas, du bist echt am Ende.",
+    "kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von 'Alter' macht den Dialog eintönig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Albern? Jonas kann nicht mal \"Digga\" sagen!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt ist schwach und wenig überzeugend. Die Situation ist trivial und wenig dramatisch.",
     "schwere": "mittel"
    },
    {
-    "zeile": 7,
-    "zitat": "Nex, du schaffst das schon. Oder gibst du schon auf?",
-    "kriterium": "dialog",
-    "problem": "Der Dialog ist klischeehaft und wenig originell. Jonas' Kommentar ist unnötig provokativ.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 9,
-    "zitat": "Der Hund reagiert auch nicht mehr auf 'Digga'! Komplett lost!",
-    "kriterium": "straffheit",
-    "problem": "Die Szene mit dem Hund ist irrelevant und lenkt von der Handlung ab.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 11,
-    "zitat": "Jonas, du hast alle 'Digga's aus euren Chats gelöscht",
+    "zeile": 36,
+    "Zitat": "Es ist nicht das Wort, es ist... alles.",
     "kriterium": "logik",
-    "problem": "Es ist unklar, warum Jonas das tun sollte, um Nex zu sabotieren. Was ist das Ziel?",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 15,
-    "zitat": "Leute, ich glaub, Jonas hat Nex reingelegt! Das ist ja krass!",
-    "kriterium": "dialog",
-    "problem": "Leas Ausruf ist übertrieben und wirkt unnatürlich.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 23,
-    "zitat": "Das sind nur Witze, Mann! Regt euch nicht so auf!",
-    "kriterium": "dialog",
-    "problem": "Jonas' Antwort wirkt unaufrichtig und wenig überzeugend.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 26,
-    "zitat": "Was plant Nex als nächstes? Folg NEXUS",
-    "kriterium": "ende",
-    "problem": "Das Ende ist abrupt und lässt den Zuschauer mit einer Frage zurück, die nicht wirklich spannend ist. Es ist ein Cliffhanger ohne Substanz.",
-    "schwere": "mittel"
+    "problem": "Diese Aussage ist vage und unbefriedigend. Sie erklärt nicht, warum Jonas plötzlich kein 'Digga' mehr sagen kann.",
+    "schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Jonas hat alle 'Digga's aus den Chats gelöscht, um Nex zu sabotieren.",
-   "wer_ist_verantwortlich": "Jonas",
-   "motiv": "Eine Wette, die Nex nicht gewinnen sollte.",
-   "wendung": "Can findet heraus, dass Jonas die 'Digga's gelöscht hat.",
+   "was_ist_passiert": "Jonas kann plötzlich kein 'Digga' mehr sagen, was zu einem Streit und peinlichen Situationen führt.",
+   "wer_ist_verantwortlich": "Lea hat die Situation inszeniert.",
+   "motiv": "Lea wollte Jonas bloßstellen, weil er sie bei einer Wette verraten hat.",
+   "wendung": "Lea gesteht, dass sie Jonas bloßstellen wollte.",
    "offene_fragen": [
-    "Was war die ursprüngliche Wette?",
-    "Warum sollte Nex die Wette verlieren?",
-    "Was plant Nex als Nächstes?"
+    "Warum kann Jonas plötzlich kein 'Digga' mehr sagen? Was steckt wirklich hinter seiner Blockade?"
    ]
   },
-  "zusammenfassung": "Nex bemerkt, dass sich die Sprache in seinem Umfeld plötzlich ändert. Jonas gesteht, alle 'Digga's aus den Chats gelöscht zu haben, um Nex zu sabotieren. Nex plant eine Gegenmaßnahme, um Jonas zurückzupacken.",
+  "zusammenfassung": "Jonas weigert sich plötzlich, das Wort \"Digga\" zu sagen, was zu Verwirrung und Frustration bei seinen Freunden Nex, Lea und Can führt. Die Situation eskaliert im Unterricht, und Jonas stolpert über seine eigenen Worte. Schließlich stellt sich heraus, dass Lea die Situation inszeniert hat, um Jonas zu bloßstellen, nachdem er sie bei einer Wette verraten hat.",
   "anweisungen": [
-   "Zeile 1: Füge eine interessantere Einführung hinzu, um das Interesse der Zuschauer zu wecken.",
-   "Zeile 11: Kläre auf, wie Jonas die 'Digga's aus den Chats gelöscht hat, um die Logik der Geschichte zu verbessern.",
-   "Zeile 25: Passe Jonas' Verhalten an, um es logischer und sympathischer zu gestalten.",
-   "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
-   "Entscheide, wer Nex sabotiert hat, und füge dies der Geschichte hinzu, um die offenen Fragen zu beantworten.",
-   "Zeile 0: Schreibe einen fesselnden Einstieg, der die Aufmerksamkeit des Zuschauers sofort gewinnt. Vermeide den Fokus auf 'Digga' als Auslöser.",
-   "Zeile 3: Erkläre die plötzliche Sprachveränderung auf logische Weise. Vielleicht ein Trend, ein Virus, eine Challenge – etwas, das plausibel ist.",
-   "Zeile 6: Überarbeite Nex' Dialog, um ihn authentischer und witziger zu gestalten. Vermeide die Zögerlichkeit und die falsche Verwendung von Slang.",
-   "Zeile 11: Gib einen klaren Grund an, warum Jonas Nex sabotieren will. Was ist das Ziel der Wette?",
-   "Zeile 26: Entwickle ein spannenderes Ende, das eine konkrete Handlung von Nex zeigt und den Zuschauer wirklich neugierig auf die nächste Folge macht. Vermeide den generischen Cliffhanger."
+   "Entscheide dich für ein klareres Motiv für Jonas' Entscheidung, kein 'Digga' mehr zu sagen.",
+   "Entwickle den Konflikt zwischen Jonas und den anderen Figuren langsamer und organischer.",
+   "Passe den Dialog an, um natürlicher und typischer für Teenager zu klingen.",
+   "Kläre Leas Motiv für ihre Provokation frühzeitig auf, um die Logik der Geschichte zu verbessern.",
+   "Füge eine überraschende Wendung hinzu, um das Ende interessanter zu gestalten.",
+   "Zeile 2-3: Überarbeite den Dialog, um die wiederholte Verwendung von 'Alter' und 'Bruder' zu vermeiden. Verwende natürlichere Ausdrücke.",
+   "Zeile 12: Gib Jonas einen glaubwürdigen Grund für seine Blockade. Was steckt wirklich hinter seiner Angst, das Wort 'Digga' zu sagen?",
+   "Zeile 36: Ersetze die vage Aussage 'Es ist nicht das Wort, es ist... alles' durch eine konkrete Erklärung. Was genau ist das Problem?",
+   "Zeile 16: Überarbeite Leas Aussage, um sie weniger klischeehaft und überraschender zu gestalten.",
+   "Zeile 31: Steigere den Konflikt, indem du die Konsequenzen von Jonas' Blockade verdeutlichst.",
+   "Zeile 18: Füge eine kurze Szene hinzu, die zeigt, wie Jonas versucht, das Wort 'Digga' zu sagen, um seine innere Zerrissenheit zu verdeutlichen."
   ]
  },
- "werkstatt_lauf": "12"
+ "werkstatt_lauf": "14"
 }

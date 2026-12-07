@@ -1,58 +1,76 @@
 {
  "saetze": [
-  "Wir sitzen in der Penne fest – und keiner redet.",
-  "Mann, ich glaub es nicht, dass wir hier festsitzen.",
-  "Digga, das ist doch nicht normal. Warum sind wir hier?",
-  "Keine Ahnung, frag doch den Lehrer. Der hat uns reingesetzt.",
-  "Ich versteh das nicht. Ich hab doch nichts gemacht.",
-  "Klar, als ob ich das glauben würde. Du bist doch immer derjenige, der was anstellt.",
-  "Was? Ich? Jetzt warte mal. Ich hab nichts getan!",
-  "Ach nein? Und warum hast du dann meinen Block geklaut?",
-  "Ich hab nichts geklaut. Warum sollte ich das tun?",
-  "Weil du eifersüchtig bist, oder was? Erst klau ich dir Lisa weg, und jetzt das.",
-  "Lisa? Was hat Lisa damit zu tun?",
-  "Tu nicht so unschuldig. Ich weiß, dass du sauer bist.",
-  "Ich bin nicht sauer. Ich verstehe nur nicht, warum du mir die Schuld gibst.",
-  "Weil deine Hausaufgaben plötzlich alle top sind. Und dann dieses geheimnisvolle Grinsen.",
-  "Ich schwöre, ich hab nichts gemacht. Aber deine Hausaufgaben sind plötzlich besser.",
-  "Ich schaff das alleine, immer schon. Ich brauch keine Hilfe.",
-  "Und warum hast du dann meine Hausaufgaben in deinem Rucksack?",
-  "Das sind nicht deine Hausaufgaben. Woher hast du den überhaupt?",
-  "Ich hab sie gerade gesehen, als du auf Toilette warst. Das sind meine Aufgaben.",
-  "Okay, okay... Ich hab sie genommen. Ich hatte Angst, durchzufallen.",
-  "Und du gibst mir die Schuld? Warum, Jonas?",
-  "Es tut mir leid, Bruder. Ich wollte nicht, dass alle denken, ich bin ein Versager.",
-  "Du hättest einfach mit mir reden können.",
-  "Ich weiß. Kannst du mir verzeihen?",
-  "Ich weiß nicht, Jonas. Vielleicht.",
-  "Werden die beiden Freunde je wieder wie früher sein? Folg NEXUS für mehr Storys."
+  "Zwei Freunde, ein Raum – und ein Geheimnis, das alles ändert.",
+  "Digga, Jonas, was sollte das? Warum hast du mich verpetzt?",
+  "Ich weiß nicht, wovon du redest, Bruder.",
+  "Leute, chillen wir mal. Das bringt doch nichts.",
+  "Nichts? Ich sitze hier wegen dir, Jonas!",
+  "Ich habe keine Ahnung, was du meinst.",
+  "Okay, okay, lasst uns reden. Ich dachte, du wolltest nur nicht, dass jemand deinen Kram sieht, Jonas.",
+  "Was? Wer hat dir überhaupt erzählt, dass ich Nex verpetzt habe?",
+  "Das ist egal. Warum hast du es getan?",
+  "Ähm, Leute, der Hausmeister kommt! Wir müssen hier raus!",
+  "Verdammt, Robin, pass doch auf!",
+  "Ich kann nichts sehen! Es ist so dunkel hier.",
+  "Mein Projekt! Das darf nicht kaputtgehen!",
+  "Ohne Spaß jetzt? Was ist das überhaupt?",
+  "Ich kenne das Projekt, Jonas. Schon seit Wochen.",
+  "Was? Wie?",
+  "Ich finde es sogar cool. Aber warum hast du mich verraten?",
+  "Ich dachte, du verrätst mich, wenn du es weißt!",
+  "Also... ihr kennt euch schon länger?",
+  "Ja, und wir werden jetzt zusammen an dem Projekt arbeiten.",
+  "Echt? Das würdest du tun?",
+  "Klar, Bruder. Aber nur, wenn du versprichst, mich nie wieder zu verpetzen.",
+  "Deal.",
+  "Moment mal, ich verstehe das nicht. Warum habt ihr mir das nicht früher gesagt?",
+  "Weil du immer so nervös bist und alles ausplapperst, Robin!",
+  "Das stimmt nicht! Ich wollte nur helfen.",
+  "Okay, Leute, chillt mal. Wir sind alle in derselben Situation.",
+  "Ja, sorry, Robin. Das war uncool von mir.",
+  "Schon okay. Aber was machen wir jetzt? Der Hausmeister kommt gleich zurück.",
+  "Wir müssen hier raus, bevor er uns erwischt. Jonas, dein Projekt ist sicher, okay?",
+  "Danke, Nex. Das bedeutet mir echt viel.",
+  "Also, sind wir wieder Freunde?",
+  "Klar, Bruder. Aber wir müssen uns besser absprechen.",
+  "Absolut. Keine Geheimnisse mehr.",
+  "Könnt ihr euch vorstellen, was die drei als nächstes vorhaben? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "robin",
+  "jonas",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
   "jonas",
   "robin",
   "jonas",
   "robin",
+  "nex",
   "jonas",
   "robin",
+  "nex",
   "jonas",
   "robin",
+  "nex",
   "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
   "erzaehler"
  ],
  "orte": [
@@ -72,86 +90,106 @@
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof"
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
  ],
  "emotionen": [
   "neutral",
-  "wütend",
-  "nervoes",
+  "wuetend",
   "neutral",
   "nervoes",
-  "wütend",
-  "aufgeregt",
-  "wütend",
+  "wuetend",
+  "neutral",
   "nervoes",
-  "wütend",
-  "traurig",
-  "wütend",
   "aufgeregt",
   "neutral",
   "nervoes",
-  "wütend",
+  "aufgeregt",
   "nervoes",
-  "wütend",
+  "aufgeregt",
   "nervoes",
+  "neutral",
   "traurig",
+  "neutral",
   "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
   "traurig",
-  "traurig",
-  "traurig",
-  "traurig",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
-  "Freund",
-  "Lüge",
-  "Hausaufgaben",
   "Nachsitzen",
-  "Verrat",
-  "Vertrauen",
-  "Streit",
-  "Entschuldigung"
+  "Geheimnis",
+  "Projekt",
+  "Freundschaft",
+  "Hausmeister",
+  "Stadt",
+  "Nacht",
+  "Wahrheit"
  ],
  "hashtags": [
   "#Freundschaft",
-  "#Betrug",
-  "#Nachsitzen",
   "#Geheimnis",
-  "#Vertrauen",
-  "#Streit",
-  "#Schule",
-  "#Entschuldigung"
+  "#Nachsitzen",
+  "#Storytime",
+  "#TikTok",
+  "#NEXUS",
+  "#Jonas",
+  "#Nex"
  ],
- "titel": "Nachsitzen mit Folgen",
- "stimmung": "drama",
- "beschreibung": "Zwei Freunde streiten sich im Nachsitzen, bis ein schockierendes Geheimnis ans Licht kommt. Werden sie sich je wieder vertrauen?",
+ "titel": "Nachsitzen mit Nervenkitzel",
+ "stimmung": "emotional",
+ "beschreibung": "Zwei zerstrittene Freunde werden beim Nachsitzen zusammen eingesperrt und müssen endlich reden. Doch ein Geheimnis droht ihre Freundschaft zu zerstören.",
  "pruef_fehler": [],
- "woerter": 270,
+ "woerter": 300,
  "modus": "story",
  "besetzung": [
+  "nex",
   "jonas",
   "robin"
  ],
  "idee": "Zwei zerstrittene Freunde werden beim Nachsitzen zusammen eingesperrt und müssen endlich reden.",
  "kategorie": "Freundschaft",
- "plan": "WAHRHEIT: Jonas hat Robins Hausaufgaben gestohlen und als seine own Arbeit ausgegeben, weil er Angst hatte, durchzufallen.\n\nMOTIVE: Jonas will seine Noten retten und gibt Robin die Schuld, um sich zu schützen. Robin will Jonas vertrauen und versteht nicht, warum er ihn betrügt.\n\nHOOK: \"Wir sitzen in der Penne fest – und keiner redet.\"\n\nKONFLIKT: Jonas will seine Lüge aufrechterhalten, während Robin die Wahrheit herausfinden will und ihre Freundschaft retten.\n\nHINWEISE: Jonas erwähnt beiläufig, dass er \"immer alles alleine schafft\". Robin erinnert sich, dass Jonas' Hausaufgaben plötzlich besser wurden.\n\nFALSCHE_FAEHRTE: Robin denkt zuerst, Jonas sei sauer, weil er ihm ein Mädchen ausgespannt hat.\n\nESKALATION: Jonas wird aggressiver, als Robin nicht aufgibt. Robin wird immer aufgeregter und stürzt fast einen Stuhl um.\n\nWENDUNG: Robin findet die gestohlenen Hausaufgaben in Jonas' Rucksack.\n\nAUFLOESUNG: Robin: \"Das sind meine Hausaufgaben! Warum hast du sie gestohlen?\"\n\nENDE: Jonas gibt zu und entschuldigt sich. Robin nimmt die Entschuldigung an, aber die Spannung bleibt, ob ihre Freundschaft je wieder wie früher sein wird.\n\nSTIMMUNG: drama|spannung\n\nORTE: klassenzimmer|schulhof",
+ "plan": "**WAHRHEIT:** Jonas hat Nex beim Lehrer angeschwärzt, um selbst nicht nachsitzen zu müssen, weil er Angst hatte, sein Geheimprojekt zu verraten.\n\n**MOTIVE:**\n- **Nex:** Will Klarheit, warum Jonas ihn verraten hat. Verbirgt, dass er Jonas' Geheimnis schon lange kennt.\n- **Jonas:** Will nicht nachsitzen, um sein Geheimprojekt zu schützen. Verbirgt, dass er Nex absichtlich reingeritten hat.\n- **Robin:** Will Frieden stiften, ohne zu merken, dass er manipuliert wird. Verbirgt, dass er Jonas' Projekt fast zerstört hat.\n\n**HOOK:** \"Zwei Freunde, ein Raum – und ein Geheimnis, das alles ändert.\"\n\n**KONFLIKT:** Nex und Jonas wollen nicht miteinander reden, aber sie müssen die Wahrheit herausfinden, bevor der Hausmeister sie erwischt.\n\n**HINWEISE:**\n1. Robin: \"Ich dachte, du wolltest nur nicht, dass jemand deinen Kram sieht.\" (bezieht sich auf Jonas' Projekt)\n2. Jonas: \"Wer hat dir überhaupt erzählt, dass ich dich verpetzt habe?\" (zeigt seine Unsicherheit)\n\n**FALSCHE_FAEHRTE:** Robin wird verdächtigt, weil er so nervös ist und ständig zwischen den beiden hin- und herläuft.\n\n**ESKALATION:** Sie hören den Hausmeister kommen, Robin stolpert über Jonas' Projekt und zerstört es fast. Die Spannung steigt, als sie versuchen, das Chaos zu vertuschen.\n\n**WENDUNG:** Nex enthüllt, dass er Jonas' Geheimprojekt schon seit Wochen kennt und es sogar cool findet.\n\n**AUFLOESUNG:** Jonas: \"Ich dachte, du verrätst mich, wenn du es weißt!\" (in der Mitte, während sie das Projekt retten)\n\n**ENDE:** Die drei beschließen, gemeinsam an Jonas' Projekt weiterzuarbeiten, und Nex verspricht, niemandem davon zu erzählen. Robin ist erleichtert, dass er nicht der Böse war.\n\n**STIMMUNG:** emotional, lustig\n\n**ORTE:** klassenzimmer, stadt (nachts)",
  "versuch": 1,
- "dauer_s": 1360.0,
+ "dauer_s": 1608.1,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 256.6,
-  "dialog_s": 524.0,
-  "lektorat_s": 579.4,
-  "wiederholungen_entfernt": 0
+  "plan_s": 354.3,
+  "dialog_s": 555.2,
+  "lektorat_s": 493.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
  },
  "id": "c21042985e",
  "bewertungen": [
@@ -161,12 +199,12 @@
     "logik": 6,
     "figuren": 6,
     "konflikt": 6,
-    "dialog": 5,
+    "dialog": 4,
     "wendung": 3,
-    "ende": 5,
-    "straffheit": 5
+    "ende": 6,
+    "straffheit": 6
    },
-   "gesamt": 4.8,
+   "gesamt": 4.93,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
@@ -176,179 +214,187 @@
     "konflikt": 6,
     "dialog": 5,
     "wendung": 3,
-    "ende": 5,
-    "straffheit": 6
+    "ende": 6,
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „ich hab nichts“"
+     "problem": "Floskel wiederholt: „warum hast du“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
     }
    ],
    "maengel": [
     {
-     "zeile": 1,
-     "zitat": "Wir sitzen in der Penne fest – und keiner redet.",
+     "zeile": 2,
+     "zitat": "Zwei Freunde, ein Raum – und ein Geheimnis, das alles ändert.",
      "kriterium": "hook",
-     "problem": "Die Einleitung ist langweilig und uninteressant.",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
      "schwere": "mittel"
     },
     {
      "zeile": 10,
-     "zitat": "Ich hab nichts geklaut. Warum sollte ich das tun?",
+     "zitat": "Ähm, Leute, der Hausmeister kommt! Wir müssen hier raus!",
      "kriterium": "dialog",
-     "problem": "Der Dialog klingt nicht authentisch für 17-jährige Jungen.",
+     "problem": "Der Dialog von Robin klingt nicht authentisch für einen Teenager.",
      "schwere": "leicht"
     },
     {
-     "zeile": 24,
-     "zitat": "Kannst du mir verzeihen?",
-     "kriterium": "ende",
-     "problem": "Das Ende ist zu abrupt und es bleibt unklar, ob Robin Jonas verzeiht oder nicht.",
+     "zeile": 25,
+     "zitat": " Weil du immer so nervös bist und alles ausplapperst, Robin!",
+     "kriterium": "figuren",
+     "problem": "Jonas' Verhalten gegenüber Robin erscheint unfair und nicht im Einklang mit seinem Charakter.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat Robins Hausaufgaben genommen und ihn fälschlicherweise beschuldigt, seinen Block geklaut zu haben.",
+    "was_ist_passiert": "Jonas hat Nex verraten, was zu einem Konflikt führt.",
     "wer_ist_verantwortlich": "Jonas",
-    "motiv": "Angst durchzufallen",
+    "motiv": "Jonas dachte, Nex würde ihn verraten, wenn er von seinem Projekt erfährt.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Jonas und Robin sitzen in der Schule fest und Jonas beschuldigt Robin, seinen Block geklaut zu haben. Robin leugnet und Jonas gibt zu, dass er Robins Hausaufgaben genommen hat, weil er Angst hatte durchzufallen. Die beiden sind traurig und Robin weiß nicht, ob er Jonas verzeihen kann.",
+   "zusammenfassung": "Nex ist sauer auf Jonas, weil er ihn verraten hat. Robin versucht zu vermitteln. Jonas erklärt, warum er es getan hat, und die Freunde einigen sich, zusammenzuarbeiten. Sie müssen fliehen, bevor der Hausmeister sie erwischt.",
    "anweisungen": [
-    "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
-    "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Jungen zu klingen.",
-    "Das Ende sollte klarer gestaltet werden, um die Frage, ob Robin Jonas verzeiht oder nicht, zu beantworten.",
-    "Es wäre hilfreich, wenn die Motivationen der Charaktere klarer herausgearbeitet würden, um das Verständnis des Publikums zu erleichtern.",
-    "Es könnten mehr Konflikte zwischen den Charakteren eingebaut werden, um die Geschichte spannender zu gestalten."
+    "Bearbeite die Einleitung, um mehr Spannung und Neugierde zu erzeugen.",
+    "Passe den Dialog von Robin an, um ihn authentischer für Teenager zu gestalten.",
+    "Kläre Jonas' Verhalten gegenüber Robin auf, um seine Charakterentwicklung konsistenter zu gestalten.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+    "Streiche das feste Kanal-Outro aus der Bewertung, da es nicht das Ende der Geschichte ist."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 322.6
+   "dauer_s": 307.8
   },
   {
    "noten": {
     "hook": 4,
-    "logik": 5,
+    "logik": 6,
     "figuren": 5,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 3,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 7,
     "ende": 3,
     "straffheit": 5
    },
-   "gesamt": 4.32,
+   "gesamt": 4.9,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
     "hook": 4,
-    "logik": 5,
+    "logik": 6,
     "figuren": 5,
-    "konflikt": 6,
+    "konflikt": 5,
     "dialog": 4,
-    "wendung": 3,
+    "wendung": 7,
     "ende": 3,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "6 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
      "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „ich hab nichts“"
-    }
-   ],
-   "maengel": [],
-   "maengel_unbelegt": [
-    {
-     "zeile": 2,
-     "Zitat": "Mann, ich glaub es nicht, dass wir hier festsitzen.",
-     "Kriterium": "dialog",
-     "Problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Mann' und die Formulierung sind nicht authentisch für 17-Jährige.",
-     "Schwere": "mittel"
+     "problem": "Floskel wiederholt: „warum hast du“"
     },
     {
-     "zeile": 6,
-     "Zitat": "Du bist doch immer derjenige, der was anstellt.",
-     "Kriterium": "konflikt",
-     "Problem": "Die Anschuldigung kommt ohne Vorwarnung und wirkt unverdient. Es fehlt eine Grundlage für Jonas' Misstrauen.",
-     "Schwere": "mittel"
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Jonas, was sollte das?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist überstrapaziert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Leute, chillen wir mal.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist platt und unoriginell. 'Chillen wir mal' ist ein Klischee.",
+     "schwere": "leicht"
     },
     {
      "zeile": 10,
-     "Zitat": "Erst klau ich dir Lisa weg, und jetzt das.",
-     "Kriterium": "figuren",
-     "Problem": "Die Erwähnung von Lisa ist irrelevant und wirkt wie eine billige emotionale Manipulation. Es lenkt von dem eigentlichen Konflikt ab.",
-     "Schwere": "schwer"
+     "Zitat": "Ähm, Leute, der Hausmeister kommt!",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und unterbricht den Fluss des Dialogs. Die Information, dass der Hausmeister kommt, ist nicht dramatisch genug, um einen plötzlichen Stopp zu rechtfertigen.",
+     "schwere": "mittel"
     },
     {
-     "zeile": 14,
-     "Zitat": "Und dann dieses geheimnisvolle Grinsen.",
-     "Kriterium": "logik",
-     "Problem": "Das 'geheimnisvolle Grinsen' ist eine unbegründete Anschuldigung und macht Jonas unberechenbar und unglaubwürdig.",
-     "Schwere": "mittel"
-    },
-    {
-     "zeile": 16,
-     "Zitat": "Ich schaff das alleine, immer schon.",
-     "Kriterium": "figuren",
-     "Problem": "Diese Aussage ist ein Klischee und verstärkt das Bild von Jonas als unreifen, selbstherrlichen Charakter. Es fehlt eine Nuance.",
-     "Schwere": "leicht"
+     "zeile": 13,
+     "Zitat": "Mein Projekt! Das darf nicht kaputtgehen!",
+     "kriterium": "figuren",
+     "problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Es fehlt eine Erklärung, warum das Projekt so wichtig für ihn ist.",
+     "schwere": "mittel"
     },
     {
      "zeile": 25,
-     "Zitat": "Ich weiß nicht, Jonas. Vielleicht.",
-     "Kriterium": "ende",
-     "Problem": "Das Ende ist schwach und unbefriedigend. 'Vielleicht' lässt den Konflikt ungelöst und ohne klare Aussage zurück.",
-     "Schwere": "schwer"
+     "Zitat": "Weil du immer so nervös bist",
+     "kriterium": "konflikt",
+     "problem": "Die Beschuldigung ist vage und wenig überzeugend. Es fehlt eine konkrete Situation, die Jonas' Vorwurf stützt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 35,
+     "Zitat": "Könnt ihr euch vorstellen, was die drei als nächstes vorhaben?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder einen bleibenden Eindruck.",
+     "schwere": "schwer"
     }
    ],
+   "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat die Hausaufgaben von Robin kopiert und gibt ihm dann die Schuld, als er erwischt wird.",
-    "wer_ist_verantwortlich": "Jonas ist verantwortlich für das Kopieren der Hausaufgaben und das anschließende Schuldgeben.",
-    "motiv": "Jonas wollte nicht durchfallen und hatte Angst, als Versager abgestempelt zu werden.",
-    "wendung": "keine",
+    "was_ist_passiert": "Nex beschuldigt Jonas, ihn verpetzt zu haben, was zu einem Streit führt, der durch das Erscheinen des Hausmeisters unterbrochen wird. Sie retten Jonas' Projekt und versöhnen sich.",
+    "wer_ist_verantwortlich": "Jonas wird zunächst beschuldigt, Nex verpetzt zu haben, aber es stellt sich heraus, dass Nex selbst dachte, Jonas würde ihn verraten.",
+    "motiv": "Jonas dachte, Nex würde sein Projekt verraten, weshalb er ihn verpetzt haben soll. Nex wollte Jonas' Projekt schützen, aber war misstrauisch.",
+    "wendung": "Die Wendung ist, dass Nex dachte, Jonas würde ihn verraten, und Jonas dachte, Nex würde sein Projekt verraten. Es stellt sich heraus, dass beide sich gegenseitig misstrauten.",
     "offene_fragen": [
-     "Warum wurden Jonas und Robin überhaupt in der Penne festgesetzt?",
-     "Wer hat Jonas und Robin in der Penne festgesetzt?",
-     "Wie kam Robin an Jonas' Rucksack und seine Hausaufgaben?"
+     "Was genau ist Jonas' Projekt?",
+     "Warum hat Nex Jonas' Projekt schon so lange gekannt?"
     ]
    },
-   "zusammenfassung": "Zwei Freunde, Jonas und Robin, sitzen in einer ungewissen Situation fest und beschuldigen sich gegenseitig. Jonas wirft Robin Diebstahl vor, während Robin ihn für seine Probleme verantwortlich macht. Schließlich gesteht Jonas, die Hausaufgaben von Robin kopiert zu haben, um nicht durchzufallen, und entschuldigt sich, was zu einer unsicheren Aussicht auf eine Versöhnung führt.",
+   "zusammenfassung": "Drei Freunde geraten in einen Streit, nachdem Jonas Nex verpetzt haben soll. Als der Hausmeister auftaucht, müssen sie sich beeilen, um ein geheimes Projekt zu schützen. Am Ende versöhnen sie sich und beschließen, in Zukunft offener miteinander zu kommunizieren.",
    "anweisungen": [
-    "Zeile 2: Überarbeite den Dialog, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übertriebene Ausdrücke.",
-    "Zeile 6: Baue eine Szene ein, die Jonas' Misstrauen gegenüber Robin begründet, bevor er ihn beschuldigt.",
-    "Zeile 10: Entferne die Erwähnung von Lisa vollständig. Sie ist irrelevant und lenkt ab.",
-    "Zeile 14: Lass die Anschuldigung des 'geheimnisvollen Grinsens' fallen. Es ist unlogisch und macht Jonas unsympathisch.",
-    "Zeile 16: Zeige Jonas' Unsicherheit und Angst, nicht nur seine vermeintliche Stärke.",
-    "Zeile 25: Überarbeite das Ende, um eine klarere Aussage über die Zukunft der Freundschaft zu treffen. Vermeide das vage 'Vielleicht'."
+    "Zeile 2: Ersetze 'Digga, Jonas, was sollte das?' durch einen direkteren und weniger klischeehaften Vorwurf.",
+    "Zeile 10: Überdenke die Szene mit dem Hausmeister. Entweder die Ankunft des Hausmeisters dramatischer gestalten oder die Zeile ganz streichen und den Dialog fortsetzen.",
+    "Zeile 13: Gib Jonas' Projekt einen konkreten Zweck oder eine Bedeutung, um seine Reaktion glaubwürdiger zu machen.",
+    "Zeile 25: Konkretisiere Jonas' Vorwurf an Robin. Gib ein Beispiel für Robins Tollpatschigkeit.",
+    "Zeile 35: Ersetze das Outro durch eine kurze, prägnante Pointe oder einen Cliffhanger, der die Zuschauer neugierig auf die nächste Folge macht.",
+    "Überprüfe den gesamten Dialog auf Authentizität. Vermeide überstrapazierte Slangausdrücke und gestelzte Formulierungen."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 483.4
+   "dauer_s": 555.5
   }
  ],
  "bewertung": {
   "noten": {
    "hook": 3.5,
-   "logik": 5.5,
+   "logik": 6.0,
    "figuren": 5.5,
-   "konflikt": 6.0,
-   "dialog": 4.5,
-   "wendung": 3.0,
-   "ende": 4.0,
-   "straffheit": 5.0
+   "konflikt": 5.5,
+   "dialog": 3.5,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 5.5
   },
-  "gesamt": 4.56,
+  "gesamt": 4.91,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -360,12 +406,12 @@
      "logik": 6,
      "figuren": 6,
      "konflikt": 6,
-     "dialog": 5,
+     "dialog": 4,
      "wendung": 3,
-     "ende": 5,
-     "straffheit": 5
+     "ende": 6,
+     "straffheit": 6
     },
-    "gesamt": 4.8,
+    "gesamt": 4.93,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
@@ -375,229 +421,283 @@
      "konflikt": 6,
      "dialog": 5,
      "wendung": 3,
-     "ende": 5,
-     "straffheit": 6
+     "ende": 6,
+     "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „ich hab nichts“"
+      "problem": "Floskel wiederholt: „warum hast du“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
      }
     ],
     "maengel": [
      {
-      "zeile": 1,
-      "zitat": "Wir sitzen in der Penne fest – und keiner redet.",
+      "zeile": 2,
+      "zitat": "Zwei Freunde, ein Raum – und ein Geheimnis, das alles ändert.",
       "kriterium": "hook",
-      "problem": "Die Einleitung ist langweilig und uninteressant.",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
       "schwere": "mittel"
      },
      {
       "zeile": 10,
-      "zitat": "Ich hab nichts geklaut. Warum sollte ich das tun?",
+      "zitat": "Ähm, Leute, der Hausmeister kommt! Wir müssen hier raus!",
       "kriterium": "dialog",
-      "problem": "Der Dialog klingt nicht authentisch für 17-jährige Jungen.",
+      "problem": "Der Dialog von Robin klingt nicht authentisch für einen Teenager.",
       "schwere": "leicht"
      },
      {
-      "zeile": 24,
-      "zitat": "Kannst du mir verzeihen?",
-      "kriterium": "ende",
-      "problem": "Das Ende ist zu abrupt und es bleibt unklar, ob Robin Jonas verzeiht oder nicht.",
+      "zeile": 25,
+      "zitat": " Weil du immer so nervös bist und alles ausplapperst, Robin!",
+      "kriterium": "figuren",
+      "problem": "Jonas' Verhalten gegenüber Robin erscheint unfair und nicht im Einklang mit seinem Charakter.",
       "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas hat Robins Hausaufgaben genommen und ihn fälschlicherweise beschuldigt, seinen Block geklaut zu haben.",
+     "was_ist_passiert": "Jonas hat Nex verraten, was zu einem Konflikt führt.",
      "wer_ist_verantwortlich": "Jonas",
-     "motiv": "Angst durchzufallen",
+     "motiv": "Jonas dachte, Nex würde ihn verraten, wenn er von seinem Projekt erfährt.",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Jonas und Robin sitzen in der Schule fest und Jonas beschuldigt Robin, seinen Block geklaut zu haben. Robin leugnet und Jonas gibt zu, dass er Robins Hausaufgaben genommen hat, weil er Angst hatte durchzufallen. Die beiden sind traurig und Robin weiß nicht, ob er Jonas verzeihen kann.",
+    "zusammenfassung": "Nex ist sauer auf Jonas, weil er ihn verraten hat. Robin versucht zu vermitteln. Jonas erklärt, warum er es getan hat, und die Freunde einigen sich, zusammenzuarbeiten. Sie müssen fliehen, bevor der Hausmeister sie erwischt.",
     "anweisungen": [
-     "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
-     "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Jungen zu klingen.",
-     "Das Ende sollte klarer gestaltet werden, um die Frage, ob Robin Jonas verzeiht oder nicht, zu beantworten.",
-     "Es wäre hilfreich, wenn die Motivationen der Charaktere klarer herausgearbeitet würden, um das Verständnis des Publikums zu erleichtern.",
-     "Es könnten mehr Konflikte zwischen den Charakteren eingebaut werden, um die Geschichte spannender zu gestalten."
+     "Bearbeite die Einleitung, um mehr Spannung und Neugierde zu erzeugen.",
+     "Passe den Dialog von Robin an, um ihn authentischer für Teenager zu gestalten.",
+     "Kläre Jonas' Verhalten gegenüber Robin auf, um seine Charakterentwicklung konsistenter zu gestalten.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+     "Streiche das feste Kanal-Outro aus der Bewertung, da es nicht das Ende der Geschichte ist."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 322.6
+    "dauer_s": 307.8
    },
    {
     "noten": {
      "hook": 4,
-     "logik": 5,
+     "logik": 6,
      "figuren": 5,
-     "konflikt": 6,
-     "dialog": 4,
-     "wendung": 3,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 7,
      "ende": 3,
      "straffheit": 5
     },
-    "gesamt": 4.32,
+    "gesamt": 4.9,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
      "hook": 4,
-     "logik": 5,
+     "logik": 6,
      "figuren": 5,
-     "konflikt": 6,
+     "konflikt": 5,
      "dialog": 4,
-     "wendung": 3,
+     "wendung": 7,
      "ende": 3,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "6 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „ich hab nichts“"
-     }
-    ],
-    "maengel": [],
-    "maengel_unbelegt": [
-     {
-      "zeile": 2,
-      "Zitat": "Mann, ich glaub es nicht, dass wir hier festsitzen.",
-      "Kriterium": "dialog",
-      "Problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Mann' und die Formulierung sind nicht authentisch für 17-Jährige.",
-      "Schwere": "mittel"
+      "problem": "Floskel wiederholt: „warum hast du“"
      },
      {
-      "zeile": 6,
-      "Zitat": "Du bist doch immer derjenige, der was anstellt.",
-      "Kriterium": "konflikt",
-      "Problem": "Die Anschuldigung kommt ohne Vorwarnung und wirkt unverdient. Es fehlt eine Grundlage für Jonas' Misstrauen.",
-      "Schwere": "mittel"
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Jonas, was sollte das?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist überstrapaziert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Leute, chillen wir mal.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist platt und unoriginell. 'Chillen wir mal' ist ein Klischee.",
+      "schwere": "leicht"
      },
      {
       "zeile": 10,
-      "Zitat": "Erst klau ich dir Lisa weg, und jetzt das.",
-      "Kriterium": "figuren",
-      "Problem": "Die Erwähnung von Lisa ist irrelevant und wirkt wie eine billige emotionale Manipulation. Es lenkt von dem eigentlichen Konflikt ab.",
-      "Schwere": "schwer"
+      "Zitat": "Ähm, Leute, der Hausmeister kommt!",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und unterbricht den Fluss des Dialogs. Die Information, dass der Hausmeister kommt, ist nicht dramatisch genug, um einen plötzlichen Stopp zu rechtfertigen.",
+      "schwere": "mittel"
      },
      {
-      "zeile": 14,
-      "Zitat": "Und dann dieses geheimnisvolle Grinsen.",
-      "Kriterium": "logik",
-      "Problem": "Das 'geheimnisvolle Grinsen' ist eine unbegründete Anschuldigung und macht Jonas unberechenbar und unglaubwürdig.",
-      "Schwere": "mittel"
-     },
-     {
-      "zeile": 16,
-      "Zitat": "Ich schaff das alleine, immer schon.",
-      "Kriterium": "figuren",
-      "Problem": "Diese Aussage ist ein Klischee und verstärkt das Bild von Jonas als unreifen, selbstherrlichen Charakter. Es fehlt eine Nuance.",
-      "Schwere": "leicht"
+      "zeile": 13,
+      "Zitat": "Mein Projekt! Das darf nicht kaputtgehen!",
+      "kriterium": "figuren",
+      "problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Es fehlt eine Erklärung, warum das Projekt so wichtig für ihn ist.",
+      "schwere": "mittel"
      },
      {
       "zeile": 25,
-      "Zitat": "Ich weiß nicht, Jonas. Vielleicht.",
-      "Kriterium": "ende",
-      "Problem": "Das Ende ist schwach und unbefriedigend. 'Vielleicht' lässt den Konflikt ungelöst und ohne klare Aussage zurück.",
-      "Schwere": "schwer"
+      "Zitat": "Weil du immer so nervös bist",
+      "kriterium": "konflikt",
+      "problem": "Die Beschuldigung ist vage und wenig überzeugend. Es fehlt eine konkrete Situation, die Jonas' Vorwurf stützt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 35,
+      "Zitat": "Könnt ihr euch vorstellen, was die drei als nächstes vorhaben?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder einen bleibenden Eindruck.",
+      "schwere": "schwer"
      }
     ],
+    "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas hat die Hausaufgaben von Robin kopiert und gibt ihm dann die Schuld, als er erwischt wird.",
-     "wer_ist_verantwortlich": "Jonas ist verantwortlich für das Kopieren der Hausaufgaben und das anschließende Schuldgeben.",
-     "motiv": "Jonas wollte nicht durchfallen und hatte Angst, als Versager abgestempelt zu werden.",
-     "wendung": "keine",
+     "was_ist_passiert": "Nex beschuldigt Jonas, ihn verpetzt zu haben, was zu einem Streit führt, der durch das Erscheinen des Hausmeisters unterbrochen wird. Sie retten Jonas' Projekt und versöhnen sich.",
+     "wer_ist_verantwortlich": "Jonas wird zunächst beschuldigt, Nex verpetzt zu haben, aber es stellt sich heraus, dass Nex selbst dachte, Jonas würde ihn verraten.",
+     "motiv": "Jonas dachte, Nex würde sein Projekt verraten, weshalb er ihn verpetzt haben soll. Nex wollte Jonas' Projekt schützen, aber war misstrauisch.",
+     "wendung": "Die Wendung ist, dass Nex dachte, Jonas würde ihn verraten, und Jonas dachte, Nex würde sein Projekt verraten. Es stellt sich heraus, dass beide sich gegenseitig misstrauten.",
      "offene_fragen": [
-      "Warum wurden Jonas und Robin überhaupt in der Penne festgesetzt?",
-      "Wer hat Jonas und Robin in der Penne festgesetzt?",
-      "Wie kam Robin an Jonas' Rucksack und seine Hausaufgaben?"
+      "Was genau ist Jonas' Projekt?",
+      "Warum hat Nex Jonas' Projekt schon so lange gekannt?"
      ]
     },
-    "zusammenfassung": "Zwei Freunde, Jonas und Robin, sitzen in einer ungewissen Situation fest und beschuldigen sich gegenseitig. Jonas wirft Robin Diebstahl vor, während Robin ihn für seine Probleme verantwortlich macht. Schließlich gesteht Jonas, die Hausaufgaben von Robin kopiert zu haben, um nicht durchzufallen, und entschuldigt sich, was zu einer unsicheren Aussicht auf eine Versöhnung führt.",
+    "zusammenfassung": "Drei Freunde geraten in einen Streit, nachdem Jonas Nex verpetzt haben soll. Als der Hausmeister auftaucht, müssen sie sich beeilen, um ein geheimes Projekt zu schützen. Am Ende versöhnen sie sich und beschließen, in Zukunft offener miteinander zu kommunizieren.",
     "anweisungen": [
-     "Zeile 2: Überarbeite den Dialog, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übertriebene Ausdrücke.",
-     "Zeile 6: Baue eine Szene ein, die Jonas' Misstrauen gegenüber Robin begründet, bevor er ihn beschuldigt.",
-     "Zeile 10: Entferne die Erwähnung von Lisa vollständig. Sie ist irrelevant und lenkt ab.",
-     "Zeile 14: Lass die Anschuldigung des 'geheimnisvollen Grinsens' fallen. Es ist unlogisch und macht Jonas unsympathisch.",
-     "Zeile 16: Zeige Jonas' Unsicherheit und Angst, nicht nur seine vermeintliche Stärke.",
-     "Zeile 25: Überarbeite das Ende, um eine klarere Aussage über die Zukunft der Freundschaft zu treffen. Vermeide das vage 'Vielleicht'."
+     "Zeile 2: Ersetze 'Digga, Jonas, was sollte das?' durch einen direkteren und weniger klischeehaften Vorwurf.",
+     "Zeile 10: Überdenke die Szene mit dem Hausmeister. Entweder die Ankunft des Hausmeisters dramatischer gestalten oder die Zeile ganz streichen und den Dialog fortsetzen.",
+     "Zeile 13: Gib Jonas' Projekt einen konkreten Zweck oder eine Bedeutung, um seine Reaktion glaubwürdiger zu machen.",
+     "Zeile 25: Konkretisiere Jonas' Vorwurf an Robin. Gib ein Beispiel für Robins Tollpatschigkeit.",
+     "Zeile 35: Ersetze das Outro durch eine kurze, prägnante Pointe oder einen Cliffhanger, der die Zuschauer neugierig auf die nächste Folge macht.",
+     "Überprüfe den gesamten Dialog auf Authentizität. Vermeide überstrapazierte Slangausdrücke und gestelzte Formulierungen."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 483.4
+    "dauer_s": 555.5
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.32",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“",
-   "6 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab nichts“"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.93",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
   ],
   "code_fehler": [],
   "code_hinweise": [
    {
     "kriterium": "straffheit",
-    "problem": "Floskel wiederholt: „ich hab nichts“"
+    "problem": "Floskel wiederholt: „warum hast du“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
    }
   ],
   "maengel": [
    {
-    "zeile": 1,
-    "zitat": "Wir sitzen in der Penne fest – und keiner redet.",
+    "zeile": 2,
+    "zitat": "Zwei Freunde, ein Raum – und ein Geheimnis, das alles ändert.",
     "kriterium": "hook",
-    "problem": "Die Einleitung ist langweilig und uninteressant.",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
     "schwere": "mittel"
    },
    {
     "zeile": 10,
-    "zitat": "Ich hab nichts geklaut. Warum sollte ich das tun?",
+    "zitat": "Ähm, Leute, der Hausmeister kommt! Wir müssen hier raus!",
     "kriterium": "dialog",
-    "problem": "Der Dialog klingt nicht authentisch für 17-jährige Jungen.",
+    "problem": "Der Dialog von Robin klingt nicht authentisch für einen Teenager.",
     "schwere": "leicht"
    },
    {
-    "zeile": 24,
-    "zitat": "Kannst du mir verzeihen?",
-    "kriterium": "ende",
-    "problem": "Das Ende ist zu abrupt und es bleibt unklar, ob Robin Jonas verzeiht oder nicht.",
+    "zeile": 25,
+    "zitat": " Weil du immer so nervös bist und alles ausplapperst, Robin!",
+    "kriterium": "figuren",
+    "problem": "Jonas' Verhalten gegenüber Robin erscheint unfair und nicht im Einklang mit seinem Charakter.",
     "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Jonas, was sollte das?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist überstrapaziert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Leute, chillen wir mal.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist platt und unoriginell. 'Chillen wir mal' ist ein Klischee.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Ähm, Leute, der Hausmeister kommt!",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und unterbricht den Fluss des Dialogs. Die Information, dass der Hausmeister kommt, ist nicht dramatisch genug, um einen plötzlichen Stopp zu rechtfertigen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Mein Projekt! Das darf nicht kaputtgehen!",
+    "kriterium": "figuren",
+    "problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Es fehlt eine Erklärung, warum das Projekt so wichtig für ihn ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Weil du immer so nervös bist",
+    "kriterium": "konflikt",
+    "problem": "Die Beschuldigung ist vage und wenig überzeugend. Es fehlt eine konkrete Situation, die Jonas' Vorwurf stützt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 35,
+    "Zitat": "Könnt ihr euch vorstellen, was die drei als nächstes vorhaben?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder einen bleibenden Eindruck.",
+    "schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Jonas hat die Hausaufgaben von Robin kopiert und gibt ihm dann die Schuld, als er erwischt wird.",
-   "wer_ist_verantwortlich": "Jonas ist verantwortlich für das Kopieren der Hausaufgaben und das anschließende Schuldgeben.",
-   "motiv": "Jonas wollte nicht durchfallen und hatte Angst, als Versager abgestempelt zu werden.",
-   "wendung": "keine",
+   "was_ist_passiert": "Nex beschuldigt Jonas, ihn verpetzt zu haben, was zu einem Streit führt, der durch das Erscheinen des Hausmeisters unterbrochen wird. Sie retten Jonas' Projekt und versöhnen sich.",
+   "wer_ist_verantwortlich": "Jonas wird zunächst beschuldigt, Nex verpetzt zu haben, aber es stellt sich heraus, dass Nex selbst dachte, Jonas würde ihn verraten.",
+   "motiv": "Jonas dachte, Nex würde sein Projekt verraten, weshalb er ihn verpetzt haben soll. Nex wollte Jonas' Projekt schützen, aber war misstrauisch.",
+   "wendung": "Die Wendung ist, dass Nex dachte, Jonas würde ihn verraten, und Jonas dachte, Nex würde sein Projekt verraten. Es stellt sich heraus, dass beide sich gegenseitig misstrauten.",
    "offene_fragen": [
-    "Warum wurden Jonas und Robin überhaupt in der Penne festgesetzt?",
-    "Wer hat Jonas und Robin in der Penne festgesetzt?",
-    "Wie kam Robin an Jonas' Rucksack und seine Hausaufgaben?"
+    "Was genau ist Jonas' Projekt?",
+    "Warum hat Nex Jonas' Projekt schon so lange gekannt?"
    ]
   },
-  "zusammenfassung": "Zwei Freunde, Jonas und Robin, sitzen in einer ungewissen Situation fest und beschuldigen sich gegenseitig. Jonas wirft Robin Diebstahl vor, während Robin ihn für seine Probleme verantwortlich macht. Schließlich gesteht Jonas, die Hausaufgaben von Robin kopiert zu haben, um nicht durchzufallen, und entschuldigt sich, was zu einer unsicheren Aussicht auf eine Versöhnung führt.",
+  "zusammenfassung": "Drei Freunde geraten in einen Streit, nachdem Jonas Nex verpetzt haben soll. Als der Hausmeister auftaucht, müssen sie sich beeilen, um ein geheimes Projekt zu schützen. Am Ende versöhnen sie sich und beschließen, in Zukunft offener miteinander zu kommunizieren.",
   "anweisungen": [
-   "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
-   "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Jungen zu klingen.",
-   "Das Ende sollte klarer gestaltet werden, um die Frage, ob Robin Jonas verzeiht oder nicht, zu beantworten.",
-   "Es wäre hilfreich, wenn die Motivationen der Charaktere klarer herausgearbeitet würden, um das Verständnis des Publikums zu erleichtern.",
-   "Es könnten mehr Konflikte zwischen den Charakteren eingebaut werden, um die Geschichte spannender zu gestalten.",
-   "Zeile 2: Überarbeite den Dialog, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übertriebene Ausdrücke.",
-   "Zeile 6: Baue eine Szene ein, die Jonas' Misstrauen gegenüber Robin begründet, bevor er ihn beschuldigt.",
-   "Zeile 10: Entferne die Erwähnung von Lisa vollständig. Sie ist irrelevant und lenkt ab.",
-   "Zeile 14: Lass die Anschuldigung des 'geheimnisvollen Grinsens' fallen. Es ist unlogisch und macht Jonas unsympathisch.",
-   "Zeile 16: Zeige Jonas' Unsicherheit und Angst, nicht nur seine vermeintliche Stärke.",
-   "Zeile 25: Überarbeite das Ende, um eine klarere Aussage über die Zukunft der Freundschaft zu treffen. Vermeide das vage 'Vielleicht'."
+   "Bearbeite die Einleitung, um mehr Spannung und Neugierde zu erzeugen.",
+   "Passe den Dialog von Robin an, um ihn authentischer für Teenager zu gestalten.",
+   "Kläre Jonas' Verhalten gegenüber Robin auf, um seine Charakterentwicklung konsistenter zu gestalten.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+   "Streiche das feste Kanal-Outro aus der Bewertung, da es nicht das Ende der Geschichte ist.",
+   "Zeile 2: Ersetze 'Digga, Jonas, was sollte das?' durch einen direkteren und weniger klischeehaften Vorwurf.",
+   "Zeile 10: Überdenke die Szene mit dem Hausmeister. Entweder die Ankunft des Hausmeisters dramatischer gestalten oder die Zeile ganz streichen und den Dialog fortsetzen.",
+   "Zeile 13: Gib Jonas' Projekt einen konkreten Zweck oder eine Bedeutung, um seine Reaktion glaubwürdiger zu machen.",
+   "Zeile 25: Konkretisiere Jonas' Vorwurf an Robin. Gib ein Beispiel für Robins Tollpatschigkeit.",
+   "Zeile 35: Ersetze das Outro durch eine kurze, prägnante Pointe oder einen Cliffhanger, der die Zuschauer neugierig auf die nächste Folge macht.",
+   "Überprüfe den gesamten Dialog auf Authentizität. Vermeide überstrapazierte Slangausdrücke und gestelzte Formulierungen."
   ]
  },
- "werkstatt_lauf": "9"
+ "werkstatt_lauf": "14"
 }

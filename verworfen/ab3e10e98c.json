@@ -1,70 +1,73 @@
 {
  "saetze": [
-  "Digga, Robin, ich schwöre, heute kracht der Regen runter.",
-  "Alter, du hast doch gestern auch Regen vorhergesagt, und dann war Sonne!",
-  "Vielleicht hat deine Brille dich belogen.",
-  "Cringe. Nein, du hast dich einfach vertan.",
-  "Oder ich hab meine Brille extra belogen, um dich zu testen.",
-  "Was? Warum?",
-  "Weil's lustig ist, dich zu verarschen.",
-  "Okay, das ist nicht fair. Ich wette, deine Brille ist nicht mal magisch.",
-  "Und ich wette, du hast Schiss, zu verlieren.",
-  "Deal! Wenn du recht hast, kriegst du mein Pausenbrot eine Woche. Wenn nicht, gibst du mir deine Brille!",
-  "Wild.",
-  "Leute, heute wird's spannend. Kiki sagt, es regnet – wenn nicht, ist ihre Brille meiner!",
-  "Ohne Spaß, ich glaub, ich seh schon Wolken!",
-  "Chill, wir warten einfach.",
-  "Boah, es fängt an zu tröpfeln! Ich hab gewonnen!",
-  "Naja, fast.",
-  "Was? Es regnet doch!",
-  "Ich hab nur meine Wetter-App gecheckt, während ich so getan hab, als würde ich meine Brille putzen.",
-  "Alter, das ist Betrug!",
-  "Du hast einfach zu schnell gewettet.",
-  "Aber... das ist trotzdem nicht cool.",
-  "Digga, ich hab nie gesagt, dass ich magisch bin. Du hast das selbst gedacht.",
-  "Okay, okay. Das war eigentlich ganz clever. Aber jetzt weiß ich, wie du es machst – nächste Runde geht an mich!",
-  "Das wird interessant.",
-  "Hättet ihr Kiki durchschaut? Folg NEXUS für mehr Storys."
+  "Ich kann das Wetter vorhersagen – mit meiner Brille!",
+  "Ich putz meine Brille und weiß, was kommt.",
+  "Digga, das ist ja krass! Zeig mal, wie das geht.",
+  "Warte, was? Das ist ja cool! Wie machst du das?",
+  "Ganz easy. Brille putzen und zuschauen.",
+  "Lass mal testen! Ich will's auch probieren.",
+  "Moment, nicht so schnell. Ich brauch meine Brille noch.",
+  "Komm schon, Kiki! Gib her. Ich will's wissen.",
+  "Okay, aber nicht schimpfen, wenn es nicht klappt.",
+  "Ich glaub, das ist verrückt. Aber ich bin gespannt.",
+  "Also, ich putz jetzt die Brille und sag's euch.",
+  "Ja, mach schon. Aber denk dran, ich hab's dir gesagt.",
+  "Huzzah! Ich fühl's! Es wird... sonnig!",
+  "Ohne Spaß jetzt? Das ist ja verrückt. Aber es regnet doch!",
+  "Nein, nein, ich mein's ernst. Es wird sonnig!",
+  "Cringe. Du hast keine Ahnung.",
+  "Ich glaub, wir sollten reingehen. Es regnet.",
+  "Okay, okay. Ich geb's zu. Ich hab den Wetterbericht gehört.",
+  "Was? Du hast uns nur verarscht?",
+  "Ja, und es hat funktioniert. Ihr seid so leichtgläubig.",
+  "Aber ihr habt mir doch geglaubt, oder?",
+  "Klar, und jetzt sind wir alle nass! Danke dafür.",
+  "Ich verstehe das nicht. Wie konntest du das wissen?",
+  "Ich hab's euch doch gesagt. Ich hab den Wetterbericht gehört.",
+  "Moment mal. Du hast die ganze Zeit gewusst, dass es regnen würde?",
+  "Ja, aber es war zu lustig, um es zu verraten.",
+  "Das ist ja gemein. Wir hätten Schirme mitnehmen können.",
+  "Und du hast uns einfach im Regen stehen lassen?",
+  "Entspann dich, Nex. Es ist ja nur Wasser.",
+  "Nur Wasser? Wir sind komplett durchnässt!",
+  "Und ich dachte, ich wäre diejenige mit den verrückten Ideen!",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "robin",
+  "kiki",
+  "nex",
+  "kiki",
+  "nex",
+  "kiki",
+  "robin",
+  "nex",
+  "kiki",
+  "nex",
+  "robin",
+  "nex",
   "kiki",
   "robin",
   "kiki",
+  "nex",
+  "kiki",
+  "kiki",
+  "nex",
   "robin",
   "kiki",
-  "robin",
+  "nex",
   "kiki",
   "robin",
+  "nex",
   "kiki",
-  "robin",
-  "kiki",
-  "robin",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
-  "robin",
-  "kiki",
+  "nex",
+  "nex",
   "erzaehler"
  ],
  "orte": [
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
   "jugendzimmer",
   "jugendzimmer",
   "jugendzimmer",
@@ -72,449 +75,299 @@
   "jugendzimmer",
   "jugendzimmer",
   "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer"
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
  ],
  "emotionen": [
   "neutral",
+  "neutral",
   "aufgeregt",
-  "ironisch",
-  "nervoes",
-  "ironisch",
   "aufgeregt",
   "neutral",
-  "wuetend",
-  "ironisch",
+  "aufgeregt",
+  "neutral",
   "aufgeregt",
   "neutral",
   "nervoes",
   "aufgeregt",
   "neutral",
+  "aufgeregt",
   "nervoes",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "wuetend",
-  "ironisch",
   "aufgeregt",
   "neutral",
-  "lachend",
+  "nervoes",
   "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
   "neutral"
  ],
  "schluesselwoerter": [
-  "Kiki",
-  "Robin",
-  "Wettervorhersage",
-  "Wette",
-  "Brille",
-  "Pausenbrot",
-  "Wetter-App",
-  "Schulhof"
+  "Wetterbrille",
+  "verrückt",
+  "Regen",
+  "Spaß",
+  "verarscht"
  ],
  "hashtags": [
-  "#Wettervorhersage",
-  "#Kiki",
-  "#Robin",
-  "#Wette",
+  "#Wetterbrille",
   "#Lustig",
-  "#TikTok",
-  "#Storytime",
-  "#NEXUS"
+  "#Verrückt",
+  "#Spaß",
+  "#Kiki",
+  "#NEX",
+  "#Robin",
+  "#TikTokStory"
  ],
- "titel": "Kiki, die Wetter-Queen",
+ "titel": "Kikis Wetterbrille: Regen oder Sonne?",
  "stimmung": "lustig",
- "beschreibung": "Kiki behauptet, das Wetter vorhersagen zu können, indem sie ihre Brille putzt. Als Robin eine Wette abschließt, kommt die Wahrheit ans Licht.",
+ "beschreibung": "Kiki behauptet, sie kann das Wetter vorhersagen, indem sie ihre Brille putzt. Ausgerechnet heute stimmt es – aber warum? Finde es heraus in dieser lustigen Geschichte!",
  "pruef_fehler": [],
- "woerter": 215,
+ "woerter": 273,
  "modus": "story",
  "besetzung": [
+  "nex",
   "kiki",
   "robin"
  ],
  "idee": "Kiki behauptet, sie kann das Wetter vorhersagen, indem sie ihre Brille putzt. Ausgerechnet heute stimmt es.",
  "kategorie": "Lustig und absurd",
- "plan": "WAHRHEIT: Kiki hat heimlich die Wetter-App auf ihrem Handy überprüft, während sie vorgab, ihre Brille zu putzen.\n\nMOTIVE:\n- Kiki: Will sich über Robin lustig machen und ihre Überlegenheit beweisen, ohne dass es jemand merkt.\n- Robin: Will unbedingt recht behalten und von Kiki ernst genommen werden, aus Angst, unbeliebt zu sein.\n\nHOOK: \"Kiki, deine Brille lügt nicht – heute wird's regnen!\"\n\nKONFLIKT: Robin will beweisen, dass Kikis Wetter-Vorhersage falsch ist, um nicht als naiv dazustehen.\n\nHINWEISE:\n- Kiki: \"Ich brauch nur meine Brille und ein sauberes Tuch.\" (hält das Tuch länger als nötig vor die Augen)\n- Robin: \"Aber gestern hast du auch gesagt, es wird regnen, und es war sonnig!\" (schaut auf Kikis Hand, die das Tuch hält)\n\nFALSCHE_FAEHRTE: Robin verdächtigt Kiki, sie würde das Wetter mit ihrer Brille manipulieren, weil sie denkt, Kiki hätte magische Kräfte.\n\nESKALATION: Robin schlägt vor, eine Wette abzuschließen, und Kiki geht darauf ein. Sie machen die Wette öffentlich im Freundeskreis, und alle warten gespannt auf das Ergebnis.\n\nWENDUNG: Als es plötzlich anfängt zu regnen, hält Robin Kiki vor, dass sie die Wetter-App heimlich genutzt hat.\n\nAUFLOESUNG: Kiki: \"Na gut, du hast mich erwischt. Ich hab einfach meine Wetter-App gecheckt, während ich so getan habe, als würde ich meine Brille putzen.\"\n\nENDE: Robin lacht und sagt: \"Okay, das war eigentlich ganz clever. Aber jetzt weiß ich, wie du es machst – nächste Runde geht an mich!\" (Kiki grinst und denkt sich: \"Das wird interessant.\")\n\nSTIMMUNG: lustig\n\nORTE: schulhof, jugendzimmer",
+ "plan": "WAHRHEIT: Kiki hat heimlich den Wetterbericht gehört und nutzt Nex' und Robins Naivität, um ihre Behauptung zu \"beweisen\".\nMOTIVE: Nex will Kikis Behauptung testen und Spaß haben; Kiki will ihre \"Fähigkeit\" beweisen und sich über die anderen lustig machen; Robin will Kiki glauben und hilfsbereit sein.\nHOOK: \"Ich kann das Wetter vorhersagen – mit meiner Brille!\"\nKONFLIKT: Kiki will die anderen mit ihrer \"Fähigkeit\" beeindrucken, Nex will es ihr nachmachen und scheitern, Robin will helfen und wird immer verwirrter.\nHINWEISE: Kiki wirft einen Blick auf ihr Handy, als sie die Brille putzt. Sie zögert, als Nex die Brille nehmen will.\nFALSCHE_FAEHRTE: Man denkt, Kiki hat wirklich eine besondere Fähigkeit, weil sie immer richtig liegt.\nESKALATION: Nex und Robin versuchen es auch und scheitern, Kiki wird immer selbstbewusster, bis es zu regnen beginnt und alle nass werden.\nWENDUNG: Kiki gesteht, dass sie den Wetterbericht gehört hat.\nAUFLOESUNG: \"Ich hab's euch doch gesagt – ich hab den Wetterbericht gehört, als ich die Brille putzte!\" (Kiki)\nENDE: Nex lacht und sagt: \"Und ich dachte, ich wäre diejenige mit den verrückten Ideen!\"\nSTIMMUNG: lustig\nORTE: jugendzimmer, park",
+ "versuch": 1,
+ "dauer_s": 941.2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 187.6,
+  "dialog_s": 325.8,
+  "lektorat_s": 304.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
  "id": "ab3e10e98c",
  "bewertungen": [
   {
    "noten": {
-    "hook": 3,
-    "logik": 4,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 7
-   },
-   "gesamt": 5.07,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 3,
-    "logik": 6,
+    "hook": 6,
+    "logik": 5,
     "figuren": 6,
     "konflikt": 6,
     "dialog": 5,
-    "wendung": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
     "ende": 6,
     "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
-    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
-     "kriterium": "dialog",
-     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
     }
    ],
    "maengel": [
     {
-     "zeile": 1,
-     "zitat": "Kiki, deine Brille lügt nicht – heute wird's regnen!",
-     "kriterium": "hook",
-     "problem": "Die Einleitung ist neutral und gibt keinen Anreiz, die Geschichte weiterzulesen.",
+     "zeile": 19,
+     "zitat": "Du hast uns nur verarscht?",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind manchmal zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
      "schwere": "mittel"
     },
     {
-     "zeile": 10,
-     "zitat": "Leute, heute entscheidet sich alles. Kiki sagt, es regnet – wenn nicht, ist ihre Brille meiner!",
-     "kriterium": "dialog",
-     "problem": "Der Dialog in dieser Zeile klingt nicht authentisch für eine 17-jährige Figur.",
+     "zeile": 24,
+     "zitat": "Ich hab's euch doch gesagt. Ich hab den Wetterbericht gehört.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Kiki den Wetterbericht gehört hat, da sie keine anderen Quellen erwähnt.",
      "schwere": "leicht"
     },
     {
-     "zeile": 24,
-     "zitat": "Und was genau ist nicht in Ordnung? Dass ich eine App benutze oder dass du verloren hast?",
-     "kriterium": "dialog",
-     "problem": "Kikis Antwort klingt zu erwachsen und passt nicht zu ihrem Charakter.",
+     "zeile": 31,
+     "zitat": "Und ich dachte, ich wäre diejenige mit den verrückten Ideen!",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage klingt unlogisch, da sie selbst in anderen Geschichten verrückte Ideen hat.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Robin wettet mit Kiki, dass es regnen wird, und verliert, als Kiki zugibt, eine Wetter-App verwendet zu haben.",
+    "was_ist_passiert": "Kiki hat die Freunde im Regen stehen lassen, indem sie sie glauben ließ, sie könne das Wetter mit ihrer Brille vorhersagen.",
     "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Unklar",
+    "motiv": "Es war lustig, die Freunde zu verarschen.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Kiki behauptet, das Wetter vorhersagen zu können, und Robin wettet darauf. Als es zu regnen beginnt, denkt Robin, er hätte gewonnen, aber Kiki verrät, dass sie eine Wetter-App verwendet hat. Robin ist frustriert, aber Kiki bleibt gelassen.",
+   "zusammenfassung": "Nex will das Wetter mit Kikis Brille vorhersagen, Kiki verarscht sie und es fängt an zu regnen, Nex und Robin sind sauer auf Kiki.",
    "anweisungen": [
-    "Bearbeite die Einleitung, um einen besseren Einstieg in die Geschichte zu schaffen.",
-    "Passe den Dialog an, um die Authentizität der Figuren zu verbessern.",
-    "Kläre das Motiv von Kiki, warum sie so tut, als könne sie das Wetter vorhersagen."
+    "In Zeile 24: Kläre auf, wie Kiki den Wetterbericht gehört hat.",
+    "In Zeile 31: Passe Nex' Aussage an ihre Charaktereigenschaften an.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Arbeite an den Dialogen, um sie natürlicher und altersgerechter zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 305.5
+   "dauer_s": 194.7
   },
   {
    "noten": {
-    "hook": 4,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 5,
+    "hook": 3,
+    "logik": 3,
+    "figuren": 5,
+    "konflikt": 4,
     "dialog": 4,
-    "wendung": 7,
-    "ende": 6,
-    "straffheit": 5
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 4
    },
-   "gesamt": 5.46,
+   "gesamt": 4.05,
    "bestanden": false,
-   "entscheidung": "ueberarbeiten",
+   "entscheidung": "verworfen",
    "modell_noten": {
-    "hook": 4,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 5,
-    "dialog": 5,
-    "wendung": 7,
-    "ende": 6,
+    "hook": 3,
+    "logik": 3,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
     "straffheit": 5
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
-     "kriterium": "dialog",
-     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
     }
    ],
    "maengel": [
     {
      "zeile": 0,
-     "zitat": "Kiki, deine Brille lügt nicht",
+     "Zitat": "Ich kann das Wetter vorhersagen – mit meiner Brille!",
      "kriterium": "hook",
-     "problem": "Der Einstieg ist zu neutral und wenig fesselnd. Es fehlt ein Hauch von Geheimnis oder Humor.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 4,
-     "zitat": "Gestern hast du auch Regen vorhergesagt",
-     "kriterium": "logik",
-     "problem": "Die vorherige falsche Vorhersage wird nicht genutzt, um Robin's Skepsis zu verstärken oder Kiki's Verhalten zu erklären. Es ist eine verpasste Gelegenheit für Humor oder Charakterentwicklung.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 11,
-     "zitat": "Ich glaub, ich sehe Regentropfen!",
-     "kriterium": "dialog",
-     "problem": "Der Dialog ist an dieser Stelle zu übertrieben und wenig natürlich. 'Ich glaub, ich sehe Regentropfen!' klingt unpassend für 17-Jährige.",
+     "problem": "Die Eröffnung ist schwach und unoriginell. Es gibt keinen Grund, weiterzulesen.",
      "schwere": "mittel"
-    },
-    {
-     "zeile": 18,
-     "zitat": "Du hast betrogen! Das ist nicht fair!",
-     "kriterium": "konflikt",
-     "problem": "Robins Reaktion auf Kiki's Betrug ist zu schwach. Es fehlt eine echte emotionale Reaktion, die den Konflikt verstärkt.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 23,
-     "zitat": "Und was genau ist nicht in Ordnung?",
-     "kriterium": "dialog",
-     "problem": "Kiki's Antwort ist zu trocken und distanziert. Es fehlt eine gewisse Ironie oder ein spielerischer Umgang mit der Situation.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 27,
-     "zitat": "Ich habe die Wetter-App auf meinem Handy",
-     "kriterium": "straffheit",
-     "problem": "Die Erklärung, wie Kiki es gemacht hat, ist zu ausführlich und unnötig. Es lenkt von der eigentlichen Pointe ab.",
-     "schwere": "mittel"
-    }
-   ],
-   "maengel_unbelegt": [],
-   "verstaendnis": {
-    "was_ist_passiert": "Kiki täuscht eine Wettervorhersage vor, nutzt aber eine App, um zu gewinnen, und wettet mit Robin um sein Pausenbrot.",
-    "wer_ist_verantwortlich": "Kiki hat die Täuschung ausgelöst, Robin hat die Wette angenommen.",
-    "motiv": "Kiki will Robin foppen und das Pausenbrot behalten. Robin will Kiki's angeblichen Fähigkeiten testen und gewinnt vielleicht etwas.",
-    "wendung": "Kiki nutzt eine Wetter-App, anstatt magische Kräfte zu haben.",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Kiki, eine Katze mit Fliegerbrille, behauptet, das Wetter vorhersagen zu können, was Robin neugierig macht. Sie wettet, dass Kiki ihr Pausenbrot schuldet, wenn es nicht regnet, aber Kiki nutzt eine Wetter-App, um die Wette zu gewinnen. Robin ist zunächst wütend, erkennt dann aber Kiki's Schlauheit und will eine Revanche.",
-   "anweisungen": [
-    "Zeile 0: Ersetze den Erzähler-Einstieg durch einen witzigeren, direkteren Dialog zwischen Kiki und Robin, der sofort Neugier weckt.",
-    "Zeile 4: Nutze die vorherige falsche Vorhersage, um Robin's Zweifel zu verstärken und Kiki's Verhalten als Trick zu etablieren.",
-    "Zeile 11: Überarbeite den Dialog, um ihn natürlicher und jugendlicher klingen zu lassen. Vermeide übertriebene Ausrufe.",
-    "Zeile 18: Verstärke Robins Reaktion auf Kiki's Betrug. Lass ihn wütender oder frustrierter reagieren, um den Konflikt zu intensivieren.",
-    "Zeile 23: Gib Kiki eine schlagfertigere, ironischere Antwort, die ihren Charakter besser widerspiegelt.",
-    "Zeile 27: Kürze die Erklärung, wie Kiki die Wetter-App benutzt hat. Konzentriere dich auf die Pointe und vermeide unnötige Details."
-   ],
-   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 463.8
-  },
-  {
-   "noten": {
-    "hook": 6,
-    "logik": 5,
-    "figuren": 7,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 3,
-    "ende": 5,
-    "straffheit": 7
-   },
-   "gesamt": 5.44,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 6,
-    "logik": 5,
-    "figuren": 7,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 3,
-    "ende": 5,
-    "straffheit": 7
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
-   "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [
-    {
-     "zeile": 18,
-     "zitat": "Ich hab nur meine Wetter-App gecheckt",
-     "kriterium": "logik",
-     "problem": "Kiki gibt vor, magische Fähigkeiten zu haben, um die Wette zu gewinnen, aber es stellt sich heraus, dass sie nur ihre Wetter-App nutzt. Dies ist unlogisch und enttäuscht das Publikum.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 22,
-     "zitat": "Ich hab nie gesagt, dass ich magisch bin.",
-     "kriterium": "dialog",
-     "problem": "Kiki gibt zu, dass sie nie behauptet hat, magisch zu sein, aber sie hat Robin und das Publikum glauben lassen, dass sie es ist. Dies ist unehrlich und enttäuscht das Publikum.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 25,
-     "zitat": "Hättet ihr Kiki durchschaut? Folg NEXUS für mehr Storys.",
-     "kriterium": "ende",
-     "problem": "Das Ende der Geschichte ist nur ein Aufruf, mehr Inhalte zu folgen, anstatt eine Pointe oder Entscheidung zu enthalten, die nachwirkt.",
-     "schwere": "mittel"
-    }
-   ],
-   "maengel_unbelegt": [],
-   "verstaendnis": {
-    "was_ist_passiert": "Kiki und Robin haben eine Wette abgeschlossen, ob es regnen wird. Kiki hat die Wette manipuliert, indem sie ihre Wetter-App genutzt hat.",
-    "wer_ist_verantwortlich": "Kiki",
-    "motiv": "Spaß an der Verarsche",
-    "wendung": "keine",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Kiki und Robin wetten darauf, ob es regnen wird. Kiki gibt vor, mit einer magischen Brille zu wetten, aber es stellt sich heraus, dass sie nur ihre Wetter-App nutzt. Robin ist enttäuscht, aber sie freunden sich wieder an und planen eine weitere Wette.",
-   "anweisungen": [
-    "Entscheide dich für eine klare und logische Methode, um die Wette zu gewinnen, anstatt das Publikum zu täuschen.",
-    "Stelle sicher, dass der Dialog ehrlich ist und das Publikum nicht enttäuscht.",
-    "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, die nachwirkt.",
-    "Entscheide dich für eine klare und überraschende Wendung, um das Interesse des Publikums zu halten.",
-    "Vermeide Füllsätze und Wiederholungen, um die Geschichte straffer zu gestalten."
-   ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 331.1
-  },
-  {
-   "noten": {
-    "hook": 6,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 6
-   },
-   "gesamt": 5.8,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 6,
-    "logik": 6,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 6,
-    "ende": 6,
-    "straffheit": 6
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
-   ],
-   "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [],
-   "maengel_unbelegt": [
-    {
-     "zeile": 1,
-     "Zitat": "Digga, Robin, ich schwöre, heute kracht",
-     "kriterium": "dialog",
-     "problem": "Der Slang wirkt erzwungen und wenig natürlich. 'Digga' und 'kracht' wirken unpassend in einem Gespräch zwischen zwei Jugendlichen.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 3,
-     "Zitat": "Vielleicht hat deine Brille dich belogen.",
-     "kriterium": "dialog",
-     "problem": "Die Antwort ist zu direkt und wenig subtil. Es fehlt an einem gewissen Humor oder einer cleveren Formulierung.",
-     "schwere": "leicht"
     },
     {
      "zeile": 5,
-     "Zitat": "Oder ich hab meine Brille extra belogen",
+     "Zitat": "Ganz easy. Brille putzen und zuschauen.",
      "kriterium": "logik",
-     "problem": "Die Motivation für die Täuschung ist schwach. Warum sollte Kiki ihre Brille extra belügen, nur um Robin zu testen?",
-     "schwere": "mittel"
+     "problem": "Die Erklärung, wie die Wettervorhersage funktioniert, ist absurd und wird nicht weiter erklärt.",
+     "schwere": "schwer"
     },
     {
-     "zeile": 7,
-     "Zitat": "Weil's lustig ist, dich zu verarschen.",
-     "kriterium": "figuren",
-     "problem": "Diese Erklärung ist zu simpel und wenig charakteristisch für Kiki. Es fehlt an einer tieferen Motivation oder einem subtilen Seitenhieb.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 15,
-     "Zitat": "Boah, es fängt an zu tröpfeln! Ich hab gewonnen!",
-     "kriterium": "straffheit",
-     "problem": "Die Beschreibung ist zu simpel und wenig dynamisch. 'Tröpfeln' ist eine schwache Formulierung.",
+     "zeile": 16,
+     "Zitat": "Cringe. Du hast keine Ahnung.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und wirkt aufgesetzt. 'Cringe' passt nicht zum Ton der Geschichte.",
      "schwere": "leicht"
     },
     {
-     "zeile": 18,
-     "Zitat": "Ich hab nur meine Wetter-App gecheckt",
-     "kriterium": "logik",
-     "problem": "Die Enthüllung wirkt abrupt und wenig überraschend. Es fehlt an einer subtileren Andeutung, dass Kiki nicht wirklich magische Kräfte hat.",
+     "zeile": 26,
+     "Zitat": "Ja, aber es war zu lustig, um es zu verraten.",
+     "kriterium": "figuren",
+     "problem": "Kikis Motiv ist schwach und wenig überzeugend. Es ist nicht nachvollziehbar, warum sie es für lustig hält, andere im Regen stehen zu lassen.",
      "schwere": "mittel"
     },
     {
-     "zeile": 22,
-     "Zitat": "Digga, ich hab nie gesagt, dass ich magisch bin.",
-     "kriterium": "dialog",
-     "problem": "Wiederholter Slang. Die Aussage ist redundant, da Robin es bereits impliziert hat.",
+     "zeile": 31,
+     "Zitat": "Und ich dachte, ich wäre diejenige mit den verrückten Ideen!",
+     "kriterium": "ende",
+     "problem": "Die Zeile ist ein billiger Versuch, Humor zu erzeugen, und fügt der Geschichte nichts hinzu.",
      "schwere": "leicht"
     }
    ],
+   "maengel_unbelegt": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Die Geschichte ist zu lang für 75 Sekunden. Viele Dialoge sind unnötig und wiederholen sich.",
+     "schwere": "mittel"
+    }
+   ],
    "verstaendnis": {
-    "was_ist_passiert": "Robin und Kiki wetten, ob es regnen wird, und Kiki täuscht eine magische Brille vor, um zu gewinnen.",
-    "wer_ist_verantwortlich": "Kiki hat die Täuschung ausgelöst.",
-    "motiv": "Kiki will Robin verarschen, weil es ihr Spaß macht.",
-    "wendung": "Kiki nutzt eine Wetter-App anstelle ihrer Brille, um zu gewinnen.",
+    "was_ist_passiert": "Kiki täuscht vor, das Wetter vorhersagen zu können, Nex und Robin glauben ihr, und sie werden im Regen überrascht.",
+    "wer_ist_verantwortlich": "Kiki hat die Situation ausgelöst, indem sie Nex und Robin getäuscht hat.",
+    "motiv": "Kiki wollte Spaß haben und Nex und Robin zum Narren halten.",
+    "wendung": "Kiki gibt zu, dass sie den Wetterbericht gehört hat und die Vorhersage nur vorgetäuscht hat.",
     "offene_fragen": []
    },
-   "zusammenfassung": "Robin und Kiki wetten, ob es regnen wird. Kiki gibt vor, ihre Brille könne das Wetter vorhersagen, nutzt aber stattdessen eine Wetter-App. Robin ist zunächst wütend, erkennt dann aber Kiki's cleveren Trick und fordert eine neue Runde heraus.",
+   "zusammenfassung": "Nex, Robin und Kiki spielen ein Spiel, bei dem Kiki vorgibt, das Wetter vorhersagen zu können, indem sie ihre Brille putzt. Nex und Robin glauben ihr, bis Kiki zugibt, dass sie nur den Wetterbericht gehört hat und sie verarscht hat. Sie alle werden nass, und Nex ist frustriert, weil sie sich nicht vorbereiten konnten.",
    "anweisungen": [
-    "Zeile 1: Ersetze 'Digga, Robin, ich schwöre, heute kracht' durch eine natürlichere Begrüßung, z.B. 'Robin, ich hab ein schlechtes Gefühl, heute regnet's.'",
-    "Zeile 5: Gib Kiki eine überzeugendere und subtilere Motivation für ihre Täuschung. Zum Beispiel: 'Ich wollte nur mal sehen, ob du auch mal was falsch glaubst.'",
-    "Zeile 15: Ersetze 'Boah, es fängt an zu tröpfeln! Ich hab gewonnen!' durch eine lebendigere Beschreibung, z.B. 'Oh, der Himmel öffnet sich! Ich hab's dir ja gesagt!'",
-    "Zeile 18: Baue eine subtile Andeutung ein, dass Kiki keine magischen Kräfte hat, bevor sie die Wetter-App enthüllt. Zum Beispiel: 'Ich hab' nur kurz nachgesehen...', während sie ihre Brille putzt.",
-    "Zeile 22: Streiche 'Digga' und formuliere die Aussage um, um sie prägnanter zu machen: 'Ich hab doch gesagt, ich bin keine Wahrsagerin.'",
-    "Überprüfe den gesamten Dialog auf übermäßigen Slang und ersetze ihn durch natürlichere Formulierungen, die für die Zielgruppe authentisch klingen."
+    "Zeile 0: Ersetze die Eröffnung durch etwas, das Neugier weckt und die Geschichte sofort in Gang bringt. Zum Beispiel: 'Ich habe einen Plan, der schiefgehen wird.'",
+    "Zeile 5: Streiche die Erklärung, wie die Wettervorhersage funktioniert. Lass es ein Mysterium bleiben oder erfinde eine glaubwürdigere Täuschung.",
+    "Zeile 16: Ersetze 'Cringe' durch einen natürlicheren Kommentar, der Kiki's Sarkasmus zeigt.",
+    "Zeile 26: Gib Kiki ein stärkeres Motiv für ihre Täuschung. Vielleicht will sie Nex' Selbstvertrauen auf die Probe stellen oder Robin beschützen.",
+    "Zeile 31: Streiche diese Zeile. Sie ist unnötig und lenkt von der Handlung ab.",
+    "Überarbeitung: Kürze die Geschichte deutlich. Konzentriere dich auf die wichtigsten Momente und streiche unnötige Dialoge. Versuche, die Geschichte in 60 Sekunden zu erzählen."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 497.3
+   "dauer_s": 331.5
   }
  ],
- "dauer_s": 1508.7,
- "versuch": 2,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 318.5,
-  "dialog_s": 482.1,
-  "lektorat_s": 440.6,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true,
-  "ueberarbeitung_s": 724.1,
-  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
- },
  "bewertung": {
   "noten": {
-   "hook": 6.0,
-   "logik": 5.5,
-   "figuren": 6.5,
-   "konflikt": 6.0,
-   "dialog": 5.0,
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.5,
    "wendung": 4.5,
-   "ende": 5.5,
-   "straffheit": 6.5
+   "ende": 5.0,
+   "straffheit": 5.0
   },
-  "gesamt": 5.62,
+  "gesamt": 4.66,
   "bestanden": false,
-  "entscheidung": "ueberarbeiten",
+  "entscheidung": "verworfen",
   "kombiniert": true,
   "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
   "einzeln": [
@@ -522,225 +375,270 @@
     "noten": {
      "hook": 6,
      "logik": 5,
-     "figuren": 7,
+     "figuren": 6,
      "konflikt": 6,
-     "dialog": 6,
+     "dialog": 5,
      "wendung": 3,
-     "ende": 5,
-     "straffheit": 7
+     "ende": 6,
+     "straffheit": 6
     },
-    "gesamt": 5.44,
+    "gesamt": 5.27,
     "bestanden": false,
     "entscheidung": "ueberarbeiten",
     "modell_noten": {
      "hook": 6,
      "logik": 5,
-     "figuren": 7,
+     "figuren": 6,
      "konflikt": 6,
-     "dialog": 6,
+     "dialog": 5,
      "wendung": 3,
-     "ende": 5,
+     "ende": 6,
      "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
-    "abzuege": [],
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+    ],
     "code_fehler": [],
-    "code_hinweise": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“"
+     }
+    ],
     "maengel": [
      {
-      "zeile": 18,
-      "zitat": "Ich hab nur meine Wetter-App gecheckt",
-      "kriterium": "logik",
-      "problem": "Kiki gibt vor, magische Fähigkeiten zu haben, um die Wette zu gewinnen, aber es stellt sich heraus, dass sie nur ihre Wetter-App nutzt. Dies ist unlogisch und enttäuscht das Publikum.",
+      "zeile": 19,
+      "zitat": "Du hast uns nur verarscht?",
+      "kriterium": "dialog",
+      "problem": "Die Dialoge sind manchmal zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
       "schwere": "mittel"
      },
      {
-      "zeile": 22,
-      "zitat": "Ich hab nie gesagt, dass ich magisch bin.",
-      "kriterium": "dialog",
-      "problem": "Kiki gibt zu, dass sie nie behauptet hat, magisch zu sein, aber sie hat Robin und das Publikum glauben lassen, dass sie es ist. Dies ist unehrlich und enttäuscht das Publikum.",
+      "zeile": 24,
+      "zitat": "Ich hab's euch doch gesagt. Ich hab den Wetterbericht gehört.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Kiki den Wetterbericht gehört hat, da sie keine anderen Quellen erwähnt.",
       "schwere": "leicht"
      },
      {
-      "zeile": 25,
-      "zitat": "Hättet ihr Kiki durchschaut? Folg NEXUS für mehr Storys.",
-      "kriterium": "ende",
-      "problem": "Das Ende der Geschichte ist nur ein Aufruf, mehr Inhalte zu folgen, anstatt eine Pointe oder Entscheidung zu enthalten, die nachwirkt.",
+      "zeile": 31,
+      "zitat": "Und ich dachte, ich wäre diejenige mit den verrückten Ideen!",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage klingt unlogisch, da sie selbst in anderen Geschichten verrückte Ideen hat.",
       "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Kiki und Robin haben eine Wette abgeschlossen, ob es regnen wird. Kiki hat die Wette manipuliert, indem sie ihre Wetter-App genutzt hat.",
+     "was_ist_passiert": "Kiki hat die Freunde im Regen stehen lassen, indem sie sie glauben ließ, sie könne das Wetter mit ihrer Brille vorhersagen.",
      "wer_ist_verantwortlich": "Kiki",
-     "motiv": "Spaß an der Verarsche",
+     "motiv": "Es war lustig, die Freunde zu verarschen.",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Kiki und Robin wetten darauf, ob es regnen wird. Kiki gibt vor, mit einer magischen Brille zu wetten, aber es stellt sich heraus, dass sie nur ihre Wetter-App nutzt. Robin ist enttäuscht, aber sie freunden sich wieder an und planen eine weitere Wette.",
+    "zusammenfassung": "Nex will das Wetter mit Kikis Brille vorhersagen, Kiki verarscht sie und es fängt an zu regnen, Nex und Robin sind sauer auf Kiki.",
     "anweisungen": [
-     "Entscheide dich für eine klare und logische Methode, um die Wette zu gewinnen, anstatt das Publikum zu täuschen.",
-     "Stelle sicher, dass der Dialog ehrlich ist und das Publikum nicht enttäuscht.",
-     "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, die nachwirkt.",
-     "Entscheide dich für eine klare und überraschende Wendung, um das Interesse des Publikums zu halten.",
-     "Vermeide Füllsätze und Wiederholungen, um die Geschichte straffer zu gestalten."
+     "In Zeile 24: Kläre auf, wie Kiki den Wetterbericht gehört hat.",
+     "In Zeile 31: Passe Nex' Aussage an ihre Charaktereigenschaften an.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+     "Arbeite an den Dialogen, um sie natürlicher und altersgerechter zu gestalten."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 331.1
+    "dauer_s": 194.7
    },
    {
     "noten": {
-     "hook": 6,
-     "logik": 6,
-     "figuren": 6,
-     "konflikt": 6,
+     "hook": 3,
+     "logik": 3,
+     "figuren": 5,
+     "konflikt": 4,
      "dialog": 4,
      "wendung": 6,
-     "ende": 6,
-     "straffheit": 6
+     "ende": 4,
+     "straffheit": 4
     },
-    "gesamt": 5.8,
+    "gesamt": 4.05,
     "bestanden": false,
-    "entscheidung": "ueberarbeiten",
+    "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 6,
-     "logik": 6,
-     "figuren": 6,
-     "konflikt": 6,
+     "hook": 3,
+     "logik": 3,
+     "figuren": 5,
+     "konflikt": 4,
      "dialog": 4,
      "wendung": 6,
-     "ende": 6,
-     "straffheit": 6
+     "ende": 4,
+     "straffheit": 5
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
     ],
     "code_fehler": [],
-    "code_hinweise": [],
-    "maengel": [],
-    "maengel_unbelegt": [
+    "code_hinweise": [
      {
-      "zeile": 1,
-      "Zitat": "Digga, Robin, ich schwöre, heute kracht",
-      "kriterium": "dialog",
-      "problem": "Der Slang wirkt erzwungen und wenig natürlich. 'Digga' und 'kracht' wirken unpassend in einem Gespräch zwischen zwei Jugendlichen.",
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "Zitat": "Ich kann das Wetter vorhersagen – mit meiner Brille!",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist schwach und unoriginell. Es gibt keinen Grund, weiterzulesen.",
       "schwere": "mittel"
-     },
-     {
-      "zeile": 3,
-      "Zitat": "Vielleicht hat deine Brille dich belogen.",
-      "kriterium": "dialog",
-      "problem": "Die Antwort ist zu direkt und wenig subtil. Es fehlt an einem gewissen Humor oder einer cleveren Formulierung.",
-      "schwere": "leicht"
      },
      {
       "zeile": 5,
-      "Zitat": "Oder ich hab meine Brille extra belogen",
+      "Zitat": "Ganz easy. Brille putzen und zuschauen.",
       "kriterium": "logik",
-      "problem": "Die Motivation für die Täuschung ist schwach. Warum sollte Kiki ihre Brille extra belügen, nur um Robin zu testen?",
-      "schwere": "mittel"
+      "problem": "Die Erklärung, wie die Wettervorhersage funktioniert, ist absurd und wird nicht weiter erklärt.",
+      "schwere": "schwer"
      },
      {
-      "zeile": 7,
-      "Zitat": "Weil's lustig ist, dich zu verarschen.",
-      "kriterium": "figuren",
-      "problem": "Diese Erklärung ist zu simpel und wenig charakteristisch für Kiki. Es fehlt an einer tieferen Motivation oder einem subtilen Seitenhieb.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 15,
-      "Zitat": "Boah, es fängt an zu tröpfeln! Ich hab gewonnen!",
-      "kriterium": "straffheit",
-      "problem": "Die Beschreibung ist zu simpel und wenig dynamisch. 'Tröpfeln' ist eine schwache Formulierung.",
+      "zeile": 16,
+      "Zitat": "Cringe. Du hast keine Ahnung.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und wirkt aufgesetzt. 'Cringe' passt nicht zum Ton der Geschichte.",
       "schwere": "leicht"
      },
      {
-      "zeile": 18,
-      "Zitat": "Ich hab nur meine Wetter-App gecheckt",
-      "kriterium": "logik",
-      "problem": "Die Enthüllung wirkt abrupt und wenig überraschend. Es fehlt an einer subtileren Andeutung, dass Kiki nicht wirklich magische Kräfte hat.",
+      "zeile": 26,
+      "Zitat": "Ja, aber es war zu lustig, um es zu verraten.",
+      "kriterium": "figuren",
+      "problem": "Kikis Motiv ist schwach und wenig überzeugend. Es ist nicht nachvollziehbar, warum sie es für lustig hält, andere im Regen stehen zu lassen.",
       "schwere": "mittel"
      },
      {
-      "zeile": 22,
-      "Zitat": "Digga, ich hab nie gesagt, dass ich magisch bin.",
-      "kriterium": "dialog",
-      "problem": "Wiederholter Slang. Die Aussage ist redundant, da Robin es bereits impliziert hat.",
+      "zeile": 31,
+      "Zitat": "Und ich dachte, ich wäre diejenige mit den verrückten Ideen!",
+      "kriterium": "ende",
+      "problem": "Die Zeile ist ein billiger Versuch, Humor zu erzeugen, und fügt der Geschichte nichts hinzu.",
       "schwere": "leicht"
      }
     ],
+    "maengel_unbelegt": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Die Geschichte ist zu lang für 75 Sekunden. Viele Dialoge sind unnötig und wiederholen sich.",
+      "schwere": "mittel"
+     }
+    ],
     "verstaendnis": {
-     "was_ist_passiert": "Robin und Kiki wetten, ob es regnen wird, und Kiki täuscht eine magische Brille vor, um zu gewinnen.",
-     "wer_ist_verantwortlich": "Kiki hat die Täuschung ausgelöst.",
-     "motiv": "Kiki will Robin verarschen, weil es ihr Spaß macht.",
-     "wendung": "Kiki nutzt eine Wetter-App anstelle ihrer Brille, um zu gewinnen.",
+     "was_ist_passiert": "Kiki täuscht vor, das Wetter vorhersagen zu können, Nex und Robin glauben ihr, und sie werden im Regen überrascht.",
+     "wer_ist_verantwortlich": "Kiki hat die Situation ausgelöst, indem sie Nex und Robin getäuscht hat.",
+     "motiv": "Kiki wollte Spaß haben und Nex und Robin zum Narren halten.",
+     "wendung": "Kiki gibt zu, dass sie den Wetterbericht gehört hat und die Vorhersage nur vorgetäuscht hat.",
      "offene_fragen": []
     },
-    "zusammenfassung": "Robin und Kiki wetten, ob es regnen wird. Kiki gibt vor, ihre Brille könne das Wetter vorhersagen, nutzt aber stattdessen eine Wetter-App. Robin ist zunächst wütend, erkennt dann aber Kiki's cleveren Trick und fordert eine neue Runde heraus.",
+    "zusammenfassung": "Nex, Robin und Kiki spielen ein Spiel, bei dem Kiki vorgibt, das Wetter vorhersagen zu können, indem sie ihre Brille putzt. Nex und Robin glauben ihr, bis Kiki zugibt, dass sie nur den Wetterbericht gehört hat und sie verarscht hat. Sie alle werden nass, und Nex ist frustriert, weil sie sich nicht vorbereiten konnten.",
     "anweisungen": [
-     "Zeile 1: Ersetze 'Digga, Robin, ich schwöre, heute kracht' durch eine natürlichere Begrüßung, z.B. 'Robin, ich hab ein schlechtes Gefühl, heute regnet's.'",
-     "Zeile 5: Gib Kiki eine überzeugendere und subtilere Motivation für ihre Täuschung. Zum Beispiel: 'Ich wollte nur mal sehen, ob du auch mal was falsch glaubst.'",
-     "Zeile 15: Ersetze 'Boah, es fängt an zu tröpfeln! Ich hab gewonnen!' durch eine lebendigere Beschreibung, z.B. 'Oh, der Himmel öffnet sich! Ich hab's dir ja gesagt!'",
-     "Zeile 18: Baue eine subtile Andeutung ein, dass Kiki keine magischen Kräfte hat, bevor sie die Wetter-App enthüllt. Zum Beispiel: 'Ich hab' nur kurz nachgesehen...', während sie ihre Brille putzt.",
-     "Zeile 22: Streiche 'Digga' und formuliere die Aussage um, um sie prägnanter zu machen: 'Ich hab doch gesagt, ich bin keine Wahrsagerin.'",
-     "Überprüfe den gesamten Dialog auf übermäßigen Slang und ersetze ihn durch natürlichere Formulierungen, die für die Zielgruppe authentisch klingen."
+     "Zeile 0: Ersetze die Eröffnung durch etwas, das Neugier weckt und die Geschichte sofort in Gang bringt. Zum Beispiel: 'Ich habe einen Plan, der schiefgehen wird.'",
+     "Zeile 5: Streiche die Erklärung, wie die Wettervorhersage funktioniert. Lass es ein Mysterium bleiben oder erfinde eine glaubwürdigere Täuschung.",
+     "Zeile 16: Ersetze 'Cringe' durch einen natürlicheren Kommentar, der Kiki's Sarkasmus zeigt.",
+     "Zeile 26: Gib Kiki ein stärkeres Motiv für ihre Täuschung. Vielleicht will sie Nex' Selbstvertrauen auf die Probe stellen oder Robin beschützen.",
+     "Zeile 31: Streiche diese Zeile. Sie ist unnötig und lenkt von der Handlung ab.",
+     "Überarbeitung: Kürze die Geschichte deutlich. Konzentriere dich auf die wichtigsten Momente und streiche unnötige Dialoge. Versuche, die Geschichte in 60 Sekunden zu erzählen."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 497.3
+    "dauer_s": 331.5
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.44",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.8",
-   "7 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.05",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
   ],
   "code_fehler": [],
-  "code_hinweise": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist ja“"
+   }
+  ],
   "maengel": [
    {
-    "zeile": 18,
-    "zitat": "Ich hab nur meine Wetter-App gecheckt",
-    "kriterium": "logik",
-    "problem": "Kiki gibt vor, magische Fähigkeiten zu haben, um die Wette zu gewinnen, aber es stellt sich heraus, dass sie nur ihre Wetter-App nutzt. Dies ist unlogisch und enttäuscht das Publikum.",
+    "zeile": 19,
+    "zitat": "Du hast uns nur verarscht?",
+    "kriterium": "dialog",
+    "problem": "Die Dialoge sind manchmal zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
     "schwere": "mittel"
    },
    {
-    "zeile": 22,
-    "zitat": "Ich hab nie gesagt, dass ich magisch bin.",
-    "kriterium": "dialog",
-    "problem": "Kiki gibt zu, dass sie nie behauptet hat, magisch zu sein, aber sie hat Robin und das Publikum glauben lassen, dass sie es ist. Dies ist unehrlich und enttäuscht das Publikum.",
+    "zeile": 24,
+    "zitat": "Ich hab's euch doch gesagt. Ich hab den Wetterbericht gehört.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Kiki den Wetterbericht gehört hat, da sie keine anderen Quellen erwähnt.",
     "schwere": "leicht"
    },
    {
-    "zeile": 25,
-    "zitat": "Hättet ihr Kiki durchschaut? Folg NEXUS für mehr Storys.",
-    "kriterium": "ende",
-    "problem": "Das Ende der Geschichte ist nur ein Aufruf, mehr Inhalte zu folgen, anstatt eine Pointe oder Entscheidung zu enthalten, die nachwirkt.",
+    "zeile": 31,
+    "zitat": "Und ich dachte, ich wäre diejenige mit den verrückten Ideen!",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage klingt unlogisch, da sie selbst in anderen Geschichten verrückte Ideen hat.",
     "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "Zitat": "Ich kann das Wetter vorhersagen – mit meiner Brille!",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist schwach und unoriginell. Es gibt keinen Grund, weiterzulesen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Ganz easy. Brille putzen und zuschauen.",
+    "kriterium": "logik",
+    "problem": "Die Erklärung, wie die Wettervorhersage funktioniert, ist absurd und wird nicht weiter erklärt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Cringe. Du hast keine Ahnung.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist unnatürlich und wirkt aufgesetzt. 'Cringe' passt nicht zum Ton der Geschichte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Ja, aber es war zu lustig, um es zu verraten.",
+    "kriterium": "figuren",
+    "problem": "Kikis Motiv ist schwach und wenig überzeugend. Es ist nicht nachvollziehbar, warum sie es für lustig hält, andere im Regen stehen zu lassen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Und ich dachte, ich wäre diejenige mit den verrückten Ideen!",
+    "kriterium": "ende",
+    "problem": "Die Zeile ist ein billiger Versuch, Humor zu erzeugen, und fügt der Geschichte nichts hinzu.",
+    "schwere": "leicht"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Robin und Kiki wetten, ob es regnen wird, und Kiki täuscht eine magische Brille vor, um zu gewinnen.",
-   "wer_ist_verantwortlich": "Kiki hat die Täuschung ausgelöst.",
-   "motiv": "Kiki will Robin verarschen, weil es ihr Spaß macht.",
-   "wendung": "Kiki nutzt eine Wetter-App anstelle ihrer Brille, um zu gewinnen.",
+   "was_ist_passiert": "Kiki täuscht vor, das Wetter vorhersagen zu können, Nex und Robin glauben ihr, und sie werden im Regen überrascht.",
+   "wer_ist_verantwortlich": "Kiki hat die Situation ausgelöst, indem sie Nex und Robin getäuscht hat.",
+   "motiv": "Kiki wollte Spaß haben und Nex und Robin zum Narren halten.",
+   "wendung": "Kiki gibt zu, dass sie den Wetterbericht gehört hat und die Vorhersage nur vorgetäuscht hat.",
    "offene_fragen": []
   },
-  "zusammenfassung": "Robin und Kiki wetten, ob es regnen wird. Kiki gibt vor, ihre Brille könne das Wetter vorhersagen, nutzt aber stattdessen eine Wetter-App. Robin ist zunächst wütend, erkennt dann aber Kiki's cleveren Trick und fordert eine neue Runde heraus.",
+  "zusammenfassung": "Nex, Robin und Kiki spielen ein Spiel, bei dem Kiki vorgibt, das Wetter vorhersagen zu können, indem sie ihre Brille putzt. Nex und Robin glauben ihr, bis Kiki zugibt, dass sie nur den Wetterbericht gehört hat und sie verarscht hat. Sie alle werden nass, und Nex ist frustriert, weil sie sich nicht vorbereiten konnten.",
   "anweisungen": [
-   "Entscheide dich für eine klare und logische Methode, um die Wette zu gewinnen, anstatt das Publikum zu täuschen.",
-   "Stelle sicher, dass der Dialog ehrlich ist und das Publikum nicht enttäuscht.",
-   "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, die nachwirkt.",
-   "Entscheide dich für eine klare und überraschende Wendung, um das Interesse des Publikums zu halten.",
-   "Vermeide Füllsätze und Wiederholungen, um die Geschichte straffer zu gestalten.",
-   "Zeile 1: Ersetze 'Digga, Robin, ich schwöre, heute kracht' durch eine natürlichere Begrüßung, z.B. 'Robin, ich hab ein schlechtes Gefühl, heute regnet's.'",
-   "Zeile 5: Gib Kiki eine überzeugendere und subtilere Motivation für ihre Täuschung. Zum Beispiel: 'Ich wollte nur mal sehen, ob du auch mal was falsch glaubst.'",
-   "Zeile 15: Ersetze 'Boah, es fängt an zu tröpfeln! Ich hab gewonnen!' durch eine lebendigere Beschreibung, z.B. 'Oh, der Himmel öffnet sich! Ich hab's dir ja gesagt!'",
-   "Zeile 18: Baue eine subtile Andeutung ein, dass Kiki keine magischen Kräfte hat, bevor sie die Wetter-App enthüllt. Zum Beispiel: 'Ich hab' nur kurz nachgesehen...', während sie ihre Brille putzt.",
-   "Zeile 22: Streiche 'Digga' und formuliere die Aussage um, um sie prägnanter zu machen: 'Ich hab doch gesagt, ich bin keine Wahrsagerin.'",
-   "Überprüfe den gesamten Dialog auf übermäßigen Slang und ersetze ihn durch natürlichere Formulierungen, die für die Zielgruppe authentisch klingen."
+   "In Zeile 24: Kläre auf, wie Kiki den Wetterbericht gehört hat.",
+   "In Zeile 31: Passe Nex' Aussage an ihre Charaktereigenschaften an.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+   "Arbeite an den Dialogen, um sie natürlicher und altersgerechter zu gestalten.",
+   "Zeile 0: Ersetze die Eröffnung durch etwas, das Neugier weckt und die Geschichte sofort in Gang bringt. Zum Beispiel: 'Ich habe einen Plan, der schiefgehen wird.'",
+   "Zeile 5: Streiche die Erklärung, wie die Wettervorhersage funktioniert. Lass es ein Mysterium bleiben oder erfinde eine glaubwürdigere Täuschung.",
+   "Zeile 16: Ersetze 'Cringe' durch einen natürlicheren Kommentar, der Kiki's Sarkasmus zeigt.",
+   "Zeile 26: Gib Kiki ein stärkeres Motiv für ihre Täuschung. Vielleicht will sie Nex' Selbstvertrauen auf die Probe stellen oder Robin beschützen.",
+   "Zeile 31: Streiche diese Zeile. Sie ist unnötig und lenkt von der Handlung ab.",
+   "Überarbeitung: Kürze die Geschichte deutlich. Konzentriere dich auf die wichtigsten Momente und streiche unnötige Dialoge. Versuche, die Geschichte in 60 Sekunden zu erzählen."
   ]
  },
- "werkstatt_lauf": "9"
+ "werkstatt_lauf": "14"
 }

@@ -1,74 +1,71 @@
 {
  "saetze": [
-  "Robin, ich kann nicht zum Konzert – ich bin krank.\" Jonas' Stimme klingt komisch.",
-  "Du klingst nicht krank. Bist du sicher, dass du nicht mitkommst?",
-  "Wallah, ich fühl mich echt beschissen. Ich wünschte, ich könnte mit dir gehen, Alter.",
-  "Ohne dich ist das Konzert nur halb so cool. Bist du sicher?",
-  "Ja, Bruder. Ich hau mich erstmal hin. Viel Spaß ohne mich.",
-  "Okay... hoffe, du fühlst dich bald besser.",
-  "Stunden später sieht Robin eine Story von Jonas.",
-  "Das ist Jonas! Auf dem Konzert!",
-  "Der Lügner! Ich ruf ihn an.",
-  "Hey, was gibt's?",
-  "Du bist auf dem Konzert! Hast du mich angelogen?",
-  "Ähm... ja. Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
-  "Dann geh ich nächstes Mal allein. Viel Spaß mit deiner \"kranken\" Lüge.",
-  "Wie konntest du mich so verarschen? Ich dachte, wir sind Freunde!",
-  "Komm schon, es ist doch nur ein Konzert. Reg dich nicht so auf.",
-  "Nur ein Konzert? Das war mein erstes Konzert überhaupt! Ich hab mich total drauf gefreut!",
-  "Okay, okay. Es tut mir leid, okay? Ich hab nicht nachgedacht.",
-  "Das ist nicht einfach nur \"nicht nachdenken\", Jonas. Das ist richtig gemein.",
-  "Was willst du von mir hören? Dass ich ein Arschloch bin? Gut, ich bin ein Arschloch.",
-  "Nein, ich will, dass du verstehst, warum ich sauer bin. Das hier ist nicht cool.",
-  "Ja, ja, ich hab's kapiert. Ich hätte dich nicht anlügen sollen.",
-  "Und was ist mit der Band? Hast du sie getroffen?",
-  "Ja, aber es war nicht so besonders, wie ich dachte.",
-  "Toll. Dann hat sich deine Lüge also gar nicht gelohnt.",
-  "Nein, hat es nicht. Zufrieden?",
-  "Nein, ich bin nicht zufrieden. Aber ich will nicht mehr darüber reden.",
-  "Gut, dann reden wir nicht mehr darüber.",
-  "Und Jonas? Der steht jetzt da wie ein Depp. Folg NEXUS für mehr Storys."
+  "Robin, ich kann heute nicht zum Konzert – ich bin total krank.",
+  "Ich schwöre, ich bin echt krank, Bruder.",
+  "Das Konzert war doch wichtig für uns.",
+  "Digga, du klingst voll fit. Was läuft hier?",
+  "Ich meine, ich bin... ein bisschen krank.",
+  "Warte, was? Du hörst dich gar nicht krank an.",
+  "Ich glaube, er hat dich reingelegt, Robin.",
+  "Nein, Nex. Jonas würde mich nie anlügen.",
+  "Schau mal in seine Story. Der ist auf dem Konzert!",
+  "Was? Das kann nicht sein.",
+  "Und er ist mit Nico unterwegs. Der hat dich eiskalt abserviert.",
+  "Warum würde er das tun?",
+  "Hey, Leute.",
+  "Hey, Lügengeschichtenerzähler. Was sollte das?",
+  "Ich wollte mit Nico abhängen, ohne dass du denkst, ich muss immer alles mit dir machen.",
+  "Das ist kein Grund, mich anzulügen, Jonas!",
+  "Ich weiß, ich weiß. Es tut mir leid, ich habe dich angelogen.",
+  "Ich bin enttäuscht von dir, Jonas.",
+  "Was ist los mit dir, Jonas?",
+  "Ich dachte, es wäre cool, mal was ohne dich zu machen. Aber ich hätte dich nicht anlügen sollen.",
+  "Das erklärt nicht, warum du mich angelogen hast.",
+  "Ich wollte nicht, dass du denkst, ich finde dich langweilig. Aber das war falsch.",
+  "Langweilig? Ich bin dein Freund, Jonas.",
+  "Digga, du bist so ein Idiot. Robin ist dein echter Freund.",
+  "Ich weiß, ich weiß. Es tut mir leid.",
+  "Das reicht nicht, Jonas. Das reicht nicht.",
+  "Und, was denkst du? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
+  "jonas",
   "robin",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
   "jonas",
   "robin",
   "jonas",
   "robin",
-  "erzaehler",
-  "robin",
-  "robin",
+  "nex",
   "jonas",
   "robin",
   "jonas",
   "robin",
-  "robin",
+  "nex",
   "jonas",
   "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
-  "robin",
-  "jonas",
   "erzaehler"
  ],
  "orte": [
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "stadt",
-  "stadt",
-  "stadt",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
   "stadt",
   "stadt",
   "stadt",
@@ -91,483 +88,742 @@
  ],
  "emotionen": [
   "neutral",
-  "aufgeregt",
   "neutral",
   "traurig",
-  "neutral",
-  "traurig",
-  "neutral",
+  "wütend",
   "nervoes",
-  "wuetend",
+  "nervoes",
+  "wütend",
+  "aufgeregt",
+  "wütend",
+  "traurig",
+  "wütend",
+  "wütend",
   "neutral",
-  "wuetend",
+  "wütend",
   "neutral",
-  "wuetend",
-  "wuetend",
+  "wütend",
   "neutral",
-  "wuetend",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "wuetend",
-  "neutral",
-  "wuetend",
-  "neutral",
+  "traurig",
+  "wütend",
+  "traurig",
+  "wütend",
+  "traurig",
+  "traurig",
+  "wütend",
+  "traurig",
+  "wütend",
   "neutral"
  ],
  "schluesselwoerter": [
   "Konzert",
   "Lüge",
-  "Betrug",
-  "Freund",
+  "Verrat",
+  "Freundschaft",
   "Jonas",
   "Robin",
-  "Story",
-  "Backstage"
+  "Nex",
+  "Nico"
  ],
  "hashtags": [
-  "#betrug",
-  "#freundschaft",
-  "#konzert",
-  "#lügen",
-  "#nexus",
-  "#storytime",
-  "#jugendliche",
-  "#drama"
+  "#Freundschaft",
+  "#Verrat",
+  "#Konzert",
+  "#Lüge",
+  "#Drama",
+  "#Emotionen",
+  "#NEXUS"
  ],
- "titel": "Der große Konzertbetrug",
- "stimmung": "spannung",
- "beschreibung": "Jonas lügt Robin an, um allein auf ein Konzert zu gehen. Doch Robin findet die Wahrheit heraus. Was passiert als nächstes?",
+ "titel": "Konzert-Lügen und gebrochene Freundschaft",
+ "stimmung": "drama",
+ "beschreibung": "In dieser emotionalen Geschichte entdeckt Nex, dass sein bester Freund Jonas Robin absichtlich angelogen hat, um ein Konzert mit einem anderen Freund zu besuchen. Die Folgen sind dramatisch.",
  "pruef_fehler": [],
- "woerter": 298,
+ "woerter": 230,
  "modus": "story",
  "besetzung": [
+  "nex",
   "robin",
   "jonas"
  ],
  "idee": "Der beste Kumpel sagt das gemeinsame Konzert ab, weil er krank sei. Am Abend taucht er in einer Story mit jemand anderem auf.",
  "kategorie": "Verrat",
- "plan": "WAHRHEIT: Jonas hat Robin belogen, um selbst auf das exklusive Konzert zu gehen, weil er dort seine Lieblingsband backstage treffen wollte.\n\nMOTIVE:\n- Robin: Will das Konzert unbedingt erleben, weil er ein großer Fan ist und es sein erstes Konzert überhaupt sein soll.\n- Jonas: Will unbedingt die Band treffen, um sich mit ihnen zu brüdern und davon zu erzählen, um noch cooler zu wirken.\n\nHOOK: \"Robin, ich kann nicht zum Konzert – ich bin krank.\" Jonas' Stimme klingt komisch.\n\nKONFLIKT: Robin will auf das Konzert, Jonas will die Band treffen und hat keine Lust, Robin mitzunehmen.\n\nHINWEISE:\n- Jonas sagt: \"Ich wünschte, ich könnte mit dir gehen, Alter.\"\n- Jonas hustet plötzlich nicht mehr, als er denkt, dass Robin es nicht mehr hört.\n\nFALSCHE_FAEHRTE: Robin denkt, Jonas ist wirklich krank und fühlt sich schuldig, dass er ohne ihn geht.\n\nESKALATION: Robin sieht Jonas' Story mit jemand anderem auf dem Konzert.\n\nWENDUNG: Robin konfrontiert Jonas, der gesteht, dass er nie krank war.\n\nAUFLOESUNG: Jonas: \"Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?\"\n\nENDE: Robin: \"Dann geh ich nächstes Mal allein. Viel Spaß mit deiner 'kranken' Lüge.\" Er verlässt wütend das Zimmer.\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, stadt",
- "versuch": 1,
- "dauer_s": 1442.8,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 299.0,
-  "dialog_s": 447.5,
-  "lektorat_s": 391.6,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "plan": "WAHRHEIT: Jonas hat Robin absichtlich angelogen, um das Konzert mit seinem anderen Kumpel Nico zu besuchen, weil er Robin als „langweilig“ betrachtet und sich mit Nico cooler fühlt.\n\nMOTIVE: Nex will die Wahrheit herausfinden und Robin unterstützen, Robin will verstehen, warum Jonas ihn verraten hat, Jonas will sich mit Nico abgeben, ohne dass Robin davon weiß.\n\nHOOK: \"Robin, ich kann heute nicht zum Konzert – ich bin total krank.\"\n\nKONFLIKT: Robin will mit Jonas zum Konzert, aber Jonas hat vor, ihn zu betrügen. Persönlich geht es um Freundschaft und Vertrauen.\n\nHINWEISE: Jonas sagt: \"Ich schwöre, ich bin echt krank.\" (übertrieben) und \"Nico versteht das einfach besser.\" (Eifersucht)\n\nFALSCHE_FAEHRTE: Nex verdächtigt zuerst Nico, weil er denkt, dass Nico Jonas dazu gedrängt hat, Robin zu betrügen.\n\nESKALATION: Nex und Robin sehen Jonas‘ Story mit Nico auf dem Konzert. Robin ist am Boden zerstört.\n\nWENDUNG: Jonas gesteht, dass er nie krank war und das Konzert absichtlich mit Nico besuchen wollte.\n\nAUFLOESUNG: Jonas: \"Ich wollte einfach mal was Cooles erleben, ohne dass du dabei bist.\"\n\nENDE: Nex: \"Dann such dir halt coolere Freunde, aber lass Robin in Ruhe.\" Robin entscheidet sich, Jonas nicht mehr zu vertrauen, und geht mit Nex nach Hause.\n\nSTIMMUNG: drama|emotional\n\nORTE: stadt|wohnzimmer",
  "id": "1c8f204229",
  "bewertungen": [
   {
    "noten": {
     "hook": 6,
-    "logik": 4,
+    "logik": 7,
     "figuren": 6,
-    "konflikt": 7,
-    "dialog": 6,
+    "konflikt": 6,
+    "dialog": 3,
     "wendung": 3,
     "ende": 6,
     "straffheit": 7
    },
-   "gesamt": 5.37,
+   "gesamt": 5.56,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
-    "logik": 4,
+    "logik": 7,
     "figuren": 6,
-    "konflikt": 7,
-    "dialog": 6,
+    "konflikt": 6,
+    "dialog": 5,
     "wendung": 3,
     "ende": 6,
     "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
    "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [
+   "code_hinweise": [
     {
-     "zeile": 3,
-     "zitat": "Du klingst nicht krank.",
      "kriterium": "dialog",
-     "problem": "Robin klingt zu misstrauisch, obwohl er Jonas normalerweise gutgläubig ist.",
-     "schwere": "mittel"
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
     },
     {
-     "zeile": 12,
-     "zitat": "Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
-     "kriterium": "logik",
-     "problem": "Jonas' Motiv für die Lüge ist unklar und wenig überzeugend.",
-     "schwere": "schwer"
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Das kann nicht sein.",
+     "kriterium": "dialog",
+     "problem": "Robin klingt zu passiv und wenig überrascht, als er herausfindet, dass Jonas ihn angelogen hat.",
+     "schwere": "mittel"
     },
     {
      "zeile": 23,
-     "zitat": "Ja, aber es war nicht so besonders, wie ich dachte.",
+     "zitat": "Ich hab's kapiert.",
      "kriterium": "konflikt",
-     "problem": "Jonas zeigt keine Reue oder Einsicht in die Konsequenzen seiner Lüge.",
+     "problem": "Jonas gibt zu schnell auf und zeigt keine echte Reue oder Einsicht in sein Verhalten.",
      "schwere": "mittel"
+    },
+    {
+     "zeile": 29,
+     "zitat": "Ich... ich weiß nicht. Es tut mir leid?",
+     "kriterium": "dialog",
+     "problem": "Jonas' Entschuldigung klingt wenig aufrichtig und unüberlegt.",
+     "schwere": "leicht"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat Robin angelogen und ist ohne ihn auf ein Konzert gegangen.",
+    "was_ist_passiert": "Jonas hat Robin angelogen und ohne ihn zu einem Konzert gegangen.",
     "wer_ist_verantwortlich": "Jonas",
-    "motiv": "unklar",
+    "motiv": "Jonas wollte 'mal was Cooles erleben, ohne dass Robin dabei ist' (Zeile 15)",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Robin ist traurig, weil sein Freund Jonas ihn angelogen hat und ohne ihn auf ein Konzert geht. Als Robin Jonas auf dem Konzert sieht, ist er wütend und konfrontiert ihn. Jonas gibt zu, dass er Robin angelogen hat, aber Robin ist immer noch sauer.",
+   "zusammenfassung": "Robin ist traurig, weil Jonas ihn angelogen hat und ohne ihn zu einem Konzert geht. Nex hilft Robin, die Wahrheit herauszufinden und Jonas zur Rede zu stellen. Am Ende ist Robin enttäuscht von Jonas' Verhalten und die Freundschaft zwischen ihnen ist in Gefahr.",
    "anweisungen": [
-    "In Zeile 3: Robin sollte Jonas' Lüge zunächst glauben, um seine Gutgläubigkeit zu zeigen.",
-    "In Zeile 12: Jonas sollte ein klareres Motiv für seine Lüge haben, z.B. dass er Robin nicht dabeihaben wollte, weil er dachte, Robin würde ihn bei der Band blamieren.",
-    "In Zeile 23: Jonas sollte seine Reue und Einsicht zeigen, um den Konflikt zu verstärken.",
-    "Fügen Sie eine Szene ein, in der Robin über Jonas' Lüge nachdenkt und seine Gefühle ausdrückt, um die Logik der Geschichte zu stärken."
+    "In Zeile 10 sollte Robin überraschter und enttäuschter reagieren, um die Emotionen des Publikums besser zu treffen.",
+    "In Zeile 23 sollte Jonas eine längere und aufrichtigere Entschuldigung vorbringen, um den Konflikt glaubwürdiger zu lösen.",
+    "In Zeile 29 sollte Jonas' Entschuldigung überdacht und aufrichtiger klingen, um seine Reue glaubwürdiger zu machen.",
+    "Um die Geschichte packender zu gestalten, könnten weitere Konflikte oder Herausforderungen hinzugefügt werden, die Robin und Nex überwinden müssen.",
+    "Die Geschichte könnte am Ende offener bleiben, um die Zuschauer dazu zu ermutigen, ihre eigene Meinung zu bilden und über das Thema nachzudenken."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 380.0
+   "dauer_s": 439.7
   },
   {
    "noten": {
-    "hook": 3,
-    "logik": 6,
+    "hook": 6,
+    "logik": 5,
     "figuren": 5,
-    "konflikt": 5,
+    "konflikt": 6,
+    "dialog": 2,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.34,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Das Konzert war doch unser Ding.",
+     "kriterium": "figuren",
+     "problem": "Die Aussage wirkt übertrieben und unlogisch, wenn Jonas heimlich auf das Konzert gehen wollte. Es impliziert eine feste Absprache, die im weiteren Verlauf nicht relevant ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Der hat was vor, Robin.",
+     "kriterium": "dialog",
+     "problem": "Die Formulierung ist unnatürlich und wirkt wie ein Kommentar des Erzählers, der in den Dialog eindringt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Ich wollte einfach mal was Cooles erleben",
+     "kriterium": "motiv",
+     "problem": "Das Motiv ist schwach und wenig überzeugend. 'Cooles erleben' ist zu vage und erklärt nicht, warum Jonas Robin anlügen muss.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Und was ist mit uns, häh?",
+     "kriterium": "dialog",
+     "problem": "Die Frage wirkt überzogen und melodramatisch im Kontext der Situation. Nex' Reaktion ist unverhältnismäßig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Vielleicht war es falsch",
+     "kriterium": "dialog",
+     "problem": "Jonas' Entschuldigung ist schwach und wenig überzeugend. Er gesteht die Lüge nicht direkt ein und versucht, es herunterzuspielen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Es ist nicht okay.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist repetitiv und wenig aussagekräftig, nachdem Jonas sich bereits entschuldigt hat.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Robin angelogen, um heimlich auf ein Konzert zu gehen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte 'etwas Cooles erleben, ohne dass du dabei bist'.",
+    "wendung": "Nex findet Jonas' Story und enthüllt die Lüge.",
+    "offene_fragen": [
+     "Warum versteht Nico Jonas' Verhalten besser als Robin?",
+     "Was genau ist das Problem zwischen Jonas und Nico?"
+    ]
+   },
+   "zusammenfassung": "Robin vermisst ein Konzert, weil er glaubt, krank zu sein. Nex entdeckt, dass Jonas stattdessen mit einem Freund auf dem Konzert ist und ihn angelogen hat. Robin ist verletzt und konfrontiert Jonas, der sich entschuldigt, aber Robin findet die Entschuldigung unzureichend.",
+   "anweisungen": [
+    "Zeile 3: Überarbeite die Zeile, um die Aussage über das Konzert weniger absolut zu machen. Zum Beispiel: 'Das Konzert war doch wichtig für uns.'",
+    "Zeile 7: Formuliere die Zeile um, um sie natürlicher klingen zu lassen. Zum Beispiel: 'Ich glaube, er hat dich reingelegt, Robin.'",
+    "Zeile 15: Gib Jonas ein stärkeres, spezifischeres Motiv für seine Lüge. Zum Beispiel: 'Ich wollte mit Nico abhängen, ohne dass du denkst, ich muss immer alles mit dir machen.'",
+    "Zeile 19: Reduziere die Dramatik von Nex' Frage. Zum Beispiel: 'Was ist los mit dir, Jonas?'",
+    "Zeile 23: Lass Jonas die Lüge direkter gestehen. Zum Beispiel: 'Es tut mir leid, ich habe dich angelogen.'",
+    "Zeile 27: Ersetze die Zeile durch eine, die Robins Gefühle besser ausdrückt. Zum Beispiel: 'Ich bin enttäuscht von dir, Jonas.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 557.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 7,
     "dialog": 4,
     "wendung": 3,
     "ende": 3,
-    "straffheit": 6
+    "straffheit": 7
    },
-   "gesamt": 4.37,
+   "gesamt": 5.39,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 3,
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 15,
+     "zitat": "Ich wollte mit Nico abhängen, ohne dass du denkst, ich muss immer alles mit dir machen.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht wie eine echte 17-jährige Person.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Langweilig? Ich bin dein Freund, Jonas.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt zu gestelzt und nicht wie eine echte Reaktion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Das reicht nicht, Jonas. Das reicht nicht.",
+     "kriterium": "ende",
+     "problem": "Dieser Satz lässt die Geschichte unzufriedenstellend enden, ohne eine klare Entscheidung oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Robin angelogen, um ohne ihn auf ein Konzert zu gehen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte mal etwas ohne Robin machen und fürchtete, Robin könnte ihn für langweilig halten.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin ist enttäuscht von Jonas, der ihn angelogen hat, um ohne ihn auf ein Konzert zu gehen. Nex hilft Robin dabei, die Wahrheit herauszufinden und Jonas zur Rede zu stellen.",
+   "anweisungen": [
+    "In Zeile 15 sollte Jonas' Dialog natürlicher klingen, um glaubwürdiger zu sein.",
+    "In Zeile 22 sollte Robins Antwort echter und weniger gestelzt sein.",
+    "In Zeile 26 sollte die Geschichte mit einer klaren Entscheidung oder Pointe enden, um den Zuschauern ein befriedigendes Ende zu bieten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 1103.3
+  },
+  {
+   "noten": {
+    "hook": 5,
     "logik": 6,
     "figuren": 5,
-    "konflikt": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
     "dialog": 4,
-    "wendung": 3,
+    "wendung": 7,
     "ende": 3,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
    ],
    "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [],
-   "maengel_unbelegt": [
+   "code_hinweise": [
     {
-     "zeile": 1,
-     "Zitat": "Robin, ich kann nicht zum Konzert",
-     "kriterium": "hook",
-     "problem": "Der Einstieg ist sehr direkt und wenig fesselnd. Es fehlt eine atmosphärische Einleitung.",
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Das Konzert war doch wichtig für uns.",
+     "Kriterium": "konflikt",
+     "problem": "Der Konflikt wird zu schnell und ohne Vorbereitung etabliert. Warum war das Konzert so wichtig?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Digga, du klingst voll fit.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Digga' in jeder Konfrontation wirkt schnell abgenutzt.",
      "schwere": "leicht"
     },
     {
-     "zeile": 3,
-     "Zitat": "Wallah, ich fühl mich echt beschissen.",
-     "kriterium": "dialog",
-     "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Wallah' passt nicht zu den restlichen Dialogen.",
-     "schwere": "mittel"
-    },
-    {
      "zeile": 15,
-     "Zitat": "Komm schon, es ist doch nur ein Konzert.",
-     "kriterium": "konflikt",
-     "problem": "Jonas' Reaktion auf Robins Wut ist unpassend und abweisend. Er bagatellisiert die Situation, was den Konflikt nicht eskaliert, sondern ihn eher abflacht.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 19,
-     "Zitat": "Gut, ich bin ein Arschloch.",
-     "kriterium": "figuren",
-     "problem": "Diese Aussage wirkt aufgesetzt und dient nur dazu, die Situation zu entschärfen, ohne dass Jonas wirklich Verantwortung übernimmt. Es ist ein billiger Versuch, die Wut von Robin abzuwenden.",
+     "Zitat": "Ich wollte mit Nico abhängen, ohne dass du denkst...",
+     "Kriterium": "figuren",
+     "problem": "Jonas' Begründung ist schwach und unglaubwürdig. Warum kann er nicht einfach ehrlich sagen, dass er mit Nico abhängen wollte?",
      "schwere": "mittel"
     },
     {
      "zeile": 22,
-     "Zitat": "Und was ist mit der Band?",
-     "kriterium": "straffheit",
-     "problem": "Diese Frage ist unnötig und lenkt von der eigentlichen Problematik ab. Sie wirkt wie ein Füllsatz.",
+     "Zitat": "Ich wollte nicht, dass du denkst, ich finde dich langweilig.",
+     "Kriterium": "figuren",
+     "problem": "Diese Aussage ist ein Klischee und reduziert die Dynamik der Freundschaft auf eine simple Angst vor Langeweile. Es ist eine zu einfache Erklärung für Jonas' Verhalten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Digga, du bist so ein Idiot.",
+     "Kriterium": "dialog",
+     "problem": "Wiederholung des 'Digga' und die allgemeine Wortwahl wirken unpassend für die Situation und die Figuren.",
      "schwere": "leicht"
     },
     {
-     "zeile": 25,
-     "Zitat": "Zufrieden?",
-     "kriterium": "ende",
-     "problem": "Das Ende ist unbefriedigend und lässt den Konflikt ungelöst. Es gibt keine echte Konsequenz für Jonas' Verhalten.",
+     "zeile": 27,
+     "Zitat": "Und, was denkst du? Folg NEXUS für mehr Storys.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts zwischen Robin und Jonas, sondern nur eine Frage an die Zuschauer.",
      "schwere": "schwer"
     }
    ],
+   "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Jonas hat Robin angelogen, dass er krank sei, um heimlich auf ein Konzert zu gehen.",
+    "was_ist_passiert": "Jonas hat Robin angelogen, um mit Nico auf ein Konzert zu gehen.",
     "wer_ist_verantwortlich": "Jonas",
-    "motiv": "Er wollte die Band treffen, ohne von Robin 'im Schlepptau' sein zu müssen.",
-    "wendung": "keine",
+    "motiv": "Jonas wollte mit Nico abhängen, ohne dass Robin denkt, er müsse immer alles mit ihm machen, und wollte nicht, dass Robin denkt, er finde ihn langweilig.",
+    "wendung": "Nex entdeckt Jonas auf dem Konzert mit Nico.",
     "offene_fragen": [
-     "Warum hat Jonas Robin nicht einfach gesagt, dass er die Band treffen wollte?",
-     "Warum hat Jonas Robin angelogen, anstatt ihm einfach zu sagen, dass er nicht mitkommen kann?"
+     "Warum war Nico auf dem Konzert?",
+     "Warum hat Jonas Nico überhaupt eingeladen?"
     ]
    },
-   "zusammenfassung": "Robin ist traurig, weil Jonas behauptet, krank zu sein und nicht mit ihm zu einem Konzert gehen zu können. Robin entdeckt, dass Jonas die ganze Zeit auf dem Konzert war und lügt. Robin ist wütend und konfrontiert Jonas, der sich schließlich entschuldigt, aber seine Lüge hat sich nicht gelohnt.",
+   "zusammenfassung": "Robin ist traurig, weil Jonas ihn angelogen hat und stattdessen mit Nico auf einem Konzert war. Nex deckt die Lüge auf und konfrontiert Jonas, der zugibt, dass er Robin nicht langweilig finden wollte. Am Ende entschuldigt sich Jonas, aber Robin ist noch immer enttäuscht.",
    "anweisungen": [
-    "Zeile 1: Ersetze die neutrale Erzählerstimme durch eine atmosphärischere Einleitung, die die Vorfreude auf das Konzert andeutet.",
-    "Zeile 3: Entferne 'Wallah' und formuliere den Satz um, um ihn natürlicher klingen zu lassen. Vermeide übertriebenen Slang.",
-    "Zeile 15: Lass Jonas' Reaktion auf Robins Wut aggressiver oder defensiver sein, um den Konflikt zu intensivieren.",
-    "Zeile 19: Streiche die Aussage 'Gut, ich bin ein Arschloch.' Lass Jonas stattdessen eine aufrichtigere Entschuldigung abgeben, die seine Verantwortung für sein Verhalten anerkennt.",
-    "Zeile 22: Entferne die Frage nach der Band. Konzentriere dich stattdessen auf die emotionale Auswirkung von Jonas' Lüge auf Robin.",
-    "Zeile 25-28: Ersetze das unbefriedigende Ende durch eine Konsequenz für Jonas' Verhalten. Zum Beispiel könnte Robin beschließen, Jonas eine Weile zu meiden oder Jonas muss eine Wiedergutmachungsleistung erbringen."
+    "Zeile 3: Überarbeite die Begründung, warum das Konzert wichtig war. Zeige die Bedeutung durch eine kurze Szene oder einen Dialog, bevor Jonas sich krank meldet.",
+    "Zeile 4-24: Reduziere die Verwendung von Slang wie 'Digga' und sorge für natürlichere Dialoge. Vermeide Klischees wie die Angst, langweilig zu sein.",
+    "Zeile 15: Gib Jonas eine glaubwürdigere Motivation für seine Lüge. Vielleicht hat er Angst vor Robins Reaktion oder fühlt sich von ihm erdrückt.",
+    "Zeile 27: Schreibe ein befriedigendes Ende, das den Konflikt zwischen Robin und Jonas auflöst. Zeige, wie sie ihre Freundschaft wiederherstellen oder zumindest einen Weg finden, miteinander umzugehen.",
+    "Zeile 1-26: Kürze die Geschichte. Viele Wiederholungen und unnötige Dialoge können entfernt werden, um die Handlung zu straffen.",
+    "Überprüfe die Logik: Warum hat Nico Jonas überhaupt eingeladen? Gibt es eine Verbindung zwischen Nico und Robin, die relevant ist?"
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 554.0
+   "dauer_s": 571.8
   }
  ],
+ "dauer_s": 1845.6,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 380.9,
+  "dialog_s": 690.8,
+  "lektorat_s": 549.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1219.8,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 4.5,
-   "logik": 5.0,
+   "hook": 5.5,
+   "logik": 6.5,
    "figuren": 5.5,
-   "konflikt": 6.0,
-   "dialog": 5.0,
-   "wendung": 3.0,
-   "ende": 4.5,
+   "konflikt": 5.5,
+   "dialog": 3.5,
+   "wendung": 5.0,
+   "ende": 3.0,
    "straffheit": 6.5
   },
-  "gesamt": 4.87,
+  "gesamt": 5.22,
   "bestanden": false,
-  "entscheidung": "verworfen",
+  "entscheidung": "ueberarbeiten",
   "kombiniert": true,
   "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
   "einzeln": [
    {
     "noten": {
      "hook": 6,
-     "logik": 4,
+     "logik": 7,
      "figuren": 6,
      "konflikt": 7,
-     "dialog": 6,
+     "dialog": 4,
      "wendung": 3,
-     "ende": 6,
+     "ende": 3,
      "straffheit": 7
     },
-    "gesamt": 5.37,
+    "gesamt": 5.39,
     "bestanden": false,
     "entscheidung": "ueberarbeiten",
     "modell_noten": {
      "hook": 6,
-     "logik": 4,
+     "logik": 7,
      "figuren": 6,
      "konflikt": 7,
-     "dialog": 6,
+     "dialog": 5,
      "wendung": 3,
-     "ende": 6,
+     "ende": 3,
      "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
-    "abzuege": [],
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+    ],
     "code_fehler": [],
-    "code_hinweise": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
     "maengel": [
      {
-      "zeile": 3,
-      "zitat": "Du klingst nicht krank.",
+      "zeile": 15,
+      "zitat": "Ich wollte mit Nico abhängen, ohne dass du denkst, ich muss immer alles mit dir machen.",
       "kriterium": "dialog",
-      "problem": "Robin klingt zu misstrauisch, obwohl er Jonas normalerweise gutgläubig ist.",
+      "problem": "Dieser Satz klingt nicht wie eine echte 17-jährige Person.",
       "schwere": "mittel"
      },
      {
-      "zeile": 12,
-      "zitat": "Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
-      "kriterium": "logik",
-      "problem": "Jonas' Motiv für die Lüge ist unklar und wenig überzeugend.",
+      "zeile": 22,
+      "zitat": "Langweilig? Ich bin dein Freund, Jonas.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt zu gestelzt und nicht wie eine echte Reaktion.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Das reicht nicht, Jonas. Das reicht nicht.",
+      "kriterium": "ende",
+      "problem": "Dieser Satz lässt die Geschichte unzufriedenstellend enden, ohne eine klare Entscheidung oder Pointe.",
       "schwere": "schwer"
-     },
-     {
-      "zeile": 23,
-      "zitat": "Ja, aber es war nicht so besonders, wie ich dachte.",
-      "kriterium": "konflikt",
-      "problem": "Jonas zeigt keine Reue oder Einsicht in die Konsequenzen seiner Lüge.",
-      "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas hat Robin angelogen und ist ohne ihn auf ein Konzert gegangen.",
+     "was_ist_passiert": "Jonas hat Robin angelogen, um ohne ihn auf ein Konzert zu gehen.",
      "wer_ist_verantwortlich": "Jonas",
-     "motiv": "unklar",
+     "motiv": "Er wollte mal etwas ohne Robin machen und fürchtete, Robin könnte ihn für langweilig halten.",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Robin ist traurig, weil sein Freund Jonas ihn angelogen hat und ohne ihn auf ein Konzert geht. Als Robin Jonas auf dem Konzert sieht, ist er wütend und konfrontiert ihn. Jonas gibt zu, dass er Robin angelogen hat, aber Robin ist immer noch sauer.",
+    "zusammenfassung": "Robin ist enttäuscht von Jonas, der ihn angelogen hat, um ohne ihn auf ein Konzert zu gehen. Nex hilft Robin dabei, die Wahrheit herauszufinden und Jonas zur Rede zu stellen.",
     "anweisungen": [
-     "In Zeile 3: Robin sollte Jonas' Lüge zunächst glauben, um seine Gutgläubigkeit zu zeigen.",
-     "In Zeile 12: Jonas sollte ein klareres Motiv für seine Lüge haben, z.B. dass er Robin nicht dabeihaben wollte, weil er dachte, Robin würde ihn bei der Band blamieren.",
-     "In Zeile 23: Jonas sollte seine Reue und Einsicht zeigen, um den Konflikt zu verstärken.",
-     "Fügen Sie eine Szene ein, in der Robin über Jonas' Lüge nachdenkt und seine Gefühle ausdrückt, um die Logik der Geschichte zu stärken."
+     "In Zeile 15 sollte Jonas' Dialog natürlicher klingen, um glaubwürdiger zu sein.",
+     "In Zeile 22 sollte Robins Antwort echter und weniger gestelzt sein.",
+     "In Zeile 26 sollte die Geschichte mit einer klaren Entscheidung oder Pointe enden, um den Zuschauern ein befriedigendes Ende zu bieten."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 380.0
+    "dauer_s": 1103.3
    },
    {
     "noten": {
-     "hook": 3,
+     "hook": 5,
      "logik": 6,
      "figuren": 5,
-     "konflikt": 5,
-     "dialog": 4,
-     "wendung": 3,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 7,
      "ende": 3,
      "straffheit": 6
     },
-    "gesamt": 4.37,
+    "gesamt": 5.05,
     "bestanden": false,
-    "entscheidung": "verworfen",
+    "entscheidung": "ueberarbeiten",
     "modell_noten": {
-     "hook": 3,
+     "hook": 5,
      "logik": 6,
      "figuren": 5,
-     "konflikt": 5,
+     "konflikt": 4,
      "dialog": 4,
-     "wendung": 3,
+     "wendung": 7,
      "ende": 3,
      "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
     ],
     "code_fehler": [],
-    "code_hinweise": [],
-    "maengel": [],
-    "maengel_unbelegt": [
+    "code_hinweise": [
      {
-      "zeile": 1,
-      "Zitat": "Robin, ich kann nicht zum Konzert",
-      "kriterium": "hook",
-      "problem": "Der Einstieg ist sehr direkt und wenig fesselnd. Es fehlt eine atmosphärische Einleitung.",
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 3,
+      "Zitat": "Das Konzert war doch wichtig für uns.",
+      "Kriterium": "konflikt",
+      "problem": "Der Konflikt wird zu schnell und ohne Vorbereitung etabliert. Warum war das Konzert so wichtig?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Digga, du klingst voll fit.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Digga' in jeder Konfrontation wirkt schnell abgenutzt.",
       "schwere": "leicht"
      },
      {
-      "zeile": 3,
-      "Zitat": "Wallah, ich fühl mich echt beschissen.",
-      "kriterium": "dialog",
-      "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Wallah' passt nicht zu den restlichen Dialogen.",
-      "schwere": "mittel"
-     },
-     {
       "zeile": 15,
-      "Zitat": "Komm schon, es ist doch nur ein Konzert.",
-      "kriterium": "konflikt",
-      "problem": "Jonas' Reaktion auf Robins Wut ist unpassend und abweisend. Er bagatellisiert die Situation, was den Konflikt nicht eskaliert, sondern ihn eher abflacht.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 19,
-      "Zitat": "Gut, ich bin ein Arschloch.",
-      "kriterium": "figuren",
-      "problem": "Diese Aussage wirkt aufgesetzt und dient nur dazu, die Situation zu entschärfen, ohne dass Jonas wirklich Verantwortung übernimmt. Es ist ein billiger Versuch, die Wut von Robin abzuwenden.",
+      "Zitat": "Ich wollte mit Nico abhängen, ohne dass du denkst...",
+      "Kriterium": "figuren",
+      "problem": "Jonas' Begründung ist schwach und unglaubwürdig. Warum kann er nicht einfach ehrlich sagen, dass er mit Nico abhängen wollte?",
       "schwere": "mittel"
      },
      {
       "zeile": 22,
-      "Zitat": "Und was ist mit der Band?",
-      "kriterium": "straffheit",
-      "problem": "Diese Frage ist unnötig und lenkt von der eigentlichen Problematik ab. Sie wirkt wie ein Füllsatz.",
+      "Zitat": "Ich wollte nicht, dass du denkst, ich finde dich langweilig.",
+      "Kriterium": "figuren",
+      "problem": "Diese Aussage ist ein Klischee und reduziert die Dynamik der Freundschaft auf eine simple Angst vor Langeweile. Es ist eine zu einfache Erklärung für Jonas' Verhalten.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Digga, du bist so ein Idiot.",
+      "Kriterium": "dialog",
+      "problem": "Wiederholung des 'Digga' und die allgemeine Wortwahl wirken unpassend für die Situation und die Figuren.",
       "schwere": "leicht"
      },
      {
-      "zeile": 25,
-      "Zitat": "Zufrieden?",
-      "kriterium": "ende",
-      "problem": "Das Ende ist unbefriedigend und lässt den Konflikt ungelöst. Es gibt keine echte Konsequenz für Jonas' Verhalten.",
+      "zeile": 27,
+      "Zitat": "Und, was denkst du? Folg NEXUS für mehr Storys.",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts zwischen Robin und Jonas, sondern nur eine Frage an die Zuschauer.",
       "schwere": "schwer"
      }
     ],
+    "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Jonas hat Robin angelogen, dass er krank sei, um heimlich auf ein Konzert zu gehen.",
+     "was_ist_passiert": "Jonas hat Robin angelogen, um mit Nico auf ein Konzert zu gehen.",
      "wer_ist_verantwortlich": "Jonas",
-     "motiv": "Er wollte die Band treffen, ohne von Robin 'im Schlepptau' sein zu müssen.",
-     "wendung": "keine",
+     "motiv": "Jonas wollte mit Nico abhängen, ohne dass Robin denkt, er müsse immer alles mit ihm machen, und wollte nicht, dass Robin denkt, er finde ihn langweilig.",
+     "wendung": "Nex entdeckt Jonas auf dem Konzert mit Nico.",
      "offene_fragen": [
-      "Warum hat Jonas Robin nicht einfach gesagt, dass er die Band treffen wollte?",
-      "Warum hat Jonas Robin angelogen, anstatt ihm einfach zu sagen, dass er nicht mitkommen kann?"
+      "Warum war Nico auf dem Konzert?",
+      "Warum hat Jonas Nico überhaupt eingeladen?"
      ]
     },
-    "zusammenfassung": "Robin ist traurig, weil Jonas behauptet, krank zu sein und nicht mit ihm zu einem Konzert gehen zu können. Robin entdeckt, dass Jonas die ganze Zeit auf dem Konzert war und lügt. Robin ist wütend und konfrontiert Jonas, der sich schließlich entschuldigt, aber seine Lüge hat sich nicht gelohnt.",
+    "zusammenfassung": "Robin ist traurig, weil Jonas ihn angelogen hat und stattdessen mit Nico auf einem Konzert war. Nex deckt die Lüge auf und konfrontiert Jonas, der zugibt, dass er Robin nicht langweilig finden wollte. Am Ende entschuldigt sich Jonas, aber Robin ist noch immer enttäuscht.",
     "anweisungen": [
-     "Zeile 1: Ersetze die neutrale Erzählerstimme durch eine atmosphärischere Einleitung, die die Vorfreude auf das Konzert andeutet.",
-     "Zeile 3: Entferne 'Wallah' und formuliere den Satz um, um ihn natürlicher klingen zu lassen. Vermeide übertriebenen Slang.",
-     "Zeile 15: Lass Jonas' Reaktion auf Robins Wut aggressiver oder defensiver sein, um den Konflikt zu intensivieren.",
-     "Zeile 19: Streiche die Aussage 'Gut, ich bin ein Arschloch.' Lass Jonas stattdessen eine aufrichtigere Entschuldigung abgeben, die seine Verantwortung für sein Verhalten anerkennt.",
-     "Zeile 22: Entferne die Frage nach der Band. Konzentriere dich stattdessen auf die emotionale Auswirkung von Jonas' Lüge auf Robin.",
-     "Zeile 25-28: Ersetze das unbefriedigende Ende durch eine Konsequenz für Jonas' Verhalten. Zum Beispiel könnte Robin beschließen, Jonas eine Weile zu meiden oder Jonas muss eine Wiedergutmachungsleistung erbringen."
+     "Zeile 3: Überarbeite die Begründung, warum das Konzert wichtig war. Zeige die Bedeutung durch eine kurze Szene oder einen Dialog, bevor Jonas sich krank meldet.",
+     "Zeile 4-24: Reduziere die Verwendung von Slang wie 'Digga' und sorge für natürlichere Dialoge. Vermeide Klischees wie die Angst, langweilig zu sein.",
+     "Zeile 15: Gib Jonas eine glaubwürdigere Motivation für seine Lüge. Vielleicht hat er Angst vor Robins Reaktion oder fühlt sich von ihm erdrückt.",
+     "Zeile 27: Schreibe ein befriedigendes Ende, das den Konflikt zwischen Robin und Jonas auflöst. Zeige, wie sie ihre Freundschaft wiederherstellen oder zumindest einen Weg finden, miteinander umzugehen.",
+     "Zeile 1-26: Kürze die Geschichte. Viele Wiederholungen und unnötige Dialoge können entfernt werden, um die Handlung zu straffen.",
+     "Überprüfe die Logik: Warum hat Nico Jonas überhaupt eingeladen? Gibt es eine Verbindung zwischen Nico und Robin, die relevant ist?"
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 554.0
+    "dauer_s": 571.8
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37",
-   "6 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.39",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.05",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
   ],
   "code_fehler": [],
-  "code_hinweise": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
   "maengel": [
    {
-    "zeile": 3,
-    "zitat": "Du klingst nicht krank.",
+    "zeile": 15,
+    "zitat": "Ich wollte mit Nico abhängen, ohne dass du denkst, ich muss immer alles mit dir machen.",
     "kriterium": "dialog",
-    "problem": "Robin klingt zu misstrauisch, obwohl er Jonas normalerweise gutgläubig ist.",
+    "problem": "Dieser Satz klingt nicht wie eine echte 17-jährige Person.",
     "schwere": "mittel"
    },
    {
-    "zeile": 12,
-    "zitat": "Ich wollte einfach die Band treffen, ohne dich im Schlepptau, okay?",
-    "kriterium": "logik",
-    "problem": "Jonas' Motiv für die Lüge ist unklar und wenig überzeugend.",
+    "zeile": 22,
+    "zitat": "Langweilig? Ich bin dein Freund, Jonas.",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt zu gestelzt und nicht wie eine echte Reaktion.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Das reicht nicht, Jonas. Das reicht nicht.",
+    "kriterium": "ende",
+    "problem": "Dieser Satz lässt die Geschichte unzufriedenstellend enden, ohne eine klare Entscheidung oder Pointe.",
     "schwere": "schwer"
    },
    {
-    "zeile": 23,
-    "zitat": "Ja, aber es war nicht so besonders, wie ich dachte.",
-    "kriterium": "konflikt",
-    "problem": "Jonas zeigt keine Reue oder Einsicht in die Konsequenzen seiner Lüge.",
+    "zeile": 3,
+    "Zitat": "Das Konzert war doch wichtig für uns.",
+    "Kriterium": "konflikt",
+    "problem": "Der Konflikt wird zu schnell und ohne Vorbereitung etabliert. Warum war das Konzert so wichtig?",
     "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Digga, du klingst voll fit.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Digga' in jeder Konfrontation wirkt schnell abgenutzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Ich wollte mit Nico abhängen, ohne dass du denkst...",
+    "Kriterium": "figuren",
+    "problem": "Jonas' Begründung ist schwach und unglaubwürdig. Warum kann er nicht einfach ehrlich sagen, dass er mit Nico abhängen wollte?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Ich wollte nicht, dass du denkst, ich finde dich langweilig.",
+    "Kriterium": "figuren",
+    "problem": "Diese Aussage ist ein Klischee und reduziert die Dynamik der Freundschaft auf eine simple Angst vor Langeweile. Es ist eine zu einfache Erklärung für Jonas' Verhalten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Digga, du bist so ein Idiot.",
+    "Kriterium": "dialog",
+    "problem": "Wiederholung des 'Digga' und die allgemeine Wortwahl wirken unpassend für die Situation und die Figuren.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Und, was denkst du? Folg NEXUS für mehr Storys.",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts zwischen Robin und Jonas, sondern nur eine Frage an die Zuschauer.",
+    "schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Jonas hat Robin angelogen, dass er krank sei, um heimlich auf ein Konzert zu gehen.",
+   "was_ist_passiert": "Jonas hat Robin angelogen, um mit Nico auf ein Konzert zu gehen.",
    "wer_ist_verantwortlich": "Jonas",
-   "motiv": "Er wollte die Band treffen, ohne von Robin 'im Schlepptau' sein zu müssen.",
-   "wendung": "keine",
+   "motiv": "Jonas wollte mit Nico abhängen, ohne dass Robin denkt, er müsse immer alles mit ihm machen, und wollte nicht, dass Robin denkt, er finde ihn langweilig.",
+   "wendung": "Nex entdeckt Jonas auf dem Konzert mit Nico.",
    "offene_fragen": [
-    "Warum hat Jonas Robin nicht einfach gesagt, dass er die Band treffen wollte?",
-    "Warum hat Jonas Robin angelogen, anstatt ihm einfach zu sagen, dass er nicht mitkommen kann?"
+    "Warum war Nico auf dem Konzert?",
+    "Warum hat Jonas Nico überhaupt eingeladen?"
    ]
   },
-  "zusammenfassung": "Robin ist traurig, weil Jonas behauptet, krank zu sein und nicht mit ihm zu einem Konzert gehen zu können. Robin entdeckt, dass Jonas die ganze Zeit auf dem Konzert war und lügt. Robin ist wütend und konfrontiert Jonas, der sich schließlich entschuldigt, aber seine Lüge hat sich nicht gelohnt.",
+  "zusammenfassung": "Robin ist traurig, weil Jonas ihn angelogen hat und stattdessen mit Nico auf einem Konzert war. Nex deckt die Lüge auf und konfrontiert Jonas, der zugibt, dass er Robin nicht langweilig finden wollte. Am Ende entschuldigt sich Jonas, aber Robin ist noch immer enttäuscht.",
   "anweisungen": [
-   "In Zeile 3: Robin sollte Jonas' Lüge zunächst glauben, um seine Gutgläubigkeit zu zeigen.",
-   "In Zeile 12: Jonas sollte ein klareres Motiv für seine Lüge haben, z.B. dass er Robin nicht dabeihaben wollte, weil er dachte, Robin würde ihn bei der Band blamieren.",
-   "In Zeile 23: Jonas sollte seine Reue und Einsicht zeigen, um den Konflikt zu verstärken.",
-   "Fügen Sie eine Szene ein, in der Robin über Jonas' Lüge nachdenkt und seine Gefühle ausdrückt, um die Logik der Geschichte zu stärken.",
-   "Zeile 1: Ersetze die neutrale Erzählerstimme durch eine atmosphärischere Einleitung, die die Vorfreude auf das Konzert andeutet.",
-   "Zeile 3: Entferne 'Wallah' und formuliere den Satz um, um ihn natürlicher klingen zu lassen. Vermeide übertriebenen Slang.",
-   "Zeile 15: Lass Jonas' Reaktion auf Robins Wut aggressiver oder defensiver sein, um den Konflikt zu intensivieren.",
-   "Zeile 19: Streiche die Aussage 'Gut, ich bin ein Arschloch.' Lass Jonas stattdessen eine aufrichtigere Entschuldigung abgeben, die seine Verantwortung für sein Verhalten anerkennt.",
-   "Zeile 22: Entferne die Frage nach der Band. Konzentriere dich stattdessen auf die emotionale Auswirkung von Jonas' Lüge auf Robin.",
-   "Zeile 25-28: Ersetze das unbefriedigende Ende durch eine Konsequenz für Jonas' Verhalten. Zum Beispiel könnte Robin beschließen, Jonas eine Weile zu meiden oder Jonas muss eine Wiedergutmachungsleistung erbringen."
+   "In Zeile 15 sollte Jonas' Dialog natürlicher klingen, um glaubwürdiger zu sein.",
+   "In Zeile 22 sollte Robins Antwort echter und weniger gestelzt sein.",
+   "In Zeile 26 sollte die Geschichte mit einer klaren Entscheidung oder Pointe enden, um den Zuschauern ein befriedigendes Ende zu bieten.",
+   "Zeile 3: Überarbeite die Begründung, warum das Konzert wichtig war. Zeige die Bedeutung durch eine kurze Szene oder einen Dialog, bevor Jonas sich krank meldet.",
+   "Zeile 4-24: Reduziere die Verwendung von Slang wie 'Digga' und sorge für natürlichere Dialoge. Vermeide Klischees wie die Angst, langweilig zu sein.",
+   "Zeile 15: Gib Jonas eine glaubwürdigere Motivation für seine Lüge. Vielleicht hat er Angst vor Robins Reaktion oder fühlt sich von ihm erdrückt.",
+   "Zeile 27: Schreibe ein befriedigendes Ende, das den Konflikt zwischen Robin und Jonas auflöst. Zeige, wie sie ihre Freundschaft wiederherstellen oder zumindest einen Weg finden, miteinander umzugehen.",
+   "Zeile 1-26: Kürze die Geschichte. Viele Wiederholungen und unnötige Dialoge können entfernt werden, um die Handlung zu straffen.",
+   "Überprüfe die Logik: Warum hat Nico Jonas überhaupt eingeladen? Gibt es eine Verbindung zwischen Nico und Robin, die relevant ist?"
   ]
  },
- "werkstatt_lauf": "9"
+ "werkstatt_lauf": "14"
 }

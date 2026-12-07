@@ -1,71 +1,65 @@
 {
  "saetze": [
-  "Ich wusste, du warst es, Jonas!",
-  "Digga, was ist hier los? Warum lachen alle?",
-  "Keine Ahnung, Bruder. Vielleicht weil du noch an Popstars glaubst?",
-  "Wallah, das ist nicht witzig. Wer hat das ausgeplaudert?",
-  "Ich... ich wusste nichts, Nex.",
-  "Nex, es tut mir leid. Ich dachte nicht, dass es so schlimm ist.",
-  "Mia? Bist du das gewesen?",
-  "Ehrlich jetzt? Ich dachte, es ist nur ein Geheimnis.",
-  "Die ganze Klasse lacht. Selbst die Lehrer wissen davon.",
-  "Das ist nicht fair! Wer hat das gemacht?",
-  "Manchmal muss man Opfer bringen für den Ruhm.",
-  "Nex, ich... ich wollte nicht, dass das passiert.",
-  "Robin? Was hast du getan?",
-  "Jonas hat gesagt, wenn ich es verrate, macht er mich zum Schulclown.",
-  "Jonas, du bist so ein Arschloch!",
-  "Komm schon, Nex. Es ist doch nur ein Geheimnis.",
-  "Nein, Jonas. Das ist Verrat.",
-  "Digga, Robin, du hast echt nichts gewusst?",
-  "Ich schwöre, Nex, ich wollte dich nicht verraten.",
-  "Nex, du musst verstehen, dass Jonas Druck gemacht hat.",
-  "Ja, Nex, es war alles meine Idee. Robin ist unschuldig.",
-  "Unschuldig? Er hat mitgespielt!",
-  "Nein, Nex, ich hatte Angst. Jonas hat gedroht, mich fertigzumachen.",
-  "Nex, du musst das verstehen. Jonas ist derjenige, der schuld ist.",
-  "Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.",
-  "Nein, Jonas. Das ist Verrat. Und dafür wirst du bezahlen.",
-  "Nex, bitte. Ich wollte das nicht.",
-  "Nex, du musst jetzt ruhig bleiben.",
-  "Wer hat hier Unrecht?",
-  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+  "Nein, nein, nein! Das kann nicht wahr sein!",
+  "Was ist los, Nex?",
+  "Jemand hat das Video von mir beim Singen im Karneval geteilt!",
+  "Bruder, das ist Gold wert! Jeder muss das sehen!",
+  "Jonas, das ist nicht lustig! Das war privat!",
+  "Entspann dich, Nex. Es ist nur ein Witz.",
+  "Leute, schaut mal! Nex‘ peinlichster Moment!",
+  "Jonas, das ist nicht okay.",
+  "Ich hab zufällig gehört, wie Jonas...",
+  "Jonas, was soll der Scheiß?!",
+  "Was? Ich hab nur das geteilt, was ich gesehen hab.",
+  "Du hast mein Vertrauen missbraucht!",
+  "Ach, komm schon, Nex. Es ist nicht so schlimm.",
+  "Doch, Jonas. Es ist schlimm. Du hast Nex verletzt und sein Vertrauen missbraucht. Das kannst du nicht einfach wiedergutmachen.",
+  "Okay, okay, ich hab’s verstanden. Es tut mir leid.",
+  "Nex, bitte verzeih ihm.",
+  "Ich weiß nicht, ob ich das kann. Jonas, du bist mein bester Freund. Warum hast du das getan?",
+  "Ich... ich wollte einfach mal der King der Klasse sein. Ich war neidisch auf deine Beliebtheit.",
+  "Jonas, das ist keine Entschuldigung.",
+  "Nein, das ist es nicht. Ich brauche Zeit, um darüber nachzudenken.",
+  "Was wird jetzt aus der Freundschaft zwischen Nex und Jonas?",
+  "Warte, was? Jonas, du hast Nex absichtlich bloßgestellt?",
+  "Ja, und? Es ist doch nur ein Video.",
+  "Nein, Jonas. Es geht nicht um das Video. Es geht darum, dass du Nex verletzt hast.",
+  "Genau, Mia. Jonas hat mein Vertrauen missbraucht.",
+  "Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.",
+  "Nex, bitte verzeih ihm. Er hat einen Fehler gemacht.",
+  "Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
+  "nex",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "jonas",
+  "mia",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
   "erzaehler",
-  "nex",
-  "jonas",
-  "nex",
   "robin",
+  "jonas",
   "mia",
-  "nex",
-  "mia",
-  "erzaehler",
   "nex",
   "jonas",
   "robin",
-  "nex",
-  "robin",
-  "nex",
-  "jonas",
-  "nex",
-  "nex",
-  "robin",
-  "mia",
-  "jonas",
-  "nex",
-  "robin",
-  "mia",
-  "jonas",
-  "nex",
-  "robin",
-  "mia",
-  "erzaehler",
   "erzaehler"
  ],
  "orte": [
-  "schulhof",
-  "schulhof",
   "schulhof",
   "schulhof",
   "schulhof",
@@ -96,59 +90,57 @@
   "klassenzimmer"
  ],
  "emotionen": [
-  "neutral",
-  "wuetend",
-  "neutral",
   "wuetend",
   "nervoes",
-  "neutral",
   "wuetend",
-  "traurig",
+  "aufgeregt",
+  "wuetend",
   "neutral",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "wuetend",
+  "defensiv",
+  "wuetend",
+  "defensiv",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "traurig",
   "wuetend",
   "neutral",
   "nervoes",
-  "wuetend",
+  "defensiv",
   "traurig",
   "wuetend",
-  "neutral",
-  "traurig",
-  "wuetend",
+  "aufgeregt",
   "nervoes",
-  "neutral",
-  "neutral",
-  "wuetend",
-  "nervoes",
-  "neutral",
-  "neutral",
-  "wuetend",
-  "traurig",
-  "neutral",
-  "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
   "Verrat",
   "Geheimnis",
-  "Freund",
-  "Ruhm",
-  "Schuld",
-  "Lachen",
-  "Wahrheit",
-  "Entschuldigung"
+  "Beliebtheit",
+  "Vertrauen",
+  "peinlich",
+  "King der Klasse",
+  "Lüge",
+  "Wahrheit"
  ],
  "hashtags": [
   "#Verrat",
   "#Freundschaft",
   "#Geheimnis",
-  "#Schulhofdrama",
+  "#Beliebtheit",
   "#NEXUS"
  ],
- "titel": "Wer hat Nex verraten?",
- "stimmung": "drama",
- "beschreibung": "Nex' peinlichstes Geheimnis ist an die ganze Klasse ausgelaufen. Wer hat ihn verraten? Und warum?",
+ "titel": "Der Verrat des besten Freundes",
+ "stimmung": "emotional",
+ "beschreibung": "Als Jonas das peinliche Geheimnis seines besten Freundes Nex verrät, eskaliert die Situation. Wer wird am Ende lachen?",
  "pruef_fehler": [],
- "woerter": 241,
+ "woerter": 249,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -158,231 +150,392 @@
  ],
  "idee": "Zwei beste Freunde, einer hintergeht den anderen: Er verrät ein peinliches Geheimnis an die ganze Klasse, um selbst beliebt zu werden.",
  "kategorie": "Verrat",
- "plan": "WAHRHEIT: Jonas hat Nex' peinliches Geheimnis (dass er als Kind an Popstars glaubte) verraten, um bei der Klasse als neuer \"Beliebtester\" zu glänzen. Robin wusste davon und hat es aus Angst vor Jonas' Drohungen nicht verraten.\nMOTIVE: Nex will seinen Freund beschützen, Jonas will cool sein, Robin will keinen Ärger.\nHOOK: \"Ich wusste, du warst es, Jonas!\"\nKONFLIKT: Nex vs. Jonas – Nex will Gerechtigkeit, Jonas will Ruhm.\nHINWEISE: Jonas: \"Manchmal muss man Opfer bringen für den Ruhm.\" Robin: \"Ich... ich wollte nicht, dass das passiert.\"\nFALSCHE_FAEHRTE: Mia scheint Nex' Geheimnis verraten zu haben, weil sie oft allein ist und neugierig wirkt.\nESKALATION: Das ganze Klassenzimmer lacht Nex aus, selbst die Lehrer wissen davon.\nWENDUNG: Robin gesteht, dass Jonas ihn gezwungen hat, stillzuhalten.\nAUFLOESUNG: Robin: \"Jonas hat gesagt, wenn ich es verrate, macht er mich zum Schulclown.\"\nENDE: Nex entschuldigt sich bei Robin und droht Jonas, es selbst an die große Glocke zu hängen, wenn er nicht aufhört.\nSTIMMUNG: drama\nORTE: schulhof, klassenzimmer",
- "versuch": 1,
- "dauer_s": 1808.7,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 359.8,
-  "dialog_s": 648.2,
-  "lektorat_s": 518.6,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "plan": "WAHRHEIT: Jonas verrät Nex‘ peinliches Geheimnis, weil er selbst in der Klasse angeben und der Beliebteste werden will.\n\nMOTIVE:\n- Nex: Will Jonas‘ Vertrauen, weil er ihn als besten Freund sieht. Verbirgt, dass er heimlich für einen Schulwettbewerb übt.\n- Jonas: Will der King der Klasse sein. Verbirgt, dass er neidisch auf Nex‘ Beliebtheit ist.\n- Robin: Will helfen, aber alles nur noch schlimmer machen. Verbirgt, dass er Jonas‘ Plan zufällig mitbekommen hat.\n- Mia: Will die Wahrheit sagen. Verbirgt, dass sie Jonas‘ Lüge durchschaut hat.\n\nHOOK: \"Nex‘ peinlichster Moment wird gerade vor der ganzen Klasse geteilt!\"\n\nKONFLIKT: Nex will Jonas‘ Vertrauen zurückgewinnen, während Jonas versucht, seine Lüge zu vertuschen und beliebter zu werden. Nex‘ Ruf steht auf dem Spiel.\n\nHINWEISE:\n- Jonas: \"Ich hab da was, das wird euch alle umhauen!\" (lässt vermuten, dass er etwas Großes hat)\n- Robin: \"Ich hab zufällig gehört, wie Jonas...\" (lässt vermuten, dass er mehr weiß)\n\nFALSCHE_FAEHRTE: Man denkt zuerst, dass Robin das Geheimnis verbreitet hat, weil er so nervös und ungeschickt wirkt.\n\nESKALATION: Das Video mit Nex‘ peinlichem Moment geht viral in der Klasse, immer mehr Leute lachen darüber. Nex fühlt sich betrogen und Jonas wird von allen gefeiert.\n\nWENDUNG: Mia stellt sich plötzlich vor die Klasse und sagt: \"Jonas hat das Video absichtlich verbreitet, um beliebter zu werden!\"\n\nAUFLOESUNG: Mia: \"Ich habe gesehen, wie Jonas Nex‘ Video absichtlich an alle geschickt hat, weil er neidisch auf dessen Beliebtheit war.\"\n\nENDE: Nex entscheidet sich, Jonas nicht zu verzeihen, aber sagt: \"Ich bin trotzdem besser als du, denn ich brauche keine Lügen, um beliebt zu sein.\" (Cliffhanger: Wie wird die Klasse jetzt mit Jonas umgehen?)\n\nSTIMMUNG: emotional|drama\n\nORTE: schulhof|klassenzimmer",
  "id": "1153a4ad12",
  "bewertungen": [
   {
    "noten": {
-    "hook": 6,
-    "logik": 4,
+    "hook": 5,
+    "logik": 7,
     "figuren": 6,
-    "konflikt": 6,
-    "dialog": 5,
-    "wendung": 3,
-    "ende": 3,
-    "straffheit": 5
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 7,
+    "straffheit": 8
    },
-   "gesamt": 4.61,
+   "gesamt": 6.46,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 6,
-    "logik": 5,
+    "hook": 5,
+    "logik": 7,
     "figuren": 6,
-    "konflikt": 6,
-    "dialog": 5,
-    "wendung": 3,
-    "ende": 3,
-    "straffheit": 7
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 7,
+    "straffheit": 8
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
-    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
-   ],
+   "abzuege": [],
    "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "straffheit",
-     "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
-    },
-    {
-     "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
-    }
-   ],
+   "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 11,
-     "zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+     "zeile": 1,
+     "zitat": "Nex‘ peinlichster Moment wird gerade vor der ganzen Klasse geteilt!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Emotion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Chill, es ist nur ein Witz.",
      "kriterium": "dialog",
-     "problem": "Dieser Satz passt nicht zu Jonas' Charakter und Motiv.",
-     "schwere": "mittel"
+     "problem": "Jonas' Antwort klingt nicht authentisch und passt nicht zu seinem Charakter.",
+     "schwere": "leicht"
     },
     {
-     "zeile": 25,
-     "zitat": "Komm schon, Nex, es ist doch nur ein Geheimnis.",
-     "kriterium": "konflikt",
-     "problem": "Dieser Satz schwächt den Konflikt ab.",
+     "zeile": 22,
+     "zitat": "Weil ich der Beliebteste sein wollte. Ist das so schlimm?",
+     "kriterium": "motiv",
+     "problem": "Das Motiv von Jonas erscheint zu einfach und wenig durchdacht.",
      "schwere": "mittel"
-    },
-    {
-     "zeile": 29,
-     "zitat": "Wer hat hier Unrecht?",
-     "kriterium": "ende",
-     "problem": "Diese Frage lässt die Geschichte unvollständig erscheinen.",
-     "schwere": "schwer"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Nex' Geheimnis wurde verraten und die Klasse lacht darüber.",
+    "was_ist_passiert": "Nex' peinlichster Moment wird in der Klasse geteilt.",
     "wer_ist_verantwortlich": "Jonas",
-    "motiv": "Unklar",
+    "motiv": "Um beliebt zu sein",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Nex' Geheimnis wird von Jonas verraten, was zu einem Konflikt zwischen den Freunden führt. Robin ist unschuldig, wird aber von Jonas erpresst. Mia versucht, die Situation zu klären.",
+   "zusammenfassung": "Nex' peinlichster Moment wird in der Klasse geteilt, was zu einem Konflikt mit Jonas führt. Mia und Robin sind beteiligt und müssen sich auf Nex' Seite stellen. Jonas gibt schließlich zu, dass er Nex' Vertrauen missbraucht hat, um beliebt zu sein.",
    "anweisungen": [
-    "Kläre Jonas' Motiv auf, warum er Nex' Geheimnis verraten hat.",
-    "Stärke den Konflikt zwischen Nex und Jonas, indem du Jonas' Hinterhältigkeit klarer herausarbeitest.",
-    "Entscheide dich für ein klares Ende, anstatt eine offene Frage zu stellen.",
-    "Entwickle die Charaktere weiter, insbesondere Robin, um seine Unschuld und seine Angst vor Jonas zu verdeutlichen.",
-    "Verwende den Dialog, um die Emotionen der Figuren besser zum Ausdruck zu bringen."
+    "Verstärke die Emotionen in der Einleitung, um das Interesse der Zuschauer zu wecken.",
+    "Entwickle Jonas' Charakter und Motiv besser, um seine Handlungen glaubwürdiger zu machen.",
+    "Arbeite an der Authentizität des Dialogs, insbesondere bei Jonas' Antworten.",
+    "Füge mehr Konflikte und Spannungen zwischen den Figuren ein, um die Geschichte packender zu gestalten.",
+    "Kläre Jonas' Motiv und Handlungen besser auf, um die Geschichte schlüssiger zu machen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 393.4
+   "dauer_s": 325.6
   },
   {
    "noten": {
-    "hook": 5,
-    "logik": 5,
-    "figuren": 4,
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
     "konflikt": 6,
     "dialog": 4,
     "wendung": 6,
-    "ende": 3,
-    "straffheit": 3
+    "ende": 4,
+    "straffheit": 6
    },
-   "gesamt": 4.61,
+   "gesamt": 5.02,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 5,
-    "logik": 5,
-    "figuren": 4,
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
     "konflikt": 6,
     "dialog": 4,
     "wendung": 6,
-    "ende": 3,
-    "straffheit": 5
+    "ende": 4,
+    "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
-   ],
+   "abzuege": [],
    "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "straffheit",
-     "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
-    },
-    {
-     "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
-    }
-   ],
+   "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 2,
-     "Zitat": "Digga, was ist hier los?",
-     "Kriterium": "dialog",
-     "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Situation ist übertrieben.",
+     "zeile": 1,
+     "zitat": "Nex‘ peinlichster Moment wird gerade",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu passiv und erklärt zu viel. Es fehlt ein direkter Einstieg.",
      "schwere": "mittel"
     },
     {
      "zeile": 3,
-     "Zitat": "Vielleicht weil du noch an Popstars glaubst?",
-     "Kriterium": "dialog",
-     "problem": "Der Spruch ist platt und wenig originell. Er dient nur dazu, Jonas als frech darzustellen, ohne Substanz.",
+     "zitat": "Ich schwöre, das wird euch alle umhauen!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist übertrieben und unnatürlich. Es klingt nach einem Klischee.",
      "schwere": "leicht"
     },
     {
-     "zeile": 9,
-     "Zitat": "Die ganze Klasse lacht.",
-     "Kriterium": "straffheit",
-     "problem": "Diese Zeile ist unnötig und beschreibend. Die Reaktion der Klasse sollte durch Dialog oder Mimik der Figuren gezeigt werden.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 11,
-     "Zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
-     "Kriterium": "figuren",
-     "problem": "Jonas' Motiv ist zu simpel und klischeehaft. 'Ruhm' ist eine schwache und unkonkrete Motivation für Verrat.",
+     "zeile": 12,
+     "zitat": "Chill, es ist nur ein Witz.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Jonas ist unpassend und verharmlosend angesichts von Nex' Wut.",
      "schwere": "mittel"
     },
     {
      "zeile": 14,
-     "Zitat": "Jonas hat gesagt, wenn ich es verrate...",
-     "Kriterium": "logik",
-     "problem": "Die Aussage, dass Jonas Robin zum Schulclown machen würde, wenn er das Geheimnis verrät, ist unklar und wenig glaubwürdig. Was genau bedeutet das?",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 25,
-     "Zitat": "Komm schon, Nex, reg dich ab.",
-     "Kriterium": "dialog",
-     "problem": "Diese Zeile ist unpassend und wirkt unmotiviert. Jonas' Verhalten wirkt dadurch inkonsistent.",
+     "zitat": "Ich bin trotzdem besser als du, denn ich",
+     "kriterium": "dialog",
+     "problem": "Der Spruch ist kitschig und wenig überzeugend. Nex wirkt dadurch weniger sympathisch.",
      "schwere": "leicht"
     },
     {
-     "zeile": 30,
-     "Zitat": "Was hättet ihr gemacht?",
-     "Kriterium": "ende",
-     "problem": "Die Frage an die Zuschauer ist zwar Standard, aber hier wirkt sie abrupt und unbefriedigend. Die Geschichte endet ohne Auflösung des Konflikts.",
+     "zeile": 22,
+     "zitat": "Weil ich der Beliebteste sein wollte.",
+     "kriterium": "figuren",
+     "problem": "Das Motiv ist banal und wenig motivierend für Jonas' Verhalten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Vielleicht braucht Jonas Zeit, um zu",
+     "kriterium": "ende",
+     "problem": "Die Aussage von Mia ist zu weich und lässt die Geschichte ohne klare Konsequenzen enden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "zitat": "Wer wird jetzt lachen?",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist unpassend und lenkt vom eigentlichen Konflikt ab.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas teilt ein peinliches Video von Nex vor der Klasse.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte beliebter werden.",
+    "wendung": "Mia deckt auf, dass Jonas die Aktion geplant hat.",
+    "offene_fragen": [
+     "Was genau ist auf dem Video zu sehen?",
+     "Wie hat Jonas das Video bekommen?"
+    ]
+   },
+   "zusammenfassung": "Nex wird von Jonas bloßgestellt, als dieser ein peinliches Video von ihm vor der ganzen Klasse teilt. Jonas gesteht, dies getan zu haben, um beliebter zu sein, was zu einem Streit mit Nex und der Aufdeckung seiner hinterhältigen Pläne führt. Am Ende verspricht Jonas, sein Fehlverhalten wiedergutzumachen, während Nex ihm skeptisch gegenübersteht.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die Erzählerzeile durch eine direkte Szene, die den peinlichen Moment zeigt, bevor Jonas ihn teilt. Beginne mit Nex' Reaktion.",
+    "Zeile 3: Überarbeite Jonas' Dialog, um ihn weniger theatralisch und glaubwürdiger zu gestalten. Lass ihn subtiler provozieren.",
+    "Zeile 12: Lass Jonas' Reaktion auf Nex' Wut realistischer und defensiver wirken. Vermeide die Verharmlosung.",
+    "Zeile 14: Streiche den Spruch von Nex. Lass seine Wut durch seine Handlungen und Mimik zeigen.",
+    "Zeile 22: Gib Jonas ein komplexeres Motiv. Vielleicht ist er unsicher und versucht, durch die Bloßstellung von Nex seine eigene Unsicherheit zu überspielen.",
+    "Zeile 28: Lass Mia eine konkretere Aussage machen, die die Konsequenzen von Jonas' Handlungen hervorhebt. Zum Beispiel: 'Du hast Nex verletzt und sein Vertrauen missbraucht. Das kannst du nicht einfach wiedergutmachen.'",
+    "Zeile 31: Ersetze die Frage an die Zuschauer durch eine Andeutung der zukünftigen Entwicklung der Beziehung zwischen Nex und Jonas."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 476.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas das ist“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „jonas das ist“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ich hab nur das geteilt, was ich gesehen hab.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort klingt nicht überzeugend und passt nicht zu seinem vorherigen Verhalten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ich... ich wollte einfach mal der King der Klasse sein. Ich war neidisch auf deine Beliebtheit.",
+     "kriterium": "logik",
+     "problem": "Jonas' Motiv klingt unglaubwürdig, da er zuvor selbstbewusst und frech wirkte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Ja, und? Es ist doch nur ein Video.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Aussage schwächt den Konflikt ab und mindert die Dramatik der Situation.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Ein Geheimnis über Nex wird öffentlich bekannt gemacht, was zu Spott und Bloßstellung führt.",
-    "wer_ist_verantwortlich": "Jonas hat Robin unter Druck gesetzt, das Geheimnis zu verraten. Robin hat es dann tatsächlich verraten.",
-    "motiv": "Jonas wollte offenbar Ruhm erlangen, indem er das Geheimnis ausnutzte. Robin handelte aus Angst vor Jonas.",
-    "wendung": "Die Enthüllung, dass Jonas Robin dazu gebracht hat, das Geheimnis zu verraten, und nicht Robin selbst der Hauptschuldige ist.",
-    "offene_fragen": [
-     "Was genau ist das Geheimnis über Nex?",
-     "Warum wollte Jonas Ruhm erlangen?",
-     "Welche Art von Druck hat Jonas Robin genau ausgeübt?"
-    ]
+    "was_ist_passiert": "Jonas hat ein privates Video von Nex geteilt, was Nex wütend macht.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas war neidisch auf Nex' Beliebtheit und wollte selbst der 'King der Klasse' sein.",
+    "wendung": "keine",
+    "offene_fragen": []
    },
-   "zusammenfassung": "Ein Geheimnis über Nex wird an die ganze Klasse verraten, was zu öffentlicher Bloßstellung führt. Er beschuldigt seine Freunde Jonas, Robin und Mia, darin verwickelt zu sein. Es stellt sich heraus, dass Jonas Robin unter Druck gesetzt hat, das Geheimnis preiszugeben, und Nex schwört Rache.",
+   "zusammenfassung": "Nex ist wütend, weil Jonas ein privates Video von ihm geteilt hat. Mia und Robin versuchen zu vermitteln, während Jonas seine Motive offenbart.",
    "anweisungen": [
-    "Zeile 2: Ersetze 'Digga, was ist hier los?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zum Teufel geht hier vor sich?').",
-    "Zeile 3: Überarbeite Jonas' Spruch, um ihn weniger klischeehaft und origineller zu gestalten. Er sollte subtiler und hinterhältiger sein.",
-    "Zeile 9: Entferne die Zeile 'Die ganze Klasse lacht.' und zeige stattdessen die Reaktion der Klasse durch Dialog oder Mimik der Figuren.",
-    "Zeile 11: Gib Jonas ein konkreteres und überzeugenderes Motiv für seinen Verrat. 'Ruhm' ist zu vage.",
-    "Zeile 14: Erkläre genauer, was Jonas mit 'Schulclown machen' meinte. Konkretisiere die Drohung.",
-    "Zeile 25: Überarbeite Jonas' Zeile, um sie motivierter und glaubwürdiger zu gestalten. Er sollte nicht einfach nur sagen 'reg dich ab'.",
-    "Zeile 30: Füge eine kurze Szene hinzu, in der Nex eine erste Reaktion auf die Situation zeigt (z.B. eine Drohung an Jonas oder eine Erklärung für seine Freunde). Das Ende sollte nicht nur eine Frage an die Zuschauer sein."
+    "In Zeile 11: Jonas sollte eine überzeugendere Antwort geben, die zu seinem Charakter passt.",
+    "In Zeile 18: Jonas' Motiv sollte klarer und glaubwürdiger dargestellt werden.",
+    "In Zeile 23: Jonas sollte seine Aussage überdenken, um den Konflikt zu stärken.",
+    "Die Geschichte könnte von einer klareren Positionierung der Figuren und einer stärkeren Konfliktdynamik profitieren."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 329.7
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas das ist“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „jonas das ist“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Nein, nein, nein! Das kann nicht wahr sein!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist übertrieben und wirkt unnatürlich. 'Nein, nein, nein!' ist ein Klischee.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Bruder, das ist Gold wert! Jeder muss das sehen!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und wenig authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Entspann dich, Nex. Es ist nur ein Witz.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Reaktion wirkt unpassend angesichts von Nex's Wut und dem Vertrauensbruch. Es ist kein harmloser Witz.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ach, komm schon, Nex. Es ist nicht so schlimm.",
+     "kriterium": "figuren",
+     "problem": "Jonas' wiederholte Abwehr und Minimierung des Problems wirken unauthentisch und wenig charakterlich nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich weiß nicht, ob ich das kann.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Nex's Aussage lässt die Geschichte offen, ohne eine klare emotionale Auflösung oder einen Ausblick.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Warte, was? Jonas, du hast Nex absichtlich bloßgestellt?",
+     "kriterium": "dialog",
+     "problem": "Robin stellt eine Frage, die bereits durch Jonas' Geständnis beantwortet wurde. Es ist unnötig und wiederholt Informationen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Video von Nex beim Singen im Karneval wurde online gestellt.",
+    "wer_ist_verantwortlich": "Jonas hat das Video geteilt.",
+    "motiv": "Jonas wollte der 'King der Klasse' sein und war neidisch auf Nex's Beliebtheit.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex ist wütend, weil ein peinliches Video von ihm im Karneval online gestellt wurde. Jonas gesteht, das Video geteilt zu haben, weil er beliebt sein wollte. Nex braucht Zeit, um über den Verrat seines besten Freundes nachzudenken.",
+   "anweisungen": [
+    "Zeile 1: Ersetze den übertriebenen Dialog durch eine realistischere Reaktion von Nex, z.B. 'Ich kann das nicht fassen!'",
+    "Zeile 6: Ändere Jonas' Antwort, um seine Schuld und sein schlechtes Urteil zu zeigen, z.B. 'Das ist nicht okay, Nex.'",
+    "Zeile 13: Lass Jonas' Reaktion authentischer wirken, z.B. 'Ich weiß, das war dumm von mir.'",
+    "Zeile 17: Gib Nex eine konkretere Aussage, die seine Gefühle und seine Entscheidung zeigt, z.B. 'Ich brauche Zeit, um zu überlegen, ob ich dir wieder vertrauen kann.'",
+    "Zeile 22: Entferne diese Zeile, da sie unnötig ist und Informationen wiederholt.",
+    "Zeile 28: Überarbeite das Ende, um eine klarere Auflösung des Konflikts und einen Ausblick auf die Zukunft der Freundschaft zu geben. Zum Beispiel: 'Nex braucht Zeit, aber er hofft, dass Jonas seine Fehler versteht und die Freundschaft retten kann.'"
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 622.0
+   "dauer_s": 483.1
   }
  ],
+ "dauer_s": 1308.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 356.5,
+  "dialog_s": 397.5,
+  "lektorat_s": 318.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 880.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 5.5,
-   "logik": 4.5,
-   "figuren": 5.0,
-   "konflikt": 6.0,
+   "hook": 6.0,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 6.5,
    "dialog": 4.5,
-   "wendung": 4.5,
-   "ende": 3.0,
-   "straffheit": 4.0
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 4.5
   },
-  "gesamt": 4.61,
+  "gesamt": 4.99,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -391,321 +544,293 @@
    {
     "noten": {
      "hook": 6,
-     "logik": 4,
+     "logik": 5,
      "figuren": 6,
-     "konflikt": 6,
+     "konflikt": 7,
      "dialog": 5,
      "wendung": 3,
-     "ende": 3,
+     "ende": 6,
      "straffheit": 5
     },
-    "gesamt": 4.61,
+    "gesamt": 5.27,
     "bestanden": false,
-    "entscheidung": "verworfen",
+    "entscheidung": "ueberarbeiten",
     "modell_noten": {
      "hook": 6,
      "logik": 5,
      "figuren": 6,
-     "konflikt": 6,
+     "konflikt": 7,
      "dialog": 5,
      "wendung": 3,
-     "ende": 3,
+     "ende": 6,
      "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
-     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas das ist“"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+      "problem": "1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“"
      },
      {
       "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+      "problem": "Floskel wiederholt: „jonas das ist“"
      }
     ],
     "maengel": [
      {
       "zeile": 11,
-      "zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+      "zitat": "Ich hab nur das geteilt, was ich gesehen hab.",
       "kriterium": "dialog",
-      "problem": "Dieser Satz passt nicht zu Jonas' Charakter und Motiv.",
+      "problem": "Jonas' Antwort klingt nicht überzeugend und passt nicht zu seinem vorherigen Verhalten.",
       "schwere": "mittel"
      },
      {
-      "zeile": 25,
-      "zitat": "Komm schon, Nex, es ist doch nur ein Geheimnis.",
+      "zeile": 18,
+      "zitat": "Ich... ich wollte einfach mal der King der Klasse sein. Ich war neidisch auf deine Beliebtheit.",
+      "kriterium": "logik",
+      "problem": "Jonas' Motiv klingt unglaubwürdig, da er zuvor selbstbewusst und frech wirkte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Ja, und? Es ist doch nur ein Video.",
       "kriterium": "konflikt",
-      "problem": "Dieser Satz schwächt den Konflikt ab.",
+      "problem": "Jonas' Aussage schwächt den Konflikt ab und mindert die Dramatik der Situation.",
       "schwere": "mittel"
-     },
-     {
-      "zeile": 29,
-      "zitat": "Wer hat hier Unrecht?",
-      "kriterium": "ende",
-      "problem": "Diese Frage lässt die Geschichte unvollständig erscheinen.",
-      "schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Nex' Geheimnis wurde verraten und die Klasse lacht darüber.",
+     "was_ist_passiert": "Jonas hat ein privates Video von Nex geteilt, was Nex wütend macht.",
      "wer_ist_verantwortlich": "Jonas",
-     "motiv": "Unklar",
+     "motiv": "Jonas war neidisch auf Nex' Beliebtheit und wollte selbst der 'King der Klasse' sein.",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Nex' Geheimnis wird von Jonas verraten, was zu einem Konflikt zwischen den Freunden führt. Robin ist unschuldig, wird aber von Jonas erpresst. Mia versucht, die Situation zu klären.",
+    "zusammenfassung": "Nex ist wütend, weil Jonas ein privates Video von ihm geteilt hat. Mia und Robin versuchen zu vermitteln, während Jonas seine Motive offenbart.",
     "anweisungen": [
-     "Kläre Jonas' Motiv auf, warum er Nex' Geheimnis verraten hat.",
-     "Stärke den Konflikt zwischen Nex und Jonas, indem du Jonas' Hinterhältigkeit klarer herausarbeitest.",
-     "Entscheide dich für ein klares Ende, anstatt eine offene Frage zu stellen.",
-     "Entwickle die Charaktere weiter, insbesondere Robin, um seine Unschuld und seine Angst vor Jonas zu verdeutlichen.",
-     "Verwende den Dialog, um die Emotionen der Figuren besser zum Ausdruck zu bringen."
+     "In Zeile 11: Jonas sollte eine überzeugendere Antwort geben, die zu seinem Charakter passt.",
+     "In Zeile 18: Jonas' Motiv sollte klarer und glaubwürdiger dargestellt werden.",
+     "In Zeile 23: Jonas sollte seine Aussage überdenken, um den Konflikt zu stärken.",
+     "Die Geschichte könnte von einer klareren Positionierung der Figuren und einer stärkeren Konfliktdynamik profitieren."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 393.4
+    "dauer_s": 329.7
    },
    {
     "noten": {
-     "hook": 5,
-     "logik": 5,
-     "figuren": 4,
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
      "konflikt": 6,
      "dialog": 4,
-     "wendung": 6,
+     "wendung": 3,
      "ende": 3,
-     "straffheit": 3
+     "straffheit": 4
     },
-    "gesamt": 4.61,
+    "gesamt": 4.71,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 5,
-     "logik": 5,
-     "figuren": 4,
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
      "konflikt": 6,
      "dialog": 4,
-     "wendung": 6,
+     "wendung": 3,
      "ende": 3,
-     "straffheit": 5
+     "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas das ist“"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
       "kriterium": "straffheit",
-      "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+      "problem": "1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“"
      },
      {
       "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+      "problem": "Floskel wiederholt: „jonas das ist“"
      }
     ],
     "maengel": [
      {
-      "zeile": 2,
-      "Zitat": "Digga, was ist hier los?",
-      "Kriterium": "dialog",
-      "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Situation ist übertrieben.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 3,
-      "Zitat": "Vielleicht weil du noch an Popstars glaubst?",
-      "Kriterium": "dialog",
-      "problem": "Der Spruch ist platt und wenig originell. Er dient nur dazu, Jonas als frech darzustellen, ohne Substanz.",
+      "zeile": 1,
+      "Zitat": "Nein, nein, nein! Das kann nicht wahr sein!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist übertrieben und wirkt unnatürlich. 'Nein, nein, nein!' ist ein Klischee.",
       "schwere": "leicht"
      },
      {
-      "zeile": 9,
-      "Zitat": "Die ganze Klasse lacht.",
-      "Kriterium": "straffheit",
-      "problem": "Diese Zeile ist unnötig und beschreibend. Die Reaktion der Klasse sollte durch Dialog oder Mimik der Figuren gezeigt werden.",
+      "zeile": 4,
+      "Zitat": "Bruder, das ist Gold wert! Jeder muss das sehen!",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und wenig authentisch für die Zielgruppe.",
       "schwere": "leicht"
      },
      {
-      "zeile": 11,
-      "Zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
-      "Kriterium": "figuren",
-      "problem": "Jonas' Motiv ist zu simpel und klischeehaft. 'Ruhm' ist eine schwache und unkonkrete Motivation für Verrat.",
+      "zeile": 6,
+      "Zitat": "Entspann dich, Nex. Es ist nur ein Witz.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Reaktion wirkt unpassend angesichts von Nex's Wut und dem Vertrauensbruch. Es ist kein harmloser Witz.",
       "schwere": "mittel"
      },
      {
-      "zeile": 14,
-      "Zitat": "Jonas hat gesagt, wenn ich es verrate...",
-      "Kriterium": "logik",
-      "problem": "Die Aussage, dass Jonas Robin zum Schulclown machen würde, wenn er das Geheimnis verrät, ist unklar und wenig glaubwürdig. Was genau bedeutet das?",
+      "zeile": 13,
+      "Zitat": "Ach, komm schon, Nex. Es ist nicht so schlimm.",
+      "kriterium": "figuren",
+      "problem": "Jonas' wiederholte Abwehr und Minimierung des Problems wirken unauthentisch und wenig charakterlich nachvollziehbar.",
       "schwere": "mittel"
      },
      {
-      "zeile": 25,
-      "Zitat": "Komm schon, Nex, reg dich ab.",
-      "Kriterium": "dialog",
-      "problem": "Diese Zeile ist unpassend und wirkt unmotiviert. Jonas' Verhalten wirkt dadurch inkonsistent.",
+      "zeile": 17,
+      "Zitat": "Ich weiß nicht, ob ich das kann.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Nex's Aussage lässt die Geschichte offen, ohne eine klare emotionale Auflösung oder einen Ausblick.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Warte, was? Jonas, du hast Nex absichtlich bloßgestellt?",
+      "kriterium": "dialog",
+      "problem": "Robin stellt eine Frage, die bereits durch Jonas' Geständnis beantwortet wurde. Es ist unnötig und wiederholt Informationen.",
       "schwere": "leicht"
-     },
-     {
-      "zeile": 30,
-      "Zitat": "Was hättet ihr gemacht?",
-      "Kriterium": "ende",
-      "problem": "Die Frage an die Zuschauer ist zwar Standard, aber hier wirkt sie abrupt und unbefriedigend. Die Geschichte endet ohne Auflösung des Konflikts.",
-      "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Ein Geheimnis über Nex wird öffentlich bekannt gemacht, was zu Spott und Bloßstellung führt.",
-     "wer_ist_verantwortlich": "Jonas hat Robin unter Druck gesetzt, das Geheimnis zu verraten. Robin hat es dann tatsächlich verraten.",
-     "motiv": "Jonas wollte offenbar Ruhm erlangen, indem er das Geheimnis ausnutzte. Robin handelte aus Angst vor Jonas.",
-     "wendung": "Die Enthüllung, dass Jonas Robin dazu gebracht hat, das Geheimnis zu verraten, und nicht Robin selbst der Hauptschuldige ist.",
-     "offene_fragen": [
-      "Was genau ist das Geheimnis über Nex?",
-      "Warum wollte Jonas Ruhm erlangen?",
-      "Welche Art von Druck hat Jonas Robin genau ausgeübt?"
-     ]
+     "was_ist_passiert": "Ein Video von Nex beim Singen im Karneval wurde online gestellt.",
+     "wer_ist_verantwortlich": "Jonas hat das Video geteilt.",
+     "motiv": "Jonas wollte der 'King der Klasse' sein und war neidisch auf Nex's Beliebtheit.",
+     "wendung": "keine",
+     "offene_fragen": []
     },
-    "zusammenfassung": "Ein Geheimnis über Nex wird an die ganze Klasse verraten, was zu öffentlicher Bloßstellung führt. Er beschuldigt seine Freunde Jonas, Robin und Mia, darin verwickelt zu sein. Es stellt sich heraus, dass Jonas Robin unter Druck gesetzt hat, das Geheimnis preiszugeben, und Nex schwört Rache.",
+    "zusammenfassung": "Nex ist wütend, weil ein peinliches Video von ihm im Karneval online gestellt wurde. Jonas gesteht, das Video geteilt zu haben, weil er beliebt sein wollte. Nex braucht Zeit, um über den Verrat seines besten Freundes nachzudenken.",
     "anweisungen": [
-     "Zeile 2: Ersetze 'Digga, was ist hier los?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zum Teufel geht hier vor sich?').",
-     "Zeile 3: Überarbeite Jonas' Spruch, um ihn weniger klischeehaft und origineller zu gestalten. Er sollte subtiler und hinterhältiger sein.",
-     "Zeile 9: Entferne die Zeile 'Die ganze Klasse lacht.' und zeige stattdessen die Reaktion der Klasse durch Dialog oder Mimik der Figuren.",
-     "Zeile 11: Gib Jonas ein konkreteres und überzeugenderes Motiv für seinen Verrat. 'Ruhm' ist zu vage.",
-     "Zeile 14: Erkläre genauer, was Jonas mit 'Schulclown machen' meinte. Konkretisiere die Drohung.",
-     "Zeile 25: Überarbeite Jonas' Zeile, um sie motivierter und glaubwürdiger zu gestalten. Er sollte nicht einfach nur sagen 'reg dich ab'.",
-     "Zeile 30: Füge eine kurze Szene hinzu, in der Nex eine erste Reaktion auf die Situation zeigt (z.B. eine Drohung an Jonas oder eine Erklärung für seine Freunde). Das Ende sollte nicht nur eine Frage an die Zuschauer sein."
+     "Zeile 1: Ersetze den übertriebenen Dialog durch eine realistischere Reaktion von Nex, z.B. 'Ich kann das nicht fassen!'",
+     "Zeile 6: Ändere Jonas' Antwort, um seine Schuld und sein schlechtes Urteil zu zeigen, z.B. 'Das ist nicht okay, Nex.'",
+     "Zeile 13: Lass Jonas' Reaktion authentischer wirken, z.B. 'Ich weiß, das war dumm von mir.'",
+     "Zeile 17: Gib Nex eine konkretere Aussage, die seine Gefühle und seine Entscheidung zeigt, z.B. 'Ich brauche Zeit, um zu überlegen, ob ich dir wieder vertrauen kann.'",
+     "Zeile 22: Entferne diese Zeile, da sie unnötig ist und Informationen wiederholt.",
+     "Zeile 28: Überarbeite das Ende, um eine klarere Auflösung des Konflikts und einen Ausblick auf die Zukunft der Freundschaft zu geben. Zum Beispiel: 'Nex braucht Zeit, aber er hofft, dass Jonas seine Fehler versteht und die Freundschaft retten kann.'"
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 622.0
+    "dauer_s": 483.1
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.61",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
-   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
-   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“",
-   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.71",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas das ist“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „jonas das ist“"
   ],
   "code_fehler": [],
   "code_hinweise": [
    {
     "kriterium": "straffheit",
-    "problem": "1 fast gleiche Zeilen, z. B. „Komm schon, Nex. Es ist doch nur ein Geheimnis.“ / „Komm schon, Nex, reg dich ab. Es ist doch nur ein Geheimnis.“"
+    "problem": "1 fast gleiche Zeilen, z. B. „Okay, okay, ich hab’s verstanden. Es tut mir leid.“ / „Okay, okay, ich hab’s kapiert. Es tut mir leid, Nex.“"
    },
    {
     "kriterium": "straffheit",
-    "problem": "Floskel wiederholt: „nur ein geheimnis“, „nex du musst“"
+    "problem": "Floskel wiederholt: „jonas das ist“"
    }
   ],
   "maengel": [
    {
     "zeile": 11,
-    "zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
+    "zitat": "Ich hab nur das geteilt, was ich gesehen hab.",
     "kriterium": "dialog",
-    "problem": "Dieser Satz passt nicht zu Jonas' Charakter und Motiv.",
+    "problem": "Jonas' Antwort klingt nicht überzeugend und passt nicht zu seinem vorherigen Verhalten.",
     "schwere": "mittel"
    },
    {
-    "zeile": 25,
-    "zitat": "Komm schon, Nex, es ist doch nur ein Geheimnis.",
+    "zeile": 18,
+    "zitat": "Ich... ich wollte einfach mal der King der Klasse sein. Ich war neidisch auf deine Beliebtheit.",
+    "kriterium": "logik",
+    "problem": "Jonas' Motiv klingt unglaubwürdig, da er zuvor selbstbewusst und frech wirkte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Ja, und? Es ist doch nur ein Video.",
     "kriterium": "konflikt",
-    "problem": "Dieser Satz schwächt den Konflikt ab.",
+    "problem": "Jonas' Aussage schwächt den Konflikt ab und mindert die Dramatik der Situation.",
     "schwere": "mittel"
    },
    {
-    "zeile": 29,
-    "zitat": "Wer hat hier Unrecht?",
+    "zeile": 1,
+    "Zitat": "Nein, nein, nein! Das kann nicht wahr sein!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist übertrieben und wirkt unnatürlich. 'Nein, nein, nein!' ist ein Klischee.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Bruder, das ist Gold wert! Jeder muss das sehen!",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und wenig authentisch für die Zielgruppe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Entspann dich, Nex. Es ist nur ein Witz.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Reaktion wirkt unpassend angesichts von Nex's Wut und dem Vertrauensbruch. Es ist kein harmloser Witz.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ach, komm schon, Nex. Es ist nicht so schlimm.",
+    "kriterium": "figuren",
+    "problem": "Jonas' wiederholte Abwehr und Minimierung des Problems wirken unauthentisch und wenig charakterlich nachvollziehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich weiß nicht, ob ich das kann.",
     "kriterium": "ende",
-    "problem": "Diese Frage lässt die Geschichte unvollständig erscheinen.",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Nex's Aussage lässt die Geschichte offen, ohne eine klare emotionale Auflösung oder einen Ausblick.",
     "schwere": "schwer"
    },
    {
-    "zeile": 2,
-    "Zitat": "Digga, was ist hier los?",
-    "Kriterium": "dialog",
-    "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Situation ist übertrieben.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 3,
-    "Zitat": "Vielleicht weil du noch an Popstars glaubst?",
-    "Kriterium": "dialog",
-    "problem": "Der Spruch ist platt und wenig originell. Er dient nur dazu, Jonas als frech darzustellen, ohne Substanz.",
+    "zeile": 22,
+    "Zitat": "Warte, was? Jonas, du hast Nex absichtlich bloßgestellt?",
+    "kriterium": "dialog",
+    "problem": "Robin stellt eine Frage, die bereits durch Jonas' Geständnis beantwortet wurde. Es ist unnötig und wiederholt Informationen.",
     "schwere": "leicht"
-   },
-   {
-    "zeile": 9,
-    "Zitat": "Die ganze Klasse lacht.",
-    "Kriterium": "straffheit",
-    "problem": "Diese Zeile ist unnötig und beschreibend. Die Reaktion der Klasse sollte durch Dialog oder Mimik der Figuren gezeigt werden.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 11,
-    "Zitat": "Manchmal muss man Opfer bringen für den Ruhm.",
-    "Kriterium": "figuren",
-    "problem": "Jonas' Motiv ist zu simpel und klischeehaft. 'Ruhm' ist eine schwache und unkonkrete Motivation für Verrat.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 14,
-    "Zitat": "Jonas hat gesagt, wenn ich es verrate...",
-    "Kriterium": "logik",
-    "problem": "Die Aussage, dass Jonas Robin zum Schulclown machen würde, wenn er das Geheimnis verrät, ist unklar und wenig glaubwürdig. Was genau bedeutet das?",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 25,
-    "Zitat": "Komm schon, Nex, reg dich ab.",
-    "Kriterium": "dialog",
-    "problem": "Diese Zeile ist unpassend und wirkt unmotiviert. Jonas' Verhalten wirkt dadurch inkonsistent.",
-    "schwere": "leicht"
-   },
-   {
-    "zeile": 30,
-    "Zitat": "Was hättet ihr gemacht?",
-    "Kriterium": "ende",
-    "problem": "Die Frage an die Zuschauer ist zwar Standard, aber hier wirkt sie abrupt und unbefriedigend. Die Geschichte endet ohne Auflösung des Konflikts.",
-    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Ein Geheimnis über Nex wird öffentlich bekannt gemacht, was zu Spott und Bloßstellung führt.",
-   "wer_ist_verantwortlich": "Jonas hat Robin unter Druck gesetzt, das Geheimnis zu verraten. Robin hat es dann tatsächlich verraten.",
-   "motiv": "Jonas wollte offenbar Ruhm erlangen, indem er das Geheimnis ausnutzte. Robin handelte aus Angst vor Jonas.",
-   "wendung": "Die Enthüllung, dass Jonas Robin dazu gebracht hat, das Geheimnis zu verraten, und nicht Robin selbst der Hauptschuldige ist.",
-   "offene_fragen": [
-    "Was genau ist das Geheimnis über Nex?",
-    "Warum wollte Jonas Ruhm erlangen?",
-    "Welche Art von Druck hat Jonas Robin genau ausgeübt?"
-   ]
+   "was_ist_passiert": "Ein Video von Nex beim Singen im Karneval wurde online gestellt.",
+   "wer_ist_verantwortlich": "Jonas hat das Video geteilt.",
+   "motiv": "Jonas wollte der 'King der Klasse' sein und war neidisch auf Nex's Beliebtheit.",
+   "wendung": "keine",
+   "offene_fragen": []
   },
-  "zusammenfassung": "Ein Geheimnis über Nex wird an die ganze Klasse verraten, was zu öffentlicher Bloßstellung führt. Er beschuldigt seine Freunde Jonas, Robin und Mia, darin verwickelt zu sein. Es stellt sich heraus, dass Jonas Robin unter Druck gesetzt hat, das Geheimnis preiszugeben, und Nex schwört Rache.",
+  "zusammenfassung": "Nex ist wütend, weil ein peinliches Video von ihm im Karneval online gestellt wurde. Jonas gesteht, das Video geteilt zu haben, weil er beliebt sein wollte. Nex braucht Zeit, um über den Verrat seines besten Freundes nachzudenken.",
   "anweisungen": [
-   "Kläre Jonas' Motiv auf, warum er Nex' Geheimnis verraten hat.",
-   "Stärke den Konflikt zwischen Nex und Jonas, indem du Jonas' Hinterhältigkeit klarer herausarbeitest.",
-   "Entscheide dich für ein klares Ende, anstatt eine offene Frage zu stellen.",
-   "Entwickle die Charaktere weiter, insbesondere Robin, um seine Unschuld und seine Angst vor Jonas zu verdeutlichen.",
-   "Verwende den Dialog, um die Emotionen der Figuren besser zum Ausdruck zu bringen.",
-   "Zeile 2: Ersetze 'Digga, was ist hier los?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zum Teufel geht hier vor sich?').",
-   "Zeile 3: Überarbeite Jonas' Spruch, um ihn weniger klischeehaft und origineller zu gestalten. Er sollte subtiler und hinterhältiger sein.",
-   "Zeile 9: Entferne die Zeile 'Die ganze Klasse lacht.' und zeige stattdessen die Reaktion der Klasse durch Dialog oder Mimik der Figuren.",
-   "Zeile 11: Gib Jonas ein konkreteres und überzeugenderes Motiv für seinen Verrat. 'Ruhm' ist zu vage.",
-   "Zeile 14: Erkläre genauer, was Jonas mit 'Schulclown machen' meinte. Konkretisiere die Drohung.",
-   "Zeile 25: Überarbeite Jonas' Zeile, um sie motivierter und glaubwürdiger zu gestalten. Er sollte nicht einfach nur sagen 'reg dich ab'.",
-   "Zeile 30: Füge eine kurze Szene hinzu, in der Nex eine erste Reaktion auf die Situation zeigt (z.B. eine Drohung an Jonas oder eine Erklärung für seine Freunde). Das Ende sollte nicht nur eine Frage an die Zuschauer sein."
+   "In Zeile 11: Jonas sollte eine überzeugendere Antwort geben, die zu seinem Charakter passt.",
+   "In Zeile 18: Jonas' Motiv sollte klarer und glaubwürdiger dargestellt werden.",
+   "In Zeile 23: Jonas sollte seine Aussage überdenken, um den Konflikt zu stärken.",
+   "Die Geschichte könnte von einer klareren Positionierung der Figuren und einer stärkeren Konfliktdynamik profitieren.",
+   "Zeile 1: Ersetze den übertriebenen Dialog durch eine realistischere Reaktion von Nex, z.B. 'Ich kann das nicht fassen!'",
+   "Zeile 6: Ändere Jonas' Antwort, um seine Schuld und sein schlechtes Urteil zu zeigen, z.B. 'Das ist nicht okay, Nex.'",
+   "Zeile 13: Lass Jonas' Reaktion authentischer wirken, z.B. 'Ich weiß, das war dumm von mir.'",
+   "Zeile 17: Gib Nex eine konkretere Aussage, die seine Gefühle und seine Entscheidung zeigt, z.B. 'Ich brauche Zeit, um zu überlegen, ob ich dir wieder vertrauen kann.'",
+   "Zeile 22: Entferne diese Zeile, da sie unnötig ist und Informationen wiederholt.",
+   "Zeile 28: Überarbeite das Ende, um eine klarere Auflösung des Konflikts und einen Ausblick auf die Zukunft der Freundschaft zu geben. Zum Beispiel: 'Nex braucht Zeit, aber er hofft, dass Jonas seine Fehler versteht und die Freundschaft retten kann.'"
   ]
  },
- "werkstatt_lauf": "12"
+ "werkstatt_lauf": "14"
 }

@@ -1,50 +1,48 @@
 {
  "saetze": [
-  "Lea, du lügst doch! Dein Nebenjob existiert gar nicht!",
-  "Digga, seit Wochen erzählst du uns von deinem Luxus-Café. Aber Mia hat dich durchschaut!",
-  "Du gehst immer zur selben Zeit nach Hause, Lea. Und du musst keinen Kaffee machen.",
-  "Ihr versteht das nicht! Es ist... kompliziert.",
-  "Safe. Lass uns das klären.",
-  "Okay, wir folgen dir heute. Mal sehen, wohin du wirklich gehst!",
-  "Bitte nicht, Leute. Ihr werdet mich hassen.",
-  "Wir wollen nur die Wahrheit wissen.",
-  "Und warum lügst du uns an?",
-  "Weil ich mich schäme. Meine Familie hat gerade eine schwierige Zeit.",
-  "Und du betreust deinen Cousin, oder?",
-  "Ja. Wir brauchen das Geld.",
-  "Das ist doch kein Grund, sich zu schämen.",
-  "Wir sind hier für dich, Lea.",
-  "Und wir helfen dir. Gemeinsam finden wir eine Lösung.",
-  "Danke, Leute. Das bedeutet mir viel.",
-  "Und warum hast du uns nicht einfach die Wahrheit gesagt?",
-  "Ich hatte Angst, dass ihr mich anders behandelt.",
-  "Das hätten wir nie getan, Lea.",
-  "Jetzt wissen wir es. Also, was machen wir?",
-  "Ich weiß nicht. Ich fühle mich so verloren.",
-  "Okay, erstmal: Wir halten zusammen. Egal was kommt.",
-  "Aber wie könnt ihr mir helfen? Ihr habt eure eigenen Probleme.",
-  "Freundschaften sind dafür da, sich gegenseitig zu unterstützen.",
-  "Ja, und wir finden einen Weg.",
-  "Vielleicht können wir alle Nebenjobs annehmen. So können wir mehr Geld verdienen.",
-  "Das würdet ihr für mich tun?",
-  "Klar, Lea. Das ist das Mindeste, was wir tun können.",
-  "Und wir halten das geheim, bis du bereit bist, es allen zu sagen.",
-  "Danke, Leute. Das bedeutet mir alles.",
-  "Wie würdet ihr eurer besten Freundin in so einer Situation helfen? Folg NEXUS für mehr Storys."
+  "Ich schwöre, in diesem Café gibt's Goldklos!",
+  "Krass! Ihr glaubt das nicht, Leute!",
+  "Digga, Goldklos? Echt jetzt?",
+  "Und du arbeitest da? Immer wenn du weg musst, sagst du das.",
+  "Ja, klar! Ist doch der Hammergeber! Aber heute muss ich früher gehen, der Hund von Frau Müller hat die ganze Nacht gebellt und ihre Nachbarn haben sich beschwert. Die ist jetzt sauer.",
+  "Safe. Bis morgen.",
+  "Okay, wir checken das jetzt. Wenn sie da arbeitet, sehen wir sie.",
+  "Ehrlich jetzt? Warum?",
+  "Ja, Bruder, was ist los?",
+  "Nichts! Alles gut! Ich gehe jetzt. Tschüss!",
+  "Aber du hast doch gesagt, du arbeitest im Café.",
+  "Ich... ich kann nicht mehr lügen. Ich arbeite gar nicht im Café.",
+  "Warum hast du das dann behauptet?",
+  "Ich dachte, ihr findet das langweilig, wenn ich sage, dass ich nur Hunde ausführe.",
+  "Digga, das ist doch nicht langweilig! Das ist doch cool!",
+  "Ja, und es ist auch ehrlicher.",
+  "Safe. Hauptsache, du bist glücklich.",
+  "Und ich dachtest, du sitzt den ganzen Tag in nem schicken Café. Haha!",
+  "Nächstes Mal nehmt mich einfach mit, dann könnt ihr die Hunde streicheln!",
+  "Aber warum hast du nicht einfach die Wahrheit gesagt?",
+  "Ich hatte Angst, dass ihr mich auslacht.",
+  "Wir lachen dich doch nicht aus. Wir sind deine Freunde.",
+  "Ja, Bruder, wir unterstützen dich.",
+  "Ich dachte, ihr findet das albern.",
+  "Digga, wir finden das nicht albern! Das ist doch süß!",
+  "Warum lügen wir, obwohl die Wahrheit viel cooler ist? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
+  "lea",
   "nex",
   "mia",
   "lea",
   "can",
   "nex",
-  "lea",
   "mia",
   "nex",
   "lea",
-  "nex",
+  "mia",
   "lea",
+  "can",
+  "lea",
+  "nex",
   "mia",
   "can",
   "nex",
@@ -55,107 +53,83 @@
   "can",
   "lea",
   "nex",
-  "lea",
-  "mia",
-  "can",
-  "nex",
-  "lea",
-  "mia",
-  "nex",
-  "lea",
   "erzaehler"
  ],
  "orte": [
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer",
-  "wohnzimmer"
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
  ],
  "emotionen": [
   "neutral",
-  "wütend",
-  "ruhig",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
   "nervoes",
   "neutral",
   "aufgeregt",
-  "traurig",
-  "sanft",
-  "wütend",
-  "traurig",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "nervoes",
   "neutral",
   "traurig",
-  "sanft",
   "neutral",
-  "mutig",
-  "traurig",
-  "wütend",
-  "traurig",
-  "sanft",
   "neutral",
-  "traurig",
-  "mutig",
-  "traurig",
-  "sanft",
   "neutral",
-  "wütend",
+  "neutral",
+  "neutral",
+  "nervoes",
   "traurig",
-  "sanft",
-  "mutig",
-  "traurig",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "nervoes",
   "neutral"
  ],
  "schluesselwoerter": [
-  "Nebenjob",
   "Lüge",
-  "Freundschaft",
-  "Armut",
-  "Unterstützung",
-  "Wahrheit",
-  "Vertrauen",
-  "Lösung"
+  "Hundesitter",
+  "Café",
+  "Geheimnis",
+  "Freundschaft"
  ],
  "hashtags": [
-  "#freundschaft",
-  "#gehheimnis",
-  "#wahrheit",
-  "#unterstützung",
-  "#nexus",
-  "#kurzgeschichte",
-  "#animiert",
-  "#emotional"
+  "#Lügen",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Hundesitter",
+  "#Coolsein"
  ],
- "titel": "Leas geheimer Nebenjob",
- "stimmung": "emotional",
- "beschreibung": "Lea hat seit Wochen gelogen, um ihre wahre Situation zu verbergen. Als ihre Freunde die Wahrheit herausfinden, steht ihre Freundschaft auf dem Spiel.",
+ "titel": "Leas geheimes Hundepensum",
+ "stimmung": "lustig",
+ "beschreibung": "Lea lügt über ihren Job als Hundesitter, um cool zu wirken. Als ihre Freunde die Wahrheit herausfinden, ist die Reaktion überraschend.",
  "pruef_fehler": [],
- "woerter": 267,
+ "woerter": 239,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -165,217 +139,391 @@
  ],
  "idee": "Eine Freundin lügt seit Wochen über ihren Nebenjob. Als die anderen nachsehen, ist alles anders als gedacht.",
  "kategorie": "Geheimnis",
- "plan": "WAHRHEIT: Lea hat nicht in einem teuren Café gearbeitet, sondern hat heimlich ihren jüngeren Cousin nach der Schule betreut, weil ihre Familie Geld Probleme hat.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Lea helfen, ohne sie zu blamieren.\n- Lea: Will nicht zugeben, dass ihre Familie arm ist und sich schämt.\n- Mia: Will die Wahrheit sagen, aber nicht Lea verletzen.\n- Can: Will den Frieden in der Gruppe wahren und eine Lösung finden.\n\nHOOK: \"Lea, du lügst doch! Dein Nebenjob existiert gar nicht!\"\n\nKONFLIKT: Nex will beweisen, dass Leas Nebenjob eine Lüge ist, während Lea ihre Schande verstecken will. Persönlich steht Leas Stolz und die Freundschaft auf dem Spiel.\n\nHINWEISE:\n- Lea erwähnt, dass sie \"keinen Kaffee machen\" muss, obwohl sie behauptet, in einem Café zu arbeiten.\n- Mia bemerkt, dass Lea immer zur selben Zeit nach Hause geht, obwohl sie behauptet, unterschiedliche Schichten zu haben.\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt die Gruppe, dass Lea gar keinen Nebenjob hat und das Geld für andere Dinge ausgibt.\n\nESKALATION: Die Gruppe beschließt, Lea nach der Schule zu folgen, um die Wahrheit herauszufinden. Sie entdecken, dass Lea zu einem Wohnhaus geht und nicht zu einem Café.\n\nWENDUNG: Statt in einem Café zu arbeiten, betreibt Lea einen kleinen Kiosk in dem Wohnhaus und verkauft Snacks und Getränke an die Bewohner.\n\nAUFLOESUNG: \"Ich wollte nicht, dass ihr denkt, ich sei arm. Meine Familie hat gerade eine schwierige Zeit.\"\n\nENDE: Die Gruppe verspricht, Lea zu unterstützen und gemeinsam nach einer Lösung zu suchen. Nex schlägt vor, dass sie alle einen Nebenjob annehmen, um Lea zu helfen.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, wohnzimmer",
- "versuch": 1,
- "dauer_s": 1290.2,
- "werkstatt": {
-  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 307.0,
-  "dialog_s": 420.6,
-  "lektorat_s": 368.4,
-  "wiederholungen_entfernt": 0,
-  "erweitert": true
- },
+ "plan": "WAHRHEIT: Lea arbeitet gar nicht in einem teuren Café, sondern jobbt als Hundesitter – sie schämt sich, weil sie denkt, dass ihre Freunde das langweilig finden.\n\nMOTIVE:\n- Nex: Will Lea helfen, aber macht alles schlimmer.\n- Lea: Will cool wirken, lügt deshalb über ihren Job.\n- Mia: Will Lea die Wahrheit sagen, aber niemand hört zu.\n- Can: Will den Frieden wahren, aber merkt nicht, was wirklich los ist.\n\nHOOK: \"Ich schwöre, in diesem Café gibt's Goldklos!\"\n\nKONFLIKT: Lea will ihre Lüge aufrechterhalten, weil sie Angst hat, ausgelacht zu werden. Nex will ihr helfen, aber macht die Situation nur schlimmer.\n\nHINWEISE:\n- Lea sagt: \"Ich muss heute früher gehen, der Hund von Frau Müller hat Durchfall.\"\n- Mia bemerkt: \"Aber du hast doch gesagt, du arbeitest im Café.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Mia, weil sie immer so geheimnisvoll tut und alles beobachtet.\n\nESKALATION: Nex beschließt, Leas Arbeitsplatz zu überprüfen, um ihre Geschichte zu bestätigen. Sie finden das Café, aber Lea ist nicht da. Stattdessen sieht man sie mit einem Hund an der Leine.\n\nWENDUNG: Es stellt sich heraus, dass Lea tatsächlich als Hundesitter arbeitet und sich schämt, das zuzugeben.\n\nAUFLOESUNG: \"Ich dachte, ihr findet das langweilig\", gesteht Lea schließlich.\n\nENDE: \"Nächstes Mal nehmt mich einfach mit, dann könnt ihr die Hunde streicheln!\" – Nex lacht und alle sind erleichtert.\n\nSTIMMUNG: lustig\n\nORTE: stadt, park",
  "id": "74cb6b3d7a",
  "bewertungen": [
   {
    "noten": {
     "hook": 6,
     "logik": 5,
-    "figuren": 7,
-    "konflikt": 4,
+    "figuren": 6,
+    "konflikt": 6,
     "dialog": 5,
     "wendung": 3,
-    "ende": 6,
+    "ende": 5,
     "straffheit": 6
    },
-   "gesamt": 5.17,
+   "gesamt": 5.15,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
     "logik": 5,
-    "figuren": 7,
-    "konflikt": 4,
+    "figuren": 6,
+    "konflikt": 6,
     "dialog": 5,
     "wendung": 3,
-    "ende": 6,
-    "straffheit": 7
+    "ende": 5,
+    "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+   "abzuege": [],
+   "code_fehler": [
+    "can spricht nur 2 Zeilen, nötig mindestens 4"
    ],
-   "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "straffheit",
-     "problem": "1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
-    }
-   ],
+   "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 10,
-     "zitat": "Ich hatte Angst, dass ihr mich anders behandelt.",
+     "zeile": 11,
+     "zitat": "Nichts! Alles gut!",
      "kriterium": "dialog",
-     "problem": "Die Angst von Lea wird hier nicht glaubwürdig vermittelt.",
+     "problem": "Lea weigert sich, ihre Lüge zuzugeben, was den Konflikt unnötig verlängert.",
      "schwere": "mittel"
     },
     {
-     "zeile": 21,
-     "zitat": "Aber wie könnt ihr mir helfen? Ihr habt eure eigenen Probleme.",
+     "zeile": 20,
+     "zitat": "Ich arbeite gar nicht im Café.",
      "kriterium": "logik",
-     "problem": "Lea zweifelt hier an der Unterstützung ihrer Freunde, obwohl sie ihnen gerade erst ihre Situation erklärt hat.",
+     "problem": "Es ist unklar, warum Lea so lange an ihrer Lüge festhält, obwohl sie leicht enttarnt werden könnte.",
      "schwere": "leicht"
     },
     {
-     "zeile": 29,
-     "zitat": "Und wir halten das geheim, bis du bereit bist, es allen zu sagen.",
-     "kriterium": "konflikt",
-     "problem": "Die Freunde bieten hier eine Lösung an, ohne dass es einen Konflikt gibt, der dies erfordert.",
+     "zeile": 28,
+     "zitat": "Warum lügen wir, obwohl die Wahrheit viel cooler ist?",
+     "kriterium": "ende",
+     "problem": "Das Outro ist ein fader Abschluss der Geschichte und bietet keine überraschende Wendung oder Pointe.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Lea wurde von ihren Freunden dabei erwischt, dass sie über ihren Nebenjob lügt.",
+    "was_ist_passiert": "Lea hat gelogen, dass sie im Café arbeitet, und Nex und seine Freunde haben die Wahrheit herausgefunden.",
     "wer_ist_verantwortlich": "Lea",
-    "motiv": "Sie schämt sich und hat Angst, dass ihre Freunde sie anders behandeln könnten.",
+    "motiv": "Sie dachte, ihre Freunde würden ihren Job als Hundesitter langweilig finden.",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Lea wird von ihren Freunden dabei erwischt, dass sie über ihren Nebenjob lügt. Sie gibt zu, dass sie sich um ihren Cousin kümmert, weil ihre Familie gerade schwierige Zeiten durchmacht. Die Freunde bieten ihr an, ihr zu helfen und sich um sie zu kümmern.",
+   "zusammenfassung": "Lea lügt über ihren Job als Hundesitter, Nex und seine Freunde finden es heraus und klären das Missverständnis.",
    "anweisungen": [
-    "In Zeile 10 sollte Leas Angst glaubwürdiger vermittelt werden.",
-    "In Zeile 21 sollte Leas Zweifel an der Unterstützung ihrer Freunde aufgelöst werden.",
-    "In Zeile 29 sollte ein Konflikt eingefügt werden, der die Lösung der Freunde erfordert."
+    "In Zeile 11 sollte Lea ihre Lüge eingestehen, um den Konflikt schneller zu lösen.",
+    "In Zeile 20 sollte Leas Motiv für die Lüge klarer herausgearbeitet werden, um die Logik der Geschichte zu stärken.",
+    "In Zeile 28 sollte eine überraschende Wendung oder Pointe eingefügt werden, um die Geschichte stärker abzuschließen."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 299.5
+   "dauer_s": 314.2
   },
   {
    "noten": {
-    "hook": 5,
-    "logik": 4,
-    "figuren": 6,
-    "konflikt": 5,
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
     "dialog": 4,
-    "wendung": 3,
-    "ende": 4,
-    "straffheit": 5
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
    },
-   "gesamt": 4.39,
+   "gesamt": 5.02,
    "bestanden": false,
-   "entscheidung": "verworfen",
+   "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 5,
-    "logik": 4,
-    "figuren": 6,
-    "konflikt": 5,
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
     "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "can spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wild! Ihr glaubt das nicht, Leute!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist übertrieben und unnatürlich für die Zielgruppe. 'Wild!' und 'Leute!' wirken aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Aber heute muss ich früher gehen",
+     "kriterium": "logik",
+     "problem": "Die Begründung für Leas frühes Gehen (Durchfall des Hundes) ist willkürlich und dient nur dazu, die Lüge zu rechtfertigen. Es wirkt unlogisch und erzwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Nichts! Alles gut! Ich gehe jetzt. Tschüss!",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion wirkt überstürzt und unmotiviert. Der plötzliche Abgang ohne Erklärung ist unrealistisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Aber ich glaub, die hat was zu verstecken.",
+     "kriterium": "dialog",
+     "problem": "Nex' Aussage ist klischeehaft und wenig originell. Es ist eine überflüssige Feststellung, die nichts zur Handlung beiträgt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Ich dachte, ihr findet das langweilig.",
+     "kriterium": "figuren",
+     "problem": "Leas Begründung für die Lüge wirkt schwach und wenig glaubwürdig. Warum sollte sie denken, dass ihre Freunde ihre Arbeit als Hundesitterin langweilig finden?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Und ich dachtest, du sitzt den ganzen Tag in nem schicken Café.",
+     "kriterium": "dialog",
+     "problem": "Nex' Kommentar ist abwertend und wenig einfühlsam. Es verstärkt den negativen Eindruck von Nex als impulsiv und wenig sensibel.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lea lügt, dass sie in einem Café arbeitet, wird aber von ihren Freunden aufgedeckt, als sie sich als Hundesitterin herausstellt.",
+    "wer_ist_verantwortlich": "Lea hat die Lüge ausgelöst.",
+    "motiv": "Lea wollte cool wirken und dachte, ihre Arbeit als Hundesitterin wäre langweilig.",
+    "wendung": "Lea gibt zu, dass sie nicht im Café arbeitet, sondern Hundesitterin ist.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Freunde Nex, Lea, Mia und Can hören von einem Café mit Goldklosetten und Nex will das überprüfen. Lea lügt, dass sie dort arbeitet, um cool zu wirken, wird aber dann aufgedeckt, als sie sich als Hundesitterin herausstellt. Am Ende gesteht Lea, dass sie gelogen hat, weil sie dachte, ihre Arbeit sei langweilig, und die Freunde lachen darüber.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog. Ersetze 'Wild!' und 'Leute!' durch natürlichere Ausdrücke.",
+    "Zeile 5: Erfinde eine glaubwürdigere und weniger zufällige Begründung für Leas frühes Gehen, die besser zur Geschichte passt.",
+    "Zeile 11: Gib Leas Abgang eine stärkere Motivation. Lass sie z.B. nervös oder verlegen reagieren.",
+    "Zeile 14: Streiche die Zeile oder formuliere sie um, um Nex' Charakter positiver darzustellen.",
+    "Zeile 24: Gib Lea eine überzeugendere Begründung für ihre Lüge. Vielleicht hat sie Angst vor der Reaktion ihrer Freunde oder möchte sich selbst besser darstellen.",
+    "Zeile 26: Lass Nex einen einfühlsameren Kommentar abgeben, der die Situation auflöst und die Freundschaft stärkt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 482.9
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
     "wendung": 3,
-    "ende": 4,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [
-    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
    ],
    "code_fehler": [],
    "code_hinweise": [
     {
-     "kriterium": "straffheit",
-     "problem": "1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Ich schwöre, in diesem Café gibt's Goldklos!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ehrlich jetzt? Warum?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Mia und Nex wirkt unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ich hatte Angst, dass ihr mich auslacht.",
+     "kriterium": "figuren",
+     "problem": "Leas Angst ist nicht glaubwürdig dargestellt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lea hat gelogen, dass sie im Café arbeitet, und gibt zu, dass sie Hunde ausführt.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Angst, dass ihre Freunde sie auslachen",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lea lügt über ihren Job, um cool zu wirken. Als sie enttarnt wird, merkt sie, dass ihre Freunde sie auch so mögen.",
+   "anweisungen": [
+    "Bessere die Einleitung, um das Interesse der Zuschauer zu wecken.",
+    "Arbeite an den Dialogen, um sie natürlicher und glaubwürdiger zu gestalten.",
+    "Entwickle Leas Charakter und ihre Angst, um ihre Motivation besser darzustellen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+    "Streiche das feste Kanal-Outro aus der Zusammenfassung und dem Verständnissteil, da es nicht Teil der Geschichte ist."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 299.3
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.17,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
     }
    ],
    "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Digga, seit Wochen erzählst du uns",
+     "Zitat": "Ihr glaubt das nicht, Leute!",
      "Kriterium": "dialog",
-     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zu der sonst eher neutralen Sprache.",
-     "schwere": "leicht"
+     "Problem": "Überdramatischer, unnatürlicher Dialog. Wirkt aufgesetzt.",
+     "Schwere": "mittel"
     },
     {
-     "zeile": 4,
-     "Zitat": "Es ist... kompliziert.",
+     "zeile": 3,
+     "Zitat": "Digga, Goldklos? Echt jetzt?",
      "Kriterium": "dialog",
-     "problem": "Klischeehafter, uninspirierter Dialog. Gibt nichts zur Geschichte hinzu.",
-     "schwere": "mittel"
+     "Problem": "Slang wirkt gezwungen und unpassend für die Situation.",
+     "Schwere": "leicht"
     },
     {
-     "zeile": 9,
-     "Zitat": "Und warum lügst du uns an?",
-     "Kriterium": "konflikt",
-     "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt die emotionale Tiefe, die man von einem solchen Vorwurf erwarten würde.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 17,
-     "Zitat": "Und warum hast du uns nicht einfach die Wahrheit gesagt?",
+     "zeile": 5,
+     "Zitat": "Ist doch der Hammergeber!",
      "Kriterium": "dialog",
-     "problem": "Wiederholung des Konflikts. Die Frage ist redundant, da sie bereits in Zeile 9 gestellt wurde.",
-     "schwere": "leicht"
+     "Problem": "Unklarer, unlogischer Ausdruck. Was bedeutet das?",
+     "Schwere": "mittel"
     },
     {
-     "zeile": 23,
-     "Zitat": "Aber wie könnt ihr mir helfen?",
-     "Kriterium": "konflikt",
-     "problem": "Die Frage ist zu einfach und wenig überzeugend. Lea's Zweifel wirken nicht wirklich glaubwürdig, da die Freunde sofort eine Lösung anbieten.",
-     "schwere": "mittel"
+     "zeile": 8,
+     "Zitat": "Ehrlich jetzt? Warum?",
+     "Kriterium": "dialog",
+     "Problem": "Unnötige, holprige Frage. Wirkt unnatürlich.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Ich... ich kann nicht mehr lügen.",
+     "Kriterium": "dialog",
+     "Problem": "Kitschig und übertrieben. Wirkt unauthentisch.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Ich dachte, ihr findet das langweilig.",
+     "Kriterium": "figuren",
+     "Problem": "Leas Motivation ist schwach und unplausibel. Warum sollte sie denken, dass ihre Freunde ihren Job als langweilig empfinden?",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Ich dachte, ihr findet das albern.",
+     "Kriterium": "figuren",
+     "Problem": "Wiederholung von Leas Unsicherheit und schwache Motivation. Verstärkt den negativen Eindruck.",
+     "Schwere": "mittel"
     },
     {
      "zeile": 26,
-     "Zitat": "Vielleicht können wir alle Nebenjobs annehmen.",
-     "Kriterium": "logik",
-     "problem": "Die Lösung ist zu schnell und unrealistisch. Es ist unwahrscheinlich, dass vier Teenager ohne weitere Überlegung alle Nebenjobs annehmen, um eine Freundin zu unterstützen.",
-     "schwere": "schwer"
-    },
-    {
-     "zeile": 30,
-     "Zitat": "Das bedeutet mir alles.",
+     "Zitat": "Warum lügen wir, obwohl die Wahrheit viel cooler ist?",
      "Kriterium": "ende",
-     "problem": "Der Abschluss ist zu kitschig und wenig befriedigend. Es fehlt eine stärkere emotionale Auflösung oder eine Andeutung zukünftiger Herausforderungen.",
-     "schwere": "mittel"
+     "Problem": "Die Frage ist zu abstrakt und passt nicht zum Ton der Geschichte. Das Outro wirkt aufgesetzt.",
+     "Schwere": "leicht"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Lea lügt über ihren Nebenjob, wird darauf hingewiesen und ihre Freunde decken die Wahrheit auf.",
-    "wer_ist_verantwortlich": "Lea",
-    "motiv": "Lea schämt sich für die finanzielle Situation ihrer Familie und möchte nicht, dass ihre Freunde sie anders behandeln.",
-    "wendung": "keine",
+    "was_ist_passiert": "Lea lügt über ihren Job und behauptet, im Café zu arbeiten, gesteht aber später die Wahrheit.",
+    "wer_ist_verantwortlich": "Lea hat die Lüge gestartet.",
+    "motiv": "Lea wollte vermeiden, dass ihre Freunde ihren Job als Hundeausführer als langweilig oder albern empfinden.",
+    "wendung": "Lea gesteht, dass sie nicht im Café arbeitet, sondern Hunde ausführt.",
     "offene_fragen": [
-     "Was genau ist die schwierige Situation der Familie?",
-     "Wie genau werden die Freunde Lea finanziell unterstützen? Welche Jobs nehmen sie an?",
-     "Warum hat Lea sich nicht direkt an ihre Freunde gewandt?"
+     "Warum hat Lea sich überhaupt in die Situation gebracht, wo sie erklären musste, wo sie arbeitet?",
+     "Warum hat Frau Müller's Hund die ganze Nacht gebellt?"
     ]
    },
-   "zusammenfassung": "Lea gibt vor, einen Luxus-Café-Job zu haben, um ihre Familie zu unterstützen. Nex, Lea, Mia und Can decken die Lüge auf und entdecken, dass Lea sich schämt, weil ihre Familie finanzielle Probleme hat. Die Freunde beschließen, Lea zu helfen, indem sie alle Nebenjobs annehmen, um ihr finanziell unter die Arme zu greifen und ihre Geheimhaltung zu wahren.",
+   "zusammenfassung": "Die Freunde Nex, Lea, Mia und Can treffen sich und Lea behauptet, im schicken Café zu arbeiten. Als Nex die Behauptung überprüfen will, gesteht Lea, dass sie in Wirklichkeit Hunde ausführt und die Lüge aus Angst vor Spott erzählt hat. Am Ende stellt sich heraus, dass die Freunde Lea unterstützen und ihre Arbeit cool finden.",
    "anweisungen": [
-    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg. Überprüfe den gesamten Dialog auf Authentizität und vermeide erzwungenen Slang.",
-    "Zeile 4: Schreibe den Dialog um, um die Situation von Lea besser zu erklären und mehr Spannung zu erzeugen. Vermeide Klischees.",
-    "Zeile 9 & 17: Kombiniere diese beiden Zeilen zu einer einzigen, emotionaleren Frage, die Leas Unsicherheit besser widerspiegelt.",
-    "Zeile 23: Gib Lea stärkere Gründe, warum sie skeptisch ist. Zeige, dass sie wirklich Angst vor den Konsequenzen hat.",
-    "Zeile 26: Überdenke die Lösung mit den Nebenjobs. Mache sie realistischer und zeige die Herausforderungen, die damit verbunden sind. Vielleicht gibt es auch andere Möglichkeiten, Lea zu helfen.",
-    "Zeile 30: Schreibe einen stärkeren Abschluss, der die Freundschaft der Gruppe hervorhebt und eine Andeutung zukünftiger Herausforderungen gibt."
+    "Zeile 2: Den Dialog vereinfachen und weniger dramatisch gestalten. Zum Beispiel: 'Ihr müsst das hören!'",
+    "Zeile 3: Den Slang reduzieren oder ganz weglassen. 'Echt jetzt?' wirkt unnatürlich.",
+    "Zeile 5: 'Hammergeber' entfernen oder erklären, was damit gemeint ist. Ansonsten wirkt es unverständlich.",
+    "Zeile 8: Die Frage streichen oder umformulieren, um den Dialog natürlicher zu gestalten. Zum Beispiel: 'Was ist los?'",
+    "Zeile 14 & 24: Leas Motivation überarbeiten. Gib ihr eine stärkere, glaubwürdigere Begründung für ihre Lüge. Vielleicht hat sie Angst, nicht ernst genommen zu werden.",
+    "Zeile 26: Das Outro komplett neu schreiben. Eine kurze, prägnante Zusammenfassung der Moral der Geschichte wäre besser."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 473.4
+   "dauer_s": 466.5
   }
  ],
+ "dauer_s": 1322.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "plan_s": 289.6,
+  "dialog_s": 542.5,
+  "lektorat_s": 490.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 767.3,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
  "bewertung": {
   "noten": {
-   "hook": 5.5,
-   "logik": 4.5,
-   "figuren": 6.5,
+   "hook": 3.5,
+   "logik": 5.5,
+   "figuren": 5.0,
    "konflikt": 4.5,
-   "dialog": 4.5,
-   "wendung": 3.0,
-   "ende": 5.0,
+   "dialog": 3.5,
+   "wendung": 4.5,
+   "ende": 4.5,
    "straffheit": 5.5
   },
-  "gesamt": 4.78,
+  "gesamt": 4.6,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -383,298 +531,314 @@
   "einzeln": [
    {
     "noten": {
-     "hook": 6,
-     "logik": 5,
-     "figuren": 7,
-     "konflikt": 4,
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
      "dialog": 5,
      "wendung": 3,
      "ende": 6,
      "straffheit": 6
     },
-    "gesamt": 5.17,
+    "gesamt": 5.02,
     "bestanden": false,
     "entscheidung": "ueberarbeiten",
     "modell_noten": {
-     "hook": 6,
-     "logik": 5,
-     "figuren": 7,
-     "konflikt": 4,
-     "dialog": 5,
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
      "wendung": 3,
      "ende": 6,
-     "straffheit": 7
+     "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
-      "kriterium": "straffheit",
-      "problem": "1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
      }
     ],
     "maengel": [
      {
-      "zeile": 10,
-      "zitat": "Ich hatte Angst, dass ihr mich anders behandelt.",
-      "kriterium": "dialog",
-      "problem": "Die Angst von Lea wird hier nicht glaubwürdig vermittelt.",
+      "zeile": 1,
+      "zitat": "Ich schwöre, in diesem Café gibt's Goldklos!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist langweilig und uninteressant.",
       "schwere": "mittel"
      },
      {
-      "zeile": 21,
-      "zitat": "Aber wie könnt ihr mir helfen? Ihr habt eure eigenen Probleme.",
-      "kriterium": "logik",
-      "problem": "Lea zweifelt hier an der Unterstützung ihrer Freunde, obwohl sie ihnen gerade erst ihre Situation erklärt hat.",
+      "zeile": 10,
+      "zitat": "Ehrlich jetzt? Warum?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Mia und Nex wirkt unnatürlich.",
       "schwere": "leicht"
      },
      {
-      "zeile": 29,
-      "zitat": "Und wir halten das geheim, bis du bereit bist, es allen zu sagen.",
-      "kriterium": "konflikt",
-      "problem": "Die Freunde bieten hier eine Lösung an, ohne dass es einen Konflikt gibt, der dies erfordert.",
+      "zeile": 21,
+      "zitat": "Ich hatte Angst, dass ihr mich auslacht.",
+      "kriterium": "figuren",
+      "problem": "Leas Angst ist nicht glaubwürdig dargestellt.",
       "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Lea wurde von ihren Freunden dabei erwischt, dass sie über ihren Nebenjob lügt.",
+     "was_ist_passiert": "Lea hat gelogen, dass sie im Café arbeitet, und gibt zu, dass sie Hunde ausführt.",
      "wer_ist_verantwortlich": "Lea",
-     "motiv": "Sie schämt sich und hat Angst, dass ihre Freunde sie anders behandeln könnten.",
+     "motiv": "Angst, dass ihre Freunde sie auslachen",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Lea wird von ihren Freunden dabei erwischt, dass sie über ihren Nebenjob lügt. Sie gibt zu, dass sie sich um ihren Cousin kümmert, weil ihre Familie gerade schwierige Zeiten durchmacht. Die Freunde bieten ihr an, ihr zu helfen und sich um sie zu kümmern.",
+    "zusammenfassung": "Lea lügt über ihren Job, um cool zu wirken. Als sie enttarnt wird, merkt sie, dass ihre Freunde sie auch so mögen.",
     "anweisungen": [
-     "In Zeile 10 sollte Leas Angst glaubwürdiger vermittelt werden.",
-     "In Zeile 21 sollte Leas Zweifel an der Unterstützung ihrer Freunde aufgelöst werden.",
-     "In Zeile 29 sollte ein Konflikt eingefügt werden, der die Lösung der Freunde erfordert."
+     "Bessere die Einleitung, um das Interesse der Zuschauer zu wecken.",
+     "Arbeite an den Dialogen, um sie natürlicher und glaubwürdiger zu gestalten.",
+     "Entwickle Leas Charakter und ihre Angst, um ihre Motivation besser darzustellen.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+     "Streiche das feste Kanal-Outro aus der Zusammenfassung und dem Verständnissteil, da es nicht Teil der Geschichte ist."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 299.5
+    "dauer_s": 299.3
    },
    {
     "noten": {
-     "hook": 5,
-     "logik": 4,
-     "figuren": 6,
-     "konflikt": 5,
-     "dialog": 4,
-     "wendung": 3,
-     "ende": 4,
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 2,
+     "wendung": 6,
+     "ende": 3,
      "straffheit": 5
     },
-    "gesamt": 4.39,
+    "gesamt": 4.17,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 5,
-     "logik": 4,
-     "figuren": 6,
-     "konflikt": 5,
-     "dialog": 4,
-     "wendung": 3,
-     "ende": 4,
-     "straffheit": 6
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [
-     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
     ],
     "code_fehler": [],
     "code_hinweise": [
      {
-      "kriterium": "straffheit",
-      "problem": "1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
      }
     ],
     "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Digga, seit Wochen erzählst du uns",
+      "Zitat": "Ihr glaubt das nicht, Leute!",
       "Kriterium": "dialog",
-      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zu der sonst eher neutralen Sprache.",
-      "schwere": "leicht"
+      "Problem": "Überdramatischer, unnatürlicher Dialog. Wirkt aufgesetzt.",
+      "Schwere": "mittel"
      },
      {
-      "zeile": 4,
-      "Zitat": "Es ist... kompliziert.",
+      "zeile": 3,
+      "Zitat": "Digga, Goldklos? Echt jetzt?",
       "Kriterium": "dialog",
-      "problem": "Klischeehafter, uninspirierter Dialog. Gibt nichts zur Geschichte hinzu.",
-      "schwere": "mittel"
+      "Problem": "Slang wirkt gezwungen und unpassend für die Situation.",
+      "Schwere": "leicht"
      },
      {
-      "zeile": 9,
-      "Zitat": "Und warum lügst du uns an?",
-      "Kriterium": "konflikt",
-      "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt die emotionale Tiefe, die man von einem solchen Vorwurf erwarten würde.",
-      "schwere": "mittel"
-     },
-     {
-      "zeile": 17,
-      "Zitat": "Und warum hast du uns nicht einfach die Wahrheit gesagt?",
+      "zeile": 5,
+      "Zitat": "Ist doch der Hammergeber!",
       "Kriterium": "dialog",
-      "problem": "Wiederholung des Konflikts. Die Frage ist redundant, da sie bereits in Zeile 9 gestellt wurde.",
-      "schwere": "leicht"
+      "Problem": "Unklarer, unlogischer Ausdruck. Was bedeutet das?",
+      "Schwere": "mittel"
      },
      {
-      "zeile": 23,
-      "Zitat": "Aber wie könnt ihr mir helfen?",
-      "Kriterium": "konflikt",
-      "problem": "Die Frage ist zu einfach und wenig überzeugend. Lea's Zweifel wirken nicht wirklich glaubwürdig, da die Freunde sofort eine Lösung anbieten.",
-      "schwere": "mittel"
+      "zeile": 8,
+      "Zitat": "Ehrlich jetzt? Warum?",
+      "Kriterium": "dialog",
+      "Problem": "Unnötige, holprige Frage. Wirkt unnatürlich.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Ich... ich kann nicht mehr lügen.",
+      "Kriterium": "dialog",
+      "Problem": "Kitschig und übertrieben. Wirkt unauthentisch.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Ich dachte, ihr findet das langweilig.",
+      "Kriterium": "figuren",
+      "Problem": "Leas Motivation ist schwach und unplausibel. Warum sollte sie denken, dass ihre Freunde ihren Job als langweilig empfinden?",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Ich dachte, ihr findet das albern.",
+      "Kriterium": "figuren",
+      "Problem": "Wiederholung von Leas Unsicherheit und schwache Motivation. Verstärkt den negativen Eindruck.",
+      "Schwere": "mittel"
      },
      {
       "zeile": 26,
-      "Zitat": "Vielleicht können wir alle Nebenjobs annehmen.",
-      "Kriterium": "logik",
-      "problem": "Die Lösung ist zu schnell und unrealistisch. Es ist unwahrscheinlich, dass vier Teenager ohne weitere Überlegung alle Nebenjobs annehmen, um eine Freundin zu unterstützen.",
-      "schwere": "schwer"
-     },
-     {
-      "zeile": 30,
-      "Zitat": "Das bedeutet mir alles.",
+      "Zitat": "Warum lügen wir, obwohl die Wahrheit viel cooler ist?",
       "Kriterium": "ende",
-      "problem": "Der Abschluss ist zu kitschig und wenig befriedigend. Es fehlt eine stärkere emotionale Auflösung oder eine Andeutung zukünftiger Herausforderungen.",
-      "schwere": "mittel"
+      "Problem": "Die Frage ist zu abstrakt und passt nicht zum Ton der Geschichte. Das Outro wirkt aufgesetzt.",
+      "Schwere": "leicht"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Lea lügt über ihren Nebenjob, wird darauf hingewiesen und ihre Freunde decken die Wahrheit auf.",
-     "wer_ist_verantwortlich": "Lea",
-     "motiv": "Lea schämt sich für die finanzielle Situation ihrer Familie und möchte nicht, dass ihre Freunde sie anders behandeln.",
-     "wendung": "keine",
+     "was_ist_passiert": "Lea lügt über ihren Job und behauptet, im Café zu arbeiten, gesteht aber später die Wahrheit.",
+     "wer_ist_verantwortlich": "Lea hat die Lüge gestartet.",
+     "motiv": "Lea wollte vermeiden, dass ihre Freunde ihren Job als Hundeausführer als langweilig oder albern empfinden.",
+     "wendung": "Lea gesteht, dass sie nicht im Café arbeitet, sondern Hunde ausführt.",
      "offene_fragen": [
-      "Was genau ist die schwierige Situation der Familie?",
-      "Wie genau werden die Freunde Lea finanziell unterstützen? Welche Jobs nehmen sie an?",
-      "Warum hat Lea sich nicht direkt an ihre Freunde gewandt?"
+      "Warum hat Lea sich überhaupt in die Situation gebracht, wo sie erklären musste, wo sie arbeitet?",
+      "Warum hat Frau Müller's Hund die ganze Nacht gebellt?"
      ]
     },
-    "zusammenfassung": "Lea gibt vor, einen Luxus-Café-Job zu haben, um ihre Familie zu unterstützen. Nex, Lea, Mia und Can decken die Lüge auf und entdecken, dass Lea sich schämt, weil ihre Familie finanzielle Probleme hat. Die Freunde beschließen, Lea zu helfen, indem sie alle Nebenjobs annehmen, um ihr finanziell unter die Arme zu greifen und ihre Geheimhaltung zu wahren.",
+    "zusammenfassung": "Die Freunde Nex, Lea, Mia und Can treffen sich und Lea behauptet, im schicken Café zu arbeiten. Als Nex die Behauptung überprüfen will, gesteht Lea, dass sie in Wirklichkeit Hunde ausführt und die Lüge aus Angst vor Spott erzählt hat. Am Ende stellt sich heraus, dass die Freunde Lea unterstützen und ihre Arbeit cool finden.",
     "anweisungen": [
-     "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg. Überprüfe den gesamten Dialog auf Authentizität und vermeide erzwungenen Slang.",
-     "Zeile 4: Schreibe den Dialog um, um die Situation von Lea besser zu erklären und mehr Spannung zu erzeugen. Vermeide Klischees.",
-     "Zeile 9 & 17: Kombiniere diese beiden Zeilen zu einer einzigen, emotionaleren Frage, die Leas Unsicherheit besser widerspiegelt.",
-     "Zeile 23: Gib Lea stärkere Gründe, warum sie skeptisch ist. Zeige, dass sie wirklich Angst vor den Konsequenzen hat.",
-     "Zeile 26: Überdenke die Lösung mit den Nebenjobs. Mache sie realistischer und zeige die Herausforderungen, die damit verbunden sind. Vielleicht gibt es auch andere Möglichkeiten, Lea zu helfen.",
-     "Zeile 30: Schreibe einen stärkeren Abschluss, der die Freundschaft der Gruppe hervorhebt und eine Andeutung zukünftiger Herausforderungen gibt."
+     "Zeile 2: Den Dialog vereinfachen und weniger dramatisch gestalten. Zum Beispiel: 'Ihr müsst das hören!'",
+     "Zeile 3: Den Slang reduzieren oder ganz weglassen. 'Echt jetzt?' wirkt unnatürlich.",
+     "Zeile 5: 'Hammergeber' entfernen oder erklären, was damit gemeint ist. Ansonsten wirkt es unverständlich.",
+     "Zeile 8: Die Frage streichen oder umformulieren, um den Dialog natürlicher zu gestalten. Zum Beispiel: 'Was ist los?'",
+     "Zeile 14 & 24: Leas Motivation überarbeiten. Gib ihr eine stärkere, glaubwürdigere Begründung für ihre Lüge. Vielleicht hat sie Angst, nicht ernst genommen zu werden.",
+     "Zeile 26: Das Outro komplett neu schreiben. Eine kurze, prägnante Zusammenfassung der Moral der Geschichte wäre besser."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 473.4
+    "dauer_s": 466.5
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.39",
-   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“",
-   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.02",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.17",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
   ],
   "code_fehler": [],
   "code_hinweise": [
    {
-    "kriterium": "straffheit",
-    "problem": "1 fast gleiche Zeilen, z. B. „Danke, Leute. Das bedeutet mir viel.“ / „Danke, Leute. Das bedeutet mir alles.“"
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
    }
   ],
   "maengel": [
    {
-    "zeile": 10,
-    "zitat": "Ich hatte Angst, dass ihr mich anders behandelt.",
-    "kriterium": "dialog",
-    "problem": "Die Angst von Lea wird hier nicht glaubwürdig vermittelt.",
+    "zeile": 1,
+    "zitat": "Ich schwöre, in diesem Café gibt's Goldklos!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist langweilig und uninteressant.",
     "schwere": "mittel"
    },
    {
-    "zeile": 21,
-    "zitat": "Aber wie könnt ihr mir helfen? Ihr habt eure eigenen Probleme.",
-    "kriterium": "logik",
-    "problem": "Lea zweifelt hier an der Unterstützung ihrer Freunde, obwohl sie ihnen gerade erst ihre Situation erklärt hat.",
+    "zeile": 10,
+    "zitat": "Ehrlich jetzt? Warum?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Mia und Nex wirkt unnatürlich.",
     "schwere": "leicht"
    },
    {
-    "zeile": 29,
-    "zitat": "Und wir halten das geheim, bis du bereit bist, es allen zu sagen.",
-    "kriterium": "konflikt",
-    "problem": "Die Freunde bieten hier eine Lösung an, ohne dass es einen Konflikt gibt, der dies erfordert.",
+    "zeile": 21,
+    "zitat": "Ich hatte Angst, dass ihr mich auslacht.",
+    "kriterium": "figuren",
+    "problem": "Leas Angst ist nicht glaubwürdig dargestellt.",
     "schwere": "mittel"
    },
    {
     "zeile": 2,
-    "Zitat": "Digga, seit Wochen erzählst du uns",
+    "Zitat": "Ihr glaubt das nicht, Leute!",
     "Kriterium": "dialog",
-    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zu der sonst eher neutralen Sprache.",
-    "schwere": "leicht"
+    "Problem": "Überdramatischer, unnatürlicher Dialog. Wirkt aufgesetzt.",
+    "Schwere": "mittel"
    },
    {
-    "zeile": 4,
-    "Zitat": "Es ist... kompliziert.",
+    "zeile": 3,
+    "Zitat": "Digga, Goldklos? Echt jetzt?",
     "Kriterium": "dialog",
-    "problem": "Klischeehafter, uninspirierter Dialog. Gibt nichts zur Geschichte hinzu.",
-    "schwere": "mittel"
+    "Problem": "Slang wirkt gezwungen und unpassend für die Situation.",
+    "Schwere": "leicht"
    },
    {
-    "zeile": 9,
-    "Zitat": "Und warum lügst du uns an?",
-    "Kriterium": "konflikt",
-    "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt die emotionale Tiefe, die man von einem solchen Vorwurf erwarten würde.",
-    "schwere": "mittel"
-   },
-   {
-    "zeile": 17,
-    "Zitat": "Und warum hast du uns nicht einfach die Wahrheit gesagt?",
+    "zeile": 5,
+    "Zitat": "Ist doch der Hammergeber!",
     "Kriterium": "dialog",
-    "problem": "Wiederholung des Konflikts. Die Frage ist redundant, da sie bereits in Zeile 9 gestellt wurde.",
-    "schwere": "leicht"
+    "Problem": "Unklarer, unlogischer Ausdruck. Was bedeutet das?",
+    "Schwere": "mittel"
    },
    {
-    "zeile": 23,
-    "Zitat": "Aber wie könnt ihr mir helfen?",
-    "Kriterium": "konflikt",
-    "problem": "Die Frage ist zu einfach und wenig überzeugend. Lea's Zweifel wirken nicht wirklich glaubwürdig, da die Freunde sofort eine Lösung anbieten.",
-    "schwere": "mittel"
+    "zeile": 8,
+    "Zitat": "Ehrlich jetzt? Warum?",
+    "Kriterium": "dialog",
+    "Problem": "Unnötige, holprige Frage. Wirkt unnatürlich.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Ich... ich kann nicht mehr lügen.",
+    "Kriterium": "dialog",
+    "Problem": "Kitschig und übertrieben. Wirkt unauthentisch.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Ich dachte, ihr findet das langweilig.",
+    "Kriterium": "figuren",
+    "Problem": "Leas Motivation ist schwach und unplausibel. Warum sollte sie denken, dass ihre Freunde ihren Job als langweilig empfinden?",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Ich dachte, ihr findet das albern.",
+    "Kriterium": "figuren",
+    "Problem": "Wiederholung von Leas Unsicherheit und schwache Motivation. Verstärkt den negativen Eindruck.",
+    "Schwere": "mittel"
    },
    {
     "zeile": 26,
-    "Zitat": "Vielleicht können wir alle Nebenjobs annehmen.",
-    "Kriterium": "logik",
-    "problem": "Die Lösung ist zu schnell und unrealistisch. Es ist unwahrscheinlich, dass vier Teenager ohne weitere Überlegung alle Nebenjobs annehmen, um eine Freundin zu unterstützen.",
-    "schwere": "schwer"
-   },
-   {
-    "zeile": 30,
-    "Zitat": "Das bedeutet mir alles.",
+    "Zitat": "Warum lügen wir, obwohl die Wahrheit viel cooler ist?",
     "Kriterium": "ende",
-    "problem": "Der Abschluss ist zu kitschig und wenig befriedigend. Es fehlt eine stärkere emotionale Auflösung oder eine Andeutung zukünftiger Herausforderungen.",
-    "schwere": "mittel"
+    "Problem": "Die Frage ist zu abstrakt und passt nicht zum Ton der Geschichte. Das Outro wirkt aufgesetzt.",
+    "Schwere": "leicht"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Lea lügt über ihren Nebenjob, wird darauf hingewiesen und ihre Freunde decken die Wahrheit auf.",
-   "wer_ist_verantwortlich": "Lea",
-   "motiv": "Lea schämt sich für die finanzielle Situation ihrer Familie und möchte nicht, dass ihre Freunde sie anders behandeln.",
-   "wendung": "keine",
+   "was_ist_passiert": "Lea lügt über ihren Job und behauptet, im Café zu arbeiten, gesteht aber später die Wahrheit.",
+   "wer_ist_verantwortlich": "Lea hat die Lüge gestartet.",
+   "motiv": "Lea wollte vermeiden, dass ihre Freunde ihren Job als Hundeausführer als langweilig oder albern empfinden.",
+   "wendung": "Lea gesteht, dass sie nicht im Café arbeitet, sondern Hunde ausführt.",
    "offene_fragen": [
-    "Was genau ist die schwierige Situation der Familie?",
-    "Wie genau werden die Freunde Lea finanziell unterstützen? Welche Jobs nehmen sie an?",
-    "Warum hat Lea sich nicht direkt an ihre Freunde gewandt?"
+    "Warum hat Lea sich überhaupt in die Situation gebracht, wo sie erklären musste, wo sie arbeitet?",
+    "Warum hat Frau Müller's Hund die ganze Nacht gebellt?"
    ]
   },
-  "zusammenfassung": "Lea gibt vor, einen Luxus-Café-Job zu haben, um ihre Familie zu unterstützen. Nex, Lea, Mia und Can decken die Lüge auf und entdecken, dass Lea sich schämt, weil ihre Familie finanzielle Probleme hat. Die Freunde beschließen, Lea zu helfen, indem sie alle Nebenjobs annehmen, um ihr finanziell unter die Arme zu greifen und ihre Geheimhaltung zu wahren.",
+  "zusammenfassung": "Die Freunde Nex, Lea, Mia und Can treffen sich und Lea behauptet, im schicken Café zu arbeiten. Als Nex die Behauptung überprüfen will, gesteht Lea, dass sie in Wirklichkeit Hunde ausführt und die Lüge aus Angst vor Spott erzählt hat. Am Ende stellt sich heraus, dass die Freunde Lea unterstützen und ihre Arbeit cool finden.",
   "anweisungen": [
-   "In Zeile 10 sollte Leas Angst glaubwürdiger vermittelt werden.",
-   "In Zeile 21 sollte Leas Zweifel an der Unterstützung ihrer Freunde aufgelöst werden.",
-   "In Zeile 29 sollte ein Konflikt eingefügt werden, der die Lösung der Freunde erfordert.",
-   "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg. Überprüfe den gesamten Dialog auf Authentizität und vermeide erzwungenen Slang.",
-   "Zeile 4: Schreibe den Dialog um, um die Situation von Lea besser zu erklären und mehr Spannung zu erzeugen. Vermeide Klischees.",
-   "Zeile 9 & 17: Kombiniere diese beiden Zeilen zu einer einzigen, emotionaleren Frage, die Leas Unsicherheit besser widerspiegelt.",
-   "Zeile 23: Gib Lea stärkere Gründe, warum sie skeptisch ist. Zeige, dass sie wirklich Angst vor den Konsequenzen hat.",
-   "Zeile 26: Überdenke die Lösung mit den Nebenjobs. Mache sie realistischer und zeige die Herausforderungen, die damit verbunden sind. Vielleicht gibt es auch andere Möglichkeiten, Lea zu helfen.",
-   "Zeile 30: Schreibe einen stärkeren Abschluss, der die Freundschaft der Gruppe hervorhebt und eine Andeutung zukünftiger Herausforderungen gibt."
+   "Bessere die Einleitung, um das Interesse der Zuschauer zu wecken.",
+   "Arbeite an den Dialogen, um sie natürlicher und glaubwürdiger zu gestalten.",
+   "Entwickle Leas Charakter und ihre Angst, um ihre Motivation besser darzustellen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+   "Streiche das feste Kanal-Outro aus der Zusammenfassung und dem Verständnissteil, da es nicht Teil der Geschichte ist.",
+   "Zeile 2: Den Dialog vereinfachen und weniger dramatisch gestalten. Zum Beispiel: 'Ihr müsst das hören!'",
+   "Zeile 3: Den Slang reduzieren oder ganz weglassen. 'Echt jetzt?' wirkt unnatürlich.",
+   "Zeile 5: 'Hammergeber' entfernen oder erklären, was damit gemeint ist. Ansonsten wirkt es unverständlich.",
+   "Zeile 8: Die Frage streichen oder umformulieren, um den Dialog natürlicher zu gestalten. Zum Beispiel: 'Was ist los?'",
+   "Zeile 14 & 24: Leas Motivation überarbeiten. Gib ihr eine stärkere, glaubwürdigere Begründung für ihre Lüge. Vielleicht hat sie Angst, nicht ernst genommen zu werden.",
+   "Zeile 26: Das Outro komplett neu schreiben. Eine kurze, prägnante Zusammenfassung der Moral der Geschichte wäre besser."
   ]
  },
- "werkstatt_lauf": "11"
+ "werkstatt_lauf": "14"
 }

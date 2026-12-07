@@ -1,58 +1,58 @@
 {
  "saetze": [
-  "Was würdest du tun, wenn dein bester Freund dich vor der ganzen Klasse verrät?",
-  "Can, was zum Teufel ist hier los? Das war unser gemeinsames Projekt!",
-  "Leute, Can hat die Präsentation gerockt! Applaus für ihn!",
-  "Ehrlich jetzt? Wir haben doch alle mitgearbeitet.",
-  "Leute, beruhigt euch. Es ist doch nur eine Präsentation.",
-  "Nur eine Präsentation? Die Lehrerin hat dich gelobt und uns nicht mal erwähnt!",
-  "Ich mein ja nur... aber das war unsere gemeinsame Arbeit.",
-  "Lea, du hast doch gesehen, wie Can neulich abends am Schreibtisch gesessen hat, oder?",
-  "Ja, schon. Aber er hat gesagt, er macht nur Korrekturen.",
-  "Er war immer online, wenn wir dachten, er schläfst.",
-  "Bruder, die haben uns verarscht. Das war alles Can!",
-  "Was? Nein, das kann nicht sein!",
-  "Leute, hört mir zu. Ich... ich musste es tun. Mein Stipendium steht auf dem Spiel.",
-  "Was meinst du?",
-  "Wenn ich dieses Jahr schlechte Noten bekomme, verliere ich mein Stipendium. Meine Eltern können sich das Studium nicht leisten.",
-  "Warum hast du nicht einfach mit uns geredet?",
-  "Ja, warum hast du uns nicht vertraut?",
-  "Ich hatte Angst, dass ihr mich nicht versteht. Ich wollte euch nicht enttäuschen.",
-  "Das erklärt vieles. Aber das heißt nicht, dass es okay ist.",
-  "Okay, Can. Aber du musst dich bei der Lehrerin entschuldigen und die Wahrheit sagen. Und wir kriegen alle die gleiche Note.",
-  "Das ist fair. Ich gehe gleich zu Frau Meier.",
-  "Ich fühle mich betrogen. Das war unsere gemeinsame Arbeit.",
-  "Ich auch. Aber ich verstehe, warum du es getan hast.",
-  "Und wir? Können wir dir noch vertrauen?",
-  "Ich hoffe es. Ich werde es wieder gutmachen.",
-  "Kann man Verrat verzeihen, wenn man die Gründe versteht? Folg NEXUS für mehr Storys."
+  "Can hat unser Projekt allein gemacht – und das ist noch nicht alles!",
+  "Alter, was ist denn hier los? Der Lehrer hat dich gerade allein gelobt!",
+  "Ich dachte, wir hätten das Ding zusammen durchgezogen! Was läuft hier ab?",
+  "Can, du warst die ganze Woche kaum erreichbar. Ehrlich jetzt?",
+  "Das stinkt doch zum Himmel! Wer hat Can gedeckt?",
+  "Ich mein ja nur. Das sieht nicht gut aus für dich, Can.",
+  "Leute, chille mal. Es ist nicht so, wie ihr denkt.",
+  "Ach ja? Dann erklär es uns!",
+  "Und warum hast du uns nichts gesagt, wenn es nicht so schlimm ist?",
+  "Can, bitte. Wir verdienen die Wahrheit.",
+  "Okay, okay. Ich... ich hatte Angst. Angst, dass wir es ohne mich nicht schaffen.",
+  "Das ist ja heftig! Und wir haben dir vertraut!",
+  "Can, du hast uns die ganze Zeit angelogen. Warum?",
+  "Ich wollte nicht, dass wir versagen. Ich wollte perfekt sein.",
+  "Aber das nächste Mal arbeiten wir alle zusammen – oder gar nicht.",
+  "Ich versteh dich, Can. Aber wir sind ein Team, Bruder!",
+  "Genau. Wir hätten das zusammen schaffen können. Ohne Lügen.",
+  "Und was ist mit der ganzen Arbeit, die wir reingesteckt haben? Das war für die Tonne, oder?",
+  "Es tut mir leid. Ich wollte euch nicht verletzen.",
+  "Aber du hast es getan! Und jetzt steht die ganze Klasse gegen uns!",
+  "Wir müssen das in Ordnung bringen. Für uns alle.",
+  "Und wie? Der Lehrer denkt, Can hat alles allein gemacht!",
+  "Vielleicht... vielleicht können wir es ihm erklären. Ihm die Wahrheit sagen.",
+  "Und wenn er uns nicht glaubt? Das wäre echt übel.",
+  "Dann müssen wir es ihm beweisen. Zusammen.",
+  "Und was würdet ihr tun, wenn euer bester Freund euch so betrogen hätte? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
   "nex",
   "lea",
   "mia",
-  "can",
   "nex",
   "mia",
+  "can",
+  "nex",
+  "nex",
+  "mia",
+  "can",
+  "lea",
+  "mia",
+  "can",
   "nex",
   "lea",
   "mia",
   "nex",
-  "lea",
-  "can",
-  "mia",
-  "can",
-  "lea",
-  "nex",
-  "can",
-  "mia",
-  "nex",
   "can",
   "lea",
   "mia",
   "nex",
   "can",
+  "lea",
+  "mia",
   "erzaehler"
  ],
  "orte": [
@@ -63,79 +63,79 @@
   "klassenzimmer",
   "klassenzimmer",
   "klassenzimmer",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof"
+  "klassenzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
  ],
  "emotionen": [
   "neutral",
   "wuetend",
   "aufgeregt",
-  "neutral",
-  "nervoes",
-  "wuetend",
   "traurig",
   "wuetend",
+  "traurig",
   "nervoes",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "traurig",
   "traurig",
   "wuetend",
   "aufgeregt",
   "traurig",
-  "neutral",
+  "wuetend",
   "traurig",
+  "aufgeregt",
   "traurig",
   "wuetend",
   "traurig",
-  "neutral",
-  "neutral",
-  "traurig",
-  "traurig",
-  "traurig",
-  "neutral",
+  "aufgeregt",
   "traurig",
   "neutral"
  ],
  "schluesselwoerter": [
+  "betrogen",
+  "Angst",
   "Projekt",
-  "Klau",
-  "Stipendium",
-  "Entschuldigung",
   "Wahrheit",
-  "Gruppe",
+  "Vertrauen",
   "Can",
-  "Nex"
+  "Gerechtigkeit",
+  "Zusammenarbeit"
  ],
  "hashtags": [
   "#NEXUS",
-  "#TikTok",
-  "#Kurzgeschichte",
-  "#Gruppenprojekt",
-  "#Verrat",
+  "#Betrug",
+  "#Freundschaft",
+  "#Schulprojekt",
   "#Wahrheit",
-  "#Stipendium",
-  "#Entschuldigung"
+  "#Vertrauen",
+  "#Drama",
+  "#Zusammenarbeit"
  ],
- "titel": "Vertrauensbruch",
- "stimmung": "drama",
- "beschreibung": "In dieser Folge entdecken Nex und seine Freunde, dass Can ihr Gruppenprojekt heimlich alleine gemacht hat, um sein Stipendium zu retten. Können sie ihm verzeihen?",
+ "titel": "Das perfekte Geheimnis",
+ "stimmung": "emotional",
+ "beschreibung": "In dieser emotionalen Folge von \"NEXUS\" enthüllt Can ein schockierendes Geheimnis, das die Gruppe an den Rand des Zerfalls bringt. Werden sie ihm verzeihen?",
  "pruef_fehler": [],
- "woerter": 276,
+ "woerter": 281,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -145,32 +145,32 @@
  ],
  "idee": "Beim Gruppenprojekt kassiert einer das ganze Lob, obwohl die anderen alles gemacht haben. Dann taucht der alte Chatverlauf auf.",
  "kategorie": "Verrat",
- "plan": "WAHRHEIT: Can hat das Projekt heimlich alleine gemacht, weil er die Note braucht, um sein Stipendium zu behalten.\n\nMOTIVE:\n- Nex: Will Gerechtigkeit, versteckt seine Wut hinter Witzen.\n- Lea: Will Aufmerksamkeit, verbreitet Gerüchte, ohne zu wissen, dass sie Unrecht tut.\n- Mia: Will die Wahrheit sagen, hat Angst vor Cans Reaktion.\n- Can: Will sein Stipendium retten, hat gelogen, um die Gruppe zu schützen.\n\nHOOK: \"Can hat unser Projekt geklaut – und alle applaudieren.\"\n\nKONFLIKT: Nex will Can öffentlich bloßstellen, Can will sein Geheimnis bewahren. Persönlich steht Nex' Loyalität und Cans Zukunft auf dem Spiel.\n\nHINWEISE:\n- Lea: \"Ich hab dich neulich abends am Schreibtisch gesehen, Can.\"\n- Mia: \"Du warst immer online, wenn wir dachten, du schläfst.\"\n\nFALSCHE_FAEHRTE: Nex verdächtigt Lea, weil sie immer dramatisiert und Gerüchte verbreitet.\n\nESKALATION: Nex will den Beweis vor der Klasse präsentieren, Can bittet ihn im Flur, es nicht zu tun.\n\nWENDUNG: Nex findet den alten Chatverlauf, in dem Can allen schreibt, dass er das Projekt übernimmt.\n\nAUFLOESUNG: Can: \"Ich musste es tun. Mein Stipendium ist gefährdet.\"\n\nENDE: Nex entscheidet sich, das Geheimnis zu bewahren, aber Can muss sich bei der Gruppe entschuldigen.\n\nSTIMMUNG: drama|spannung\n\nORTE: klassenzimmer|schulhof",
+ "plan": "WAHRHEIT: Can hat das Projekt heimlich allein fertiggestellt, weil er Angst hatte, die Gruppe würde es ohne ihn nicht schaffen. Er hat die anderen ausgeschlossen, um sicherzustellen, dass es perfekt wird.\n\nMOTIVE:\n- Nex: Will Gerechtigkeit, fühlt sich betrogen.\n- Lea: Will Drama, verbreitet Gerüchte.\n- Mia: Will die Wahrheit, fühlt sich ausgenutzt.\n- Can: Will Anerkennung, hat Angst vor Versagen.\n\nHOOK: \"Can hat unser Projekt allein gemacht – und das ist noch nicht alles!\"\n\nKONFLIKT: Die Gruppe will Gerechtigkeit, Can will seine Angst verbergen.\n\nHINWEISE:\n- Lea: \"Ich dachte, ihr hattet die ganze Nacht zusammen gearbeitet?\"\n- Mia: \"Can, du warst die ganze Woche kaum erreichbar.\"\n\nFALSCHE_FAEHRTE: Nex verdächtigt Lea, weil sie oft übertreibt und Gerüchte verbreitet.\n\nESKALATION: Die Gruppe konfrontiert Can, der zunächst alles abstreitet. Der Lehrer lobt das Projekt öffentlich, ohne die Gruppe zu erwähnen.\n\nWENDUNG: Der alte Chatverlauf zeigt, dass Can die anderen absichtlich ausgeschlossen hat.\n\nAUFLOESUNG: Mia: \"Can, du hast uns die ganze Zeit angelogen. Warum?\"\n\nENDE: Can gesteht seine Angst und verspricht, ehrlich zu sein. Die Gruppe entscheidet, das Projekt gemeinsam zu präsentieren und Can eine zweite Chance zu geben. Nex: \"Aber das nächste Mal arbeiten wir alle zusammen – oder gar nicht.\"\n\nSTIMMUNG: emotional\n\nORTE: klassenzimmer, stadt",
  "id": "be0e5aea57",
  "bewertungen": [
   {
    "noten": {
-    "hook": 5,
+    "hook": 3,
     "logik": 6,
-    "figuren": 7,
-    "konflikt": 7,
+    "figuren": 6,
+    "konflikt": 6,
     "dialog": 6,
     "wendung": 3,
     "ende": 6,
-    "straffheit": 7
+    "straffheit": 6
    },
-   "gesamt": 5.71,
+   "gesamt": 5.12,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
-    "hook": 5,
+    "hook": 3,
     "logik": 6,
-    "figuren": 7,
-    "konflikt": 7,
+    "figuren": 6,
+    "konflikt": 6,
     "dialog": 6,
     "wendung": 3,
     "ende": 6,
-    "straffheit": 7
+    "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
    "abzuege": [],
@@ -179,233 +179,65 @@
    "maengel": [
     {
      "zeile": 1,
-     "zitat": "Can hat unser Projekt geklaut – und alle applaudieren.",
+     "zitat": "Can hat unser Projekt allein gemacht",
      "kriterium": "hook",
-     "problem": "Die Geschichte fängt mit einer Aussage an, die den Zuschauer nicht direkt einbezieht.",
+     "problem": "Die Einführung des Themas ist zu neutral und uninteressant.",
      "schwere": "mittel"
     },
     {
-     "zeile": 5,
-     "zitat": "Chill. Es ist ja nur eine Präsentation.",
+     "zeile": 10,
+     "zitat": "Und warum hast du uns nichts gesagt, wenn es nicht so schlimm ist?",
      "kriterium": "dialog",
-     "problem": "Cans Antwort auf Nex' Wut klingt zu gleichgültig und passt nicht zu der Situation.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 15,
-     "zitat": "Nex, bitte. Ich musste es tun. Mein Stipendium ist gefährdet.",
-     "kriterium": "logik",
-     "problem": "Can gibt sein Motiv erst nach langem Drängen preis, was die Spannung bricht.",
-     "schwere": "mittel"
-    }
-   ],
-   "maengel_unbelegt": [],
-   "verstaendnis": {
-    "was_ist_passiert": "Can hat das gemeinsame Projekt als sein eigenes präsentiert.",
-    "wer_ist_verantwortlich": "Can",
-    "motiv": "Can wollte sein Stipendium retten.",
-    "wendung": "keine",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Can hat die gemeinsame Projektarbeit von Nex, Lea und Mia als seine eigene präsentiert, was zu einem Konflikt führt. Nex ist wütend und will Can zur Rede stellen, während Mia traurig über den Verrat ist und Lea aufgeregt zwischen den Fronten steht. Can gibt schließlich zu, dass er das Projekt geklaut hat, um sein Stipendium zu retten.",
-   "anweisungen": [
-    "In Zeile 1: Fügen Sie eine Frage oder eine Aussage hinzu, die den Zuschauer direkt anspricht, um den Hook zu verbessern.",
-    "In Zeile 5: Passen Sie Cans Antwort an, um seine Emotionen und die Ernsthaftigkeit der Situation angemessen widerzuspiegeln.",
-    "In Zeile 15: Lassen Sie Can sein Motiv früher preisgeben, um die Spannung aufrechtzuerhalten und die Logik der Geschichte zu verbessern."
-   ],
-   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 423.7
-  },
-  {
-   "noten": {
-    "hook": 6,
-    "logik": 5,
-    "figuren": 5,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 4,
-    "ende": 3,
-    "straffheit": 6
-   },
-   "gesamt": 4.85,
-   "bestanden": false,
-   "entscheidung": "verworfen",
-   "modell_noten": {
-    "hook": 6,
-    "logik": 5,
-    "figuren": 5,
-    "konflikt": 6,
-    "dialog": 4,
-    "wendung": 4,
-    "ende": 3,
-    "straffheit": 6
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
-   "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [
-    {
-     "zeile": 2,
-     "Zitat": "Digga, was soll das?",
-     "kriterium": "dialog",
-     "problem": "Der Slang wirkt erzwungen und unnatürlich in einem ansonsten relativ ernsten Kontext.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 3,
-     "Zitat": "Krank, Can! So eine Präsentation",
-     "kriterium": "dialog",
-     "problem": "Der Slang wirkt erzwungen und unnatürlich in einem ansonsten relativ ernsten Kontext.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 5,
-     "Zitat": "Chill. Es ist ja nur eine Präsentation.",
-     "kriterium": "dialog",
-     "problem": "Die Reaktion von Can wirkt unpassend angesichts der Wut der anderen. Es fehlt eine Erklärung für seine Gelassenheit.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 14,
-     "Zitat": "Ich zeig denen den Chatverlauf.",
-     "kriterium": "logik",
-     "problem": "Die Androhung, den Chatverlauf zu zeigen, ist eine übertriebene Reaktion und wirkt unrealistisch im Kontext einer Schulaufgabe. Es ist eine zu einfache Lösung.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 15,
-     "Zitat": "Ich musste es tun. Mein Stipendium",
-     "kriterium": "figuren",
-     "problem": "Die Begründung für Can's Betrug ist zu simpel und wenig überzeugend. Ein Stipendium allein rechtfertigt nicht den Verrat an Freunden.",
-     "schwere": "schwer"
-    },
-    {
-     "zeile": 19,
-     "Zitat": "Und was ist mit unserer Note, Digga?",
-     "kriterium": "dialog",
-     "problem": "Wiederholter Slang, der den Dialog unnatürlich macht.",
-     "schwere": "leicht"
-    },
-    {
-     "zeile": 26,
-     "Zitat": "Wer hätte gedacht, dass hinter dem Erfolg",
-     "kriterium": "ende",
-     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Konsequenz für Can und eine Reflexion der Gruppe über das Erlebte.",
-     "schwere": "schwer"
-    }
-   ],
-   "maengel_unbelegt": [],
-   "verstaendnis": {
-    "was_ist_passiert": "Can präsentiert ein Schulprojekt als seine eigene Arbeit, obwohl es eine gemeinsame Leistung war.",
-    "wer_ist_verantwortlich": "Can",
-    "motiv": "Die Sicherung seines Stipendiums",
-    "wendung": "keine",
-    "offene_fragen": []
-   },
-   "zusammenfassung": "Can präsentiert ein Schulprojekt, das angeblich von ihm allein erstellt wurde, obwohl es in Wahrheit eine gemeinsame Arbeit von ihm, Nex, Lea und Mia ist. Als die Gruppe den Betrug entdeckt, konfrontiert Nex Can, der zugibt, es getan zu haben, um sein Stipendium zu sichern. Schließlich entschuldigt sich Can, und die Gruppe akzeptiert seine Entschuldigung, obwohl sie sich betrogen fühlt.",
-   "anweisungen": [
-    "Zeile 5: Can's Antwort sollte nuancierter sein. Er könnte versuchen, die Situation herunterzuspielen, aber mit einem unterschwelligen Gefühl der Unsicherheit.",
-    "Zeile 15: Die Motivation von Can muss vertieft werden. Warum ist das Stipendium so wichtig? Welche Konsequenzen hätte ein Verlust?",
-    "Zeile 14: Ersetze die Drohung mit dem Chatverlauf durch eine realistischere Reaktion, z.B. eine Diskussion mit der Lehrerin oder einen Versuch, Can zur Rede zu stellen.",
-    "Zeile 18: Nex's Akzeptanz von Can's Entschuldigung wirkt zu schnell. Füge eine Szene hinzu, in der die Gruppe ihre Wut und Enttäuschung ausdrückt.",
-    "Zeile 26: Das Ende sollte eine Konsequenz für Can beinhalten (z.B. eine schlechtere Note, ein Gespräch mit der Schulleitung) und eine Reflexion der Gruppe über die Bedeutung von Ehrlichkeit und Vertrauen.",
-    "Dialog: Reduziere den Slang deutlich. Ersetze ihn durch natürlichere Formulierungen, die zum Alter und Charakter der Figuren passen.",
-    "Zeile 2: Ersetze 'Digga, was soll das?' durch eine direktere und weniger saloppe Formulierung, die Nex's Wut besser ausdrückt."
-   ],
-   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 623.7
-  },
-  {
-   "noten": {
-    "hook": 6,
-    "logik": 6,
-    "figuren": 7,
-    "konflikt": 7,
-    "dialog": 6,
-    "wendung": 3,
-    "ende": 6,
-    "straffheit": 8
-   },
-   "gesamt": 5.95,
-   "bestanden": false,
-   "entscheidung": "ueberarbeiten",
-   "modell_noten": {
-    "hook": 6,
-    "logik": 6,
-    "figuren": 7,
-    "konflikt": 7,
-    "dialog": 6,
-    "wendung": 3,
-    "ende": 6,
-    "straffheit": 8
-   },
-   "modell_urteil": "ueberarbeiten",
-   "abzuege": [],
-   "code_fehler": [],
-   "code_hinweise": [],
-   "maengel": [
-    {
-     "zeile": 12,
-     "zitat": "Was? Nein, das kann nicht sein!",
-     "kriterium": "dialog",
-     "problem": "Lea reagiert übertrieben und unglaubwürdig auf die Enthüllung.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 18,
-     "zitat": "Ich hatte Angst, dass ihr mich nicht versteht. Ich wollte euch nicht enttäuschen.",
-     "kriterium": "logik",
-     "problem": "Can hätte seine Freunde von Anfang an einweihen können, anstatt sie zu betrügen.",
+     "problem": "Die Dialoge sind teilweise gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
      "schwere": "leicht"
     },
     {
      "zeile": 24,
-     "zitat": "Und wir? Können wir dir noch vertrauen?",
-     "kriterium": "ende",
-     "problem": "Die Geschichte endet mit einer offenen Frage, was unzufriedenstellend für die Zuschauer sein könnte.",
+     "zitat": "Und wie? Der Lehrer denkt, Can hat alles allein gemacht!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird nicht ausreichend vertieft und es gibt keine packende Lösung.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Can hat seine Freunde bei einem gemeinsamen Projekt betrogen, um sein Stipendium zu retten.",
+    "was_ist_passiert": "Can hat das Projekt alleine gemacht und seine Freunde angelogen.",
     "wer_ist_verantwortlich": "Can",
-    "motiv": "Can wollte sein Stipendium nicht verlieren und hatte Angst, seine Freunde zu enttäuschen.",
+    "motiv": "Angst, dass das Team ohne ihn versagen könnte",
     "wendung": "keine",
     "offene_fragen": []
    },
-   "zusammenfassung": "Nex und seine Freunde sind enttäuscht, als Can sie bei einem gemeinsamen Projekt betrügt, um sein Stipendium zu retten. Can entschuldigt sich und verspricht, es wiedergutzumachen.",
+   "zusammenfassung": "Can hat das Projekt alleine gemacht und seine Freunde angelogen. Als sie ihn zur Rede stellen, gibt er zu, dass er Angst hatte, dass das Team ohne ihn versagen könnte. Die Freunde sind enttäuscht und müssen nun überlegen, wie sie die Situation wieder in Ordnung bringen können.",
    "anweisungen": [
-    "In Zeile 12: Lea sollte realistisch auf die Enthüllung reagieren.",
-    "In Zeile 18: Can sollte erklären, warum er seine Freunde nicht von Anfang an einweihen konnte.",
-    "In Zeile 24: Fügen Sie eine Pointe oder Entscheidung hinzu, die nachwirkt, um die Geschichte befriedigender zu beenden."
+    "Die Einführung des Themas sollte interessanter gestaltet werden, um die Aufmerksamkeit des Zuschauers zu gewinnen.",
+    "Die Dialoge sollten natürlicher und weniger gestelzt klingen.",
+    "Der Konflikt sollte vertieft werden und eine packende Lösung gefunden werden, um die Geschichte spannender zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 407.8
+   "dauer_s": 190.9
   },
   {
    "noten": {
     "hook": 6,
-    "logik": 7,
+    "logik": 6,
     "figuren": 6,
     "konflikt": 7,
     "dialog": 4,
     "wendung": 6,
-    "ende": 4,
+    "ende": 5,
     "straffheit": 6
    },
-   "gesamt": 5.85,
+   "gesamt": 5.78,
    "bestanden": false,
    "entscheidung": "ueberarbeiten",
    "modell_noten": {
     "hook": 6,
-    "logik": 7,
+    "logik": 6,
     "figuren": 6,
     "konflikt": 7,
     "dialog": 4,
     "wendung": 6,
-    "ende": 4,
+    "ende": 5,
     "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
@@ -415,135 +247,301 @@
    "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Can, was zum Teufel ist hier los?",
-     "kriterium": "dialog",
-     "problem": "Der Dialog wirkt unnatürlich und übertrieben für eine Schulsituation. 'Was zum Teufel' passt nicht zum Ton der Geschichte.",
+     "Zitat": "Wallah, Digga, was soll das?",
+     "Kriterium": "dialog",
+     "problem": "Unnatürlicher Slang, wirkt aufgesetzt und nicht authentisch für die Zielgruppe.",
      "schwere": "mittel"
     },
     {
      "zeile": 3,
-     "Zitat": "Leute, Can hat die Präsentation gerockt!",
-     "kriterium": "dialog",
-     "problem": "Die Reaktion von Lea wirkt übertrieben und wenig glaubwürdig. 'Gerockt' ist Slang, der nicht zum Rest des Dialogs passt.",
-     "schwere": "mittel"
-    },
-    {
-     "zeile": 5,
-     "Zitat": "Leute, beruhigt euch.",
-     "kriterium": "dialog",
-     "problem": "Can's Reaktion wirkt passiv und wenig überzeugend angesichts der Situation. Er sollte eher defensiv oder überrascht reagieren.",
+     "Zitat": "Ich dachte, ihr hattet die ganze Nacht zusammen gegrillt?",
+     "Kriterium": "dialog",
+     "problem": "Die Frage ist unpassend und lenkt von der eigentlichen Problematik ab. Warum grillen?",
      "schwere": "leicht"
     },
     {
-     "zeile": 11,
-     "Zitat": "Bruder, die haben uns verarscht. Das war alles Can!",
-     "kriterium": "dialog",
-     "problem": "Die Verwendung von 'Bruder' und 'verarscht' wirkt unpassend für den Kontext und die Altersgruppe. Es ist zu salopp.",
-     "schwere": "mittel"
+     "zeile": 5,
+     "Zitat": "Das stinkt doch zum Himmel!",
+     "Kriterium": "dialog",
+     "problem": "Klischeehafter Ausdruck, der die Authentizität des Dialogs mindert.",
+     "schwere": "leicht"
     },
     {
      "zeile": 13,
-     "Zitat": "Ich... ich musste es tun.",
-     "kriterium": "figuren",
-     "problem": "Can's Erklärung ist zu kurz und wenig überzeugend. Es fehlt eine tiefere Auseinandersetzung mit seinen Gefühlen und der Entscheidung.",
+     "Zitat": "Was? Das ist ja krank!",
+     "Kriterium": "dialog",
+     "problem": "Übermäßige Verwendung von Slang-Ausdrücken wie 'krank' wirkt unnatürlich und repetitiv.",
      "schwere": "mittel"
     },
     {
      "zeile": 17,
-     "Zitat": "Ja, warum hast du uns nicht vertraut?",
-     "kriterium": "dialog",
-     "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt eine subtilere Reaktion auf Can's Geständnis.",
-     "schwere": "leicht"
+     "Zitat": "Aber das nächste Mal arbeiten wir alle zusammen – oder gar nicht.",
+     "Kriterium": "ende",
+     "problem": "Die Drohung ist übertrieben und unrealistisch. Es wirkt, als ob die Freunde Can nicht verzeihen wollen.",
+     "schwere": "mittel"
     },
     {
      "zeile": 22,
-     "Zitat": "Ich fühle mich betrogen.",
-     "kriterium": "dialog",
-     "problem": "Die Aussage ist klischeehaft und wenig originell. Es fehlt eine persönlichere Reaktion.",
-     "schwere": "leicht"
+     "Zitat": "Aber du hast es getan! Und jetzt steht die ganze Klasse gegen uns!",
+     "Kriterium": "logik",
+     "problem": "Es ist unwahrscheinlich, dass die ganze Klasse gegen sie ist, nur weil Can gelogen hat. Die Reaktion ist übertrieben.",
+     "schwere": "mittel"
     },
     {
-     "zeile": 24,
-     "Zitat": "Und wir? Können wir dir noch vertrauen?",
-     "kriterium": "ende",
-     "problem": "Die Frage ist zu simpel und lässt die Geschichte abrupt enden. Es fehlt eine Reflexion über die langfristigen Auswirkungen des Verrats.",
-     "schwere": "mittel"
+     "zeile": 26,
+     "Zitat": "Und wenn er uns nicht glaubt? Wild, oder?",
+     "Kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von Slang-Ausdrücken ('wild') wirkt unnatürlich.",
+     "schwere": "leicht"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Can hat eine Präsentation, die er mit Nex, Lea und Mia gemeinsam erstellt hat, als seine eigene ausgegeben und dafür Lob von der Lehrerin erhalten.",
+    "was_ist_passiert": "Can hat ein Projekt allein gemacht und wird dafür gelobt, obwohl er behauptet hat, es gemeinsam mit seinen Freunden Nex, Lea und Mia zu haben.",
     "wer_ist_verantwortlich": "Can",
-    "motiv": "Angst vor dem Verlust eines Stipendiums, da schlechte Noten das bedeuten würden, dass er es nicht mehr bekommen kann.",
-    "wendung": "Can gesteht, dass er die Präsentation als seine eigene ausgegeben hat, um sein Stipendium zu sichern.",
-    "offene_fragen": []
+    "motiv": "Can wollte nicht versagen und perfekt wirken.",
+    "wendung": "Can gesteht, dass er seine Freunde belogen hat, um den Eindruck zu erwecken, er habe das Projekt allein gemacht.",
+    "offene_fragen": [
+     "Was war das Projekt?",
+     "Warum hat der Lehrer Can allein gelobt?"
+    ]
    },
-   "zusammenfassung": "Die Freunde Nex, Lea und Mia entdecken, dass Can ihre gemeinsame Präsentation als sein eigenes Werk ausgegeben hat, um ein Stipendium zu sichern. Can gesteht, dass er aus Angst vor dem Verlust des Stipendiums gehandelt hat und entschuldigt sich bei der Lehrerin. Die Freunde akzeptieren seine Entschuldigung und versprechen, ihm zu vertrauen, auch wenn sie sich betrogen fühlen.",
+   "zusammenfassung": "Can hat ein Projekt allein gemacht und wird dafür gelobt, was bei seinen Freunden Nex, Lea und Mia zu Misstrauen führt. Can gesteht, er hatte Angst, zu versagen und hat seine Freunde belogen, um perfekt zu wirken. Die Freunde beschließen, gemeinsam mit Can die Wahrheit dem Lehrer zu sagen, um die Situation zu klären.",
    "anweisungen": [
-    "Zeile 2: Ersetze 'Was zum Teufel' durch eine weniger aggressive Formulierung, z.B. 'Was ist hier passiert?'.",
-    "Zeile 3: Reduziere die Übertreibung von Lea. Formuliere um, z.B. 'Can hat echt gut abgeschnitten!'",
-    "Zeile 11: Vermeide Slang wie 'verarscht'. Formuliere um, z.B. 'Das ist unfair gegenüber uns.'",
-    "Zeile 13: Gib Can mehr Raum, seine Beweggründe zu erklären. Füge eine Zeile hinzu, in der er seine Angst und Verzweiflung beschreibt.",
-    "Zeile 24: Ersetze die direkte Frage durch eine subtilere Reaktion, z.B. 'Das wird jetzt nicht einfach.'",
-    "Zeile 26: Erweitere das Ende. Lass Mia eine nachdenkliche Bemerkung über die Bedeutung von Vertrauen und Vergebung machen.",
-    "Überprüfe den gesamten Dialog auf Authentizität und vermeide Klischees. Lass die Figuren wie echte Teenager sprechen."
+    "Zeile 2: Ersetze 'Wallah, Digga, was soll das?' durch eine direktere und natürlichere Reaktion von Nex.",
+    "Zeile 3: Entferne die Frage nach dem Grillen, da sie nicht zum Kern der Geschichte beiträgt.",
+    "Zeile 13: Ersetze 'Was? Das ist ja krank!' durch eine angemessenere Reaktion, die Leas Emotionen besser widerspiegelt.",
+    "Zeile 17: Formuliere die Drohung um, um sie realistischer und weniger aggressiv zu gestalten.",
+    "Zeile 22: Reduziere die Übertreibung, indem du die Reaktion der Klasse realistischer darstellst.",
+    "Zeile 26: Vermeide die wiederholte Verwendung von Slang-Ausdrücken und formuliere die Frage präziser."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 661.8
+   "dauer_s": 322.3
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Can hat unser Projekt allein gemacht – und das ist noch nicht alles!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Can, du hast uns die ganze Zeit angelogen. Warum?",
+     "kriterium": "dialog",
+     "problem": "Die Frage 'Warum?' ist zu direkt und passt nicht zum Charakter von Mia.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Und wenn er uns nicht glaubt? Das wäre echt übel.",
+     "kriterium": "ende",
+     "problem": "Diese Zeile lässt die Geschichte unvollendet und gibt keine Auflösung des Konflikts.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Can hat das Projekt alleine gemacht und seine Freunde angelogen.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Angst, dass das Team ohne ihn versagen könnte",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Can hat das Projekt alleine gemacht und seine Freunde angelogen, was zum Konflikt führt. Can gibt zu, dass er Angst hatte, dass das Team ohne ihn versagen könnte. Die Freunde sind enttäuscht und wollen die Sache klären.",
+   "anweisungen": [
+    "Die Einleitung sollte überarbeitet werden, um mehr Spannung und Neugierde zu erzeugen.",
+    "Die Fragen und Dialoge sollten natürlicher und passender für die Charaktere sein.",
+    "Das Ende sollte eine Auflösung des Konflikts bieten, um die Geschichte abzuschließen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 183.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.88,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, was ist denn hier los?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ich dachte, wir hätten das Ding zusammen",
+     "Kriterium": "dialog",
+     "problem": "Wiederholter, unnatürlicher Slang. 'Ding' ist zu vage.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Das stinkt doch zum Himmel!",
+     "Kriterium": "dialog",
+     "problem": "Klischeehafter Ausruf, wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich... ich hatte Angst.",
+     "Kriterium": "figuren",
+     "problem": "Die Begründung wirkt schwach und wenig überzeugend für Can's Verhalten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Aber das nächste Mal arbeiten wir alle",
+     "Kriterium": "ende",
+     "problem": "Die Auflösung ist zu abrupt und wenig befriedigend. Es fehlt eine Konsequenz für Can's Lügen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Aber du hast es getan!",
+     "Kriterium": "dialog",
+     "problem": "Der Vorwurf ist zu direkt und wenig nuanciert. Es fehlt eine emotionale Tiefe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Vielleicht... vielleicht können wir es ihm",
+     "Kriterium": "straffheit",
+     "problem": "Die Formulierung ist zögerlich und unentschlossen. Es fehlt eine klare Handlungsabsicht.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Can hat ein Projekt allein bearbeitet und wird dafür gelobt, obwohl es eigentlich ein Gruppenprojekt war.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte perfekt sein und hatte Angst, dass die Gruppe ohne ihn scheitern würde.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was genau war das Projekt?",
+     "Warum hat Can die anderen nicht früher in die Arbeit einbezogen?",
+     "Wie reagiert der Lehrer auf die Erklärung der Gruppe?"
+    ]
+   },
+   "zusammenfassung": "Can hat ein Projekt allein bearbeitet und wird dafür von seinem Lehrer gelobt, was bei seinen Freunden Nex, Lea und Mia zu Misstrauen führt. Can gesteht, er hatte Angst zu versagen und hat die anderen belogen. Die Freunde beschließen, die Wahrheit dem Lehrer zu erklären und zusammenzuarbeiten, um die Situation zu retten.",
+   "anweisungen": [
+    "Zeile 2-3: Überarbeite den Slang. Lass die Figuren natürlicher und weniger klischeehaft klingen. Vermeide 'Ding' und 'stinkt zum Himmel'.",
+    "Zeile 11: Gib Can eine stärkere, nachvollziehbarere Motivation für seine Lüge. Zeige, was genau ihn so ängstigte.",
+    "Zeile 15: Entwickle die Konsequenzen von Can's Handlungen weiter. Was passiert wirklich mit dem Projekt? Gibt es eine Strafe?",
+    "Zeile 20: Lass die Figuren ihre Emotionen nuancierter ausdrücken. Vermeide direkte Vorwürfe und zeige die Verletzung, die Can verursacht hat.",
+    "Zeile 23: Gib der Gruppe eine klare Strategie, wie sie dem Lehrer die Wahrheit erklären wollen. Zeige ihre Entschlossenheit.",
+    "Füge eine Szene hinzu, in der der Lehrer auf die Erklärung der Gruppe reagiert. Das Ende sollte nicht abrupt sein, sondern eine Lösung oder zumindest einen Ausblick auf die Zukunft zeigen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 314.9
   }
  ],
- "dauer_s": 2066.9,
+ "dauer_s": 935.2,
  "versuch": 2,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 399.7,
-  "dialog_s": 779.4,
-  "lektorat_s": 641.8,
+  "plan_s": 188.4,
+  "dialog_s": 315.5,
+  "lektorat_s": 301.4,
   "wiederholungen_entfernt": 0,
   "erweitert": true,
-  "ueberarbeitung_s": 1278.2,
+  "ueberarbeitung_s": 471.0,
   "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
  },
  "bewertung": {
   "noten": {
-   "hook": 6.0,
-   "logik": 6.5,
-   "figuren": 6.5,
-   "konflikt": 7.0,
+   "hook": 4.0,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
    "dialog": 5.0,
-   "wendung": 4.5,
-   "ende": 5.0,
-   "straffheit": 7.0
+   "wendung": 3.0,
+   "ende": 3.5,
+   "straffheit": 6.0
   },
-  "gesamt": 5.9,
+  "gesamt": 4.82,
   "bestanden": false,
-  "entscheidung": "ueberarbeiten",
+  "entscheidung": "verworfen",
   "kombiniert": true,
   "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
   "einzeln": [
    {
     "noten": {
-     "hook": 6,
+     "hook": 3,
      "logik": 6,
-     "figuren": 7,
-     "konflikt": 7,
+     "figuren": 6,
+     "konflikt": 6,
      "dialog": 6,
      "wendung": 3,
-     "ende": 6,
-     "straffheit": 8
+     "ende": 3,
+     "straffheit": 6
     },
-    "gesamt": 5.95,
+    "gesamt": 4.76,
     "bestanden": false,
-    "entscheidung": "ueberarbeiten",
+    "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 6,
+     "hook": 3,
      "logik": 6,
-     "figuren": 7,
-     "konflikt": 7,
+     "figuren": 6,
+     "konflikt": 6,
      "dialog": 6,
      "wendung": 3,
-     "ende": 6,
-     "straffheit": 8
+     "ende": 3,
+     "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
     "abzuege": [],
@@ -551,65 +549,65 @@
     "code_hinweise": [],
     "maengel": [
      {
-      "zeile": 12,
-      "zitat": "Was? Nein, das kann nicht sein!",
-      "kriterium": "dialog",
-      "problem": "Lea reagiert übertrieben und unglaubwürdig auf die Enthüllung.",
+      "zeile": 1,
+      "zitat": "Can hat unser Projekt allein gemacht – und das ist noch nicht alles!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
       "schwere": "mittel"
      },
      {
-      "zeile": 18,
-      "zitat": "Ich hatte Angst, dass ihr mich nicht versteht. Ich wollte euch nicht enttäuschen.",
-      "kriterium": "logik",
-      "problem": "Can hätte seine Freunde von Anfang an einweihen können, anstatt sie zu betrügen.",
+      "zeile": 11,
+      "zitat": "Can, du hast uns die ganze Zeit angelogen. Warum?",
+      "kriterium": "dialog",
+      "problem": "Die Frage 'Warum?' ist zu direkt und passt nicht zum Charakter von Mia.",
       "schwere": "leicht"
      },
      {
       "zeile": 24,
-      "zitat": "Und wir? Können wir dir noch vertrauen?",
+      "zitat": "Und wenn er uns nicht glaubt? Das wäre echt übel.",
       "kriterium": "ende",
-      "problem": "Die Geschichte endet mit einer offenen Frage, was unzufriedenstellend für die Zuschauer sein könnte.",
-      "schwere": "mittel"
+      "problem": "Diese Zeile lässt die Geschichte unvollendet und gibt keine Auflösung des Konflikts.",
+      "schwere": "schwer"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Can hat seine Freunde bei einem gemeinsamen Projekt betrogen, um sein Stipendium zu retten.",
+     "was_ist_passiert": "Can hat das Projekt alleine gemacht und seine Freunde angelogen.",
      "wer_ist_verantwortlich": "Can",
-     "motiv": "Can wollte sein Stipendium nicht verlieren und hatte Angst, seine Freunde zu enttäuschen.",
+     "motiv": "Angst, dass das Team ohne ihn versagen könnte",
      "wendung": "keine",
      "offene_fragen": []
     },
-    "zusammenfassung": "Nex und seine Freunde sind enttäuscht, als Can sie bei einem gemeinsamen Projekt betrügt, um sein Stipendium zu retten. Can entschuldigt sich und verspricht, es wiedergutzumachen.",
+    "zusammenfassung": "Can hat das Projekt alleine gemacht und seine Freunde angelogen, was zum Konflikt führt. Can gibt zu, dass er Angst hatte, dass das Team ohne ihn versagen könnte. Die Freunde sind enttäuscht und wollen die Sache klären.",
     "anweisungen": [
-     "In Zeile 12: Lea sollte realistisch auf die Enthüllung reagieren.",
-     "In Zeile 18: Can sollte erklären, warum er seine Freunde nicht von Anfang an einweihen konnte.",
-     "In Zeile 24: Fügen Sie eine Pointe oder Entscheidung hinzu, die nachwirkt, um die Geschichte befriedigender zu beenden."
+     "Die Einleitung sollte überarbeitet werden, um mehr Spannung und Neugierde zu erzeugen.",
+     "Die Fragen und Dialoge sollten natürlicher und passender für die Charaktere sein.",
+     "Das Ende sollte eine Auflösung des Konflikts bieten, um die Geschichte abzuschließen."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 407.8
+    "dauer_s": 183.9
    },
    {
     "noten": {
-     "hook": 6,
-     "logik": 7,
-     "figuren": 6,
-     "konflikt": 7,
+     "hook": 5,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
      "dialog": 4,
-     "wendung": 6,
+     "wendung": 3,
      "ende": 4,
      "straffheit": 6
     },
-    "gesamt": 5.85,
+    "gesamt": 4.88,
     "bestanden": false,
-    "entscheidung": "ueberarbeiten",
+    "entscheidung": "verworfen",
     "modell_noten": {
-     "hook": 6,
-     "logik": 7,
-     "figuren": 6,
-     "konflikt": 7,
+     "hook": 5,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
      "dialog": 4,
-     "wendung": 6,
+     "wendung": 3,
      "ende": 4,
      "straffheit": 6
     },
@@ -620,188 +618,180 @@
     "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Can, was zum Teufel ist hier los?",
-      "kriterium": "dialog",
-      "problem": "Der Dialog wirkt unnatürlich und übertrieben für eine Schulsituation. 'Was zum Teufel' passt nicht zum Ton der Geschichte.",
-      "schwere": "mittel"
+      "Zitat": "Alter, was ist denn hier los?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+      "schwere": "leicht"
      },
      {
       "zeile": 3,
-      "Zitat": "Leute, Can hat die Präsentation gerockt!",
-      "kriterium": "dialog",
-      "problem": "Die Reaktion von Lea wirkt übertrieben und wenig glaubwürdig. 'Gerockt' ist Slang, der nicht zum Rest des Dialogs passt.",
-      "schwere": "mittel"
+      "Zitat": "Ich dachte, wir hätten das Ding zusammen",
+      "Kriterium": "dialog",
+      "problem": "Wiederholter, unnatürlicher Slang. 'Ding' ist zu vage.",
+      "schwere": "leicht"
      },
      {
       "zeile": 5,
-      "Zitat": "Leute, beruhigt euch.",
-      "kriterium": "dialog",
-      "problem": "Can's Reaktion wirkt passiv und wenig überzeugend angesichts der Situation. Er sollte eher defensiv oder überrascht reagieren.",
+      "Zitat": "Das stinkt doch zum Himmel!",
+      "Kriterium": "dialog",
+      "problem": "Klischeehafter Ausruf, wenig originell.",
       "schwere": "leicht"
      },
      {
       "zeile": 11,
-      "Zitat": "Bruder, die haben uns verarscht. Das war alles Can!",
-      "kriterium": "dialog",
-      "problem": "Die Verwendung von 'Bruder' und 'verarscht' wirkt unpassend für den Kontext und die Altersgruppe. Es ist zu salopp.",
+      "Zitat": "Ich... ich hatte Angst.",
+      "Kriterium": "figuren",
+      "problem": "Die Begründung wirkt schwach und wenig überzeugend für Can's Verhalten.",
       "schwere": "mittel"
      },
      {
-      "zeile": 13,
-      "Zitat": "Ich... ich musste es tun.",
-      "kriterium": "figuren",
-      "problem": "Can's Erklärung ist zu kurz und wenig überzeugend. Es fehlt eine tiefere Auseinandersetzung mit seinen Gefühlen und der Entscheidung.",
+      "zeile": 15,
+      "Zitat": "Aber das nächste Mal arbeiten wir alle",
+      "Kriterium": "ende",
+      "problem": "Die Auflösung ist zu abrupt und wenig befriedigend. Es fehlt eine Konsequenz für Can's Lügen.",
       "schwere": "mittel"
      },
      {
-      "zeile": 17,
-      "Zitat": "Ja, warum hast du uns nicht vertraut?",
-      "kriterium": "dialog",
-      "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt eine subtilere Reaktion auf Can's Geständnis.",
+      "zeile": 20,
+      "Zitat": "Aber du hast es getan!",
+      "Kriterium": "dialog",
+      "problem": "Der Vorwurf ist zu direkt und wenig nuanciert. Es fehlt eine emotionale Tiefe.",
       "schwere": "leicht"
      },
      {
-      "zeile": 22,
-      "Zitat": "Ich fühle mich betrogen.",
-      "kriterium": "dialog",
-      "problem": "Die Aussage ist klischeehaft und wenig originell. Es fehlt eine persönlichere Reaktion.",
+      "zeile": 23,
+      "Zitat": "Vielleicht... vielleicht können wir es ihm",
+      "Kriterium": "straffheit",
+      "problem": "Die Formulierung ist zögerlich und unentschlossen. Es fehlt eine klare Handlungsabsicht.",
       "schwere": "leicht"
-     },
-     {
-      "zeile": 24,
-      "Zitat": "Und wir? Können wir dir noch vertrauen?",
-      "kriterium": "ende",
-      "problem": "Die Frage ist zu simpel und lässt die Geschichte abrupt enden. Es fehlt eine Reflexion über die langfristigen Auswirkungen des Verrats.",
-      "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Can hat eine Präsentation, die er mit Nex, Lea und Mia gemeinsam erstellt hat, als seine eigene ausgegeben und dafür Lob von der Lehrerin erhalten.",
+     "was_ist_passiert": "Can hat ein Projekt allein bearbeitet und wird dafür gelobt, obwohl es eigentlich ein Gruppenprojekt war.",
      "wer_ist_verantwortlich": "Can",
-     "motiv": "Angst vor dem Verlust eines Stipendiums, da schlechte Noten das bedeuten würden, dass er es nicht mehr bekommen kann.",
-     "wendung": "Can gesteht, dass er die Präsentation als seine eigene ausgegeben hat, um sein Stipendium zu sichern.",
-     "offene_fragen": []
+     "motiv": "Can wollte perfekt sein und hatte Angst, dass die Gruppe ohne ihn scheitern würde.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was genau war das Projekt?",
+      "Warum hat Can die anderen nicht früher in die Arbeit einbezogen?",
+      "Wie reagiert der Lehrer auf die Erklärung der Gruppe?"
+     ]
     },
-    "zusammenfassung": "Die Freunde Nex, Lea und Mia entdecken, dass Can ihre gemeinsame Präsentation als sein eigenes Werk ausgegeben hat, um ein Stipendium zu sichern. Can gesteht, dass er aus Angst vor dem Verlust des Stipendiums gehandelt hat und entschuldigt sich bei der Lehrerin. Die Freunde akzeptieren seine Entschuldigung und versprechen, ihm zu vertrauen, auch wenn sie sich betrogen fühlen.",
+    "zusammenfassung": "Can hat ein Projekt allein bearbeitet und wird dafür von seinem Lehrer gelobt, was bei seinen Freunden Nex, Lea und Mia zu Misstrauen führt. Can gesteht, er hatte Angst zu versagen und hat die anderen belogen. Die Freunde beschließen, die Wahrheit dem Lehrer zu erklären und zusammenzuarbeiten, um die Situation zu retten.",
     "anweisungen": [
-     "Zeile 2: Ersetze 'Was zum Teufel' durch eine weniger aggressive Formulierung, z.B. 'Was ist hier passiert?'.",
-     "Zeile 3: Reduziere die Übertreibung von Lea. Formuliere um, z.B. 'Can hat echt gut abgeschnitten!'",
-     "Zeile 11: Vermeide Slang wie 'verarscht'. Formuliere um, z.B. 'Das ist unfair gegenüber uns.'",
-     "Zeile 13: Gib Can mehr Raum, seine Beweggründe zu erklären. Füge eine Zeile hinzu, in der er seine Angst und Verzweiflung beschreibt.",
-     "Zeile 24: Ersetze die direkte Frage durch eine subtilere Reaktion, z.B. 'Das wird jetzt nicht einfach.'",
-     "Zeile 26: Erweitere das Ende. Lass Mia eine nachdenkliche Bemerkung über die Bedeutung von Vertrauen und Vergebung machen.",
-     "Überprüfe den gesamten Dialog auf Authentizität und vermeide Klischees. Lass die Figuren wie echte Teenager sprechen."
+     "Zeile 2-3: Überarbeite den Slang. Lass die Figuren natürlicher und weniger klischeehaft klingen. Vermeide 'Ding' und 'stinkt zum Himmel'.",
+     "Zeile 11: Gib Can eine stärkere, nachvollziehbarere Motivation für seine Lüge. Zeige, was genau ihn so ängstigte.",
+     "Zeile 15: Entwickle die Konsequenzen von Can's Handlungen weiter. Was passiert wirklich mit dem Projekt? Gibt es eine Strafe?",
+     "Zeile 20: Lass die Figuren ihre Emotionen nuancierter ausdrücken. Vermeide direkte Vorwürfe und zeige die Verletzung, die Can verursacht hat.",
+     "Zeile 23: Gib der Gruppe eine klare Strategie, wie sie dem Lehrer die Wahrheit erklären wollen. Zeige ihre Entschlossenheit.",
+     "Füge eine Szene hinzu, in der der Lehrer auf die Erklärung der Gruppe reagiert. Das Ende sollte nicht abrupt sein, sondern eine Lösung oder zumindest einen Ausblick auf die Zukunft zeigen."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 661.8
+    "dauer_s": 314.9
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.95",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.85"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.76",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.88"
   ],
   "code_fehler": [],
   "code_hinweise": [],
   "maengel": [
    {
-    "zeile": 12,
-    "zitat": "Was? Nein, das kann nicht sein!",
-    "kriterium": "dialog",
-    "problem": "Lea reagiert übertrieben und unglaubwürdig auf die Enthüllung.",
+    "zeile": 1,
+    "zitat": "Can hat unser Projekt allein gemacht – und das ist noch nicht alles!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
     "schwere": "mittel"
    },
    {
-    "zeile": 18,
-    "zitat": "Ich hatte Angst, dass ihr mich nicht versteht. Ich wollte euch nicht enttäuschen.",
-    "kriterium": "logik",
-    "problem": "Can hätte seine Freunde von Anfang an einweihen können, anstatt sie zu betrügen.",
+    "zeile": 11,
+    "zitat": "Can, du hast uns die ganze Zeit angelogen. Warum?",
+    "kriterium": "dialog",
+    "problem": "Die Frage 'Warum?' ist zu direkt und passt nicht zum Charakter von Mia.",
     "schwere": "leicht"
    },
    {
     "zeile": 24,
-    "zitat": "Und wir? Können wir dir noch vertrauen?",
+    "zitat": "Und wenn er uns nicht glaubt? Das wäre echt übel.",
     "kriterium": "ende",
-    "problem": "Die Geschichte endet mit einer offenen Frage, was unzufriedenstellend für die Zuschauer sein könnte.",
-    "schwere": "mittel"
+    "problem": "Diese Zeile lässt die Geschichte unvollendet und gibt keine Auflösung des Konflikts.",
+    "schwere": "schwer"
    },
    {
     "zeile": 2,
-    "Zitat": "Can, was zum Teufel ist hier los?",
-    "kriterium": "dialog",
-    "problem": "Der Dialog wirkt unnatürlich und übertrieben für eine Schulsituation. 'Was zum Teufel' passt nicht zum Ton der Geschichte.",
-    "schwere": "mittel"
+    "Zitat": "Alter, was ist denn hier los?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+    "schwere": "leicht"
    },
    {
     "zeile": 3,
-    "Zitat": "Leute, Can hat die Präsentation gerockt!",
-    "kriterium": "dialog",
-    "problem": "Die Reaktion von Lea wirkt übertrieben und wenig glaubwürdig. 'Gerockt' ist Slang, der nicht zum Rest des Dialogs passt.",
-    "schwere": "mittel"
+    "Zitat": "Ich dachte, wir hätten das Ding zusammen",
+    "Kriterium": "dialog",
+    "problem": "Wiederholter, unnatürlicher Slang. 'Ding' ist zu vage.",
+    "schwere": "leicht"
    },
    {
     "zeile": 5,
-    "Zitat": "Leute, beruhigt euch.",
-    "kriterium": "dialog",
-    "problem": "Can's Reaktion wirkt passiv und wenig überzeugend angesichts der Situation. Er sollte eher defensiv oder überrascht reagieren.",
+    "Zitat": "Das stinkt doch zum Himmel!",
+    "Kriterium": "dialog",
+    "problem": "Klischeehafter Ausruf, wenig originell.",
     "schwere": "leicht"
    },
    {
     "zeile": 11,
-    "Zitat": "Bruder, die haben uns verarscht. Das war alles Can!",
-    "kriterium": "dialog",
-    "problem": "Die Verwendung von 'Bruder' und 'verarscht' wirkt unpassend für den Kontext und die Altersgruppe. Es ist zu salopp.",
+    "Zitat": "Ich... ich hatte Angst.",
+    "Kriterium": "figuren",
+    "problem": "Die Begründung wirkt schwach und wenig überzeugend für Can's Verhalten.",
     "schwere": "mittel"
    },
    {
-    "zeile": 13,
-    "Zitat": "Ich... ich musste es tun.",
-    "kriterium": "figuren",
-    "problem": "Can's Erklärung ist zu kurz und wenig überzeugend. Es fehlt eine tiefere Auseinandersetzung mit seinen Gefühlen und der Entscheidung.",
+    "zeile": 15,
+    "Zitat": "Aber das nächste Mal arbeiten wir alle",
+    "Kriterium": "ende",
+    "problem": "Die Auflösung ist zu abrupt und wenig befriedigend. Es fehlt eine Konsequenz für Can's Lügen.",
     "schwere": "mittel"
    },
    {
-    "zeile": 17,
-    "Zitat": "Ja, warum hast du uns nicht vertraut?",
-    "kriterium": "dialog",
-    "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt eine subtilere Reaktion auf Can's Geständnis.",
+    "zeile": 20,
+    "Zitat": "Aber du hast es getan!",
+    "Kriterium": "dialog",
+    "problem": "Der Vorwurf ist zu direkt und wenig nuanciert. Es fehlt eine emotionale Tiefe.",
     "schwere": "leicht"
    },
    {
-    "zeile": 22,
-    "Zitat": "Ich fühle mich betrogen.",
-    "kriterium": "dialog",
-    "problem": "Die Aussage ist klischeehaft und wenig originell. Es fehlt eine persönlichere Reaktion.",
+    "zeile": 23,
+    "Zitat": "Vielleicht... vielleicht können wir es ihm",
+    "Kriterium": "straffheit",
+    "problem": "Die Formulierung ist zögerlich und unentschlossen. Es fehlt eine klare Handlungsabsicht.",
     "schwere": "leicht"
-   },
-   {
-    "zeile": 24,
-    "Zitat": "Und wir? Können wir dir noch vertrauen?",
-    "kriterium": "ende",
-    "problem": "Die Frage ist zu simpel und lässt die Geschichte abrupt enden. Es fehlt eine Reflexion über die langfristigen Auswirkungen des Verrats.",
-    "schwere": "mittel"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Can hat eine Präsentation, die er mit Nex, Lea und Mia gemeinsam erstellt hat, als seine eigene ausgegeben und dafür Lob von der Lehrerin erhalten.",
+   "was_ist_passiert": "Can hat ein Projekt allein bearbeitet und wird dafür gelobt, obwohl es eigentlich ein Gruppenprojekt war.",
    "wer_ist_verantwortlich": "Can",
-   "motiv": "Angst vor dem Verlust eines Stipendiums, da schlechte Noten das bedeuten würden, dass er es nicht mehr bekommen kann.",
-   "wendung": "Can gesteht, dass er die Präsentation als seine eigene ausgegeben hat, um sein Stipendium zu sichern.",
-   "offene_fragen": []
+   "motiv": "Can wollte perfekt sein und hatte Angst, dass die Gruppe ohne ihn scheitern würde.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was genau war das Projekt?",
+    "Warum hat Can die anderen nicht früher in die Arbeit einbezogen?",
+    "Wie reagiert der Lehrer auf die Erklärung der Gruppe?"
+   ]
   },
-  "zusammenfassung": "Die Freunde Nex, Lea und Mia entdecken, dass Can ihre gemeinsame Präsentation als sein eigenes Werk ausgegeben hat, um ein Stipendium zu sichern. Can gesteht, dass er aus Angst vor dem Verlust des Stipendiums gehandelt hat und entschuldigt sich bei der Lehrerin. Die Freunde akzeptieren seine Entschuldigung und versprechen, ihm zu vertrauen, auch wenn sie sich betrogen fühlen.",
+  "zusammenfassung": "Can hat ein Projekt allein bearbeitet und wird dafür von seinem Lehrer gelobt, was bei seinen Freunden Nex, Lea und Mia zu Misstrauen führt. Can gesteht, er hatte Angst zu versagen und hat die anderen belogen. Die Freunde beschließen, die Wahrheit dem Lehrer zu erklären und zusammenzuarbeiten, um die Situation zu retten.",
   "anweisungen": [
-   "In Zeile 12: Lea sollte realistisch auf die Enthüllung reagieren.",
-   "In Zeile 18: Can sollte erklären, warum er seine Freunde nicht von Anfang an einweihen konnte.",
-   "In Zeile 24: Fügen Sie eine Pointe oder Entscheidung hinzu, die nachwirkt, um die Geschichte befriedigender zu beenden.",
-   "Zeile 2: Ersetze 'Was zum Teufel' durch eine weniger aggressive Formulierung, z.B. 'Was ist hier passiert?'.",
-   "Zeile 3: Reduziere die Übertreibung von Lea. Formuliere um, z.B. 'Can hat echt gut abgeschnitten!'",
-   "Zeile 11: Vermeide Slang wie 'verarscht'. Formuliere um, z.B. 'Das ist unfair gegenüber uns.'",
-   "Zeile 13: Gib Can mehr Raum, seine Beweggründe zu erklären. Füge eine Zeile hinzu, in der er seine Angst und Verzweiflung beschreibt.",
-   "Zeile 24: Ersetze die direkte Frage durch eine subtilere Reaktion, z.B. 'Das wird jetzt nicht einfach.'",
-   "Zeile 26: Erweitere das Ende. Lass Mia eine nachdenkliche Bemerkung über die Bedeutung von Vertrauen und Vergebung machen.",
-   "Überprüfe den gesamten Dialog auf Authentizität und vermeide Klischees. Lass die Figuren wie echte Teenager sprechen."
+   "Die Einleitung sollte überarbeitet werden, um mehr Spannung und Neugierde zu erzeugen.",
+   "Die Fragen und Dialoge sollten natürlicher und passender für die Charaktere sein.",
+   "Das Ende sollte eine Auflösung des Konflikts bieten, um die Geschichte abzuschließen.",
+   "Zeile 2-3: Überarbeite den Slang. Lass die Figuren natürlicher und weniger klischeehaft klingen. Vermeide 'Ding' und 'stinkt zum Himmel'.",
+   "Zeile 11: Gib Can eine stärkere, nachvollziehbarere Motivation für seine Lüge. Zeige, was genau ihn so ängstigte.",
+   "Zeile 15: Entwickle die Konsequenzen von Can's Handlungen weiter. Was passiert wirklich mit dem Projekt? Gibt es eine Strafe?",
+   "Zeile 20: Lass die Figuren ihre Emotionen nuancierter ausdrücken. Vermeide direkte Vorwürfe und zeige die Verletzung, die Can verursacht hat.",
+   "Zeile 23: Gib der Gruppe eine klare Strategie, wie sie dem Lehrer die Wahrheit erklären wollen. Zeige ihre Entschlossenheit.",
+   "Füge eine Szene hinzu, in der der Lehrer auf die Erklärung der Gruppe reagiert. Das Ende sollte nicht abrupt sein, sondern eine Lösung oder zumindest einen Ausblick auf die Zukunft zeigen."
   ]
  },
- "werkstatt_lauf": "13"
+ "werkstatt_lauf": "14"
 }
