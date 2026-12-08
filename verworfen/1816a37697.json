@@ -1,0 +1,784 @@
+{
+ "saetze": [
+  "Nex findet ein Handy – und hört eine Nachricht, die Lina ruinieren könnte!",
+  "Digga, Lina! Dein Handy liegt im Park! Und es hat 'ne ungeöffnete Sprachnachricht von Mia.",
+  "Doch, dein Name steht drauf. Und die Nachricht ist von Mia. 'Lina, ich kann nicht länger...'",
+  "Wild.",
+  "Lina, was machst du da?",
+  "Zu spät.",
+  "Was ist hier los? Warum ist die Nachricht so wichtig?",
+  "Das geht dich nichts an, Nex.",
+  "Digga, bitte! Ich hab die Nachricht gehört! Ihr streitet seit Tagen! Da geht's mich sehr wohl was an!",
+  "Okay, okay. Nex, du weißt, was Lina letztens gemacht hat, oder? Als sie mein Tagebuch gelesen hat?",
+  "Ja, und? Das war scheiße, klar. Aber sie hat sich entschuldigt!",
+  "Und ich hab ihr vertraut. Aber jetzt das... Ich wollte sehen, ob sie mein Geheimnis respektiert. Ich hab das Handy absichtlich fallen lassen.",
+  "Vielleicht. Aber ich musste sicher sein. Und jetzt... jetzt weiß ich, dass ich dir nicht trauen kann.",
+  "Mia, das ist doch krank! Du hast Lina getestet, indem du ihr Leben ruinierst?",
+  "Drama-Queen-Alarm.",
+  "Ich... ich wollte nicht, dass es so weit kommt. Ich wollte nur... ich weiß auch nicht.",
+  "Ihr beiden seid echt anstrengend. Aber Lina, du hättest die Nachricht nicht löschen dürfen.",
+  "Ich auch nicht. Vielleicht... vielleicht war mein Test doch nicht die beste Idee.",
+  "War Mias Test es wert? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "nex",
+  "kiki",
+  "mia",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Vertrauen",
+  "Test",
+  "Entschuldigung",
+  "Freundschaft"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Vertrauen",
+  "#Freundschaft",
+  "#Drama",
+  "#NEXUS"
+ ],
+ "titel": "Geheimes Handy-Geheimnis",
+ "stimmung": "emotional",
+ "beschreibung": "Nex findet ein Handy mit einer peinlichen Sprachnachricht von Mias besten Freundin Lina. Als Lina die Nachricht löscht, enthüllt Mia, dass sie das Handy absichtlich verloren hat, um Lina zu testen.",
+ "pruef_fehler": [
+  "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 222,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "kiki"
+ ],
+ "idee": "Lina findet ein verlorenes Handy mit einer ungeöffneten Sprachnachricht von ihrer besten Freundin, in der diese ein peinliches Geheimnis von Lina verraten will – doch als Lina die Nachricht zufällig löscht, wird die Freundin plötzlich distanziert.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Mia wollte Lina testen, ob sie ihr Geheimnis respektiert, nachdem Lina Mias Tagebuch gelesen hatte, ohne zu fragen.\nMOTIVE:\n- Nex: Will Lina helfen, das Problem zu lösen, ohne die Wahrheit zu kennen.\n- Mia: Will testen, ob Lina vertrauenswürdig ist.\n- Kiki: Will nur das Drama beobachten und kommentieren.\nHOOK: \"Lina hat ein Handy gefunden – aber diese Nachricht darf niemand hören!\"\nKONFLIKT: Lina will ihr Geheimnis schützen, Mia will testen, ob Lina vertrauenswürdig ist.\nHINWEISE:\n- Mia sagt: \"Manchmal muss man etwas verlieren, um zu sehen, was wirklich wichtig ist.\"\n- Kiki bemerkt: \"Mia hat dich in letzter Zeit komisch angeschaut, Lina.\"\nFALSCHE_FAEHRTE: Lina verdächtigt Mia, absichtlich das Handy verloren zu haben, um sie zu erpressen.\nESKALATION: Mia wird immer distanzierter, Nex versucht zu vermitteln, Kiki kommentiert sarkastisch.\nWENDUNG: Mia gesteht, dass sie das Handy absichtlich verloren hat, um Lina zu testen.\nAUFLOESUNG: \"Ich wollte sehen, ob du mein Geheimnis respektierst, nachdem du mein Tagebuch gelesen hast, Lina.\"\nENDE: Lina entschuldigt sich bei Mia und verspricht, ihre Geheimnisse zu respektieren. Nex lacht und sagt: \"Und ich dachte schon, wir hätten eine richtige Drama-Queen-Situation!\"\nSTIMMUNG: emotional\nORTE: Jugendzimmer, Schulhof",
+ "id": "1816a37697",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Manchmal muss man etwas verlieren, um zu sehen, was wirklich wichtig ist.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage von Mia klingt zu klischeehaft und passt nicht zu ihrem Charakter.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Es ging nicht um dich, Nex! Es ging um Vertrauen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia Nex in die Geschichte mit einbezieht, wenn es doch um Lina geht.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Das Risiko war Teil des Tests.",
+     "kriterium": "konflikt",
+     "problem": "Mias Aussage schwächt den Konflikt, da sie das Risiko als Teil des Tests abtut.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina hat eine Nachricht auf einem Handy gelöscht, die sie nicht hätte löschen sollen.",
+    "wer_ist_verantwortlich": "Lina",
+    "motiv": "Neugierde",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lina findet ein Handy mit einer geheimen Nachricht, die sie aus Neugierde löscht. Mia testet Lina auf Vertrauenswürdigkeit und stellt sie zur Rede. Nex versucht, die Situation zu beruhigen.",
+   "anweisungen": [
+    "Entferne oder überarbeite die klischeehafte Aussage in Zeile 12.",
+    "Kläre in Zeile 16 auf, warum Mia Nex in die Geschichte mit einbezieht.",
+    "Stärke den Konflikt in Zeile 24, indem Mia das Risiko ernster nimmt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 289.9
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Lina hat ein Handy gefunden",
+     "Kriterium": "hook",
+     "Problem": "Der Einstieg ist zu passiv und wenig aufregend.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Manchmal muss man etwas verlieren",
+     "Kriterium": "dialog",
+     "Problem": "Die philosophische Aussage wirkt aufgesetzt und unpassend für den Kontext.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich habe das Handy absichtlich verloren",
+     "Kriterium": "logik",
+     "Problem": "Die Inszenierung des Tests ist unlogisch und moralisch fragwürdig. Warum sollte Mia Nex so testen?",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und ich dachte schon, wir hätten",
+     "Kriterium": "dialog",
+     "Problem": "Die Reaktion von Nex wirkt unpassend und trivialisiert die Situation.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Es ging nicht um dich, Nex!",
+     "Kriterium": "figuren",
+     "Problem": "Mias Aussage wirkt trotzig und wenig nachvollziehbar. Warum sollte es nicht auch um Nex gehen?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Das Risiko war Teil des Tests.",
+     "Kriterium": "logik",
+     "Problem": "Das ist eine unentschuldige Rechtfertigung für ein unmoralisches Verhalten.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Wow, ihr seid beide unausstehlich.",
+     "Kriterium": "dialog",
+     "Problem": "Die Aussage von Kiki ist ein billiger Witz und trägt nichts zur Handlung bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Aber es hat funktioniert.",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist unbefriedigend und impliziert, dass Mias fragwürdiges Verhalten gerechtfertigt war.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Handy wurde gefunden, das ein Nacktfoto des Mathelehrers enthält, und Mia inszeniert einen Test, um Nex' Loyalität zu prüfen.",
+    "wer_ist_verantwortlich": "Lina hat das Handy verloren, Mia hat den Test inszeniert.",
+    "motiv": "Mia wollte testen, ob Nex ihr Geheimnis respektiert, nachdem er ihr Tagebuch gelesen hat.",
+    "wendung": "Die Enthüllung, dass Mia den Verlust des Handys und die Suche nach dem Foto inszeniert hat, um Nex zu testen.",
+    "offene_fragen": [
+     "Warum hat Lina das Handy verloren?",
+     "Warum hat Lina das Foto gelöscht?",
+     "Warum hat Lina das Tagebuch gelesen?"
+    ]
+   },
+   "zusammenfassung": "Ein Handy mit einem kompromittierenden Foto des Mathelehrers wird gefunden. Mia inszeniert einen Test, um zu prüfen, ob Nex ihr Geheimnis respektiert, nachdem er ihr Tagebuch gelesen hat. Am Ende stellt sich heraus, dass Mias Test zwar erfolgreich war, aber die Situation unnötig kompliziert hat.",
+   "anweisungen": [
+    "Zeile 0: Ersetze den passiven Einstieg durch eine spannendere Szene, die direkt in die Handlung eintaucht (z.B. Nex findet das Handy und liest die Nachricht).",
+    "Zeile 12: Entferne die philosophische Aussage. Sie lenkt von der Handlung ab und wirkt unpassend.",
+    "Zeile 16: Überarbeite die Motivation für Mias Test. Er sollte glaubwürdiger und weniger manipulativ sein. Vielleicht hat Nex etwas Vertrauten preisgegeben, das Mia schützen will.",
+    "Zeile 17: Ändere Nex' Reaktion, um die Ernsthaftigkeit der Situation widerzuspiegeln.",
+    "Zeile 23: Entferne die Rechtfertigung für das Risiko. Mias Verhalten sollte nicht als positiv dargestellt werden.",
+    "Zeile 27: Überarbeite das Ende, um eine moralische Konsequenz für Mias Handlungen zu zeigen. Vielleicht erkennt sie, dass ihr Test falsch war und entschuldigt sich.",
+    "Zeile 28: Ersetze das Outro durch eine Frage, die zum Nachdenken anregt (z.B. 'War Mias Test es wert?')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 476.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 14,
+     "zitat": "Mia, das ist doch krank!",
+     "kriterium": "dialog",
+     "problem": "Nex' Reaktion erscheint übertrieben und passt nicht zu seinem Charakter als mutig und loyal.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Ihr beiden seid echt anstrengend.",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage erscheint unfair und passt nicht zu seinem Charakter als loyal.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ich auch nicht.",
+     "kriterium": "konflikt",
+     "problem": "Mias plötzliche Einsicht erscheint zu schnell und unüberlegt.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Lina getestet, indem sie ihr ein Geheimnis anvertraute und dann beobachtete, ob Lina es respektiert.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte sehen, ob sie Lina vertrauen kann.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex findet Linas Handy und hört eine Nachricht von Mia, die Lina in Schwierigkeiten bringen könnte. Mia gibt zu, dass sie Lina getestet hat, indem sie ihr ein Geheimnis anvertraute und dann beobachtete, ob Lina es respektiert. Nex versucht, die Situation zu lösen, und Mia und Lina müssen sich mit den Folgen ihres Handelns auseinandersetzen.",
+   "anweisungen": [
+    "In Zeile 14: Nex' Reaktion sollte angemessen und authentisch sein. Eine mögliche Änderung: 'Mia, das ist schon hart. Aber ich verstehe, dass du misstrauisch warst.'",
+    "In Zeile 17: Nex sollte seine Loyalität zu Lina zeigen, anstatt sie als 'anstrengend' zu bezeichnen. Eine mögliche Änderung: 'Ich verstehe, dass du misstrauisch warst, Mia, aber Lina hat sich doch entschuldigt. Lasst uns das klären.'",
+    "In Zeile 18: Mias Einsicht sollte langsamer und überlegter dargestellt werden, um ihre Charaktertiefe zu zeigen. Eine mögliche Änderung: 'Ich verstehe, dass ich zu weit gegangen bin. Ich wollte nur sichergehen, dass ich Lina vertrauen kann.'"
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 326.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Lina! Dein Handy liegt",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zur Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Digga, bitte! Ich hab",
+     "Kriterium": "dialog",
+     "problem": "Wiederholter, unpassender Slang.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich hab das Handy",
+     "Kriterium": "logik",
+     "problem": "Es ist unlogisch, dass Mia das Handy absichtlich fallen lässt, um eine Nachricht abzufangen. Das ist ein sehr umständlicher und riskanter Weg.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Du hast Lina getestet",
+     "Kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt übertrieben. Er ist wütend, obwohl er die Situation nicht vollständig versteht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Aber Lina, du hättest",
+     "Kriterium": "konflikt",
+     "problem": "Nex' Kommentar ist unpassend und lenkt von der eigentlichen Problematik ab. Er mischt sich in eine Sache ein, die ihn nichts angeht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "War Mias Test es wert?",
+     "Kriterium": "ende",
+     "problem": "Die Frage des Erzählers ist zu allgemein und bietet keine echte Auflösung. Das Ende ist unbefriedigend.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 4,
+     "Zitat": "Wild.",
+     "Kriterium": "dialog",
+     "problem": "Kikis Kommentar ist unsinnig und trägt nichts zur Handlung bei.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat absichtlich Linas Handy fallen lassen, um eine Sprachnachricht abzufangen und zu sehen, ob Lina ihr vertraut.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte testen, ob Lina ihr Geheimnis respektiert und ob sie Lina vertrauen kann.",
+    "wendung": "Mia hat Linas Leben manipuliert, um ihren Vertrauenswürdigkeit zu testen.",
+    "offene_fragen": [
+     "Was ist Linas Geheimnis?",
+     "Was hat Lina zuvor getan, dass Mia ihr nicht vertraut?",
+     "Was genau hat Lina im Tagebuch von Mia gelesen?"
+    ]
+   },
+   "zusammenfassung": "Nex findet ein Handy und hört eine Sprachnachricht, die Lina ruinieren könnte. Mia gesteht, dass sie Lina bewusst manipuliert hat, um deren Vertrauenswürdigkeit zu testen, was zu einem Streit zwischen den beiden Freundinnen führt. Nex versucht, die Situation zu schlichten, während Mia ihre Tat bereut.",
+   "anweisungen": [
+    "Zeile 2 & 9: Entferne den Slang 'Digga'. Verwende stattdessen eine natürlichere Ausdrucksweise.",
+    "Zeile 4: Streiche Kiki's Kommentar. Er ist irrelevant.",
+    "Zeile 12: Überdenke die Logik, wie Mia das Handy fallen lässt. Finde eine plausiblere Methode, um die Nachricht zu erhalten.",
+    "Zeile 14: Reduziere Nex' Wut. Lass ihn eher besorgt und verwirrt wirken.",
+    "Zeile 17: Lass Nex einen neutraleren Kommentar abgeben, der die Situation nicht weiter eskaliert.",
+    "Zeile 19: Ersetze die Frage des Erzählers durch eine prägnantere Aussage, die eine kleine Pointe oder einen Ausblick auf die Zukunft bietet."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 421.0
+  }
+ ],
+ "dauer_s": 1678.6,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 139.1,
+  "plan_s": 275.1,
+  "dialog_s": 547.8,
+  "lektorat_s": 506.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 750.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 4.0,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.28,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.56,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 14,
+      "zitat": "Mia, das ist doch krank!",
+      "kriterium": "dialog",
+      "problem": "Nex' Reaktion erscheint übertrieben und passt nicht zu seinem Charakter als mutig und loyal.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Ihr beiden seid echt anstrengend.",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage erscheint unfair und passt nicht zu seinem Charakter als loyal.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Ich auch nicht.",
+      "kriterium": "konflikt",
+      "problem": "Mias plötzliche Einsicht erscheint zu schnell und unüberlegt.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Lina getestet, indem sie ihr ein Geheimnis anvertraute und dann beobachtete, ob Lina es respektiert.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte sehen, ob sie Lina vertrauen kann.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex findet Linas Handy und hört eine Nachricht von Mia, die Lina in Schwierigkeiten bringen könnte. Mia gibt zu, dass sie Lina getestet hat, indem sie ihr ein Geheimnis anvertraute und dann beobachtete, ob Lina es respektiert. Nex versucht, die Situation zu lösen, und Mia und Lina müssen sich mit den Folgen ihres Handelns auseinandersetzen.",
+    "anweisungen": [
+     "In Zeile 14: Nex' Reaktion sollte angemessen und authentisch sein. Eine mögliche Änderung: 'Mia, das ist schon hart. Aber ich verstehe, dass du misstrauisch warst.'",
+     "In Zeile 17: Nex sollte seine Loyalität zu Lina zeigen, anstatt sie als 'anstrengend' zu bezeichnen. Eine mögliche Änderung: 'Ich verstehe, dass du misstrauisch warst, Mia, aber Lina hat sich doch entschuldigt. Lasst uns das klären.'",
+     "In Zeile 18: Mias Einsicht sollte langsamer und überlegter dargestellt werden, um ihre Charaktertiefe zu zeigen. Eine mögliche Änderung: 'Ich verstehe, dass ich zu weit gegangen bin. Ich wollte nur sichergehen, dass ich Lina vertrauen kann.'"
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 326.0
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.0,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Lina! Dein Handy liegt",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zur Situation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Digga, bitte! Ich hab",
+      "Kriterium": "dialog",
+      "problem": "Wiederholter, unpassender Slang.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ich hab das Handy",
+      "Kriterium": "logik",
+      "problem": "Es ist unlogisch, dass Mia das Handy absichtlich fallen lässt, um eine Nachricht abzufangen. Das ist ein sehr umständlicher und riskanter Weg.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Du hast Lina getestet",
+      "Kriterium": "figuren",
+      "problem": "Nex' Reaktion wirkt übertrieben. Er ist wütend, obwohl er die Situation nicht vollständig versteht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Aber Lina, du hättest",
+      "Kriterium": "konflikt",
+      "problem": "Nex' Kommentar ist unpassend und lenkt von der eigentlichen Problematik ab. Er mischt sich in eine Sache ein, die ihn nichts angeht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "War Mias Test es wert?",
+      "Kriterium": "ende",
+      "problem": "Die Frage des Erzählers ist zu allgemein und bietet keine echte Auflösung. Das Ende ist unbefriedigend.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 4,
+      "Zitat": "Wild.",
+      "Kriterium": "dialog",
+      "problem": "Kikis Kommentar ist unsinnig und trägt nichts zur Handlung bei.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat absichtlich Linas Handy fallen lassen, um eine Sprachnachricht abzufangen und zu sehen, ob Lina ihr vertraut.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte testen, ob Lina ihr Geheimnis respektiert und ob sie Lina vertrauen kann.",
+     "wendung": "Mia hat Linas Leben manipuliert, um ihren Vertrauenswürdigkeit zu testen.",
+     "offene_fragen": [
+      "Was ist Linas Geheimnis?",
+      "Was hat Lina zuvor getan, dass Mia ihr nicht vertraut?",
+      "Was genau hat Lina im Tagebuch von Mia gelesen?"
+     ]
+    },
+    "zusammenfassung": "Nex findet ein Handy und hört eine Sprachnachricht, die Lina ruinieren könnte. Mia gesteht, dass sie Lina bewusst manipuliert hat, um deren Vertrauenswürdigkeit zu testen, was zu einem Streit zwischen den beiden Freundinnen führt. Nex versucht, die Situation zu schlichten, während Mia ihre Tat bereut.",
+    "anweisungen": [
+     "Zeile 2 & 9: Entferne den Slang 'Digga'. Verwende stattdessen eine natürlichere Ausdrucksweise.",
+     "Zeile 4: Streiche Kiki's Kommentar. Er ist irrelevant.",
+     "Zeile 12: Überdenke die Logik, wie Mia das Handy fallen lässt. Finde eine plausiblere Methode, um die Nachricht zu erhalten.",
+     "Zeile 14: Reduziere Nex' Wut. Lass ihn eher besorgt und verwirrt wirken.",
+     "Zeile 17: Lass Nex einen neutraleren Kommentar abgeben, der die Situation nicht weiter eskaliert.",
+     "Zeile 19: Ersetze die Frage des Erzählers durch eine prägnantere Aussage, die eine kleine Pointe oder einen Ausblick auf die Zukunft bietet."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 421.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.0",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [
+   "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 14,
+    "zitat": "Mia, das ist doch krank!",
+    "kriterium": "dialog",
+    "problem": "Nex' Reaktion erscheint übertrieben und passt nicht zu seinem Charakter als mutig und loyal.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Ihr beiden seid echt anstrengend.",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage erscheint unfair und passt nicht zu seinem Charakter als loyal.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Ich auch nicht.",
+    "kriterium": "konflikt",
+    "problem": "Mias plötzliche Einsicht erscheint zu schnell und unüberlegt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Lina! Dein Handy liegt",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zur Situation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Digga, bitte! Ich hab",
+    "Kriterium": "dialog",
+    "problem": "Wiederholter, unpassender Slang.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ich hab das Handy",
+    "Kriterium": "logik",
+    "problem": "Es ist unlogisch, dass Mia das Handy absichtlich fallen lässt, um eine Nachricht abzufangen. Das ist ein sehr umständlicher und riskanter Weg.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Du hast Lina getestet",
+    "Kriterium": "figuren",
+    "problem": "Nex' Reaktion wirkt übertrieben. Er ist wütend, obwohl er die Situation nicht vollständig versteht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Aber Lina, du hättest",
+    "Kriterium": "konflikt",
+    "problem": "Nex' Kommentar ist unpassend und lenkt von der eigentlichen Problematik ab. Er mischt sich in eine Sache ein, die ihn nichts angeht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "War Mias Test es wert?",
+    "Kriterium": "ende",
+    "problem": "Die Frage des Erzählers ist zu allgemein und bietet keine echte Auflösung. Das Ende ist unbefriedigend.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia hat absichtlich Linas Handy fallen lassen, um eine Sprachnachricht abzufangen und zu sehen, ob Lina ihr vertraut.",
+   "wer_ist_verantwortlich": "Mia",
+   "motiv": "Mia wollte testen, ob Lina ihr Geheimnis respektiert und ob sie Lina vertrauen kann.",
+   "wendung": "Mia hat Linas Leben manipuliert, um ihren Vertrauenswürdigkeit zu testen.",
+   "offene_fragen": [
+    "Was ist Linas Geheimnis?",
+    "Was hat Lina zuvor getan, dass Mia ihr nicht vertraut?",
+    "Was genau hat Lina im Tagebuch von Mia gelesen?"
+   ]
+  },
+  "zusammenfassung": "Nex findet ein Handy und hört eine Sprachnachricht, die Lina ruinieren könnte. Mia gesteht, dass sie Lina bewusst manipuliert hat, um deren Vertrauenswürdigkeit zu testen, was zu einem Streit zwischen den beiden Freundinnen führt. Nex versucht, die Situation zu schlichten, während Mia ihre Tat bereut.",
+  "anweisungen": [
+   "In Zeile 14: Nex' Reaktion sollte angemessen und authentisch sein. Eine mögliche Änderung: 'Mia, das ist schon hart. Aber ich verstehe, dass du misstrauisch warst.'",
+   "In Zeile 17: Nex sollte seine Loyalität zu Lina zeigen, anstatt sie als 'anstrengend' zu bezeichnen. Eine mögliche Änderung: 'Ich verstehe, dass du misstrauisch warst, Mia, aber Lina hat sich doch entschuldigt. Lasst uns das klären.'",
+   "In Zeile 18: Mias Einsicht sollte langsamer und überlegter dargestellt werden, um ihre Charaktertiefe zu zeigen. Eine mögliche Änderung: 'Ich verstehe, dass ich zu weit gegangen bin. Ich wollte nur sichergehen, dass ich Lina vertrauen kann.'",
+   "Zeile 2 & 9: Entferne den Slang 'Digga'. Verwende stattdessen eine natürlichere Ausdrucksweise.",
+   "Zeile 4: Streiche Kiki's Kommentar. Er ist irrelevant.",
+   "Zeile 12: Überdenke die Logik, wie Mia das Handy fallen lässt. Finde eine plausiblere Methode, um die Nachricht zu erhalten.",
+   "Zeile 14: Reduziere Nex' Wut. Lass ihn eher besorgt und verwirrt wirken.",
+   "Zeile 17: Lass Nex einen neutraleren Kommentar abgeben, der die Situation nicht weiter eskaliert.",
+   "Zeile 19: Ersetze die Frage des Erzählers durch eine prägnantere Aussage, die eine kleine Pointe oder einen Ausblick auf die Zukunft bietet."
+  ]
+ },
+ "werkstatt_lauf": "15"
+}

@@ -1,0 +1,699 @@
+{
+ "saetze": [
+  "Sophie postet meine Kunstwerke als ihre eigenen – das ist Betrug!",
+  "Sophie, was soll der Mist?",
+  "Klar, Sophie, erzähl uns, wie du Lenas Kunst klaut.",
+  "Lass sie erstmal reden.",
+  "Hilfe? Du postest meine Bilder als deine!",
+  "Sie will doch nur berühmt werden.",
+  "Ich zeig allen, was du gemacht hast!",
+  "Nex, chill mal.",
+  "Ja, lass die Wahrheit rauskommen.",
+  "Was? Deine Lügen?",
+  "Was? Das ist doch...",
+  "Sieh genau hin.",
+  "Sophie, ich...",
+  "Oh, das ist peinlich.",
+  "Es tut mir leid, Sophie.",
+  "Digga, Nex, du bist so naiv.",
+  "Halt die Klappe, Jonas!",
+  "Leute, beruhigt euch erstmal.",
+  "Aber warum postest du sie dann als deine?",
+  "Klar, eine Überraschung, dass du ein Dieb bist.",
+  "Jonas, lass das.",
+  "Sophie, du hast mich echt verarscht.",
+  "Ja, die Chance, dich lächerlich zu machen.",
+  "Jonas, es reicht.",
+  "Sophie, zeig mir den Beweis.",
+  "Klar, und ein Alibi.",
+  "Nex, gib ihr eine Chance, es zu beweisen.",
+  "Okay, aber wenn das nicht stimmt...",
+  "Wir werden sehen.",
+  "Werdet ihr euch wieder vertragen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "nex",
+  "can",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "frech",
+  "neutral",
+  "wuetend",
+  "frech",
+  "aufgeregt",
+  "neutral",
+  "frech",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "frech",
+  "traurig",
+  "frech",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "frech",
+  "neutral",
+  "aufgeregt",
+  "frech",
+  "neutral",
+  "nervoes",
+  "frech",
+  "neutral",
+  "nervoes",
+  "frech",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Kunst",
+  "Betrug",
+  "Überraschung",
+  "Freundschaft",
+  "Kunstwettbewerb",
+  "Wahrheit",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Missverständnis",
+  "#Kunst",
+  "#Überraschung",
+  "#NEXUS",
+  "#Storytime"
+ ],
+ "titel": "Kunstklau oder Überraschung?",
+ "stimmung": "emotional",
+ "beschreibung": "Nex denkt, Sophie hat ihre Kunstwerke gestohlen, aber die Wahrheit kommt ans Licht. Eine emotionale Geschichte über Freundschaft und Missverständnisse.",
+ "pruef_fehler": [
+  "zu kurz: 163 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 163,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "can"
+ ],
+ "idee": "Lena entdeckt, dass ihre beste Freundin Sophie heimlich ihre Kunstwerke postet und als ihre eigenen ausgibt, aber als Lena Rache plant, stellt sich heraus, dass Sophie die Bilder eigentlich für einen Kunstwettbewerb angemeldet hat, um Lena eine Überraschung zu bereiten.",
+ "kategorie": "Rache",
+ "plan": "**WAHRHEIT:** Sophie hat Lenas Kunstwerke für einen Wettbewerb angemeldet, um sie für eine renommierte Kunstschule zu bewerben, ohne dass Lena davon weiß.\n\n**MOTIVE:**\n- **Nex:** Will Sophie zur Rede stellen, weil sie denkt, dass Sophie ihre Kunst klaut.\n- **Sophie:** Will Lena überraschen und ihr eine Chance auf eine bessere Zukunft geben.\n- **Jonas:** Will die Situation ausnutzen, um Sophie zu demütigen.\n- **Can:** Will den Streit schlichten und die Wahrheit herausfinden.\n\n**HOOK:** \"Sophie postet meine Kunstwerke als ihre eigenen – das ist Betrug!\"\n\n**KONFLIKT:** Nex will Sophie zur Rede stellen, weil sie denkt, dass Sophie ihre Kunst klaut, und Sophie will Lena überraschen.\n\n**HINWEISE:**\n- Sophie: \"Ich wollte dir nur helfen, Lena.\"\n- Jonas: \"Du hast doch immer von dieser Kunstschule gesprochen, oder?\"\n\n**FALSCHE_FAEHRTE:** Jonas versucht, Sophie als die Böse darzustellen, weil er denkt, dass sie Lenas Kunst klaut, um selbst berühmt zu werden.\n\n**ESKALATION:** Nex plant, Sophie öffentlich bloßzustellen, indem sie ihre \"gefälschten\" Kunstwerke im Schulkorridor aufhängt.\n\n**WENDUNG:** Sophie zeigt Nex die Anmeldebestätigung für den Kunstwettbewerb, auf der Lenas Name steht.\n\n**AUFLOESUNG:** Sophie: \"Ich habe deine Werke angemeldet, weil ich wusste, dass du zu schüchtern bist, um dich selbst zu bewerben.\"\n\n**ENDE:** Nex entschuldigt sich bei Sophie und verspricht, ihre Kunst in Zukunft selbstbewusster zu präsentieren.\n\n**STIMMUNG:** emotional\n\n**ORTE:** klassenzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1504.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 142.0,
+  "plan_s": 295.8,
+  "dialog_s": 446.5,
+  "lektorat_s": 374.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "00b4b3d745",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 1,
+    "logik": 1,
+    "figuren": 1,
+    "konflikt": 1,
+    "dialog": 1,
+    "wendung": 1,
+    "ende": 1,
+    "straffheit": 1
+   },
+   "gesamt": 1.0,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": null,
+    "logik": null,
+    "figuren": null,
+    "konflikt": null,
+    "dialog": null,
+    "wendung": null,
+    "ende": null,
+    "straffheit": null
+   },
+   "modell_urteil": null,
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 163 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex' Kunstwerke werden von Sophie als ihre eigenen gepostet.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "warum postet Sophie Nex' Kunst als ihre eigene?"
+    ],
+    "maengel": [
+     {
+      "zeile": 6,
+      "zitat": "Sie will doch nur berühmt werden.",
+      "kriterium": "motiv",
+      "problem": "Das Motiv von Sophie ist unklar und wird hier nur vermutet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Sieh genau hin.",
+      "kriterium": "wendung",
+      "problem": "Es ist unklar, was Can meint, als er sagt 'Sieh genau hin'.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Klar, und ein Alibi.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz von Jonas trägt nicht zur Handlung bei und ist überflüssig.",
+      "schwere": "leicht"
+     }
+    ],
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 5,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "urteil": "ueberarbeiten",
+    "anweisungen": [
+     "Klarstellen, warum Sophie Nex' Kunst als ihre eigene postet.",
+     "Erklären, was Can mit 'Sieh genau hin' meint.",
+     "Entfernen oder überarbeiten von Jonas' überflüssigen Sprüchen.",
+     "Die Emotionen der Figuren besser hervorheben, um die Handlung zu stärken.",
+     "Die Auflösung der Geschichte etwas überraschender gestalten."
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass Sophie seine Kunstwerke als ihre eigenen postet. Er konfrontiert sie, doch Jonas' freche Sprüche und Can's vernünftige Ratschläge bringen die Situation ins Rollen. Nex ist wütend und aufgeregt, doch als Can ihm rät, genau hinzusehen, entdeckt Nex die Wahrheit und entschuldigt sich bei Sophie.",
+   "anweisungen": [],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 478.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.49,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 163 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Sophie, was soll der Mist?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist zu direkt und wenig subtil. Es wirkt unnatürlich, wie Nex Sophie direkt konfrontiert.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Sie will doch nur berühmt werden.",
+     "Kriterium": "figuren",
+     "Problem": "Jonas' Aussage ist ein Klischee und wenig originell. Es reduziert Sophies Motivation auf eine simple Erklärung.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Was? Deine Lügen?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist wieder zu direkt und wenig nuanciert. Nex' Reaktion wirkt übertrieben.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Oh, das ist peinlich.",
+     "Kriterium": "dialog",
+     "Problem": "Jonas' Kommentar ist unnötig und wenig hilfreich. Er trägt nicht zur Geschichte bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Digga, Nex, du bist so naiv.",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt aufgesetzt und passt nicht zum Charakter von Jonas. Es wirkt, als ob es erzwungen ist.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Klar, eine Überraschung, dass du ein Dieb bist.",
+     "Kriterium": "dialog",
+     "Problem": "Wieder ein Klischee und unnötig provokativ. Es ist ein billiger Versuch, Spannung zu erzeugen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Ja, die Chance, dich lächerlich zu machen.",
+     "Kriterium": "dialog",
+     "Problem": "Jonas' Kommentar ist unsensibel und trägt nicht zur Lösung des Problems bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Klar, und ein Alibi.",
+     "Kriterium": "dialog",
+     "Problem": "Der Kommentar ist sarkastisch und unnötig. Er verschlimmert die Situation nur.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Werdet ihr euch wieder vertragen? Folg NEXUS …",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt und unbefriedigend. Es lässt die Frage offen, wie die Situation gelöst wird und ob sich die Charaktere wieder vertragen.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie postet Kunstwerke, die Nex für ihre eigenen hält.",
+    "wer_ist_verantwortlich": "Sophie (angeblich), Jonas (verschlimmert die Situation), Nex (hat die Bilder versehentlich online gestellt).",
+    "motiv": "Sophie wollte angeblich berühmt werden (laut Jonas), Nex wollte die Wahrheit herausfinden.",
+    "wendung": "Es stellt sich heraus, dass Nex die Bilder versehentlich online gestellt hat.",
+    "offene_fragen": [
+     "Wie sind die Bilder online gelandet?"
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass Sophie ihre Kunstwerke als eigene postet. Es kommt zu einem Streit zwischen Nex und Sophie, wobei Jonas sich frech einmischt. Schließlich stellt sich heraus, dass Sophie die Bilder nicht gestohlen hat, sondern Nex sie versehentlich online gestellt hat.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Sophie, was soll der Mist?\" durch eine subtilere Frage, die Neugier weckt, z.B. \"Sophie, was ist hier los?\" oder \"Sophie, kann ich kurz mit dir reden?\"",
+    "Zeile 16: Entferne \"Digga, Nex, du bist so naiv.\" Dieser Kommentar ist unnötig und wirkt aufgesetzt.",
+    "Zeile 20: Ersetze \"Klar, eine Überraschung, dass du ein Dieb bist.\" durch eine neutralere Aussage, die die Situation beschreibt, z.B. \"Das ist aber eine unerwartete Wendung.\"",
+    "Zeile 26: Entferne \"Klar, und ein Alibi.\" Dieser Kommentar ist sarkastisch und trägt nicht zur Geschichte bei.",
+    "Zeile 30: Ersetze das Ende durch eine konkretere Auflösung. Zeige, wie Nex und Sophie die Situation klären und ob sie sich wieder vertragen. Zum Beispiel: Nex erklärt, dass er die Bilder versehentlich online gestellt hat, und Sophie verzeiht ihm. ",
+    "Füge eine Szene hinzu, die erklärt, wie Nex die Bilder online gestellt hat. Das schafft Logik und nimmt Sophie die Schuld.",
+    "Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Konfrontationen und sarkastische Kommentare."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 504.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 3.5,
+   "figuren": 3.0,
+   "konflikt": 3.5,
+   "dialog": 2.5,
+   "wendung": 4.0,
+   "ende": 2.0,
+   "straffheit": 3.5
+  },
+  "gesamt": 3.24,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 1,
+     "logik": 1,
+     "figuren": 1,
+     "konflikt": 1,
+     "dialog": 1,
+     "wendung": 1,
+     "ende": 1,
+     "straffheit": 1
+    },
+    "gesamt": 1.0,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": null,
+     "logik": null,
+     "figuren": null,
+     "konflikt": null,
+     "dialog": null,
+     "wendung": null,
+     "ende": null,
+     "straffheit": null
+    },
+    "modell_urteil": null,
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 163 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex' Kunstwerke werden von Sophie als ihre eigenen gepostet.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "warum postet Sophie Nex' Kunst als ihre eigene?"
+     ],
+     "maengel": [
+      {
+       "zeile": 6,
+       "zitat": "Sie will doch nur berühmt werden.",
+       "kriterium": "motiv",
+       "problem": "Das Motiv von Sophie ist unklar und wird hier nur vermutet.",
+       "schwere": "mittel"
+      },
+      {
+       "zeile": 12,
+       "zitat": "Sieh genau hin.",
+       "kriterium": "wendung",
+       "problem": "Es ist unklar, was Can meint, als er sagt 'Sieh genau hin'.",
+       "schwere": "leicht"
+      },
+      {
+       "zeile": 26,
+       "zitat": "Klar, und ein Alibi.",
+       "kriterium": "dialog",
+       "problem": "Dieser Satz von Jonas trägt nicht zur Handlung bei und ist überflüssig.",
+       "schwere": "leicht"
+      }
+     ],
+     "noten": {
+      "hook": 6,
+      "logik": 6,
+      "figuren": 7,
+      "konflikt": 7,
+      "dialog": 6,
+      "wendung": 5,
+      "ende": 6,
+      "straffheit": 7
+     },
+     "urteil": "ueberarbeiten",
+     "anweisungen": [
+      "Klarstellen, warum Sophie Nex' Kunst als ihre eigene postet.",
+      "Erklären, was Can mit 'Sieh genau hin' meint.",
+      "Entfernen oder überarbeiten von Jonas' überflüssigen Sprüchen.",
+      "Die Emotionen der Figuren besser hervorheben, um die Handlung zu stärken.",
+      "Die Auflösung der Geschichte etwas überraschender gestalten."
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass Sophie seine Kunstwerke als ihre eigenen postet. Er konfrontiert sie, doch Jonas' freche Sprüche und Can's vernünftige Ratschläge bringen die Situation ins Rollen. Nex ist wütend und aufgeregt, doch als Can ihm rät, genau hinzusehen, entdeckt Nex die Wahrheit und entschuldigt sich bei Sophie.",
+    "anweisungen": [],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 478.1
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.49,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 163 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Sophie, was soll der Mist?",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist zu direkt und wenig subtil. Es wirkt unnatürlich, wie Nex Sophie direkt konfrontiert.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Sie will doch nur berühmt werden.",
+      "Kriterium": "figuren",
+      "Problem": "Jonas' Aussage ist ein Klischee und wenig originell. Es reduziert Sophies Motivation auf eine simple Erklärung.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Was? Deine Lügen?",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist wieder zu direkt und wenig nuanciert. Nex' Reaktion wirkt übertrieben.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Oh, das ist peinlich.",
+      "Kriterium": "dialog",
+      "Problem": "Jonas' Kommentar ist unnötig und wenig hilfreich. Er trägt nicht zur Geschichte bei.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Digga, Nex, du bist so naiv.",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt aufgesetzt und passt nicht zum Charakter von Jonas. Es wirkt, als ob es erzwungen ist.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Klar, eine Überraschung, dass du ein Dieb bist.",
+      "Kriterium": "dialog",
+      "Problem": "Wieder ein Klischee und unnötig provokativ. Es ist ein billiger Versuch, Spannung zu erzeugen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Ja, die Chance, dich lächerlich zu machen.",
+      "Kriterium": "dialog",
+      "Problem": "Jonas' Kommentar ist unsensibel und trägt nicht zur Lösung des Problems bei.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Klar, und ein Alibi.",
+      "Kriterium": "dialog",
+      "Problem": "Der Kommentar ist sarkastisch und unnötig. Er verschlimmert die Situation nur.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Werdet ihr euch wieder vertragen? Folg NEXUS …",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist abrupt und unbefriedigend. Es lässt die Frage offen, wie die Situation gelöst wird und ob sich die Charaktere wieder vertragen.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie postet Kunstwerke, die Nex für ihre eigenen hält.",
+     "wer_ist_verantwortlich": "Sophie (angeblich), Jonas (verschlimmert die Situation), Nex (hat die Bilder versehentlich online gestellt).",
+     "motiv": "Sophie wollte angeblich berühmt werden (laut Jonas), Nex wollte die Wahrheit herausfinden.",
+     "wendung": "Es stellt sich heraus, dass Nex die Bilder versehentlich online gestellt hat.",
+     "offene_fragen": [
+      "Wie sind die Bilder online gelandet?"
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass Sophie ihre Kunstwerke als eigene postet. Es kommt zu einem Streit zwischen Nex und Sophie, wobei Jonas sich frech einmischt. Schließlich stellt sich heraus, dass Sophie die Bilder nicht gestohlen hat, sondern Nex sie versehentlich online gestellt hat.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Sophie, was soll der Mist?\" durch eine subtilere Frage, die Neugier weckt, z.B. \"Sophie, was ist hier los?\" oder \"Sophie, kann ich kurz mit dir reden?\"",
+     "Zeile 16: Entferne \"Digga, Nex, du bist so naiv.\" Dieser Kommentar ist unnötig und wirkt aufgesetzt.",
+     "Zeile 20: Ersetze \"Klar, eine Überraschung, dass du ein Dieb bist.\" durch eine neutralere Aussage, die die Situation beschreibt, z.B. \"Das ist aber eine unerwartete Wendung.\"",
+     "Zeile 26: Entferne \"Klar, und ein Alibi.\" Dieser Kommentar ist sarkastisch und trägt nicht zur Geschichte bei.",
+     "Zeile 30: Ersetze das Ende durch eine konkretere Auflösung. Zeige, wie Nex und Sophie die Situation klären und ob sie sich wieder vertragen. Zum Beispiel: Nex erklärt, dass er die Bilder versehentlich online gestellt hat, und Sophie verzeiht ihm. ",
+     "Füge eine Szene hinzu, die erklärt, wie Nex die Bilder online gestellt hat. Das schafft Logik und nimmt Sophie die Schuld.",
+     "Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Konfrontationen und sarkastische Kommentare."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 504.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 1.0",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.49"
+  ],
+  "code_fehler": [
+   "zu kurz: 163 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 2,
+    "Zitat": "Sophie, was soll der Mist?",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist zu direkt und wenig subtil. Es wirkt unnatürlich, wie Nex Sophie direkt konfrontiert.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Sie will doch nur berühmt werden.",
+    "Kriterium": "figuren",
+    "Problem": "Jonas' Aussage ist ein Klischee und wenig originell. Es reduziert Sophies Motivation auf eine simple Erklärung.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Was? Deine Lügen?",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist wieder zu direkt und wenig nuanciert. Nex' Reaktion wirkt übertrieben.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Oh, das ist peinlich.",
+    "Kriterium": "dialog",
+    "Problem": "Jonas' Kommentar ist unnötig und wenig hilfreich. Er trägt nicht zur Geschichte bei.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Digga, Nex, du bist so naiv.",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt aufgesetzt und passt nicht zum Charakter von Jonas. Es wirkt, als ob es erzwungen ist.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Klar, eine Überraschung, dass du ein Dieb bist.",
+    "Kriterium": "dialog",
+    "Problem": "Wieder ein Klischee und unnötig provokativ. Es ist ein billiger Versuch, Spannung zu erzeugen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Ja, die Chance, dich lächerlich zu machen.",
+    "Kriterium": "dialog",
+    "Problem": "Jonas' Kommentar ist unsensibel und trägt nicht zur Lösung des Problems bei.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Klar, und ein Alibi.",
+    "Kriterium": "dialog",
+    "Problem": "Der Kommentar ist sarkastisch und unnötig. Er verschlimmert die Situation nur.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Werdet ihr euch wieder vertragen? Folg NEXUS …",
+    "Kriterium": "ende",
+    "Problem": "Das Ende ist abrupt und unbefriedigend. Es lässt die Frage offen, wie die Situation gelöst wird und ob sich die Charaktere wieder vertragen.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sophie postet Kunstwerke, die Nex für ihre eigenen hält.",
+   "wer_ist_verantwortlich": "Sophie (angeblich), Jonas (verschlimmert die Situation), Nex (hat die Bilder versehentlich online gestellt).",
+   "motiv": "Sophie wollte angeblich berühmt werden (laut Jonas), Nex wollte die Wahrheit herausfinden.",
+   "wendung": "Es stellt sich heraus, dass Nex die Bilder versehentlich online gestellt hat.",
+   "offene_fragen": [
+    "Wie sind die Bilder online gelandet?"
+   ]
+  },
+  "zusammenfassung": "Nex entdeckt, dass Sophie ihre Kunstwerke als eigene postet. Es kommt zu einem Streit zwischen Nex und Sophie, wobei Jonas sich frech einmischt. Schließlich stellt sich heraus, dass Sophie die Bilder nicht gestohlen hat, sondern Nex sie versehentlich online gestellt hat.",
+  "anweisungen": [
+   "Zeile 2: Ersetze \"Sophie, was soll der Mist?\" durch eine subtilere Frage, die Neugier weckt, z.B. \"Sophie, was ist hier los?\" oder \"Sophie, kann ich kurz mit dir reden?\"",
+   "Zeile 16: Entferne \"Digga, Nex, du bist so naiv.\" Dieser Kommentar ist unnötig und wirkt aufgesetzt.",
+   "Zeile 20: Ersetze \"Klar, eine Überraschung, dass du ein Dieb bist.\" durch eine neutralere Aussage, die die Situation beschreibt, z.B. \"Das ist aber eine unerwartete Wendung.\"",
+   "Zeile 26: Entferne \"Klar, und ein Alibi.\" Dieser Kommentar ist sarkastisch und trägt nicht zur Geschichte bei.",
+   "Zeile 30: Ersetze das Ende durch eine konkretere Auflösung. Zeige, wie Nex und Sophie die Situation klären und ob sie sich wieder vertragen. Zum Beispiel: Nex erklärt, dass er die Bilder versehentlich online gestellt hat, und Sophie verzeiht ihm. ",
+   "Füge eine Szene hinzu, die erklärt, wie Nex die Bilder online gestellt hat. Das schafft Logik und nimmt Sophie die Schuld.",
+   "Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide direkte Konfrontationen und sarkastische Kommentare."
+  ]
+ },
+ "werkstatt_lauf": "15"
+}

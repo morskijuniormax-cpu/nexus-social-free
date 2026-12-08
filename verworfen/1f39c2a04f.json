@@ -1,32 +1,61 @@
 {
  "saetze": [
-  "Mia hat mein Tagebuch gelesen – und jetzt hasst mich Nex!",
-  "Warum lag dein Tagebuch offen auf dem Boden, Mia?",
-  "Ich schwöre, ich habe es nicht absichtlich gelesen!",
-  "Digga, ich hab’s gesehen! Mia hat es heimlich gelesen und alles weitererzählt!",
-  "Was? Das ist so fies, Mia!",
-  "Das stimmt nicht! Ich würde so was nie tun!",
-  "Dann erklär mir das! Warum hast du meine peinlichsten Geheimnisse verbreitet?",
-  "Ich... ich weiß es nicht. Vielleicht hat jemand das Tagebuch manipuliert?",
-  "Komm schon, Nex. Mia ist die einzige, die es lesen konnte.",
-  "Mia, du hast echt mein Tagebuch gelesen und alles weitergetratscht?",
-  "Nex, bitte glaub mir. Ich war das nicht.",
-  "Nex, du musst Mia zur Rede stellen. Sie hat dich verraten!",
-  "Okay, Mia. Wenn du es nicht warst, wer dann?",
-  "Ich... ich weiß es nicht. Aber ich schwöre, ich war es nicht.",
-  "Nex, du kannst Mia nicht trauen. Sie hat dich betrogen!",
-  "Mia, du hast bis morgen Zeit, die Wahrheit zu sagen. Sonst... (Pause)",
-  "Nex, bitte...",
-  "Endlich siehst du es ein, Nex. Mia ist nicht die Freundin, für die du sie hältst.",
-  "Ich kann das nicht glauben. Mia, warum hast du das getan?",
-  "Ich habe nichts getan! Lea lügt!",
-  "Nex, ich habe gesehen, wie Mia das Tagebuch gelesen hat. Sie ist schuldig!",
-  "Mia, du hast bis morgen. Dann will ich die Wahrheit hören.",
-  "Nex, bitte...",
-  "Wer hat das Tagebuch wirklich gelesen? Folg NEXUS für mehr Storys."
+  "Nex, du glaubst nicht, was ich gerade gelesen habe!",
+  "Digga, ich hab Mias Tagebuch gelesen. Sie hasst die Party, die wir für sie planen.",
+  "Mia hasst Überraschungen? Das kann nicht sein.",
+  "Ehrlich jetzt? Das steht da?",
+  "Ja, ich mein ja nur...",
+  "Ich sag die Party ab. Keine Überraschung, wenn sie die nicht will.",
+  "Nex, warte! Ich...",
+  "Manchmal schreibt man Dinge, die nicht stimmen. Ihr wisst schon.",
+  "Mia, bist du sicher, dass du die Party nicht willst?",
+  "Ich war das nicht! Lea, du hast was gefälscht!",
+  "Was? Ich? Nein!",
+  "Ich habe deine Handschrift in meinem Tagebuch erkannt.",
+  "Lea, das ist nicht cool.",
+  "Ich wollte nur Aufmerksamkeit. Sorry.",
+  "Okay, dann planen wir die Party neu. Aber ohne Lea.",
+  "Nex, es tut mir leid.",
+  "Nex, bitte hör mir zu. Ich würde nie so was schreiben.",
+  "Aber wer sonst? Du hast doch gesagt, du hasst Überraschungen.",
+  "Ja, aber das war vor Jahren! Ich wollte nur ehrlich sein.",
+  "Leute, chillt mal. Es ist doch nur ein Tagebuch.",
+  "Nur ein Tagebuch? Du hast unsere Freundschaft kaputt gemacht.",
+  "Nex, bitte glaub mir. Ich würde das nie tun.",
+  "Vielleicht war es ein Fehler. Aber ich dachte, es wäre lustig.",
+  "Lustig? Mia ist am Boden zerstört!",
+  "Ich will nur, dass du mir vertraust.",
+  "Ich weiß nicht mehr, wem ich vertrauen soll.",
+  "Nex, bitte. Ich liebe euch beide.",
+  "Es tut mir leid. Ich wollte nicht, dass das passiert.",
+  "Okay, wir klären das. Aber erst mal müssen wir reden.",
+  "Danke, Nex. Das bedeutet mir viel.",
+  "Ich verspreche, so was nie wieder zu tun.",
+  "Gut. Dann lassen wir das Thema jetzt erst mal ruhen.",
+  "Mir auch. Aber jetzt wissen wir die Wahrheit.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
  ],
  "sprecher": [
   "erzaehler",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
   "nex",
   "mia",
   "lea",
@@ -39,89 +68,106 @@
   "mia",
   "lea",
   "nex",
-  "mia",
-  "lea",
   "nex",
-  "mia",
-  "lea",
-  "nex",
-  "mia",
-  "lea",
-  "nex",
-  "mia",
   "erzaehler"
  ],
  "orte": [
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "schulhof",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer",
-  "jugendzimmer"
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
  ],
  "emotionen": [
   "neutral",
-  "wuetend",
-  "traurig",
   "aufgeregt",
-  "wuetend",
+  "wütend",
   "traurig",
-  "wuetend",
-  "traurig",
-  "aufgeregt",
   "nervoes",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "traurig",
+  "wütend",
   "traurig",
   "aufgeregt",
-  "wuetend",
+  "wütend",
   "traurig",
-  "aufgeregt",
-  "wuetend",
+  "nervoes",
+  "wütend",
   "traurig",
-  "aufgeregt",
-  "wuetend",
   "traurig",
-  "aufgeregt",
-  "wuetend",
   "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "traurig",
+  "neutral",
+  "neutral",
   "neutral"
  ],
  "schluesselwoerter": [
   "Tagebuch",
-  "Verrat",
-  "Freundschaft",
-  "Geheimnis",
-  "Manipulation"
+  "Lüge",
+  "Party",
+  "Überraschung",
+  "Aufmerksamkeit",
+  "Wahrheit",
+  "Handschrift",
+  "Entschuldigung"
  ],
  "hashtags": [
   "#TagebuchGeheimnis",
+  "#PartyChaos",
   "#Freundschaft",
-  "#Verrat",
-  "#Manipulation",
-  "#NEXUS"
+  "#Lüge",
+  "#Überraschung",
+  "#Wahrheit",
+  "#Lea",
+  "#Mia"
  ],
- "titel": "Tagebuch-Geheimnisse und falsche Freunde",
+ "titel": "Tagebuchlügen und Partychaos",
  "stimmung": "drama",
- "beschreibung": "Nex ist wütend auf Mia, weil sie ihr Tagebuch gelesen und ihre Geheimnisse weitererzählt hat. Doch ist Mia wirklich schuldig oder steckt mehr dahinter?",
+ "beschreibung": "Als Lea heimlich Mias Tagebuch liest, entdeckt sie scheinbar schockierende Geheimnisse. Doch die Wahrheit kommt ans Licht – und führt zu unerwarteten Enthüllungen.",
  "pruef_fehler": [],
- "woerter": 232,
+ "woerter": 279,
  "modus": "story",
  "besetzung": [
   "nex",
@@ -130,97 +176,87 @@
  ],
  "idee": "Eine Freundin liest heimlich das Tagebuch der anderen und erzählt etwas weiter. Die Wahrheit ist ganz anders.",
  "kategorie": "Verrat",
- "plan": "WAHRHEIT: Lea hat das Tagebuch absichtlich fallen lassen, um Mia zu manipulieren. Sie wollte, dass Nex Mia verachtet, damit diese sich von ihr abwendet und Lea wieder die beste Freundin von Nex wird.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Mia verteidigen.\n- Mia: Will Lea zur Rede stellen, aber hat Angst vor Nex' Reaktion.\n- Lea: Will wieder die beste Freundin von Nex sein und Mia ausbooten.\n\nHOOK: \"Mia hat mein Tagebuch gelesen – und jetzt hasst mich Nex!\"\n\nKONFLIKT: Mia will ihre Unschuld beweisen, Nex will die Wahrheit wissen, Lea will die Freundschaften manipulieren.\n\nHINWEISE:\n- Nex: \"Warum lag dein Tagebuch offen auf dem Boden, Mia?\"\n- Mia: \"Ich schwöre, ich habe es nicht absichtlich gelesen!\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex Mia, weil sie das Tagebuch gelesen hat und die peinlichen Geheimnisse weitererzählt hat.\n\nESKALATION: Nex ignoriert Mia komplett, postet ein gemeines Mem über sie online, und Mia wird in der Schule gemobbt.\n\nWENDUNG: Lea gesteht, dass sie das Tagebuch absichtlich fallen ließ, um Mia zu manipulieren.\n\nAUFLOESUNG: Lea: \"Ich wollte, dass Nex dich hasst, damit sie wieder meine beste Freundin wird.\"\n\nENDE: Nex entschuldigt sich bei Mia und konfrontiert Lea: \"Dein Plan ist scheiße, Lea. Find dich damit ab, dass ich beide als Freundinnen will – aber nur, wenn ihr ehrlich seid.\"\n\nSTIMMUNG: drama\n\nORTE: schulhof, jugendzimmer",
+ "plan": "WAHRHEIT: Lea hat Mias Tagebuch gefälscht, um Nex von einer geplanten Überraschungsparty für sie abzuhalten, weil sie selbst im Rampenlicht stehen wollte.\nMOTIVE: Nex will die Party perfekt machen, Mia will ehrlich bleiben, Lea will Aufmerksamkeit.\nHOOK: \"Nex, du glaubst nicht, was ich gerade gelesen habe!\"\nKONFLIKT: Nex will die Party absagen, Mia will die Wahrheit sagen, Lea will die Lüge aufrechterhalten.\nHINWEISE: Lea sagt: \"Manchmal schreibt man Dinge, die nicht stimmen.\" Mia erwähnte früher: \"Ich hasse Überraschungen.\"\nFALSCHE_FAEHRTE: Nex verdächtigt Mia, das Tagebuch selbst geschrieben zu haben, um die Party abzusagen.\nESKALATION: Nex sagt die Party ab, Mia wird wütend, Lea genießt die Aufmerksamkeit.\nWENDUNG: Mia findet heraus, dass Lea die Eintragungen gefälscht hat.\nAUFLOESUNG: Mia: \"Lea, ich habe deine Handschrift in meinem Tagebuch erkannt.\"\nENDE: Nex entschuldigt sich bei Mia und plant die Party neu – aber ohne Lea.\nSTIMMUNG: drama|lustig\nORTE: klassenzimmer|wohnzimmer",
  "versuch": 1,
- "dauer_s": 1885.8,
+ "dauer_s": 1790.0,
  "werkstatt": {
   "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
-  "plan_s": 397.6,
-  "dialog_s": 782.5,
-  "lektorat_s": 705.7,
-  "wiederholungen_entfernt": 0
+  "plan_s": 339.8,
+  "dialog_s": 676.2,
+  "lektorat_s": 432.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
  },
  "id": "1f39c2a04f",
  "bewertungen": [
   {
    "noten": {
-    "hook": 4,
-    "logik": 4,
-    "figuren": 6,
-    "konflikt": 6,
-    "dialog": 6,
-    "wendung": 3,
-    "ende": 5,
-    "straffheit": 5
-   },
-   "gesamt": 4.66,
-   "bestanden": false,
-   "entscheidung": "verworfen",
-   "modell_noten": {
-    "hook": 4,
+    "hook": 6,
     "logik": 5,
-    "figuren": 6,
+    "figuren": 7,
     "konflikt": 6,
     "dialog": 6,
     "wendung": 3,
     "ende": 5,
-    "straffheit": 6
+    "straffheit": 7
+   },
+   "gesamt": 5.44,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mia du hast“"
-   ],
+   "abzuege": [],
    "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „mia du hast“"
-    }
-   ],
+   "code_hinweise": [],
    "maengel": [
     {
-     "zeile": 1,
-     "zitat": "Mia hat mein Tagebuch gelesen - und jetzt hasst mich Nex!",
-     "kriterium": "hook",
-     "problem": "Die Geschichte fängt mit einer Aussage an, die den Zuschauer nicht direkt einbezieht oder neugierig macht.",
+     "zeile": 12,
+     "zitat": "Ich habe deine Handschrift in meinem Tagebuch erkannt.",
+     "kriterium": "logik",
+     "problem": "Mia erkennt Leas Handschrift, aber es wird nicht erklärt, wie sie das kann.",
      "schwere": "mittel"
     },
     {
-     "zeile": 5,
-     "zitat": "Was? Das ist so fies, Mia!",
+     "zeile": 18,
+     "zitat": "Aber wer sonst? Du hast doch gesagt, du hasst Überraschungen.",
      "kriterium": "dialog",
-     "problem": "Nex' Reaktion auf den vermeintlichen Verrat von Mia erscheint etwas übertrieben und passt nicht zu seinem Charakter als loyaler Freund.",
+     "problem": "Nex' Frage ist unfair, da Mia ihre Meinung geändert haben könnte.",
      "schwere": "leicht"
     },
     {
-     "zeile": 15,
-     "zitat": "Nex, du kannst Mia nicht trauen. Sie hat dich betrogen!",
-     "kriterium": "logik",
-     "problem": "Lea behauptet, dass Mia Nex betrogen hat, ohne dass dies bewiesen wurde. Dies führt zu einer unlogischen Entwicklung der Geschichte.",
+     "zeile": 26,
+     "zitat": "Ich weiß nicht mehr, wem ich vertrauen soll.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Nex und Mia wird nicht ausreichend aufgelöst.",
      "schwere": "mittel"
     }
    ],
    "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Nex' Tagebuch wurde gelesen und seine Geheimnisse weitererzählt.",
-    "wer_ist_verantwortlich": "unklar",
-    "motiv": "unklar",
+    "was_ist_passiert": "Lea hat Mias Tagebuch gefälscht, um eine Überraschungsfeier für sie zu ruinieren.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Aufmerksamkeit",
     "wendung": "keine",
-    "offene_fragen": [
-     "Wer hat das Tagebuch wirklich gelesen? Warum hat Mia das Tagebuch gelesen, wenn sie es nicht war? Wer hat die Geheimnisse weitererzählt?"
-    ]
+    "offene_fragen": []
    },
-   "zusammenfassung": "Mia hat angeblich Nex' Tagebuch gelesen und seine Geheimnisse weitererzählt. Nex ist wütend und gibt Mia bis morgen Zeit, die Wahrheit zu sagen. Mia beteuert ihre Unschuld.",
+   "zusammenfassung": "Lea liest Mias Tagebuch und erfährt, dass Mia keine Überraschungsfeier will. Nex will die Feier absagen, aber Mia und Lea streiten sich darüber, wer das Tagebuch gefälscht hat. Am Ende klären sie das Missverständnis auf.",
    "anweisungen": [
-    "Entscheide dich für eine klare Positionierung der Hauptfiguren und ihre Motivationen.",
-    "Entwickle den Konflikt zwischen Nex und Mia weiter, um die Spannung aufrechtzuerhalten.",
-    "Kläre die Unklarheiten im Laufe der Geschichte auf, um das Verständnis des Zuschauers zu erleichtern.",
-    "Vermeide übertriebene Reaktionen der Figuren, um ihre Charaktere authentischer zu gestalten.",
-    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+    "Erklären Sie, wie Mia Leas Handschrift erkennt.",
+    "Nex sollte Mia eine faire Chance geben, ihre Meinung zu erklären.",
+    "Klären Sie den Konflikt zwischen Nex und Mia vollständig auf.",
+    "Fügen Sie eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten."
    ],
    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "dauer_s": 415.8
+   "dauer_s": 397.8
   },
   {
    "noten": {
@@ -228,12 +264,12 @@
     "logik": 4,
     "figuren": 5,
     "konflikt": 6,
-    "dialog": 4,
-    "wendung": 2,
+    "dialog": 5,
+    "wendung": 3,
     "ende": 3,
-    "straffheit": 4
+    "straffheit": 6
    },
-   "gesamt": 3.88,
+   "gesamt": 4.32,
    "bestanden": false,
    "entscheidung": "verworfen",
    "modell_noten": {
@@ -241,120 +277,92 @@
     "logik": 4,
     "figuren": 5,
     "konflikt": 6,
-    "dialog": 4,
-    "wendung": 2,
+    "dialog": 5,
+    "wendung": 3,
     "ende": 3,
-    "straffheit": 5
+    "straffheit": 6
    },
    "modell_urteil": "ueberarbeiten",
-   "abzuege": [
-    "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mia du hast“"
-   ],
+   "abzuege": [],
    "code_fehler": [],
-   "code_hinweise": [
-    {
-     "kriterium": "straffheit",
-     "problem": "Floskel wiederholt: „mia du hast“"
-    }
-   ],
+   "code_hinweise": [],
    "maengel": [
     {
      "zeile": 2,
-     "Zitat": "Warum lag dein Tagebuch offen",
-     "Kriterium": "logik",
-     "Problem": "Es ist unlogisch, dass Nex sich über das offene Tagebuch wundert, wenn er selbst es offen liegen gelassen hat. Das impliziert eine gewisse Verantwortung.",
-     "Schwere": "mittel"
+     "Zitat": "Ich hab Mias Tagebuch gelesen.",
+     "kriterium": "logik",
+     "problem": "Warum hat Lea überhaupt Zugriff auf Mias Tagebuch? Das ist ein großes Logikloch.",
+     "schwere": "schwer"
     },
     {
-     "zeile": 4,
-     "Zitat": "Digga, ich hab’s gesehen!",
-     "Kriterium": "dialog",
-     "Problem": "Der Slang wirkt aufgesetzt und wenig authentisch für eine dramatische Situation. 'Digga' passt hier nicht.",
-     "Schwere": "leicht"
+     "zeile": 6,
+     "Zitat": "Ich sag die Party ab.",
+     "kriterium": "figuren",
+     "problem": "Nex reagiert übertrieben schnell und impulsiv. Eine Überlegung wäre angemessener.",
+     "schwere": "mittel"
     },
     {
-     "zeile": 7,
-     "Zitat": "Dann erklär mir das!",
-     "Kriterium": "dialog",
-     "Problem": "Die Dialoge sind oft repetitiv und wenig nuanciert. Nex wiederholt seine Wut, ohne dass sich die Situation weiterentwickelt.",
-     "Schwere": "mittel"
-    },
-    {
-     "zeile": 8,
-     "Zitat": "Vielleicht hat jemand das Tagebuch manipuliert?",
-     "Kriterium": "logik",
-     "Problem": "Diese Erklärung kommt aus dem Nichts und ist unplausibel. Es wird nicht erklärt, wie das Tagebuch manipuliert sein könnte.",
-     "Schwere": "schwer"
-    },
-    {
-     "zeile": 12,
-     "Zitat": "Sie hat dich verraten!",
-     "Kriterium": "dialog",
-     "Problem": "Leas Aussage ist übertrieben und melodramatisch. Es verstärkt den Klischee-Charakter der Figur, ohne der Geschichte etwas hinzuzufügen.",
-     "Schwere": "leicht"
-    },
-    {
-     "zeile": 24,
-     "Zitat": "Folg NEXUS für mehr Storys.",
-     "Kriterium": "straffheit",
-     "Problem": "Das Outro unterbricht den Spannungsbogen und ist ein generisches Kanal-Outro, das nichts zur Geschichte beiträgt.",
-     "Schwere": "leicht"
-    }
-   ],
-   "maengel_unbelegt": [
-    {
-     "zeile": 16,
-     "Zitat": "Sonst... (Pause)",
-     "Kriterium": "ende",
-     "Problem": "Die offene Drohung ist schwach und unbefriedigend. Es fehlt eine konkrete Konsequenz.",
-     "Schwere": "mittel"
+     "zeile": 14,
+     "Zitat": "Ich wollte nur Aufmerksamkeit.",
+     "kriterium": "figuren",
+     "problem": "Leas Motiv ist banal und wenig überzeugend. Es erklärt nicht, warum sie so weit ging.",
+     "schwere": "mittel"
     },
     {
      "zeile": 20,
-     "Zitat": "Lea lügt!",
-     "Kriterium": "dialog",
-     "Problem": "Mia sagt das, ohne Beweise zu liefern. Das schwächt ihre Aussage und macht sie unglaubwürdig.",
-     "Schwere": "leicht"
+     "Zitat": "Es ist doch nur ein Tagebuch.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist unpassend und verharmlosend angesichts der entstandenen Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Ich liebe euch beide.",
+     "kriterium": "dialog",
+     "problem": "Die Zeile wirkt aufgesetzt und wenig authentisch in diesem Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "Zitat": "Gut. Dann lassen wir das Thema jetzt erst mal ruhen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+     "schwere": "schwer"
     }
    ],
+   "maengel_unbelegt": [],
    "verstaendnis": {
-    "was_ist_passiert": "Nex' Tagebuch wurde gelesen und seine peinlichsten Geheimnisse wurden verbreitet.",
-    "wer_ist_verantwortlich": "Unklar. Mia wird beschuldigt, aber sie bestreitet es vehement. Lea behauptet, Mia habe es getan.",
-    "motiv": "Unklar. Warum jemand Nex' Tagebuch lesen und die Geheimnisse verbreiten sollte, wird nicht erklärt.",
+    "was_ist_passiert": "Lea hat ein gefälschtes Tagebuch-Eintrag von Mia fabriziert, der besagt, dass Mia die geplante Party hasst.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Aufmerksamkeit",
     "wendung": "keine",
-    "offene_fragen": [
-     "Wer hat das Tagebuch wirklich gelesen?",
-     "Warum wurde das Tagebuch gelesen und die Geheimnisse verbreitet?",
-     "Warum liegt Nex' Tagebuch offen auf dem Boden?"
-    ]
+    "offene_fragen": []
    },
-   "zusammenfassung": "Nex ist wütend, weil jemand sein Tagebuch gelesen und peinliche Geheimnisse verbreitet hat. Mia wird beschuldigt, aber sie beteuert ihre Unschuld. Lea schürt den Konflikt und Nex gibt Mia bis zum nächsten Tag Zeit, die Wahrheit zu sagen.",
+   "zusammenfassung": "Lea liest Mias Tagebuch und verbreitet eine gefälschte Notiz, die besagt, Mia hasse eine Party für sie. Nex will die Party abbrechen, aber Mia stellt fest, dass Lea gelogen hat. Nach einem Streit versprechen alle, sich zu bessern, und die Party soll neu geplant werden.",
    "anweisungen": [
-    "Zeile 8: Die 'manipulierte Tagebuch'-Theorie ist zu abgedroschen. Ersetze sie durch eine plausiblere Erklärung, z.B. dass jemand das Tagebuch gestohlen und die Geheimnisse weitergegeben hat.",
-    "Zeile 16: Ersetze die vage Drohung durch eine konkrete Konsequenz, z.B. 'Sonst bist du raus aus unserem Freundeskreis.'",
-    "Zeile 20: Gib Mia eine konkrete Grundlage für ihre Behauptung, dass Lea lügt. Vielleicht hat sie einen Verdächtigen oder einen Hinweis.",
-    "Überarbeite die Dialoge, um sie natürlicher und weniger repetitiv zu gestalten. Vermeide übertriebenen Slang.",
-    "Entwickle Leas Motiv weiter. Warum schürt sie den Konflikt? Hat sie eigene Ziele?",
-    "Füge eine Wendung hinzu, die die Zuschauer überrascht und die Geschichte interessanter macht. Vielleicht ist Nex selbst für das Weiterverbreiten der Geheimnisse verantwortlich.",
-    "Überdenke die Rolle des Erzählers. Kann er/sie subtiler Hinweise geben, um die Spannung zu erhöhen?"
+    "Zeile 2: Füge eine Erklärung hinzu, wie Lea an Mias Tagebuch gelangt ist. (z.B. Mia hat es unbeabsichtigt liegen lassen)",
+    "Zeile 6: Lass Nex kurz zögern und die Situation abwägen, bevor er die Party absagt. Zeige, dass er nicht blind handelt.",
+    "Zeile 14: Gib Lea ein komplexeres Motiv. Vielleicht Unsicherheit, Neid oder das Bedürfnis, dazuzugehören.",
+    "Zeile 20: Streiche diese Zeile oder ersetze sie durch eine, die die Schwere der Situation angemessen widerspiegelt.",
+    "Zeile 27: Entferne diese Zeile, sie wirkt aufgesetzt. Konzentriere dich stattdessen auf die Versprechen und die neue Planung.",
+    "Zeile 32-34: Ersetze das Ende durch eine Szene, in der die drei Freunde gemeinsam eine neue Party planen und dabei zeigen, dass sie gelernt haben und ihre Freundschaft gestärkt wurde."
    ],
    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-   "dauer_s": 596.5
+   "dauer_s": 545.9
   }
  ],
  "bewertung": {
   "noten": {
-   "hook": 4.0,
-   "logik": 4.0,
-   "figuren": 5.5,
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 6.0,
    "konflikt": 6.0,
-   "dialog": 5.0,
-   "wendung": 2.5,
+   "dialog": 5.5,
+   "wendung": 3.0,
    "ende": 4.0,
-   "straffheit": 4.5
+   "straffheit": 6.5
   },
-  "gesamt": 4.27,
+  "gesamt": 4.88,
   "bestanden": false,
   "entscheidung": "verworfen",
   "kombiniert": true,
@@ -362,83 +370,72 @@
   "einzeln": [
    {
     "noten": {
-     "hook": 4,
-     "logik": 4,
-     "figuren": 6,
-     "konflikt": 6,
-     "dialog": 6,
-     "wendung": 3,
-     "ende": 5,
-     "straffheit": 5
-    },
-    "gesamt": 4.66,
-    "bestanden": false,
-    "entscheidung": "verworfen",
-    "modell_noten": {
-     "hook": 4,
+     "hook": 6,
      "logik": 5,
-     "figuren": 6,
+     "figuren": 7,
      "konflikt": 6,
      "dialog": 6,
      "wendung": 3,
      "ende": 5,
-     "straffheit": 6
+     "straffheit": 7
+    },
+    "gesamt": 5.44,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
     },
     "modell_urteil": "ueberarbeiten",
-    "abzuege": [
-     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mia du hast“"
-    ],
+    "abzuege": [],
     "code_fehler": [],
-    "code_hinweise": [
-     {
-      "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „mia du hast“"
-     }
-    ],
+    "code_hinweise": [],
     "maengel": [
      {
-      "zeile": 1,
-      "zitat": "Mia hat mein Tagebuch gelesen - und jetzt hasst mich Nex!",
-      "kriterium": "hook",
-      "problem": "Die Geschichte fängt mit einer Aussage an, die den Zuschauer nicht direkt einbezieht oder neugierig macht.",
+      "zeile": 12,
+      "zitat": "Ich habe deine Handschrift in meinem Tagebuch erkannt.",
+      "kriterium": "logik",
+      "problem": "Mia erkennt Leas Handschrift, aber es wird nicht erklärt, wie sie das kann.",
       "schwere": "mittel"
      },
      {
-      "zeile": 5,
-      "zitat": "Was? Das ist so fies, Mia!",
+      "zeile": 18,
+      "zitat": "Aber wer sonst? Du hast doch gesagt, du hasst Überraschungen.",
       "kriterium": "dialog",
-      "problem": "Nex' Reaktion auf den vermeintlichen Verrat von Mia erscheint etwas übertrieben und passt nicht zu seinem Charakter als loyaler Freund.",
+      "problem": "Nex' Frage ist unfair, da Mia ihre Meinung geändert haben könnte.",
       "schwere": "leicht"
      },
      {
-      "zeile": 15,
-      "zitat": "Nex, du kannst Mia nicht trauen. Sie hat dich betrogen!",
-      "kriterium": "logik",
-      "problem": "Lea behauptet, dass Mia Nex betrogen hat, ohne dass dies bewiesen wurde. Dies führt zu einer unlogischen Entwicklung der Geschichte.",
+      "zeile": 26,
+      "zitat": "Ich weiß nicht mehr, wem ich vertrauen soll.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Nex und Mia wird nicht ausreichend aufgelöst.",
       "schwere": "mittel"
      }
     ],
     "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Nex' Tagebuch wurde gelesen und seine Geheimnisse weitererzählt.",
-     "wer_ist_verantwortlich": "unklar",
-     "motiv": "unklar",
+     "was_ist_passiert": "Lea hat Mias Tagebuch gefälscht, um eine Überraschungsfeier für sie zu ruinieren.",
+     "wer_ist_verantwortlich": "Lea",
+     "motiv": "Aufmerksamkeit",
      "wendung": "keine",
-     "offene_fragen": [
-      "Wer hat das Tagebuch wirklich gelesen? Warum hat Mia das Tagebuch gelesen, wenn sie es nicht war? Wer hat die Geheimnisse weitererzählt?"
-     ]
+     "offene_fragen": []
     },
-    "zusammenfassung": "Mia hat angeblich Nex' Tagebuch gelesen und seine Geheimnisse weitererzählt. Nex ist wütend und gibt Mia bis morgen Zeit, die Wahrheit zu sagen. Mia beteuert ihre Unschuld.",
+    "zusammenfassung": "Lea liest Mias Tagebuch und erfährt, dass Mia keine Überraschungsfeier will. Nex will die Feier absagen, aber Mia und Lea streiten sich darüber, wer das Tagebuch gefälscht hat. Am Ende klären sie das Missverständnis auf.",
     "anweisungen": [
-     "Entscheide dich für eine klare Positionierung der Hauptfiguren und ihre Motivationen.",
-     "Entwickle den Konflikt zwischen Nex und Mia weiter, um die Spannung aufrechtzuerhalten.",
-     "Kläre die Unklarheiten im Laufe der Geschichte auf, um das Verständnis des Zuschauers zu erleichtern.",
-     "Vermeide übertriebene Reaktionen der Figuren, um ihre Charaktere authentischer zu gestalten.",
-     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+     "Erklären Sie, wie Mia Leas Handschrift erkennt.",
+     "Nex sollte Mia eine faire Chance geben, ihre Meinung zu erklären.",
+     "Klären Sie den Konflikt zwischen Nex und Mia vollständig auf.",
+     "Fügen Sie eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten."
     ],
     "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "dauer_s": 415.8
+    "dauer_s": 397.8
    },
    {
     "noten": {
@@ -446,12 +443,12 @@
      "logik": 4,
      "figuren": 5,
      "konflikt": 6,
-     "dialog": 4,
-     "wendung": 2,
+     "dialog": 5,
+     "wendung": 3,
      "ende": 3,
-     "straffheit": 4
+     "straffheit": 6
     },
-    "gesamt": 3.88,
+    "gesamt": 4.32,
     "bestanden": false,
     "entscheidung": "verworfen",
     "modell_noten": {
@@ -459,214 +456,171 @@
      "logik": 4,
      "figuren": 5,
      "konflikt": 6,
-     "dialog": 4,
-     "wendung": 2,
+     "dialog": 5,
+     "wendung": 3,
      "ende": 3,
-     "straffheit": 5
+     "straffheit": 6
     },
     "modell_urteil": "ueberarbeiten",
-    "abzuege": [
-     "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mia du hast“"
-    ],
+    "abzuege": [],
     "code_fehler": [],
-    "code_hinweise": [
-     {
-      "kriterium": "straffheit",
-      "problem": "Floskel wiederholt: „mia du hast“"
-     }
-    ],
+    "code_hinweise": [],
     "maengel": [
      {
       "zeile": 2,
-      "Zitat": "Warum lag dein Tagebuch offen",
-      "Kriterium": "logik",
-      "Problem": "Es ist unlogisch, dass Nex sich über das offene Tagebuch wundert, wenn er selbst es offen liegen gelassen hat. Das impliziert eine gewisse Verantwortung.",
-      "Schwere": "mittel"
+      "Zitat": "Ich hab Mias Tagebuch gelesen.",
+      "kriterium": "logik",
+      "problem": "Warum hat Lea überhaupt Zugriff auf Mias Tagebuch? Das ist ein großes Logikloch.",
+      "schwere": "schwer"
      },
      {
-      "zeile": 4,
-      "Zitat": "Digga, ich hab’s gesehen!",
-      "Kriterium": "dialog",
-      "Problem": "Der Slang wirkt aufgesetzt und wenig authentisch für eine dramatische Situation. 'Digga' passt hier nicht.",
-      "Schwere": "leicht"
+      "zeile": 6,
+      "Zitat": "Ich sag die Party ab.",
+      "kriterium": "figuren",
+      "problem": "Nex reagiert übertrieben schnell und impulsiv. Eine Überlegung wäre angemessener.",
+      "schwere": "mittel"
      },
      {
-      "zeile": 7,
-      "Zitat": "Dann erklär mir das!",
-      "Kriterium": "dialog",
-      "Problem": "Die Dialoge sind oft repetitiv und wenig nuanciert. Nex wiederholt seine Wut, ohne dass sich die Situation weiterentwickelt.",
-      "Schwere": "mittel"
-     },
-     {
-      "zeile": 8,
-      "Zitat": "Vielleicht hat jemand das Tagebuch manipuliert?",
-      "Kriterium": "logik",
-      "Problem": "Diese Erklärung kommt aus dem Nichts und ist unplausibel. Es wird nicht erklärt, wie das Tagebuch manipuliert sein könnte.",
-      "Schwere": "schwer"
-     },
-     {
-      "zeile": 12,
-      "Zitat": "Sie hat dich verraten!",
-      "Kriterium": "dialog",
-      "Problem": "Leas Aussage ist übertrieben und melodramatisch. Es verstärkt den Klischee-Charakter der Figur, ohne der Geschichte etwas hinzuzufügen.",
-      "Schwere": "leicht"
-     },
-     {
-      "zeile": 24,
-      "Zitat": "Folg NEXUS für mehr Storys.",
-      "Kriterium": "straffheit",
-      "Problem": "Das Outro unterbricht den Spannungsbogen und ist ein generisches Kanal-Outro, das nichts zur Geschichte beiträgt.",
-      "Schwere": "leicht"
-     }
-    ],
-    "maengel_unbelegt": [
-     {
-      "zeile": 16,
-      "Zitat": "Sonst... (Pause)",
-      "Kriterium": "ende",
-      "Problem": "Die offene Drohung ist schwach und unbefriedigend. Es fehlt eine konkrete Konsequenz.",
-      "Schwere": "mittel"
+      "zeile": 14,
+      "Zitat": "Ich wollte nur Aufmerksamkeit.",
+      "kriterium": "figuren",
+      "problem": "Leas Motiv ist banal und wenig überzeugend. Es erklärt nicht, warum sie so weit ging.",
+      "schwere": "mittel"
      },
      {
       "zeile": 20,
-      "Zitat": "Lea lügt!",
-      "Kriterium": "dialog",
-      "Problem": "Mia sagt das, ohne Beweise zu liefern. Das schwächt ihre Aussage und macht sie unglaubwürdig.",
-      "Schwere": "leicht"
+      "Zitat": "Es ist doch nur ein Tagebuch.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist unpassend und verharmlosend angesichts der entstandenen Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Ich liebe euch beide.",
+      "kriterium": "dialog",
+      "problem": "Die Zeile wirkt aufgesetzt und wenig authentisch in diesem Kontext.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 32,
+      "Zitat": "Gut. Dann lassen wir das Thema jetzt erst mal ruhen.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+      "schwere": "schwer"
      }
     ],
+    "maengel_unbelegt": [],
     "verstaendnis": {
-     "was_ist_passiert": "Nex' Tagebuch wurde gelesen und seine peinlichsten Geheimnisse wurden verbreitet.",
-     "wer_ist_verantwortlich": "Unklar. Mia wird beschuldigt, aber sie bestreitet es vehement. Lea behauptet, Mia habe es getan.",
-     "motiv": "Unklar. Warum jemand Nex' Tagebuch lesen und die Geheimnisse verbreiten sollte, wird nicht erklärt.",
+     "was_ist_passiert": "Lea hat ein gefälschtes Tagebuch-Eintrag von Mia fabriziert, der besagt, dass Mia die geplante Party hasst.",
+     "wer_ist_verantwortlich": "Lea",
+     "motiv": "Aufmerksamkeit",
      "wendung": "keine",
-     "offene_fragen": [
-      "Wer hat das Tagebuch wirklich gelesen?",
-      "Warum wurde das Tagebuch gelesen und die Geheimnisse verbreitet?",
-      "Warum liegt Nex' Tagebuch offen auf dem Boden?"
-     ]
+     "offene_fragen": []
     },
-    "zusammenfassung": "Nex ist wütend, weil jemand sein Tagebuch gelesen und peinliche Geheimnisse verbreitet hat. Mia wird beschuldigt, aber sie beteuert ihre Unschuld. Lea schürt den Konflikt und Nex gibt Mia bis zum nächsten Tag Zeit, die Wahrheit zu sagen.",
+    "zusammenfassung": "Lea liest Mias Tagebuch und verbreitet eine gefälschte Notiz, die besagt, Mia hasse eine Party für sie. Nex will die Party abbrechen, aber Mia stellt fest, dass Lea gelogen hat. Nach einem Streit versprechen alle, sich zu bessern, und die Party soll neu geplant werden.",
     "anweisungen": [
-     "Zeile 8: Die 'manipulierte Tagebuch'-Theorie ist zu abgedroschen. Ersetze sie durch eine plausiblere Erklärung, z.B. dass jemand das Tagebuch gestohlen und die Geheimnisse weitergegeben hat.",
-     "Zeile 16: Ersetze die vage Drohung durch eine konkrete Konsequenz, z.B. 'Sonst bist du raus aus unserem Freundeskreis.'",
-     "Zeile 20: Gib Mia eine konkrete Grundlage für ihre Behauptung, dass Lea lügt. Vielleicht hat sie einen Verdächtigen oder einen Hinweis.",
-     "Überarbeite die Dialoge, um sie natürlicher und weniger repetitiv zu gestalten. Vermeide übertriebenen Slang.",
-     "Entwickle Leas Motiv weiter. Warum schürt sie den Konflikt? Hat sie eigene Ziele?",
-     "Füge eine Wendung hinzu, die die Zuschauer überrascht und die Geschichte interessanter macht. Vielleicht ist Nex selbst für das Weiterverbreiten der Geheimnisse verantwortlich.",
-     "Überdenke die Rolle des Erzählers. Kann er/sie subtiler Hinweise geben, um die Spannung zu erhöhen?"
+     "Zeile 2: Füge eine Erklärung hinzu, wie Lea an Mias Tagebuch gelangt ist. (z.B. Mia hat es unbeabsichtigt liegen lassen)",
+     "Zeile 6: Lass Nex kurz zögern und die Situation abwägen, bevor er die Party absagt. Zeige, dass er nicht blind handelt.",
+     "Zeile 14: Gib Lea ein komplexeres Motiv. Vielleicht Unsicherheit, Neid oder das Bedürfnis, dazuzugehören.",
+     "Zeile 20: Streiche diese Zeile oder ersetze sie durch eine, die die Schwere der Situation angemessen widerspiegelt.",
+     "Zeile 27: Entferne diese Zeile, sie wirkt aufgesetzt. Konzentriere dich stattdessen auf die Versprechen und die neue Planung.",
+     "Zeile 32-34: Ersetze das Ende durch eine Szene, in der die drei Freunde gemeinsam eine neue Party planen und dabei zeigen, dass sie gelernt haben und ihre Freundschaft gestärkt wurde."
     ],
     "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
-    "dauer_s": 596.5
+    "dauer_s": 545.9
    }
   ],
   "abzuege": [
-   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.66",
-   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.88",
-   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mia du hast“",
-   "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
-   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mia du hast“"
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.44",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.32"
   ],
   "code_fehler": [],
-  "code_hinweise": [
-   {
-    "kriterium": "straffheit",
-    "problem": "Floskel wiederholt: „mia du hast“"
-   }
-  ],
+  "code_hinweise": [],
   "maengel": [
    {
-    "zeile": 1,
-    "zitat": "Mia hat mein Tagebuch gelesen - und jetzt hasst mich Nex!",
-    "kriterium": "hook",
-    "problem": "Die Geschichte fängt mit einer Aussage an, die den Zuschauer nicht direkt einbezieht oder neugierig macht.",
+    "zeile": 12,
+    "zitat": "Ich habe deine Handschrift in meinem Tagebuch erkannt.",
+    "kriterium": "logik",
+    "problem": "Mia erkennt Leas Handschrift, aber es wird nicht erklärt, wie sie das kann.",
     "schwere": "mittel"
    },
    {
-    "zeile": 5,
-    "zitat": "Was? Das ist so fies, Mia!",
+    "zeile": 18,
+    "zitat": "Aber wer sonst? Du hast doch gesagt, du hasst Überraschungen.",
     "kriterium": "dialog",
-    "problem": "Nex' Reaktion auf den vermeintlichen Verrat von Mia erscheint etwas übertrieben und passt nicht zu seinem Charakter als loyaler Freund.",
+    "problem": "Nex' Frage ist unfair, da Mia ihre Meinung geändert haben könnte.",
     "schwere": "leicht"
    },
    {
-    "zeile": 15,
-    "zitat": "Nex, du kannst Mia nicht trauen. Sie hat dich betrogen!",
-    "kriterium": "logik",
-    "problem": "Lea behauptet, dass Mia Nex betrogen hat, ohne dass dies bewiesen wurde. Dies führt zu einer unlogischen Entwicklung der Geschichte.",
+    "zeile": 26,
+    "zitat": "Ich weiß nicht mehr, wem ich vertrauen soll.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Nex und Mia wird nicht ausreichend aufgelöst.",
     "schwere": "mittel"
    },
    {
     "zeile": 2,
-    "Zitat": "Warum lag dein Tagebuch offen",
-    "Kriterium": "logik",
-    "Problem": "Es ist unlogisch, dass Nex sich über das offene Tagebuch wundert, wenn er selbst es offen liegen gelassen hat. Das impliziert eine gewisse Verantwortung.",
-    "Schwere": "mittel"
+    "Zitat": "Ich hab Mias Tagebuch gelesen.",
+    "kriterium": "logik",
+    "problem": "Warum hat Lea überhaupt Zugriff auf Mias Tagebuch? Das ist ein großes Logikloch.",
+    "schwere": "schwer"
    },
    {
-    "zeile": 4,
-    "Zitat": "Digga, ich hab’s gesehen!",
-    "Kriterium": "dialog",
-    "Problem": "Der Slang wirkt aufgesetzt und wenig authentisch für eine dramatische Situation. 'Digga' passt hier nicht.",
-    "Schwere": "leicht"
+    "zeile": 6,
+    "Zitat": "Ich sag die Party ab.",
+    "kriterium": "figuren",
+    "problem": "Nex reagiert übertrieben schnell und impulsiv. Eine Überlegung wäre angemessener.",
+    "schwere": "mittel"
    },
    {
-    "zeile": 7,
-    "Zitat": "Dann erklär mir das!",
-    "Kriterium": "dialog",
-    "Problem": "Die Dialoge sind oft repetitiv und wenig nuanciert. Nex wiederholt seine Wut, ohne dass sich die Situation weiterentwickelt.",
-    "Schwere": "mittel"
+    "zeile": 14,
+    "Zitat": "Ich wollte nur Aufmerksamkeit.",
+    "kriterium": "figuren",
+    "problem": "Leas Motiv ist banal und wenig überzeugend. Es erklärt nicht, warum sie so weit ging.",
+    "schwere": "mittel"
    },
    {
-    "zeile": 8,
-    "Zitat": "Vielleicht hat jemand das Tagebuch manipuliert?",
-    "Kriterium": "logik",
-    "Problem": "Diese Erklärung kommt aus dem Nichts und ist unplausibel. Es wird nicht erklärt, wie das Tagebuch manipuliert sein könnte.",
-    "Schwere": "schwer"
+    "zeile": 20,
+    "Zitat": "Es ist doch nur ein Tagebuch.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist unpassend und verharmlosend angesichts der entstandenen Situation.",
+    "schwere": "leicht"
    },
    {
-    "zeile": 12,
-    "Zitat": "Sie hat dich verraten!",
-    "Kriterium": "dialog",
-    "Problem": "Leas Aussage ist übertrieben und melodramatisch. Es verstärkt den Klischee-Charakter der Figur, ohne der Geschichte etwas hinzuzufügen.",
-    "Schwere": "leicht"
+    "zeile": 27,
+    "Zitat": "Ich liebe euch beide.",
+    "kriterium": "dialog",
+    "problem": "Die Zeile wirkt aufgesetzt und wenig authentisch in diesem Kontext.",
+    "schwere": "leicht"
    },
    {
-    "zeile": 24,
-    "Zitat": "Folg NEXUS für mehr Storys.",
-    "Kriterium": "straffheit",
-    "Problem": "Das Outro unterbricht den Spannungsbogen und ist ein generisches Kanal-Outro, das nichts zur Geschichte beiträgt.",
-    "Schwere": "leicht"
+    "zeile": 32,
+    "Zitat": "Gut. Dann lassen wir das Thema jetzt erst mal ruhen.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+    "schwere": "schwer"
    }
   ],
   "verstaendnis": {
-   "was_ist_passiert": "Nex' Tagebuch wurde gelesen und seine peinlichsten Geheimnisse wurden verbreitet.",
-   "wer_ist_verantwortlich": "Unklar. Mia wird beschuldigt, aber sie bestreitet es vehement. Lea behauptet, Mia habe es getan.",
-   "motiv": "Unklar. Warum jemand Nex' Tagebuch lesen und die Geheimnisse verbreiten sollte, wird nicht erklärt.",
+   "was_ist_passiert": "Lea hat ein gefälschtes Tagebuch-Eintrag von Mia fabriziert, der besagt, dass Mia die geplante Party hasst.",
+   "wer_ist_verantwortlich": "Lea",
+   "motiv": "Aufmerksamkeit",
    "wendung": "keine",
-   "offene_fragen": [
-    "Wer hat das Tagebuch wirklich gelesen?",
-    "Warum wurde das Tagebuch gelesen und die Geheimnisse verbreitet?",
-    "Warum liegt Nex' Tagebuch offen auf dem Boden?"
-   ]
+   "offene_fragen": []
   },
-  "zusammenfassung": "Nex ist wütend, weil jemand sein Tagebuch gelesen und peinliche Geheimnisse verbreitet hat. Mia wird beschuldigt, aber sie beteuert ihre Unschuld. Lea schürt den Konflikt und Nex gibt Mia bis zum nächsten Tag Zeit, die Wahrheit zu sagen.",
+  "zusammenfassung": "Lea liest Mias Tagebuch und verbreitet eine gefälschte Notiz, die besagt, Mia hasse eine Party für sie. Nex will die Party abbrechen, aber Mia stellt fest, dass Lea gelogen hat. Nach einem Streit versprechen alle, sich zu bessern, und die Party soll neu geplant werden.",
   "anweisungen": [
-   "Entscheide dich für eine klare Positionierung der Hauptfiguren und ihre Motivationen.",
-   "Entwickle den Konflikt zwischen Nex und Mia weiter, um die Spannung aufrechtzuerhalten.",
-   "Kläre die Unklarheiten im Laufe der Geschichte auf, um das Verständnis des Zuschauers zu erleichtern.",
-   "Vermeide übertriebene Reaktionen der Figuren, um ihre Charaktere authentischer zu gestalten.",
-   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
-   "Zeile 8: Die 'manipulierte Tagebuch'-Theorie ist zu abgedroschen. Ersetze sie durch eine plausiblere Erklärung, z.B. dass jemand das Tagebuch gestohlen und die Geheimnisse weitergegeben hat.",
-   "Zeile 16: Ersetze die vage Drohung durch eine konkrete Konsequenz, z.B. 'Sonst bist du raus aus unserem Freundeskreis.'",
-   "Zeile 20: Gib Mia eine konkrete Grundlage für ihre Behauptung, dass Lea lügt. Vielleicht hat sie einen Verdächtigen oder einen Hinweis.",
-   "Überarbeite die Dialoge, um sie natürlicher und weniger repetitiv zu gestalten. Vermeide übertriebenen Slang.",
-   "Entwickle Leas Motiv weiter. Warum schürt sie den Konflikt? Hat sie eigene Ziele?",
-   "Füge eine Wendung hinzu, die die Zuschauer überrascht und die Geschichte interessanter macht. Vielleicht ist Nex selbst für das Weiterverbreiten der Geheimnisse verantwortlich.",
-   "Überdenke die Rolle des Erzählers. Kann er/sie subtiler Hinweise geben, um die Spannung zu erhöhen?"
+   "Erklären Sie, wie Mia Leas Handschrift erkennt.",
+   "Nex sollte Mia eine faire Chance geben, ihre Meinung zu erklären.",
+   "Klären Sie den Konflikt zwischen Nex und Mia vollständig auf.",
+   "Fügen Sie eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Füge eine Erklärung hinzu, wie Lea an Mias Tagebuch gelangt ist. (z.B. Mia hat es unbeabsichtigt liegen lassen)",
+   "Zeile 6: Lass Nex kurz zögern und die Situation abwägen, bevor er die Party absagt. Zeige, dass er nicht blind handelt.",
+   "Zeile 14: Gib Lea ein komplexeres Motiv. Vielleicht Unsicherheit, Neid oder das Bedürfnis, dazuzugehören.",
+   "Zeile 20: Streiche diese Zeile oder ersetze sie durch eine, die die Schwere der Situation angemessen widerspiegelt.",
+   "Zeile 27: Entferne diese Zeile, sie wirkt aufgesetzt. Konzentriere dich stattdessen auf die Versprechen und die neue Planung.",
+   "Zeile 32-34: Ersetze das Ende durch eine Szene, in der die drei Freunde gemeinsam eine neue Party planen und dabei zeigen, dass sie gelernt haben und ihre Freundschaft gestärkt wurde."
   ]
  },
- "werkstatt_lauf": "11"
+ "werkstatt_lauf": "15"
 }

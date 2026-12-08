@@ -1,0 +1,741 @@
+{
+ "saetze": [
+  "Jeden Morgen ein neues Rätsel – wer will Lina in die Irre führen?",
+  "Alter, Zahlenfolgen? Sieht aus wie Koordinaten.",
+  "Krank! Vielleicht ist das ne Art Schatzsuche! Ich komm mit!",
+  "Klar, ich auch. Vielleicht gibt’s ne Belohnung.",
+  "Wild! Guck mal, da liegt was!",
+  "Ich schwöre, das ist krank. Wer macht das?",
+  "Ich hab gesehen, wie einer am Spind rumgeschlichen ist!",
+  "Brudi, vielleicht will dich jemand verarschen.",
+  "Chill, wir finden es raus.",
+  "Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.",
+  "Wallah, Bruder, das ist heavy.",
+  "Was steht drin? Erzähl!",
+  "Alter, lass mal den Brief lesen. Vielleicht gibt’s ne Adresse.",
+  "Komplett lost! Erklär uns doch mal, was los ist!",
+  "Brudi, jetzt spuck’s schon aus! Ich will wissen, wer das war.",
+  "Ja, ich will die Story als Erste verbreiten!",
+  "Okay, okay. Aber was ist mit den Belohnungen?",
+  "Wahrheit? Was für eine Wahrheit?",
+  "Alter, jetzt mach’s nicht so spannend.",
+  "Was? Warum nicht?",
+  "Zeugenschutz? Oder was?",
+  "Krank! Das ist ja wie in nem Film!",
+  "Aber warum die Zettel? Warum jetzt?",
+  "Und du? Was machst du jetzt?",
+  "Was ist Linas Geheimnis? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "jonas",
+  "jonas",
+  "erzaehler",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "jonas",
+  "lea",
+  "lea",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
+ ],
+ "emotionen": [
+  "neutral",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "frech",
+  "neutral",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "aufgeregt",
+  "frech",
+  "aufgeregt",
+  "aufgeregt",
+  "frech",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Rätsel",
+  "Koordinaten",
+  "Vater",
+  "Geheimnis",
+  "Fotos",
+  "Brief",
+  "Wahrheit",
+  "Schule"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#geheimnis",
+  "#familie",
+  "#rätsel",
+  "#schule",
+  "#truth",
+  "#nexus",
+  "#storytime"
+ ],
+ "titel": "Lina's geheimes Zahlenrätsel",
+ "stimmung": "spannung",
+ "beschreibung": "Lina findet mysteriöse Zettel mit Koordinaten, die sie zu Orten führen, an denen ihr Vater früher mit ihr war. Wer steckt dahinter und was will er von ihr?",
+ "pruef_fehler": [
+  "zu kurz: 185 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 185,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "lea"
+ ],
+ "idee": "Lina findet jeden Morgen einen rätselhaften Zettel in ihrem Spind mit einer Zahlenfolge, die sich als Koordinaten eines geheimnisvollen Ortes in der Stadt entpuppen – doch als sie dorthin geht, erwartet sie eine unerwartete Enthüllung über ihre eigene Familie.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Lina's verschwundener Vater hat die Zettel hinterlassen, um ihr zu zeigen, dass er sie immer noch liebt und beobachtet, aber er kann nicht zurückkehren, weil er im Zeugenschutzprogramm ist.\nMOTIVE: Lina will die Wahrheit über ihren Vater herausfinden. Jonas will die Belohnung für die Lösung des Rätsels kassieren. Lea will die erste sein, die die Geschichte in der Schule verbreitet.\nHOOK: \"Jeden Morgen ein neues Rätsel – wer will Lina in die Irre führen?\"\nKONFLIKT: Lina will die Wahrheit über die Zettel erfahren, Jonas will die Belohnung, und Lea will die Story exklusiv verbreiten. Persönlich steht für Lina die Chance auf Versöhnung mit ihrem Vater auf dem Spiel.\nHINWEISE: Jonas erwähnt, dass die Zahlenfolgen wie Koordinaten aussehen. Lea sagt, sie hätte gesehen, wie jemand in der Nähe von Lina's Spind herumgeschlichen ist, kann aber die Person nicht beschreiben.\nFALSCHE_FAEHRTE: Man verdächtigt zunächst Jonas, weil er immer nach Belohnungen sucht und hinterhältig sein kann.\nESKALATION: Lina findet an jedem neuen Ort ein Foto von sich und ihrem Vater an genau diesem Ort aus der Vergangenheit. Jonas beginnt, die Zettel zu stehlen, um Lina unter Druck zu setzen. Lea verbreitet Gerüchte, dass Lina geisteskrank sei und die Zettel selbst schreibe.\nWENDUNG: Am letzten Ort trifft Lina auf einen Mann, der ihr einen Brief von ihrem Vater gibt und ihr erklärt, dass ihr Vater sie liebt und beschützen will, aber nicht zurückkehren kann.\nAUFLOESUNG: In Zeile \"Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.\" erklärt Lina's Vater in seinem Brief die Wahrheit.\nENDE: Lina entscheidet sich, die Wahrheit für sich zu behalten und die Zettel als Andenken an ihren Vater zu bewahren. Sie geht zurück zur Schule, wo Jonas und Lea sie erwarten, und sagt nur: \"Ihr werdet es nie verstehen.\"\nSTIMMUNG: spannung\nORTE: stadt, park",
+ "versuch": 1,
+ "dauer_s": 1859.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 146.1,
+  "plan_s": 357.7,
+  "dialog_s": 544.4,
+  "lektorat_s": 492.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "c6d41a06c7",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.29,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 10 von 22 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 185 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 10 von 22 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jeden Morgen ein neues Rätsel",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.",
+     "kriterium": "logik",
+     "problem": "Dieser Satz passt nicht zum Rest der Geschichte und gibt keinen Zusammenhang mit den rätselhaften Zetteln.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Was ist Linas Geheimnis?",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer offenen Frage, was für ein unzufriedenstellendes Ende für die Zuschauer ist.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina findet rätselhafte Zettel mit Zahlenfolgen, die wie Koordinaten aussehen.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Zettel hinterlassen?",
+     "Was ist Linas Geheimnis?",
+     "Was steht in dem Brief?"
+    ]
+   },
+   "zusammenfassung": "Jeden Morgen findet Lina ein neues Rätsel, das wie Koordinaten aussieht. Jonas und Lea helfen ihr, dem Geheimnis auf die Spur zu kommen. Sie finden einen Brief, der eine Wahrheit enthält, die Lina schützen soll.",
+   "anweisungen": [
+    "Die Einleitung sollte ansprechender gestaltet werden, um die Zuschauer neugierig zu machen.",
+    "Der Satz in Zeile 10 sollte entweder entfernt oder in den Kontext der Geschichte integriert werden.",
+    "Die Geschichte sollte mit einer überraschenden Wendung oder einer Pointe enden, die den Zuschauern ein befriedigendes Ende bietet.",
+    "Die offenen Fragen sollten in der Geschichte beantwortet werden, um die Zuschauer nicht im Unklaren zu lassen.",
+    "Es wäre hilfreich, wenn die Motivation der Figur, die die Zettel hinterlässt, und Linas Geheimnis klarer herausgearbeitet würden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 323.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 2,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 3.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): Slang in 10 von 22 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 185 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 10 von 22 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, Zahlenfolgen? Sieht aus wie Koordinaten.",
+     "kriterium": "logik",
+     "problem": "Die Aussage ist zu simpel. Koordinaten sind nicht offensichtlich aus Zahlenfolgen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ich hab gesehen, wie einer am Spind rumgeschlichen ist!",
+     "kriterium": "figuren",
+     "problem": "Lea's Aussage ist ohne Kontext unplausibel. Warum sollte sie das bemerken und erwähnen?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.",
+     "kriterium": "figuren",
+     "problem": "Diese Zeile kommt ohne Vorwarnung und wirkt deplatziert. Wer spricht? Warum?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Wallah, Bruder, das ist heavy.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Heavy' ist veraltet.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ja, ich will die Story als Erste verbreiten!",
+     "kriterium": "figuren",
+     "problem": "Leas Motivation ist oberflächlich und klischeehaft. Es fehlt eine tiefere Verbindung zum Geheimnis.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Wahrheit? Was für eine Wahrheit?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist redundant, da die vorherige Aussage bereits auf eine Wahrheit angespielt hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Zeugenschutz? Oder was?",
+     "kriterium": "logik",
+     "problem": "Die Vermutung ist aus dem Kontext heraus unbegründet und wirkt willkürlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und du? Was machst du jetzt?",
+     "kriterium": "straffheit",
+     "problem": "Die Frage ist unnötig und lenkt vom eigentlichen Rätsel ab.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine Gruppe von Jugendlichen findet einen Brief mit rätselhaften Inhalten.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat den Brief hinterlassen?",
+     "Was ist Linas Geheimnis?",
+     "Was bedeutet die Aussage 'Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen'?",
+     "Welche Belohnung wird es geben?"
+    ]
+   },
+   "zusammenfassung": "Ein Rätsel taucht auf, das wie Koordinaten aussieht und eine Schatzsuche andeuten könnte. Jonas, Lea und Jonas folgen den Hinweisen, die zu einem mysteriösen Brief führen. Der Brief enthält kryptische Botschaften, die auf Zeugenschutz und ein Geheimnis hindeuten, aber wer dahinter steckt und warum, bleibt offen.",
+   "anweisungen": [
+    "Zeile 10: Entferne diese Zeile komplett. Sie fügt nichts zur Handlung hinzu und verwirrt den Zuschauer.",
+    "Zeile 7: Ersetze 'Ich hab gesehen, wie einer am Spind rumgeschlichen ist!' durch eine konkretere Beobachtung, die plausibler ist (z.B. 'Ich hab gehört, wie jemand geflüstert hat!').",
+    "Zeile 11: Ersetze 'Wallah, Bruder, das ist heavy.' durch einen natürlicheren Ausdruck, der zum Charakter von Jonas passt.",
+    "Zeile 16: Gib Lea eine stärkere Motivation, als nur Klatsch zu verbreiten. Verbinde ihre Neugier mit einem persönlichen Interesse.",
+    "Zeile 21: Entferne die Zeile 'Zeugenschutz? Oder was?'. Sie ist unnötig und lenkt ab.",
+    "Zeile 24: Entferne die Zeile 'Und du? Was machst du jetzt?'. Sie ist irrelevant für die Handlung."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 467.5
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 4.0,
+   "dialog": 3.5,
+   "wendung": 3.0,
+   "ende": 3.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.06,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.29,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 7,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 10 von 22 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 185 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 10 von 22 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jeden Morgen ein neues Rätsel",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.",
+      "kriterium": "logik",
+      "problem": "Dieser Satz passt nicht zum Rest der Geschichte und gibt keinen Zusammenhang mit den rätselhaften Zetteln.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Was ist Linas Geheimnis?",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer offenen Frage, was für ein unzufriedenstellendes Ende für die Zuschauer ist.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina findet rätselhafte Zettel mit Zahlenfolgen, die wie Koordinaten aussehen.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Zettel hinterlassen?",
+      "Was ist Linas Geheimnis?",
+      "Was steht in dem Brief?"
+     ]
+    },
+    "zusammenfassung": "Jeden Morgen findet Lina ein neues Rätsel, das wie Koordinaten aussieht. Jonas und Lea helfen ihr, dem Geheimnis auf die Spur zu kommen. Sie finden einen Brief, der eine Wahrheit enthält, die Lina schützen soll.",
+    "anweisungen": [
+     "Die Einleitung sollte ansprechender gestaltet werden, um die Zuschauer neugierig zu machen.",
+     "Der Satz in Zeile 10 sollte entweder entfernt oder in den Kontext der Geschichte integriert werden.",
+     "Die Geschichte sollte mit einer überraschenden Wendung oder einer Pointe enden, die den Zuschauern ein befriedigendes Ende bietet.",
+     "Die offenen Fragen sollten in der Geschichte beantwortet werden, um die Zuschauer nicht im Unklaren zu lassen.",
+     "Es wäre hilfreich, wenn die Motivation der Figur, die die Zettel hinterlässt, und Linas Geheimnis klarer herausgearbeitet würden."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 323.6
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 2,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 3.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): Slang in 10 von 22 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 185 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 10 von 22 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Alter, Zahlenfolgen? Sieht aus wie Koordinaten.",
+      "kriterium": "logik",
+      "problem": "Die Aussage ist zu simpel. Koordinaten sind nicht offensichtlich aus Zahlenfolgen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Ich hab gesehen, wie einer am Spind rumgeschlichen ist!",
+      "kriterium": "figuren",
+      "problem": "Lea's Aussage ist ohne Kontext unplausibel. Warum sollte sie das bemerken und erwähnen?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.",
+      "kriterium": "figuren",
+      "problem": "Diese Zeile kommt ohne Vorwarnung und wirkt deplatziert. Wer spricht? Warum?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Wallah, Bruder, das ist heavy.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Heavy' ist veraltet.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ja, ich will die Story als Erste verbreiten!",
+      "kriterium": "figuren",
+      "problem": "Leas Motivation ist oberflächlich und klischeehaft. Es fehlt eine tiefere Verbindung zum Geheimnis.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Wahrheit? Was für eine Wahrheit?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist redundant, da die vorherige Aussage bereits auf eine Wahrheit angespielt hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Zeugenschutz? Oder was?",
+      "kriterium": "logik",
+      "problem": "Die Vermutung ist aus dem Kontext heraus unbegründet und wirkt willkürlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Und du? Was machst du jetzt?",
+      "kriterium": "straffheit",
+      "problem": "Die Frage ist unnötig und lenkt vom eigentlichen Rätsel ab.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Eine Gruppe von Jugendlichen findet einen Brief mit rätselhaften Inhalten.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat den Brief hinterlassen?",
+      "Was ist Linas Geheimnis?",
+      "Was bedeutet die Aussage 'Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen'?",
+      "Welche Belohnung wird es geben?"
+     ]
+    },
+    "zusammenfassung": "Ein Rätsel taucht auf, das wie Koordinaten aussieht und eine Schatzsuche andeuten könnte. Jonas, Lea und Jonas folgen den Hinweisen, die zu einem mysteriösen Brief führen. Der Brief enthält kryptische Botschaften, die auf Zeugenschutz und ein Geheimnis hindeuten, aber wer dahinter steckt und warum, bleibt offen.",
+    "anweisungen": [
+     "Zeile 10: Entferne diese Zeile komplett. Sie fügt nichts zur Handlung hinzu und verwirrt den Zuschauer.",
+     "Zeile 7: Ersetze 'Ich hab gesehen, wie einer am Spind rumgeschlichen ist!' durch eine konkretere Beobachtung, die plausibler ist (z.B. 'Ich hab gehört, wie jemand geflüstert hat!').",
+     "Zeile 11: Ersetze 'Wallah, Bruder, das ist heavy.' durch einen natürlicheren Ausdruck, der zum Charakter von Jonas passt.",
+     "Zeile 16: Gib Lea eine stärkere Motivation, als nur Klatsch zu verbreiten. Verbinde ihre Neugier mit einem persönlichen Interesse.",
+     "Zeile 21: Entferne die Zeile 'Zeugenschutz? Oder was?'. Sie ist unnötig und lenkt ab.",
+     "Zeile 24: Entferne die Zeile 'Und du? Was machst du jetzt?'. Sie ist irrelevant für die Handlung."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 467.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.29",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.83",
+   "dialog −1 (Code-Prüfung): Slang in 10 von 22 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): Slang in 10 von 22 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [
+   "zu kurz: 185 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 10 von 22 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jeden Morgen ein neues Rätsel",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.",
+    "kriterium": "logik",
+    "problem": "Dieser Satz passt nicht zum Rest der Geschichte und gibt keinen Zusammenhang mit den rätselhaften Zetteln.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Was ist Linas Geheimnis?",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer offenen Frage, was für ein unzufriedenstellendes Ende für die Zuschauer ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Alter, Zahlenfolgen? Sieht aus wie Koordinaten.",
+    "kriterium": "logik",
+    "problem": "Die Aussage ist zu simpel. Koordinaten sind nicht offensichtlich aus Zahlenfolgen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Ich hab gesehen, wie einer am Spind rumgeschlichen ist!",
+    "kriterium": "figuren",
+    "problem": "Lea's Aussage ist ohne Kontext unplausibel. Warum sollte sie das bemerken und erwähnen?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen.",
+    "kriterium": "figuren",
+    "problem": "Diese Zeile kommt ohne Vorwarnung und wirkt deplatziert. Wer spricht? Warum?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Wallah, Bruder, das ist heavy.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Heavy' ist veraltet.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ja, ich will die Story als Erste verbreiten!",
+    "kriterium": "figuren",
+    "problem": "Leas Motivation ist oberflächlich und klischeehaft. Es fehlt eine tiefere Verbindung zum Geheimnis.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Wahrheit? Was für eine Wahrheit?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist redundant, da die vorherige Aussage bereits auf eine Wahrheit angespielt hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Zeugenschutz? Oder was?",
+    "kriterium": "logik",
+    "problem": "Die Vermutung ist aus dem Kontext heraus unbegründet und wirkt willkürlich.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Und du? Was machst du jetzt?",
+    "kriterium": "straffheit",
+    "problem": "Die Frage ist unnötig und lenkt vom eigentlichen Rätsel ab.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Eine Gruppe von Jugendlichen findet einen Brief mit rätselhaften Inhalten.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat den Brief hinterlassen?",
+    "Was ist Linas Geheimnis?",
+    "Was bedeutet die Aussage 'Ich kann nicht zurück, aber ich liebe dich und werde immer auf dich aufpassen'?",
+    "Welche Belohnung wird es geben?"
+   ]
+  },
+  "zusammenfassung": "Ein Rätsel taucht auf, das wie Koordinaten aussieht und eine Schatzsuche andeuten könnte. Jonas, Lea und Jonas folgen den Hinweisen, die zu einem mysteriösen Brief führen. Der Brief enthält kryptische Botschaften, die auf Zeugenschutz und ein Geheimnis hindeuten, aber wer dahinter steckt und warum, bleibt offen.",
+  "anweisungen": [
+   "Die Einleitung sollte ansprechender gestaltet werden, um die Zuschauer neugierig zu machen.",
+   "Der Satz in Zeile 10 sollte entweder entfernt oder in den Kontext der Geschichte integriert werden.",
+   "Die Geschichte sollte mit einer überraschenden Wendung oder einer Pointe enden, die den Zuschauern ein befriedigendes Ende bietet.",
+   "Die offenen Fragen sollten in der Geschichte beantwortet werden, um die Zuschauer nicht im Unklaren zu lassen.",
+   "Es wäre hilfreich, wenn die Motivation der Figur, die die Zettel hinterlässt, und Linas Geheimnis klarer herausgearbeitet würden.",
+   "Zeile 10: Entferne diese Zeile komplett. Sie fügt nichts zur Handlung hinzu und verwirrt den Zuschauer.",
+   "Zeile 7: Ersetze 'Ich hab gesehen, wie einer am Spind rumgeschlichen ist!' durch eine konkretere Beobachtung, die plausibler ist (z.B. 'Ich hab gehört, wie jemand geflüstert hat!').",
+   "Zeile 11: Ersetze 'Wallah, Bruder, das ist heavy.' durch einen natürlicheren Ausdruck, der zum Charakter von Jonas passt.",
+   "Zeile 16: Gib Lea eine stärkere Motivation, als nur Klatsch zu verbreiten. Verbinde ihre Neugier mit einem persönlichen Interesse.",
+   "Zeile 21: Entferne die Zeile 'Zeugenschutz? Oder was?'. Sie ist unnötig und lenkt ab.",
+   "Zeile 24: Entferne die Zeile 'Und du? Was machst du jetzt?'. Sie ist irrelevant für die Handlung."
+  ]
+ },
+ "werkstatt_lauf": "15"
+}

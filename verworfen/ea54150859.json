@@ -1,0 +1,668 @@
+{
+ "saetze": [
+  "Mia, warum siehst du auf diesen Fotos so anders aus?",
+  "Nex, Can, schaut mal! Diese Fotos... ich kenne sie nicht.",
+  "Alter, das bist doch du! Aber wer hat die gemacht?",
+  "Die Symbole da... die sehen aus wie Koordinaten.",
+  "Und warum trage ich auf allen Fotos die gleiche Kette, die ich nie besitze?",
+  "Das ist voll unheimlich. Wer hat die Kamera hier versteckt?",
+  "Das ist die Adresse von den Koordinaten...",
+  "Wir müssen da hin! Lena, wo bist du?",
+  "Bruder, hör zu. Das könnte gefährlich sein.",
+  "Ich kann sie nicht einfach im Stich lassen.",
+  "Dann los! Wir finden sie.",
+  "Und dann steht sie da, mit zerrissenen Kleidern und Angst in den Augen.",
+  "Wir lassen dich nicht im Stich, Lena.",
+  "Alter, Mia, bist du sicher, dass das deine Schwester ist?",
+  "Natürlich bin ich sicher! Sieht sie etwa aus wie eine Fremde?",
+  "Wir sollten erst mal die Polizei rufen.",
+  "Nein, Bruder, die dauern zu lange. Wir müssen jetzt handeln!",
+  "Nex hat recht. Wir können Lena nicht allein lassen.",
+  "Aber was, wenn das eine Falle ist?",
+  "Dann gehen wir eben vorbereitet hin. Mia, hast du dein Handy dabei?",
+  "Ja, aber was bringt das?",
+  "Wir nehmen alles auf. Für den Fall, dass was schiefgeht.",
+  "Okay, aber wir halten zusammen. Keiner macht was Alleine.",
+  "Danke, Can. Das bedeutet mir viel.",
+  "Wovor? Was ist hier los?",
+  "Gegen wen? Wer sind diese Leute?",
+  "Dann müssen wir die Beweise sichern und sie stoppen.",
+  "Aber wie? Die sind bestimmt bewaffnet.",
+  "Wir rufen Verstärkung. Freunde, die uns helfen können.",
+  "Und wir stellen eine Falle. Zeigen ihnen, dass wir nicht so einfach aufgeben.",
+  "Was wird die Gruppe als Nächstes tun? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "erzaehler",
+  "nex",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Fotos",
+  "Koordinaten",
+  "Zwillingsschwester",
+  "Gefahr",
+  "Organisation",
+  "Beweise",
+  "Hochhaus"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Abenteuer",
+  "#Freundschaft",
+  "#Spannung"
+ ],
+ "titel": "Mias vergessene Fotos",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet rätselhafte Fotos ihrer verschwundenen Zwillingsschwester Lena. Mit Nex und Can folgt sie den Hinweisen und entdeckt eine gefährliche Wahrheit.",
+ "pruef_fehler": [],
+ "woerter": 272,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Mia findet eine alte Kamera in ihrem Keller und entdeckt Fotos von ihr, die sie nie gemacht hat, mit geheimnisvollen Symbolen im Hintergrund – bis sie merkt, dass sie von ihrer verschollenen Zwillingsschwester stammen.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Mias verschwundene Zwillingsschwester Lena hat die Fotos gemacht, um ihr zu zeigen, dass sie noch lebt und in Gefahr ist. Die Symbole sind Hinweise auf ihren Aufenthaltsort.\n\nMOTIVE:\n- Mia: Sie will die Wahrheit über ihre Schwester herausfinden und hat Angst, dass sie sie für immer verliert.\n- Nex: Er will Mia helfen und ist bereit, alles zu riskieren, um das Geheimnis zu lösen.\n- Can: Er will die Gruppe zusammenhalten und hat Bedenken, dass sie sich in Gefahr begeben.\n\nHOOK: \"Mia, warum siehst du auf diesen Fotos so anders aus?\"\n\nKONFLIKT: Mia will herausfinden, wer die Fotos gemacht hat und warum, während Can vorsichtig ist und Nex bereit ist, jeden Hinweis zu verfolgen.\n\nHINWEISE:\n- Can: \"Die Symbole sehen aus wie Koordinaten...\"\n- Nex: \"Und warum trägst du auf allen Fotos die gleiche Kette, die du nie besitzt?\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Mias verschwundenen Vater, da er die Kamera im Keller versteckt hat.\n\nESKALATION: Die Gruppe folgt den Hinweisen und entdeckt, dass Lena in einem verlassenen Hochhaus festgehalten wird.\n\nWENDUNG: Lena erklärt, dass sie untergetaucht ist, weil sie Beweise gegen eine kriminelle Organisation hat, die auch vor Kindern nicht halt macht.\n\nAUFLOESUNG: Lena: \"Ich bin es, Mia. Ich habe die Fotos gemacht, um dir zu zeigen, wo ich bin und dass ich Hilfe brauche.\"\n\nENDE: Die Gruppe beschließt, Lena zu helfen und die Beweise sicherzustellen, um die Organisation zu stoppen. Nex: \"Wir lassen dich nicht im Stich, Lena.\"\n\nSTIMMUNG: spannung\n\nORTE: Keller, Hochhaus",
+ "versuch": 1,
+ "dauer_s": 1468.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 135.6,
+  "plan_s": 302.0,
+  "dialog_s": 399.4,
+  "lektorat_s": 334.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ea54150859",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ich kann sie nicht einfach im Stich lassen.",
+     "kriterium": "dialog",
+     "problem": "Mia sagt, sie kann ihre Schwester nicht im Stich lassen, aber es ist unklar, warum sie das tut.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Natürlich bin ich sicher! Sieht sie etwa aus wie eine Fremde?",
+     "kriterium": "logik",
+     "problem": "Mia ist sich sicher, dass die Person auf den Fotos ihre Schwester ist, aber es gibt keine Beweise dafür.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Gegen wen? Wer sind diese Leute?",
+     "kriterium": "konflikt",
+     "problem": "Es gibt keinen klaren Konflikt oder Gegner in der Geschichte.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Fotos von sich selbst gefunden, die sie nicht erkennt, und folgt den Hinweisen, um ihre Schwester Lena zu retten.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Fotos gemacht?",
+     "Wer hat Lena in Gefahr gebracht?",
+     "Was wollen die Verantwortlichen?"
+    ]
+   },
+   "zusammenfassung": "Mia findet mysteriöse Fotos von sich selbst, die sie nicht erkennt. Zusammen mit Nex und Can folgt sie den Hinweisen und findet ihre Schwester Lena in Gefahr. Die Gruppe beschließt, Lena zu retten und die Verantwortlichen zu stoppen.",
+   "anweisungen": [
+    "Klären Sie, wer die Fotos gemacht hat und warum.",
+    "Geben Sie mehr Informationen über Lena und ihre Beziehung zu Mia.",
+    "Erklären Sie, wer die Verantwortlichen sind und was sie wollen.",
+    "Entwickeln Sie den Konflikt und die Gegner der Gruppe.",
+    "Verbessern Sie das Ende, um eine Pointe oder Entscheidung zu haben, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 310.1
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "gesamt": 4.59,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Diese Fotos... ich kenne sie nicht.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist zu schwach für die Situation. Ein Foto, das man nicht kennt, ist nicht unbedingt 'aufgeregt'.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Das ist voll unheimlich.",
+     "kriterium": "dialog",
+     "problem": "Der Satz ist klischeehaft und wenig originell. Nex' Sprache wirkt unpassend für einen 17-Jährigen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Wir müssen da hin!",
+     "kriterium": "logik",
+     "problem": "Die Entscheidung, ohne weitere Informationen oder Planung zu handeln, ist unlogisch und widerspricht Can's vorheriger Warnung.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Und dann steht sie da, mit zerrissenen Kleidern und Angst in den Augen.",
+     "kriterium": "straffheit",
+     "problem": "Die Erzähler-Einmischung ist unnötig und unterbricht den Fluss der Geschichte. Es ist eine 'Show, don't tell'-Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Nein, Bruder, die dauern zu lange.",
+     "kriterium": "figuren",
+     "problem": "Nex' Impulsivität und die Ablehnung der Polizei wirken unlogisch und unrealistisch. Die Polizei ist oft die beste Option.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Ja, aber was bringt das?",
+     "kriterium": "dialog",
+     "problem": "Mias Frage ist passiv und wenig hilfreich. Sie sollte aktiver an der Lösung mitwirken.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Was wird die Gruppe als Nächstes tun?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist ein billiger Cliffhanger und kein befriedigendes Ende. Es ist ein Standard-TikTok-Outro, das hier fehl am Platz wirkt.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Fotos von sich, die sie nicht kennt, und die Gruppe beschließt, den Ort auf den Fotos aufzusuchen.",
+    "wer_ist_verantwortlich": "Unklar. Jemand hat die Fotos gemacht und versteckt eine Kamera.",
+    "motiv": "Unklar. Der Motiv des Fotografen ist unbekannt.",
+    "wendung": "Mia entdeckt die Fotos, die sie nicht kennt, und die Adresse auf den Koordinaten führt zu einem unbekannten Ort.",
+    "offene_fragen": [
+     "Wer ist Lena und warum ist sie verschwunden?",
+     "Wer hat die Fotos gemacht und warum?",
+     "Was ist mit Lena passiert?",
+     "Wer sind die 'Leute', gegen die Nex kämpfen will?",
+     "Wer sind die 'Freunde', die Nex um Hilfe bittet?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt verstörende Fotos von sich, die sie nicht kennt. Die Gruppe beschließt, den Ort auf den Koordinaten aufzusuchen, um herauszufinden, wer die Fotos gemacht hat und was mit Lenas Verbleiben zusammenhängt. Sie planen, die Situation zu dokumentieren und Verstärkung zu holen, um Lena zu retten.",
+   "anweisungen": [
+    "Zeile 2: Ändere Mias Reaktion auf die Fotos. Statt 'aufgeregt' könnte sie besorgt, verängstigt oder verwirrt sein.",
+    "Zeile 6: Überarbeite Nex' Dialog, um ihn authentischer und weniger klischeehaft zu gestalten.",
+    "Zeile 8: Füge eine Überlegung hinzu, warum sie *nicht* einfach zur Polizei gehen. Das macht Nex' Entscheidung, selbst zu handeln, glaubwürdiger.",
+    "Zeile 12: Entferne die Erzähler-Einmischung und zeige Lenas Zustand durch die Reaktion der Gruppe.",
+    "Zeile 17: Gib Nex einen stärkeren Grund, die Polizei abzulehnen (z.B. frühere schlechten Erfahrungen).",
+    "Zeile 21: Gib Mia eine aktivere Rolle. Lass sie vorschlagen, wie das Handy helfen kann.",
+    "Zeile 31: Ersetze das Outro durch einen Cliffhanger, der die Geschichte vorantreibt, z.B. 'Als sie den Ort erreichten, sahen sie...'."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 521.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.78,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Ich kann sie nicht einfach im Stich lassen.",
+      "kriterium": "dialog",
+      "problem": "Mia sagt, sie kann ihre Schwester nicht im Stich lassen, aber es ist unklar, warum sie das tut.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Natürlich bin ich sicher! Sieht sie etwa aus wie eine Fremde?",
+      "kriterium": "logik",
+      "problem": "Mia ist sich sicher, dass die Person auf den Fotos ihre Schwester ist, aber es gibt keine Beweise dafür.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Gegen wen? Wer sind diese Leute?",
+      "kriterium": "konflikt",
+      "problem": "Es gibt keinen klaren Konflikt oder Gegner in der Geschichte.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Fotos von sich selbst gefunden, die sie nicht erkennt, und folgt den Hinweisen, um ihre Schwester Lena zu retten.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Fotos gemacht?",
+      "Wer hat Lena in Gefahr gebracht?",
+      "Was wollen die Verantwortlichen?"
+     ]
+    },
+    "zusammenfassung": "Mia findet mysteriöse Fotos von sich selbst, die sie nicht erkennt. Zusammen mit Nex und Can folgt sie den Hinweisen und findet ihre Schwester Lena in Gefahr. Die Gruppe beschließt, Lena zu retten und die Verantwortlichen zu stoppen.",
+    "anweisungen": [
+     "Klären Sie, wer die Fotos gemacht hat und warum.",
+     "Geben Sie mehr Informationen über Lena und ihre Beziehung zu Mia.",
+     "Erklären Sie, wer die Verantwortlichen sind und was sie wollen.",
+     "Entwickeln Sie den Konflikt und die Gegner der Gruppe.",
+     "Verbessern Sie das Ende, um eine Pointe oder Entscheidung zu haben, die nachwirkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 310.1
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "gesamt": 4.59,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Diese Fotos... ich kenne sie nicht.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion ist zu schwach für die Situation. Ein Foto, das man nicht kennt, ist nicht unbedingt 'aufgeregt'.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Das ist voll unheimlich.",
+      "kriterium": "dialog",
+      "problem": "Der Satz ist klischeehaft und wenig originell. Nex' Sprache wirkt unpassend für einen 17-Jährigen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Wir müssen da hin!",
+      "kriterium": "logik",
+      "problem": "Die Entscheidung, ohne weitere Informationen oder Planung zu handeln, ist unlogisch und widerspricht Can's vorheriger Warnung.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Und dann steht sie da, mit zerrissenen Kleidern und Angst in den Augen.",
+      "kriterium": "straffheit",
+      "problem": "Die Erzähler-Einmischung ist unnötig und unterbricht den Fluss der Geschichte. Es ist eine 'Show, don't tell'-Situation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Nein, Bruder, die dauern zu lange.",
+      "kriterium": "figuren",
+      "problem": "Nex' Impulsivität und die Ablehnung der Polizei wirken unlogisch und unrealistisch. Die Polizei ist oft die beste Option.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Ja, aber was bringt das?",
+      "kriterium": "dialog",
+      "problem": "Mias Frage ist passiv und wenig hilfreich. Sie sollte aktiver an der Lösung mitwirken.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Was wird die Gruppe als Nächstes tun?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist ein billiger Cliffhanger und kein befriedigendes Ende. Es ist ein Standard-TikTok-Outro, das hier fehl am Platz wirkt.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet Fotos von sich, die sie nicht kennt, und die Gruppe beschließt, den Ort auf den Fotos aufzusuchen.",
+     "wer_ist_verantwortlich": "Unklar. Jemand hat die Fotos gemacht und versteckt eine Kamera.",
+     "motiv": "Unklar. Der Motiv des Fotografen ist unbekannt.",
+     "wendung": "Mia entdeckt die Fotos, die sie nicht kennt, und die Adresse auf den Koordinaten führt zu einem unbekannten Ort.",
+     "offene_fragen": [
+      "Wer ist Lena und warum ist sie verschwunden?",
+      "Wer hat die Fotos gemacht und warum?",
+      "Was ist mit Lena passiert?",
+      "Wer sind die 'Leute', gegen die Nex kämpfen will?",
+      "Wer sind die 'Freunde', die Nex um Hilfe bittet?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt verstörende Fotos von sich, die sie nicht kennt. Die Gruppe beschließt, den Ort auf den Koordinaten aufzusuchen, um herauszufinden, wer die Fotos gemacht hat und was mit Lenas Verbleiben zusammenhängt. Sie planen, die Situation zu dokumentieren und Verstärkung zu holen, um Lena zu retten.",
+    "anweisungen": [
+     "Zeile 2: Ändere Mias Reaktion auf die Fotos. Statt 'aufgeregt' könnte sie besorgt, verängstigt oder verwirrt sein.",
+     "Zeile 6: Überarbeite Nex' Dialog, um ihn authentischer und weniger klischeehaft zu gestalten.",
+     "Zeile 8: Füge eine Überlegung hinzu, warum sie *nicht* einfach zur Polizei gehen. Das macht Nex' Entscheidung, selbst zu handeln, glaubwürdiger.",
+     "Zeile 12: Entferne die Erzähler-Einmischung und zeige Lenas Zustand durch die Reaktion der Gruppe.",
+     "Zeile 17: Gib Nex einen stärkeren Grund, die Polizei abzulehnen (z.B. frühere schlechten Erfahrungen).",
+     "Zeile 21: Gib Mia eine aktivere Rolle. Lass sie vorschlagen, wie das Handy helfen kann.",
+     "Zeile 31: Ersetze das Outro durch einen Cliffhanger, der die Geschichte vorantreibt, z.B. 'Als sie den Ort erreichten, sahen sie...'."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 521.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.59",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Ich kann sie nicht einfach im Stich lassen.",
+    "kriterium": "dialog",
+    "problem": "Mia sagt, sie kann ihre Schwester nicht im Stich lassen, aber es ist unklar, warum sie das tut.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Natürlich bin ich sicher! Sieht sie etwa aus wie eine Fremde?",
+    "kriterium": "logik",
+    "problem": "Mia ist sich sicher, dass die Person auf den Fotos ihre Schwester ist, aber es gibt keine Beweise dafür.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Gegen wen? Wer sind diese Leute?",
+    "kriterium": "konflikt",
+    "problem": "Es gibt keinen klaren Konflikt oder Gegner in der Geschichte.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Diese Fotos... ich kenne sie nicht.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion ist zu schwach für die Situation. Ein Foto, das man nicht kennt, ist nicht unbedingt 'aufgeregt'.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Das ist voll unheimlich.",
+    "kriterium": "dialog",
+    "problem": "Der Satz ist klischeehaft und wenig originell. Nex' Sprache wirkt unpassend für einen 17-Jährigen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Wir müssen da hin!",
+    "kriterium": "logik",
+    "problem": "Die Entscheidung, ohne weitere Informationen oder Planung zu handeln, ist unlogisch und widerspricht Can's vorheriger Warnung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Und dann steht sie da, mit zerrissenen Kleidern und Angst in den Augen.",
+    "kriterium": "straffheit",
+    "problem": "Die Erzähler-Einmischung ist unnötig und unterbricht den Fluss der Geschichte. Es ist eine 'Show, don't tell'-Situation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Nein, Bruder, die dauern zu lange.",
+    "kriterium": "figuren",
+    "problem": "Nex' Impulsivität und die Ablehnung der Polizei wirken unlogisch und unrealistisch. Die Polizei ist oft die beste Option.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Ja, aber was bringt das?",
+    "kriterium": "dialog",
+    "problem": "Mias Frage ist passiv und wenig hilfreich. Sie sollte aktiver an der Lösung mitwirken.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Was wird die Gruppe als Nächstes tun?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist ein billiger Cliffhanger und kein befriedigendes Ende. Es ist ein Standard-TikTok-Outro, das hier fehl am Platz wirkt.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet Fotos von sich, die sie nicht kennt, und die Gruppe beschließt, den Ort auf den Fotos aufzusuchen.",
+   "wer_ist_verantwortlich": "Unklar. Jemand hat die Fotos gemacht und versteckt eine Kamera.",
+   "motiv": "Unklar. Der Motiv des Fotografen ist unbekannt.",
+   "wendung": "Mia entdeckt die Fotos, die sie nicht kennt, und die Adresse auf den Koordinaten führt zu einem unbekannten Ort.",
+   "offene_fragen": [
+    "Wer ist Lena und warum ist sie verschwunden?",
+    "Wer hat die Fotos gemacht und warum?",
+    "Was ist mit Lena passiert?",
+    "Wer sind die 'Leute', gegen die Nex kämpfen will?",
+    "Wer sind die 'Freunde', die Nex um Hilfe bittet?"
+   ]
+  },
+  "zusammenfassung": "Mia entdeckt verstörende Fotos von sich, die sie nicht kennt. Die Gruppe beschließt, den Ort auf den Koordinaten aufzusuchen, um herauszufinden, wer die Fotos gemacht hat und was mit Lenas Verbleiben zusammenhängt. Sie planen, die Situation zu dokumentieren und Verstärkung zu holen, um Lena zu retten.",
+  "anweisungen": [
+   "Klären Sie, wer die Fotos gemacht hat und warum.",
+   "Geben Sie mehr Informationen über Lena und ihre Beziehung zu Mia.",
+   "Erklären Sie, wer die Verantwortlichen sind und was sie wollen.",
+   "Entwickeln Sie den Konflikt und die Gegner der Gruppe.",
+   "Verbessern Sie das Ende, um eine Pointe oder Entscheidung zu haben, die nachwirkt.",
+   "Zeile 2: Ändere Mias Reaktion auf die Fotos. Statt 'aufgeregt' könnte sie besorgt, verängstigt oder verwirrt sein.",
+   "Zeile 6: Überarbeite Nex' Dialog, um ihn authentischer und weniger klischeehaft zu gestalten.",
+   "Zeile 8: Füge eine Überlegung hinzu, warum sie *nicht* einfach zur Polizei gehen. Das macht Nex' Entscheidung, selbst zu handeln, glaubwürdiger.",
+   "Zeile 12: Entferne die Erzähler-Einmischung und zeige Lenas Zustand durch die Reaktion der Gruppe.",
+   "Zeile 17: Gib Nex einen stärkeren Grund, die Polizei abzulehnen (z.B. frühere schlechten Erfahrungen).",
+   "Zeile 21: Gib Mia eine aktivere Rolle. Lass sie vorschlagen, wie das Handy helfen kann.",
+   "Zeile 31: Ersetze das Outro durch einen Cliffhanger, der die Geschichte vorantreibt, z.B. 'Als sie den Ort erreichten, sahen sie...'."
+  ]
+ },
+ "werkstatt_lauf": "15"
+}

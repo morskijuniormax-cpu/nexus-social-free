@@ -1,0 +1,848 @@
+{
+ "saetze": [
+  "Lina, heute erfüll ich deinen größten Wunsch! – Deine Zukunfts-Lina",
+  "Das ist echt weird, Lina!",
+  "Zukunfts-Lina? Was soll das denn?",
+  "Die will dich verarschen. Wer macht denn so was?",
+  "Vielleicht ist das ein Hacker?",
+  "Chill mal.",
+  "Ey, die schreibt jetzt, Lina wird Schulsprecher. Das ist doch krank!",
+  "Die Nachrichten kommen immer, wenn Can in der Nähe ist.",
+  "Bruder, du warst es, oder?",
+  "Ich wusste, dass du wegen der Abschlussfeier sauer bist. Ich wollte dich nur ein bisschen aufmuntern, Lina.",
+  "Ohne Spaß jetzt?",
+  "Ey, Can, das war nicht cool. Lina hätte richtig Angst kriegen können!",
+  "Ich dachte, ein bisschen Spaß könnte nicht schaden.",
+  "Und ich dachte schon, ich müsste einen Code knacken oder so!",
+  "Ja, ja, schon gut. Aber das nächste Mal frag erst mal, okay?",
+  "Können wir das nicht nochmal machen? Mit Zukunfts-Robin?",
+  "Bruder, hör zu. Das war ein einmaliger Deal.",
+  "Genau, und wir sind auch nicht alle verrückt wie du, Robin.",
+  "Ja, und ich dachte, ich muss einen Stalker jagen.",
+  "Vielleicht sollten wir alle mal so was machen. Zukunfts-Robin klingt doch gut, oder?",
+  "Bruder, du bist unmöglich. Das war ein einmaliger Deal.",
+  "Genau, und es war meine Idee. Nicht eure.",
+  "Ja! Und wir bestellen Pizza!",
+  "Wer würde so etwas für einen Freund tun? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "nex",
+  "can",
+  "robin",
+  "nex",
+  "can",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "nex",
+  "robin",
+  "nex",
+  "can",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "lachend",
+  "lachend",
+  "aufgeregt",
+  "lachend",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Zukunfts-Lina",
+  "Stalker",
+  "Schulsprecher",
+  "Abschlussfeier",
+  "aufmuntern",
+  "Can",
+  "Lina",
+  "Jugendzimmer"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#ZukunftsLina",
+  "#Abschlussfeier",
+  "#Stalker",
+  "#Can",
+  "#Lina",
+  "#Jugendzimmer",
+  "#Schulhof"
+ ],
+ "titel": "Zukunfts-Lina? Echt jetzt?",
+ "stimmung": "lustig",
+ "beschreibung": "Linas Handy zeigt plötzlich Nachrichten von einer \"Zukunfts-Lina\". Die Gruppe findet heraus, dass Can die Nachrichten geschickt hat, um Lina aufzuheitern.",
+ "pruef_fehler": [
+  "zu kurz: 209 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 209,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "can"
+ ],
+ "idee": "Linas Handy zeigt plötzlich Nachrichten von einer \"Zukunfts-Lina\", die behauptet, dass heute der Tag ist, an dem Linas größter Wunsch in Erfüllung geht - doch die Botschaften werden immer absurdere.",
+ "kategorie": "Lustig und absurd",
+ "plan": "WAHRHEIT: Can hat heimlich Linas Handy gehackt, um sie aus ihrer Depression wegen ihrer ungewollten Einladung zur Abschlussfeier zu retten, indem er sie mit absurd-falschen \"Zukunfts-Lina\"-Nachrichten aufheitern will.\n\nMOTIVE:\n- Nex: Will Lina helfen und denkt, sie hat einen Stalker.\n- Robin: Ist begeistert von der \"Zukunfts-Lina\" und will unbedingt helfen, den Code zu knacken.\n- Can: Will Lina helfen, aber auf seine eigene, etwas übertriebene Art.\n- Lina: Ist erst verwirrt, dann begeistert von den Nachrichten und will herausfinden, wer sie schickt.\n\nHOOK: \"Lina, heute erfüll ich deinen größten Wunsch! – Deine Zukunfts-Lina\"\n\nKONFLIKT: Lina will wissen, wer die Nachrichten schickt und was ihr größter Wunsch ist. Nex will den \"Stalker\" stoppen, Robin will das Rätsel lösen und Can will Lina helfen.\n\nHINWEISE:\n- Can sagt: \"Manchmal muss man extreme Maßnahmen ergreifen, um jemandem zu helfen.\"\n- Robin bemerkt: \"Die Nachrichten kommen immer, wenn Can in der Nähe ist.\"\n\nFALSCHE_FAEHRTE: Die Gruppe verdächtigt zuerst Robin, weil er neugierig und leichtgläubig ist und die Nachrichten anfangs für echt hält.\n\nESKALATION: Die Nachrichten werden immer absurdere, z.B. \"Dein größter Wunsch ist es, ein Einhorn zu reiten!\" und \"Du wirst heute zum Schulsprecher gewählt!\". Lina wird immer aufgeregter, Nex will den \"Stalker\" zur Rede stellen und Robin ist völlig verwirrt.\n\nWENDUNG: Can gibt zu, dass er die Nachrichten geschickt hat, um Lina aufzuheitern.\n\nAUFLOESUNG: Can: \"Ich wusste, dass du wegen der Abschlussfeier sauer bist. Ich wollte dich einfach aufheitern.\"\n\nENDE: Lina lacht und sagt: \"Das war das Beste, was mir seit langem passiert ist. Danke, Can!\" Die Gruppe lacht und Can wird rot.\n\nSTIMMUNG: lustig\n\nORTE: jugendzimmer, schulhof",
+ "id": "e831031ddb",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ich wollte dich einfach aufheitern.",
+     "kriterium": "logik",
+     "problem": "Cans Motiv ist unklar und nicht nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Und was ist mit den Einhorn-Nachrichten?",
+     "kriterium": "logik",
+     "problem": "Es wird nicht erklärt, warum Can Einhorn-Nachrichten schickt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Das war ein einmaliger Deal.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt zu förmlich für eine Jugendsprache.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex und Robin erhalten Zukunftsnachrichten von Lina, die Can geschickt hat.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "um Nex aufzumuntern",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und Robin erhalten mysteriöse Nachrichten von einer 'Zukunfts-Lina', die sie beunruhigen. Can gibt zu, dass er dahintersteckt, um Nex aufzumuntern. Nex ist wütend, aber Robin findet es lustig und will auch Zukunfts-Nachrichten.",
+   "anweisungen": [
+    "Erkläre Cans Motiv klarer und nachvollziehbarer.",
+    "Klarstellen, warum Can Einhorn-Nachrichten schickt.",
+    "Anpassen des Dialogs, um Jugendsprache besser widerzuspiegeln.",
+    "Hinzufügen einer überraschenden Wendung, um die Geschichte interessanter zu gestalten.",
+    "Entwickeln des Konflikts zwischen Nex und Can, um ihn packender zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 388.9
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.41,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das klingt nach Stalker.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Reaktion wirkt übertrieben und unpassend für den Kontext.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Vielleicht ist es eine geheime Organisation!",
+     "Kriterium": "logik",
+     "Problem": "Die Idee einer geheimen Organisation ist für eine 75-Sekunden-TikTok-Geschichte zu weit hergeholt und lenkt ab.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Die will dich verarschen.",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist stellenweise zu direkt und wenig natürlich. Nex' Sätze wirken oft wie Erklärungen statt wie Gespräche.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Manchmal muss man extreme Maßnahmen ergreifen.",
+     "Kriterium": "logik",
+     "Problem": "Cans Rechtfertigung für seine Handlung ist schwach und unlogisch. Es ist keine 'extreme Maßnahme', Lina eine falsche Prophezeiung zu schicken.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Und was ist mit den Einhorn-Nachrichten?",
+     "Kriterium": "straffheit",
+     "Problem": "Die Einhorn-Nachrichten sind ein unnötiger Nebenaspekt, der die Geschichte verlangsamt und verwirrt. Sie tragen nicht zur Handlung bei.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Können wir das nicht nochmal machen?",
+     "Kriterium": "figuren",
+     "Problem": "Robins Begeisterung für die Sache wirkt unaufrichtig und unpassend nach der Aufklärung.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina erhält Nachrichten von ihrer 'Zukunfts-Lina', die ihr prophezeit, Schulsprecherin zu werden, und die Freunde versuchen herauszufinden, wer dahinter steckt.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Lina aufheitern, weil sie sauer wegen der Abschlussfeier ist.",
+    "wendung": "Die Nachrichten stammen von Can, der sie als Scherz verschickt hat.",
+    "offene_fragen": [
+     "Warum ist Lina sauer wegen der Abschlussfeier?",
+     "Was genau steht in den Nachrichten von 'Zukunfts-Lina'?"
+    ]
+   },
+   "zusammenfassung": "Lina erhält mysteriöse Nachrichten von ihrer 'Zukunfts-Lina', die ihr prophezeit, Schulsprecherin zu werden. Nex und Robin vermuten einen Stalker oder eine Verschwörung, während Can gesteht, die Nachrichten geschickt zu haben, um Lina aufzuheitern. Am Ende teilen sie sich die Nachrichten von Can, und die Freunde lachen darüber.",
+   "anweisungen": [
+    "Zeile 2: Nex' Reaktion auf die Nachricht von 'Zukunfts-Lina' entschärfen. Statt 'Digga, das klingt nach Stalker' etwas wie 'Das ist echt weird, Lina!'",
+    "Zeile 5: Die Idee der 'geheimen Organisation' komplett streichen. Es ist eine Ablenkung.",
+    "Zeile 7: Den Dialog zwischen Nex und Robin etwas natürlicher gestalten. Weniger Erklärungen, mehr spontane Reaktionen.",
+    "Zeile 14: Cans Rechtfertigung für seine Handlung überarbeiten. Statt 'Manchmal muss man extreme Maßnahmen ergreifen' etwas wie 'Ich wollte dich nur ein bisschen aufmuntern, Lina.'",
+    "Zeile 16: Die Einhorn-Nachrichten komplett entfernen. Sie sind unnötig und lenken ab.",
+    "Zeile 20: Robins Begeisterung für ein erneutes 'Zukunfts-Robin' reduzieren oder ganz streichen. Es wirkt unpassend."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 576.2
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 209 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lina, heute erfüll ich deinen größten Wunsch! – Deine Zukunfts-Lina",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und gibt keinen Grund, weiterzuschauen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ohne Spaß jetzt?",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige und ist unnötig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Ja! Und wir bestellen Pizza!",
+     "kriterium": "ende",
+     "problem": "Dieser Satz ist ein unnötiger Abschluss und gibt der Geschichte keine Pointe.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex und Robin erhalten mysteriöse Nachrichten von einer 'Zukunfts-Lina', die Robin zum Schulsprecher machen will.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Robin aufmuntern",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und Robin erhalten mysteriöse Nachrichten von einer 'Zukunfts-Lina', die Robin zum Schulsprecher machen will. Sie verdächtigen zunächst einen Hacker oder sogar Can. Als Can gesteht, dass er die Nachrichten geschickt hat, um Robin aufzumuntern, sind Nex und Robin zunächst sauer, aber am Ende lachen sie darüber und Robin schlägt vor, es mit 'Zukunfts-Robin' zu machen.",
+   "anweisungen": [
+    "Verändere die Einleitung, um den Zuschauer neugierig zu machen.",
+    "Arbeite an den Dialogen, um sie realistischer zu gestalten.",
+    "Finde eine bessere Pointe für das Ende der Geschichte.",
+    "Klarere Motivationen für die Handlungen der Figuren geben.",
+    "Erkläre, warum Can Robin aufmuntern will, indem er ihm falsche Nachrichten schickt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 418.8
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 209 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Das ist echt weird, Lina!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und wenig natürlich. Die Reaktion wirkt übertrieben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Die will dich verarschen.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex' Reaktion ist klischeehaft.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ey, die schreibt jetzt, Lina wird Schulsprecher.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt ist schwach und unklar. Warum ist Nex sauer, dass Lina Schulsprecherin wird?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Die Nachrichten kommen immer, wenn Can in der Nähe ist.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage ist ohne Kontext unlogisch. Warum sollte es einen Zusammenhang geben?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich dachte, ein bisschen Spaß könnte nicht schaden.",
+     "kriterium": "figuren",
+     "problem": "Cans Begründung wirkt schwach und wenig überzeugend. Seine Handlung ist nicht angemessen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Können wir das nicht nochmal machen?",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und lenkt von der Handlung ab. Sie trägt nichts zur Geschichte bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Ja, und ich dachte, ich muss einen Stalker jagen.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist übertrieben und unpassend. Sie wirkt albern und wenig glaubwürdig.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine Nachricht von 'Zukunfts-Lina' taucht auf und kündigt an, dass Lina Schulsprecherin wird.",
+    "wer_ist_verantwortlich": "Can hat die Nachrichten verfasst.",
+    "motiv": "Can wollte Nex aufmuntern, weil Nex sauer wegen der Abschlussfeier war.",
+    "wendung": "Can gesteht, die Nachrichten als Streich verfasst zu haben.",
+    "offene_fragen": [
+     "Warum ist Nex sauer wegen der Abschlussfeier?",
+     "Was genau ist der Streit zwischen Nex und Lina?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Robin und Can erleben eine bizarre Situation, als eine Nachricht von einer angeblichen 'Zukunfts-Lina' auftaucht, die ihnen zukünftige Ereignisse vorhersagt. Can gesteht, die Nachrichten als Streich verfasst zu haben, um Nex wegen eines Streits um die Abschlussfeier aufzumuntern. Robin ist begeistert von der Idee, zukünftige Versionen ihrer selbst zu kontaktieren, und die Gruppe beschließt, den Vorfall zu vergessen und Pizza zu bestellen.",
+   "anweisungen": [
+    "Zeile 7: Ersetze \"Lina wird Schulsprecher\" durch eine spezifischere, überraschendere Vorhersage, die Nex wirklich beunruhigt.",
+    "Zeile 8: Entferne diese Zeile. Sie ist unlogisch und lenkt ab.",
+    "Zeile 13: Gib Can eine stärkere, nachvollziehbarere Motivation für seinen Streich. Erkläre, warum er Nex aufmuntern wollte.",
+    "Zeile 18: Formuliere die Aussage um, um sie weniger albern und übertrieben zu gestalten. Lass Nex' Reaktion subtiler sein.",
+    "Zeile 20: Robin's Begeisterung wirkt unpassend. Reduziere diese Zeile oder gib ihm einen konkreteren Grund für seine Begeisterung.",
+    "Füge eine kurze Szene hinzu, die den Konflikt um die Abschlussfeier andeutet, um Nex' Reaktion auf die Nachrichten zu erklären."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 637.1
+  }
+ ],
+ "dauer_s": 2638.8,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 357.6,
+  "plan_s": 529.2,
+  "dialog_s": 802.9,
+  "lektorat_s": 519.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1450.9,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 3.5,
+   "wendung": 5.0,
+   "ende": 5.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.96,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 209 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lina, heute erfüll ich deinen größten Wunsch! – Deine Zukunfts-Lina",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist langweilig und gibt keinen Grund, weiterzuschauen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ohne Spaß jetzt?",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige und ist unnötig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Ja! Und wir bestellen Pizza!",
+      "kriterium": "ende",
+      "problem": "Dieser Satz ist ein unnötiger Abschluss und gibt der Geschichte keine Pointe.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex und Robin erhalten mysteriöse Nachrichten von einer 'Zukunfts-Lina', die Robin zum Schulsprecher machen will.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can wollte Robin aufmuntern",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex und Robin erhalten mysteriöse Nachrichten von einer 'Zukunfts-Lina', die Robin zum Schulsprecher machen will. Sie verdächtigen zunächst einen Hacker oder sogar Can. Als Can gesteht, dass er die Nachrichten geschickt hat, um Robin aufzumuntern, sind Nex und Robin zunächst sauer, aber am Ende lachen sie darüber und Robin schlägt vor, es mit 'Zukunfts-Robin' zu machen.",
+    "anweisungen": [
+     "Verändere die Einleitung, um den Zuschauer neugierig zu machen.",
+     "Arbeite an den Dialogen, um sie realistischer zu gestalten.",
+     "Finde eine bessere Pointe für das Ende der Geschichte.",
+     "Klarere Motivationen für die Handlungen der Figuren geben.",
+     "Erkläre, warum Can Robin aufmuntern will, indem er ihm falsche Nachrichten schickt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 418.8
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 209 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Das ist echt weird, Lina!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und wenig natürlich. Die Reaktion wirkt übertrieben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Die will dich verarschen.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex' Reaktion ist klischeehaft.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Ey, die schreibt jetzt, Lina wird Schulsprecher.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt ist schwach und unklar. Warum ist Nex sauer, dass Lina Schulsprecherin wird?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Die Nachrichten kommen immer, wenn Can in der Nähe ist.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage ist ohne Kontext unlogisch. Warum sollte es einen Zusammenhang geben?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich dachte, ein bisschen Spaß könnte nicht schaden.",
+      "kriterium": "figuren",
+      "problem": "Cans Begründung wirkt schwach und wenig überzeugend. Seine Handlung ist nicht angemessen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Können wir das nicht nochmal machen?",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und lenkt von der Handlung ab. Sie trägt nichts zur Geschichte bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Ja, und ich dachte, ich muss einen Stalker jagen.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist übertrieben und unpassend. Sie wirkt albern und wenig glaubwürdig.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Eine Nachricht von 'Zukunfts-Lina' taucht auf und kündigt an, dass Lina Schulsprecherin wird.",
+     "wer_ist_verantwortlich": "Can hat die Nachrichten verfasst.",
+     "motiv": "Can wollte Nex aufmuntern, weil Nex sauer wegen der Abschlussfeier war.",
+     "wendung": "Can gesteht, die Nachrichten als Streich verfasst zu haben.",
+     "offene_fragen": [
+      "Warum ist Nex sauer wegen der Abschlussfeier?",
+      "Was genau ist der Streit zwischen Nex und Lina?"
+     ]
+    },
+    "zusammenfassung": "Die Freunde Nex, Robin und Can erleben eine bizarre Situation, als eine Nachricht von einer angeblichen 'Zukunfts-Lina' auftaucht, die ihnen zukünftige Ereignisse vorhersagt. Can gesteht, die Nachrichten als Streich verfasst zu haben, um Nex wegen eines Streits um die Abschlussfeier aufzumuntern. Robin ist begeistert von der Idee, zukünftige Versionen ihrer selbst zu kontaktieren, und die Gruppe beschließt, den Vorfall zu vergessen und Pizza zu bestellen.",
+    "anweisungen": [
+     "Zeile 7: Ersetze \"Lina wird Schulsprecher\" durch eine spezifischere, überraschendere Vorhersage, die Nex wirklich beunruhigt.",
+     "Zeile 8: Entferne diese Zeile. Sie ist unlogisch und lenkt ab.",
+     "Zeile 13: Gib Can eine stärkere, nachvollziehbarere Motivation für seinen Streich. Erkläre, warum er Nex aufmuntern wollte.",
+     "Zeile 18: Formuliere die Aussage um, um sie weniger albern und übertrieben zu gestalten. Lass Nex' Reaktion subtiler sein.",
+     "Zeile 20: Robin's Begeisterung wirkt unpassend. Reduziere diese Zeile oder gib ihm einen konkreteren Grund für seine Begeisterung.",
+     "Füge eine kurze Szene hinzu, die den Konflikt um die Abschlussfeier andeutet, um Nex' Reaktion auf die Nachrichten zu erklären."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 637.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.12",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [
+   "zu kurz: 209 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lina, heute erfüll ich deinen größten Wunsch! – Deine Zukunfts-Lina",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist langweilig und gibt keinen Grund, weiterzuschauen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ohne Spaß jetzt?",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige und ist unnötig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Ja! Und wir bestellen Pizza!",
+    "kriterium": "ende",
+    "problem": "Dieser Satz ist ein unnötiger Abschluss und gibt der Geschichte keine Pointe.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Das ist echt weird, Lina!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und wenig natürlich. Die Reaktion wirkt übertrieben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Die will dich verarschen.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex' Reaktion ist klischeehaft.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Ey, die schreibt jetzt, Lina wird Schulsprecher.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt ist schwach und unklar. Warum ist Nex sauer, dass Lina Schulsprecherin wird?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Die Nachrichten kommen immer, wenn Can in der Nähe ist.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage ist ohne Kontext unlogisch. Warum sollte es einen Zusammenhang geben?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich dachte, ein bisschen Spaß könnte nicht schaden.",
+    "kriterium": "figuren",
+    "problem": "Cans Begründung wirkt schwach und wenig überzeugend. Seine Handlung ist nicht angemessen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Können wir das nicht nochmal machen?",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und lenkt von der Handlung ab. Sie trägt nichts zur Geschichte bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Ja, und ich dachte, ich muss einen Stalker jagen.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist übertrieben und unpassend. Sie wirkt albern und wenig glaubwürdig.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Eine Nachricht von 'Zukunfts-Lina' taucht auf und kündigt an, dass Lina Schulsprecherin wird.",
+   "wer_ist_verantwortlich": "Can hat die Nachrichten verfasst.",
+   "motiv": "Can wollte Nex aufmuntern, weil Nex sauer wegen der Abschlussfeier war.",
+   "wendung": "Can gesteht, die Nachrichten als Streich verfasst zu haben.",
+   "offene_fragen": [
+    "Warum ist Nex sauer wegen der Abschlussfeier?",
+    "Was genau ist der Streit zwischen Nex und Lina?"
+   ]
+  },
+  "zusammenfassung": "Die Freunde Nex, Robin und Can erleben eine bizarre Situation, als eine Nachricht von einer angeblichen 'Zukunfts-Lina' auftaucht, die ihnen zukünftige Ereignisse vorhersagt. Can gesteht, die Nachrichten als Streich verfasst zu haben, um Nex wegen eines Streits um die Abschlussfeier aufzumuntern. Robin ist begeistert von der Idee, zukünftige Versionen ihrer selbst zu kontaktieren, und die Gruppe beschließt, den Vorfall zu vergessen und Pizza zu bestellen.",
+  "anweisungen": [
+   "Verändere die Einleitung, um den Zuschauer neugierig zu machen.",
+   "Arbeite an den Dialogen, um sie realistischer zu gestalten.",
+   "Finde eine bessere Pointe für das Ende der Geschichte.",
+   "Klarere Motivationen für die Handlungen der Figuren geben.",
+   "Erkläre, warum Can Robin aufmuntern will, indem er ihm falsche Nachrichten schickt.",
+   "Zeile 7: Ersetze \"Lina wird Schulsprecher\" durch eine spezifischere, überraschendere Vorhersage, die Nex wirklich beunruhigt.",
+   "Zeile 8: Entferne diese Zeile. Sie ist unlogisch und lenkt ab.",
+   "Zeile 13: Gib Can eine stärkere, nachvollziehbarere Motivation für seinen Streich. Erkläre, warum er Nex aufmuntern wollte.",
+   "Zeile 18: Formuliere die Aussage um, um sie weniger albern und übertrieben zu gestalten. Lass Nex' Reaktion subtiler sein.",
+   "Zeile 20: Robin's Begeisterung wirkt unpassend. Reduziere diese Zeile oder gib ihm einen konkreteren Grund für seine Begeisterung.",
+   "Füge eine kurze Szene hinzu, die den Konflikt um die Abschlussfeier andeutet, um Nex' Reaktion auf die Nachrichten zu erklären."
+  ]
+ },
+ "werkstatt_lauf": "15"
+}
