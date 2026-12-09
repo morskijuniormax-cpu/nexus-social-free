@@ -1,0 +1,689 @@
+{
+ "saetze": [
+  "Mia findet einen Brief mit ihrem Namen – doch die Schrift ist nicht ihre.",
+  "Wo kommt der her? Die Schrift sieht aus wie von Oma, aber die ist vor Jahren gestorben.",
+  "Warum ist der Brief überhaupt im Keller? Das ist doch komisch, Digga.",
+  "Lass uns mal reinschauen.",
+  "Der ist verschlossen. Und er ist an mich adressiert.",
+  "Bruder, wir müssen ihn aufmachen! Vielleicht ist es ein Erbe oder so.",
+  "Aber... was, wenn es etwas Schlimmes ist?",
+  "Dann wissen wir es wenigstens.",
+  "Okay, mach ihn auf.",
+  "Wallah, das ist ja krass! Der ist von einer Adoptionsagentur.",
+  "Safe. Das erklärt die Schrift.",
+  "Adoption? Was bedeutet das?",
+  "Bruder, deine Eltern haben dich adoptiert! Das ist doch megacool!",
+  "Warum haben sie es mir nie gesagt?",
+  "Vielleicht gibt es eine gute Erklärung.",
+  "Ich muss mit ihnen reden.",
+  "Mama, Papa, ich muss euch was fragen. Was bedeutet dieser Brief?",
+  "Die Wahrheit? Dass ich adoptiert bin?",
+  "Warum habt ihr es mir nie gesagt?",
+  "Ich brauche Zeit.",
+  "Bruder, hör zu. Deine Eltern lieben dich. Das ist das Wichtigste.",
+  "Chill. Gib ihnen eine Chance.",
+  "Okay.",
+  "Digga, deine Eltern hätten es dir einfach sagen müssen! Das ist doch scheiße.",
+  "Nex, bitte. Das macht es nicht besser.",
+  "Bruder, reg dich ab. Mia braucht jetzt unsere Unterstützung.",
+  "Und was ist mit der Wahrheit? Sie haben sie jahrelang angelogen!",
+  "Nex, bitte. Ich kann jetzt nicht auch noch Streit mit euch haben.",
+  "Chill, Nex. Mia weiß, was sie tut.",
+  "Ich brauche Zeit, um das zu verarbeiten. Allein.",
+  "Was hättet ihr an Mias Stelle getan? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "mia",
+  "mia",
+  "mia",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "wütend",
+  "traurig",
+  "neutral",
+  "wütend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Adoption",
+  "Geheimnis",
+  "Familie",
+  "Wahrheit",
+  "Kellermystery"
+ ],
+ "hashtags": [
+  "#Adoption",
+  "#Geheimnis",
+  "#Familie",
+  "#Wahrheit",
+  "#Kellermystery",
+  "#Emotionen",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Mias Geheimnis im Keller",
+ "stimmung": "emotional",
+ "beschreibung": "Mia findet einen alten Brief und entdeckt, dass ihre Eltern vor ihrer Geburt eine Adoption geplant hatten. Eine emotionale Geschichte über Wahrheit und Familie.",
+ "pruef_fehler": [],
+ "woerter": 254,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Mia findet einen alten, verschlossenen Brief im Keller ihrer Eltern mit ihrem Namen darauf und entdeckt, dass ihre Eltern vor ihrer Geburt eine Adoption geplant hatten, die dann doch nicht zustande kam.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Mias Eltern hatten vor ihrer Geburt tatsächlich eine Adoption geplant, aber die leibliche Mutter entschied sich im letzten Moment dagegen und gab Mia den Eltern direkt. Sie wollten Mia nie verheimlichen, dass sie adoptiert ist, aber sie fanden nie den richtigen Moment, um es ihr zu sagen.\n\nMOTIVE:\n- Nex: Will Mia helfen, die Wahrheit zu finden, und gerät in Chaos, weil er zu impulsiv handelt.\n- Mia: Will wissen, wer sie wirklich ist und warum sie den Brief bekommen hat.\n- Can: Will Frieden in der Gruppe halten und Mia helfen, die Situation rational zu verstehen.\n\nHOOK: \"Mia findet einen Brief mit ihrem Namen – doch die Schrift ist nicht ihre.\"\n\nKONFLIKT: Mia will die Wahrheit über den Brief erfahren, während Nex und Can versuchen, sie zu unterstützen und gleichzeitig Chaos zu vermeiden.\n\nHINWEISE:\n- Mia: \"Die Schrift sieht aus wie von Oma, aber die ist vor Jahren gestorben.\"\n- Nex: \"Warum ist der Brief überhaupt im Keller? Das ist doch komisch.\"\n\nFALSCHE_FAEHRTE: Zuerst vermuten sie, dass es sich um ein Geheimnis aus der Vergangenheit der Großeltern handelt, vielleicht sogar ein Erbe.\n\nESKALATION: Mia konfrontiert ihre Eltern mit dem Brief, die reagieren verschlossen. Nex schlägt vor, einfach die Adresse auf dem Brief zu besuchen, um Antworten zu finden.\n\nWENDUNG: Die Adresse führt sie zu einer Adoptionsagentur. Dort erfahren sie, dass Mias Eltern vor ihrer Geburt eine Adoption geplant hatten.\n\nAUFLOESUNG: \"Mama: 'Wir wollten dir immer die Wahrheit sagen, Mia. Aber wir wussten nicht, wie.'\"\n\nENDE: Mia entscheidet sich, ihre Eltern zu verzeihen, und die Gruppe beschließt, zusammenzuhalten. Nex verspricht, in Zukunft erst nachzudenken, bevor er handelt.\n\nSTIMMUNG: emotional\n\nORTE: wohnzimmer, nacht",
+ "versuch": 1,
+ "dauer_s": 1166.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 78.1,
+  "plan_s": 234.6,
+  "dialog_s": 398.7,
+  "lektorat_s": 370.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "512ba5d983",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 14,
+     "zitat": "Warum haben sie es mir nie gesagt?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist berechtigt, aber es gibt keine Antwort darauf im Text.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Digga, deine Eltern hätten es dir einfach sagen müssen! Das ist doch scheiße.",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion ist zu emotional und passt nicht zu seinem Charakter als mutig und loyal.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "zitat": "Und was ist mit der Wahrheit? Sie haben sie jahrelang angelogen!",
+     "kriterium": "dialog",
+     "problem": "Nex' Aussage ist zu hart und passt nicht zum vorherigen Dialog.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat herausgefunden, dass sie adoptiert wurde.",
+    "wer_ist_verantwortlich": "Die Eltern von Mia",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet einen Brief, der besagt, dass sie adoptiert wurde. Sie ist traurig und verwirrt und will mit ihren Eltern darüber sprechen. Nex und Can unterstützen sie, während Nex wütend auf die Eltern ist.",
+   "anweisungen": [
+    "In Zeile 14 sollte eine Antwort auf Mias Frage gegeben werden, um den Dialog zu stärken.",
+    "In Zeile 24 sollte Nex' Reaktion angepasst werden, um zu seinem Charakter zu passen.",
+    "In Zeile 27 sollte Nex' Aussage abgemildert werden, um zum vorherigen Dialog zu passen.",
+    "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 213.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Warum ist der Brief überhaupt im Keller?",
+     "Kriterium": "logik",
+     "Problem": "Die Frage ist unnötig und lenkt ab. Es ist nicht wichtig, *wie* der Brief dort war, sondern *dass* er da ist.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Bruder, wir müssen ihn aufmachen!",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Verhalten ist unlogisch. Er handelt immer zuerst und denkt danach, aber hier ist die Handlung riskant und ohne erkennbaren Vorteil.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Digga, deine Eltern hätten es dir einfach sagen müssen!",
+     "Kriterium": "dialog",
+     "Problem": "Nex' Wutausbruch wirkt überzogen und wenig hilfreich. Es ist ein Klischee.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Ich brauche Zeit, um das zu verarbeiten.",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung oder Perspektive.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Was hättet ihr an Mias Stelle getan?",
+     "Kriterium": "straffheit",
+     "Problem": "Die Frage ist ein billiger Versuch, Interaktion zu erzwingen und lenkt von der Geschichte ab.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 13,
+     "Zitat": "Bruder, deine Eltern lieben dich.",
+     "Kriterium": "dialog",
+     "Problem": "Nex' Kommentar ist unpassend und abgedroschen. Es trivialisiert Mias Gefühle.",
+     "Schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet einen Brief, der besagt, dass sie adoptiert wurde.",
+    "wer_ist_verantwortlich": "Die Adoptionsagentur hat den Brief geschrieben; Mias Eltern haben ihn im Keller versteckt und ihr die Wahrheit verschwiegen.",
+    "motiv": "unklar (warum die Eltern es ihr nie gesagt haben, warum der Brief im Keller war)",
+    "wendung": "Die Enthüllung, dass Mia adoptiert ist.",
+    "offene_fragen": [
+     "Warum wurde Mia adoptiert?",
+     "Warum haben die Eltern es ihr nie gesagt?",
+     "Warum war der Brief im Keller?"
+    ]
+   },
+   "zusammenfassung": "Mia findet einen mysteriösen Brief, der darauf hindeutet, dass sie adoptiert wurde. Sie konfrontiert ihre Eltern mit der Wahrheit und ist emotional aufgewühlt. Die Freunde versuchen, sie zu unterstützen, aber Mia benötigt Zeit für sich, um die Situation zu verarbeiten.",
+   "anweisungen": [
+    "Zeile 3: Entferne die Frage nach dem Grund, warum der Brief im Keller ist. Konzentriere dich auf die Enthüllung.",
+    "Zeile 6: Lass Nex' Impulsivität subtiler zeigen. Er könnte sagen: 'Wir müssen das herausfinden!' statt 'Wir müssen ihn aufmachen!'",
+    "Zeile 13: Ersetze Nex' Kommentar durch etwas Empathischeres, z.B. 'Das ist echt krass, aber deine Eltern sind immer für dich da.'",
+    "Zeile 24: Reduziere Nex' Wutausbruch. Er könnte sagen: 'Das ist echt unfair, Mia.'",
+    "Zeile 30: Gib Mia eine konkretere Aussage, die Hoffnung gibt, z.B. 'Ich brauche Zeit, aber ich werde damit fertig werden.'",
+    "Zeile 31: Entferne die Frage an die Zuschauer. Das Outro ist bereits vorhanden."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 337.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 3.5,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.89,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 14,
+      "zitat": "Warum haben sie es mir nie gesagt?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist berechtigt, aber es gibt keine Antwort darauf im Text.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Digga, deine Eltern hätten es dir einfach sagen müssen! Das ist doch scheiße.",
+      "kriterium": "figuren",
+      "problem": "Nex' Reaktion ist zu emotional und passt nicht zu seinem Charakter als mutig und loyal.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "zitat": "Und was ist mit der Wahrheit? Sie haben sie jahrelang angelogen!",
+      "kriterium": "dialog",
+      "problem": "Nex' Aussage ist zu hart und passt nicht zum vorherigen Dialog.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat herausgefunden, dass sie adoptiert wurde.",
+     "wer_ist_verantwortlich": "Die Eltern von Mia",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet einen Brief, der besagt, dass sie adoptiert wurde. Sie ist traurig und verwirrt und will mit ihren Eltern darüber sprechen. Nex und Can unterstützen sie, während Nex wütend auf die Eltern ist.",
+    "anweisungen": [
+     "In Zeile 14 sollte eine Antwort auf Mias Frage gegeben werden, um den Dialog zu stärken.",
+     "In Zeile 24 sollte Nex' Reaktion angepasst werden, um zu seinem Charakter zu passen.",
+     "In Zeile 27 sollte Nex' Aussage abgemildert werden, um zum vorherigen Dialog zu passen.",
+     "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 213.5
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 3,
+      "Zitat": "Warum ist der Brief überhaupt im Keller?",
+      "Kriterium": "logik",
+      "Problem": "Die Frage ist unnötig und lenkt ab. Es ist nicht wichtig, *wie* der Brief dort war, sondern *dass* er da ist.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Bruder, wir müssen ihn aufmachen!",
+      "Kriterium": "figuren",
+      "Problem": "Nex' Verhalten ist unlogisch. Er handelt immer zuerst und denkt danach, aber hier ist die Handlung riskant und ohne erkennbaren Vorteil.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Digga, deine Eltern hätten es dir einfach sagen müssen!",
+      "Kriterium": "dialog",
+      "Problem": "Nex' Wutausbruch wirkt überzogen und wenig hilfreich. Es ist ein Klischee.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Ich brauche Zeit, um das zu verarbeiten.",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung oder Perspektive.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Was hättet ihr an Mias Stelle getan?",
+      "Kriterium": "straffheit",
+      "Problem": "Die Frage ist ein billiger Versuch, Interaktion zu erzwingen und lenkt von der Geschichte ab.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 13,
+      "Zitat": "Bruder, deine Eltern lieben dich.",
+      "Kriterium": "dialog",
+      "Problem": "Nex' Kommentar ist unpassend und abgedroschen. Es trivialisiert Mias Gefühle.",
+      "Schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet einen Brief, der besagt, dass sie adoptiert wurde.",
+     "wer_ist_verantwortlich": "Die Adoptionsagentur hat den Brief geschrieben; Mias Eltern haben ihn im Keller versteckt und ihr die Wahrheit verschwiegen.",
+     "motiv": "unklar (warum die Eltern es ihr nie gesagt haben, warum der Brief im Keller war)",
+     "wendung": "Die Enthüllung, dass Mia adoptiert ist.",
+     "offene_fragen": [
+      "Warum wurde Mia adoptiert?",
+      "Warum haben die Eltern es ihr nie gesagt?",
+      "Warum war der Brief im Keller?"
+     ]
+    },
+    "zusammenfassung": "Mia findet einen mysteriösen Brief, der darauf hindeutet, dass sie adoptiert wurde. Sie konfrontiert ihre Eltern mit der Wahrheit und ist emotional aufgewühlt. Die Freunde versuchen, sie zu unterstützen, aber Mia benötigt Zeit für sich, um die Situation zu verarbeiten.",
+    "anweisungen": [
+     "Zeile 3: Entferne die Frage nach dem Grund, warum der Brief im Keller ist. Konzentriere dich auf die Enthüllung.",
+     "Zeile 6: Lass Nex' Impulsivität subtiler zeigen. Er könnte sagen: 'Wir müssen das herausfinden!' statt 'Wir müssen ihn aufmachen!'",
+     "Zeile 13: Ersetze Nex' Kommentar durch etwas Empathischeres, z.B. 'Das ist echt krass, aber deine Eltern sind immer für dich da.'",
+     "Zeile 24: Reduziere Nex' Wutausbruch. Er könnte sagen: 'Das ist echt unfair, Mia.'",
+     "Zeile 30: Gib Mia eine konkretere Aussage, die Hoffnung gibt, z.B. 'Ich brauche Zeit, aber ich werde damit fertig werden.'",
+     "Zeile 31: Entferne die Frage an die Zuschauer. Das Outro ist bereits vorhanden."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 337.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.8",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist doch“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 14,
+    "zitat": "Warum haben sie es mir nie gesagt?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist berechtigt, aber es gibt keine Antwort darauf im Text.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Digga, deine Eltern hätten es dir einfach sagen müssen! Das ist doch scheiße.",
+    "kriterium": "figuren",
+    "problem": "Nex' Reaktion ist zu emotional und passt nicht zu seinem Charakter als mutig und loyal.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "zitat": "Und was ist mit der Wahrheit? Sie haben sie jahrelang angelogen!",
+    "kriterium": "dialog",
+    "problem": "Nex' Aussage ist zu hart und passt nicht zum vorherigen Dialog.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Warum ist der Brief überhaupt im Keller?",
+    "Kriterium": "logik",
+    "Problem": "Die Frage ist unnötig und lenkt ab. Es ist nicht wichtig, *wie* der Brief dort war, sondern *dass* er da ist.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Bruder, wir müssen ihn aufmachen!",
+    "Kriterium": "figuren",
+    "Problem": "Nex' Verhalten ist unlogisch. Er handelt immer zuerst und denkt danach, aber hier ist die Handlung riskant und ohne erkennbaren Vorteil.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Digga, deine Eltern hätten es dir einfach sagen müssen!",
+    "Kriterium": "dialog",
+    "Problem": "Nex' Wutausbruch wirkt überzogen und wenig hilfreich. Es ist ein Klischee.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Ich brauche Zeit, um das zu verarbeiten.",
+    "Kriterium": "ende",
+    "Problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung oder Perspektive.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Was hättet ihr an Mias Stelle getan?",
+    "Kriterium": "straffheit",
+    "Problem": "Die Frage ist ein billiger Versuch, Interaktion zu erzwingen und lenkt von der Geschichte ab.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet einen Brief, der besagt, dass sie adoptiert wurde.",
+   "wer_ist_verantwortlich": "Die Adoptionsagentur hat den Brief geschrieben; Mias Eltern haben ihn im Keller versteckt und ihr die Wahrheit verschwiegen.",
+   "motiv": "unklar (warum die Eltern es ihr nie gesagt haben, warum der Brief im Keller war)",
+   "wendung": "Die Enthüllung, dass Mia adoptiert ist.",
+   "offene_fragen": [
+    "Warum wurde Mia adoptiert?",
+    "Warum haben die Eltern es ihr nie gesagt?",
+    "Warum war der Brief im Keller?"
+   ]
+  },
+  "zusammenfassung": "Mia findet einen mysteriösen Brief, der darauf hindeutet, dass sie adoptiert wurde. Sie konfrontiert ihre Eltern mit der Wahrheit und ist emotional aufgewühlt. Die Freunde versuchen, sie zu unterstützen, aber Mia benötigt Zeit für sich, um die Situation zu verarbeiten.",
+  "anweisungen": [
+   "In Zeile 14 sollte eine Antwort auf Mias Frage gegeben werden, um den Dialog zu stärken.",
+   "In Zeile 24 sollte Nex' Reaktion angepasst werden, um zu seinem Charakter zu passen.",
+   "In Zeile 27 sollte Nex' Aussage abgemildert werden, um zum vorherigen Dialog zu passen.",
+   "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+   "Zeile 3: Entferne die Frage nach dem Grund, warum der Brief im Keller ist. Konzentriere dich auf die Enthüllung.",
+   "Zeile 6: Lass Nex' Impulsivität subtiler zeigen. Er könnte sagen: 'Wir müssen das herausfinden!' statt 'Wir müssen ihn aufmachen!'",
+   "Zeile 13: Ersetze Nex' Kommentar durch etwas Empathischeres, z.B. 'Das ist echt krass, aber deine Eltern sind immer für dich da.'",
+   "Zeile 24: Reduziere Nex' Wutausbruch. Er könnte sagen: 'Das ist echt unfair, Mia.'",
+   "Zeile 30: Gib Mia eine konkretere Aussage, die Hoffnung gibt, z.B. 'Ich brauche Zeit, aber ich werde damit fertig werden.'",
+   "Zeile 31: Entferne die Frage an die Zuschauer. Das Outro ist bereits vorhanden."
+  ]
+ },
+ "werkstatt_lauf": "16"
+}

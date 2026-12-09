@@ -1,0 +1,722 @@
+{
+ "saetze": [
+  "Lina erwischt Emma und Sophie beim heimlichen Zeichnen.",
+  "Digga, das wird wild.",
+  "Bruder, was ist hier los? Wer zeichnet hier heimlich?",
+  "Ehrlich jetzt? Ihr solltet reden.",
+  "Okay, Leute, chillt mal. Was ist das Problem?",
+  "Ich mein ja nur, ihr solltet mal reden.",
+  "Huzz, und ich dachte, hier geht’s um was Wildes.",
+  "Cringe.",
+  "Bruder, jetzt mal alle chillig bleiben.",
+  "Digga, bitte. Das hier ist nur peinlich.",
+  "Ihr redet aneinander vorbei.",
+  "Nein, nein, nein. Jetzt nicht ausrasten.",
+  "Wild. Einfach nur wild.",
+  "Lina, hör mal zu.",
+  "Okay, Leute, lasst uns das klären.",
+  "Endlich mal was mit Hirn.",
+  "Emma, du musst ehrlich sein.",
+  "Wer hat schon mal aus Eifersucht einen Fehler gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "trocken",
+  "aufgeregt",
+  "ruhig",
+  "aufgeregt",
+  "ruhig",
+  "lustig",
+  "trocken",
+  "aufgeregt",
+  "trocken",
+  "ruhig",
+  "aufgeregt",
+  "trocken",
+  "ruhig",
+  "aufgeregt",
+  "trocken",
+  "ruhig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Freundschaft",
+  "Kunstwettbewerb",
+  "Geheimnis",
+  "Entschuldigung",
+  "Unterstützung",
+  "Wahrheit",
+  "Zeichnen"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Eifersucht",
+  "#Kunst",
+  "#Wahrheit",
+  "#Lina",
+  "#Emma",
+  "#Sophie",
+  "#NEXUS"
+ ],
+ "titel": "Freundinnen im Zeichenstreit",
+ "stimmung": "emotional",
+ "beschreibung": "Lina ist sauer, weil Emma heimlich mit Sophie für einen Kunstwettbewerb übt. Doch die Wahrheit kommt ans Licht und zeigt, dass es um mehr geht als nur um Konkurrenz.",
+ "pruef_fehler": [
+  "zu kurz: 113 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 113,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Lina ist eifersüchtig, weil ihre beste Freundin Emma plötzlich viel Zeit mit der neuen Mitschülerin Sophie verbringt, und entdeckt zufällig, dass Sophie Emma hilft, heimlich für einen Kunstwettbewerb zu üben.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Emma hat Sophie um Hilfe gebeten, weil sie Angst hat, den Kunstwettbewerb nicht zu gewinnen und Lina zu enttäuschen, da Lina immer alles besser kann.\n\nMOTIVE:\n- Lina: Will Emmas Aufmerksamkeit zurück, fühlt sich von Sophie bedroht.\n- Emma: Will Lina nicht enttäuschen, schämt sich für ihre Zweifel.\n- Sophie: Will Emma helfen, hat selbst keine Ambitionen.\n- Nex: Will Lina unterstützen, versteht die Situation nicht ganz.\n- Kiki: Durchschaut alles, sagt aber nichts.\n- Mia: Will die Wahrheit sagen, aber niemand hört auf sie.\n\nHOOK: Lina erwischt Emma und Sophie beim heimlichen Zeichnen.\n\nKONFLIKT: Lina will Emmas Freundschaft zurück, Emma will Lina nicht verletzen. Lina fühlt sich von Sophie bedroht.\n\nHINWEISE:\n- Emma: \"Ich wollte dich nicht enttäuschen, Lina.\"\n- Sophie: \"Emma bat mich um Hilfe, ich wollte nur helfen.\"\n\nFALSCHE_FAEHRTE: Lina denkt, Sophie will Emma für sich gewinnen.\n\nESKALATION:\n- Lina konfrontiert Emma und Sophie.\n- Emma weint, Sophie ist verlegen.\n- Nex mischt sich ein und macht alles schlimmer.\n\nWENDUNG: Emma gesteht, dass sie Angst hatte, den Wettbewerb nicht zu gewinnen.\n\nAUFLOESUNG: Emma: \"Ich wollte nicht, dass du denkst, ich sei nicht gut genug, Lina.\"\n\nENDE: Lina entschuldigt sich und bietet an, gemeinsam für den Wettbewerb zu üben. Sophie ist erleichtert.\n\nSTIMMUNG: emotional\n\nORTE: klassenzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1214.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 84.5,
+  "plan_s": 221.3,
+  "dialog_s": 361.6,
+  "lektorat_s": 331.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "a43d92b7c9",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.27,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 113 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird nicht klar dargestellt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "zitat": "Ehrlich jetzt? Ihr solltet reden.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht authentisch für Teenager.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Emma, du musst ehrlich sein.",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer offenen Frage, ohne dass eine Entscheidung getroffen wurde.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina hat Emma und Sophie beim heimlichen Zeichnen erwischt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was haben Emma und Sophie gezeichnet?",
+     "Weshalb ist Lina aufgebracht?"
+    ]
+   },
+   "zusammenfassung": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen. Nex versucht zu vermitteln, aber die Mädchen reden aneinander vorbei. Mia versucht, Lina zur Vernunft zu bringen.",
+   "anweisungen": [
+    "Kläre den Konflikt zwischen Lina, Emma und Sophie.",
+    "Stelle die Motivation der Figuren klarer dar.",
+    "Arbeite an der Authentizität des Dialogs.",
+    "Finde eine stärkere Wendung oder Pointe für das Ende.",
+    "Entscheide dich für eine klare Auflösung oder einen Cliffhanger, aber nicht beides."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 185.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 2,
+    "wendung": 2,
+    "ende": 1,
+    "straffheit": 4
+   },
+   "gesamt": 3.24,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 2,
+    "wendung": 2,
+    "ende": 1,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [
+    "zu kurz: 113 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das wird wild.",
+     "Kriterium": "dialog",
+     "Problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Bruder, was ist hier los?",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholter, unnatürlicher Slang.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Okay, Leute, chillt mal.",
+     "Kriterium": "dialog",
+     "Problem": "Klischeehafter, wenig origineller Dialog.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Huzz, und ich dachte, hier geht’s um was Wildes.",
+     "Kriterium": "dialog",
+     "Problem": "Unpassender, unlogischer Kommentar. Nex wirkt hier unpassend.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Bruder, jetzt mal alle chillig bleiben.",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholung von Slang, wirkt erzwungen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Digga, bitte. Das hier ist nur peinlich.",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholung von Slang, wirkt erzwungen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Nein, nein, nein. Jetzt nicht ausrasten.",
+     "Kriterium": "dialog",
+     "Problem": "Überdramatisierte Reaktion, wenig zielführend.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Wild. Einfach nur wild.",
+     "Kriterium": "dialog",
+     "Problem": "Unpassender, unlogischer Kommentar. Kiki wirkt hier unpassend.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Okay, Leute, lasst uns das klären.",
+     "Kriterium": "dialog",
+     "Problem": "Klischeehafter, wenig origineller Dialog.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Endlich mal was mit Hirn.",
+     "Kriterium": "dialog",
+     "Problem": "Unpassender, unlogischer Kommentar. Wirkt herablassend.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Emma, du musst ehrlich sein.",
+     "Kriterium": "dialog",
+     "Problem": "Plötzlicher, unmotivierter Vorwurf.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 18,
+     "Zitat": "Folge NEXUS für mehr Storys.",
+     "Kriterium": "ende",
+     "Problem": "Das Outro ist nicht Teil der Geschichte und bricht den Fluss ab.",
+     "Schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina entdeckt Emma und Sophie beim heimlichen Zeichnen.",
+    "wer_ist_verantwortlich": "Emma und Sophie haben das Zeichnen ausgelöst, Lina hat es entdeckt.",
+    "motiv": "Eifersucht wird als Motiv genannt, aber nicht weiter ausgeführt.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was genau haben Emma und Sophie gezeichnet?",
+     "Warum haben sie heimlich gezeichnet?",
+     "Was ist die Eifersucht, die Lina erwähnt?"
+    ]
+   },
+   "zusammenfassung": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen, was zu einer hitzigen Diskussion führt. Nex versucht, die Situation zu beruhigen, während Mia die Wahrheit anspricht. Am Ende stellt sich heraus, dass Eifersucht im Spiel war.",
+   "anweisungen": [
+    "Zeile 2, 3, 9, 10: Ersetze den Slang durch natürlichere Formulierungen, die zum Charakter passen. Vermeide Wiederholungen.",
+    "Zeile 7, 13, 16: Entferne diese unpassenden Kommentare. Sie tragen nichts zur Handlung bei und wirken unlogisch.",
+    "Zeile 17: Gib Mia einen stärkeren Grund, Emma direkt anzusprechen. Baue vorher Hinweise ein.",
+    "Zeile 18: Entferne das Outro. Die Geschichte muss mit einem Cliffhanger oder einer Pointe enden, die zum Weitererzählen anregt.",
+    "Füge eine kurze Szene hinzu, die das Motiv der Eifersucht andeutet. Was genau ist passiert, das zu dieser Situation geführt hat?",
+    "Entwickle den Konflikt weiter. Was sind die Konsequenzen für Emma und Sophie, wenn ihre heimlichen Zeichnungen aufgedeckt werden?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 385.2
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.5,
+   "figuren": 5.0,
+   "konflikt": 3.0,
+   "dialog": 3.5,
+   "wendung": 2.5,
+   "ende": 2.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 3.76,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.27,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 113 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt wird nicht klar dargestellt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "zitat": "Ehrlich jetzt? Ihr solltet reden.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht authentisch für Teenager.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Emma, du musst ehrlich sein.",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer offenen Frage, ohne dass eine Entscheidung getroffen wurde.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina hat Emma und Sophie beim heimlichen Zeichnen erwischt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was haben Emma und Sophie gezeichnet?",
+      "Weshalb ist Lina aufgebracht?"
+     ]
+    },
+    "zusammenfassung": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen. Nex versucht zu vermitteln, aber die Mädchen reden aneinander vorbei. Mia versucht, Lina zur Vernunft zu bringen.",
+    "anweisungen": [
+     "Kläre den Konflikt zwischen Lina, Emma und Sophie.",
+     "Stelle die Motivation der Figuren klarer dar.",
+     "Arbeite an der Authentizität des Dialogs.",
+     "Finde eine stärkere Wendung oder Pointe für das Ende.",
+     "Entscheide dich für eine klare Auflösung oder einen Cliffhanger, aber nicht beides."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 185.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 2,
+     "wendung": 2,
+     "ende": 1,
+     "straffheit": 4
+    },
+    "gesamt": 3.24,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 2,
+     "wendung": 2,
+     "ende": 1,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [
+     "zu kurz: 113 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, das wird wild.",
+      "Kriterium": "dialog",
+      "Problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Bruder, was ist hier los?",
+      "Kriterium": "dialog",
+      "Problem": "Wiederholter, unnatürlicher Slang.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Okay, Leute, chillt mal.",
+      "Kriterium": "dialog",
+      "Problem": "Klischeehafter, wenig origineller Dialog.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Huzz, und ich dachte, hier geht’s um was Wildes.",
+      "Kriterium": "dialog",
+      "Problem": "Unpassender, unlogischer Kommentar. Nex wirkt hier unpassend.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Bruder, jetzt mal alle chillig bleiben.",
+      "Kriterium": "dialog",
+      "Problem": "Wiederholung von Slang, wirkt erzwungen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Digga, bitte. Das hier ist nur peinlich.",
+      "Kriterium": "dialog",
+      "Problem": "Wiederholung von Slang, wirkt erzwungen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Nein, nein, nein. Jetzt nicht ausrasten.",
+      "Kriterium": "dialog",
+      "Problem": "Überdramatisierte Reaktion, wenig zielführend.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Wild. Einfach nur wild.",
+      "Kriterium": "dialog",
+      "Problem": "Unpassender, unlogischer Kommentar. Kiki wirkt hier unpassend.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Okay, Leute, lasst uns das klären.",
+      "Kriterium": "dialog",
+      "Problem": "Klischeehafter, wenig origineller Dialog.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Endlich mal was mit Hirn.",
+      "Kriterium": "dialog",
+      "Problem": "Unpassender, unlogischer Kommentar. Wirkt herablassend.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Emma, du musst ehrlich sein.",
+      "Kriterium": "dialog",
+      "Problem": "Plötzlicher, unmotivierter Vorwurf.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 18,
+      "Zitat": "Folge NEXUS für mehr Storys.",
+      "Kriterium": "ende",
+      "Problem": "Das Outro ist nicht Teil der Geschichte und bricht den Fluss ab.",
+      "Schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina entdeckt Emma und Sophie beim heimlichen Zeichnen.",
+     "wer_ist_verantwortlich": "Emma und Sophie haben das Zeichnen ausgelöst, Lina hat es entdeckt.",
+     "motiv": "Eifersucht wird als Motiv genannt, aber nicht weiter ausgeführt.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was genau haben Emma und Sophie gezeichnet?",
+      "Warum haben sie heimlich gezeichnet?",
+      "Was ist die Eifersucht, die Lina erwähnt?"
+     ]
+    },
+    "zusammenfassung": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen, was zu einer hitzigen Diskussion führt. Nex versucht, die Situation zu beruhigen, während Mia die Wahrheit anspricht. Am Ende stellt sich heraus, dass Eifersucht im Spiel war.",
+    "anweisungen": [
+     "Zeile 2, 3, 9, 10: Ersetze den Slang durch natürlichere Formulierungen, die zum Charakter passen. Vermeide Wiederholungen.",
+     "Zeile 7, 13, 16: Entferne diese unpassenden Kommentare. Sie tragen nichts zur Handlung bei und wirken unlogisch.",
+     "Zeile 17: Gib Mia einen stärkeren Grund, Emma direkt anzusprechen. Baue vorher Hinweise ein.",
+     "Zeile 18: Entferne das Outro. Die Geschichte muss mit einem Cliffhanger oder einer Pointe enden, die zum Weitererzählen anregt.",
+     "Füge eine kurze Szene hinzu, die das Motiv der Eifersucht andeutet. Was genau ist passiert, das zu dieser Situation geführt hat?",
+     "Entwickle den Konflikt weiter. Was sind die Konsequenzen für Emma und Sophie, wenn ihre heimlichen Zeichnungen aufgedeckt werden?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 385.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.24",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [
+   "zu kurz: 113 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird nicht klar dargestellt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "zitat": "Ehrlich jetzt? Ihr solltet reden.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht authentisch für Teenager.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Emma, du musst ehrlich sein.",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer offenen Frage, ohne dass eine Entscheidung getroffen wurde.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, das wird wild.",
+    "Kriterium": "dialog",
+    "Problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Bruder, was ist hier los?",
+    "Kriterium": "dialog",
+    "Problem": "Wiederholter, unnatürlicher Slang.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Okay, Leute, chillt mal.",
+    "Kriterium": "dialog",
+    "Problem": "Klischeehafter, wenig origineller Dialog.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Huzz, und ich dachte, hier geht’s um was Wildes.",
+    "Kriterium": "dialog",
+    "Problem": "Unpassender, unlogischer Kommentar. Nex wirkt hier unpassend.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Bruder, jetzt mal alle chillig bleiben.",
+    "Kriterium": "dialog",
+    "Problem": "Wiederholung von Slang, wirkt erzwungen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Digga, bitte. Das hier ist nur peinlich.",
+    "Kriterium": "dialog",
+    "Problem": "Wiederholung von Slang, wirkt erzwungen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Nein, nein, nein. Jetzt nicht ausrasten.",
+    "Kriterium": "dialog",
+    "Problem": "Überdramatisierte Reaktion, wenig zielführend.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Wild. Einfach nur wild.",
+    "Kriterium": "dialog",
+    "Problem": "Unpassender, unlogischer Kommentar. Kiki wirkt hier unpassend.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Okay, Leute, lasst uns das klären.",
+    "Kriterium": "dialog",
+    "Problem": "Klischeehafter, wenig origineller Dialog.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Endlich mal was mit Hirn.",
+    "Kriterium": "dialog",
+    "Problem": "Unpassender, unlogischer Kommentar. Wirkt herablassend.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Emma, du musst ehrlich sein.",
+    "Kriterium": "dialog",
+    "Problem": "Plötzlicher, unmotivierter Vorwurf.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lina entdeckt Emma und Sophie beim heimlichen Zeichnen.",
+   "wer_ist_verantwortlich": "Emma und Sophie haben das Zeichnen ausgelöst, Lina hat es entdeckt.",
+   "motiv": "Eifersucht wird als Motiv genannt, aber nicht weiter ausgeführt.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was genau haben Emma und Sophie gezeichnet?",
+    "Warum haben sie heimlich gezeichnet?",
+    "Was ist die Eifersucht, die Lina erwähnt?"
+   ]
+  },
+  "zusammenfassung": "Lina erwischt Emma und Sophie beim heimlichen Zeichnen, was zu einer hitzigen Diskussion führt. Nex versucht, die Situation zu beruhigen, während Mia die Wahrheit anspricht. Am Ende stellt sich heraus, dass Eifersucht im Spiel war.",
+  "anweisungen": [
+   "Kläre den Konflikt zwischen Lina, Emma und Sophie.",
+   "Stelle die Motivation der Figuren klarer dar.",
+   "Arbeite an der Authentizität des Dialogs.",
+   "Finde eine stärkere Wendung oder Pointe für das Ende.",
+   "Entscheide dich für eine klare Auflösung oder einen Cliffhanger, aber nicht beides.",
+   "Zeile 2, 3, 9, 10: Ersetze den Slang durch natürlichere Formulierungen, die zum Charakter passen. Vermeide Wiederholungen.",
+   "Zeile 7, 13, 16: Entferne diese unpassenden Kommentare. Sie tragen nichts zur Handlung bei und wirken unlogisch.",
+   "Zeile 17: Gib Mia einen stärkeren Grund, Emma direkt anzusprechen. Baue vorher Hinweise ein.",
+   "Zeile 18: Entferne das Outro. Die Geschichte muss mit einem Cliffhanger oder einer Pointe enden, die zum Weitererzählen anregt.",
+   "Füge eine kurze Szene hinzu, die das Motiv der Eifersucht andeutet. Was genau ist passiert, das zu dieser Situation geführt hat?",
+   "Entwickle den Konflikt weiter. Was sind die Konsequenzen für Emma und Sophie, wenn ihre heimlichen Zeichnungen aufgedeckt werden?"
+  ]
+ },
+ "werkstatt_lauf": "16"
+}

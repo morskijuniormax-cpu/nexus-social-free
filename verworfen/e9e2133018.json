@@ -1,0 +1,640 @@
+{
+ "saetze": [
+  "Alter, Tom, du bist so was von erledigt!",
+  "Digga, was soll der Mist? Du hast betrogen?",
+  "Ich hätte nie gedacht, dass du so tief sinken würdest, Tom.",
+  "Die Videos sehen irgendwie bearbeitet aus, oder?",
+  "Bearbeitet? Die zeigen doch, wie du abgeschrieben hast!",
+  "Klar, Tom. Und ich bin der Papst.",
+  "Komm, Tom, erzähl keinen Mist. Die Beweise sind klar.",
+  "Leute, ich glaub, ich hab was gefunden. Jonas' Laptop...",
+  "Was? Was hast du gefunden?",
+  "Da ist so eine Bearbeitungssoftware. Und die Videos...",
+  "Okay, okay, ich geb’s zu. Ich war es. Ich wollte einfach nicht, dass alle denken, ich wäre nicht der Beste.",
+  "Mann, Jonas, du bist so ein Idiot. Aber wenigstens wissen wir jetzt die Wahrheit.",
+  "Du hast nicht nur Tom reingeritten, sondern auch unser ganzes Team!",
+  "Ach komm, Nex, du übertreibst. Es war doch nur ein dummer Wettbewerb.",
+  "Und was ist mit den anderen Teammitgliedern? Die haben auch geglaubt, dass Tom betrogen hat.",
+  "Genau, Robin. Jonas hat nicht nur Tom, sondern uns alle verraten.",
+  "Okay, okay, ich hab einen Fehler gemacht. Aber ich kann das wieder gutmachen.",
+  "Vielleicht könnten wir die Wahrheit sagen? Ich meine, wir könnten allen erzählen, was wirklich passiert ist.",
+  "Und warum sollten wir dir vertrauen, Jonas? Du hast schon mal gelogen.",
+  "Weil ich es verspreche. Ich werde alles tun, um das wieder in Ordnung zu bringen.",
+  "Also, ich finde, wir sollten Jonas eine Chance geben. Immerhin hat er die Wahrheit gesagt.",
+  "Na gut, Jonas. Aber wenn du uns noch einmal verarschst, dann gibt es richtig Ärger.",
+  "Wer hätte gedacht, dass der beste Schüler der Betrüger ist? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "frech",
+  "aufgeregt",
+  "wütend",
+  "frech",
+  "wütend",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "wütend",
+  "wütend",
+  "wütend",
+  "frech",
+  "aufgeregt",
+  "wütend",
+  "frech",
+  "nervoes",
+  "wütend",
+  "frech",
+  "aufgeregt",
+  "wütend",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Betrug",
+  "Wettbewerb",
+  "Freundschaft",
+  "Wahrheit",
+  "Videos",
+  "Schulhof",
+  "Klassenzimmer",
+  "Enthüllung"
+ ],
+ "hashtags": [
+  "#Betrug",
+  "#Freundschaft",
+  "#Wahrheit",
+  "#Schulwettbewerb",
+  "#NEXUS",
+  "#Storytime",
+  "#Drama",
+  "#Enthüllung"
+ ],
+ "titel": "Wer hat beim Wettbewerb betrogen?",
+ "stimmung": "spannung",
+ "beschreibung": "Nex entdeckt Videos, die beweisen, dass Tom bei einem Schulwettbewerb betrogen hat. Doch dann stellt sich heraus, dass Jonas die Videos manipuliert hat, um seinen Ruf zu bewahren. Eine Geschichte über Freundschaft und die Wahrheit.",
+ "pruef_fehler": [],
+ "woerter": 264,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin"
+ ],
+ "idee": "Lena findet einen alten USB-Stick mit Videos, die beweisen, dass ihr bester Freund Tom vor einem Jahr bei einem Schulwettbewerb betrogen hat, doch als sie ihn damit konfrontiert, stellt sich heraus, dass die Videos manipuliert sind und jemand anderes der Betrüger ist.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Jonas hat vor einem Jahr beim Schulwettbewerb betrogen, um den ersten Platz zu sichern. Er hat die Videos manipuliert, um Tom zu beschuldigen, weil er selbst Angst vor dem Verlust seines Rufs als \"Besten\" hatte.\nMOTIVE: <Nex will die Wahrheit herausfinden und Tom helfen; Tom ist verzweifelt, weil er seinen besten Freund verraten glaubt; Jonas will seinen Ruf bewahren und hat Angst, entlarvt zu werden; Robin will helfen, aber macht alles nur schlimmer>\nHOOK: \"Alter, Tom, du bist so was von erledigt!\"\nKONFLIKT: <Nex will beweisen, dass Tom unschuldig ist, während Jonas versucht, die Wahrheit zu vertuschen. Tom riskiert seine Freundschaft mit Nex und seinen Ruf in der Schule.>\nHINWEISE: <Jonas sagt: \"Ich hätte nie gedacht, dass du so tief sinken würdest, Tom.\" (impliziert, dass er selbst weiß, was tief sinken bedeutet). Robin bemerkt: \"Die Videos sehen irgendwie komisch aus, als ob sie bearbeitet wurden.\">\nFALSCHE_FAEHRTE: <Tom, weil er die Hauptfigur der Videos ist und Nex den USB-Stick bei ihm gefunden hat.>\nESKALATION: <Nex konfrontiert Tom öffentlich vor der ganzen Klasse, was zu einem großen Streit führt. Jonas versucht, die Diskussion zu lenken und Tom weiter zu beschuldigen.>\nWENDUNG: <Robin entdeckt zufällig, dass Jonas die Videos manipuliert hat, weil er die Bearbeitungssoftware auf Jonas' Laptop sieht.>\nAUFLOESUNG: <Robin: \"Leute, ich glaube, Jonas hat die Videos manipuliert. Ich hab seine Bearbeitungssoftware gesehen!\" Jonas: \"Okay, okay, ich geb’s zu. Ich war es. Ich wollte einfach nicht, dass alle denken, ich wäre nicht der Beste.\">\nENDE: <Nex: \"Mann, Jonas, du bist so ein Idiot. Aber wenigstens wissen wir jetzt die Wahrheit.\" Tom und Nex lachen und gehen zusammen weg, während Jonas allein zurückbleibt.>\nSTIMMUNG: <lustig|spannung>\nORTE: <klassenzimmer|schulhof>",
+ "versuch": 1,
+ "dauer_s": 1652.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 142.0,
+  "plan_s": 352.6,
+  "dialog_s": 477.0,
+  "lektorat_s": 396.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "e9e2133018",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Alter, Tom, du bist so was von erledigt!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist nicht einprägsam und gibt keine Vorstellung davon, worum es in der Geschichte geht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Und was ist mit den anderen Teammitgliedern? Die haben auch geglaubt, dass Tom betrogen hat.",
+     "kriterium": "konflikt",
+     "problem": "Die Konsequenzen des Betrugs für das Team werden nicht ausreichend betont.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Na gut, Jonas. Aber wenn du uns noch einmal verarschst, dann gibt es richtig Ärger.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und lässt den Konflikt ungelöst.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas wurde dabei erwischt, wie er bei einem Wettbewerb betrogen hat.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte nicht, dass alle denken, er wäre nicht der Beste.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas wird dabei erwischt, wie er bei einem Wettbewerb betrügt. Nex und Robin entdecken die Wahrheit und konfrontieren ihn damit. Jonas gibt zu, dass er betrogen hat, und verspricht, es wiedergutzumachen.",
+   "anweisungen": [
+    "Die Einleitung sollte überarbeitet werden, um die Geschichte interessanter zu gestalten.",
+    "Die Konsequenzen des Betrugs für das Team sollten klarer herausgestellt werden.",
+    "Das Ende sollte überarbeitet werden, um den Konflikt zu lösen und eine nachhaltige Pointe zu schaffen.",
+    "Die Charaktere sollten besser entwickelt werden, um ihre Entscheidungen nachvollziehbarer zu machen.",
+    "Der Dialog sollte überarbeitet werden, um natürlicher und echter zu klingen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 316.0
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was soll der Mist?",
+     "Kriterium": "dialog",
+     "problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ich hätte nie gedacht...",
+     "Kriterium": "dialog",
+     "problem": "Der Spruch ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Klar, Tom. Und ich bin der Papst.",
+     "Kriterium": "dialog",
+     "problem": "Der Witz ist schwach und lenkt von der Handlung ab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich wollte einfach nicht...",
+     "Kriterium": "figuren",
+     "problem": "Das Motiv ist zu simpel und wenig überzeugend für einen Betrug.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Es war doch nur ein dummer Wettbewerb.",
+     "Kriterium": "konflikt",
+     "problem": "Die herunterspielende Aussage mindert die Schwere des Betrugs.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich kann das wieder gutmachen.",
+     "Kriterium": "ende",
+     "problem": "Die Lösung ist zu einfach und unrealistisch. Wie will Jonas das machen?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Ich werde alles tun...",
+     "Kriterium": "dialog",
+     "problem": "Leere Versprechung, ohne konkrete Handlung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Aber wenn du uns noch einmal verarschst...",
+     "Kriterium": "konflikt",
+     "problem": "Die Drohung ist schwach und wenig glaubwürdig, nachdem Jonas bereits die Wahrheit gesagt hat.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Tom hat Videos manipuliert, um in einem Wettbewerb zu betrügen.",
+    "wer_ist_verantwortlich": "Tom hat den Betrug begangen, Jonas hat ihn zugegeben.",
+    "motiv": "Jonas wollte nicht, dass alle denken, er sei nicht der Beste.",
+    "wendung": "Jonas gesteht den Betrug.",
+    "offene_fragen": [
+     "Was genau war der Wettbewerb?",
+     "Was ist mit den anderen Teammitgliedern passiert, nachdem die Wahrheit aufgedeckt wurde?",
+     "Welche Bearbeitungssoftware hat Jonas verwendet?"
+    ]
+   },
+   "zusammenfassung": "Ein Wettbewerb wird durch Betrug überschattet, als herauskommt, dass Tom die Videos manipuliert hat. Jonas gesteht, weil er nicht als der Beste wahrgenommen werden wollte, und bittet um eine zweite Chance. Die Gruppe entscheidet sich, ihm zu vertrauen, um die Situation zu bereinigen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, was soll der Mist?\" durch eine direktere, weniger Slang-lastige Reaktion.",
+    "Zeile 6: Streiche den Papst-Witz. Er lenkt ab und ist nicht witzig.",
+    "Zeile 11: Gib Jonas ein komplexeres Motiv für den Betrug. Warum ist es ihm so wichtig, der Beste zu sein?",
+    "Zeile 17: Konkretisiere, wie Jonas den Fehler wiedergutmachen will. Zeige eine Handlung, nicht nur ein Versprechen.",
+    "Zeile 22: Mache die Drohung glaubwürdiger, indem du die Konsequenzen des Betrugs deutlicher machst.",
+    "Zeile 23: Ersetze das Outro durch einen Cliffhanger, der die Frage aufwirft, ob Jonas wirklich vertrauenswürdig ist."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 444.8
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 3.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.89,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Alter, Tom, du bist so was von erledigt!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist nicht einprägsam und gibt keine Vorstellung davon, worum es in der Geschichte geht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Und was ist mit den anderen Teammitgliedern? Die haben auch geglaubt, dass Tom betrogen hat.",
+      "kriterium": "konflikt",
+      "problem": "Die Konsequenzen des Betrugs für das Team werden nicht ausreichend betont.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Na gut, Jonas. Aber wenn du uns noch einmal verarschst, dann gibt es richtig Ärger.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und lässt den Konflikt ungelöst.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas wurde dabei erwischt, wie er bei einem Wettbewerb betrogen hat.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Er wollte nicht, dass alle denken, er wäre nicht der Beste.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jonas wird dabei erwischt, wie er bei einem Wettbewerb betrügt. Nex und Robin entdecken die Wahrheit und konfrontieren ihn damit. Jonas gibt zu, dass er betrogen hat, und verspricht, es wiedergutzumachen.",
+    "anweisungen": [
+     "Die Einleitung sollte überarbeitet werden, um die Geschichte interessanter zu gestalten.",
+     "Die Konsequenzen des Betrugs für das Team sollten klarer herausgestellt werden.",
+     "Das Ende sollte überarbeitet werden, um den Konflikt zu lösen und eine nachhaltige Pointe zu schaffen.",
+     "Die Charaktere sollten besser entwickelt werden, um ihre Entscheidungen nachvollziehbarer zu machen.",
+     "Der Dialog sollte überarbeitet werden, um natürlicher und echter zu klingen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 316.0
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 5.02,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, was soll der Mist?",
+      "Kriterium": "dialog",
+      "problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Ich hätte nie gedacht...",
+      "Kriterium": "dialog",
+      "problem": "Der Spruch ist klischeehaft und wenig originell.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Klar, Tom. Und ich bin der Papst.",
+      "Kriterium": "dialog",
+      "problem": "Der Witz ist schwach und lenkt von der Handlung ab.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich wollte einfach nicht...",
+      "Kriterium": "figuren",
+      "problem": "Das Motiv ist zu simpel und wenig überzeugend für einen Betrug.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Es war doch nur ein dummer Wettbewerb.",
+      "Kriterium": "konflikt",
+      "problem": "Die herunterspielende Aussage mindert die Schwere des Betrugs.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich kann das wieder gutmachen.",
+      "Kriterium": "ende",
+      "problem": "Die Lösung ist zu einfach und unrealistisch. Wie will Jonas das machen?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Ich werde alles tun...",
+      "Kriterium": "dialog",
+      "problem": "Leere Versprechung, ohne konkrete Handlung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Aber wenn du uns noch einmal verarschst...",
+      "Kriterium": "konflikt",
+      "problem": "Die Drohung ist schwach und wenig glaubwürdig, nachdem Jonas bereits die Wahrheit gesagt hat.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Tom hat Videos manipuliert, um in einem Wettbewerb zu betrügen.",
+     "wer_ist_verantwortlich": "Tom hat den Betrug begangen, Jonas hat ihn zugegeben.",
+     "motiv": "Jonas wollte nicht, dass alle denken, er sei nicht der Beste.",
+     "wendung": "Jonas gesteht den Betrug.",
+     "offene_fragen": [
+      "Was genau war der Wettbewerb?",
+      "Was ist mit den anderen Teammitgliedern passiert, nachdem die Wahrheit aufgedeckt wurde?",
+      "Welche Bearbeitungssoftware hat Jonas verwendet?"
+     ]
+    },
+    "zusammenfassung": "Ein Wettbewerb wird durch Betrug überschattet, als herauskommt, dass Tom die Videos manipuliert hat. Jonas gesteht, weil er nicht als der Beste wahrgenommen werden wollte, und bittet um eine zweite Chance. Die Gruppe entscheidet sich, ihm zu vertrauen, um die Situation zu bereinigen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Digga, was soll der Mist?\" durch eine direktere, weniger Slang-lastige Reaktion.",
+     "Zeile 6: Streiche den Papst-Witz. Er lenkt ab und ist nicht witzig.",
+     "Zeile 11: Gib Jonas ein komplexeres Motiv für den Betrug. Warum ist es ihm so wichtig, der Beste zu sein?",
+     "Zeile 17: Konkretisiere, wie Jonas den Fehler wiedergutmachen will. Zeige eine Handlung, nicht nur ein Versprechen.",
+     "Zeile 22: Mache die Drohung glaubwürdiger, indem du die Konsequenzen des Betrugs deutlicher machst.",
+     "Zeile 23: Ersetze das Outro durch einen Cliffhanger, der die Frage aufwirft, ob Jonas wirklich vertrauenswürdig ist."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 444.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.76",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.02"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Alter, Tom, du bist so was von erledigt!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist nicht einprägsam und gibt keine Vorstellung davon, worum es in der Geschichte geht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Und was ist mit den anderen Teammitgliedern? Die haben auch geglaubt, dass Tom betrogen hat.",
+    "kriterium": "konflikt",
+    "problem": "Die Konsequenzen des Betrugs für das Team werden nicht ausreichend betont.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Na gut, Jonas. Aber wenn du uns noch einmal verarschst, dann gibt es richtig Ärger.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und lässt den Konflikt ungelöst.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, was soll der Mist?",
+    "Kriterium": "dialog",
+    "problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Ich hätte nie gedacht...",
+    "Kriterium": "dialog",
+    "problem": "Der Spruch ist klischeehaft und wenig originell.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Klar, Tom. Und ich bin der Papst.",
+    "Kriterium": "dialog",
+    "problem": "Der Witz ist schwach und lenkt von der Handlung ab.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich wollte einfach nicht...",
+    "Kriterium": "figuren",
+    "problem": "Das Motiv ist zu simpel und wenig überzeugend für einen Betrug.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Es war doch nur ein dummer Wettbewerb.",
+    "Kriterium": "konflikt",
+    "problem": "Die herunterspielende Aussage mindert die Schwere des Betrugs.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich kann das wieder gutmachen.",
+    "Kriterium": "ende",
+    "problem": "Die Lösung ist zu einfach und unrealistisch. Wie will Jonas das machen?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Ich werde alles tun...",
+    "Kriterium": "dialog",
+    "problem": "Leere Versprechung, ohne konkrete Handlung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Aber wenn du uns noch einmal verarschst...",
+    "Kriterium": "konflikt",
+    "problem": "Die Drohung ist schwach und wenig glaubwürdig, nachdem Jonas bereits die Wahrheit gesagt hat.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Tom hat Videos manipuliert, um in einem Wettbewerb zu betrügen.",
+   "wer_ist_verantwortlich": "Tom hat den Betrug begangen, Jonas hat ihn zugegeben.",
+   "motiv": "Jonas wollte nicht, dass alle denken, er sei nicht der Beste.",
+   "wendung": "Jonas gesteht den Betrug.",
+   "offene_fragen": [
+    "Was genau war der Wettbewerb?",
+    "Was ist mit den anderen Teammitgliedern passiert, nachdem die Wahrheit aufgedeckt wurde?",
+    "Welche Bearbeitungssoftware hat Jonas verwendet?"
+   ]
+  },
+  "zusammenfassung": "Ein Wettbewerb wird durch Betrug überschattet, als herauskommt, dass Tom die Videos manipuliert hat. Jonas gesteht, weil er nicht als der Beste wahrgenommen werden wollte, und bittet um eine zweite Chance. Die Gruppe entscheidet sich, ihm zu vertrauen, um die Situation zu bereinigen.",
+  "anweisungen": [
+   "Die Einleitung sollte überarbeitet werden, um die Geschichte interessanter zu gestalten.",
+   "Die Konsequenzen des Betrugs für das Team sollten klarer herausgestellt werden.",
+   "Das Ende sollte überarbeitet werden, um den Konflikt zu lösen und eine nachhaltige Pointe zu schaffen.",
+   "Die Charaktere sollten besser entwickelt werden, um ihre Entscheidungen nachvollziehbarer zu machen.",
+   "Der Dialog sollte überarbeitet werden, um natürlicher und echter zu klingen.",
+   "Zeile 2: Ersetze \"Digga, was soll der Mist?\" durch eine direktere, weniger Slang-lastige Reaktion.",
+   "Zeile 6: Streiche den Papst-Witz. Er lenkt ab und ist nicht witzig.",
+   "Zeile 11: Gib Jonas ein komplexeres Motiv für den Betrug. Warum ist es ihm so wichtig, der Beste zu sein?",
+   "Zeile 17: Konkretisiere, wie Jonas den Fehler wiedergutmachen will. Zeige eine Handlung, nicht nur ein Versprechen.",
+   "Zeile 22: Mache die Drohung glaubwürdiger, indem du die Konsequenzen des Betrugs deutlicher machst.",
+   "Zeile 23: Ersetze das Outro durch einen Cliffhanger, der die Frage aufwirft, ob Jonas wirklich vertrauenswürdig ist."
+  ]
+ },
+ "werkstatt_lauf": "16"
+}

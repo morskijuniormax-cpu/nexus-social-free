@@ -1,0 +1,807 @@
+{
+ "saetze": [
+  "Lena, dein Spind ist voller Geheimnisse.",
+  "Wow, das ist ja verrückt! Ein Secret Admirer?",
+  "Ohne Spaß jetzt? Vielleicht ist es ein Fan von dir, Lena!",
+  "Chill. Das muss nicht gleich was Romantisches sein.",
+  "Wir sollten rausfinden, wer das ist. Aber ohne Stress.",
+  "Ich war gestern beim Bäcker. Hab ich da was fallen lassen?",
+  "Robin, du vergisst oft Sachen. Hast du zufällig was in Lenas Spind gelegt?",
+  "Nein, echt nicht! Ich war nur aufgeregt wegen des Tests.",
+  "Bruder, hör zu. Lasst uns nicht wild rumraten.",
+  "Sarah, du warst gestern auch hier. Und du findest das sweet, oder?",
+  "Warum hast du das gemacht?",
+  "Das verstehe ich. Aber das war nicht okay.",
+  "Und der Liebesbrief? Wer hat den geschrieben?",
+  "Naja, Sarah, jetzt hast du unsere Aufmerksamkeit. Aber lass das nächste Mal einfach sagen, was du willst.",
+  "Und was ist mit dem, der dich wirklich mag? Vielleicht ist er noch da draußen!",
+  "Also hast du uns alle verarscht, Sarah?",
+  "Aber Lena, du hast doch gesagt, es war ein schönes Gefühl, oder?",
+  "Sarah, du musst dich bei Lena entschuldigen.",
+  "Okay, Leute. Das ist jetzt alles gesagt. Lasst uns das hinter uns lassen.",
+  "Sarah hat ihre Gefühle offenbart – aber was wird Lena dazu sagen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "nex",
+  "can",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neugierig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Secret Admirer",
+  "Schulspind",
+  "Lena",
+  "Sarah",
+  "Nex",
+  "Can",
+  "Robin"
+ ],
+ "hashtags": [
+  "#SecretAdmirer",
+  "#Schulgeheimnis",
+  "#Freundschaft",
+  "#Überraschung"
+ ],
+ "titel": "Wer ist Lenas Secret Admirer?",
+ "stimmung": "lustig",
+ "beschreibung": "Lena findet mysteriöse Gegenstände in ihrem Spind. Wer steckt dahinter? Die Wahrheit kommt ans Licht – aber was wird Lena tun?",
+ "pruef_fehler": [
+  "zu kurz: 204 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 204,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "robin"
+ ],
+ "idee": "Lena findet jeden Morgen mysteriöse, persönliche Gegenstände in ihrem Schulspind, die scheinbar von ihrem \"Secret Admirer\" stammen, bis sich herausstellt, dass ihre beste Freundin Sarah sie platziert, um ihre eigene Langeweile zu vertreiben.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Sarah platziert die Gegenstände, weil sie sich langweilt und Aufmerksamkeit will, ohne direkt im Rampenlicht zu stehen.\nMOTIVE: Lena ist verwirrt und neugierig, Nex will den \"Secret Admirer\" stellen, Can versucht, die Situation zu beruhigen, Robin ist begeistert und will helfen, Sarah fühlt sich unsichtbar.\nHOOK: \"Lena, dein Spind ist voller Geheimnisse.\"\nKONFLIKT: Lena will wissen, wer der \"Secret Admirer\" ist, Sarah will unentdeckt bleiben.\nHINWEISE: Sarah sagt: \"Ich finde es auch total sweet, Lena.\" und \"Ich war gestern beim Bäcker.\"\nFALSCHE_FAEHRTE: Robin wird verdächtigt, weil er oft Dinge vergisst und tollpatschig ist.\nESKALATION: Die Gegenstände werden persönlicher, bis ein Liebesbrief auftaucht.\nWENDUNG: Sarah wird beim Platzieren des nächsten Gegenstands ertappt.\nAUFLOESUNG: Sarah: \"Es war alles ich. Ich wollte einfach mal im Mittelpunkt stehen, ohne dass alle mich anstarren.\"\nENDE: Nex: \"Naja, Sarah, jetzt hast du unsere Aufmerksamkeit. Aber lass das nächste Mal einfach sagen, was du willst.\"\nSTIMMUNG: lustig\nORTE: schulhof, klassenzimmer",
+ "id": "f1c25d93bf",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "gesamt": 5.29,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 182 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Wir kriegen das raus! Ich stell den Typen!",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog klingt zu aggressiv und passt nicht zu seiner sonstigen Art.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Sarah, du warst es, oder? Gib's zu!",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog klingt zu anklagend und passt nicht zu seiner sonstigen Art.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Safe. Lasst uns gehen.",
+     "kriterium": "ende",
+     "problem": "Das Ende der Geschichte ist zu abrupt und lässt keine Zeit für eine Pointe oder Nachwirkung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena findet Geheimnisse in ihrem Spind.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Aufregung wegen eines Tests",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lena findet Geheimnisse in ihrem Spind. Nex und ihre Freunde versuchen herauszufinden, wer dahintersteckt. Sie vermuten Sarah, aber es stellt sich heraus, dass Robin aufgeregt war wegen eines Tests und versehentlich Croissants in Lenas Spind gelegt hat.",
+   "anweisungen": [
+    "In Zeile 5 und 13 sollte Nex' Dialog angepasst werden, um weniger aggressiv zu klingen.",
+    "Das Ende der Geschichte in Zeile 18 sollte überarbeitet werden, um eine Pointe oder Nachwirkung zu ermöglichen.",
+    "Es wäre hilfreich, wenn die Geschichte mehr Hinweise auf Robins Motiv geben würde, um die Wendung überraschender zu machen.",
+    "Einige Füllsätze könnten gestrichen werden, um die Straffheit der Geschichte zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 196.3
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 182 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Bruder, das ist krass!",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt aufgesetzt und unnatürlich für die Figuren.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Wir kriegen das raus!",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Verhalten ist impulsiv und wenig überzeugend. Warum würde er einfach 'den Typen stellen'?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Robin, du hast doch oft Sachen vergessen.",
+     "Kriterium": "dialog",
+     "Problem": "Die Anschuldigung ist unlogisch und wirkt wie eine billige Verdächtigung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich war nur aufgeregt, weil wir den Test",
+     "Kriterium": "logik",
+     "Problem": "Die Ablenkung mit dem Test ist unpassend und lenkt von der eigentlichen Frage ab.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Sarah, du warst es, oder?",
+     "Kriterium": "dialog",
+     "Problem": "Die Konfrontation wirkt platt und wenig dramatisch.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Chill. Es ist okay. Wir verstehen dich.",
+     "Kriterium": "dialog",
+     "Problem": "Die Reaktion von Can ist unrealistisch und nimmt der Situation die Ernsthaftigkeit.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Okay, Leute. Lass uns das klären.",
+     "Kriterium": "straffheit",
+     "Problem": "Die Zeile ist unnötig und wiederholt bereits Gesagtes.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Und was ist mit dem Liebesbrief?",
+     "Kriterium": "ende",
+     "Problem": "Die Frage am Ende ist unbefriedigend und lässt die Auflösung im Unklaren.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Liebesbrief und Croissants wurden in Lenas Spind gelegt.",
+    "wer_ist_verantwortlich": "Sarah",
+    "motiv": "Sarah wollte ihre Gefühle ausdrücken, aber auf eine ungeschickte Weise.",
+    "wendung": "Sarah ist die Täterin, was unerwartet ist, da zunächst Robin verdächtigt wurde.",
+    "offene_fragen": [
+     "Warum hat Sarah sich nicht direkt bei Lena gemeldet?",
+     "Was genau ist Sarahs Beziehung zu Lena?"
+    ]
+   },
+   "zusammenfassung": "Ein geheimer Verehrer hinterlässt einen Liebesbrief und Croissants im Spind von Lena. Nex, Can und Robin versuchen herauszufinden, wer dahinter steckt und beschuldigen zunächst Robin. Schließlich stellt sich heraus, dass Sarah die Täterin ist, die ihre Gefühle auf ungeschickte Weise ausdrücken wollte.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Bruder, das ist krass!' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Wow, das ist ja verrückt!').",
+    "Zeile 5: Entferne die Zeile 'Wir kriegen das raus!' und lasse Nex' Reaktion subtiler und nachdenklicher sein.",
+    "Zeile 9: Formuliere die Anschuldigung an Robin um, um sie logischer und weniger abrupt zu gestalten. Gib Robin eine plausible Ausrede.",
+    "Zeile 15: Ersetze 'Chill. Es ist okay. Wir verstehen dich.' durch eine realistischere Reaktion, die Sarahs Gefühle anerkennt, ohne die Situation zu beschwichtigen.",
+    "Zeile 17: Entferne die Zeile 'Okay, Leute. Lass uns das klären.'",
+    "Zeile 19: Lass Robin die Frage nach dem Liebesbrief stellen, um die Spannung aufrechtzuerhalten und eine mögliche weitere Wendung anzudeuten.  Füge eine kurze Andeutung hinzu, dass Sarah nicht die einzige Person ist, die Gefühle für Lena hat.",
+    "Zeile 20: Ersetze das Outro durch eine kurze, prägnante Zusammenfassung der Situation und einen Cliffhanger, der die Zuschauer dazu anregt, die nächste Geschichte zu verfolgen (z.B. 'Sarah hat ihre Gefühle offenbart – aber was wird Lena dazu sagen?')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 352.6
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 204 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lena, dein Spind ist voller Geheimnisse.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu vage und gibt keine klaren Hinweise darauf, was die Geheimnisse sind.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "zitat": "Chill. Das muss nicht gleich was Romantisches sein.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Can und Nex klingt nicht authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Aber Lena, du hast doch gesagt, es war ein schönes Gefühl, oder?",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, auf welches Ereignis sich Robin bezieht.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena findet heraus, dass ihr Spind voller Geheimnisse ist.",
+    "wer_ist_verantwortlich": "Sarah",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was sind die Geheimnisse in Lenas Spind?",
+     "Was will Sarah damit erreichen?"
+    ]
+   },
+   "zusammenfassung": "Lena findet heraus, dass ihr Spind voller Geheimnisse ist. Sie versucht herauszufinden, wer dahintersteckt, und stellt fest, dass es Sarah war, die ihre Gefühle offenbart hat.",
+   "anweisungen": [
+    "Klarstellen, was die Geheimnisse in Lenas Spind sind.",
+    "Das Motiv von Sarah aufdecken.",
+    "Den Dialog zwischen den Figuren anpassen, um authentischer zu klingen.",
+    "Die offenen Fragen klären, um Verwirrung zu vermeiden.",
+    "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 181.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.22,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 204 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wow, das ist ja verrückt!",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig für die Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich war gestern beim Bäcker.",
+     "kriterium": "straffheit",
+     "problem": "Die Aussage von Robin ist irrelevant und lenkt von der Handlung ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Nein, echt nicht!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion wirkt gezwungen und wenig natürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Sarah, du warst gestern auch hier.",
+     "kriterium": "logik",
+     "problem": "Die Frage ist abrupt und ohne Vorbereitung. Warum fällt Nex gerade Sarah ein?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Aber lass das nächste Mal einfach sagen, was du willst.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage wirkt moralisierend und wenig passend für Nex' sonst lockere Art.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Aber Lena, du hast doch gesagt, es war ein schönes Gefühl, oder?",
+     "kriterium": "figuren",
+     "problem": "Robin greift eine Aussage von Lena heraus, die im Text nicht erwähnt wurde, was die Szene unlogisch macht.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Okay, Leute. Das ist jetzt alles gesagt.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine klare Auflösung oder Entscheidung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Liebesbrief wurde in Lenas Spind gelegt.",
+    "wer_ist_verantwortlich": "Sarah",
+    "motiv": "Sarah wollte ihre Gefühle für Lena offenbaren.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was wird Lena tun?",
+     "Warum hat Sarah den Brief nicht direkt übergeben?"
+    ]
+   },
+   "zusammenfassung": "Ein geheimnisvoller Liebesbrief findet seinen Weg in Lenas Spind, was bei ihren Freunden Nex, Robin und Can Neugier und Spekulationen auslöst. Nach Ermittlungen stellt sich heraus, dass Sarah den Brief geschrieben hat, um ihre Gefühle für Lena zu offenbaren. Lena ist verunsichert, und die Situation bleibt offen.",
+   "anweisungen": [
+    "Zeile 2: Nex' Reaktion herunterspielen. Statt 'Wow, das ist ja verrückt!' etwas wie 'Was ist denn das?'",
+    "Zeile 6: Die Bäcker-Anekdote von Robin komplett streichen. Sie ist unnötig.",
+    "Zeile 10: Die Frage an Sarah weniger abrupt gestalten. Einbauen, wie Nex auf die Idee kommt, Sarah zu verdächtigen.",
+    "Zeile 17: Diese Zeile entfernen oder umschreiben, da sie auf eine nicht existierende Aussage von Lena Bezug nimmt.",
+    "Zeile 19: Das Ende um eine kurze Szene ergänzen, in der Lena eine erste Reaktion auf Sarahs Geständnis zeigt (z.B. ein Gespräch oder eine kurze Entscheidung).",
+    "Die gesamte Geschichte straffen und unnötige Dialoge entfernen, um die Handlung schneller voranzutreiben."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 291.0
+  }
+ ],
+ "dauer_s": 1019.9,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 85.4,
+  "plan_s": 168.5,
+  "dialog_s": 290.9,
+  "lektorat_s": 248.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 531.0,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.5,
+   "figuren": 6.0,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.67,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 204 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lena, dein Spind ist voller Geheimnisse.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu vage und gibt keine klaren Hinweise darauf, was die Geheimnisse sind.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "zitat": "Chill. Das muss nicht gleich was Romantisches sein.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Can und Nex klingt nicht authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Aber Lena, du hast doch gesagt, es war ein schönes Gefühl, oder?",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, auf welches Ereignis sich Robin bezieht.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena findet heraus, dass ihr Spind voller Geheimnisse ist.",
+     "wer_ist_verantwortlich": "Sarah",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was sind die Geheimnisse in Lenas Spind?",
+      "Was will Sarah damit erreichen?"
+     ]
+    },
+    "zusammenfassung": "Lena findet heraus, dass ihr Spind voller Geheimnisse ist. Sie versucht herauszufinden, wer dahintersteckt, und stellt fest, dass es Sarah war, die ihre Gefühle offenbart hat.",
+    "anweisungen": [
+     "Klarstellen, was die Geheimnisse in Lenas Spind sind.",
+     "Das Motiv von Sarah aufdecken.",
+     "Den Dialog zwischen den Figuren anpassen, um authentischer zu klingen.",
+     "Die offenen Fragen klären, um Verwirrung zu vermeiden.",
+     "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 181.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.22,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 204 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Wow, das ist ja verrückt!",
+      "kriterium": "figuren",
+      "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig für die Situation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ich war gestern beim Bäcker.",
+      "kriterium": "straffheit",
+      "problem": "Die Aussage von Robin ist irrelevant und lenkt von der Handlung ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Nein, echt nicht!",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion wirkt gezwungen und wenig natürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Sarah, du warst gestern auch hier.",
+      "kriterium": "logik",
+      "problem": "Die Frage ist abrupt und ohne Vorbereitung. Warum fällt Nex gerade Sarah ein?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Aber lass das nächste Mal einfach sagen, was du willst.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage wirkt moralisierend und wenig passend für Nex' sonst lockere Art.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Aber Lena, du hast doch gesagt, es war ein schönes Gefühl, oder?",
+      "kriterium": "figuren",
+      "problem": "Robin greift eine Aussage von Lena heraus, die im Text nicht erwähnt wurde, was die Szene unlogisch macht.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Okay, Leute. Das ist jetzt alles gesagt.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine klare Auflösung oder Entscheidung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Liebesbrief wurde in Lenas Spind gelegt.",
+     "wer_ist_verantwortlich": "Sarah",
+     "motiv": "Sarah wollte ihre Gefühle für Lena offenbaren.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was wird Lena tun?",
+      "Warum hat Sarah den Brief nicht direkt übergeben?"
+     ]
+    },
+    "zusammenfassung": "Ein geheimnisvoller Liebesbrief findet seinen Weg in Lenas Spind, was bei ihren Freunden Nex, Robin und Can Neugier und Spekulationen auslöst. Nach Ermittlungen stellt sich heraus, dass Sarah den Brief geschrieben hat, um ihre Gefühle für Lena zu offenbaren. Lena ist verunsichert, und die Situation bleibt offen.",
+    "anweisungen": [
+     "Zeile 2: Nex' Reaktion herunterspielen. Statt 'Wow, das ist ja verrückt!' etwas wie 'Was ist denn das?'",
+     "Zeile 6: Die Bäcker-Anekdote von Robin komplett streichen. Sie ist unnötig.",
+     "Zeile 10: Die Frage an Sarah weniger abrupt gestalten. Einbauen, wie Nex auf die Idee kommt, Sarah zu verdächtigen.",
+     "Zeile 17: Diese Zeile entfernen oder umschreiben, da sie auf eine nicht existierende Aussage von Lena Bezug nimmt.",
+     "Zeile 19: Das Ende um eine kurze Szene ergänzen, in der Lena eine erste Reaktion auf Sarahs Geständnis zeigt (z.B. ein Gespräch oder eine kurze Entscheidung).",
+     "Die gesamte Geschichte straffen und unnötige Dialoge entfernen, um die Handlung schneller voranzutreiben."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 291.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.22",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 204 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lena, dein Spind ist voller Geheimnisse.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu vage und gibt keine klaren Hinweise darauf, was die Geheimnisse sind.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "zitat": "Chill. Das muss nicht gleich was Romantisches sein.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Can und Nex klingt nicht authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Aber Lena, du hast doch gesagt, es war ein schönes Gefühl, oder?",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, auf welches Ereignis sich Robin bezieht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Wow, das ist ja verrückt!",
+    "kriterium": "figuren",
+    "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig für die Situation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ich war gestern beim Bäcker.",
+    "kriterium": "straffheit",
+    "problem": "Die Aussage von Robin ist irrelevant und lenkt von der Handlung ab.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Nein, echt nicht!",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion wirkt gezwungen und wenig natürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Sarah, du warst gestern auch hier.",
+    "kriterium": "logik",
+    "problem": "Die Frage ist abrupt und ohne Vorbereitung. Warum fällt Nex gerade Sarah ein?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Aber lass das nächste Mal einfach sagen, was du willst.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage wirkt moralisierend und wenig passend für Nex' sonst lockere Art.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Aber Lena, du hast doch gesagt, es war ein schönes Gefühl, oder?",
+    "kriterium": "figuren",
+    "problem": "Robin greift eine Aussage von Lena heraus, die im Text nicht erwähnt wurde, was die Szene unlogisch macht.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Okay, Leute. Das ist jetzt alles gesagt.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine klare Auflösung oder Entscheidung.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Liebesbrief wurde in Lenas Spind gelegt.",
+   "wer_ist_verantwortlich": "Sarah",
+   "motiv": "Sarah wollte ihre Gefühle für Lena offenbaren.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was wird Lena tun?",
+    "Warum hat Sarah den Brief nicht direkt übergeben?"
+   ]
+  },
+  "zusammenfassung": "Ein geheimnisvoller Liebesbrief findet seinen Weg in Lenas Spind, was bei ihren Freunden Nex, Robin und Can Neugier und Spekulationen auslöst. Nach Ermittlungen stellt sich heraus, dass Sarah den Brief geschrieben hat, um ihre Gefühle für Lena zu offenbaren. Lena ist verunsichert, und die Situation bleibt offen.",
+  "anweisungen": [
+   "Klarstellen, was die Geheimnisse in Lenas Spind sind.",
+   "Das Motiv von Sarah aufdecken.",
+   "Den Dialog zwischen den Figuren anpassen, um authentischer zu klingen.",
+   "Die offenen Fragen klären, um Verwirrung zu vermeiden.",
+   "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Nex' Reaktion herunterspielen. Statt 'Wow, das ist ja verrückt!' etwas wie 'Was ist denn das?'",
+   "Zeile 6: Die Bäcker-Anekdote von Robin komplett streichen. Sie ist unnötig.",
+   "Zeile 10: Die Frage an Sarah weniger abrupt gestalten. Einbauen, wie Nex auf die Idee kommt, Sarah zu verdächtigen.",
+   "Zeile 17: Diese Zeile entfernen oder umschreiben, da sie auf eine nicht existierende Aussage von Lena Bezug nimmt.",
+   "Zeile 19: Das Ende um eine kurze Szene ergänzen, in der Lena eine erste Reaktion auf Sarahs Geständnis zeigt (z.B. ein Gespräch oder eine kurze Entscheidung).",
+   "Die gesamte Geschichte straffen und unnötige Dialoge entfernen, um die Handlung schneller voranzutreiben."
+  ]
+ },
+ "werkstatt_lauf": "16"
+}
