@@ -1,0 +1,653 @@
+{
+ "saetze": [
+  "Mia findet jeden Morgen mysteriöse Hinweise in ihrem Spind.",
+  "Digga, Mia, dein Spind hat heute wieder Post – aber ohne Absender.",
+  "Das ist schon das dritte Mal diese Woche. Was soll das?",
+  "Ohne Spaß, das ist richtig gruselig. Wer macht das?",
+  "Irgend so ein Idiot, der uns verarschen will. Lass uns rausfinden, wer das ist!",
+  "Nein, wir müssen vorsichtig sein. Was, wenn das ernst ist?",
+  "Okay, der erste Hinweis führt uns zum alten Rathaus. Los, Leute!",
+  "Da steht doch was von 'vor Jahren'. Was könnte das bedeuten?",
+  "Vielleicht hat es was mit meiner Familie zu tun. Meine Eltern haben mal jemanden aufgenommen, oder?",
+  "Wallah, Mia, du hast recht! Das könnte der Schlüssel sein!",
+  "Leute, seht mal! Da ist ein Typ, der uns beobachtet.",
+  "Er sieht aus, als ob er uns warnen will.",
+  "Ey, Alter, was willst du? Warum verfolgst du uns?",
+  "Wer sind Sie? Warum sagen Sie das?",
+  "Das... das wusste ich nicht. Warum haben sie mir nie davon erzählt?",
+  "Digga, das ist krass. Aber jetzt wissen wir die Wahrheit.",
+  "Ich muss mit meinen Eltern reden. Danke, dass ihr mir geholfen habt.",
+  "Aber warum hast du uns dann gewarnt? Du hättest einfach abhauen können.",
+  "Wenn das stimmt, warum bist du dann nicht einfach zu uns gekommen? Wir hätten dir helfen können!",
+  "Das ist alles so verrückt. Was machen wir jetzt? Sollen wir zur Polizei gehen?",
+  "Wer hätte gedacht, dass Mias Familiengeheimnis so tief geht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Familie",
+  "Hinweise",
+  "Wahrheit",
+  "Abenteuer",
+  "Freundschaft",
+  "Warnung",
+  "Enthüllung"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Familie",
+  "#Freundschaft",
+  "#Abenteuer",
+  "#TikTokStory",
+  "#Mystery",
+  "#NEXUS",
+  "#Truth"
+ ],
+ "titel": "Mias Familiengeheimnis",
+ "stimmung": "spannung",
+ "beschreibung": "Mia entdeckt mysteriöse Hinweise in ihrem Spind, die sie zu einem vergangenen Geheimnis ihrer Familie führen. Mit ihren Freunden Nex und Robin macht sie sich auf die Suche nach der Wahrheit.",
+ "pruef_fehler": [],
+ "woerter": 239,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Mia findet jeden Morgen mysteriöse Hinweise in ihrem Spind, die auf ein vergangenes Geheimnis ihrer Familie hinweisen; als sie der Spur folgt, entdeckt sie, dass ihre Eltern vor Jahren einen Jungen aufgenommen haben, von dem sie nie wussten.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Mias Eltern nahmen vor Jahren einen Jungen auf, weil er obdachlos war und sie ihm helfen wollten, aber sie mussten ihn später aus unbekannten Gründen wegschicken.\n\nMOTIVE:\n- Mia: Sie will das Geheimnis ihrer Familie lösen und die Wahrheit herausfinden, verbirgt aber ihre Angst vor dem, was sie entdecken könnte.\n- Nex: Sie will Mia helfen und das Abenteuer genießen, verbirgt aber ihre Sorge, dass sie in Schwierigkeiten geraten könnten.\n- Robin: Er will helfen und alles verstehen, verbirgt aber seine Nervosität und Tollpatschigkeit.\n\nHOOK: \"Mia, dein Spind hat heute wieder Post – aber ohne Absender.\"\n\nKONFLIKT: Mia will das Geheimnis um die mysteriösen Hinweise lösen, während Nex und Robin ihr helfen, aber sie fürchten, in Gefahr zu geraten.\n\nHINWEISE:\n- Nex: \"Deine Eltern haben mal jemanden aufgenommen, oder?\" (Früher im Dialog erwähnt)\n- Robin: \"Da stand doch was von 'vor Jahren'...\" (Später im Dialog erwähnt)\n\nFALSCHE_FAEHRTE: Sie verdächtigen zunächst einen Mitschüler, der ebenfalls Hinweise bekommt und sie zu verarschen will.\n\nESKALATION: Die Hinweise führen sie zu einem alten Haus am Stadtrand, wo sie auf einen mysteriösen Mann treffen, der sie warnt, weiterzusuchen.\n\nWENDUNG: Der Mann stellt sich als der Junge heraus, den Mias Eltern aufgenommen haben, und erklärt ihnen die Wahrheit.\n\nAUFLOESUNG: \"Meine Eltern haben mich aufgenommen, weil ich obdachlos war, aber sie mussten mich wegschicken, weil sie selbst in finanziellen Schwierigkeiten steckten.\" (Mia erklärt die Wahrheit)\n\nENDE: Mia entschuldigt sich bei dem Jungen und verspricht, die Wahrheit über ihre Familie zu akzeptieren.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, stadt",
+ "versuch": 1,
+ "dauer_s": 1643.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 137.4,
+  "plan_s": 311.9,
+  "dialog_s": 528.3,
+  "lektorat_s": 519.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "8170e6d031",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.44,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia findet jeden Morgen mysteriöse Hinweise in ihrem Spind.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "zitat": "Nein, wir müssen vorsichtig sein. Was, wenn das ernst ist?",
+     "kriterium": "konflikt",
+     "problem": "Es gibt keinen Konflikt zwischen den Figuren, der die Handlung vorantreibt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Das... das wusste ich nicht. Warum haben sie mir nie davon erzählt?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht authentisch für eine 16-jährige Figur.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Hinweise in ihrem Spind gefunden und folgt ihnen zusammen mit Nex und Robin.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Hinweise in Mias Spind gelegt?",
+     "Wer ist der Mann, der sie gewarnt hat?",
+     "Was ist das Familiengeheimnis?"
+    ]
+   },
+   "zusammenfassung": "Mia findet mysteriöse Hinweise in ihrem Spind. Zusammen mit Nex und Robin folgt sie den Hinweisen, die sie zu einem Familiengeheimnis führen. Sie treffen einen Mann, der sie warnt und ihnen die Wahrheit über Mias Familie erzählt.",
+   "anweisungen": [
+    "Die Einleitung sollte ansprechender gestaltet werden, um das Interesse der Zuschauer zu wecken.",
+    "Es sollte einen Konflikt zwischen den Figuren geben, der die Handlung vorantreibt.",
+    "Der Dialog sollte authentischer für die Altersgruppe der Figuren sein.",
+    "Es sollten mehr Hinweise gegeben werden, wer hinter den mysteriösen Hinweisen steckt, um die Spannung aufrechtzuerhalten.",
+    "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 312.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Mia, dein Spind hat",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zu der ansonsten eher neutralen Sprache.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Irgend so ein Idiot",
+     "Kriterium": "figuren",
+     "problem": "Nex reagiert übertrieben wütend. Seine Reaktion wirkt unpassend und wenig charakteristisch.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Da steht doch was von",
+     "Kriterium": "dialog",
+     "problem": "Robin wiederholt das, was bereits offensichtlich ist. Der Dialog ist unnötig.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Leute, seht mal!",
+     "Kriterium": "dialog",
+     "problem": "Der Ausruf ist klischeehaft und wenig originell.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ey, Alter, was willst du?",
+     "Kriterium": "dialog",
+     "problem": "Die Anrede ist unpassend und wirkt aufgesetzt. Nex' Reaktion ist erneut übertrieben.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Das... das wusste ich nicht.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist holprig und wenig überzeugend. Mia's Reaktion wirkt unnatürlich.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Warum bist du dann nicht",
+     "Kriterium": "konflikt",
+     "problem": "Der Streit zwischen Mia und dem Mann ist abrupt und unlogisch. Die Motivationen sind unklar.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Wer hätte gedacht, dass",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und lässt viele Fragen offen. Es bietet keine wirkliche Auflösung.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Hinweise, die zu einem Familiengeheimnis führen.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "Mia erfährt, dass ihre Familie ein Geheimnis hat, das sie nie erzählt hat.",
+    "offene_fragen": [
+     "Wer hat die Hinweise hinterlassen?",
+     "Was ist das Familiengeheimnis?",
+     "Warum hat die Familie Mia nie von dem Geheimnis erzählt?",
+     "Warum warnt der Mann Mia und ihre Freunde?"
+    ]
+   },
+   "zusammenfassung": "Mia findet mysteriöse Hinweise in ihrem Spind, die sie und ihre Freunde Nex und Robin zu einem alten Rathaus führen. Dort erfahren sie, dass Mias Familie ein dunkles Geheimnis birgt, das mit einem Mann zusammenhängt, der sie warnt. Die Freunde konfrontieren die Familie und versuchen, die Situation zu verstehen, ohne die Polizei zu rufen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, Mia' durch eine natürlichere Anrede, die zum Charakter von Nex passt.",
+    "Zeile 5: Reduziere Nex' Wutausbruch. Lass ihn eher besorgt oder neugierig reagieren.",
+    "Zeile 8: Streiche die Zeile. Robins Kommentar ist unnötig und verlangsamt die Handlung.",
+    "Zeile 13: Formuliere Nex' Frage um, um sie weniger aggressiv und authentischer zu gestalten.",
+    "Zeile 19: Entwickle den Konflikt zwischen Mia und dem Mann weiter. Gib ihm eine stärkere Motivation und eine logischere Erklärung.",
+    "Zeile 21: Erweitere das Ende, um zumindest einige der offenen Fragen zu beantworten und einen stärkeren Abschluss zu bieten. Zeige die Konsequenzen der Enthüllung."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 451.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 3.5,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.67,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 4.44,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mia findet jeden Morgen mysteriöse Hinweise in ihrem Spind.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "zitat": "Nein, wir müssen vorsichtig sein. Was, wenn das ernst ist?",
+      "kriterium": "konflikt",
+      "problem": "Es gibt keinen Konflikt zwischen den Figuren, der die Handlung vorantreibt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Das... das wusste ich nicht. Warum haben sie mir nie davon erzählt?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht authentisch für eine 16-jährige Figur.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Hinweise in ihrem Spind gefunden und folgt ihnen zusammen mit Nex und Robin.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Hinweise in Mias Spind gelegt?",
+      "Wer ist der Mann, der sie gewarnt hat?",
+      "Was ist das Familiengeheimnis?"
+     ]
+    },
+    "zusammenfassung": "Mia findet mysteriöse Hinweise in ihrem Spind. Zusammen mit Nex und Robin folgt sie den Hinweisen, die sie zu einem Familiengeheimnis führen. Sie treffen einen Mann, der sie warnt und ihnen die Wahrheit über Mias Familie erzählt.",
+    "anweisungen": [
+     "Die Einleitung sollte ansprechender gestaltet werden, um das Interesse der Zuschauer zu wecken.",
+     "Es sollte einen Konflikt zwischen den Figuren geben, der die Handlung vorantreibt.",
+     "Der Dialog sollte authentischer für die Altersgruppe der Figuren sein.",
+     "Es sollten mehr Hinweise gegeben werden, wer hinter den mysteriösen Hinweisen steckt, um die Spannung aufrechtzuerhalten.",
+     "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 312.5
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.9,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Mia, dein Spind hat",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zu der ansonsten eher neutralen Sprache.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Irgend so ein Idiot",
+      "Kriterium": "figuren",
+      "problem": "Nex reagiert übertrieben wütend. Seine Reaktion wirkt unpassend und wenig charakteristisch.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Da steht doch was von",
+      "Kriterium": "dialog",
+      "problem": "Robin wiederholt das, was bereits offensichtlich ist. Der Dialog ist unnötig.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Leute, seht mal!",
+      "Kriterium": "dialog",
+      "problem": "Der Ausruf ist klischeehaft und wenig originell.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ey, Alter, was willst du?",
+      "Kriterium": "dialog",
+      "problem": "Die Anrede ist unpassend und wirkt aufgesetzt. Nex' Reaktion ist erneut übertrieben.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Das... das wusste ich nicht.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist holprig und wenig überzeugend. Mia's Reaktion wirkt unnatürlich.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Warum bist du dann nicht",
+      "Kriterium": "konflikt",
+      "problem": "Der Streit zwischen Mia und dem Mann ist abrupt und unlogisch. Die Motivationen sind unklar.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Wer hätte gedacht, dass",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und lässt viele Fragen offen. Es bietet keine wirkliche Auflösung.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet Hinweise, die zu einem Familiengeheimnis führen.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "Mia erfährt, dass ihre Familie ein Geheimnis hat, das sie nie erzählt hat.",
+     "offene_fragen": [
+      "Wer hat die Hinweise hinterlassen?",
+      "Was ist das Familiengeheimnis?",
+      "Warum hat die Familie Mia nie von dem Geheimnis erzählt?",
+      "Warum warnt der Mann Mia und ihre Freunde?"
+     ]
+    },
+    "zusammenfassung": "Mia findet mysteriöse Hinweise in ihrem Spind, die sie und ihre Freunde Nex und Robin zu einem alten Rathaus führen. Dort erfahren sie, dass Mias Familie ein dunkles Geheimnis birgt, das mit einem Mann zusammenhängt, der sie warnt. Die Freunde konfrontieren die Familie und versuchen, die Situation zu verstehen, ohne die Polizei zu rufen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, Mia' durch eine natürlichere Anrede, die zum Charakter von Nex passt.",
+     "Zeile 5: Reduziere Nex' Wutausbruch. Lass ihn eher besorgt oder neugierig reagieren.",
+     "Zeile 8: Streiche die Zeile. Robins Kommentar ist unnötig und verlangsamt die Handlung.",
+     "Zeile 13: Formuliere Nex' Frage um, um sie weniger aggressiv und authentischer zu gestalten.",
+     "Zeile 19: Entwickle den Konflikt zwischen Mia und dem Mann weiter. Gib ihm eine stärkere Motivation und eine logischere Erklärung.",
+     "Zeile 21: Erweitere das Ende, um zumindest einige der offenen Fragen zu beantworten und einen stärkeren Abschluss zu bieten. Zeige die Konsequenzen der Enthüllung."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 451.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.44",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mia findet jeden Morgen mysteriöse Hinweise in ihrem Spind.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "zitat": "Nein, wir müssen vorsichtig sein. Was, wenn das ernst ist?",
+    "kriterium": "konflikt",
+    "problem": "Es gibt keinen Konflikt zwischen den Figuren, der die Handlung vorantreibt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Das... das wusste ich nicht. Warum haben sie mir nie davon erzählt?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht authentisch für eine 16-jährige Figur.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Mia, dein Spind hat",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zu der ansonsten eher neutralen Sprache.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Irgend so ein Idiot",
+    "Kriterium": "figuren",
+    "problem": "Nex reagiert übertrieben wütend. Seine Reaktion wirkt unpassend und wenig charakteristisch.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Da steht doch was von",
+    "Kriterium": "dialog",
+    "problem": "Robin wiederholt das, was bereits offensichtlich ist. Der Dialog ist unnötig.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Leute, seht mal!",
+    "Kriterium": "dialog",
+    "problem": "Der Ausruf ist klischeehaft und wenig originell.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ey, Alter, was willst du?",
+    "Kriterium": "dialog",
+    "problem": "Die Anrede ist unpassend und wirkt aufgesetzt. Nex' Reaktion ist erneut übertrieben.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Das... das wusste ich nicht.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist holprig und wenig überzeugend. Mia's Reaktion wirkt unnatürlich.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Warum bist du dann nicht",
+    "Kriterium": "konflikt",
+    "problem": "Der Streit zwischen Mia und dem Mann ist abrupt und unlogisch. Die Motivationen sind unklar.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Wer hätte gedacht, dass",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist abrupt und lässt viele Fragen offen. Es bietet keine wirkliche Auflösung.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet Hinweise, die zu einem Familiengeheimnis führen.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "Mia erfährt, dass ihre Familie ein Geheimnis hat, das sie nie erzählt hat.",
+   "offene_fragen": [
+    "Wer hat die Hinweise hinterlassen?",
+    "Was ist das Familiengeheimnis?",
+    "Warum hat die Familie Mia nie von dem Geheimnis erzählt?",
+    "Warum warnt der Mann Mia und ihre Freunde?"
+   ]
+  },
+  "zusammenfassung": "Mia findet mysteriöse Hinweise in ihrem Spind, die sie und ihre Freunde Nex und Robin zu einem alten Rathaus führen. Dort erfahren sie, dass Mias Familie ein dunkles Geheimnis birgt, das mit einem Mann zusammenhängt, der sie warnt. Die Freunde konfrontieren die Familie und versuchen, die Situation zu verstehen, ohne die Polizei zu rufen.",
+  "anweisungen": [
+   "Die Einleitung sollte ansprechender gestaltet werden, um das Interesse der Zuschauer zu wecken.",
+   "Es sollte einen Konflikt zwischen den Figuren geben, der die Handlung vorantreibt.",
+   "Der Dialog sollte authentischer für die Altersgruppe der Figuren sein.",
+   "Es sollten mehr Hinweise gegeben werden, wer hinter den mysteriösen Hinweisen steckt, um die Spannung aufrechtzuerhalten.",
+   "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Ersetze 'Digga, Mia' durch eine natürlichere Anrede, die zum Charakter von Nex passt.",
+   "Zeile 5: Reduziere Nex' Wutausbruch. Lass ihn eher besorgt oder neugierig reagieren.",
+   "Zeile 8: Streiche die Zeile. Robins Kommentar ist unnötig und verlangsamt die Handlung.",
+   "Zeile 13: Formuliere Nex' Frage um, um sie weniger aggressiv und authentischer zu gestalten.",
+   "Zeile 19: Entwickle den Konflikt zwischen Mia und dem Mann weiter. Gib ihm eine stärkere Motivation und eine logischere Erklärung.",
+   "Zeile 21: Erweitere das Ende, um zumindest einige der offenen Fragen zu beantworten und einen stärkeren Abschluss zu bieten. Zeige die Konsequenzen der Enthüllung."
+  ]
+ },
+ "werkstatt_lauf": "17"
+}

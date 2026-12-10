@@ -1,0 +1,615 @@
+{
+ "saetze": [
+  "Ben, du Verräter! Was hast du getan?",
+  "Ich hab dich gesehen! Du trainierst heimlich für den Wettbewerb. Ohne mich!",
+  "Warte, was? Du hast doch gesagt, du trainierst für den Sportunterricht...",
+  "Bruder, hast du nicht mitgekriegt, dass Ben immer früher zur Schule kommt?",
+  "Klar hab ich das gesehen! Aber ich dachte, du machst was für die Uni. Nicht, dass du mich verarscht!",
+  "Warum hast du dann nichts gesagt? Wir sind doch ein Team!",
+  "Das ist doch keine Ausrede! Wenn du so denkst, dann brauchen wir den Wettbewerb gar nicht erst antreten!",
+  "Das ist doch Quatsch! Wir sind ein Team! Wir gewinnen zusammen oder gar nicht!",
+  "Aber Lena, du kannst doch nicht einfach aufgeben!",
+  "Ich geb nicht auf. Ich will nur, dass Ben ehrlich ist.",
+  "Ich verstehe, warum du das gemacht hast. Aber wir müssen zusammenhalten. Als Team.",
+  "Okay, dann trainieren wir jetzt gemeinsam. Und wir gewinnen den Wettbewerb. Zusammen.",
+  "Ich helf euch! Ich hab gehört, dass man...",
+  "Oh nein! Meine Notizen!",
+  "Robin, was hast du getan?",
+  "Ich hab deine Notizen fallen lassen. Und jetzt sind sie mit Kaffee verschmiert.",
+  "Tja, jetzt müssen wir uns richtig ins Zeug legen.",
+  "Ach, und wenn du allein trainierst, ist das besser? Das ist doch unfair!",
+  "Leute, beruhigt euch! Vielleicht können wir ja Hilfe holen?",
+  "Robin hat Recht. Wir fragen die anderen aus der Klasse. Die helfen bestimmt.",
+  "Werden sie den Wettbewerb noch schaffen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "nex",
+  "robin",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "wütend",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Verrat",
+  "Freundschaft",
+  "Wettbewerb",
+  "Team",
+  "Wahrheit",
+  "Training",
+  "Chaos",
+  "Entscheidung>"
+ ],
+ "hashtags": [
+  "#Wettbewerb",
+  "#Verrat",
+  "#Teamwork",
+  "#Entscheidung",
+  "#Schule",
+  "#Chaos",
+  "#Emotionen>"
+ ],
+ "titel": "<Verrat im Team?>",
+ "stimmung": "emotional",
+ "beschreibung": "Lena findet heraus, dass ihr bester Freund Ben heimlich für einen Schulwettbewerb trainiert. Jetzt muss sie entscheiden, ob sie ihn zur Rede stellt oder ihm den Sieg lässt.",
+ "pruef_fehler": [],
+ "woerter": 233,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "can"
+ ],
+ "idee": "Lena findet heraus, dass ihr bester Freund Ben heimlich für einen Schulwettbewerb trainiert, bei dem sie eigentlich gemeinsam antreten wollten, und muss entscheiden, ob sie ihn darauf hinweist oder ihn gewinnen lässt.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: <Ben trainiert heimlich für den Schulwettbewerb, weil er Angst hat, dass Lena und er gemeinsam verlieren und ihre Freundschaft darunter leidet.>\n\nMOTIVE:\n- <Lena (Nex): Will Ben konfrontieren, weil sie sich betrogen fühlt. Verbirgt ihre Enttäuschung und Wut.>\n- <Ben: Will gewinnen, um Lena zu beeindrucken und ihre Freundschaft zu schützen. Verbirgt sein Training.>\n- <Robin: Will helfen, aber verursacht Chaos. Verbirgt seine Nervosität.>\n- <Can: Will vermitteln und die Wahrheit herausfinden. Verbirgt seine Skepsis.>\n\nHOOK: <\"Ben, du Verräter! Was hast du getan?\"> (Lena steht wütend vor Ben, der schuldbewusst aussieht)\n\nKONFLIKT: <Lena will Ben zur Rede stellen, weil er heimlich für den Wettbewerb trainiert, während sie persönlich ihre gemeinsame Teilnahme und Freundschaft auf dem Spiel hat.>\n\nHINWEISE:\n- <Robin: \"Aber Ben, du hast doch gesagt, du trainierst für den Sportunterricht...\">\n- <Can: \"Lena, hast du nicht gesehen, dass Ben immer früher zur Schule kommt?\">\n\nFALSCHE_FAEHRTE: <Lena verdächtigt Ben, absichtlich ihre gemeinsame Teilnahme sabotieren zu wollen, weil er den Ruhm allein ernten will.>\n\nESKALATION: <Lena droht, Ben beim Lehrer zu verraten, wenn er nicht gesteht. Robin versucht zu vermitteln und macht alles noch schlimmer, indem er versehentlich Lens Notizen für den Wettbewerb zerstört.>\n\nWENDUNG: <Ben gesteht, dass er heimlich trainiert, weil er Angst hatte, dass sie gemeinsam verlieren und ihre Freundschaft darunter leiden würde.>\n\nAUFLOESUNG: <Ben: \"Ich wollte nicht, dass wir verlieren und uns deswegen streiten. Ich dachte, wenn ich allein gewinne, wäre alles okay.\">\n\nENDE: <Lena entschuldigt sich bei Ben und schlägt vor, gemeinsam zu trainieren und den Wettbewerb als Team zu meistern. Robin findet die zerknüllten Notizen wieder, aber sie sind mit Kaffee verschmiert. Can lacht trocken: \"Tja, jetzt müssen wir uns richtig ins Zeug legen.\" (Cliffhanger: Werden sie den Wettbewerb noch schaffen?)>\n\nSTIMMUNG: <emotional|spannung>\n\nORTE: <klassenzimmer|schulhof>",
+ "versuch": 1,
+ "dauer_s": 2580.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 331.8,
+  "plan_s": 532.1,
+  "dialog_s": 859.9,
+  "lektorat_s": 622.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "61b8fbcf87",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 4
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 7,
+     "zitat": "Das ist doch keine Ausrede!",
+     "kriterium": "dialog",
+     "problem": "Nex' Reaktion erscheint hier übertrieben, da Ben seine Gründe noch nicht vollständig erklärt hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Oh nein! Meine Notizen!",
+     "kriterium": "straffheit",
+     "problem": "Dieser Ausruf von Robin lenkt von der eigentlichen Handlung ab und bremst die Spannung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ach, und wenn du allein trainierst, ist das besser? Das ist doch unfair!",
+     "kriterium": "logik",
+     "problem": "Nex' Aussage ist hier unlogisch, da sie zuvor selbst vorgeschlagen hat, gemeinsam zu trainieren.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat herausgefunden, dass Ben heimlich für einen Wettbewerb trainiert und ist sauer auf ihn.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "Angst vor Neks Reaktion",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt, dass Ben heimlich für einen Wettbewerb trainiert und ist sauer, dass er nicht eingeweiht wurde. Ben gibt zu, dass er es aus Angst vor Neks Reaktion geheim gehalten hat. Nex ist traurig, aber sie einigen sich darauf, gemeinsam zu trainieren. Robin verschmiert Neks Notizen mit Kaffee und sie müssen Hilfe suchen.",
+   "anweisungen": [
+    "In Zeile 7 sollte Nex ihre Reaktion etwas abmildern, da Ben seine Gründe noch nicht vollständig erklärt hat.",
+    "In Zeile 14 sollte Robin seine Notizen erwähnen, aber nicht die Handlung unterbrechen.",
+    "In Zeile 18 sollte Nex ihre Aussage klären, um keinen Widerspruch zur vorherigen Aussage aufkommen zu lassen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 401.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 4
+   },
+   "gesamt": 4.46,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich hab dich gesehen!",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist übertrieben und wirkt unnatürlich. 'Ich hab dich gesehen!' ist eine sehr direkte und aggressive Reaktion.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Das ist doch keine Ausrede!",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist wieder sehr direkt und wenig nuanciert. Es wirkt, als würden die Figuren nur Vorwürfe raushauen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Wenn du so denkst, dann...",
+     "Kriterium": "konflikt",
+     "Problem": "Die Eskalation des Konflikts ist zu schnell und unlogisch. Nex droht, den Wettbewerb abzusagen, obwohl es noch keine klare Erklärung gibt.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich verstehe, warum du das gemacht hast.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' plötzliche Akzeptanz und Verständnis wirken unverdient und unmotiviert, nachdem sie sich gerade noch so aufgebracht gezeigt hat.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Oh nein! Meine Notizen!",
+     "Kriterium": "straffheit",
+     "Problem": "Robins Reaktion auf das Verschütten der Notizen ist übertrieben und lenkt von der eigentlichen Handlung ab. Es wirkt wie eine billige Komödie-Einlage.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Ach, und wenn du allein trainierst, ist das besser?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist wieder sehr direkt und aggressiv. Nex' Aussage ist unnötig und trägt nicht zur Geschichte bei.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ben hat heimlich für einen Wettbewerb trainiert, was Nex wütend macht, weil sie erwartet hatten, dass sie als Team zusammenarbeiten.",
+    "wer_ist_verantwortlich": "Ben hat das heimliche Training ausgelöst.",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum trainiert Ben heimlich? Was ist der Wettbewerb?",
+     "Warum hat Ben Nex nichts von seinem Training erzählt?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Robin und Can entdecken, dass Ben heimlich für einen Wettbewerb trainiert, obwohl sie als Team geplant hatten, zusammen anzutreten. Nach anfänglichem Zorn und Misstrauen einigen sie sich, gemeinsam zu trainieren, doch Robins Ungeschicklichkeit führt dazu, dass die Notizen durcheinanderkommen. Schließlich beschließen sie, die Klasse um Hilfe zu bitten, um den Wettbewerb zu schaffen.",
+   "anweisungen": [
+    "Zeile 2: Ändere den Dialog. Lass Nex etwas weniger aggressiv reagieren, z.B. 'Was machst du denn hier?'.",
+    "Zeile 7: Reduziere die Eskalation. Lass Nex stattdessen fragen, warum Ben heimlich trainiert, anstatt den Wettbewerb zu gefährden.",
+    "Zeile 11: Gib Nex einen konkreten Grund, warum sie Bens Verhalten plötzlich versteht. Vielleicht hat Ben ihr etwas erzählt, das sie vorher nicht wusste.",
+    "Zeile 14: Überarbeite die Szene mit den Notizen. Lass Robin stattdessen einen wichtigen Hinweis für das Training verlieren, der die Gruppe vor eine neue Herausforderung stellt.",
+    "Zeile 18: Streiche die Zeile oder formuliere sie um, um den Dialog natürlicher und weniger konfrontativ zu gestalten.",
+    "Füge eine Szene hinzu, in der Bens Motiv für das heimliche Training enthüllt wird. Das könnte die Geschichte emotionaler und nachvollziehbarer machen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 544.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 5.5,
+   "straffheit": 4.0
+  },
+  "gesamt": 4.87,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 4
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 7,
+      "zitat": "Das ist doch keine Ausrede!",
+      "kriterium": "dialog",
+      "problem": "Nex' Reaktion erscheint hier übertrieben, da Ben seine Gründe noch nicht vollständig erklärt hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Oh nein! Meine Notizen!",
+      "kriterium": "straffheit",
+      "problem": "Dieser Ausruf von Robin lenkt von der eigentlichen Handlung ab und bremst die Spannung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Ach, und wenn du allein trainierst, ist das besser? Das ist doch unfair!",
+      "kriterium": "logik",
+      "problem": "Nex' Aussage ist hier unlogisch, da sie zuvor selbst vorgeschlagen hat, gemeinsam zu trainieren.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex hat herausgefunden, dass Ben heimlich für einen Wettbewerb trainiert und ist sauer auf ihn.",
+     "wer_ist_verantwortlich": "Ben",
+     "motiv": "Angst vor Neks Reaktion",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex entdeckt, dass Ben heimlich für einen Wettbewerb trainiert und ist sauer, dass er nicht eingeweiht wurde. Ben gibt zu, dass er es aus Angst vor Neks Reaktion geheim gehalten hat. Nex ist traurig, aber sie einigen sich darauf, gemeinsam zu trainieren. Robin verschmiert Neks Notizen mit Kaffee und sie müssen Hilfe suchen.",
+    "anweisungen": [
+     "In Zeile 7 sollte Nex ihre Reaktion etwas abmildern, da Ben seine Gründe noch nicht vollständig erklärt hat.",
+     "In Zeile 14 sollte Robin seine Notizen erwähnen, aber nicht die Handlung unterbrechen.",
+     "In Zeile 18 sollte Nex ihre Aussage klären, um keinen Widerspruch zur vorherigen Aussage aufkommen zu lassen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 401.4
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 4
+    },
+    "gesamt": 4.46,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Ich hab dich gesehen!",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist übertrieben und wirkt unnatürlich. 'Ich hab dich gesehen!' ist eine sehr direkte und aggressive Reaktion.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Das ist doch keine Ausrede!",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist wieder sehr direkt und wenig nuanciert. Es wirkt, als würden die Figuren nur Vorwürfe raushauen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Wenn du so denkst, dann...",
+      "Kriterium": "konflikt",
+      "Problem": "Die Eskalation des Konflikts ist zu schnell und unlogisch. Nex droht, den Wettbewerb abzusagen, obwohl es noch keine klare Erklärung gibt.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich verstehe, warum du das gemacht hast.",
+      "Kriterium": "figuren",
+      "Problem": "Nex' plötzliche Akzeptanz und Verständnis wirken unverdient und unmotiviert, nachdem sie sich gerade noch so aufgebracht gezeigt hat.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Oh nein! Meine Notizen!",
+      "Kriterium": "straffheit",
+      "Problem": "Robins Reaktion auf das Verschütten der Notizen ist übertrieben und lenkt von der eigentlichen Handlung ab. Es wirkt wie eine billige Komödie-Einlage.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Ach, und wenn du allein trainierst, ist das besser?",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist wieder sehr direkt und aggressiv. Nex' Aussage ist unnötig und trägt nicht zur Geschichte bei.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ben hat heimlich für einen Wettbewerb trainiert, was Nex wütend macht, weil sie erwartet hatten, dass sie als Team zusammenarbeiten.",
+     "wer_ist_verantwortlich": "Ben hat das heimliche Training ausgelöst.",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum trainiert Ben heimlich? Was ist der Wettbewerb?",
+      "Warum hat Ben Nex nichts von seinem Training erzählt?"
+     ]
+    },
+    "zusammenfassung": "Die Freunde Nex, Robin und Can entdecken, dass Ben heimlich für einen Wettbewerb trainiert, obwohl sie als Team geplant hatten, zusammen anzutreten. Nach anfänglichem Zorn und Misstrauen einigen sie sich, gemeinsam zu trainieren, doch Robins Ungeschicklichkeit führt dazu, dass die Notizen durcheinanderkommen. Schließlich beschließen sie, die Klasse um Hilfe zu bitten, um den Wettbewerb zu schaffen.",
+    "anweisungen": [
+     "Zeile 2: Ändere den Dialog. Lass Nex etwas weniger aggressiv reagieren, z.B. 'Was machst du denn hier?'.",
+     "Zeile 7: Reduziere die Eskalation. Lass Nex stattdessen fragen, warum Ben heimlich trainiert, anstatt den Wettbewerb zu gefährden.",
+     "Zeile 11: Gib Nex einen konkreten Grund, warum sie Bens Verhalten plötzlich versteht. Vielleicht hat Ben ihr etwas erzählt, das sie vorher nicht wusste.",
+     "Zeile 14: Überarbeite die Szene mit den Notizen. Lass Robin stattdessen einen wichtigen Hinweis für das Training verlieren, der die Gruppe vor eine neue Herausforderung stellt.",
+     "Zeile 18: Streiche die Zeile oder formuliere sie um, um den Dialog natürlicher und weniger konfrontativ zu gestalten.",
+     "Füge eine Szene hinzu, in der Bens Motiv für das heimliche Training enthüllt wird. Das könnte die Geschichte emotionaler und nachvollziehbarer machen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 544.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.46",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist doch“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 7,
+    "zitat": "Das ist doch keine Ausrede!",
+    "kriterium": "dialog",
+    "problem": "Nex' Reaktion erscheint hier übertrieben, da Ben seine Gründe noch nicht vollständig erklärt hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Oh nein! Meine Notizen!",
+    "kriterium": "straffheit",
+    "problem": "Dieser Ausruf von Robin lenkt von der eigentlichen Handlung ab und bremst die Spannung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Ach, und wenn du allein trainierst, ist das besser? Das ist doch unfair!",
+    "kriterium": "logik",
+    "problem": "Nex' Aussage ist hier unlogisch, da sie zuvor selbst vorgeschlagen hat, gemeinsam zu trainieren.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Ich hab dich gesehen!",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist übertrieben und wirkt unnatürlich. 'Ich hab dich gesehen!' ist eine sehr direkte und aggressive Reaktion.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Das ist doch keine Ausrede!",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist wieder sehr direkt und wenig nuanciert. Es wirkt, als würden die Figuren nur Vorwürfe raushauen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Wenn du so denkst, dann...",
+    "Kriterium": "konflikt",
+    "Problem": "Die Eskalation des Konflikts ist zu schnell und unlogisch. Nex droht, den Wettbewerb abzusagen, obwohl es noch keine klare Erklärung gibt.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich verstehe, warum du das gemacht hast.",
+    "Kriterium": "figuren",
+    "Problem": "Nex' plötzliche Akzeptanz und Verständnis wirken unverdient und unmotiviert, nachdem sie sich gerade noch so aufgebracht gezeigt hat.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Oh nein! Meine Notizen!",
+    "Kriterium": "straffheit",
+    "Problem": "Robins Reaktion auf das Verschütten der Notizen ist übertrieben und lenkt von der eigentlichen Handlung ab. Es wirkt wie eine billige Komödie-Einlage.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Ach, und wenn du allein trainierst, ist das besser?",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist wieder sehr direkt und aggressiv. Nex' Aussage ist unnötig und trägt nicht zur Geschichte bei.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ben hat heimlich für einen Wettbewerb trainiert, was Nex wütend macht, weil sie erwartet hatten, dass sie als Team zusammenarbeiten.",
+   "wer_ist_verantwortlich": "Ben hat das heimliche Training ausgelöst.",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum trainiert Ben heimlich? Was ist der Wettbewerb?",
+    "Warum hat Ben Nex nichts von seinem Training erzählt?"
+   ]
+  },
+  "zusammenfassung": "Die Freunde Nex, Robin und Can entdecken, dass Ben heimlich für einen Wettbewerb trainiert, obwohl sie als Team geplant hatten, zusammen anzutreten. Nach anfänglichem Zorn und Misstrauen einigen sie sich, gemeinsam zu trainieren, doch Robins Ungeschicklichkeit führt dazu, dass die Notizen durcheinanderkommen. Schließlich beschließen sie, die Klasse um Hilfe zu bitten, um den Wettbewerb zu schaffen.",
+  "anweisungen": [
+   "In Zeile 7 sollte Nex ihre Reaktion etwas abmildern, da Ben seine Gründe noch nicht vollständig erklärt hat.",
+   "In Zeile 14 sollte Robin seine Notizen erwähnen, aber nicht die Handlung unterbrechen.",
+   "In Zeile 18 sollte Nex ihre Aussage klären, um keinen Widerspruch zur vorherigen Aussage aufkommen zu lassen.",
+   "Zeile 2: Ändere den Dialog. Lass Nex etwas weniger aggressiv reagieren, z.B. 'Was machst du denn hier?'.",
+   "Zeile 7: Reduziere die Eskalation. Lass Nex stattdessen fragen, warum Ben heimlich trainiert, anstatt den Wettbewerb zu gefährden.",
+   "Zeile 11: Gib Nex einen konkreten Grund, warum sie Bens Verhalten plötzlich versteht. Vielleicht hat Ben ihr etwas erzählt, das sie vorher nicht wusste.",
+   "Zeile 14: Überarbeite die Szene mit den Notizen. Lass Robin stattdessen einen wichtigen Hinweis für das Training verlieren, der die Gruppe vor eine neue Herausforderung stellt.",
+   "Zeile 18: Streiche die Zeile oder formuliere sie um, um den Dialog natürlicher und weniger konfrontativ zu gestalten.",
+   "Füge eine Szene hinzu, in der Bens Motiv für das heimliche Training enthüllt wird. Das könnte die Geschichte emotionaler und nachvollziehbarer machen."
+  ]
+ },
+ "werkstatt_lauf": "17"
+}

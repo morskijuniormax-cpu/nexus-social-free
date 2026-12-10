@@ -1,0 +1,638 @@
+{
+ "saetze": [
+  "Can hat mich aus dem Team geschmissen – und jetzt will er mich zurück?",
+  "Ich wusste, dass du das vorhattest, Bruder. Du willst einfach Kapitän sein.",
+  "Das ist nicht der Grund. Du bist einfach nicht gut genug.",
+  "Digga, das ist nicht fair! Jonas ist unser bester Spieler.",
+  "Und jetzt willst du mich zurück? Weil ihr ohne mich keine Chance habt?",
+  "Das stimmt nicht. Wir schaffen das schon.",
+  "Warum trainierst du heimlich, Jonas?",
+  "Weil ich wusste, dass sie mich brauchen würden. Ich schwöre, Can hat mich nur rausgeschmissen, weil er Kapitän sein wollte.",
+  "Das Spiel beginnt, und es sieht schlecht aus für Cans Team.",
+  "Wir müssen was ändern. Jonas hätte uns helfen können.",
+  "Es ist zu spät, Can. Du hast ihn weggeschickt.",
+  "Ich wusste, dass du mich brauchen würdest, Can. Aber jetzt ist es zu spät.",
+  "Du hast dich doch nur für Kapitän aufgedrängt, Can. Und jetzt siehst du, was du davon hast.",
+  "Digga, das ist nicht fair! Jonas hat sich den Arsch aufgerissen für das Team.",
+  "Okay, okay. Vielleicht war es ein Fehler. Komm zurück, Jonas. Wir brauchen dich.",
+  "Verpiss dich, Can. Ihr habt mich fallen lassen, jetzt schaut zu, wie ich gewinne.",
+  "Jonas, zeig ihnen, was du draufhast! Los, Bruder, mach's ihnen!",
+  "Ich schwöre, ich werde das Spiel heute gewinnen. Und Can wird zuschauen müssen.",
+  "Das ist nicht fair. Wir können das noch drehen.",
+  "Zu spät, Can. Dein Stolz hat dich verloren.",
+  "Ja, und jetzt genieße ich meinen Sieg.",
+  "Das war's dann wohl mit unserem Team.",
+  "Nicht unser Team, Can. Dein Team.",
+  "Jonas und sein neues Team feiern den Sieg, während Can und sein Team zuschauen.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "erzaehler",
+  "can",
+  "nex",
+  "jonas",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Fußball",
+  "Rache",
+  "Kapitän",
+  "Team",
+  "Sieg",
+  "Betrug",
+  "Training",
+  "heimlich"
+ ],
+ "hashtags": [
+  "#Fußball",
+  "#Rache",
+  "#Team",
+  "#Sieg",
+  "#Betrug",
+  "#Schulhof",
+  "#Park",
+  "#Jugend"
+ ],
+ "titel": "Can, du hast dich verzockt",
+ "stimmung": "spannung",
+ "beschreibung": "Jonas will sich an Can rächen, weil er ihn aus dem Team geworfen hat. Doch als Can merkt, dass sie ohne Jonas keine Chance haben, ist es schon zu spät.",
+ "pruef_fehler": [],
+ "woerter": 276,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "can"
+ ],
+ "idee": "Jonas wird von seinem besten Freund Can aus dem Team für die Schulmeisterschaft im Fußball gekickt, weil Can selbst den Kapitänsplatz will, doch als Can merkt, dass der Gegner ein viel besserer Team ist, will er Jonas zurückholen - zu spät.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Can hat Jonas aus dem Team geworfen, um selbst Kapitän zu werden, aber der Gegner ist zu stark, also will er Jonas zurück. Jonas wusste schon vorher von Cans Plan und hat heimlich trainiert.\n\nMOTIVE:\n- Nex: Will das Team retten und Jonas helfen, weil er loyal ist.\n- Jonas: Will sich an Can rächen, weil er ihn betrogen hat.\n- Can: Will Kapitän sein und das Team nicht verlieren.\n\nHOOK: \"Can hat mich aus dem Team geschmissen – und jetzt will er mich zurück?\"\n\nKONFLIKT: Jonas will sich an Can rächen, Can will das Spiel gewinnen, Nex will das Team retten.\n\nHINWEISE:\n- Jonas sagt: \"Ich wusste, dass du das vorhattest.\"\n- Nex fragt: \"Warum trainierst du heimlich, Jonas?\"\n\nFALSCHE_FAEHRTE: Man denkt, Jonas hat selbst Mist gebaut und wurde deswegen rausgeschmissen.\n\nESKALATION: Das Spiel geht schlecht aus, Can merkt, dass sie ohne Jonas keine Chance haben.\n\nWENDUNG: Jonas kommt mit einem anderen Team und gewinnt das Spiel.\n\nAUFLOESUNG: \"Ich wusste, dass du mich brauchen würdest, Can. Aber jetzt ist es zu spät.\"\n\nENDE: Jonas und sein neues Team feiern den Sieg, während Can und sein Team zuschauen.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, park",
+ "versuch": 1,
+ "dauer_s": 2140.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 339.4,
+  "plan_s": 370.1,
+  "dialog_s": 642.2,
+  "lektorat_s": 482.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "155ba12048",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "zitat": "Du bist einfach nicht gut genug.",
+     "kriterium": "dialog",
+     "problem": "Die Begründung für Jonas' Rauswurf ist schwach und unklar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Du hast dich doch nur für Kapitän aufgedrängt, Can.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Jonas denkt, dass Can sich nur für den Kapitänsposten aufgedrängt hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Zu spät, Can. Dein Stolz hat dich verloren.",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage ist unlogisch und passt nicht zu seinem Charakter.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas wurde aus dem Team geworfen und hat sich heimlich für ein anderes Team vorbereitet, um sich an Can zu rächen.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Kapitän sein und Jonas war nicht gut genug.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Can wirft Jonas aus dem Team, was Nex aufregt. Jonas trainiert heimlich und will sich an Can rächen. Das Spiel beginnt schlecht für Cans Team. Can erkennt seinen Fehler und will Jonas zurückholen, aber Jonas lehnt ab und gewinnt das Spiel mit seinem neuen Team.",
+   "anweisungen": [
+    "Klarstellen, warum Jonas denkt, dass Can sich nur für den Kapitänsposten aufgedrängt hat.",
+    "Nex' Aussage in Zeile 20 anpassen, um zu seinem Charakter zu passen.",
+    "Die Begründung für Jonas' Rauswurf klarer formulieren.",
+    "Die Emotionen der Figuren besser herausarbeiten, um den Konflikt zu vertiefen.",
+    "Die Wendung überraschender gestalten, um das Ende interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 639.8
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Du willst einfach Kapitän sein.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell. Die Anschuldigung ist zu direkt und wenig subtil.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Du bist einfach nicht gut genug.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist brutal und wenig motiviert. Es fehlt eine Erklärung, warum Can diese Einschätzung hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Warum trainierst du heimlich, Jonas?",
+     "kriterium": "logik",
+     "problem": "Die Frage ist unlogisch. Wenn Jonas wusste, dass er gebraucht würde, warum hat er nicht einfach offen trainiert?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Es ist zu spät, Can. Du hast ihn weggeschickt.",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist redundant und wiederholt bereits Gesagtes. Sie trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Verpiss dich, Can.",
+     "kriterium": "dialog",
+     "problem": "Der Ausdruck ist übertrieben und passt nicht zum ansonsten eher jugendlichen Slang.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Nicht unser Team, Can. Dein Team.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und wenig befriedigend. Es fehlt eine emotionale Auflösung oder eine Reflexion über die Ereignisse.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas wechselt das Team und gewinnt das Spiel gegen Cans Team.",
+    "wer_ist_verantwortlich": "Can hat Jonas aus dem Team geworfen, was Jonas dazu veranlasste, das Team zu wechseln.",
+    "motiv": "Can wollte Kapitän sein, Jonas wollte beweisen, dass er gut genug ist und Can rächen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Can Jonas ursprünglich aus dem Team geworfen? Was war der genaue Grund, der über Cans Wunsch nach der Kapitänsrolle hinausgeht?",
+     "Welche Sportart wird gespielt?"
+    ]
+   },
+   "zusammenfassung": "Can schmeisst Jonas aus dem Team, was zu einem Streit führt. Jonas wechselt das Team und gewinnt das Spiel, während Can und sein Team zusehen müssen. Die Geschichte endet mit einem Sieg für Jonas und der Erkenntnis, dass Cans Stolz das Team zerstört hat.",
+   "anweisungen": [
+    "Zeile 3: Ersetze \"Du bist einfach nicht gut genug\" durch eine spezifischere Begründung für Cans Entscheidung. Zum Beispiel: \"Deine Passgenauigkeit war in letzter Zeit einfach nicht da.\"",
+    "Zeile 7: Lösche die Frage. Lass Jonas stattdessen eine kurze, selbstbewusste Antwort geben, die seine Motivation verdeutlicht.",
+    "Zeile 16: Ersetze \"Verpiss dich, Can\" durch eine weniger aggressive Formulierung, die zum Charakter von Jonas passt.",
+    "Zeile 23: Überarbeite das Ende, um eine stärkere emotionale Auflösung zu schaffen. Zum Beispiel: Can erkennt, dass sein Stolz ihn blind gemacht hat und entschuldigt sich bei Jonas.",
+    "Füge eine Szene hinzu, in der die Sportart klar wird und die Dynamik des Spiels besser dargestellt wird.",
+    "Entwickle die Motivationen der Figuren weiter. Warum ist Can so stolz? Warum ist Jonas so nachtragend?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 578.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 5.0,
+   "figuren": 5.0,
+   "konflikt": 6.5,
+   "dialog": 4.5,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.82,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 3,
+      "zitat": "Du bist einfach nicht gut genug.",
+      "kriterium": "dialog",
+      "problem": "Die Begründung für Jonas' Rauswurf ist schwach und unklar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Du hast dich doch nur für Kapitän aufgedrängt, Can.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Jonas denkt, dass Can sich nur für den Kapitänsposten aufgedrängt hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Zu spät, Can. Dein Stolz hat dich verloren.",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage ist unlogisch und passt nicht zu seinem Charakter.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas wurde aus dem Team geworfen und hat sich heimlich für ein anderes Team vorbereitet, um sich an Can zu rächen.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can wollte Kapitän sein und Jonas war nicht gut genug.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Can wirft Jonas aus dem Team, was Nex aufregt. Jonas trainiert heimlich und will sich an Can rächen. Das Spiel beginnt schlecht für Cans Team. Can erkennt seinen Fehler und will Jonas zurückholen, aber Jonas lehnt ab und gewinnt das Spiel mit seinem neuen Team.",
+    "anweisungen": [
+     "Klarstellen, warum Jonas denkt, dass Can sich nur für den Kapitänsposten aufgedrängt hat.",
+     "Nex' Aussage in Zeile 20 anpassen, um zu seinem Charakter zu passen.",
+     "Die Begründung für Jonas' Rauswurf klarer formulieren.",
+     "Die Emotionen der Figuren besser herausarbeiten, um den Konflikt zu vertiefen.",
+     "Die Wendung überraschender gestalten, um das Ende interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 639.8
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 4.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Du willst einfach Kapitän sein.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig originell. Die Anschuldigung ist zu direkt und wenig subtil.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Du bist einfach nicht gut genug.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist brutal und wenig motiviert. Es fehlt eine Erklärung, warum Can diese Einschätzung hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Warum trainierst du heimlich, Jonas?",
+      "kriterium": "logik",
+      "problem": "Die Frage ist unlogisch. Wenn Jonas wusste, dass er gebraucht würde, warum hat er nicht einfach offen trainiert?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Es ist zu spät, Can. Du hast ihn weggeschickt.",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile ist redundant und wiederholt bereits Gesagtes. Sie trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Verpiss dich, Can.",
+      "kriterium": "dialog",
+      "problem": "Der Ausdruck ist übertrieben und passt nicht zum ansonsten eher jugendlichen Slang.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Nicht unser Team, Can. Dein Team.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und wenig befriedigend. Es fehlt eine emotionale Auflösung oder eine Reflexion über die Ereignisse.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas wechselt das Team und gewinnt das Spiel gegen Cans Team.",
+     "wer_ist_verantwortlich": "Can hat Jonas aus dem Team geworfen, was Jonas dazu veranlasste, das Team zu wechseln.",
+     "motiv": "Can wollte Kapitän sein, Jonas wollte beweisen, dass er gut genug ist und Can rächen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Can Jonas ursprünglich aus dem Team geworfen? Was war der genaue Grund, der über Cans Wunsch nach der Kapitänsrolle hinausgeht?",
+      "Welche Sportart wird gespielt?"
+     ]
+    },
+    "zusammenfassung": "Can schmeisst Jonas aus dem Team, was zu einem Streit führt. Jonas wechselt das Team und gewinnt das Spiel, während Can und sein Team zusehen müssen. Die Geschichte endet mit einem Sieg für Jonas und der Erkenntnis, dass Cans Stolz das Team zerstört hat.",
+    "anweisungen": [
+     "Zeile 3: Ersetze \"Du bist einfach nicht gut genug\" durch eine spezifischere Begründung für Cans Entscheidung. Zum Beispiel: \"Deine Passgenauigkeit war in letzter Zeit einfach nicht da.\"",
+     "Zeile 7: Lösche die Frage. Lass Jonas stattdessen eine kurze, selbstbewusste Antwort geben, die seine Motivation verdeutlicht.",
+     "Zeile 16: Ersetze \"Verpiss dich, Can\" durch eine weniger aggressive Formulierung, die zum Charakter von Jonas passt.",
+     "Zeile 23: Überarbeite das Ende, um eine stärkere emotionale Auflösung zu schaffen. Zum Beispiel: Can erkennt, dass sein Stolz ihn blind gemacht hat und entschuldigt sich bei Jonas.",
+     "Füge eine Szene hinzu, in der die Sportart klar wird und die Dynamik des Spiels besser dargestellt wird.",
+     "Entwickle die Motivationen der Figuren weiter. Warum ist Can so stolz? Warum ist Jonas so nachtragend?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 578.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich wusste dass“, „das ist nicht“, „ist nicht fair“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 3,
+    "zitat": "Du bist einfach nicht gut genug.",
+    "kriterium": "dialog",
+    "problem": "Die Begründung für Jonas' Rauswurf ist schwach und unklar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Du hast dich doch nur für Kapitän aufgedrängt, Can.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Jonas denkt, dass Can sich nur für den Kapitänsposten aufgedrängt hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Zu spät, Can. Dein Stolz hat dich verloren.",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage ist unlogisch und passt nicht zu seinem Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Du willst einfach Kapitän sein.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig originell. Die Anschuldigung ist zu direkt und wenig subtil.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Du bist einfach nicht gut genug.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist brutal und wenig motiviert. Es fehlt eine Erklärung, warum Can diese Einschätzung hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Warum trainierst du heimlich, Jonas?",
+    "kriterium": "logik",
+    "problem": "Die Frage ist unlogisch. Wenn Jonas wusste, dass er gebraucht würde, warum hat er nicht einfach offen trainiert?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Es ist zu spät, Can. Du hast ihn weggeschickt.",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile ist redundant und wiederholt bereits Gesagtes. Sie trägt nicht zur Handlung bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Verpiss dich, Can.",
+    "kriterium": "dialog",
+    "problem": "Der Ausdruck ist übertrieben und passt nicht zum ansonsten eher jugendlichen Slang.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Nicht unser Team, Can. Dein Team.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und wenig befriedigend. Es fehlt eine emotionale Auflösung oder eine Reflexion über die Ereignisse.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas wechselt das Team und gewinnt das Spiel gegen Cans Team.",
+   "wer_ist_verantwortlich": "Can hat Jonas aus dem Team geworfen, was Jonas dazu veranlasste, das Team zu wechseln.",
+   "motiv": "Can wollte Kapitän sein, Jonas wollte beweisen, dass er gut genug ist und Can rächen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Can Jonas ursprünglich aus dem Team geworfen? Was war der genaue Grund, der über Cans Wunsch nach der Kapitänsrolle hinausgeht?",
+    "Welche Sportart wird gespielt?"
+   ]
+  },
+  "zusammenfassung": "Can schmeisst Jonas aus dem Team, was zu einem Streit führt. Jonas wechselt das Team und gewinnt das Spiel, während Can und sein Team zusehen müssen. Die Geschichte endet mit einem Sieg für Jonas und der Erkenntnis, dass Cans Stolz das Team zerstört hat.",
+  "anweisungen": [
+   "Klarstellen, warum Jonas denkt, dass Can sich nur für den Kapitänsposten aufgedrängt hat.",
+   "Nex' Aussage in Zeile 20 anpassen, um zu seinem Charakter zu passen.",
+   "Die Begründung für Jonas' Rauswurf klarer formulieren.",
+   "Die Emotionen der Figuren besser herausarbeiten, um den Konflikt zu vertiefen.",
+   "Die Wendung überraschender gestalten, um das Ende interessanter zu machen.",
+   "Zeile 3: Ersetze \"Du bist einfach nicht gut genug\" durch eine spezifischere Begründung für Cans Entscheidung. Zum Beispiel: \"Deine Passgenauigkeit war in letzter Zeit einfach nicht da.\"",
+   "Zeile 7: Lösche die Frage. Lass Jonas stattdessen eine kurze, selbstbewusste Antwort geben, die seine Motivation verdeutlicht.",
+   "Zeile 16: Ersetze \"Verpiss dich, Can\" durch eine weniger aggressive Formulierung, die zum Charakter von Jonas passt.",
+   "Zeile 23: Überarbeite das Ende, um eine stärkere emotionale Auflösung zu schaffen. Zum Beispiel: Can erkennt, dass sein Stolz ihn blind gemacht hat und entschuldigt sich bei Jonas.",
+   "Füge eine Szene hinzu, in der die Sportart klar wird und die Dynamik des Spiels besser dargestellt wird.",
+   "Entwickle die Motivationen der Figuren weiter. Warum ist Can so stolz? Warum ist Jonas so nachtragend?"
+  ]
+ },
+ "werkstatt_lauf": "17"
+}

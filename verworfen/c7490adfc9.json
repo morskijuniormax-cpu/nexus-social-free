@@ -1,0 +1,734 @@
+{
+ "saetze": [
+  "Mia, du musst heute den Bus auslassen.",
+  "Ehrlich jetzt? Wer schreibt diese Notizen?",
+  "Die Handschrift sieht irgendwie vertraut aus.",
+  "Krank! Da hat jemand ein Geheimnis, Leute!",
+  "Lea, lass den Quatsch. Das ist kein Witz.",
+  "Ich mein ja nur. Aber wer macht so was?",
+  "Vielleicht jemand, der dich warnen will.",
+  "Die Notizen wissen immer genau, was ich denke.",
+  "Bruder, das ist echt unheimlich.",
+  "Eine neue Notiz führt Mia in den Schulkeller.",
+  "Hier unten? Das ist ja eklig.",
+  "Wild! Wie in einem Horrorfilm.",
+  "Digga, das ist kein Spaß. Sei vorsichtig.",
+  "Da ist ein Spiegel! Und... das bin ich!",
+  "Wallah, das ist krass!",
+  "Es war immer ich. Ich muss den Bus heute auslassen, sonst passiert ein Unfall.",
+  "Mia verlässt den Schulhof gerade rechtzeitig.",
+  "Puh, das war knapp.",
+  "Huzz, das war knapp.",
+  "Was geht ab? Erzähl mal!",
+  "Aber warum warnt mich mein zukünftiges Ich?",
+  "Vielleicht, weil du was Großes vorhast, das schiefgehen könnte.",
+  "Oder sie will dich nur verarschen, Mia!",
+  "Lea, halt die Klappe! Das ist ernst.",
+  "Digga, Lea hat vielleicht recht. Wer sagt, dass das wirklich von dir ist?",
+  "Nex, du verstehst das nicht. Die Notizen wissen zu viel.",
+  "Vielleicht ist es ein Geist! Ein Spind-Geist!",
+  "Bruder, jetzt übertreib mal nicht.",
+  "Ich muss rausfinden, was heute passieren soll.",
+  "Ich komm mit! Das wird krass!",
+  "Lea, du bleibst hier. Das ist nichts für Klatsch und Tratsch.",
+  "Nex, kommst du mit?",
+  "Klar, Bruder. Wir kriegen das raus.",
+  "Wer hätte gedacht, dass Mias Zukunft in ihren Händen liegt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "erzaehler",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "erzaehler",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "lustig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "lustig",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "lustig",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "mysteriöse Notizen",
+  "zukünftiges Ich",
+  "Warnung",
+  "Unfall",
+  "Geheimnis",
+  "Schulkeller",
+  "Spiegel",
+  "Bus"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#geheimnis",
+  "#zukunft",
+  "#warnung",
+  "#schulgeheimnis",
+  "#nexus",
+  "#kurzgeschichte",
+  "#animiert"
+ ],
+ "titel": "Mias geheimnisvolle Spind-Botschaften",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet mysteriöse Notizen in ihrem Spind, die sich als Warnungen ihres zukünftigen Ichs entpuppen. Sie entdeckt die Wahrheit in einem geheimen Schulkeller.",
+ "pruef_fehler": [],
+ "woerter": 247,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Mia findet jeden Morgen mysteriöse Notizen in ihrem Spind mit Hinweisen auf zukünftige Ereignisse, die immer eintreffen, bis eine Nachricht sie zu einem geheimen Ort im Schulkeller führt, wo sie herausfindet, dass die Notizen von ihrem zukünftigen Ich stammen.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Mia's zukünftiges Ich hinterlässt die Notizen, um sie vor einem großen Fehler zu bewahren, den sie bald machen wird.\n\nMOTIVE:\n- Mia: Will herausfinden, wer die Notizen schreibt, und verheimlicht ihre Angst vor der Zukunft.\n- Nex: Will Mia helfen und verheimlicht, dass er selbst eine der Notizen gelesen hat.\n- Lea: Will das Geheimnis lüften, um es als Klatsch zu verbreiten, und verheimlicht, dass sie neidisch auf Mia ist.\n\nHOOK: \"Mia, du musst heute den Bus auslassen.\"\n\nKONFLIKT: Mia will die Wahrheit über die Notizen herausfinden, während Lea versucht, das Geheimnis zu stehlen.\n\nHINWEISE:\n1. Nex sagt: \"Die Handschrift sieht irgendwie vertraut aus.\"\n2. Mia bemerkt: \"Die Notizen wissen immer genau, was ich denke.\"\n\nFALSCHE_FAEHRTE: Lea wird verdächtigt, weil sie immer über alles Bescheid weiß.\n\nESKALATION: Die Notizen werden dringlicher und warnen vor einem großen Unfall.\n\nWENDUNG: Mia findet einen Spiegel im Keller, in dem sie ihr zukünftiges Ich sieht, das ihr eine letzte Warnung gibt.\n\nAUFLOESUNG: Mia erklärt: \"Es war immer ich. Ich muss den Bus heute auslassen, sonst passiert ein Unfall.\"\n\nENDE: Mia verlässt den Schulhof gerade rechtzeitig, als ein Bus um die Ecke rasant um die Ecke biegt. Der Busfahrer winkt ihr dankbar zu.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, keller",
+ "versuch": 1,
+ "dauer_s": 2288.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 339.0,
+  "plan_s": 399.8,
+  "dialog_s": 728.6,
+  "lektorat_s": 511.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "c7490adfc9",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Hier unten? Das ist ja eklig.",
+     "kriterium": "dialog",
+     "problem": "Mia reagiert zu übertrieben auf den Schulkeller.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Oder sie will dich nur verarschen, Mia!",
+     "kriterium": "dialog",
+     "problem": "Lea verwendet eine unpassende Sprache für die Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "zitat": "Vielleicht ist es ein Geist! Ein Spind-Geist!",
+     "kriterium": "logik",
+     "problem": "Die Idee mit dem Spind-Geist ist unglaubwürdig und passt nicht zur Geschichte.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia erhält Notizen, die ihre Zukunft beeinflussen, und muss den Bus auslassen, um einen Unfall zu vermeiden.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Notizen geschrieben?",
+     "Was soll heute passieren, das Mia verhindern soll?"
+    ]
+   },
+   "zusammenfassung": "Mia erhält mysteriöse Notizen, die ihre Zukunft beeinflussen. Sie entdeckt, dass sie den Bus auslassen muss, um einen Unfall zu vermeiden. Zusammen mit Nex versucht sie, das Geheimnis hinter den Notizen zu lüften.",
+   "anweisungen": [
+    "Entscheide, wer die Notizen geschrieben hat und passe die Geschichte daran an.",
+    "Entwickle das Motiv für die Notizen und integriere es in die Handlung.",
+    "Entferne oder überarbeite die unpassende Sprache und unglaubwürdige Ideen, um die Logik und Glaubwürdigkeit der Geschichte zu verbessern.",
+    "Entwickle eine überraschende Wendung, die die Geschichte interessanter macht.",
+    "Verfeinere den Dialog, um ihn realistischer und passender für die Charaktere zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 437.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.73,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wer schreibt diese Notizen?",
+     "kriterium": "hook",
+     "problem": "Die Frage ist zu direkt und uninspiriert. Es fehlt ein subtilerer Einstieg.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Krank! Da hat jemand ein Geheimnis, Leute!",
+     "kriterium": "figuren",
+     "problem": "Leas Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Sie wirkt eher wie eine Karikatur als eine Figur.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Vielleicht jemand, der dich warnen will.",
+     "kriterium": "logik",
+     "problem": "Diese Vermutung ist zu offensichtlich und nimmt der Geschichte die Spannung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Wild! Wie in einem Horrorfilm.",
+     "kriterium": "dialog",
+     "problem": "Leas Kommentar ist übertrieben und passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Es war immer ich. Ich muss den Bus heute auslassen...",
+     "kriterium": "logik",
+     "problem": "Die Aussage ist abrupt und unklar. Warum muss Mia den Bus auslassen, wenn ein Unfall passieren wird?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Oder sie will dich nur verarschen, Mia!",
+     "kriterium": "konflikt",
+     "problem": "Leas Vermutung ist zwar plausibel, aber wird zu schnell und ohne Grundlage geäußert. Es fehlt eine subtilere Entwicklung des Konflikts.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Vielleicht ist es ein Geist! Ein Spind-Geist!",
+     "kriterium": "logik",
+     "problem": "Diese Idee ist absurd und lenkt von der eigentlichen Geschichte ab.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Lea, du bleibst hier. Das ist nichts für Klatsch und Tratsch.",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage ist widersprüchlich, da Lea zuvor ständig kommentiert hat. Es fehlt eine konsistente Charakterentwicklung.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia erhält Notizen, die sie vor einem Unfall warnen, wenn sie den Bus nimmt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "Mia entdeckt einen Spiegel, der ihr zukünftiges Ich zeigt.",
+    "offene_fragen": [
+     "Wer schreibt die Notizen?",
+     "Warum warnt das zukünftige Ich Mia?",
+     "Was ist der Unfall, der verhindert werden soll?",
+     "Warum muss Mia den Bus nehmen?"
+    ]
+   },
+   "zusammenfassung": "Mia erhält mysteriöse Notizen, die sie warnen, den Bus zu verpassen. Sie entdeckt einen Spiegel, der ihr zukünftiges Ich zeigt, das sie vor einem Unfall warnt. Mia und Nex versuchen herauszufinden, was passieren soll, während Lea ständig Klatsch und Tratsch verbreitet.",
+   "anweisungen": [
+    "Zeile 2: Ersetze die direkte Frage durch eine atmosphärischere Beschreibung der Notiz. Zum Beispiel: 'Die Handschrift auf dem Papier wirkte wie ein Echo aus einer anderen Zeit.'",
+    "Zeile 4: Entferne Leas Kommentar oder ersetze ihn durch etwas, das zur Spannung beiträgt, anstatt nur Klatsch zu verbreiten.",
+    "Zeile 16: Füge eine Erklärung hinzu, warum Mia den Bus auslassen muss, um den Unfall zu verhindern. Zum Beispiel: 'Es war immer ich. Ich muss den Bus heute auslassen, sonst... sonst passiert etwas Schlimmes mit meinem Bruder.'",
+    "Zeile 27: Entferne den Kommentar über den Spind-Geist. Er lenkt von der Geschichte ab und ist unlogisch.",
+    "Zeile 31: Überarbeite Nex' Aussage, um sie konsistenter mit seinem Charakter zu machen. Zum Beispiel: 'Lea, bleib hier. Wir müssen uns auf das Wesentliche konzentrieren.'",
+    "Füge eine subtile Andeutung hinzu, wer die Notizen geschrieben hat, um die Spannung zu erhöhen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 657.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.0,
+   "wendung": 5.0,
+   "ende": 5.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.9,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Hier unten? Das ist ja eklig.",
+      "kriterium": "dialog",
+      "problem": "Mia reagiert zu übertrieben auf den Schulkeller.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Oder sie will dich nur verarschen, Mia!",
+      "kriterium": "dialog",
+      "problem": "Lea verwendet eine unpassende Sprache für die Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "zitat": "Vielleicht ist es ein Geist! Ein Spind-Geist!",
+      "kriterium": "logik",
+      "problem": "Die Idee mit dem Spind-Geist ist unglaubwürdig und passt nicht zur Geschichte.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia erhält Notizen, die ihre Zukunft beeinflussen, und muss den Bus auslassen, um einen Unfall zu vermeiden.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Notizen geschrieben?",
+      "Was soll heute passieren, das Mia verhindern soll?"
+     ]
+    },
+    "zusammenfassung": "Mia erhält mysteriöse Notizen, die ihre Zukunft beeinflussen. Sie entdeckt, dass sie den Bus auslassen muss, um einen Unfall zu vermeiden. Zusammen mit Nex versucht sie, das Geheimnis hinter den Notizen zu lüften.",
+    "anweisungen": [
+     "Entscheide, wer die Notizen geschrieben hat und passe die Geschichte daran an.",
+     "Entwickle das Motiv für die Notizen und integriere es in die Handlung.",
+     "Entferne oder überarbeite die unpassende Sprache und unglaubwürdige Ideen, um die Logik und Glaubwürdigkeit der Geschichte zu verbessern.",
+     "Entwickle eine überraschende Wendung, die die Geschichte interessanter macht.",
+     "Verfeinere den Dialog, um ihn realistischer und passender für die Charaktere zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 437.1
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.73,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Wer schreibt diese Notizen?",
+      "kriterium": "hook",
+      "problem": "Die Frage ist zu direkt und uninspiriert. Es fehlt ein subtilerer Einstieg.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Krank! Da hat jemand ein Geheimnis, Leute!",
+      "kriterium": "figuren",
+      "problem": "Leas Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Sie wirkt eher wie eine Karikatur als eine Figur.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Vielleicht jemand, der dich warnen will.",
+      "kriterium": "logik",
+      "problem": "Diese Vermutung ist zu offensichtlich und nimmt der Geschichte die Spannung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Wild! Wie in einem Horrorfilm.",
+      "kriterium": "dialog",
+      "problem": "Leas Kommentar ist übertrieben und passt nicht zum Ton der Geschichte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Es war immer ich. Ich muss den Bus heute auslassen...",
+      "kriterium": "logik",
+      "problem": "Die Aussage ist abrupt und unklar. Warum muss Mia den Bus auslassen, wenn ein Unfall passieren wird?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Oder sie will dich nur verarschen, Mia!",
+      "kriterium": "konflikt",
+      "problem": "Leas Vermutung ist zwar plausibel, aber wird zu schnell und ohne Grundlage geäußert. Es fehlt eine subtilere Entwicklung des Konflikts.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Vielleicht ist es ein Geist! Ein Spind-Geist!",
+      "kriterium": "logik",
+      "problem": "Diese Idee ist absurd und lenkt von der eigentlichen Geschichte ab.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Lea, du bleibst hier. Das ist nichts für Klatsch und Tratsch.",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage ist widersprüchlich, da Lea zuvor ständig kommentiert hat. Es fehlt eine konsistente Charakterentwicklung.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia erhält Notizen, die sie vor einem Unfall warnen, wenn sie den Bus nimmt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "Mia entdeckt einen Spiegel, der ihr zukünftiges Ich zeigt.",
+     "offene_fragen": [
+      "Wer schreibt die Notizen?",
+      "Warum warnt das zukünftige Ich Mia?",
+      "Was ist der Unfall, der verhindert werden soll?",
+      "Warum muss Mia den Bus nehmen?"
+     ]
+    },
+    "zusammenfassung": "Mia erhält mysteriöse Notizen, die sie warnen, den Bus zu verpassen. Sie entdeckt einen Spiegel, der ihr zukünftiges Ich zeigt, das sie vor einem Unfall warnt. Mia und Nex versuchen herauszufinden, was passieren soll, während Lea ständig Klatsch und Tratsch verbreitet.",
+    "anweisungen": [
+     "Zeile 2: Ersetze die direkte Frage durch eine atmosphärischere Beschreibung der Notiz. Zum Beispiel: 'Die Handschrift auf dem Papier wirkte wie ein Echo aus einer anderen Zeit.'",
+     "Zeile 4: Entferne Leas Kommentar oder ersetze ihn durch etwas, das zur Spannung beiträgt, anstatt nur Klatsch zu verbreiten.",
+     "Zeile 16: Füge eine Erklärung hinzu, warum Mia den Bus auslassen muss, um den Unfall zu verhindern. Zum Beispiel: 'Es war immer ich. Ich muss den Bus heute auslassen, sonst... sonst passiert etwas Schlimmes mit meinem Bruder.'",
+     "Zeile 27: Entferne den Kommentar über den Spind-Geist. Er lenkt von der Geschichte ab und ist unlogisch.",
+     "Zeile 31: Überarbeite Nex' Aussage, um sie konsistenter mit seinem Charakter zu machen. Zum Beispiel: 'Lea, bleib hier. Wir müssen uns auf das Wesentliche konzentrieren.'",
+     "Füge eine subtile Andeutung hinzu, wer die Notizen geschrieben hat, um die Spannung zu erhöhen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 657.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.73",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Hier unten? Das ist ja eklig.",
+    "kriterium": "dialog",
+    "problem": "Mia reagiert zu übertrieben auf den Schulkeller.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Oder sie will dich nur verarschen, Mia!",
+    "kriterium": "dialog",
+    "problem": "Lea verwendet eine unpassende Sprache für die Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "zitat": "Vielleicht ist es ein Geist! Ein Spind-Geist!",
+    "kriterium": "logik",
+    "problem": "Die Idee mit dem Spind-Geist ist unglaubwürdig und passt nicht zur Geschichte.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Wer schreibt diese Notizen?",
+    "kriterium": "hook",
+    "problem": "Die Frage ist zu direkt und uninspiriert. Es fehlt ein subtilerer Einstieg.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Krank! Da hat jemand ein Geheimnis, Leute!",
+    "kriterium": "figuren",
+    "problem": "Leas Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Sie wirkt eher wie eine Karikatur als eine Figur.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Vielleicht jemand, der dich warnen will.",
+    "kriterium": "logik",
+    "problem": "Diese Vermutung ist zu offensichtlich und nimmt der Geschichte die Spannung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Wild! Wie in einem Horrorfilm.",
+    "kriterium": "dialog",
+    "problem": "Leas Kommentar ist übertrieben und passt nicht zum Ton der Geschichte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Es war immer ich. Ich muss den Bus heute auslassen...",
+    "kriterium": "logik",
+    "problem": "Die Aussage ist abrupt und unklar. Warum muss Mia den Bus auslassen, wenn ein Unfall passieren wird?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Oder sie will dich nur verarschen, Mia!",
+    "kriterium": "konflikt",
+    "problem": "Leas Vermutung ist zwar plausibel, aber wird zu schnell und ohne Grundlage geäußert. Es fehlt eine subtilere Entwicklung des Konflikts.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Vielleicht ist es ein Geist! Ein Spind-Geist!",
+    "kriterium": "logik",
+    "problem": "Diese Idee ist absurd und lenkt von der eigentlichen Geschichte ab.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Lea, du bleibst hier. Das ist nichts für Klatsch und Tratsch.",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage ist widersprüchlich, da Lea zuvor ständig kommentiert hat. Es fehlt eine konsistente Charakterentwicklung.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia erhält Notizen, die sie vor einem Unfall warnen, wenn sie den Bus nimmt.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "Mia entdeckt einen Spiegel, der ihr zukünftiges Ich zeigt.",
+   "offene_fragen": [
+    "Wer schreibt die Notizen?",
+    "Warum warnt das zukünftige Ich Mia?",
+    "Was ist der Unfall, der verhindert werden soll?",
+    "Warum muss Mia den Bus nehmen?"
+   ]
+  },
+  "zusammenfassung": "Mia erhält mysteriöse Notizen, die sie warnen, den Bus zu verpassen. Sie entdeckt einen Spiegel, der ihr zukünftiges Ich zeigt, das sie vor einem Unfall warnt. Mia und Nex versuchen herauszufinden, was passieren soll, während Lea ständig Klatsch und Tratsch verbreitet.",
+  "anweisungen": [
+   "Entscheide, wer die Notizen geschrieben hat und passe die Geschichte daran an.",
+   "Entwickle das Motiv für die Notizen und integriere es in die Handlung.",
+   "Entferne oder überarbeite die unpassende Sprache und unglaubwürdige Ideen, um die Logik und Glaubwürdigkeit der Geschichte zu verbessern.",
+   "Entwickle eine überraschende Wendung, die die Geschichte interessanter macht.",
+   "Verfeinere den Dialog, um ihn realistischer und passender für die Charaktere zu gestalten.",
+   "Zeile 2: Ersetze die direkte Frage durch eine atmosphärischere Beschreibung der Notiz. Zum Beispiel: 'Die Handschrift auf dem Papier wirkte wie ein Echo aus einer anderen Zeit.'",
+   "Zeile 4: Entferne Leas Kommentar oder ersetze ihn durch etwas, das zur Spannung beiträgt, anstatt nur Klatsch zu verbreiten.",
+   "Zeile 16: Füge eine Erklärung hinzu, warum Mia den Bus auslassen muss, um den Unfall zu verhindern. Zum Beispiel: 'Es war immer ich. Ich muss den Bus heute auslassen, sonst... sonst passiert etwas Schlimmes mit meinem Bruder.'",
+   "Zeile 27: Entferne den Kommentar über den Spind-Geist. Er lenkt von der Geschichte ab und ist unlogisch.",
+   "Zeile 31: Überarbeite Nex' Aussage, um sie konsistenter mit seinem Charakter zu machen. Zum Beispiel: 'Lea, bleib hier. Wir müssen uns auf das Wesentliche konzentrieren.'",
+   "Füge eine subtile Andeutung hinzu, wer die Notizen geschrieben hat, um die Spannung zu erhöhen."
+  ]
+ },
+ "werkstatt_lauf": "17"
+}

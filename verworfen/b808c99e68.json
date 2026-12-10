@@ -1,0 +1,733 @@
+{
+ "saetze": [
+  "Sofie hat mich verraten – und ich weiß genau, warum!",
+  "Digga, Sofie, was soll der Scheiß?",
+  "Krank! Was ist los, Lena? Erzähl mir alles!",
+  "Cringe. Das wird nicht gut enden.",
+  "Nein, wir reden JETZT! Du warst die Einzige, die von diesem Account wusste.",
+  "Sofie, hast du etwa Lenas Geheimnis verraten?",
+  "Sag schon, Sofie! Hast du mit meinen Eltern gesprochen?",
+  "Ich kann nicht glauben, dass du das gemacht hast.",
+  "Ich muss das erstmal verdauen.",
+  "Leute, wartet! Das muss ich sofort weitererzählen!",
+  "Alter, Sofie, das ist ja mega krass! Hast du wirklich Lenas Eltern angesprochen?",
+  "Das war nicht deine Entscheidung, Sofie! Ich hätte selbst mit meinen Eltern reden können.",
+  "Digga, bitte. Als ob du das gemacht hättest.",
+  "Stimmt! Lena ist doch sonst so tough. Wie konnte das passieren?",
+  "Das geht dich nichts an, Lea! Halt dich da raus!",
+  "Angst? Du hättest mit MIR reden sollen, nicht mit meinen Eltern!",
+  "Boah, das ist ja wie in einem Drama! Wer hätte das gedacht?",
+  "Wild. Und jetzt?",
+  "Jetzt? Jetzt weiß ich, dass ich niemandem vertrauen kann.",
+  "Leute, das ist ja so spannend! Ich muss das einfach weitererzählen!",
+  "Cringe. Das wird nur noch schlimmer.",
+  "Lea, wenn du auch nur ein Wort sagst, dann...",
+  "Oh, das wird mega! Ich kann es kaum erwarten!",
+  "Digga, du machst alles nur schlimmer, Lea.",
+  "Ich weiß nicht, Sofie. Ich muss erstmal nachdenken.",
+  "Ich weiß. Aber das ändert nichts daran, dass du mich verraten hast.",
+  "Boah, das ist ja so dramatisch! Ich liebe es!",
+  "Könnt ihr Lena verzeihen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "lea",
+  "nex",
+  "nex",
+  "nex",
+  "lea",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "nex",
+  "lea",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Verrat",
+  "Freundschaft",
+  "Social-Media",
+  "Depression",
+  "Schuld",
+  "Vergebung",
+  "Klatsch"
+ ],
+ "hashtags": [
+  "#Verrat",
+  "#Freundschaft",
+  "#SocialMedia",
+  "#Depression",
+  "#Schuld",
+  "#Vergebung",
+  "#Klatsch",
+  "#NEXUS"
+ ],
+ "titel": "Verraten und verraten?",
+ "stimmung": "emotional",
+ "beschreibung": "Lena entdeckt, dass ihre beste Freundin Sofie heimlich mit ihren Eltern über ihren geheimen Social-Media-Account gesprochen hat. Kann Lena ihr vergeben?",
+ "pruef_fehler": [],
+ "woerter": 251,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "lea"
+ ],
+ "idee": "Lena entdeckt, dass ihre beste Freundin Sofie heimlich mit ihren Eltern über ihren heimlichen Social-Media-Account spricht, den sie nur für sie beiden erstellt hat.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Sofie hat heimlich mit Lenas Eltern über ihren Social-Media-Account gesprochen, weil sie sich Sorgen um Lenas psychische Gesundheit gemacht hat, nachdem sie dort immer depressivere Posts teilt.\n\nMOTIVE:\n- Nex: Will Sofie zur Rede stellen, weil sie ihre Vertrauensseligkeit verraten hat.\n- Kiki: Will die Wahrheit herausfinden, weil sie neugierig ist und Sofie durchschaut.\n- Lea: Will den Klatsch verbreiten, weil sie Drama liebt und Aufmerksamkeit sucht.\n- Sofie: Will Lena schützen, hat aber zu spät gemerkt, dass sie ihr Vertrauen missbraucht hat.\n\nHOOK: \"Sofie hat mich verraten – und ich weiß genau, warum!\"\n\nKONFLIKT: Nex will Sofie zur Rede stellen, weil sie ihr Vertrauen missbraucht hat. Persönlich steht die Freundschaft auf dem Spiel.\n\nHINWEISE:\n- Nex: \"Du warst die Einzige, die von diesem Account wusste.\"\n- Sofie: \"Ich habe nur versucht, dir zu helfen, Lena.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex Lea, weil sie bekannt dafür ist, Gerüchte zu verbreiten.\n\nESKALATION: Nex konfrontiert Sofie öffentlich im Klassenzimmer, was zu einem lauten Streit führt.\n\nWENDUNG: Sofie gesteht, dass sie mit Lenas Eltern gesprochen hat, weil sie sich Sorgen um sie gemacht hat.\n\nAUFLOESUNG: \"Ich habe nur versucht, dir zu helfen, Lena. Deine Posts wurden immer depressiver, und ich wollte nicht, dass dir etwas passiert.\" (Sofie)\n\nENDE: Nex entscheidet sich, Sofie zu vergeben, aber stellt klar, dass Vertrauen wieder aufgebaut werden muss. Lea nutzt die Situation, um ein neues Gerücht zu verbreiten.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 2525.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 346.7,
+  "plan_s": 459.5,
+  "dialog_s": 709.9,
+  "lektorat_s": 485.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "b808c99e68",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 4
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit meinen eltern“, „das ist ja“",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „mit meinen eltern“, „das ist ja“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Cringe. Das wird nicht gut enden.",
+     "kriterium": "dialog",
+     "problem": "Kiki spricht hier neutral und emotionslos, obwohl die Situation für Nex sehr emotional ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Digga, bitte. Als ob du das gemacht hättest.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, auf was sich Kikis Aussage bezieht und warum sie das sagt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Cringe. Das wird nur noch schlimmer.",
+     "kriterium": "straffheit",
+     "problem": "Diese Zeile fügt nichts zur Handlung hinzu und ist redundant.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sofie hat Lenas Geheimnis verraten.",
+    "wer_ist_verantwortlich": "Sofie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was war Lenas Geheimnis?",
+     "Warum hat Sofie es verraten?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend auf Sofie, weil sie Lenas Geheimnis verraten hat. Nex fühlt sich verraten und weiß nicht, wem sie noch vertrauen kann. Lea will die Geschichte weitererzählen, was Nex noch mehr aufregt.",
+   "anweisungen": [
+    "Klarstellen, warum Kiki in Zeile 13 so reagiert.",
+    "Entfernen oder überarbeiten von redundanten Zeilen wie Zeile 21.",
+    "Mehr Informationen über Lenas Geheimnis und Sofies Motiv geben.",
+    "Eine überraschendere Wendung einbauen.",
+    "Den Konflikt zwischen Nex und Lea weiterentwickeln."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 395.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 3
+   },
+   "gesamt": 3.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit meinen eltern“, „das ist ja“",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „mit meinen eltern“, „das ist ja“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Krank! Was ist los, Lena?",
+     "Kriterium": "dialog",
+     "Problem": "Falsche Anrede. Lea spricht Sofie an, nennt sie aber Lena.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Leute, wartet! Das muss ich",
+     "Kriterium": "straffheit",
+     "Problem": "Die Zeile ist unnötig und unterbricht den Fluss des Gesprächs.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Boah, das ist ja wie in einem",
+     "Kriterium": "figuren",
+     "Problem": "Lea's Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Sie wirkt wie eine billige Parodie.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Leute, das ist ja so spannend!",
+     "Kriterium": "figuren",
+     "Problem": "Lea's Freude über das Drama ist unpassend und macht sie unsympathisch.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Oh, das wird mega! Ich kann",
+     "Kriterium": "figuren",
+     "Problem": "Wieder Lea, die sich über das Drama freut. Das ist repetitiv und nervt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Boah, das ist ja so dramatisch!",
+     "Kriterium": "dialog",
+     "Problem": "Übertreibung. Lea's Kommentar ist überflüssig und wirkt aufgesetzt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Könnt ihr Lena verzeihen? Folg NEXUS",
+     "Kriterium": "ende",
+     "Problem": "Die Frage ist irrelevant, da Lena keine Rolle in der Geschichte spielt. Das Outro ist zu abrupt.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was soll der Scheiß?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und unnatürlich. Es ist zu viel Slang in jeder Zeile.",
+     "Schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Sofie hat angeblich ein Geheimnis von Nex verraten, das ihre Eltern betrifft.",
+    "wer_ist_verantwortlich": "Sofie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Welches Geheimnis hat Sofie verraten?",
+     "Warum hat Sofie das Geheimnis verraten?",
+     "Was genau hat Sofie mit Lenas Eltern besprochen?",
+     "Was ist das Geheimnis, das Nex vor seinen Eltern verbergen wollte?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil Sofie angeblich ein Geheimnis verraten hat, das ihre Freundschaft gefährdet. Lea schürt die Dramatik und verbreitet Gerüchte, während Kiki sarkastisch kommentiert. Nex ist enttäuscht und kann niemandem mehr vertrauen, während Lea sich über das Drama freut.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, was soll der Scheiß?\" durch eine natürlichere Formulierung, die zum Charakter passt. Vermeide übermäßigen Slang.",
+    "Zeile 3: Korrigiere die Anrede von \"Lena\" zu \"Sofie\".",
+    "Zeile 10: Entferne die Zeile \"Leute, wartet! Das muss ich\".",
+    "Zeile 17 & 23: Reduziere Lea's dramatische Kommentare. Lass sie stattdessen versuchen, Nex zu trösten oder die Situation zu entschärfen.",
+    "Zeile 27: Entferne die Zeile \"Boah, das ist ja so dramatisch!\".",
+    "Zeile 28: Ändere die Frage im Outro zu etwas, das sich auf die Handlung der Geschichte bezieht (z.B. \"Könnt ihr Nex verzeihen?\" oder \"Was würdet ihr an Lenas Stelle tun?\")."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 603.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 3.5,
+   "wendung": 3.0,
+   "ende": 4.0,
+   "straffheit": 3.5
+  },
+  "gesamt": 4.2,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 4
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit meinen eltern“, „das ist ja“",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „mit meinen eltern“, „das ist ja“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Cringe. Das wird nicht gut enden.",
+      "kriterium": "dialog",
+      "problem": "Kiki spricht hier neutral und emotionslos, obwohl die Situation für Nex sehr emotional ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Digga, bitte. Als ob du das gemacht hättest.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, auf was sich Kikis Aussage bezieht und warum sie das sagt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Cringe. Das wird nur noch schlimmer.",
+      "kriterium": "straffheit",
+      "problem": "Diese Zeile fügt nichts zur Handlung hinzu und ist redundant.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sofie hat Lenas Geheimnis verraten.",
+     "wer_ist_verantwortlich": "Sofie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was war Lenas Geheimnis?",
+      "Warum hat Sofie es verraten?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend auf Sofie, weil sie Lenas Geheimnis verraten hat. Nex fühlt sich verraten und weiß nicht, wem sie noch vertrauen kann. Lea will die Geschichte weitererzählen, was Nex noch mehr aufregt.",
+    "anweisungen": [
+     "Klarstellen, warum Kiki in Zeile 13 so reagiert.",
+     "Entfernen oder überarbeiten von redundanten Zeilen wie Zeile 21.",
+     "Mehr Informationen über Lenas Geheimnis und Sofies Motiv geben.",
+     "Eine überraschendere Wendung einbauen.",
+     "Den Konflikt zwischen Nex und Lea weiterentwickeln."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 395.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 3
+    },
+    "gesamt": 3.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit meinen eltern“, „das ist ja“",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „mit meinen eltern“, „das ist ja“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 3,
+      "Zitat": "Krank! Was ist los, Lena?",
+      "Kriterium": "dialog",
+      "Problem": "Falsche Anrede. Lea spricht Sofie an, nennt sie aber Lena.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Leute, wartet! Das muss ich",
+      "Kriterium": "straffheit",
+      "Problem": "Die Zeile ist unnötig und unterbricht den Fluss des Gesprächs.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Boah, das ist ja wie in einem",
+      "Kriterium": "figuren",
+      "Problem": "Lea's Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Sie wirkt wie eine billige Parodie.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Leute, das ist ja so spannend!",
+      "Kriterium": "figuren",
+      "Problem": "Lea's Freude über das Drama ist unpassend und macht sie unsympathisch.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Oh, das wird mega! Ich kann",
+      "Kriterium": "figuren",
+      "Problem": "Wieder Lea, die sich über das Drama freut. Das ist repetitiv und nervt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Boah, das ist ja so dramatisch!",
+      "Kriterium": "dialog",
+      "Problem": "Übertreibung. Lea's Kommentar ist überflüssig und wirkt aufgesetzt.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Könnt ihr Lena verzeihen? Folg NEXUS",
+      "Kriterium": "ende",
+      "Problem": "Die Frage ist irrelevant, da Lena keine Rolle in der Geschichte spielt. Das Outro ist zu abrupt.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, was soll der Scheiß?",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt erzwungen und unnatürlich. Es ist zu viel Slang in jeder Zeile.",
+      "Schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Sofie hat angeblich ein Geheimnis von Nex verraten, das ihre Eltern betrifft.",
+     "wer_ist_verantwortlich": "Sofie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Welches Geheimnis hat Sofie verraten?",
+      "Warum hat Sofie das Geheimnis verraten?",
+      "Was genau hat Sofie mit Lenas Eltern besprochen?",
+      "Was ist das Geheimnis, das Nex vor seinen Eltern verbergen wollte?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil Sofie angeblich ein Geheimnis verraten hat, das ihre Freundschaft gefährdet. Lea schürt die Dramatik und verbreitet Gerüchte, während Kiki sarkastisch kommentiert. Nex ist enttäuscht und kann niemandem mehr vertrauen, während Lea sich über das Drama freut.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Digga, was soll der Scheiß?\" durch eine natürlichere Formulierung, die zum Charakter passt. Vermeide übermäßigen Slang.",
+     "Zeile 3: Korrigiere die Anrede von \"Lena\" zu \"Sofie\".",
+     "Zeile 10: Entferne die Zeile \"Leute, wartet! Das muss ich\".",
+     "Zeile 17 & 23: Reduziere Lea's dramatische Kommentare. Lass sie stattdessen versuchen, Nex zu trösten oder die Situation zu entschärfen.",
+     "Zeile 27: Entferne die Zeile \"Boah, das ist ja so dramatisch!\".",
+     "Zeile 28: Ändere die Frage im Outro zu etwas, das sich auf die Handlung der Geschichte bezieht (z.B. \"Könnt ihr Nex verzeihen?\" oder \"Was würdet ihr an Lenas Stelle tun?\")."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 603.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.76",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.63",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit meinen eltern“, „das ist ja“",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit meinen eltern“, „das ist ja“",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „mit meinen eltern“, „das ist ja“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Cringe. Das wird nicht gut enden.",
+    "kriterium": "dialog",
+    "problem": "Kiki spricht hier neutral und emotionslos, obwohl die Situation für Nex sehr emotional ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Digga, bitte. Als ob du das gemacht hättest.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, auf was sich Kikis Aussage bezieht und warum sie das sagt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Cringe. Das wird nur noch schlimmer.",
+    "kriterium": "straffheit",
+    "problem": "Diese Zeile fügt nichts zur Handlung hinzu und ist redundant.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Krank! Was ist los, Lena?",
+    "Kriterium": "dialog",
+    "Problem": "Falsche Anrede. Lea spricht Sofie an, nennt sie aber Lena.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Leute, wartet! Das muss ich",
+    "Kriterium": "straffheit",
+    "Problem": "Die Zeile ist unnötig und unterbricht den Fluss des Gesprächs.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Boah, das ist ja wie in einem",
+    "Kriterium": "figuren",
+    "Problem": "Lea's Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Sie wirkt wie eine billige Parodie.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Leute, das ist ja so spannend!",
+    "Kriterium": "figuren",
+    "Problem": "Lea's Freude über das Drama ist unpassend und macht sie unsympathisch.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Oh, das wird mega! Ich kann",
+    "Kriterium": "figuren",
+    "Problem": "Wieder Lea, die sich über das Drama freut. Das ist repetitiv und nervt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Boah, das ist ja so dramatisch!",
+    "Kriterium": "dialog",
+    "Problem": "Übertreibung. Lea's Kommentar ist überflüssig und wirkt aufgesetzt.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Könnt ihr Lena verzeihen? Folg NEXUS",
+    "Kriterium": "ende",
+    "Problem": "Die Frage ist irrelevant, da Lena keine Rolle in der Geschichte spielt. Das Outro ist zu abrupt.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sofie hat angeblich ein Geheimnis von Nex verraten, das ihre Eltern betrifft.",
+   "wer_ist_verantwortlich": "Sofie",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Welches Geheimnis hat Sofie verraten?",
+    "Warum hat Sofie das Geheimnis verraten?",
+    "Was genau hat Sofie mit Lenas Eltern besprochen?",
+    "Was ist das Geheimnis, das Nex vor seinen Eltern verbergen wollte?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil Sofie angeblich ein Geheimnis verraten hat, das ihre Freundschaft gefährdet. Lea schürt die Dramatik und verbreitet Gerüchte, während Kiki sarkastisch kommentiert. Nex ist enttäuscht und kann niemandem mehr vertrauen, während Lea sich über das Drama freut.",
+  "anweisungen": [
+   "Klarstellen, warum Kiki in Zeile 13 so reagiert.",
+   "Entfernen oder überarbeiten von redundanten Zeilen wie Zeile 21.",
+   "Mehr Informationen über Lenas Geheimnis und Sofies Motiv geben.",
+   "Eine überraschendere Wendung einbauen.",
+   "Den Konflikt zwischen Nex und Lea weiterentwickeln.",
+   "Zeile 2: Ersetze \"Digga, was soll der Scheiß?\" durch eine natürlichere Formulierung, die zum Charakter passt. Vermeide übermäßigen Slang.",
+   "Zeile 3: Korrigiere die Anrede von \"Lena\" zu \"Sofie\".",
+   "Zeile 10: Entferne die Zeile \"Leute, wartet! Das muss ich\".",
+   "Zeile 17 & 23: Reduziere Lea's dramatische Kommentare. Lass sie stattdessen versuchen, Nex zu trösten oder die Situation zu entschärfen.",
+   "Zeile 27: Entferne die Zeile \"Boah, das ist ja so dramatisch!\".",
+   "Zeile 28: Ändere die Frage im Outro zu etwas, das sich auf die Handlung der Geschichte bezieht (z.B. \"Könnt ihr Nex verzeihen?\" oder \"Was würdet ihr an Lenas Stelle tun?\")."
+  ]
+ },
+ "werkstatt_lauf": "17"
+}

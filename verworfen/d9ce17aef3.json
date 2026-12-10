@@ -1,0 +1,680 @@
+{
+ "saetze": [
+  "Lea hat was gefunden – und es könnte alles verändern!",
+  "Digga, guckt mal! Ich hab nen Schlüssel in meinem Spind gefunden. Der ist ja total alt!",
+  "Alter, der ist ja komplett rostig! Woher hast du den?",
+  "Keine Ahnung, Bruder. Aber ich schwöre, ich hab Frau Berger gestern mit nem Karton gesehen. Vielleicht gehört der ihr!",
+  "Safe. Aber was soll das bringen?",
+  "Komm, Lea, wir finden raus, wofür der ist! Vielleicht führt er zu nem Schatz!",
+  "Krank! Das wird die Story des Jahres!",
+  "Okay, der Schlüssel passt. Aber der Schrank ist total verstaubt. Meint du, da ist wirklich was drin?",
+  "Wild! Ich kanns kaum erwarten. Los, aufmachen!",
+  "Chill mal. Was, wenn der Hausmeister das sieht?",
+  "Ach, der Meier? Der ist doch nie hier. Komm, Lea, mach schon!",
+  "Okay, okay! *klapper* Oh, der ist ja schwer! Was ist das alles?",
+  "Digga, das sind ja lauter alte Klamotten und so Zeug. Das ist ja voll peinlich!",
+  "Haha, schaut mal! Ein Strickpulli von Oma Berger?",
+  "Bruder, hör zu. Das ist doch kein Schatz. Lass uns gehen.",
+  "Nein, nein, wir können jetzt nicht aufhören! Wir haben doch schon angefangen.",
+  "Ja, genau! Wir müssen das zu Ende bringen!",
+  "Okay, aber schnell.",
+  "Oh, nein! Ich hab was fallen lassen!",
+  "Ähm... nichts? Wir... wir haben nur...",
+  "Ja, wir haben nur... ähm... den Schrank gesucht.",
+  "Es tut uns leid, Frau Berger. Wir wussten nicht, dass das Ihre Sachen sind.",
+  "Wir haben den Schlüssel in Leas Spind gefunden.",
+  "Und was lernt ihr daraus? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "lea",
+  "lea",
+  "nex",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Schlüssel",
+  "Schatz",
+  "Frau Berger",
+  "peinlich",
+  "Keller",
+  "Abenteuer",
+  "Wahrheit",
+  "Schrank"
+ ],
+ "hashtags": [
+  "#nexus",
+  "#abenteuer",
+  "#schatzsuche",
+  "#schulchaos",
+  "#lustig"
+ ],
+ "titel": "Der Schlüssel zum Chaos",
+ "stimmung": "lustig",
+ "beschreibung": "Nex, Lea und Can finden einen geheimnisvollen Schlüssel und suchen nach einem Schatz. Doch was sie finden, ist alles andere als das, was sie erwartet hatten. Ein lustiges Abenteuer mit einer überraschenden Wendung.",
+ "pruef_fehler": [],
+ "woerter": 248,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "can"
+ ],
+ "idee": "Lea findet einen geheimnisvollen Schlüssel in ihrem Spind, der zu einem alten Schrank im Keller der Schule passt, in dem sie und ihre Freunde einen Schatz vermuten – doch am Ende stellt sich heraus, dass der Schrank voller peinlicher Gegenstände ihrer Lehrer ist.",
+ "kategorie": "Lustig und absurd",
+ "plan": "WAHRHEIT: Der Schlüssel gehörte eigentlich Frau Berger, der Deutschlehrerin, die ihn im Spind vergessen hat. Der Schrank enthält ihre privaten, peinlichen Gegenstände, die sie für eine Spendenaktion sortiert hatte.\n\nMOTIVE:\n- Nex: Will Abenteuer erleben und beweisen, dass er mutig ist. Verbirgt seine Angst vor Spukgeschichten.\n- Lea: Will der Schule einen sensationellen Klatsch liefern. Verbirgt ihre Angst vor den Konsequenzen.\n- Can: Will das Team zusammenhalten und verhindern, dass etwas Schlimmes passiert. Verbirgt seine Skepsis gegenüber der Schatztheorie.\n\nHOOK: \"Lea hat was gefunden – und es könnte alles verändern!\"\n\nKONFLIKT: Die drei Freunde wollen den Inhalt des Schranks öffnen, weil sie einen Schatz vermuten. Persönlich steht für Nex sein Ruf als Held auf dem Spiel, für Lea die nächste große Story, und für Can die Einheit der Gruppe.\n\nHINWEISE:\n- Nex: \"Der Schlüssel ist ja total alt und rostig.\"\n- Lea: \"Ich schwöre, ich hab Frau Berger gestern mit nem Karton gesehen.\"\n\nFALSCHE_FAEHRTE: Sie verdächtigen zuerst den Hausmeister, Herr Meier, weil er immer im Keller arbeitet und geheimnisvoll wirkt.\n\nESKALATION:\n- Sie brechen den Schrank auf und finden peinliche Gegenstände.\n- Sie hören Schritte im Flur und verstecken sich.\n- Ein Gegenstand fällt auf den Boden und macht Lärm.\n\nWENDUNG: Frau Berger betritt den Keller und erkennt ihren Schlüssel und die Gegenstände.\n\nAUFLOESUNG: Frau Berger: \"Das sind meine privaten Sachen für die Spendenaktion. Wie seid ihr hier reingekommen?\"\n\nENDE: Die drei entschuldigen sich und versprechen, die Wahrheit zu sagen. Frau Berger lacht und sagt: \"Vergesst nicht, manchmal ist das, was man findet, nicht das, was man erwartet.\"\n\nSTIMMUNG: lustig\n\nORTE: Schulhof, Keller",
+ "versuch": 1,
+ "dauer_s": 1888.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 148.0,
+  "plan_s": 371.5,
+  "dialog_s": 711.4,
+  "lektorat_s": 657.6,
+  "wiederholungen_entfernt": 0
+ },
+ "id": "d9ce17aef3",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.93,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „der ist ja“",
+    "dialog −1 (Code-Prüfung): Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „der ist ja“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lea hat was gefunden – und es könnte alles verändern!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu vage und weckt nicht genug Interesse.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Oh, der ist ja schwer! Was ist das alles?",
+     "kriterium": "wendung",
+     "problem": "Die Entdeckung des Schranks ist enttäuschend und nicht überraschend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Wir haben den Schlüssel in Leas Spind gefunden.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie der Schlüssel in Leas Spind gelangt ist und warum er dort war.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde haben einen Schrank mit alten Klamotten gefunden und wurden dabei erwischt.",
+    "wer_ist_verantwortlich": "Lea hat den Schlüssel gefunden und die Freunde haben gemeinsam den Schrank geöffnet.",
+    "motiv": "Sie wollten herausfinden, wofür der Schlüssel ist und ob er zu einem Schatz führt.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lea findet einen alten Schlüssel und die Freunde versuchen herauszufinden, wofür er ist. Sie entdecken einen verstaubten Schrank, der sich als voller alter Klamotten entpuppt. Die Freunde werden von Frau Berger erwischt und müssen sich entschuldigen.",
+   "anweisungen": [
+    "Die Einleitung sollte klarer und interessanter gestaltet werden, um das Publikum anzusprechen.",
+    "Die Entdeckung des Schranks sollte überraschender und aufregender sein.",
+    "Die Herkunft des Schlüssels sollte klarer erklärt werden, um die Logik der Geschichte zu verbessern.",
+    "Die Konflikte zwischen den Figuren sollten stärker herausgearbeitet werden, um die Geschichte spannender zu gestalten.",
+    "Der Dialog sollte natürlicher und authentischer klingen, um die Glaubwürdigkeit der Figuren zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 369.2
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 3.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „der ist ja“",
+    "dialog −1 (Code-Prüfung): Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „der ist ja“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich hab nen Schlüssel in meinem Spind",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum ein Schlüssel in Leas Spind liegt. Das ist ein wichtiger Plot-Point, der nicht erklärt wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Vielleicht gehört der ihr!",
+     "kriterium": "logik",
+     "problem": "Die Vermutung, dass der Schlüssel Frau Berger gehört, ist sehr weit hergeholt und unlogisch. Es gibt keinen Hinweis darauf.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Vielleicht führt er zu nem Schatz!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unrealistisch und klischeehaft. Teenager würden so nicht reden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Das ist ja voll peinlich!",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion auf die alten Klamotten ist unpassend für seinen Charakter. Er ist mutig und handelt zuerst, aber hier wirkt er eher ängstlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Nein, nein, wir können jetzt nicht aufhören!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist repetitiv und wenig aussagekräftig. Die Begründung ist schwach.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Ähm... nichts? Wir... wir haben nur...",
+     "kriterium": "dialog",
+     "problem": "Die Verlegenheitssprache ist unnatürlich und wirkt gezwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und was lernt ihr daraus?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine echte Moral oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde finden einen Schlüssel, öffnen einen Schrank mit alter Kleidung und werden dabei erwischt.",
+    "wer_ist_verantwortlich": "Lea hat den Schlüssel gefunden, Nex und Lea haben den Schrank geöffnet.",
+    "motiv": "Lea und Nex sind neugierig und wollen herausfinden, wofür der Schlüssel ist, in der Hoffnung auf einen Schatz. Can will vermeiden, dass sie in Schwierigkeiten geraten.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum liegt ein Schlüssel in Leas Spind?",
+     "Warum gehört die alte Kleidung Frau Berger?",
+     "Was genau hat Lea fallen lassen?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Lea und Can finden einen alten Schlüssel in Leas Spind und machen sich auf die Suche nach dem zugehörigen Schrank. Sie öffnen ihn und finden alte Kleidung, darunter einen Strickpulli von Frau Berger. Nachdem sie entdeckt wurden, entschuldigen sie sich bei Frau Berger.",
+   "anweisungen": [
+    "Zeile 2: Erfinde eine plausible Erklärung, warum der Schlüssel in Leas Spind lag (z.B. er gehörte einem früheren Schüler, den sie zufällig gefunden hat).",
+    "Zeile 4: Lass Lea eine konkretere Vermutung haben, die auf einem beobachteten Verhalten von Frau Berger basiert, anstatt nur zu spekulieren.",
+    "Zeile 6: Streiche die Schatzidee. Das lenkt von der eigentlichen Geschichte ab.",
+    "Zeile 13: Lass Nex eine witzigere oder selbstbewusstere Reaktion auf die alten Klamotten zeigen, die zu seinem Charakter passt.",
+    "Zeile 20: Schreibe einen glaubwürdigeren Dialog für die Entschuldigungsszene. Vermeide die unnatürliche Verlegenheitssprache.",
+    "Zeile 24: Ersetze das generische Outro durch ein überraschendes oder humorvolles Ende, das die Geschichte abrundet (z.B. Frau Berger findet den Schlüssel und erzählt eine lustige Anekdote)."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 550.8
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 4.0,
+   "wendung": 2.5,
+   "ende": 4.0,
+   "straffheit": 4.5
+  },
+  "gesamt": 4.15,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.93,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „der ist ja“",
+     "dialog −1 (Code-Prüfung): Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „der ist ja“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lea hat was gefunden – und es könnte alles verändern!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu vage und weckt nicht genug Interesse.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Oh, der ist ja schwer! Was ist das alles?",
+      "kriterium": "wendung",
+      "problem": "Die Entdeckung des Schranks ist enttäuschend und nicht überraschend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Wir haben den Schlüssel in Leas Spind gefunden.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie der Schlüssel in Leas Spind gelangt ist und warum er dort war.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde haben einen Schrank mit alten Klamotten gefunden und wurden dabei erwischt.",
+     "wer_ist_verantwortlich": "Lea hat den Schlüssel gefunden und die Freunde haben gemeinsam den Schrank geöffnet.",
+     "motiv": "Sie wollten herausfinden, wofür der Schlüssel ist und ob er zu einem Schatz führt.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lea findet einen alten Schlüssel und die Freunde versuchen herauszufinden, wofür er ist. Sie entdecken einen verstaubten Schrank, der sich als voller alter Klamotten entpuppt. Die Freunde werden von Frau Berger erwischt und müssen sich entschuldigen.",
+    "anweisungen": [
+     "Die Einleitung sollte klarer und interessanter gestaltet werden, um das Publikum anzusprechen.",
+     "Die Entdeckung des Schranks sollte überraschender und aufregender sein.",
+     "Die Herkunft des Schlüssels sollte klarer erklärt werden, um die Logik der Geschichte zu verbessern.",
+     "Die Konflikte zwischen den Figuren sollten stärker herausgearbeitet werden, um die Geschichte spannender zu gestalten.",
+     "Der Dialog sollte natürlicher und authentischer klingen, um die Glaubwürdigkeit der Figuren zu erhöhen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 369.2
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 3.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „der ist ja“",
+     "dialog −1 (Code-Prüfung): Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „der ist ja“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Ich hab nen Schlüssel in meinem Spind",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum ein Schlüssel in Leas Spind liegt. Das ist ein wichtiger Plot-Point, der nicht erklärt wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Vielleicht gehört der ihr!",
+      "kriterium": "logik",
+      "problem": "Die Vermutung, dass der Schlüssel Frau Berger gehört, ist sehr weit hergeholt und unlogisch. Es gibt keinen Hinweis darauf.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Vielleicht führt er zu nem Schatz!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unrealistisch und klischeehaft. Teenager würden so nicht reden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Das ist ja voll peinlich!",
+      "kriterium": "figuren",
+      "problem": "Nex' Reaktion auf die alten Klamotten ist unpassend für seinen Charakter. Er ist mutig und handelt zuerst, aber hier wirkt er eher ängstlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Nein, nein, wir können jetzt nicht aufhören!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist repetitiv und wenig aussagekräftig. Die Begründung ist schwach.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Ähm... nichts? Wir... wir haben nur...",
+      "kriterium": "dialog",
+      "problem": "Die Verlegenheitssprache ist unnatürlich und wirkt gezwungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Und was lernt ihr daraus?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine echte Moral oder Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde finden einen Schlüssel, öffnen einen Schrank mit alter Kleidung und werden dabei erwischt.",
+     "wer_ist_verantwortlich": "Lea hat den Schlüssel gefunden, Nex und Lea haben den Schrank geöffnet.",
+     "motiv": "Lea und Nex sind neugierig und wollen herausfinden, wofür der Schlüssel ist, in der Hoffnung auf einen Schatz. Can will vermeiden, dass sie in Schwierigkeiten geraten.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum liegt ein Schlüssel in Leas Spind?",
+      "Warum gehört die alte Kleidung Frau Berger?",
+      "Was genau hat Lea fallen lassen?"
+     ]
+    },
+    "zusammenfassung": "Die Freunde Nex, Lea und Can finden einen alten Schlüssel in Leas Spind und machen sich auf die Suche nach dem zugehörigen Schrank. Sie öffnen ihn und finden alte Kleidung, darunter einen Strickpulli von Frau Berger. Nachdem sie entdeckt wurden, entschuldigen sie sich bei Frau Berger.",
+    "anweisungen": [
+     "Zeile 2: Erfinde eine plausible Erklärung, warum der Schlüssel in Leas Spind lag (z.B. er gehörte einem früheren Schüler, den sie zufällig gefunden hat).",
+     "Zeile 4: Lass Lea eine konkretere Vermutung haben, die auf einem beobachteten Verhalten von Frau Berger basiert, anstatt nur zu spekulieren.",
+     "Zeile 6: Streiche die Schatzidee. Das lenkt von der eigentlichen Geschichte ab.",
+     "Zeile 13: Lass Nex eine witzigere oder selbstbewusstere Reaktion auf die alten Klamotten zeigen, die zu seinem Charakter passt.",
+     "Zeile 20: Schreibe einen glaubwürdigeren Dialog für die Entschuldigungsszene. Vermeide die unnatürliche Verlegenheitssprache.",
+     "Zeile 24: Ersetze das generische Outro durch ein überraschendes oder humorvolles Ende, das die Geschichte abrundet (z.B. Frau Berger findet den Schlüssel und erzählt eine lustige Anekdote)."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 550.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.93",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.37",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „der ist ja“",
+   "dialog −1 (Code-Prüfung): Slang in 9 von 22 Zeilen – wirkt aufgesetzt",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „der ist ja“",
+   "dialog −1 (Code-Prüfung): Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „der ist ja“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 9 von 22 Zeilen – wirkt aufgesetzt"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lea hat was gefunden – und es könnte alles verändern!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu vage und weckt nicht genug Interesse.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Oh, der ist ja schwer! Was ist das alles?",
+    "kriterium": "wendung",
+    "problem": "Die Entdeckung des Schranks ist enttäuschend und nicht überraschend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Wir haben den Schlüssel in Leas Spind gefunden.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie der Schlüssel in Leas Spind gelangt ist und warum er dort war.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Ich hab nen Schlüssel in meinem Spind",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum ein Schlüssel in Leas Spind liegt. Das ist ein wichtiger Plot-Point, der nicht erklärt wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Vielleicht gehört der ihr!",
+    "kriterium": "logik",
+    "problem": "Die Vermutung, dass der Schlüssel Frau Berger gehört, ist sehr weit hergeholt und unlogisch. Es gibt keinen Hinweis darauf.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Vielleicht führt er zu nem Schatz!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist unrealistisch und klischeehaft. Teenager würden so nicht reden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Das ist ja voll peinlich!",
+    "kriterium": "figuren",
+    "problem": "Nex' Reaktion auf die alten Klamotten ist unpassend für seinen Charakter. Er ist mutig und handelt zuerst, aber hier wirkt er eher ängstlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Nein, nein, wir können jetzt nicht aufhören!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist repetitiv und wenig aussagekräftig. Die Begründung ist schwach.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Ähm... nichts? Wir... wir haben nur...",
+    "kriterium": "dialog",
+    "problem": "Die Verlegenheitssprache ist unnatürlich und wirkt gezwungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Und was lernt ihr daraus?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine echte Moral oder Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Die Freunde finden einen Schlüssel, öffnen einen Schrank mit alter Kleidung und werden dabei erwischt.",
+   "wer_ist_verantwortlich": "Lea hat den Schlüssel gefunden, Nex und Lea haben den Schrank geöffnet.",
+   "motiv": "Lea und Nex sind neugierig und wollen herausfinden, wofür der Schlüssel ist, in der Hoffnung auf einen Schatz. Can will vermeiden, dass sie in Schwierigkeiten geraten.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum liegt ein Schlüssel in Leas Spind?",
+    "Warum gehört die alte Kleidung Frau Berger?",
+    "Was genau hat Lea fallen lassen?"
+   ]
+  },
+  "zusammenfassung": "Die Freunde Nex, Lea und Can finden einen alten Schlüssel in Leas Spind und machen sich auf die Suche nach dem zugehörigen Schrank. Sie öffnen ihn und finden alte Kleidung, darunter einen Strickpulli von Frau Berger. Nachdem sie entdeckt wurden, entschuldigen sie sich bei Frau Berger.",
+  "anweisungen": [
+   "Die Einleitung sollte klarer und interessanter gestaltet werden, um das Publikum anzusprechen.",
+   "Die Entdeckung des Schranks sollte überraschender und aufregender sein.",
+   "Die Herkunft des Schlüssels sollte klarer erklärt werden, um die Logik der Geschichte zu verbessern.",
+   "Die Konflikte zwischen den Figuren sollten stärker herausgearbeitet werden, um die Geschichte spannender zu gestalten.",
+   "Der Dialog sollte natürlicher und authentischer klingen, um die Glaubwürdigkeit der Figuren zu erhöhen.",
+   "Zeile 2: Erfinde eine plausible Erklärung, warum der Schlüssel in Leas Spind lag (z.B. er gehörte einem früheren Schüler, den sie zufällig gefunden hat).",
+   "Zeile 4: Lass Lea eine konkretere Vermutung haben, die auf einem beobachteten Verhalten von Frau Berger basiert, anstatt nur zu spekulieren.",
+   "Zeile 6: Streiche die Schatzidee. Das lenkt von der eigentlichen Geschichte ab.",
+   "Zeile 13: Lass Nex eine witzigere oder selbstbewusstere Reaktion auf die alten Klamotten zeigen, die zu seinem Charakter passt.",
+   "Zeile 20: Schreibe einen glaubwürdigeren Dialog für die Entschuldigungsszene. Vermeide die unnatürliche Verlegenheitssprache.",
+   "Zeile 24: Ersetze das generische Outro durch ein überraschendes oder humorvolles Ende, das die Geschichte abrundet (z.B. Frau Berger findet den Schlüssel und erzählt eine lustige Anekdote)."
+  ]
+ },
+ "werkstatt_lauf": "17"
+}

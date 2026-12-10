@@ -1,0 +1,623 @@
+{
+ "saetze": [
+  "Mein neuer Freund liket meine alten Peinlichkeiten – aber warum?",
+  "Digga, der Typ ist ein Spanner! Der checkt dich doch ab!",
+  "Oder es gibt eine andere Erklärung.",
+  "Chill. Lasst uns erst mal reden.",
+  "Ich geh ihm jetzt mal die Meinung sagen!",
+  "Warte, Nex! Lass uns erst Beweise finden.",
+  "Du checkst Lenas alte Posts ab, Bruder? Das ist echt krass!",
+  "Zeig mal deine Notizen.",
+  "Und ich dachte, es gibt Drama...",
+  "Nächstes Mal einfach fragen.",
+  "Das klingt ja fast wie ein Kompliment.",
+  "Ja, klar, ein Kompliment! Der Typ nutzt dich nur für seine Statistik!",
+  "Nex, Bruder, hör auf. Es ist doch nichts passiert.",
+  "Nichts passiert? Der Typ checkt Lenas Leben aus, ohne zu fragen!",
+  "Und du hast wirklich keine anderen Absichten?",
+  "Siehst du, Lena? Der Typ lügt doch!",
+  "Das sieht echt nach seriöser Arbeit aus.",
+  "Und ich dachte, ich müsste dich retten, Lena...",
+  "Manchmal ist die Wahrheit einfach langweiliger als das Drama, das wir uns ausdenken.",
+  "Und du? Würdest du auch deine alten Posts liken, um den Algorithmus zu verstehen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "can",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Instagram",
+  "Algorithmus",
+  "Missverständnis",
+  "Freundschaft",
+  "Lachen"
+ ],
+ "hashtags": [
+  "#missverstaendnis",
+  "#instagram",
+  "#freundschaft",
+  "#algorithmus",
+  "#nexus"
+ ],
+ "titel": "Algorithmus-Liebe auf Instagram",
+ "stimmung": "lustig",
+ "beschreibung": "Lena denkt, ihr neuer Freund spioniert sie aus, bis sich alles aufklärt. Eine lustige Geschichte über Missverständnisse und Algorithmen.",
+ "pruef_fehler": [
+  "zu kurz: 173 Wörter, nötig mindestens 215",
+  "can spricht nur 2 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 173,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Lena entdeckt, dass ihr neuer Freund heimlich ihre alten Instagram-Posts liket, aber in Wahrheit versucht er nur, einen Algorithmus zu verstehen, um seine eigene Seite zu verbessern.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Ben liket Lenas alte Posts, weil er einen Algorithmus für seine eigene Seite analysiert, nicht aus Interesse an ihr.\n\nMOTIVE:\n- Lena: Will Vertrauen aufbauen, fühlt sich verraten.\n- Nex: Will Lena verteidigen, handelt impulsiv.\n- Mia: Will die Wahrheit herausfinden, bleibt rational.\n- Can: Will den Konflikt schlichten, bleibt ruhig.\n- Ben: Will seine Seite verbessern, versteht das Missverständnis nicht.\n\nHOOK: \"Mein neuer Freund liket meine alten Peinlichkeiten – aber warum?\"\n\nKONFLIKT: Lena vs. Ben – Lena fühlt sich ausspioniert, Ben will nur sein Business verbessern.\n\nHINWEISE:\n- Ben: \"Ich analysiere nur die Reichweite.\"\n- Ben: \"Das ist wirklich nur für meine Statistik.\"\n\nFALSCHE_FAEHRTE: Lena denkt, Ben hat ein geheimes Interesse an ihren alten Postings.\n\nESKALATION: Nex will Ben zur Rede stellen, Mia hält Nex zurück und will erst Beweise sehen.\n\nWENDUNG: Ben zeigt Lena seine Notizen und Diagramme – es geht wirklich nur um Algorithmen.\n\nAUFLOESUNG: Ben: \"Ich wollte nur verstehen, wie der Algorithmus funktioniert, nicht dich ausspionieren.\"\n\nENDE: Lena lacht erleichtert, Nex ist enttäuscht, dass es keine Drama gibt, Mia sagt: \"Nächstes Mal einfach fragen.\"\n\nSTIMMUNG: lustig\n\nORTE: Jugendzimmer, Park",
+ "versuch": 1,
+ "dauer_s": 2300.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 328.6,
+  "plan_s": 376.6,
+  "dialog_s": 695.3,
+  "lektorat_s": 580.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ea5e4ad9e0",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "gesamt": 5.15,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 173 Wörter, nötig mindestens 215",
+    "can spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Digga, der Typ ist ein Spanner! Der checkt dich doch ab!",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu grob und passt nicht zur Zielgruppe.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Ja, klar, ein Kompliment! Der Typ nutzt dich nur für seine Statistik!",
+     "kriterium": "logik",
+     "problem": "Nex' Argumentation ist schwach und unglaubwürdig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Manchmal ist die Wahrheit einfach langweiliger als das Drama, das wir uns ausdenken.",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer Aussage, die keine Pointe oder Entscheidungen enthält.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein neuer Freund von Lena likt ihre alten Posts.",
+    "wer_ist_verantwortlich": "Der neue Freund von Lena",
+    "motiv": "Unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex ist sauer, weil ein neuer Freund von Lena ihre alten Posts likt. Mia und Can versuchen, die Situation zu klären. Am Ende stellt sich heraus, dass der Freund keine bösen Absichten hat und Nex muss seine Meinung ändern.",
+   "anweisungen": [
+    "Entferne oder mildere grobe Sprache in Zeile 2.",
+    "Stärke Nex' Argumentation in Zeile 12, um sie glaubwürdiger zu machen.",
+    "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, um sie stärker abzuschließen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 367.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.17,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+   ],
+   "code_fehler": [
+    "zu kurz: 173 Wörter, nötig mindestens 215",
+    "can spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, der Typ ist ein Spanner!",
+     "Kriterium": "figuren",
+     "problem": "Nex' Reaktion ist übertrieben und unrealistisch für eine 17-Jährige. Der Slang wirkt aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ich geh ihm jetzt mal die Meinung sagen!",
+     "Kriterium": "konflikt",
+     "problem": "Die Handlung ist zu schnell. Nex handelt, ohne weitere Informationen zu haben. Es fehlt an Spannung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Du checkst Lenas alte Posts ab, Bruder?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang ist übermäßig und wirkt unnatürlich. Die Dialoge sind insgesamt wenig authentisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Der Typ nutzt dich nur für seine Statistik!",
+     "Kriterium": "dialog",
+     "problem": "Die Anschuldigung ist ohne Beweise und wirkt dramatisch überzogen. Der Dialog ist zu direkt und wenig subtil.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Das sieht echt nach seriöser Arbeit aus.",
+     "Kriterium": "logik",
+     "problem": "Diese Aussage kommt ohne Vorbereitung und Kontext. Was ist 'seriöse Arbeit' in diesem Zusammenhang?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Manchmal ist die Wahrheit einfach langweiliger",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist banal und wenig befriedigend. Es fehlt eine Pointe oder eine tiefere Erkenntnis.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Und du? Würdest du auch deine alten Posts liken",
+     "Kriterium": "straffheit",
+     "problem": "Die Frage an die Zuschauer ist ein Standard-Outro und lenkt vom eigentlichen Inhalt ab. Es ist ein generisches Ende, das nichts zur Geschichte beiträgt.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Freund liket alte Posts von Lena.",
+    "wer_ist_verantwortlich": "Der Freund (Name unbekannt) hat die Posts geliket.",
+    "motiv": "Der Freund wollte den Algorithmus verstehen.",
+    "wendung": "Die Freundlichkeit des Freundes und sein Interesse an Lenas Posts waren nicht bösartig, sondern dienten dem Verständnis des Algorithmus.",
+    "offene_fragen": [
+     "Wer ist Lena?",
+     "Warum sind Lenas alten Posts peinlich?",
+     "Was genau sind die 'seriösen Arbeiten' von Lena?"
+    ]
+   },
+   "zusammenfassung": "Ein Freund scheint alte, peinliche Posts von Lena zu liken, was Nex in Alarmzustand versetzt. Nex will dem Freund die Konfrontation suchen, wird aber von Mia aufgehalten, die eine rationalere Erklärung vermutet. Am Ende stellt sich heraus, dass der Freund einfach nur den Algorithmus verstehen wollte, und Nex muss einsehen, dass nicht jedes Verhalten böse Absichten hat.",
+   "anweisungen": [
+    "Zeile 2: Entferne den Slang und die übertriebene Reaktion. Lass Nex' Besorgnis subtiler ausdrücken.",
+    "Zeile 5: Füge eine Szene hinzu, in der Nex und Mia versuchen, mehr Informationen über den Freund zu sammeln, bevor sie ihn konfrontieren.",
+    "Zeile 7: Reduziere den Slang im gesamten Drehbuch. Versuche, natürlichere Dialoge zu schreiben, die für die Zielgruppe authentisch klingen.",
+    "Zeile 17: Erkläre kurz, was Lena unter 'seriöse Arbeit' versteht, um die Aussage verständlicher zu machen.",
+    "Zeile 19: Überarbeite das Ende, um eine überraschende Wendung oder eine tiefere Erkenntnis einzubauen, die im Einklang mit der Geschichte steht.",
+    "Zeile 20: Ersetze das Standard-Outro durch einen Abschluss, der die Geschichte aufgreift und zum Nachdenken anregt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 561.5
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.0,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.66,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "gesamt": 5.15,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 173 Wörter, nötig mindestens 215",
+     "can spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "zitat": "Digga, der Typ ist ein Spanner! Der checkt dich doch ab!",
+      "kriterium": "dialog",
+      "problem": "Die Sprache ist zu grob und passt nicht zur Zielgruppe.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Ja, klar, ein Kompliment! Der Typ nutzt dich nur für seine Statistik!",
+      "kriterium": "logik",
+      "problem": "Nex' Argumentation ist schwach und unglaubwürdig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Manchmal ist die Wahrheit einfach langweiliger als das Drama, das wir uns ausdenken.",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer Aussage, die keine Pointe oder Entscheidungen enthält.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein neuer Freund von Lena likt ihre alten Posts.",
+     "wer_ist_verantwortlich": "Der neue Freund von Lena",
+     "motiv": "Unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex ist sauer, weil ein neuer Freund von Lena ihre alten Posts likt. Mia und Can versuchen, die Situation zu klären. Am Ende stellt sich heraus, dass der Freund keine bösen Absichten hat und Nex muss seine Meinung ändern.",
+    "anweisungen": [
+     "Entferne oder mildere grobe Sprache in Zeile 2.",
+     "Stärke Nex' Argumentation in Zeile 12, um sie glaubwürdiger zu machen.",
+     "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, um sie stärker abzuschließen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 367.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.17,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+    ],
+    "code_fehler": [
+     "zu kurz: 173 Wörter, nötig mindestens 215",
+     "can spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, der Typ ist ein Spanner!",
+      "Kriterium": "figuren",
+      "problem": "Nex' Reaktion ist übertrieben und unrealistisch für eine 17-Jährige. Der Slang wirkt aufgesetzt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Ich geh ihm jetzt mal die Meinung sagen!",
+      "Kriterium": "konflikt",
+      "problem": "Die Handlung ist zu schnell. Nex handelt, ohne weitere Informationen zu haben. Es fehlt an Spannung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Du checkst Lenas alte Posts ab, Bruder?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang ist übermäßig und wirkt unnatürlich. Die Dialoge sind insgesamt wenig authentisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Der Typ nutzt dich nur für seine Statistik!",
+      "Kriterium": "dialog",
+      "problem": "Die Anschuldigung ist ohne Beweise und wirkt dramatisch überzogen. Der Dialog ist zu direkt und wenig subtil.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Das sieht echt nach seriöser Arbeit aus.",
+      "Kriterium": "logik",
+      "problem": "Diese Aussage kommt ohne Vorbereitung und Kontext. Was ist 'seriöse Arbeit' in diesem Zusammenhang?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Manchmal ist die Wahrheit einfach langweiliger",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist banal und wenig befriedigend. Es fehlt eine Pointe oder eine tiefere Erkenntnis.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Und du? Würdest du auch deine alten Posts liken",
+      "Kriterium": "straffheit",
+      "problem": "Die Frage an die Zuschauer ist ein Standard-Outro und lenkt vom eigentlichen Inhalt ab. Es ist ein generisches Ende, das nichts zur Geschichte beiträgt.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Freund liket alte Posts von Lena.",
+     "wer_ist_verantwortlich": "Der Freund (Name unbekannt) hat die Posts geliket.",
+     "motiv": "Der Freund wollte den Algorithmus verstehen.",
+     "wendung": "Die Freundlichkeit des Freundes und sein Interesse an Lenas Posts waren nicht bösartig, sondern dienten dem Verständnis des Algorithmus.",
+     "offene_fragen": [
+      "Wer ist Lena?",
+      "Warum sind Lenas alten Posts peinlich?",
+      "Was genau sind die 'seriösen Arbeiten' von Lena?"
+     ]
+    },
+    "zusammenfassung": "Ein Freund scheint alte, peinliche Posts von Lena zu liken, was Nex in Alarmzustand versetzt. Nex will dem Freund die Konfrontation suchen, wird aber von Mia aufgehalten, die eine rationalere Erklärung vermutet. Am Ende stellt sich heraus, dass der Freund einfach nur den Algorithmus verstehen wollte, und Nex muss einsehen, dass nicht jedes Verhalten böse Absichten hat.",
+    "anweisungen": [
+     "Zeile 2: Entferne den Slang und die übertriebene Reaktion. Lass Nex' Besorgnis subtiler ausdrücken.",
+     "Zeile 5: Füge eine Szene hinzu, in der Nex und Mia versuchen, mehr Informationen über den Freund zu sammeln, bevor sie ihn konfrontieren.",
+     "Zeile 7: Reduziere den Slang im gesamten Drehbuch. Versuche, natürlichere Dialoge zu schreiben, die für die Zielgruppe authentisch klingen.",
+     "Zeile 17: Erkläre kurz, was Lena unter 'seriöse Arbeit' versteht, um die Aussage verständlicher zu machen.",
+     "Zeile 19: Überarbeite das Ende, um eine überraschende Wendung oder eine tiefere Erkenntnis einzubauen, die im Einklang mit der Geschichte steht.",
+     "Zeile 20: Ersetze das Standard-Outro durch einen Abschluss, der die Geschichte aufgreift und zum Nachdenken anregt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 561.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.15",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.17",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+  ],
+  "code_fehler": [
+   "zu kurz: 173 Wörter, nötig mindestens 215",
+   "can spricht nur 2 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 2,
+    "zitat": "Digga, der Typ ist ein Spanner! Der checkt dich doch ab!",
+    "kriterium": "dialog",
+    "problem": "Die Sprache ist zu grob und passt nicht zur Zielgruppe.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Ja, klar, ein Kompliment! Der Typ nutzt dich nur für seine Statistik!",
+    "kriterium": "logik",
+    "problem": "Nex' Argumentation ist schwach und unglaubwürdig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Manchmal ist die Wahrheit einfach langweiliger als das Drama, das wir uns ausdenken.",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer Aussage, die keine Pointe oder Entscheidungen enthält.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, der Typ ist ein Spanner!",
+    "Kriterium": "figuren",
+    "problem": "Nex' Reaktion ist übertrieben und unrealistisch für eine 17-Jährige. Der Slang wirkt aufgesetzt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Ich geh ihm jetzt mal die Meinung sagen!",
+    "Kriterium": "konflikt",
+    "problem": "Die Handlung ist zu schnell. Nex handelt, ohne weitere Informationen zu haben. Es fehlt an Spannung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Du checkst Lenas alte Posts ab, Bruder?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang ist übermäßig und wirkt unnatürlich. Die Dialoge sind insgesamt wenig authentisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Der Typ nutzt dich nur für seine Statistik!",
+    "Kriterium": "dialog",
+    "problem": "Die Anschuldigung ist ohne Beweise und wirkt dramatisch überzogen. Der Dialog ist zu direkt und wenig subtil.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Das sieht echt nach seriöser Arbeit aus.",
+    "Kriterium": "logik",
+    "problem": "Diese Aussage kommt ohne Vorbereitung und Kontext. Was ist 'seriöse Arbeit' in diesem Zusammenhang?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Manchmal ist die Wahrheit einfach langweiliger",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist banal und wenig befriedigend. Es fehlt eine Pointe oder eine tiefere Erkenntnis.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Und du? Würdest du auch deine alten Posts liken",
+    "Kriterium": "straffheit",
+    "problem": "Die Frage an die Zuschauer ist ein Standard-Outro und lenkt vom eigentlichen Inhalt ab. Es ist ein generisches Ende, das nichts zur Geschichte beiträgt.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Freund liket alte Posts von Lena.",
+   "wer_ist_verantwortlich": "Der Freund (Name unbekannt) hat die Posts geliket.",
+   "motiv": "Der Freund wollte den Algorithmus verstehen.",
+   "wendung": "Die Freundlichkeit des Freundes und sein Interesse an Lenas Posts waren nicht bösartig, sondern dienten dem Verständnis des Algorithmus.",
+   "offene_fragen": [
+    "Wer ist Lena?",
+    "Warum sind Lenas alten Posts peinlich?",
+    "Was genau sind die 'seriösen Arbeiten' von Lena?"
+   ]
+  },
+  "zusammenfassung": "Ein Freund scheint alte, peinliche Posts von Lena zu liken, was Nex in Alarmzustand versetzt. Nex will dem Freund die Konfrontation suchen, wird aber von Mia aufgehalten, die eine rationalere Erklärung vermutet. Am Ende stellt sich heraus, dass der Freund einfach nur den Algorithmus verstehen wollte, und Nex muss einsehen, dass nicht jedes Verhalten böse Absichten hat.",
+  "anweisungen": [
+   "Entferne oder mildere grobe Sprache in Zeile 2.",
+   "Stärke Nex' Argumentation in Zeile 12, um sie glaubwürdiger zu machen.",
+   "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, um sie stärker abzuschließen.",
+   "Zeile 2: Entferne den Slang und die übertriebene Reaktion. Lass Nex' Besorgnis subtiler ausdrücken.",
+   "Zeile 5: Füge eine Szene hinzu, in der Nex und Mia versuchen, mehr Informationen über den Freund zu sammeln, bevor sie ihn konfrontieren.",
+   "Zeile 7: Reduziere den Slang im gesamten Drehbuch. Versuche, natürlichere Dialoge zu schreiben, die für die Zielgruppe authentisch klingen.",
+   "Zeile 17: Erkläre kurz, was Lena unter 'seriöse Arbeit' versteht, um die Aussage verständlicher zu machen.",
+   "Zeile 19: Überarbeite das Ende, um eine überraschende Wendung oder eine tiefere Erkenntnis einzubauen, die im Einklang mit der Geschichte steht.",
+   "Zeile 20: Ersetze das Standard-Outro durch einen Abschluss, der die Geschichte aufgreift und zum Nachdenken anregt."
+  ]
+ },
+ "werkstatt_lauf": "17"
+}

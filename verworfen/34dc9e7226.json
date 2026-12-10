@@ -1,0 +1,702 @@
+{
+ "saetze": [
+  "Robin schreibt heimlich Gedichte – oder etwa doch nicht?",
+  "Robin, was ist das hier?",
+  "Was? Was meinst du?",
+  "Ich hab diesen USB-Stick gefunden. Mit Videos von dir, wie du Gedichte schreibst.",
+  "Oh, äh, das ist nichts. Nur so ein Projekt.",
+  "Du schreibst Gedichte? Das ist ja komplett neu.",
+  "Ich... ich bin nicht der, für den du mich hältst.",
+  "Was soll das heißen?",
+  "Digga, was ist los? Warum seid ihr so still?",
+  "Robin hat Geheimnisse. Vor uns allen.",
+  "Mia, bitte, lass es gut sein.",
+  "Bruder, was geht ab? Warum so geheimnisvoll?",
+  "Zeig ihnen die Videos, Robin. Zeig ihnen, wer du wirklich bist.",
+  "Okay, okay. Aber ihr werdet es nicht verstehen.",
+  "Wallah, jetzt bin ich neugierig.",
+  "Das sind nicht meine Gedichte. Das war mein Zwillingsbruder Lucas.",
+  "Robin, warum hast du nie von Lucas erzählt?",
+  "Weil ich ihn nicht vergessen wollte. Die Gedichte sind alles, was mir von ihm bleibt.",
+  "Mia, bitte, du verstehst das nicht.",
+  "Dann erklär es mir, Robin. Warum hast du gelogen?",
+  "Bruder, das ist krass. Ein Zwillingsbruder? Warum hast du nie was gesagt?",
+  "Es ist nicht so einfach. Lucas ist... war ein anderer Mensch.",
+  "Inwiefern?",
+  "Er war der poetische Typ. Ich bin der Sportliche. Wir waren so unterschiedlich.",
+  "Und die Videos? Wann hast du die gedreht?",
+  "Das war vor seinem Unfall. Vor einem Jahr.",
+  "Unfall? Was für ein Unfall?",
+  "Er ist ertrunken. Beim Schwimmen im See.",
+  "Krass, Bruder. Das tut mir leid.",
+  "Robin, warum hast du das alles versteckt?",
+  "Ich wollte nicht, dass ihr denkt, ich bin traurig oder so. Ich wollte normal sein.",
+  "Okay, jetzt wird's emotional. Wer hat Taschentücher?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "robin",
+  "mia",
+  "robin",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "robin",
+  "nex",
+  "robin",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "traurig",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "traurig",
+  "emotional",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Gedichte",
+  "Zwillingsbruder",
+  "Lucas",
+  "Vergessen",
+  "Erinnerungen",
+  "Ehrlichkeit",
+  "Emotionen"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Freundschaft",
+  "#Gedichte",
+  "#Zwillingsbruder",
+  "#Erinnerungen",
+  "#Ehrlichkeit",
+  "#Emotionen",
+  "#Robin"
+ ],
+ "titel": "Robins geheimes Ich",
+ "stimmung": "emotional",
+ "beschreibung": "Robin hat ein großes Geheimnis, das seine Freundschaft mit Mia und Nex auf die Probe stellt. Wer ist Lucas und warum hat Robin ihn nie erwähnt?",
+ "pruef_fehler": [],
+ "woerter": 271,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "mia"
+ ],
+ "idee": "Mia findet einen alten USB-Stick mit Videos von Robin, auf denen er heimlich Gedichte schreibt, doch als sie ihn damit konfrontiert, stellt sich heraus, dass die Videos von seinem Zwillingsbruder sind, den niemand kannte.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Robin hat einen Zwillingsbruder, Lucas, der vor einem Jahr bei einem Unfall starb. Lucas war der poetische Zwilling, während Robin der sportliche war. Die Videos sind von Lucas, und Robin hat sie nie gelöscht, weil er seinen Bruder nicht vergessen wollte.\n\nMOTIVE:\n- Nex: Will das Geheimnis lüften und Robin helfen, auch wenn er dabei alles verkompliziert.\n- Mia: Will die Wahrheit herausfinden und Robin nicht verletzen, aber sie ist ehrlich bis zum Äußersten.\n- Robin: Will die Erinnerung an seinen Bruder bewahren, aber er hat Angst, dass die Videos sein Geheimnis verraten.\n\nHOOK: \"Robin schreibt heimlich Gedichte – oder etwa doch nicht?\"\n\nKONFLIKT: Mia will wissen, warum Robin Gedichte schreibt, aber Robin will sein Geheimnis bewahren. Beide riskieren, ihre Freundschaft zu gefährden.\n\nHINWEISE:\n- Mia: \"Du schreibst Gedichte? Das ist ja komplett neu.\"\n- Robin: \"Ich... ich bin nicht der, für den du mich hältst.\"\n\nFALSCHE_FAEHRTE: Zuerst denkt man, Robin schreibt die Gedichte heimlich, weil er schüchtern ist und Angst vor der Reaktion der anderen hat.\n\nESKALATION: Mia konfrontiert Robin mit den Videos, und er wird immer nervöser. Nex kommt dazu und macht alles nur schlimmer, indem er versucht, Robin zu verteidigen.\n\nWENDUNG: Es stellt sich heraus, dass die Videos von Robins Zwillingsbruder Lucas sind, den niemand kannte.\n\nAUFLOESUNG: Mia: \"Robin, warum hast du nie von Lucas erzählt?\" Robin: \"Weil ich ihn nicht vergessen wollte. Die Gedichte sind alles, was mir von ihm bleibt.\"\n\nENDE: Nex: \"Okay, jetzt wird's emotional. Wer hat Taschentücher?\"\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1476.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 138.1,
+  "plan_s": 319.8,
+  "dialog_s": 451.4,
+  "lektorat_s": 382.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "34dc9e7226",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "figuren auf 5 gedeckelt (schwerer Mangel)",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „robin warum hast“, „warum hast du“",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „robin warum hast“, „warum hast du“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Robin schreibt heimlich Gedichte - oder etwa doch nicht?",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keinen Anreiz, weiterzulesen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Robin hat Geheimnisse. Vor uns allen.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Mia und Robin wird zu früh und zu direkt angesprochen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Er war der poetische Typ. Ich bin der Sportliche. Wir waren so unterschiedlich.",
+     "kriterium": "figuren",
+     "problem": "Die Charaktere Lucas und Robin werden zu einseitig dargestellt und es fehlt eine tiefere Verbindung zwischen ihnen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin hat heimlich Gedichte seines verstorbenen Zwillingsbruders Lucas geschrieben und seine Freunde belogen.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte nicht als traurig oder anders wahrgenommen werden und wollte normal sein.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin hat heimlich Gedichte seines verstorbenen Zwillingsbruders Lucas geschrieben und seine Freunde Mia und Nex darüber belogen. Als Mia die Videos entdeckt, kommt die Wahrheit ans Licht und Robin muss sich seinen Gefühlen und der Reaktion seiner Freunde stellen.",
+   "anweisungen": [
+    "In der Einleitung sollte ein interessanteres Element eingebaut werden, um die Zuschauer neugierig zu machen.",
+    "Der Konflikt zwischen Mia und Robin sollte langsamer aufgebaut werden, um die Spannung zu erhöhen.",
+    "Die Charaktere Lucas und Robin sollten differenzierter dargestellt werden, um eine tiefere Verbindung zwischen ihnen aufzubauen.",
+    "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten.",
+    "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 330.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.1,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „robin warum hast“, „warum hast du“",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „robin warum hast“, „warum hast du“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Robin, was ist das hier?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist zu direkt und unnatürlich. Eine subtilere Frage wäre besser gewesen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Oh, äh, das ist nichts.",
+     "Kriterium": "dialog",
+     "Problem": "Die Reaktion wirkt unauthentisch und unlogisch. Ein Teenager würde nicht so reagieren.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Das sind nicht meine Gedichte.",
+     "Kriterium": "logik",
+     "Problem": "Die plötzliche Enthüllung des Zwillingsbruders wirkt abrupt und unvorbereitet. Es fehlt eine Vorbereitung.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Er war der poetische Typ.",
+     "Kriterium": "figuren",
+     "Problem": "Die Charakterisierung der Brüder ist sehr stereotypisch und oberflächlich. Es fehlt an Tiefe.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Ich wollte nicht, dass ihr denkt, ich bin traurig.",
+     "Kriterium": "figuren",
+     "Problem": "Die Motivation wirkt schwach und unrealistisch. Teenager reden über ihre Gefühle, auch wenn es schwerfällt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 33,
+     "Zitat": "Was hättet ihr gemacht? Folg NEXUS …",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine echte Auflösung oder Pointe.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin wird dabei gefilmt, wie er Gedichte schreibt, und seine Freunde konfrontieren ihn damit.",
+    "wer_ist_verantwortlich": "Robin hat die Videos von seinem Zwillingsbruder Lucas hochgeladen, ohne seine Freunde davon zu erzählen.",
+    "motiv": "Robin wollte seine Freunde nicht mit seiner Trauer belasten und normal wirken.",
+    "wendung": "Die Gedichte wurden nicht von Robin, sondern von seinem verstorbenen Zwillingsbruder Lucas geschrieben.",
+    "offene_fragen": [
+     "Was genau ist bei dem Unfall passiert?",
+     "Warum hat Robin die Videos überhaupt hochgeladen?",
+     "Wie war die Beziehung zwischen Robin und Lucas wirklich?"
+    ]
+   },
+   "zusammenfassung": "Robin wird dabei gefilmt, wie er Gedichte schreibt, was zu einer Konfrontation mit seinen Freunden Mia und Nex führt. Robin gibt an, die Gedichte seien von seinem verstorbenen Zwillingsbruder Lucas, der bei einem tragischen Unfall ums Leben kam. Robin gesteht, die Wahrheit verschwiegen zu haben, weil er nicht als traurig wahrgenommen werden wollte.",
+   "anweisungen": [
+    "Zeile 2: Ändere die Frage von Mia in etwas subtileres, z.B. 'Was ist das denn für ein USB-Stick?'",
+    "Zeile 5: Lass Robin eine defensivere, aber nicht sofort verdächtige Reaktion zeigen, z.B. 'Das ist... ein altes Hobby.'",
+    "Zeile 16: Baue subtile Hinweise auf Lucas' Existenz ein, bevor die Enthüllung erfolgt (z.B. ein Foto im Hintergrund, eine Erwähnung eines gemeinsamen Erlebnisses).",
+    "Zeile 24: Gib den Brüdern komplexere Persönlichkeiten. Zeige ihre Unterschiede durch Handlungen und Interaktionen, nicht nur durch stereotype Beschreibungen.",
+    "Zeile 31: Gib Robin eine realistischere Motivation, die über bloße Angst vor Traurigkeit hinausgeht (z.B. Schutz vor Ablehnung, Angst vor Schwäche).",
+    "Zeile 33: Ersetze die Frage an die Zuschauer durch eine kurze Reflexion von Nex oder Mia über die Situation, die einen emotionalen Abschluss bietet."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 492.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 5.5,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 4.0,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.96,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "figuren auf 5 gedeckelt (schwerer Mangel)",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „robin warum hast“, „warum hast du“",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „robin warum hast“, „warum hast du“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Robin schreibt heimlich Gedichte - oder etwa doch nicht?",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist neutral und gibt keinen Anreiz, weiterzulesen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Robin hat Geheimnisse. Vor uns allen.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Mia und Robin wird zu früh und zu direkt angesprochen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Er war der poetische Typ. Ich bin der Sportliche. Wir waren so unterschiedlich.",
+      "kriterium": "figuren",
+      "problem": "Die Charaktere Lucas und Robin werden zu einseitig dargestellt und es fehlt eine tiefere Verbindung zwischen ihnen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin hat heimlich Gedichte seines verstorbenen Zwillingsbruders Lucas geschrieben und seine Freunde belogen.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte nicht als traurig oder anders wahrgenommen werden und wollte normal sein.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin hat heimlich Gedichte seines verstorbenen Zwillingsbruders Lucas geschrieben und seine Freunde Mia und Nex darüber belogen. Als Mia die Videos entdeckt, kommt die Wahrheit ans Licht und Robin muss sich seinen Gefühlen und der Reaktion seiner Freunde stellen.",
+    "anweisungen": [
+     "In der Einleitung sollte ein interessanteres Element eingebaut werden, um die Zuschauer neugierig zu machen.",
+     "Der Konflikt zwischen Mia und Robin sollte langsamer aufgebaut werden, um die Spannung zu erhöhen.",
+     "Die Charaktere Lucas und Robin sollten differenzierter dargestellt werden, um eine tiefere Verbindung zwischen ihnen aufzubauen.",
+     "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten.",
+     "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 330.3
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 5.1,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „robin warum hast“, „warum hast du“",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „robin warum hast“, „warum hast du“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Robin, was ist das hier?",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist zu direkt und unnatürlich. Eine subtilere Frage wäre besser gewesen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Oh, äh, das ist nichts.",
+      "Kriterium": "dialog",
+      "Problem": "Die Reaktion wirkt unauthentisch und unlogisch. Ein Teenager würde nicht so reagieren.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Das sind nicht meine Gedichte.",
+      "Kriterium": "logik",
+      "Problem": "Die plötzliche Enthüllung des Zwillingsbruders wirkt abrupt und unvorbereitet. Es fehlt eine Vorbereitung.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Er war der poetische Typ.",
+      "Kriterium": "figuren",
+      "Problem": "Die Charakterisierung der Brüder ist sehr stereotypisch und oberflächlich. Es fehlt an Tiefe.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Ich wollte nicht, dass ihr denkt, ich bin traurig.",
+      "Kriterium": "figuren",
+      "Problem": "Die Motivation wirkt schwach und unrealistisch. Teenager reden über ihre Gefühle, auch wenn es schwerfällt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 33,
+      "Zitat": "Was hättet ihr gemacht? Folg NEXUS …",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine echte Auflösung oder Pointe.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin wird dabei gefilmt, wie er Gedichte schreibt, und seine Freunde konfrontieren ihn damit.",
+     "wer_ist_verantwortlich": "Robin hat die Videos von seinem Zwillingsbruder Lucas hochgeladen, ohne seine Freunde davon zu erzählen.",
+     "motiv": "Robin wollte seine Freunde nicht mit seiner Trauer belasten und normal wirken.",
+     "wendung": "Die Gedichte wurden nicht von Robin, sondern von seinem verstorbenen Zwillingsbruder Lucas geschrieben.",
+     "offene_fragen": [
+      "Was genau ist bei dem Unfall passiert?",
+      "Warum hat Robin die Videos überhaupt hochgeladen?",
+      "Wie war die Beziehung zwischen Robin und Lucas wirklich?"
+     ]
+    },
+    "zusammenfassung": "Robin wird dabei gefilmt, wie er Gedichte schreibt, was zu einer Konfrontation mit seinen Freunden Mia und Nex führt. Robin gibt an, die Gedichte seien von seinem verstorbenen Zwillingsbruder Lucas, der bei einem tragischen Unfall ums Leben kam. Robin gesteht, die Wahrheit verschwiegen zu haben, weil er nicht als traurig wahrgenommen werden wollte.",
+    "anweisungen": [
+     "Zeile 2: Ändere die Frage von Mia in etwas subtileres, z.B. 'Was ist das denn für ein USB-Stick?'",
+     "Zeile 5: Lass Robin eine defensivere, aber nicht sofort verdächtige Reaktion zeigen, z.B. 'Das ist... ein altes Hobby.'",
+     "Zeile 16: Baue subtile Hinweise auf Lucas' Existenz ein, bevor die Enthüllung erfolgt (z.B. ein Foto im Hintergrund, eine Erwähnung eines gemeinsamen Erlebnisses).",
+     "Zeile 24: Gib den Brüdern komplexere Persönlichkeiten. Zeige ihre Unterschiede durch Handlungen und Interaktionen, nicht nur durch stereotype Beschreibungen.",
+     "Zeile 31: Gib Robin eine realistischere Motivation, die über bloße Angst vor Traurigkeit hinausgeht (z.B. Schutz vor Ablehnung, Angst vor Schwäche).",
+     "Zeile 33: Ersetze die Frage an die Zuschauer durch eine kurze Reflexion von Nex oder Mia über die Situation, die einen emotionalen Abschluss bietet."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 492.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.83",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.1",
+   "figuren auf 5 gedeckelt (schwerer Mangel)",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „robin warum hast“, „warum hast du“",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „robin warum hast“, „warum hast du“",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „robin warum hast“, „warum hast du“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Robin schreibt heimlich Gedichte - oder etwa doch nicht?",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und gibt keinen Anreiz, weiterzulesen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Robin hat Geheimnisse. Vor uns allen.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Mia und Robin wird zu früh und zu direkt angesprochen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Er war der poetische Typ. Ich bin der Sportliche. Wir waren so unterschiedlich.",
+    "kriterium": "figuren",
+    "problem": "Die Charaktere Lucas und Robin werden zu einseitig dargestellt und es fehlt eine tiefere Verbindung zwischen ihnen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Robin, was ist das hier?",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist zu direkt und unnatürlich. Eine subtilere Frage wäre besser gewesen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Oh, äh, das ist nichts.",
+    "Kriterium": "dialog",
+    "Problem": "Die Reaktion wirkt unauthentisch und unlogisch. Ein Teenager würde nicht so reagieren.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Das sind nicht meine Gedichte.",
+    "Kriterium": "logik",
+    "Problem": "Die plötzliche Enthüllung des Zwillingsbruders wirkt abrupt und unvorbereitet. Es fehlt eine Vorbereitung.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Er war der poetische Typ.",
+    "Kriterium": "figuren",
+    "Problem": "Die Charakterisierung der Brüder ist sehr stereotypisch und oberflächlich. Es fehlt an Tiefe.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Ich wollte nicht, dass ihr denkt, ich bin traurig.",
+    "Kriterium": "figuren",
+    "Problem": "Die Motivation wirkt schwach und unrealistisch. Teenager reden über ihre Gefühle, auch wenn es schwerfällt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 33,
+    "Zitat": "Was hättet ihr gemacht? Folg NEXUS …",
+    "Kriterium": "ende",
+    "Problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine echte Auflösung oder Pointe.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robin wird dabei gefilmt, wie er Gedichte schreibt, und seine Freunde konfrontieren ihn damit.",
+   "wer_ist_verantwortlich": "Robin hat die Videos von seinem Zwillingsbruder Lucas hochgeladen, ohne seine Freunde davon zu erzählen.",
+   "motiv": "Robin wollte seine Freunde nicht mit seiner Trauer belasten und normal wirken.",
+   "wendung": "Die Gedichte wurden nicht von Robin, sondern von seinem verstorbenen Zwillingsbruder Lucas geschrieben.",
+   "offene_fragen": [
+    "Was genau ist bei dem Unfall passiert?",
+    "Warum hat Robin die Videos überhaupt hochgeladen?",
+    "Wie war die Beziehung zwischen Robin und Lucas wirklich?"
+   ]
+  },
+  "zusammenfassung": "Robin wird dabei gefilmt, wie er Gedichte schreibt, was zu einer Konfrontation mit seinen Freunden Mia und Nex führt. Robin gibt an, die Gedichte seien von seinem verstorbenen Zwillingsbruder Lucas, der bei einem tragischen Unfall ums Leben kam. Robin gesteht, die Wahrheit verschwiegen zu haben, weil er nicht als traurig wahrgenommen werden wollte.",
+  "anweisungen": [
+   "In der Einleitung sollte ein interessanteres Element eingebaut werden, um die Zuschauer neugierig zu machen.",
+   "Der Konflikt zwischen Mia und Robin sollte langsamer aufgebaut werden, um die Spannung zu erhöhen.",
+   "Die Charaktere Lucas und Robin sollten differenzierter dargestellt werden, um eine tiefere Verbindung zwischen ihnen aufzubauen.",
+   "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten.",
+   "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt.",
+   "Zeile 2: Ändere die Frage von Mia in etwas subtileres, z.B. 'Was ist das denn für ein USB-Stick?'",
+   "Zeile 5: Lass Robin eine defensivere, aber nicht sofort verdächtige Reaktion zeigen, z.B. 'Das ist... ein altes Hobby.'",
+   "Zeile 16: Baue subtile Hinweise auf Lucas' Existenz ein, bevor die Enthüllung erfolgt (z.B. ein Foto im Hintergrund, eine Erwähnung eines gemeinsamen Erlebnisses).",
+   "Zeile 24: Gib den Brüdern komplexere Persönlichkeiten. Zeige ihre Unterschiede durch Handlungen und Interaktionen, nicht nur durch stereotype Beschreibungen.",
+   "Zeile 31: Gib Robin eine realistischere Motivation, die über bloße Angst vor Traurigkeit hinausgeht (z.B. Schutz vor Ablehnung, Angst vor Schwäche).",
+   "Zeile 33: Ersetze die Frage an die Zuschauer durch eine kurze Reflexion von Nex oder Mia über die Situation, die einen emotionalen Abschluss bietet."
+  ]
+ },
+ "werkstatt_lauf": "17"
+}
