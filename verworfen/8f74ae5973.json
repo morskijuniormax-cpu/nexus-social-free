@@ -1,0 +1,691 @@
+{
+ "saetze": [
+  "Lukas, ich hab dein Handy gefunden – und es ist voller Geheimnisse!",
+  "Digga, das ist nicht Lukas' Handy. Es gehört Finn.",
+  "Wallah, was? Zeig mal her!",
+  "Ohne Spaß jetzt? Warum sollte Jonas ausgerechnet jetzt dein Handy finden?",
+  "Ich wusste, dass du so etwas verheimlichst, Lukas.",
+  "Bruder, was soll der Scheiß? Lass uns das klar machen.",
+  "Ich schwöre, ich kann das Foto an die ganze Klasse schicken, wenn du nicht tust, was ich sage.",
+  "Nex, wir müssen etwas tun! Aber was?",
+  "Finn plant eine Überraschung für Lukas. Wir können nicht zulassen, dass Jonas das ruiniert.",
+  "Vielleicht können wir das Handy zurückgeben und so tun, als ob nichts passiert ist?",
+  "Zu spät, Brüder. Ich habe schon alles geplant.",
+  "Jonas, du bist so ein Arschloch!",
+  "Nex, beruhige dich! Wir müssen einen kühlen Kopf bewahren.",
+  "Finn, ich bin's! Komm schnell!",
+  "Jonas hat dein Handy und will die Überraschung ruinieren.",
+  "Ich schwöre, ich werde das Foto an die ganze Klasse schicken.",
+  "Nein, das wirst du nicht!",
+  "Nex, vielleicht sollten wir Jonas einfach das Handy geben und hoffen, dass er es nicht schafft, das Foto zu schicken.",
+  "Bist du verrückt? Das ist keine Option! Finn hat so viel Arbeit in diese Überraschung gesteckt.",
+  "Genau, Nex. Du hast keine Wahl. Entweder du tust, was ich sage, oder die ganze Klasse wird von Finns kleinem Geheimnis erfahren.",
+  "Nex, was sollen wir tun? Wir können nicht zulassen, dass Jonas die Überraschung ruiniert.",
+  "Ich habe eine Idee. Robin, du musst mir helfen.",
+  "Natürlich, Nex! Was immer du brauchst.",
+  "Wir müssen Jonas ablenken, damit Finn das Handy zurückbekommt.",
+  "Aber wie? Jonas ist viel stärker als wir.",
+  "Wir müssen schlau sein, nicht stark. Robin, du lenkst Jonas ab, und ich schleich mich von hinten an.",
+  "Okay, ich versuche es. Aber was, wenn er mich durchschaut?",
+  "Dann improvisieren wir. Bereit?",
+  "Bereit!",
+  "Was würdest du tun, wenn dein Freund erpresst wird? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "jonas",
+  "nex",
+  "robin",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "frech",
+  "aufgeregt",
+  "nervoes",
+  "frech",
+  "wuetend",
+  "frech",
+  "nervoes",
+  "nervoes",
+  "nervoes",
+  "frech",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "frech",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "frech",
+  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Handy",
+  "Geheimnis",
+  "Überraschung",
+  "Erpressung",
+  "Freundschaft",
+  "Schule",
+  "Konflikt",
+  "Lösung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Überraschung",
+  "#Erpressung",
+  "#Schule",
+  "#Konflikt",
+  "#Lösung",
+  "#NEXUS"
+ ],
+ "titel": "Geheime Partyplanung",
+ "stimmung": "spannung",
+ "beschreibung": "Nex und Robin geraten in einen Konflikt, als Jonas ein Geheimnis über Finns Überraschung für Lukas entdeckt. Werden sie die Situation retten können?",
+ "pruef_fehler": [],
+ "woerter": 312,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin"
+ ],
+ "idee": "Lukas findet ein verlorenes Handy mit einem Foto, das zeigt, wie sein bester Freund Finn heimlich das Klassenfest vorbereitet, um Lukas' Geburtstag zu überraschen, aber das Gerät gehört ausgerechnet Jonas, der Lukas nicht leiden kann.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Jonas hat das Handy nicht verloren, sondern es absichtlich fallen lassen, um Lukas zu erpressen und Finns Überraschung zu ruinieren, weil er sich für Lukas' Erfolg im Schulteam rächen will.\n\nMOTIVE:\n- Nex: Will Finns Überraschung retten und Lukas helfen, aber weiß nicht, wie.\n- Jonas: Will Lukas erpressen und Finns Überraschung ruinieren, um sich für Lukas' Erfolg zu rächen.\n- Robin: Will Nex helfen, aber macht alles schlimmer, weil er zu aufgeregt ist.\n\nHOOK: \"Lukas, ich hab dein Handy gefunden – und es ist voller Geheimnisse!\"\n\nKONFLIKT: Nex will Finns Überraschung retten, aber Jonas erpresst Lukas und droht, alles zu verraten. Lukas' Freundschaft mit Finn steht auf dem Spiel.\n\nHINWEISE:\n- Jonas sagt: \"Ich wusste, dass du so etwas verheimlichst, Lukas.\"\n- Robin fragt: \"Warum sollte Jonas ausgerechnet jetzt dein Handy finden?\"\n\nFALSCHE_FAEHRTE: Man denkt zuerst, Jonas hat das Handy zufällig gefunden und will es nur zurückgeben, aber er ist eigentlich hinterhältig.\n\nESKALATION: Jonas droht, das Foto an die ganze Klasse zu schicken, wenn Lukas nicht tut, was er sagt. Robin versucht zu helfen, aber er macht alles noch schlimmer, indem er das Handy versehentlich fallen lässt.\n\nWENDUNG: Finn kommt plötzlich dazu und sieht das Foto auf dem Display von Jonas' Handy.\n\nAUFLOESUNG: Finn sagt: \"Jonas, ich wusste, dass du etwas im Schilde führst. Ich habe dich beobachtet, seit du das Handy 'zufällig' gefunden hast.\"\n\nENDE: Nex entscheidet sich, Jonas zu konfrontieren und ihm zu sagen, dass Erpressung falsch ist. Jonas gibt nach und lässt das Handy fallen, aber die Überraschung ist ruiniert. Finn ist enttäuscht, aber dankbar, dass Nex versucht hat, ihn zu beschützen. Die Klasse versammelt sich und beschließt, trotzdem zu feiern, um Lukas' Geburtstag zu ehren.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1777.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 136.3,
+  "plan_s": 368.9,
+  "dialog_s": 528.2,
+  "lektorat_s": 496.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "8f74ae5973",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.88,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die ganze klasse“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „die ganze klasse“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Ich wusste, dass du so etwas verheimlichst, Lukas.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Dialog wirkt unnatürlich und passt nicht zu seinem Charakter.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Vielleicht können wir das Handy zurückgeben und so tun, als ob nichts passiert ist?",
+     "kriterium": "logik",
+     "problem": "Robins Vorschlag ist unrealistisch und unwahrscheinlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Genau, Nex. Du hast keine Wahl. Entweder du tust, was ich sage, oder die ganze Klasse wird von Finns kleinem Geheimnis erfahren.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Drohung ist zu schwach, um einen echten Konflikt zu schaffen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Finns Handy gefunden und droht, ein Geheimnis an die ganze Klasse zu verraten, um Finn zu erpressen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Unklar",
+    "wendung": "Keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und seine Freunde müssen Jonas davon abhalten, Finns Überraschung für Lukas zu ruinieren, indem sie ihn erpressen. Nex und Robin entwickeln einen Plan, um Jonas abzulenken und das Handy zurückzuerlangen.",
+   "anweisungen": [
+    "Entwickle Jonas' Motiv klarer, um seinen Dialog natürlicher zu gestalten.",
+    "Verbessere Robins Vorschlag, um ihn realistisch und glaubwürdig zu machen.",
+    "Stärke den Konflikt, indem Jonas eine glaubwürdigere Drohung verwendet.",
+    "Füge mehr Spannung hinzu, indem du die Überraschung von Finn und das Geheimnis auf dem Handy klarer definierst.",
+    "Entwickle die Charaktere weiter, um ihre Entscheidungen und Handlungen glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 321.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 4,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.44,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 4,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die ganze klasse“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „die ganze klasse“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das ist nicht Lukas' Handy.",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zum Rest des Dialogs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Bruder, was soll der Scheiß?",
+     "Kriterium": "dialog",
+     "problem": "Wieder zu viel Slang, wirkt unnatürlich und wenig authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Jonas, du bist so ein Arschloch!",
+     "Kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig. Es eskaliert zu schnell.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Nex, vielleicht sollten wir Jonas einfach das Handy geben",
+     "Kriterium": "logik",
+     "problem": "Robin schlägt eine extrem passive und wenig durchdachte Lösung vor, die nicht zum Charakter passt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Genau, Nex. Du hast keine Wahl.",
+     "Kriterium": "konflikt",
+     "problem": "Jonas' Aussage nimmt Nex die Handlungsfreiheit und macht die Geschichte vorhersehbar. Es fehlt die Spannung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Wir müssen Jonas ablenken, damit Finn",
+     "Kriterium": "straffheit",
+     "problem": "Die Formulierung ist umständlich und könnte prägnanter sein.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Was würdest du tun, wenn dein Freund erpresst wird?",
+     "Kriterium": "ende",
+     "problem": "Die Frage ist generisch und nicht auf die Geschichte zugeschnitten. Es fehlt eine echte Pointe.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Lukas' Handy gefunden und droht, ein Foto an die ganze Klasse zu schicken, um Lukas zu erpressen.",
+    "wer_ist_verantwortlich": "Jonas hat das Handy gefunden und die Erpressung ausgelöst.",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Jonas das Handy gefunden?",
+     "Was ist das Geheimnis, das Finn verheimlicht?",
+     "Was genau ist auf dem Handy-Foto?",
+     "Warum ist Jonas so wütend auf Lukas?"
+    ]
+   },
+   "zusammenfassung": "Jonas erpresst Lukas, indem er droht, ein Foto an die ganze Klasse zu schicken. Nex und Robin versuchen, Jonas aufzuhalten, damit er die Überraschung für Lukas nicht ruiniert. Sie planen, Jonas abzulenken, während Nex versucht, das Handy zurückzubekommen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede, die zum Charakter von Jonas passt. Zum Beispiel: 'Hey, das ist nicht Lukas' Handy.'",
+    "Zeile 6: Formuliere die Reaktion von Nex um. Statt 'Bruder, was soll der Scheiß?' etwas wie: 'Was ist dein Problem, Jonas?'",
+    "Zeile 12: Reduziere die Heftigkeit von Nex' Reaktion. Eine weniger aggressive Formulierung wie 'Was soll das denn, Jonas?' wäre besser.",
+    "Zeile 18: Überarbeite Robins Vorschlag, um ihn glaubwürdiger zu machen. Vielleicht: 'Vielleicht können wir ihm das Handy geben und ihm versprechen, dass wir nichts damit machen.'",
+    "Zeile 20: Entferne die Zeile 'Genau, Nex. Du hast keine Wahl.' um Nex mehr Handlungsspielraum zu geben.",
+    "Zeile 30: Ersetze die generische Frage durch eine Frage, die sich direkt auf die Ereignisse der Geschichte bezieht. Zum Beispiel: 'Wie würdest du reagieren, wenn dein bester Freund in eine Erpressung gerät?'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 522.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 4.5,
+   "wendung": 3.5,
+   "ende": 5.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.66,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 4.88,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die ganze klasse“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „die ganze klasse“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Ich wusste, dass du so etwas verheimlichst, Lukas.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Dialog wirkt unnatürlich und passt nicht zu seinem Charakter.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Vielleicht können wir das Handy zurückgeben und so tun, als ob nichts passiert ist?",
+      "kriterium": "logik",
+      "problem": "Robins Vorschlag ist unrealistisch und unwahrscheinlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Genau, Nex. Du hast keine Wahl. Entweder du tust, was ich sage, oder die ganze Klasse wird von Finns kleinem Geheimnis erfahren.",
+      "kriterium": "konflikt",
+      "problem": "Jonas' Drohung ist zu schwach, um einen echten Konflikt zu schaffen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Finns Handy gefunden und droht, ein Geheimnis an die ganze Klasse zu verraten, um Finn zu erpressen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Unklar",
+     "wendung": "Keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex und seine Freunde müssen Jonas davon abhalten, Finns Überraschung für Lukas zu ruinieren, indem sie ihn erpressen. Nex und Robin entwickeln einen Plan, um Jonas abzulenken und das Handy zurückzuerlangen.",
+    "anweisungen": [
+     "Entwickle Jonas' Motiv klarer, um seinen Dialog natürlicher zu gestalten.",
+     "Verbessere Robins Vorschlag, um ihn realistisch und glaubwürdig zu machen.",
+     "Stärke den Konflikt, indem Jonas eine glaubwürdigere Drohung verwendet.",
+     "Füge mehr Spannung hinzu, indem du die Überraschung von Finn und das Geheimnis auf dem Handy klarer definierst.",
+     "Entwickle die Charaktere weiter, um ihre Entscheidungen und Handlungen glaubwürdiger zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 321.9
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 4,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.44,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 4,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die ganze klasse“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „die ganze klasse“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, das ist nicht Lukas' Handy.",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zum Rest des Dialogs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Bruder, was soll der Scheiß?",
+      "Kriterium": "dialog",
+      "problem": "Wieder zu viel Slang, wirkt unnatürlich und wenig authentisch für die Zielgruppe.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Jonas, du bist so ein Arschloch!",
+      "Kriterium": "figuren",
+      "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig. Es eskaliert zu schnell.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Nex, vielleicht sollten wir Jonas einfach das Handy geben",
+      "Kriterium": "logik",
+      "problem": "Robin schlägt eine extrem passive und wenig durchdachte Lösung vor, die nicht zum Charakter passt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Genau, Nex. Du hast keine Wahl.",
+      "Kriterium": "konflikt",
+      "problem": "Jonas' Aussage nimmt Nex die Handlungsfreiheit und macht die Geschichte vorhersehbar. Es fehlt die Spannung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Wir müssen Jonas ablenken, damit Finn",
+      "Kriterium": "straffheit",
+      "problem": "Die Formulierung ist umständlich und könnte prägnanter sein.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Was würdest du tun, wenn dein Freund erpresst wird?",
+      "Kriterium": "ende",
+      "problem": "Die Frage ist generisch und nicht auf die Geschichte zugeschnitten. Es fehlt eine echte Pointe.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Lukas' Handy gefunden und droht, ein Foto an die ganze Klasse zu schicken, um Lukas zu erpressen.",
+     "wer_ist_verantwortlich": "Jonas hat das Handy gefunden und die Erpressung ausgelöst.",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Jonas das Handy gefunden?",
+      "Was ist das Geheimnis, das Finn verheimlicht?",
+      "Was genau ist auf dem Handy-Foto?",
+      "Warum ist Jonas so wütend auf Lukas?"
+     ]
+    },
+    "zusammenfassung": "Jonas erpresst Lukas, indem er droht, ein Foto an die ganze Klasse zu schicken. Nex und Robin versuchen, Jonas aufzuhalten, damit er die Überraschung für Lukas nicht ruiniert. Sie planen, Jonas abzulenken, während Nex versucht, das Handy zurückzubekommen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede, die zum Charakter von Jonas passt. Zum Beispiel: 'Hey, das ist nicht Lukas' Handy.'",
+     "Zeile 6: Formuliere die Reaktion von Nex um. Statt 'Bruder, was soll der Scheiß?' etwas wie: 'Was ist dein Problem, Jonas?'",
+     "Zeile 12: Reduziere die Heftigkeit von Nex' Reaktion. Eine weniger aggressive Formulierung wie 'Was soll das denn, Jonas?' wäre besser.",
+     "Zeile 18: Überarbeite Robins Vorschlag, um ihn glaubwürdiger zu machen. Vielleicht: 'Vielleicht können wir ihm das Handy geben und ihm versprechen, dass wir nichts damit machen.'",
+     "Zeile 20: Entferne die Zeile 'Genau, Nex. Du hast keine Wahl.' um Nex mehr Handlungsspielraum zu geben.",
+     "Zeile 30: Ersetze die generische Frage durch eine Frage, die sich direkt auf die Ereignisse der Geschichte bezieht. Zum Beispiel: 'Wie würdest du reagieren, wenn dein bester Freund in eine Erpressung gerät?'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 522.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.88",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.44",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die ganze klasse“",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die ganze klasse“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „die ganze klasse“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Ich wusste, dass du so etwas verheimlichst, Lukas.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Dialog wirkt unnatürlich und passt nicht zu seinem Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Vielleicht können wir das Handy zurückgeben und so tun, als ob nichts passiert ist?",
+    "kriterium": "logik",
+    "problem": "Robins Vorschlag ist unrealistisch und unwahrscheinlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Genau, Nex. Du hast keine Wahl. Entweder du tust, was ich sage, oder die ganze Klasse wird von Finns kleinem Geheimnis erfahren.",
+    "kriterium": "konflikt",
+    "problem": "Jonas' Drohung ist zu schwach, um einen echten Konflikt zu schaffen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, das ist nicht Lukas' Handy.",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zum Rest des Dialogs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Bruder, was soll der Scheiß?",
+    "Kriterium": "dialog",
+    "problem": "Wieder zu viel Slang, wirkt unnatürlich und wenig authentisch für die Zielgruppe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Jonas, du bist so ein Arschloch!",
+    "Kriterium": "figuren",
+    "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig. Es eskaliert zu schnell.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Nex, vielleicht sollten wir Jonas einfach das Handy geben",
+    "Kriterium": "logik",
+    "problem": "Robin schlägt eine extrem passive und wenig durchdachte Lösung vor, die nicht zum Charakter passt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Genau, Nex. Du hast keine Wahl.",
+    "Kriterium": "konflikt",
+    "problem": "Jonas' Aussage nimmt Nex die Handlungsfreiheit und macht die Geschichte vorhersehbar. Es fehlt die Spannung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Wir müssen Jonas ablenken, damit Finn",
+    "Kriterium": "straffheit",
+    "problem": "Die Formulierung ist umständlich und könnte prägnanter sein.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Was würdest du tun, wenn dein Freund erpresst wird?",
+    "Kriterium": "ende",
+    "problem": "Die Frage ist generisch und nicht auf die Geschichte zugeschnitten. Es fehlt eine echte Pointe.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat Lukas' Handy gefunden und droht, ein Foto an die ganze Klasse zu schicken, um Lukas zu erpressen.",
+   "wer_ist_verantwortlich": "Jonas hat das Handy gefunden und die Erpressung ausgelöst.",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Jonas das Handy gefunden?",
+    "Was ist das Geheimnis, das Finn verheimlicht?",
+    "Was genau ist auf dem Handy-Foto?",
+    "Warum ist Jonas so wütend auf Lukas?"
+   ]
+  },
+  "zusammenfassung": "Jonas erpresst Lukas, indem er droht, ein Foto an die ganze Klasse zu schicken. Nex und Robin versuchen, Jonas aufzuhalten, damit er die Überraschung für Lukas nicht ruiniert. Sie planen, Jonas abzulenken, während Nex versucht, das Handy zurückzubekommen.",
+  "anweisungen": [
+   "Entwickle Jonas' Motiv klarer, um seinen Dialog natürlicher zu gestalten.",
+   "Verbessere Robins Vorschlag, um ihn realistisch und glaubwürdig zu machen.",
+   "Stärke den Konflikt, indem Jonas eine glaubwürdigere Drohung verwendet.",
+   "Füge mehr Spannung hinzu, indem du die Überraschung von Finn und das Geheimnis auf dem Handy klarer definierst.",
+   "Entwickle die Charaktere weiter, um ihre Entscheidungen und Handlungen glaubwürdiger zu machen.",
+   "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede, die zum Charakter von Jonas passt. Zum Beispiel: 'Hey, das ist nicht Lukas' Handy.'",
+   "Zeile 6: Formuliere die Reaktion von Nex um. Statt 'Bruder, was soll der Scheiß?' etwas wie: 'Was ist dein Problem, Jonas?'",
+   "Zeile 12: Reduziere die Heftigkeit von Nex' Reaktion. Eine weniger aggressive Formulierung wie 'Was soll das denn, Jonas?' wäre besser.",
+   "Zeile 18: Überarbeite Robins Vorschlag, um ihn glaubwürdiger zu machen. Vielleicht: 'Vielleicht können wir ihm das Handy geben und ihm versprechen, dass wir nichts damit machen.'",
+   "Zeile 20: Entferne die Zeile 'Genau, Nex. Du hast keine Wahl.' um Nex mehr Handlungsspielraum zu geben.",
+   "Zeile 30: Ersetze die generische Frage durch eine Frage, die sich direkt auf die Ereignisse der Geschichte bezieht. Zum Beispiel: 'Wie würdest du reagieren, wenn dein bester Freund in eine Erpressung gerät?'"
+  ]
+ },
+ "werkstatt_lauf": "18"
+}

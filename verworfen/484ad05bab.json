@@ -1,0 +1,808 @@
+{
+ "saetze": [
+  "Ihr werdet das nie glauben, was wir gerade erlebt haben.",
+  "Digga, schau dir das an! Was ist das?",
+  "Wallah, ich hab die gleiche Nachricht. \"Heute Abend um 22 Uhr – seid pünktlich, kommt allein.",
+  "Ehrlich jetzt? Das klingt irgendwie... unheimlich. Wer schickt so was?",
+  "Bruder, ich weiß nicht. Aber wir sollten vorsichtig sein. Vielleicht ist das 'ne Falle.",
+  "Ach, Nex, immer der Vorsichtige. Ich sag's euch, das ist unsere Chance auf was Krasses. Kommt ihr mit?",
+  "Okay, okay. Aber nur, weil ich neugierig bin. Wir gehen hin, checken das, und wenn's weird wird, sind wir sofort weg.",
+  "Also, Jonas, du kennst dich hier aus? Wie das?",
+  "Ähm, ich hab gehört, da gibt's 'nen geheimen Ort. Irgend so 'ne Urban Legend.",
+  "Nex, findest du das nicht komisch? Jonas weiß plötzlich so viel. Und er war die ganze Zeit so... nervös.",
+  "Mia, was willst du damit sagen? Dass Jonas hinter der Nachricht steckt?",
+  "Ich weiß nicht, Nex. Aber ich hab was in seinem Rucksack gesehen. Notizen. Mit Challenge-Plänen.",
+  "Jonas, was soll das? Hast du das alles erfunden?",
+  "Ja, okay. Ich... ich wollte nur, dass ihr mich mal richtig beachtet. Ich bin so unsicher, und ich dachte, wenn ich euch mit der Challenge beeindrucke, dann...",
+  "Das war nicht okay, Jonas. Du hast uns alle manipuliert. Das ist echt krank.",
+  "Bruder, du hast mein Vertrauen missbraucht. Das ist nicht so einfach wieder gutzumachen.",
+  "Ich weiß. Es tut mir leid. Ich wollte nicht, dass das passiert.",
+  "Okay, Jonas. Ich geb dir eine Chance. Aber nur, wenn du versprichst, so einen Mist nie wieder zu machen. Und du musst dich bei allen entschuldigen.",
+  "Okay, Nex. Ich mach das. Danke.",
+  "Kommt, lasst uns nach Hause gehen. Und die Challenge vergessen.",
+  "Manchmal ist es besser, auf sein Bauchgefühl zu hören. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "mysteriöse Nachricht",
+  "Challenge",
+  "Jonas",
+  "Nex",
+  "Mia",
+  "Vertrauen",
+  "Manipulation",
+  "Abenteuer"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#friendship",
+  "#challenge",
+  "#trust",
+  "#teenlife",
+  "#nexus",
+  "#tiktokstory",
+  "#german"
+ ],
+ "titel": "Mysteriöse Nachricht – wer steckt dahinter?",
+ "stimmung": "spannung",
+ "beschreibung": "Eine mysteriöse Nachricht führt die Clique in ein gefährliches Abenteuer. Doch wer steckt wirklich dahinter?",
+ "pruef_fehler": [],
+ "woerter": 297,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "mia"
+ ],
+ "idee": "Jeder in der Clique bekommt eine mysteriöse, identische Nachricht: \"Heute Abend um 22 Uhr – seid pünktlich, kommt allein.\" Neugierig folgen sie der Aufforderung und entdecken eine geheimnisvolle Online-Challenge, die sie in ein gefährliches Abenteuer zieht.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Jonas hat die Challenge erfunden, um die Gruppe zu manipulieren und Nex' Vertrauen zu missbrauchen, weil er selbst unsicher ist und Anerkennung sucht.\n\nMOTIVE: <Nex will die Wahrheit herausfinden und seine Freunde beschützen. Jonas will die Kontrolle über die Gruppe haben. Mia will die Spannung beenden und die Wahrheit ans Licht bringen.>\n\nHOOK: \"Ihr werdet das nie glauben, was wir gerade erlebt haben.\"\n\nKONFLIKT: <Nex will herausfinden, wer hinter der mysteriösen Nachricht steckt, während Jonas versucht, die Wahrheit zu vertuschen. Mia beobachtet die beiden und beginnt, Jonas' Verhalten zu hinterfragen.>\n\nHINWEISE: <Jonas ist auffällig nervös, als sie das erste Mal die Challenge betreten. Er kennt sich unerklärlich gut mit den Regeln der Challenge aus.>\n\nFALSCHE_FAEHRTE: <Mia wird zunächst verdächtigt, weil sie besonders ruhig und beobachend reagiert, was als verdächtig interpretiert werden könnte.>\n\nESKALATION: <Die Challenge wird immer gefährlicher, mit Aufgaben, die die Gruppe an ihre Grenzen bringen. Nex beginnt, Jonas' Verhalten zu hinterfragen, als er merkt, dass Jonas immer einen Schritt voraus zu sein scheint.>\n\nWENDUNG: <Mia entdeckt Jonas' Notizen mit den Challenge-Plänen in seinem Rucksack.>\n\nAUFLOESUNG: <Mia konfrontiert Jonas mit den Beweisen und zwingt ihn, die Wahrheit zu gestehen. Jonas gesteht, dass er die Challenge erfunden hat, um die Gruppe zu manipulieren und Nex' Vertrauen zu missbrauchen.>\n\nENDE: <Nex entscheidet, Jonas eine zweite Chance zu geben, aber warnt ihn, dass sein Vertrauen schwer zurückzugewinnen sein wird. Die Gruppe beschließt, die Challenge zu vergessen und sich auf ihre echten Freundschaften zu konzentrieren.>\n\nSTIMMUNG: <spannung>\n\nORTE: <klassenzimmer, hochhaus>",
+ "id": "484ad05bab",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.44,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 18,
+     "zitat": "Ja, okay. Ich wollte nur... dass ihr mich mal richtig beachtet.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Geständnis klingt zu gestelzt und nicht authentisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Kommt, lasst uns nach Hause gehen. Und die Challenge vergessen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und unzufriedenstellend.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat eine Challenge erfunden, um Aufmerksamkeit von Nex und Mia zu bekommen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Aufmerksamkeit",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex, Jonas und Mia erhalten eine mysteriöse Einladung zu einer Challenge. Sie folgen Jonas zu einem unbekannten Ort, wo sich herausstellt, dass Jonas die Einladung selbst geschickt hat, um Aufmerksamkeit zu erregen. Nex und Mia sind enttäuscht und Jonas bekommt eine zweite Chance.",
+   "anweisungen": [
+    "Zeile 18: Überarbeiten Sie Jonas' Geständnis, um es authentischer klingen zu lassen.",
+    "Zeile 21: Finden Sie ein befriedigenderes Ende für die Geschichte, das den Konflikt lösen und den Zuschauern ein besseres Gefühl geben könnte."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 372.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Habt ihr das auch bekommen?",
+     "Kriterium": "hook",
+     "Problem": "Die Zeile ist zu passiv. Es fehlt ein Gefühl von Dringlichkeit oder Neugier.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Das ist unsere Chance auf ein echtes Abenteuer.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Verhalten ist hier unrealistisch. Ein unheimliche Nachricht würde ihn nicht sofort zu einem Abenteuer animieren.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Also, ich kenn mich hier aus.",
+     "Kriterium": "logik",
+     "Problem": "Jonas' plötzliche Ortskenntnis ist unplausibel und wird nicht ausreichend erklärt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Jonas ist unser Kumpel.",
+     "Kriterium": "dialog",
+     "Problem": "Die Zeile wirkt unnatürlich und erzwungen. Nex verteidigt Jonas, obwohl er Anzeichen für Täuschung sieht.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Jonas, was soll das?",
+     "Kriterium": "konflikt",
+     "Problem": "Die Reaktion auf Jonas' Geständnis ist zu schwach. Es fehlt eine größere emotionale Konfrontation.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Aber okay, ich geb dir eine Chance.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Vergebung wirkt unglaubwürdig, nachdem Jonas sein Vertrauen missbraucht hat.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Wer von euch wäre auf so eine Challenge hereingefallen?",
+     "Kriterium": "ende",
+     "Problem": "Die Frage ist generisch und bietet keine echte Pointe oder Reflexion über die Geschichte.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Drei Teenager werden zu einem Treffen gerufen und entdecken, dass einer von ihnen die ganze Sache inszeniert hat.",
+    "wer_ist_verantwortlich": "Jonas hat die Challenge erfunden.",
+    "motiv": "Jonas wollte Aufmerksamkeit und wurde unsicher.",
+    "wendung": "Jonas gesteht, die Challenge erfunden zu haben.",
+    "offene_fragen": [
+     "Wo genau findet die Challenge statt?",
+     "Was war der Inhalt der Notizen in Jonas' Rucksack?",
+     "Wer hat die ursprüngliche Nachricht geschickt, die die Teenager aufforderte, hinzugehen?"
+    ]
+   },
+   "zusammenfassung": "Drei Teenager erhalten eine mysteriöse Nachricht, die sie zu einem Treffen auffordert. Sie beschließen, hinzugehen, nur um herauszufinden, dass Jonas die ganze Sache inszeniert hat, um Aufmerksamkeit zu bekommen. Nach anfänglichem Zorn und Verrat vergeben sie ihm, beschließen aber, die Challenge zu vergessen und nach Hause zu gehen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Habt ihr das auch bekommen?\" durch etwas, das Neugier weckt, z.B. \"Digga, schau dir das an! Was ist das?\"",
+    "Zeile 5: Ändere Nex' Reaktion. Lass ihn zunächst skeptisch sein und die Risiken abwägen, bevor er sich für das Abenteuer entscheidet.",
+    "Zeile 10: Gib Jonas eine glaubwürdigere Erklärung für seine Ortskenntnisse. Vielleicht hat er von jemandem gehört, dass es dort einen geheimen Ort gibt.",
+    "Zeile 15: Schreibe den Dialog um, um die Spannung zwischen Nex und Mia zu erhöhen. Lass Mia ihre Zweifel deutlicher äußern.",
+    "Zeile 17: Erhöhe die emotionale Intensität der Konfrontation mit Jonas. Lass Nex wütender reagieren und Jonas' Geständnis ernsthaft hinterfragen.",
+    "Zeile 20: Überdenke Nex' Vergebung. Lass ihn zögern oder eine Bedingung stellen, um zu zeigen, dass Jonas Konsequenzen tragen muss.",
+    "Zeile 22: Ersetze die Frage durch eine prägnantere Aussage, die die Moral der Geschichte zusammenfasst, z.B. \"Manchmal ist es besser, auf sein Bauchgefühl zu hören.\""
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 591.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.66,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Nex, findest du das nicht komisch?",
+     "kriterium": "dialog",
+     "problem": "Mia's Frage klingt zu direkt und verdächtigt Jonas zu früh.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Ja, okay. Ich... ich wollte nur, dass ihr mich mal richtig beachtet.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Motiv klingt nicht glaubwürdig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Okay, Jonas. Ich geb dir eine Chance.",
+     "kriterium": "ende",
+     "problem": "Nex' Entscheidung, Jonas eine zweite Chance zu geben, erscheint zu plötzlich und unüberlegt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde haben eine Einladung zu einer Challenge erhalten, die sich als Jonas' Plan herausstellt, um ihre Aufmerksamkeit zu gewinnen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte die Aufmerksamkeit der Freunde gewinnen, weil er unsicher ist.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex, Jonas und Mia erhalten eine mysteriöse Einladung zu einer Challenge. Als sie herausfinden, dass Jonas hinter der Einladung steckt, sind sie enttäuscht und Jonas muss sich entschuldigen.",
+   "anweisungen": [
+    "Entwickle Jonas' Motiv langsamer und glaubwürdiger.",
+    "Lasse Mia Jonas' Verdacht nicht so früh äußern.",
+    "Nex sollte Jonas' Bitte um eine zweite Chance nicht so schnell gewähren.",
+    "Füge mehr Interaktionen und Konflikte zwischen den Freunden ein.",
+    "Entwickle die Wendung, dass Jonas hinter der Einladung steckt, langsamer und subtiler."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 404.4
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was ist das?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig informativ.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Das klingt irgendwie... unheimlich.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu passiv und wenig dynamisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich sag's euch, das ist unsere Chance",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "irgend so 'ne Urban Legend.",
+     "kriterium": "logik",
+     "problem": "Die Urban Legend wird erwähnt, aber nie weiter ausgeführt. Das ist ein ungenutztes Element.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Mia, was willst du damit sagen?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist zu direkt und nimmt der Geschichte die Spannung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Ich... ich wollte nur, dass ihr mich mal",
+     "kriterium": "figuren",
+     "problem": "Jonas' Motiv ist schwach und unglaubwürdig. Es ist schwer zu glauben, dass er seine Freunde so manipulieren würde, nur um Aufmerksamkeit zu bekommen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Bruder, du hast mein Vertrauen missbraucht.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu pathetisch und wenig authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Okay, Jonas. Ich geb dir eine Chance.",
+     "kriterium": "ende",
+     "problem": "Die Vergebung kommt zu schnell und ohne angemessene Konsequenzen. Das Ende wirkt abrupt und unbefriedigend.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas inszeniert eine Challenge, um die Aufmerksamkeit seiner Freunde zu erlangen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas fühlt sich unsicher und möchte durch die Challenge die Aufmerksamkeit seiner Freunde gewinnen.",
+    "wendung": "Die Enthüllung, dass Jonas die Nachricht inszeniert hat, ist die Überraschung.",
+    "offene_fragen": [
+     "Was war die 'Urban Legend', auf die Jonas angespielt hat?",
+     "Was genau hat Mia in Jonas' Rucksack gesehen?"
+    ]
+   },
+   "zusammenfassung": "Drei Teenager erhalten eine mysteriöse Nachricht, die sie zu einem geheimen Ort lockt. Es stellt sich heraus, dass Jonas die Nachricht inszeniert hat, um Aufmerksamkeit zu erlangen. Nach einer Konfrontation entschuldigt sich Jonas, und die Freunde beschließen, die Challenge zu vergessen und nach Hause zu gehen.",
+   "anweisungen": [
+    "Zeile 14: Jonas' Motiv muss glaubwürdiger und komplexer sein. Warum fühlt er sich unsicher? Was hat ihn zu dieser Manipulation getrieben? Zeige mehr von seiner inneren Zerrissenheit.",
+    "Zeile 18: Die Vergebung von Nex sollte nicht so einfach sein. Lass Jonas eine konkrete Wiedergutmachung leisten, die zeigt, dass er seine Fehler wirklich bereut.",
+    "Zeile 9: Erweitere die 'Urban Legend'. Gib ihr mehr Substanz und baue sie in die Geschichte ein. Das könnte die Challenge interessanter machen.",
+    "Zeile 6: Überarbeite den Dialog. Er klingt zu sehr nach Klischees. Lass die Figuren authentischer sprechen.",
+    "Zeile 11: Lass Mia ihre Beobachtungen subtiler andeuten, anstatt Nex direkt die Frage zu stellen. Das erhöht die Spannung.",
+    "Zeile 21: Das Outro ist generisch. Passe es an die spezifische Geschichte an, um einen stärkeren Abschluss zu schaffen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 568.9
+  }
+ ],
+ "dauer_s": 2374.8,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 348.2,
+  "plan_s": 457.1,
+  "dialog_s": 849.0,
+  "lektorat_s": 720.5,
+  "wiederholungen_entfernt": 0,
+  "ueberarbeitung_s": 1207.4,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.21,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.66,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Nex, findest du das nicht komisch?",
+      "kriterium": "dialog",
+      "problem": "Mia's Frage klingt zu direkt und verdächtigt Jonas zu früh.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Ja, okay. Ich... ich wollte nur, dass ihr mich mal richtig beachtet.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Motiv klingt nicht glaubwürdig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Okay, Jonas. Ich geb dir eine Chance.",
+      "kriterium": "ende",
+      "problem": "Nex' Entscheidung, Jonas eine zweite Chance zu geben, erscheint zu plötzlich und unüberlegt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde haben eine Einladung zu einer Challenge erhalten, die sich als Jonas' Plan herausstellt, um ihre Aufmerksamkeit zu gewinnen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Jonas wollte die Aufmerksamkeit der Freunde gewinnen, weil er unsicher ist.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex, Jonas und Mia erhalten eine mysteriöse Einladung zu einer Challenge. Als sie herausfinden, dass Jonas hinter der Einladung steckt, sind sie enttäuscht und Jonas muss sich entschuldigen.",
+    "anweisungen": [
+     "Entwickle Jonas' Motiv langsamer und glaubwürdiger.",
+     "Lasse Mia Jonas' Verdacht nicht so früh äußern.",
+     "Nex sollte Jonas' Bitte um eine zweite Chance nicht so schnell gewähren.",
+     "Füge mehr Interaktionen und Konflikte zwischen den Freunden ein.",
+     "Entwickle die Wendung, dass Jonas hinter der Einladung steckt, langsamer und subtiler."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 404.4
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Was ist das?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig informativ.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Das klingt irgendwie... unheimlich.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu passiv und wenig dynamisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ich sag's euch, das ist unsere Chance",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "irgend so 'ne Urban Legend.",
+      "kriterium": "logik",
+      "problem": "Die Urban Legend wird erwähnt, aber nie weiter ausgeführt. Das ist ein ungenutztes Element.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Mia, was willst du damit sagen?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist zu direkt und nimmt der Geschichte die Spannung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Ich... ich wollte nur, dass ihr mich mal",
+      "kriterium": "figuren",
+      "problem": "Jonas' Motiv ist schwach und unglaubwürdig. Es ist schwer zu glauben, dass er seine Freunde so manipulieren würde, nur um Aufmerksamkeit zu bekommen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Bruder, du hast mein Vertrauen missbraucht.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu pathetisch und wenig authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Okay, Jonas. Ich geb dir eine Chance.",
+      "kriterium": "ende",
+      "problem": "Die Vergebung kommt zu schnell und ohne angemessene Konsequenzen. Das Ende wirkt abrupt und unbefriedigend.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas inszeniert eine Challenge, um die Aufmerksamkeit seiner Freunde zu erlangen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Jonas fühlt sich unsicher und möchte durch die Challenge die Aufmerksamkeit seiner Freunde gewinnen.",
+     "wendung": "Die Enthüllung, dass Jonas die Nachricht inszeniert hat, ist die Überraschung.",
+     "offene_fragen": [
+      "Was war die 'Urban Legend', auf die Jonas angespielt hat?",
+      "Was genau hat Mia in Jonas' Rucksack gesehen?"
+     ]
+    },
+    "zusammenfassung": "Drei Teenager erhalten eine mysteriöse Nachricht, die sie zu einem geheimen Ort lockt. Es stellt sich heraus, dass Jonas die Nachricht inszeniert hat, um Aufmerksamkeit zu erlangen. Nach einer Konfrontation entschuldigt sich Jonas, und die Freunde beschließen, die Challenge zu vergessen und nach Hause zu gehen.",
+    "anweisungen": [
+     "Zeile 14: Jonas' Motiv muss glaubwürdiger und komplexer sein. Warum fühlt er sich unsicher? Was hat ihn zu dieser Manipulation getrieben? Zeige mehr von seiner inneren Zerrissenheit.",
+     "Zeile 18: Die Vergebung von Nex sollte nicht so einfach sein. Lass Jonas eine konkrete Wiedergutmachung leisten, die zeigt, dass er seine Fehler wirklich bereut.",
+     "Zeile 9: Erweitere die 'Urban Legend'. Gib ihr mehr Substanz und baue sie in die Geschichte ein. Das könnte die Challenge interessanter machen.",
+     "Zeile 6: Überarbeite den Dialog. Er klingt zu sehr nach Klischees. Lass die Figuren authentischer sprechen.",
+     "Zeile 11: Lass Mia ihre Beobachtungen subtiler andeuten, anstatt Nex direkt die Frage zu stellen. Das erhöht die Spannung.",
+     "Zeile 21: Das Outro ist generisch. Passe es an die spezifische Geschichte an, um einen stärkeren Abschluss zu schaffen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 568.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.66",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.76"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Nex, findest du das nicht komisch?",
+    "kriterium": "dialog",
+    "problem": "Mia's Frage klingt zu direkt und verdächtigt Jonas zu früh.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Ja, okay. Ich... ich wollte nur, dass ihr mich mal richtig beachtet.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Motiv klingt nicht glaubwürdig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Okay, Jonas. Ich geb dir eine Chance.",
+    "kriterium": "ende",
+    "problem": "Nex' Entscheidung, Jonas eine zweite Chance zu geben, erscheint zu plötzlich und unüberlegt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Was ist das?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig informativ.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Das klingt irgendwie... unheimlich.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu passiv und wenig dynamisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ich sag's euch, das ist unsere Chance",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "irgend so 'ne Urban Legend.",
+    "kriterium": "logik",
+    "problem": "Die Urban Legend wird erwähnt, aber nie weiter ausgeführt. Das ist ein ungenutztes Element.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Mia, was willst du damit sagen?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist zu direkt und nimmt der Geschichte die Spannung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Ich... ich wollte nur, dass ihr mich mal",
+    "kriterium": "figuren",
+    "problem": "Jonas' Motiv ist schwach und unglaubwürdig. Es ist schwer zu glauben, dass er seine Freunde so manipulieren würde, nur um Aufmerksamkeit zu bekommen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Bruder, du hast mein Vertrauen missbraucht.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu pathetisch und wenig authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Okay, Jonas. Ich geb dir eine Chance.",
+    "kriterium": "ende",
+    "problem": "Die Vergebung kommt zu schnell und ohne angemessene Konsequenzen. Das Ende wirkt abrupt und unbefriedigend.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas inszeniert eine Challenge, um die Aufmerksamkeit seiner Freunde zu erlangen.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Jonas fühlt sich unsicher und möchte durch die Challenge die Aufmerksamkeit seiner Freunde gewinnen.",
+   "wendung": "Die Enthüllung, dass Jonas die Nachricht inszeniert hat, ist die Überraschung.",
+   "offene_fragen": [
+    "Was war die 'Urban Legend', auf die Jonas angespielt hat?",
+    "Was genau hat Mia in Jonas' Rucksack gesehen?"
+   ]
+  },
+  "zusammenfassung": "Drei Teenager erhalten eine mysteriöse Nachricht, die sie zu einem geheimen Ort lockt. Es stellt sich heraus, dass Jonas die Nachricht inszeniert hat, um Aufmerksamkeit zu erlangen. Nach einer Konfrontation entschuldigt sich Jonas, und die Freunde beschließen, die Challenge zu vergessen und nach Hause zu gehen.",
+  "anweisungen": [
+   "Entwickle Jonas' Motiv langsamer und glaubwürdiger.",
+   "Lasse Mia Jonas' Verdacht nicht so früh äußern.",
+   "Nex sollte Jonas' Bitte um eine zweite Chance nicht so schnell gewähren.",
+   "Füge mehr Interaktionen und Konflikte zwischen den Freunden ein.",
+   "Entwickle die Wendung, dass Jonas hinter der Einladung steckt, langsamer und subtiler.",
+   "Zeile 14: Jonas' Motiv muss glaubwürdiger und komplexer sein. Warum fühlt er sich unsicher? Was hat ihn zu dieser Manipulation getrieben? Zeige mehr von seiner inneren Zerrissenheit.",
+   "Zeile 18: Die Vergebung von Nex sollte nicht so einfach sein. Lass Jonas eine konkrete Wiedergutmachung leisten, die zeigt, dass er seine Fehler wirklich bereut.",
+   "Zeile 9: Erweitere die 'Urban Legend'. Gib ihr mehr Substanz und baue sie in die Geschichte ein. Das könnte die Challenge interessanter machen.",
+   "Zeile 6: Überarbeite den Dialog. Er klingt zu sehr nach Klischees. Lass die Figuren authentischer sprechen.",
+   "Zeile 11: Lass Mia ihre Beobachtungen subtiler andeuten, anstatt Nex direkt die Frage zu stellen. Das erhöht die Spannung.",
+   "Zeile 21: Das Outro ist generisch. Passe es an die spezifische Geschichte an, um einen stärkeren Abschluss zu schaffen."
+  ]
+ },
+ "werkstatt_lauf": "18"
+}

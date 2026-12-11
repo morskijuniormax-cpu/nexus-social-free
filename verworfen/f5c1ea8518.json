@@ -1,0 +1,830 @@
+{
+ "saetze": [
+  "Die Lehrer sind weg – aber Can hat sie nicht gehen lassen.",
+  "Digga, die Lehrer sind alle abgehauen! Was geht hier ab?",
+  "Can, du weißt mehr, als du sagst.",
+  "Nicht jetzt, Mia.",
+  "Die Lehrer sind alle gleichzeitig weg – das ist kein Zufall.",
+  "Ey, Mia, entspann dich. Genieß einfach den Tag!",
+  "Das ist nicht normal. Irgendwas stimmt hier nicht.",
+  "Ich hab den Wunschzettel gefunden! Der ist gefälscht!",
+  "Was? Zeig mal her!",
+  "Okay, ich erklär’s euch.",
+  "Du hast das gemacht, oder? Du hast die Wunschzettel verkauft.",
+  "Ja, das war ich. Ich wollte die Lehrer testen.",
+  "Bruder, was soll das? Wir hätten Ärger bekommen können!",
+  "Das ist nicht fair. Wir haben geglaubt, es wäre echt.",
+  "Es tut mir leid. Ich dachte, es wäre harmlos.",
+  "Harmlos? Der Hausmeister wird entlassen, weil alle denken, er hätte was damit zu tun!",
+  "Okay, ich rede mit der Schulleitung. Ich kläre das auf.",
+  "Na hoffentlich, sonst gibt’s richtig Ärger.",
+  "Und was, wenn die Schule das rausfindet?",
+  "Ich nehm die Schuld auf mich. Ich wollte nur sehen, wie die Lehrer reagieren.",
+  "Das ist nicht okay, Bruder. Du hättest uns warnen müssen.",
+  "Ja, das hätte er. Jetzt ist die ganze Schule im Chaos.",
+  "Ich weiß. Ich hätte nicht gedacht, dass es so eskaliert.",
+  "Na wenigstens haben wir heute frei!",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Lehrer",
+  "verschwinden",
+  "Wunschzettel",
+  "Fake",
+  "Experiment",
+  "Can",
+  "Nex",
+  "Mia"
+ ],
+ "hashtags": [
+  "#lehrerweg",
+  "#chaos",
+  "#wunschzettel",
+  "#fake",
+  "#experiment",
+  "#can",
+  "#nex",
+  "#mia"
+ ],
+ "titel": "Lehrer weg – und Can lacht?",
+ "stimmung": "lustig",
+ "beschreibung": "Can kauft einen \"Wunsch-Zettel\" auf dem Schulhof und wünscht sich, dass alle Lehrer für einen Tag verschwinden – doch dann wird die Situation immer chaotischer. Wer steckt wirklich dahinter?",
+ "pruef_fehler": [],
+ "woerter": 219,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "mia"
+ ],
+ "idee": "Can kauft einen \"Wunsch-Zettel\" auf dem Schulhof und wünscht sich, dass alle seine Lehrer für einen Tag verschwinden – doch als es passiert, merkt er schnell, dass das gar nicht so einfach ist.",
+ "kategorie": "Lustig und absurd",
+ "plan": "WAHRHEIT: Der Wunschzettel war ein Fake; Can hat ihn selbst verkauft, um die Lehrer zu testen – doch die Schule hat nur den Unterricht abgesagt.\n\nMOTIVE:\n- Nex: Will die Schule schwänzen und Spaß haben, ohne Konsequenzen.\n- Can: Testet die Lehrer, um zu sehen, wie sie auf Chaos reagieren.\n- Mia: Will die Wahrheit herausfinden und die Situation klären.\n\nHOOK: Alle Lehrer verschwinden einfach – und Can weiß warum.\n\nKONFLIKT: Nex will die Freiheit genießen, Mia will die Wahrheit wissen, Can hält seine Karte geheim.\n\nHINWEISE:\n- Can sagt: \"Manchmal muss man selbst etwas tun, um Dinge zu ändern.\"\n- Mia bemerkt: \"Die Lehrer sind alle gleichzeitig weg – das ist zu perfekt.\"\n\nFALSCHE_FAEHRTE: Die Schüler verdächtigen den Hausmeister, weil er immer \"seltsame Sachen\" macht.\n\nESKALATION:\n- Die Schüler feiern und machen Chaos.\n- Mia findet den Wunschzettel und erkennt, dass er gefälscht ist.\n- Nex und Can geraten in Streit, weil Nex denkt, Can sei schuld.\n\nWENDUNG: Can gesteht, dass er die Wunschzettel selbst verkauft hat, um die Lehrer zu testen.\n\nAUFLOESUNG: Mia: \"Also war das alles ein Experiment? Und wir haben einfach mitgespielt?\"\n\nENDE: Die Schule kündigt an, dass der Unterricht wegen \"organisatorischer Gründe\" abgesagt ist. Nex lacht: \"Na wenigstens haben wir heute frei!\"\n\nSTIMMUNG: lustig\n\nORTE: schulhof, klassenzimmer",
+ "id": "f5c1ea8518",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.51,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Alle Lehrer verschwinden",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Hinweise auf den Konflikt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Man kann Dinge ändern, wenn man selbst handelt.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz ist zu vage und gibt keine klaren Hinweise auf das, was Can getan hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Es tut mir leid. Ich dachte, es wäre harmlos.",
+     "kriterium": "konflikt",
+     "problem": "Can zeigt keine echte Reue oder Verantwortung für seine Handlungen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Lehrer der Schule sind verschwunden und Can hat herausgefunden, dass er dahintersteckt.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte sehen, wie seine Freunde reagieren.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Lehrer der Schule verschwinden und Can weiß warum. Nex und Mia reagieren unterschiedlich auf die Situation und Can gibt zu, dass er dahintersteckt. Es stellt sich heraus, dass er einen Test durchführen wollte, um zu sehen, wie seine Freunde reagieren.",
+   "anweisungen": [
+    "In der Einleitung sollte ein Konflikt oder eine Spannung aufgebaut werden, um das Interesse der Zuschauer zu wecken.",
+    "Can sollte seine Handlungen und Motive klarer kommunizieren, um die Geschichte verständlicher zu machen.",
+    "Can sollte eine echte Reue oder Verantwortung für seine Handlungen zeigen, um den Konflikt zu verstärken.",
+    "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse der Zuschauer aufrechtzuerhalten.",
+    "Die Geschichte sollte eine klare Pointe oder Entscheidung haben, die nachwirkt, um das Ende zu stärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 300.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das ist der beste Tag ever!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ey, lasst uns abfeiern!",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang, wenig Variation im Ausdruck.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Das ist zu perfekt.",
+     "kriterium": "figuren",
+     "problem": "Mias wiederholte Äußerungen wirken redundant und wenig zielführend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Man kann Dinge ändern, wenn man selbst handelt.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist platt und unpassend im Kontext. Sie wirkt wie eine Moralpredigt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Es war ein Test. Ich wollte sehen, wie ihr reagiert.",
+     "kriterium": "logik",
+     "problem": "Die Begründung für Cans Handeln ist schwach und wenig überzeugend. Ein Test, der so viel Chaos verursacht, ist unlogisch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Es war ein Risiko, ja. Aber manchmal muss man das tun.",
+     "kriterium": "dialog",
+     "problem": "Wieder eine Plattitüde, die die Handlung nicht voranbringt und Cans Charakter nicht vertieft.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Na wenigstens haben wir heute frei!",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unbefriedigend und trivialisiert die ernste Situation, in die die Schüler geraten sind. Es fehlt eine Reflexion oder Konsequenz.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Alle Lehrer verschwinden von der Schule.",
+    "wer_ist_verantwortlich": "Can hat die Lehrerverschwindung inszeniert.",
+    "motiv": "Can wollte sehen, wie die Schüler auf die Situation reagieren (ein Test).",
+    "wendung": "Can hat die Wunschzettel verkauft, um die Lehrerverschwindung zu ermöglichen.",
+    "offene_fragen": [
+     "Wie genau hat Can die Wunschzettel verkauft und wie hat das die Lehrerverschwindung ermöglicht?",
+     "Warum hat Can die Schüler nicht gewarnt?",
+     "Wie genau hat Can die Situation mit den anderen Schülern und dem Hausmeister aufgeklärt?"
+    ]
+   },
+   "zusammenfassung": "An einem Tag, an dem alle Lehrer verschwinden, feiern Nex und seine Freunde. Mia entdeckt, dass der Vorfall von Can inszeniert wurde, der die Wunschzettel der Schüler verkauft hat. Can gesteht, dass es sich um einen Test handelte, der jedoch zu Chaos und Verdächtigungen führt, und versucht, die Situation zu klären.",
+   "anweisungen": [
+    "Zeile 19: Cans Motiv muss glaubwürdiger sein. Er könnte z.B. einen Wettstreit mit einem Lehrer gehabt haben oder eine Wette verloren haben.",
+    "Zeile 12: Lösche diese Zeile komplett. Sie fügt nichts zur Geschichte hinzu und wirkt aufgesetzt.",
+    "Zeile 31: Ersetze diese Zeile durch eine, die die Konsequenzen von Cans Handlungen zeigt (z.B. Mia stellt fest, dass der Hausmeister entlassen wurde).",
+    "Zeile 7: Reduziere Mias wiederholte Ängste. Konzentriere dich auf ihre Beobachtungsgabe und ihren kritischen Blick.",
+    "Zeile 22: Lasse Can eine konkrete Lösung für das Problem vorschlagen, anstatt nur zu sagen, dass er es klären wird.",
+    "Überprüfe den gesamten Dialog auf Authentizität. Vermeide übermäßigen Slang und gestelzte Formulierungen. Lass die Figuren wie echte Teenager sprechen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 541.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Du hast das gemacht, oder? Du hast die Wunschzettel verkauft.",
+     "kriterium": "dialog",
+     "problem": "Mia stellt eine Frage, obwohl sie die Antwort bereits kennt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Harmlos? Der Hausmeister wird entlassen, weil alle denken, er hätte was damit zu tun!",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum der Hausmeister entlassen wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Ich weiß. Ich hätte nicht gedacht, dass es so eskaliert.",
+     "kriterium": "konflikt",
+     "problem": "Can zeigt keine Reue oder Verantwortung für seine Handlungen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Lehrer sind von der Schule verschwunden und Can hat die Wunschzettel manipuliert.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte die Lehrer testen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Lehrer sind auf mysteriöse Weise von der Schule verschwunden. Can gibt zu, dass er die Wunschzettel manipuliert hat, um die Lehrer zu testen. Mia und Nex sind sauer auf Can, weil sie die Schule in Chaos gestürzt haben und der Hausmeister entlassen wird. Can will die Sache aufklären.",
+   "anweisungen": [
+    "In Zeile 11: Mia sollte Can direkt konfrontieren, anstatt eine Frage zu stellen.",
+    "In Zeile 16: Klären Sie auf, warum der Hausmeister entlassen wird.",
+    "In Zeile 23: Can sollte mehr Reue zeigen und Verantwortung für seine Handlungen übernehmen.",
+    "Fügen Sie eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+    "Verstärken Sie den Konflikt zwischen den Figuren, um die Geschichte packender zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 305.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, die Lehrer sind alle abgehauen!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ey, Mia, entspann dich.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion Nex' auf Mias Besorgnis ist unpassend und abweisend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ja, das war ich. Ich wollte die Lehrer testen.",
+     "kriterium": "logik",
+     "problem": "Die Begründung für Cans Handlungen ist schwach und unplausibel. Warum sollte er Lehrer testen, indem er sie einfach verschwinden lässt?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Harmlos? Der Hausmeister wird entlassen...",
+     "kriterium": "konflikt",
+     "problem": "Die Konsequenzen sind übertrieben und unrealistisch. Ein Hausmeister wird nicht einfach entlassen, weil Lehrer kurzzeitig fehlen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Ich nehm die Schuld auf mich.",
+     "kriterium": "figuren",
+     "problem": "Cans plötzliche Bereitschaft, die volle Verantwortung zu übernehmen, wirkt unmotiviert und uncharakteristisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Na wenigstens haben wir heute frei!",
+     "kriterium": "ende",
+     "problem": "Das Ende ist trivial und lässt den Konflikt unbefriedigend abklingen. Es fehlt eine echte Auflösung oder Konsequenz.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Lehrer sind plötzlich verschwunden, und es stellt sich heraus, dass Can dies inszeniert hat.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Er wollte die Lehrer testen.",
+    "wendung": "Die Lehrer sind nicht einfach weg, sondern Can hat die Situation inszeniert und die Wunschzettel gefälscht.",
+    "offene_fragen": [
+     "Warum genau wollte Can die Lehrer testen?",
+     "Wie genau hat er die Lehrer dazu gebracht, zu gehen?",
+     "Was genau wird mit der Schulleitung besprochen?"
+    ]
+   },
+   "zusammenfassung": "Die Schüler entdecken, dass die Lehrer scheinbar verschwunden sind. Mia findet einen gefälschten Wunschzettel und deckt auf, dass Can die Lehrer manipuliert hat, um sie zu testen. Can gesteht und übernimmt die Verantwortung, was zu Chaos und potenziellen Konsequenzen für die Schule führt.",
+   "anweisungen": [
+    "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Zum Beispiel: 'Was ist hier los? Die Lehrer sind weg!'",
+    "Zeile 6: Ändere Nex' Reaktion auf Mias Besorgnis. Er könnte besorgt sein und mit ihr nachforschen.",
+    "Zeile 12: Gib Cans Motiv mehr Tiefe. Warum wollte er die Lehrer testen? Was sollte er herausfinden?",
+    "Zeile 16: Reduziere die Konsequenzen. Es ist unrealistisch, dass ein Hausmeister entlassen wird. Vielleicht wird Can bestraft oder muss eine Aufgabe übernehmen.",
+    "Zeile 20: Zeige Cans Reue und die Schwierigkeit, die Situation zu lösen. Er könnte zögern, die Schuld zu übernehmen, oder mit der Schulleitung streiten.",
+    "Zeile 24-25: Ersetze das triviale Ende durch eine Pointe oder eine Entscheidung, die nachwirkt. Zum Beispiel: Can muss die Lehrer zurückbringen oder eine Strafe akzeptieren, die ihn verändert."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 470.0
+  }
+ ],
+ "dauer_s": 1415.0,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 129.5,
+  "plan_s": 285.8,
+  "dialog_s": 412.9,
+  "lektorat_s": 352.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 722.5,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.94,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Du hast das gemacht, oder? Du hast die Wunschzettel verkauft.",
+      "kriterium": "dialog",
+      "problem": "Mia stellt eine Frage, obwohl sie die Antwort bereits kennt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Harmlos? Der Hausmeister wird entlassen, weil alle denken, er hätte was damit zu tun!",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum der Hausmeister entlassen wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Ich weiß. Ich hätte nicht gedacht, dass es so eskaliert.",
+      "kriterium": "konflikt",
+      "problem": "Can zeigt keine Reue oder Verantwortung für seine Handlungen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Lehrer sind von der Schule verschwunden und Can hat die Wunschzettel manipuliert.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can wollte die Lehrer testen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Die Lehrer sind auf mysteriöse Weise von der Schule verschwunden. Can gibt zu, dass er die Wunschzettel manipuliert hat, um die Lehrer zu testen. Mia und Nex sind sauer auf Can, weil sie die Schule in Chaos gestürzt haben und der Hausmeister entlassen wird. Can will die Sache aufklären.",
+    "anweisungen": [
+     "In Zeile 11: Mia sollte Can direkt konfrontieren, anstatt eine Frage zu stellen.",
+     "In Zeile 16: Klären Sie auf, warum der Hausmeister entlassen wird.",
+     "In Zeile 23: Can sollte mehr Reue zeigen und Verantwortung für seine Handlungen übernehmen.",
+     "Fügen Sie eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+     "Verstärken Sie den Konflikt zwischen den Figuren, um die Geschichte packender zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 305.9
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, die Lehrer sind alle abgehauen!",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ey, Mia, entspann dich.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion Nex' auf Mias Besorgnis ist unpassend und abweisend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ja, das war ich. Ich wollte die Lehrer testen.",
+      "kriterium": "logik",
+      "problem": "Die Begründung für Cans Handlungen ist schwach und unplausibel. Warum sollte er Lehrer testen, indem er sie einfach verschwinden lässt?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Harmlos? Der Hausmeister wird entlassen...",
+      "kriterium": "konflikt",
+      "problem": "Die Konsequenzen sind übertrieben und unrealistisch. Ein Hausmeister wird nicht einfach entlassen, weil Lehrer kurzzeitig fehlen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Ich nehm die Schuld auf mich.",
+      "kriterium": "figuren",
+      "problem": "Cans plötzliche Bereitschaft, die volle Verantwortung zu übernehmen, wirkt unmotiviert und uncharakteristisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Na wenigstens haben wir heute frei!",
+      "kriterium": "ende",
+      "problem": "Das Ende ist trivial und lässt den Konflikt unbefriedigend abklingen. Es fehlt eine echte Auflösung oder Konsequenz.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Lehrer sind plötzlich verschwunden, und es stellt sich heraus, dass Can dies inszeniert hat.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Er wollte die Lehrer testen.",
+     "wendung": "Die Lehrer sind nicht einfach weg, sondern Can hat die Situation inszeniert und die Wunschzettel gefälscht.",
+     "offene_fragen": [
+      "Warum genau wollte Can die Lehrer testen?",
+      "Wie genau hat er die Lehrer dazu gebracht, zu gehen?",
+      "Was genau wird mit der Schulleitung besprochen?"
+     ]
+    },
+    "zusammenfassung": "Die Schüler entdecken, dass die Lehrer scheinbar verschwunden sind. Mia findet einen gefälschten Wunschzettel und deckt auf, dass Can die Lehrer manipuliert hat, um sie zu testen. Can gesteht und übernimmt die Verantwortung, was zu Chaos und potenziellen Konsequenzen für die Schule führt.",
+    "anweisungen": [
+     "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Zum Beispiel: 'Was ist hier los? Die Lehrer sind weg!'",
+     "Zeile 6: Ändere Nex' Reaktion auf Mias Besorgnis. Er könnte besorgt sein und mit ihr nachforschen.",
+     "Zeile 12: Gib Cans Motiv mehr Tiefe. Warum wollte er die Lehrer testen? Was sollte er herausfinden?",
+     "Zeile 16: Reduziere die Konsequenzen. Es ist unrealistisch, dass ein Hausmeister entlassen wird. Vielleicht wird Can bestraft oder muss eine Aufgabe übernehmen.",
+     "Zeile 20: Zeige Cans Reue und die Schwierigkeit, die Situation zu lösen. Er könnte zögern, die Schuld zu übernehmen, oder mit der Schulleitung streiten.",
+     "Zeile 24-25: Ersetze das triviale Ende durch eine Pointe oder eine Entscheidung, die nachwirkt. Zum Beispiel: Can muss die Lehrer zurückbringen oder eine Strafe akzeptieren, die ihn verändert."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 470.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die lehrer sind“, „das ist nicht“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „die lehrer sind“, „das ist nicht“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Du hast das gemacht, oder? Du hast die Wunschzettel verkauft.",
+    "kriterium": "dialog",
+    "problem": "Mia stellt eine Frage, obwohl sie die Antwort bereits kennt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Harmlos? Der Hausmeister wird entlassen, weil alle denken, er hätte was damit zu tun!",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum der Hausmeister entlassen wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Ich weiß. Ich hätte nicht gedacht, dass es so eskaliert.",
+    "kriterium": "konflikt",
+    "problem": "Can zeigt keine Reue oder Verantwortung für seine Handlungen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, die Lehrer sind alle abgehauen!",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ey, Mia, entspann dich.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion Nex' auf Mias Besorgnis ist unpassend und abweisend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ja, das war ich. Ich wollte die Lehrer testen.",
+    "kriterium": "logik",
+    "problem": "Die Begründung für Cans Handlungen ist schwach und unplausibel. Warum sollte er Lehrer testen, indem er sie einfach verschwinden lässt?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Harmlos? Der Hausmeister wird entlassen...",
+    "kriterium": "konflikt",
+    "problem": "Die Konsequenzen sind übertrieben und unrealistisch. Ein Hausmeister wird nicht einfach entlassen, weil Lehrer kurzzeitig fehlen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Ich nehm die Schuld auf mich.",
+    "kriterium": "figuren",
+    "problem": "Cans plötzliche Bereitschaft, die volle Verantwortung zu übernehmen, wirkt unmotiviert und uncharakteristisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Na wenigstens haben wir heute frei!",
+    "kriterium": "ende",
+    "problem": "Das Ende ist trivial und lässt den Konflikt unbefriedigend abklingen. Es fehlt eine echte Auflösung oder Konsequenz.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Die Lehrer sind plötzlich verschwunden, und es stellt sich heraus, dass Can dies inszeniert hat.",
+   "wer_ist_verantwortlich": "Can",
+   "motiv": "Er wollte die Lehrer testen.",
+   "wendung": "Die Lehrer sind nicht einfach weg, sondern Can hat die Situation inszeniert und die Wunschzettel gefälscht.",
+   "offene_fragen": [
+    "Warum genau wollte Can die Lehrer testen?",
+    "Wie genau hat er die Lehrer dazu gebracht, zu gehen?",
+    "Was genau wird mit der Schulleitung besprochen?"
+   ]
+  },
+  "zusammenfassung": "Die Schüler entdecken, dass die Lehrer scheinbar verschwunden sind. Mia findet einen gefälschten Wunschzettel und deckt auf, dass Can die Lehrer manipuliert hat, um sie zu testen. Can gesteht und übernimmt die Verantwortung, was zu Chaos und potenziellen Konsequenzen für die Schule führt.",
+  "anweisungen": [
+   "In Zeile 11: Mia sollte Can direkt konfrontieren, anstatt eine Frage zu stellen.",
+   "In Zeile 16: Klären Sie auf, warum der Hausmeister entlassen wird.",
+   "In Zeile 23: Can sollte mehr Reue zeigen und Verantwortung für seine Handlungen übernehmen.",
+   "Fügen Sie eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+   "Verstärken Sie den Konflikt zwischen den Figuren, um die Geschichte packender zu machen.",
+   "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Zum Beispiel: 'Was ist hier los? Die Lehrer sind weg!'",
+   "Zeile 6: Ändere Nex' Reaktion auf Mias Besorgnis. Er könnte besorgt sein und mit ihr nachforschen.",
+   "Zeile 12: Gib Cans Motiv mehr Tiefe. Warum wollte er die Lehrer testen? Was sollte er herausfinden?",
+   "Zeile 16: Reduziere die Konsequenzen. Es ist unrealistisch, dass ein Hausmeister entlassen wird. Vielleicht wird Can bestraft oder muss eine Aufgabe übernehmen.",
+   "Zeile 20: Zeige Cans Reue und die Schwierigkeit, die Situation zu lösen. Er könnte zögern, die Schuld zu übernehmen, oder mit der Schulleitung streiten.",
+   "Zeile 24-25: Ersetze das triviale Ende durch eine Pointe oder eine Entscheidung, die nachwirkt. Zum Beispiel: Can muss die Lehrer zurückbringen oder eine Strafe akzeptieren, die ihn verändert."
+  ]
+ },
+ "werkstatt_lauf": "18"
+}

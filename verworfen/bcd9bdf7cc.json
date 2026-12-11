@@ -1,0 +1,668 @@
+{
+ "saetze": [
+  "Sophie hat einen geheimen Instagram-Account – und ich hab den Beweis!",
+  "Wait, was? Sophie, du postest heimlich Fotos von uns?",
+  "Digga, bitte. Die Fotos sehen irgendwie vertraut aus.",
+  "Wild. Die Fotos sind von deinem Bruder, Lena.",
+  "Ohne Spaß jetzt? Das sind Lenas Brüder-Fotos?",
+  "Und ich dachte, es würde endlich mal spannend werden.",
+  "Das ist ja noch schlimmer! Lena, du musst das melden!",
+  "Digga, beruhig dich. Es sind nur Fotos.",
+  "Und was ist mit den Likes? Die kommen doch von unseren Mitschülern!",
+  "Die sind doch alle cringe. Wer liked so was schon?",
+  "Lena, du musst ihr verzeihen. Sie hat einen Fehler gemacht.",
+  "Wild, dass du nicht selbst drauf gekommen bist, Robin.",
+  "Und was ist mit den Kommentaren? Die müssen auch weg!",
+  "Digga, bitte. Jetzt übertreibt mal nicht.",
+  "Wie würdest du dich fühlen, wenn dein bester Freund dich belügt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "kiki",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "geheim",
+  "Account",
+  "Fotos",
+  "Bruder",
+  "Vertrauen",
+  "Freundschaft",
+  "Aufmerksamkeit",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Vertrauen",
+  "#Jugend",
+  "#Storytime",
+  "#NEXUS"
+ ],
+ "titel": "Sophies geheimes Geheimnis",
+ "stimmung": "emotional",
+ "beschreibung": "Lena entdeckt, dass ihre beste Freundin Sophie heimlich Fotos von Mitschülern postet – doch die Wahrheit ist überraschend. Eine Geschichte über Vertrauen und Freundschaft.",
+ "pruef_fehler": [
+  "zu kurz: 142 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 142,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "robin"
+ ],
+ "idee": "Lenas beste Freundin Sophie behauptet, sie habe einen geheimen Instagram-Account, auf dem sie heimlich Fotos von Mitschülern postet – doch als Lena einen Beweis sucht, stellt sie etwas völlig Unerwartetes fest.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Sophie hat keinen geheimen Account. Sie wollte nur Lenas Aufmerksamkeit, weil sie sich vernachlässigt fühlte. Sie hat die Fotos von Lenas Bruder gestohlen, um sie zu täuschen.\n\nMOTIVE:\n- Lena: Will die Wahrheit herausfinden, fühlt sich von Sophie verraten.\n- Sophie: Will Lenas Aufmerksamkeit, fühlt sich ignoriert.\n- Robin: Will helfen, wird schnell aufgeregt und macht alles schlimmer.\n- Kiki: Will die Wahrheit herausfinden, aber auf ihre eigene sarkastische Art.\n\nHOOK: \"Sophie hat einen geheimen Instagram-Account – und ich hab den Beweis!\"\n\nKONFLIKT: Lena will beweisen, dass Sophie heimlich Fotos postet, während Sophie versucht, ihre Lüge zu vertuschen. Persönlich steht Lenas Vertrauen in Sophie und ihre Freundschaft auf dem Spiel.\n\nHINWEISE:\n- Sophie sagt: \"Du weißt doch, wie sehr ich Fotos liebe, aber das ist nicht mein Account.\"\n- Kiki bemerkt: \"Die Fotos sehen irgendwie vertraut aus, fast wie die von deinem Bruder.\"\n\nFALSCHE_FAEHRTE: Lena verdächtigt Sophie, weil sie oft ihr Handy versteckt und von \"geheimen\" Fotos spricht.\n\nESKALATION: Lena konfrontiert Sophie in der Schule, Robin hört mit und macht alles public, Kiki findet heraus, dass die Fotos von Lenas Bruder stammen.\n\nWENDUNG: Die Fotos sind von Lenas Bruder, Sophie hat sie nur gestohlen, um Lenas Aufmerksamkeit zu bekommen.\n\nAUFLOESUNG: \"Ich wollte nur, dass du mich wieder beachtest, Lena. Es tut mir leid.\" – Sophie.\n\nENDE: Lena entschuldigt sich bei Sophie und verspricht, mehr Zeit mit ihr zu verbringen. Kiki rollt mit den Augen und sagt: \"Und ich dachte, es würde endlich mal spannend werden.\"\n\nSTIMMUNG: emotional\n\nORTE: schulhof, jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1567.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 136.9,
+  "plan_s": 324.8,
+  "dialog_s": 449.6,
+  "lektorat_s": 370.4,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "bcd9bdf7cc",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 9
+   },
+   "gesamt": 4.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 9
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 142 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Sophie hat einen geheimen Instagram-Account – und ich hab den Beweis!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Wild. Die Fotos sind von deinem Bruder, Lena.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Kiki weiß, dass die Fotos von Lenas Bruder sind.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Lena, du musst ihr verzeihen. Sie hat einen Fehler gemacht.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht authentisch für 17-jährige Charaktere.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat heimlich Fotos von Lenas Bruder auf Instagram gepostet.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Sophie hat heimlich Fotos von Lenas Bruder auf Instagram gepostet. Robin ist aufgeregt und will, dass Lena das melden soll, während Kiki die Situation herunterspielt.",
+   "anweisungen": [
+    "Zeile 1: Füge eine überraschendere oder spannendere Formulierung ein, um die Aufmerksamkeit des Zuschauers zu erregen.",
+    "Zeile 5: Kläre auf, wie Kiki auf die Information kommt, dass die Fotos von Lenas Bruder sind.",
+    "Zeile 11: Überarbeite den Dialog, um ihn authentischer für 17-jährige Charaktere zu gestalten.",
+    "Entwickle das Motiv von Sophie, warum sie die Fotos gepostet hat.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 285.6
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 3,
+    "konflikt": 4,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 3.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 3,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 142 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Sophie hat einen geheimen Instagram-Account",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu passiv und wenig aufregend. 'Geheimer Account' ist ein Klischee.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Die Fotos sehen irgendwie vertraut aus.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist unnötig und gibt zu viel vor. Kiki sollte schlau sein, nicht einfach Fakten aussprechen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "zitat": "Und ich dachte, es würde endlich mal spannend werden.",
+     "kriterium": "dialog",
+     "problem": "Selbstironischer Kommentar, der die Geschichte unterbricht und den Zuschauer verhöhnt. Unprofessionell.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Lena, du musst das melden!",
+     "kriterium": "konflikt",
+     "problem": "Die Reaktion ist übertrieben und unrealistisch. Robin reagiert unverhältnismäßig stark.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Lena, du musst ihr verzeihen. Sie hat einen Fehler gemacht.",
+     "kriterium": "figuren",
+     "problem": "Robin agiert plötzlich widersprüchlich und unlogisch. Der plötzliche Sinneswandel ist nicht nachvollziehbar.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Digga, bitte. Jetzt übertreibt mal nicht.",
+     "kriterium": "dialog",
+     "problem": "Wiederholung von 'Digga, bitte' wirkt billig und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Wie würdest du dich fühlen, wenn dein bester Freund dich belügt?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist generisch und hat nichts mit der Geschichte zu tun. Das Outro ist ein Standard-TikTok-Call-to-Action, aber nicht das Ende der Geschichte.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin entdeckt, dass Fotos von ihm und seinen Freunden heimlich auf Sophies Instagram-Account gepostet wurden.",
+    "wer_ist_verantwortlich": "Lena, Sophies Bruder, hat die Fotos gepostet.",
+    "motiv": "unklar",
+    "wendung": "Die Fotos wurden nicht von Sophie, sondern von ihrem Bruder Lena gepostet.",
+    "offene_fragen": [
+     "Warum hat Lena die Fotos gepostet?",
+     "Warum hat Sophie nichts davon gewusst?"
+    ]
+   },
+   "zusammenfassung": "Robin entdeckt, dass seine Freundin Sophie heimlich Fotos von ihm und seinen Freunden auf Instagram postet. Es stellt sich heraus, dass Sophies Bruder Lena diese Fotos ohne ihr Wissen hochgeladen hat. Robin will Lena melden, aber Kiki und er einigen sich darauf, ihr zu verzeihen.",
+   "anweisungen": [
+    "Zeile 0: Ersetze die Eröffnung durch eine spannendere Szene, die direkt in die Handlung eintaucht (z.B. Robin entdeckt die Fotos und ist verwirrt).",
+    "Zeile 3: Streiche die Zeile. Kiki sollte die Wahrheit auf subtile Weise enthüllen, nicht einfach Fakten aussprechen.",
+    "Zeile 6: Streiche diese Zeile komplett. Sie ist unnötig und wirkt abwertend.",
+    "Zeile 7: Reduziere Robins Reaktion. Er sollte besorgt sein, aber nicht sofort zur Meldung greifen.",
+    "Zeile 11: Gib Robin einen nachvollziehbaren Grund für seinen Sinneswandel. Vielleicht hat Lena sich entschuldigt oder Robin sieht die Situation aus einer anderen Perspektive.",
+    "Zeile 14: Variiere Kiki's Slang. 'Digga, bitte' sollte nicht so oft wiederholt werden.",
+    "Zeile 15: Ersetze die Frage durch eine kurze, prägnante Zusammenfassung der Geschichte oder einen Teaser für die nächste Episode."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 447.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.0,
+   "logik": 4.0,
+   "figuren": 4.5,
+   "konflikt": 5.0,
+   "dialog": 3.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 7.0
+  },
+  "gesamt": 4.33,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 9
+    },
+    "gesamt": 4.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 9
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 142 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Sophie hat einen geheimen Instagram-Account – und ich hab den Beweis!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Wild. Die Fotos sind von deinem Bruder, Lena.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Kiki weiß, dass die Fotos von Lenas Bruder sind.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Lena, du musst ihr verzeihen. Sie hat einen Fehler gemacht.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht authentisch für 17-jährige Charaktere.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat heimlich Fotos von Lenas Bruder auf Instagram gepostet.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Sophie hat heimlich Fotos von Lenas Bruder auf Instagram gepostet. Robin ist aufgeregt und will, dass Lena das melden soll, während Kiki die Situation herunterspielt.",
+    "anweisungen": [
+     "Zeile 1: Füge eine überraschendere oder spannendere Formulierung ein, um die Aufmerksamkeit des Zuschauers zu erregen.",
+     "Zeile 5: Kläre auf, wie Kiki auf die Information kommt, dass die Fotos von Lenas Bruder sind.",
+     "Zeile 11: Überarbeite den Dialog, um ihn authentischer für 17-jährige Charaktere zu gestalten.",
+     "Entwickle das Motiv von Sophie, warum sie die Fotos gepostet hat.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 285.6
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 3,
+     "konflikt": 4,
+     "dialog": 2,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 3.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 3,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 142 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Sophie hat einen geheimen Instagram-Account",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu passiv und wenig aufregend. 'Geheimer Account' ist ein Klischee.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Die Fotos sehen irgendwie vertraut aus.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist unnötig und gibt zu viel vor. Kiki sollte schlau sein, nicht einfach Fakten aussprechen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "zitat": "Und ich dachte, es würde endlich mal spannend werden.",
+      "kriterium": "dialog",
+      "problem": "Selbstironischer Kommentar, der die Geschichte unterbricht und den Zuschauer verhöhnt. Unprofessionell.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Lena, du musst das melden!",
+      "kriterium": "konflikt",
+      "problem": "Die Reaktion ist übertrieben und unrealistisch. Robin reagiert unverhältnismäßig stark.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Lena, du musst ihr verzeihen. Sie hat einen Fehler gemacht.",
+      "kriterium": "figuren",
+      "problem": "Robin agiert plötzlich widersprüchlich und unlogisch. Der plötzliche Sinneswandel ist nicht nachvollziehbar.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Digga, bitte. Jetzt übertreibt mal nicht.",
+      "kriterium": "dialog",
+      "problem": "Wiederholung von 'Digga, bitte' wirkt billig und wenig originell.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Wie würdest du dich fühlen, wenn dein bester Freund dich belügt?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist generisch und hat nichts mit der Geschichte zu tun. Das Outro ist ein Standard-TikTok-Call-to-Action, aber nicht das Ende der Geschichte.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin entdeckt, dass Fotos von ihm und seinen Freunden heimlich auf Sophies Instagram-Account gepostet wurden.",
+     "wer_ist_verantwortlich": "Lena, Sophies Bruder, hat die Fotos gepostet.",
+     "motiv": "unklar",
+     "wendung": "Die Fotos wurden nicht von Sophie, sondern von ihrem Bruder Lena gepostet.",
+     "offene_fragen": [
+      "Warum hat Lena die Fotos gepostet?",
+      "Warum hat Sophie nichts davon gewusst?"
+     ]
+    },
+    "zusammenfassung": "Robin entdeckt, dass seine Freundin Sophie heimlich Fotos von ihm und seinen Freunden auf Instagram postet. Es stellt sich heraus, dass Sophies Bruder Lena diese Fotos ohne ihr Wissen hochgeladen hat. Robin will Lena melden, aber Kiki und er einigen sich darauf, ihr zu verzeihen.",
+    "anweisungen": [
+     "Zeile 0: Ersetze die Eröffnung durch eine spannendere Szene, die direkt in die Handlung eintaucht (z.B. Robin entdeckt die Fotos und ist verwirrt).",
+     "Zeile 3: Streiche die Zeile. Kiki sollte die Wahrheit auf subtile Weise enthüllen, nicht einfach Fakten aussprechen.",
+     "Zeile 6: Streiche diese Zeile komplett. Sie ist unnötig und wirkt abwertend.",
+     "Zeile 7: Reduziere Robins Reaktion. Er sollte besorgt sein, aber nicht sofort zur Meldung greifen.",
+     "Zeile 11: Gib Robin einen nachvollziehbaren Grund für seinen Sinneswandel. Vielleicht hat Lena sich entschuldigt oder Robin sieht die Situation aus einer anderen Perspektive.",
+     "Zeile 14: Variiere Kiki's Slang. 'Digga, bitte' sollte nicht so oft wiederholt werden.",
+     "Zeile 15: Ersetze die Frage durch eine kurze, prägnante Zusammenfassung der Geschichte oder einen Teaser für die nächste Episode."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 447.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.83",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.83",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [
+   "zu kurz: 142 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Sophie hat einen geheimen Instagram-Account – und ich hab den Beweis!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Wild. Die Fotos sind von deinem Bruder, Lena.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Kiki weiß, dass die Fotos von Lenas Bruder sind.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Lena, du musst ihr verzeihen. Sie hat einen Fehler gemacht.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht authentisch für 17-jährige Charaktere.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Sophie hat einen geheimen Instagram-Account",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu passiv und wenig aufregend. 'Geheimer Account' ist ein Klischee.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Die Fotos sehen irgendwie vertraut aus.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist unnötig und gibt zu viel vor. Kiki sollte schlau sein, nicht einfach Fakten aussprechen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "zitat": "Und ich dachte, es würde endlich mal spannend werden.",
+    "kriterium": "dialog",
+    "problem": "Selbstironischer Kommentar, der die Geschichte unterbricht und den Zuschauer verhöhnt. Unprofessionell.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Lena, du musst das melden!",
+    "kriterium": "konflikt",
+    "problem": "Die Reaktion ist übertrieben und unrealistisch. Robin reagiert unverhältnismäßig stark.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Lena, du musst ihr verzeihen. Sie hat einen Fehler gemacht.",
+    "kriterium": "figuren",
+    "problem": "Robin agiert plötzlich widersprüchlich und unlogisch. Der plötzliche Sinneswandel ist nicht nachvollziehbar.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Digga, bitte. Jetzt übertreibt mal nicht.",
+    "kriterium": "dialog",
+    "problem": "Wiederholung von 'Digga, bitte' wirkt billig und wenig originell.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Wie würdest du dich fühlen, wenn dein bester Freund dich belügt?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist generisch und hat nichts mit der Geschichte zu tun. Das Outro ist ein Standard-TikTok-Call-to-Action, aber nicht das Ende der Geschichte.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robin entdeckt, dass Fotos von ihm und seinen Freunden heimlich auf Sophies Instagram-Account gepostet wurden.",
+   "wer_ist_verantwortlich": "Lena, Sophies Bruder, hat die Fotos gepostet.",
+   "motiv": "unklar",
+   "wendung": "Die Fotos wurden nicht von Sophie, sondern von ihrem Bruder Lena gepostet.",
+   "offene_fragen": [
+    "Warum hat Lena die Fotos gepostet?",
+    "Warum hat Sophie nichts davon gewusst?"
+   ]
+  },
+  "zusammenfassung": "Robin entdeckt, dass seine Freundin Sophie heimlich Fotos von ihm und seinen Freunden auf Instagram postet. Es stellt sich heraus, dass Sophies Bruder Lena diese Fotos ohne ihr Wissen hochgeladen hat. Robin will Lena melden, aber Kiki und er einigen sich darauf, ihr zu verzeihen.",
+  "anweisungen": [
+   "Zeile 1: Füge eine überraschendere oder spannendere Formulierung ein, um die Aufmerksamkeit des Zuschauers zu erregen.",
+   "Zeile 5: Kläre auf, wie Kiki auf die Information kommt, dass die Fotos von Lenas Bruder sind.",
+   "Zeile 11: Überarbeite den Dialog, um ihn authentischer für 17-jährige Charaktere zu gestalten.",
+   "Entwickle das Motiv von Sophie, warum sie die Fotos gepostet hat.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+   "Zeile 0: Ersetze die Eröffnung durch eine spannendere Szene, die direkt in die Handlung eintaucht (z.B. Robin entdeckt die Fotos und ist verwirrt).",
+   "Zeile 3: Streiche die Zeile. Kiki sollte die Wahrheit auf subtile Weise enthüllen, nicht einfach Fakten aussprechen.",
+   "Zeile 6: Streiche diese Zeile komplett. Sie ist unnötig und wirkt abwertend.",
+   "Zeile 7: Reduziere Robins Reaktion. Er sollte besorgt sein, aber nicht sofort zur Meldung greifen.",
+   "Zeile 11: Gib Robin einen nachvollziehbaren Grund für seinen Sinneswandel. Vielleicht hat Lena sich entschuldigt oder Robin sieht die Situation aus einer anderen Perspektive.",
+   "Zeile 14: Variiere Kiki's Slang. 'Digga, bitte' sollte nicht so oft wiederholt werden.",
+   "Zeile 15: Ersetze die Frage durch eine kurze, prägnante Zusammenfassung der Geschichte oder einen Teaser für die nächste Episode."
+  ]
+ },
+ "werkstatt_lauf": "18"
+}

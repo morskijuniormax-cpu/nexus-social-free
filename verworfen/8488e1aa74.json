@@ -1,0 +1,810 @@
+{
+ "saetze": [
+  "Meine Mathe-Notizen sind weg – und ich weiß genau, wer sie hat!",
+  "Digga, jemand hat meine Notizen geklaut! Das ist einfach nicht okay.",
+  "Wer würde denn deine Mathe-Krams klauen? Das ist doch seltsam.",
+  "Kiki, du siehst total übernächtigt aus. Vielleicht solltest du mal früher schlafen gehen.",
+  "Lea, du bist immer so fürsorglich – das ist fast unheimlich.",
+  "Okay, okay. Aber wer könnte es sonst gewesen sein?",
+  "Ich weiß es nicht, aber ich werde es rausfinden.",
+  "Kiki, bitte beruhige dich. Es ist sicher nur ein Missverständnis.",
+  "Ein Missverständnis? Helfen? Wie kann das helfen, wenn meine Notizen weg sind?",
+  "Ich wollte nicht, dass du durch die Arbeit fällst. Du siehst seit Tagen total fertig aus!",
+  "Oh... Lea, es tut mir leid. Ich dachte, du hättest meine Sachen durchwühlt.",
+  "Kiki, ich habe sie nicht durchwühlt! Sie lagen offen auf deinem Tisch.",
+  "Kiki, komm schon. Sie hat’s doch nur gut gemeint.",
+  "Ich... ich weiß nicht. Es fühlt sich einfach falsch an.",
+  "Kiki, bitte. Ich wollte dich nicht verletzen.",
+  "Ich verstehe es jetzt. Danke, dass du versuchen wolltest, mir zu helfen.",
+  "Ich wollte dich nicht verletzen.",
+  "Ich weiß. Ich verspreche, besser auf mich aufzupassen.",
+  "Also, Lea, du bist echt die heimliche Krimi-Queen, wa?",
+  "Also, was hast du mit meinen Notizen gemacht, Lea? Gib sie einfach zurück!",
+  "Kiki, chill mal. Vielleicht hat sie sie nur aus Versehen eingesteckt.",
+  "Ich... ich habe sie nicht einfach eingesteckt. Ich habe sie kopiert.",
+  "Kopiert? Das ist ja noch schlimmer! Das ist Betrug, Lea!",
+  "Okay, okay. Jetzt beruhigt euch mal beide. Lea, warum hast du das gemacht?",
+  "Weil du so müde aussahst und ich wusste, dass du die Arbeit brauchst.",
+  "Was hättet ihr an Kikis Stelle gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "kiki",
+  "lea",
+  "kiki",
+  "lea",
+  "kiki",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "kiki",
+  "lea",
+  "kiki",
+  "nex",
+  "kiki",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "lea",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "sarkastisch",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Mathe-Notizen",
+  "heimlicher Helfer",
+  "Streit",
+  "Entschuldigung",
+  "Überraschung"
+ ],
+ "hashtags": [
+  "#Matheklau",
+  "#HeimlicheHelden",
+  "#Freundschaft",
+  "#Überraschung"
+ ],
+ "titel": "Mathe-Klau und heimliche Helden",
+ "stimmung": "emotional",
+ "beschreibung": "Kiki entdeckt, dass ihre Mathe-Notizen gestohlen wurden, und konfrontiert ihre Freundin Lea. Doch die Wahrheit überrascht alle.",
+ "pruef_fehler": [],
+ "woerter": 281,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "lea"
+ ],
+ "idee": "Kiki entdeckt, dass jemand heimlich ihre Notizen für die Mathearbeit kopiert, doch als sie den Täter stellt, stellt sich heraus, dass es ihre Freundin Lea war, die eigentlich versucht hat, ihr zu helfen, weil Kiki übermüdet aussah.",
+ "kategorie": "Verrat",
+ "plan": "**WAHRHEIT:** Lea hat Kikis Notizen kopiert, weil sie sah, dass Kiki übermüdet war und Angst hatte, dass sie in der Mathearbeit durchfallen würde. Sie wollte ihr heimlich helfen.\n\n**MOTIVE:**\n- Kiki: Will den Dieb der Notizen stellen und ihre Privatsphäre schützen.\n- Lea: Will Kiki helfen, ohne dass es jemand mitbekommt.\n- Nex: Will Kiki unterstützen und den Konflikt lösen.\n\n**HOOK:** \"Meine Mathe-Notizen sind weg – und ich weiß genau, wer sie hat!\"\n\n**KONFLIKT:** Kiki will den Dieb ihrer Notizen stellen, während Lea versucht, ihre gute Tat zu verheimlichen. Persönlich steht Kikis Vertrauen in Lea und ihr Stolz auf dem Spiel.\n\n**HINWEISE:**\n1. Lea: \"Kiki, du siehst total übernächtigt aus, vielleicht solltest du mal früher schlafen gehen.\"\n2. Kiki: \"Lea, du bist immer so fürsorglich – das ist fast unheimlich.\"\n\n**FALSCHE_FAEHRTE:** Man verdächtigt zunächst Nex, weil sie oft Kikis Sachen durcheinanderbringt und gerne Witze macht.\n\n**ESKALATION:** Kiki konfrontiert Lea öffentlich vor der Klasse, was zu einem großen Streit führt.\n\n**WENDUNG:** Kiki findet heraus, dass Lea die Notizen kopiert hat, um ihr zu helfen.\n\n**AUFLOESUNG:** Lea: \"Ich wollte nicht, dass du durch die Arbeit fällst. Du siehst seit Tagen total fertig aus!\"\n\n**ENDE:** Kiki entschuldigt sich bei Lea und verspricht, besser auf sich aufzupassen. Nex macht einen Witz, um die Stimmung aufzulockern.\n\n**STIMMUNG:** emotional|lustig\n\n**ORTE:** klassenzimmer|schulhof",
+ "id": "8488e1aa74",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "gesamt": 5.2,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ein Missverständnis? Meine Notizen sind weg, und du willst, dass ich mich beruhige?",
+     "kriterium": "dialog",
+     "problem": "Kiki übertreibt ihre Wut, obwohl Lea nur helfen wollte",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Das gibt ihr nicht das Recht, meine Sachen zu durchwühlen.",
+     "kriterium": "logik",
+     "problem": "Kiki unterstellt Lea, ihre Sachen durchwühlt zu haben, obwohl Lea sagt, dass sie offen lagen",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro bricht die Geschichte ab und gibt keine Auflösung",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki hat ihre Mathe-Notizen verloren und verdächtigt Nex und Lea. Lea gibt zu, die Notizen genommen zu haben, um Kiki zu helfen.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Lea wollte Kiki helfen, da sie überarbeitet aussah",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki vermisst ihre Mathe-Notizen und verdächtigt zunächst Nex und Lea. Lea gibt zu, die Notizen genommen zu haben, um Kiki zu helfen. Kiki ist zunächst wütend, aber später versöhnen sie sich.",
+   "anweisungen": [
+    "In Zeile 11: Kiki sollte ihre Wut zügeln und Leas Motive berücksichtigen.",
+    "In Zeile 22: Kiki sollte Leas Aussage berücksichtigen und nicht voreingenommen sein.",
+    "In Zeile 28: Das Outro sollte eine Auflösung oder eine Frage enthalten, die die Zuschauer zum Nachdenken anregt.",
+    "Die Geschichte könnte eine klarere Auflösung benötigen, um das Ende zu stärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 430.4
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.29,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Das ist doch cringe.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Wild. Vielleicht war’s ja der Mathe-Lehrer",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und lenkt von der eigentlichen Handlung ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Helfen? Indem du meine Notizen klaust?",
+     "kriterium": "dialog",
+     "problem": "Die Zeile ist zu dramatisch und übertrieben für die Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Okay, okay. Aber jetzt wisst ihr beide Bescheid.",
+     "kriterium": "dialog",
+     "problem": "Die Zeile ist ein billiger Versuch, die Situation zu entschärfen und wirkt unnatürlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Wallah, das nenn ich mal eine Überraschung.",
+     "kriterium": "dialog",
+     "problem": "Der Slang ist unpassend und die Aussage ist banal.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Was hättet ihr gemacht? Folg NEXUS",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und bietet keine echte Auflösung oder Pointe. Die Frage an die Zuschauer ist ein Standard-Outro und nicht Teil der Geschichte.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki's Mathe-Notizen sind verschwunden.",
+    "wer_ist_verantwortlich": "Lea hat sie genommen.",
+    "motiv": "Lea wollte verhindern, dass Kiki durch die Arbeit durchfällt, weil sie sie fertig sah.",
+    "wendung": "Lea hat die Notizen genommen, um Kiki zu helfen, nicht um sie zu schaden.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki entdeckt, dass ihre Mathe-Notizen verschwunden sind und beschuldigt sofort Lea. Es stellt sich heraus, dass Lea die Notizen heimlich genommen hat, weil sie Kiki helfen wollte, die Angst vor dem Versagen zu nehmen. Am Ende entschuldigen sich beide, und Nex kommentiert die Situation mit einem sarkastischen Kommentar.",
+   "anweisungen": [
+    "Zeile 3: Ersetze 'Das ist doch cringe' durch eine natürlichere Reaktion, die zum Charakter von Nex passt.",
+    "Zeile 6: Entferne die Zeile über den Mathe-Lehrer, da sie nichts zur Handlung beiträgt.",
+    "Zeile 13: Formuliere die Zeile um, um die Dramatik zu reduzieren und den Dialog realistischer zu gestalten. Zum Beispiel: 'Helfen? Wie kann das helfen, wenn meine Notizen weg sind?'",
+    "Zeile 24: Entferne die Zeile komplett. Die Situation sollte sich durch die Dialoge der Figuren entwickeln.",
+    "Zeile 27: Ersetze 'Wallah, das nenn ich mal eine Überraschung' durch eine subtilere Reaktion, die nicht so aufdringlich ist.",
+    "Zeile 28: Das Outro ist nicht Teil der Geschichte. Entferne es und lass die Geschichte mit einem stärkeren, emotionalen Abschluss enden, der die Beziehung zwischen Kiki und Lea widerspiegelt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 541.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ich wollte nicht, dass du durch die Arbeit fällst.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage klingt zu förmlich und passt nicht zum Alter der Figuren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Ich... ich weiß nicht. Es fühlt sich einfach falsch an.",
+     "kriterium": "figuren",
+     "problem": "Kikis Verhalten ist unlogisch, da sie Lea ohne Beweise beschuldigt und dann ihre Hilfe ablehnt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Kopiert? Das ist ja noch schlimmer! Das ist Betrug, Lea!",
+     "kriterium": "dialog",
+     "problem": "Kikis Reaktion ist übertrieben und passt nicht zu ihrem vorherigen Verhalten.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki hat ihre Mathe-Notizen verloren und verdächtigt Lea, sie genommen zu haben.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Lea wollte Kiki helfen, da sie müde aussah.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki vermisst ihre Mathe-Notizen und verdächtigt Lea, sie genommen zu haben. Lea gibt zu, sie kopiert zu haben, um Kiki zu helfen. Kiki ist zunächst wütend, dann versöhnen sie sich.",
+   "anweisungen": [
+    "Zeile 10: Lea sollte ihre Aussage anpassen, um natürlicher zu klingen.",
+    "Zeile 14: Kiki sollte ihre Gedanken und Gefühle klarer ausdrücken, um ihr Verhalten zu rechtfertigen.",
+    "Zeile 23: Kiki sollte ihre Reaktion anpassen, um realistisch und angemessen zu bleiben.",
+    "Die Geschichte könnte eine überraschendere Wendung gebrauchen, um das Ende interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 424.4
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 4
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, jemand hat meine Notizen geklaut!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und passt nicht zum Rest des Dialogs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Kiki, du siehst total übernächtigt aus.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist oft umständlich und wenig natürlich. Diese Zeile wirkt konstruiert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ein Missverständnis? Helfen?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unnötig und unterbricht den Fluss des Gesprächs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Oh... Lea, es tut mir leid.",
+     "kriterium": "figuren",
+     "problem": "Kikis plötzliche Reue wirkt unverdient und nicht gut begründet.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich wollte dich nicht verletzen.",
+     "kriterium": "straffheit",
+     "problem": "Diese Zeile wird wiederholt und trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Also, Lea, du bist echt die heimliche Krimi-Queen, wa?",
+     "kriterium": "dialog",
+     "problem": "Die Bemerkung ist unpassend und lenkt von der eigentlichen Handlung ab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Weil du so müde aussahst",
+     "kriterium": "logik",
+     "problem": "Leas Motivation wirkt schwach und unglaubwürdig. Warum sollte sie das tun?",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki entdeckt, dass ihre Mathe-Notizen verschwunden sind und beschuldigt Lea, sie gestohlen zu haben. Lea gibt zu, sie kopiert zu haben, um Kiki zu helfen.",
+    "wer_ist_verantwortlich": "Lea hat die Notizen kopiert.",
+    "motiv": "Lea wollte Kiki helfen, die Arbeit zu schaffen, weil sie sie müde und überfordert fand.",
+    "wendung": "Lea hat die Notizen nicht gestohlen, sondern kopiert, um Kiki zu helfen.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki beschuldigt Lea, ihre Mathe-Notizen gestohlen zu haben, nachdem sie sie verschwunden entdeckt. Nach anfänglichem Misstrauen und Tränen stellt sich heraus, dass Lea die Notizen heimlich kopiert hat, weil sie Kiki helfen wollte, die Arbeit zu schaffen. Die Geschichte endet mit einer Versöhnung und der Frage an die Zuschauer, was sie an Kikis Stelle getan hätten.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, jemand hat meine Notizen geklaut!\" durch eine natürlichere Formulierung, die Kikis Wut ausdrückt, ohne Slang zu verwenden.",
+    "Zeile 4: Überarbeite den Dialog, um ihn weniger konstruiert und natürlicher klingen zu lassen. Vermeide Phrasen wie \"Vielleicht solltest du mal früher schlafen gehen\".",
+    "Zeile 9: Entferne die unnötige Frage \"Ein Missverständnis? Helfen?\". Lass Kiki direkt ihre Reaktion ausdrücken.",
+    "Zeile 11: Gib Kiki einen stärkeren Grund für ihre Reue, um die Szene glaubwürdiger zu machen.",
+    "Zeile 17: Entferne die wiederholte Zeile \"Ich wollte dich nicht verletzen\".",
+    "Zeile 19: Streiche die Bemerkung über Lea als \"Krimi-Queen\".",
+    "Zeile 25: Gib Lea eine stärkere und glaubwürdigere Motivation für ihre Handlung. Zum Beispiel könnte sie sich schuldig fühlen, weil sie Kiki nicht früher gewarnt hat, dass sie überarbeitet ist."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 619.9
+  }
+ ],
+ "dauer_s": 2310.2,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 338.5,
+  "plan_s": 438.8,
+  "dialog_s": 739.0,
+  "lektorat_s": 613.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1410.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.0,
+   "figuren": 5.0,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 5.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.99,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Ich wollte nicht, dass du durch die Arbeit fällst.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage klingt zu förmlich und passt nicht zum Alter der Figuren.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Ich... ich weiß nicht. Es fühlt sich einfach falsch an.",
+      "kriterium": "figuren",
+      "problem": "Kikis Verhalten ist unlogisch, da sie Lea ohne Beweise beschuldigt und dann ihre Hilfe ablehnt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Kopiert? Das ist ja noch schlimmer! Das ist Betrug, Lea!",
+      "kriterium": "dialog",
+      "problem": "Kikis Reaktion ist übertrieben und passt nicht zu ihrem vorherigen Verhalten.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki hat ihre Mathe-Notizen verloren und verdächtigt Lea, sie genommen zu haben.",
+     "wer_ist_verantwortlich": "Lea",
+     "motiv": "Lea wollte Kiki helfen, da sie müde aussah.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Kiki vermisst ihre Mathe-Notizen und verdächtigt Lea, sie genommen zu haben. Lea gibt zu, sie kopiert zu haben, um Kiki zu helfen. Kiki ist zunächst wütend, dann versöhnen sie sich.",
+    "anweisungen": [
+     "Zeile 10: Lea sollte ihre Aussage anpassen, um natürlicher zu klingen.",
+     "Zeile 14: Kiki sollte ihre Gedanken und Gefühle klarer ausdrücken, um ihr Verhalten zu rechtfertigen.",
+     "Zeile 23: Kiki sollte ihre Reaktion anpassen, um realistisch und angemessen zu bleiben.",
+     "Die Geschichte könnte eine überraschendere Wendung gebrauchen, um das Ende interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 424.4
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 4
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, jemand hat meine Notizen geklaut!",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und passt nicht zum Rest des Dialogs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Kiki, du siehst total übernächtigt aus.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist oft umständlich und wenig natürlich. Diese Zeile wirkt konstruiert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Ein Missverständnis? Helfen?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist unnötig und unterbricht den Fluss des Gesprächs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Oh... Lea, es tut mir leid.",
+      "kriterium": "figuren",
+      "problem": "Kikis plötzliche Reue wirkt unverdient und nicht gut begründet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich wollte dich nicht verletzen.",
+      "kriterium": "straffheit",
+      "problem": "Diese Zeile wird wiederholt und trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Also, Lea, du bist echt die heimliche Krimi-Queen, wa?",
+      "kriterium": "dialog",
+      "problem": "Die Bemerkung ist unpassend und lenkt von der eigentlichen Handlung ab.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Weil du so müde aussahst",
+      "kriterium": "logik",
+      "problem": "Leas Motivation wirkt schwach und unglaubwürdig. Warum sollte sie das tun?",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki entdeckt, dass ihre Mathe-Notizen verschwunden sind und beschuldigt Lea, sie gestohlen zu haben. Lea gibt zu, sie kopiert zu haben, um Kiki zu helfen.",
+     "wer_ist_verantwortlich": "Lea hat die Notizen kopiert.",
+     "motiv": "Lea wollte Kiki helfen, die Arbeit zu schaffen, weil sie sie müde und überfordert fand.",
+     "wendung": "Lea hat die Notizen nicht gestohlen, sondern kopiert, um Kiki zu helfen.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Kiki beschuldigt Lea, ihre Mathe-Notizen gestohlen zu haben, nachdem sie sie verschwunden entdeckt. Nach anfänglichem Misstrauen und Tränen stellt sich heraus, dass Lea die Notizen heimlich kopiert hat, weil sie Kiki helfen wollte, die Arbeit zu schaffen. Die Geschichte endet mit einer Versöhnung und der Frage an die Zuschauer, was sie an Kikis Stelle getan hätten.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Digga, jemand hat meine Notizen geklaut!\" durch eine natürlichere Formulierung, die Kikis Wut ausdrückt, ohne Slang zu verwenden.",
+     "Zeile 4: Überarbeite den Dialog, um ihn weniger konstruiert und natürlicher klingen zu lassen. Vermeide Phrasen wie \"Vielleicht solltest du mal früher schlafen gehen\".",
+     "Zeile 9: Entferne die unnötige Frage \"Ein Missverständnis? Helfen?\". Lass Kiki direkt ihre Reaktion ausdrücken.",
+     "Zeile 11: Gib Kiki einen stärkeren Grund für ihre Reue, um die Szene glaubwürdiger zu machen.",
+     "Zeile 17: Entferne die wiederholte Zeile \"Ich wollte dich nicht verletzen\".",
+     "Zeile 19: Streiche die Bemerkung über Lea als \"Krimi-Queen\".",
+     "Zeile 25: Gib Lea eine stärkere und glaubwürdigere Motivation für ihre Handlung. Zum Beispiel könnte sie sich schuldig fühlen, weil sie Kiki nicht früher gewarnt hat, dass sie überarbeitet ist."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 619.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Kiki, bitte. Ich wollte dich nicht verletzen.“ / „Ich wollte dich nicht verletzen.“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Ich wollte nicht, dass du durch die Arbeit fällst.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage klingt zu förmlich und passt nicht zum Alter der Figuren.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Ich... ich weiß nicht. Es fühlt sich einfach falsch an.",
+    "kriterium": "figuren",
+    "problem": "Kikis Verhalten ist unlogisch, da sie Lea ohne Beweise beschuldigt und dann ihre Hilfe ablehnt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Kopiert? Das ist ja noch schlimmer! Das ist Betrug, Lea!",
+    "kriterium": "dialog",
+    "problem": "Kikis Reaktion ist übertrieben und passt nicht zu ihrem vorherigen Verhalten.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, jemand hat meine Notizen geklaut!",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und passt nicht zum Rest des Dialogs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Kiki, du siehst total übernächtigt aus.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist oft umständlich und wenig natürlich. Diese Zeile wirkt konstruiert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Ein Missverständnis? Helfen?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist unnötig und unterbricht den Fluss des Gesprächs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Oh... Lea, es tut mir leid.",
+    "kriterium": "figuren",
+    "problem": "Kikis plötzliche Reue wirkt unverdient und nicht gut begründet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich wollte dich nicht verletzen.",
+    "kriterium": "straffheit",
+    "problem": "Diese Zeile wird wiederholt und trägt nicht zur Handlung bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Also, Lea, du bist echt die heimliche Krimi-Queen, wa?",
+    "kriterium": "dialog",
+    "problem": "Die Bemerkung ist unpassend und lenkt von der eigentlichen Handlung ab.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Weil du so müde aussahst",
+    "kriterium": "logik",
+    "problem": "Leas Motivation wirkt schwach und unglaubwürdig. Warum sollte sie das tun?",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Kiki entdeckt, dass ihre Mathe-Notizen verschwunden sind und beschuldigt Lea, sie gestohlen zu haben. Lea gibt zu, sie kopiert zu haben, um Kiki zu helfen.",
+   "wer_ist_verantwortlich": "Lea hat die Notizen kopiert.",
+   "motiv": "Lea wollte Kiki helfen, die Arbeit zu schaffen, weil sie sie müde und überfordert fand.",
+   "wendung": "Lea hat die Notizen nicht gestohlen, sondern kopiert, um Kiki zu helfen.",
+   "offene_fragen": []
+  },
+  "zusammenfassung": "Kiki beschuldigt Lea, ihre Mathe-Notizen gestohlen zu haben, nachdem sie sie verschwunden entdeckt. Nach anfänglichem Misstrauen und Tränen stellt sich heraus, dass Lea die Notizen heimlich kopiert hat, weil sie Kiki helfen wollte, die Arbeit zu schaffen. Die Geschichte endet mit einer Versöhnung und der Frage an die Zuschauer, was sie an Kikis Stelle getan hätten.",
+  "anweisungen": [
+   "Zeile 10: Lea sollte ihre Aussage anpassen, um natürlicher zu klingen.",
+   "Zeile 14: Kiki sollte ihre Gedanken und Gefühle klarer ausdrücken, um ihr Verhalten zu rechtfertigen.",
+   "Zeile 23: Kiki sollte ihre Reaktion anpassen, um realistisch und angemessen zu bleiben.",
+   "Die Geschichte könnte eine überraschendere Wendung gebrauchen, um das Ende interessanter zu gestalten.",
+   "Zeile 2: Ersetze \"Digga, jemand hat meine Notizen geklaut!\" durch eine natürlichere Formulierung, die Kikis Wut ausdrückt, ohne Slang zu verwenden.",
+   "Zeile 4: Überarbeite den Dialog, um ihn weniger konstruiert und natürlicher klingen zu lassen. Vermeide Phrasen wie \"Vielleicht solltest du mal früher schlafen gehen\".",
+   "Zeile 9: Entferne die unnötige Frage \"Ein Missverständnis? Helfen?\". Lass Kiki direkt ihre Reaktion ausdrücken.",
+   "Zeile 11: Gib Kiki einen stärkeren Grund für ihre Reue, um die Szene glaubwürdiger zu machen.",
+   "Zeile 17: Entferne die wiederholte Zeile \"Ich wollte dich nicht verletzen\".",
+   "Zeile 19: Streiche die Bemerkung über Lea als \"Krimi-Queen\".",
+   "Zeile 25: Gib Lea eine stärkere und glaubwürdigere Motivation für ihre Handlung. Zum Beispiel könnte sie sich schuldig fühlen, weil sie Kiki nicht früher gewarnt hat, dass sie überarbeitet ist."
+  ]
+ },
+ "werkstatt_lauf": "18"
+}
