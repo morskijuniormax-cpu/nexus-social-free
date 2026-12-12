@@ -1,0 +1,861 @@
+{
+ "saetze": [
+  "Mia findet Videos von sich – doch sie kann sich an nichts erinnern!",
+  "Nex, schau mal! Das bin ich... aber ich weiß nicht, wann oder wo das war.",
+  "Digga, das ist ja krass. Zeig mal her.",
+  "Was geht ab? Was ist so spannend?",
+  "Jonas, hast du das schon mal gesehen?",
+  "Nein, was soll das sein?",
+  "Jemand hat Videos von Mia gemacht, ohne dass sie es mitbekommen hat.",
+  "Echt jetzt? Das ist ja creepy.",
+  "Wer macht denn so was? Und warum?",
+  "Keine Ahnung, aber wir finden das raus.",
+  "Vielleicht jemand, der dich nicht leiden kann.",
+  "Aber wer? Ich hab doch mit niemandem Streit.",
+  "Okay, lass uns die Videos genauer anschauen. Vielleicht finden wir einen Hinweis.",
+  "Die Videos sind alle auf diesem USB-Stick. Ich hab ihn in meinem Schrank gefunden.",
+  "Okay, also die Videos wurden vor ein paar Wochen aufgenommen. Siehst du irgendwas?",
+  "Nein, nichts. Aber sie werden immer privater.",
+  "Das ist ja krank. Wer macht denn so was?",
+  "Vielleicht jemand, der dich erpressen will.",
+  "Aber warum? Ich hab doch niemandem was getan.",
+  "Okay, okay. Lass uns erst mal die Videos genauer anschauen.",
+  "Warte, ich hab was! Die Dateien wurden von deinem Laptop aus hochgeladen, Jonas.",
+  "Was? Das kann nicht sein.",
+  "Jonas, hast du das gemacht?",
+  "Okay, okay. Ich war das. Aber es ist nicht so, wie ihr denkt.",
+  "Was soll das heißen? Du hast die Videos gemacht und sie auf den Stick kopiert?",
+  "Ja, aber nur, weil Mia mich beim Cheaten beim Sportwettbewerb erwischt hat. Sie hat mich bei der Lehrerin verpfiffen.",
+  "Das stimmt, aber das war doch nicht persönlich. Ich musste es sagen.",
+  "Ich weiß, aber ich war wütend. Ich wollte mich rächen.",
+  "Das ist ja krank, Bruder. Du kannst doch nicht einfach so Videos machen und jemanden erpressen.",
+  "Ich weiß, es tut mir leid. Ich lösche die Videos sofort.",
+  "Ich gehe zur Lehrerin und sage die Wahrheit. Das ist das Richtige.",
+  "Und ich dachte schon, wir müssen dich aus einem peinlichen Video retten.",
+  "Was hättest du getan, wenn du erpresst worden wärst? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Videos",
+  "Erpressung",
+  "Geheimnis",
+  "Freundschaft",
+  "Wahrheit",
+  "Verrat",
+  "Sportwettbewerb",
+  "Rache"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Erpressung",
+  "#Freundschaft",
+  "#Wahrheit",
+  "#Mystery",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Geheime Videos – Wer lügt?",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet mysteriöse Videos von sich selbst und muss herausfinden, wer sie aufgenommen hat. Mit Nex’ Hilfe deckt sie eine Erpressung auf und stellt die Wahrheit wieder her.",
+ "pruef_fehler": [
+  "zu lang: 338 Wörter"
+ ],
+ "woerter": 338,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia findet einen alten USB-Stick mit geheimnisvollen Videos von sich selbst in Situationen, an die sie sich nicht erinnert, und muss herausfinden, wer sie aufgenommen hat und warum.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Jonas hat die Videos gedreht, um Mia zu erpressen, weil sie ihn wegen eines Cheatings beim Sportwettbewerb bei der Lehrerin verpfiffen hat.\n\nMOTIVE:\n- Mia: Will wissen, wer die Videos gemacht hat und warum. Verbirgt ihre Angst, dass die Videos sie in einem schlechten Licht darstellen.\n- Jonas: Will Mia erpressen, um sich an ihr zu rächen. Verbirgt, dass er die Videos gedreht hat.\n- Nex: Will Mia helfen, die Wahrheit herauszufinden. Verbirgt nicht viel, handelt einfach impulsiv.\n\nHOOK: \"Mia, du bist auf diesen Videos – aber du erinnerst dich nicht!\"\n\nKONFLIKT: Mia will wissen, wer die Videos gemacht hat und warum. Jonas will sie erpressen. Nex will Mia helfen.\n\nHINWEISE:\n- Jonas: \"Ich wette, das hat jemand gemacht, der dich nicht leiden kann.\"\n- Nex: \"Warum sollte jemand so etwas tun? Das ist doch krank.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Mia Nex, weil er oft seine Kamera dabei hat und gerne Filme dreht.\n\nESKALATION: Die Videos werden immer privater und peinlicher. Jonas droht, sie zu veröffentlichen, wenn Mia nicht tut, was er sagt.\n\nWENDUNG: Nex findet heraus, dass Jonas die Videos gedreht hat, weil er Mia für das Verpfeifen bei der Lehrerin verantwortlich macht.\n\nAUFLOESUNG: Nex: \"Jonas, ich habe die Dateien gecheckt. Die wurden von deinem Laptop aus hochgeladen!\"\n\nENDE: Mia entscheidet sich, zur Lehrerin zu gehen und die Wahrheit über das Cheaten zu sagen. Jonas wird bestraft, aber Mia hat ihr Gewissen beruhigt. Nex grinst: \"Und ich dachte schon, wir müssen dich aus einem peinlichen Video retten.\"\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, schulhof",
+ "id": "9bb0ec1fca",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu lang: 370 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia, du bist auf diesen Videos – aber du erinnerst dich nicht!",
+     "kriterium": "hook",
+     "problem": "Die Einführung der Geschichte ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Vielleicht war’s dein kleiner Bruder, Mia. Der hat doch immer die Kamera dabei.",
+     "kriterium": "dialog",
+     "problem": "Dieser Dialog wirkt unnatürlich und nicht wie von einem echten Teenager.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "zitat": "Ich... äh... okay, vielleicht. Aber nur, weil du mich verpfiffen hast!",
+     "kriterium": "logik",
+     "problem": "Dieser Dialog wirkt unglaubwürdig und nicht nachvollziehbar.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet heraus, dass es Videos von ihr gibt, an die sie sich nicht erinnert.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Rache",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia entdeckt mysteriöse Videos von sich und muss herausfinden, wer sie hochgeladen hat. Nex und Jonas helfen ihr dabei. Am Ende stellt sich heraus, dass Jonas die Videos hochgeladen hat, um sich an Mia zu rächen.",
+   "anweisungen": [
+    "Die Einführung der Geschichte sollte überarbeitet werden, um sie interessanter zu gestalten.",
+    "Der Dialog sollte natürlicher und glaubwürdiger sein.",
+    "Die Logik der Geschichte sollte überarbeitet werden, um sie nachvollziehbarer zu machen.",
+    "Die Wendung sollte überraschender und im Rückblick logisch angedeutet sein.",
+    "Die Figuren sollten besser entwickelt werden, um ihre Entscheidungen nachvollziehbarer zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 316.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.51,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu lang: 370 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Warum sehe ich da so komisch aus?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben. Eine 16-Jährige würde sich nicht so ausdrücken.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Vielleicht hat dich jemand nicht ganz alle Tassen im Schrank, Mia.",
+     "kriterium": "dialog",
+     "problem": "Der Spruch ist klischeehaft und wenig originell. Er passt nicht zum Ton der Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Vielleicht war’s dein kleiner Bruder, Mia.",
+     "kriterium": "logik",
+     "problem": "Diese Vermutung ist willkürlich und unlogisch. Es gibt keinen Hinweis darauf, dass Mias Bruder etwas damit zu tun hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 34,
+     "Zitat": "Das war meine Rache.",
+     "kriterium": "motiv",
+     "problem": "Die Rache motiviert nicht ausreichend. Cheaten und zur Lehrerin bringen ist ein schwerwiegendes Vergehen, aber die Reaktion wirkt übertrieben und wenig nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 40,
+     "Zitat": "Was würdest du tun, wenn du so ein Geheimnis entdeckt hättest?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist generisch und wenig wirkungsvoll. Sie bietet keine echte Pointe oder Reflexion über die Geschichte.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 32,
+     "Zitat": "okay, vielleicht.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Reaktion wirkt unentschlossen und wenig überzeugend. Er gesteht die Tat, aber ohne wirkliche Reue oder Erklärung.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Videos von sich, an denen sie sich nicht erinnert, und Nex und Jonas helfen ihr, den Täter zu finden.",
+    "wer_ist_verantwortlich": "Jonas hat die Videos hochgeladen.",
+    "motiv": "Jonas wollte sich an Mia rächen, weil sie ihn beim Cheaten erwischt und zur Lehrerin gebracht hat.",
+    "wendung": "Die Enthüllung, dass Jonas der Täter ist, ist die Überraschung.",
+    "offene_fragen": [
+     "Warum hat Jonas die Videos erst jetzt hochgeladen, wenn der Verrat schon länger her ist?",
+     "Wie genau hat Mia Jonas beim Cheaten erwischt und zur Lehrerin gebracht?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt verstörende Videos von sich auf einem USB-Stick, an denen sie sich nicht erinnert. Nex und Jonas helfen ihr, den Uploader zu finden, und entdecken, dass Jonas die Videos heimlich hochgeladen hat, um sich für einen Verrat zu rächen. Mia beschließt, die Wahrheit zu sagen, während Nex Jonas zur Löschung der Videos drängt.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Warum sehe ich da so komisch aus?\" durch eine natürlichere Reaktion, z.B. \"Was ist das denn? Ich erkenne mich gar nicht!\"",
+    "Zeile 4: Streiche den Spruch \"Vielleicht hat dich jemand nicht ganz alle Tassen im Schrank, Mia.\" Er ist unnötig und lenkt ab.",
+    "Zeile 15: Entferne die Vermutung über Mias Bruder. Sie ist unlogisch und lenkt von der eigentlichen Spur ab.",
+    "Zeile 32: Gib Jonas eine überzeugendere Reaktion, wenn er die Tat gesteht. Zeige mehr Reue oder eine detailliertere Erklärung für seine Motive.",
+    "Zeile 34: Erkläre genauer, warum Jonas so reagiert. Was genau hat Mia getan, dass er sich zu solch einer drastischen Maßnahme entschlossen hat?",
+    "Zeile 40: Ersetze die generische Frage durch eine prägnantere Zusammenfassung der Geschichte oder eine Andeutung auf mögliche Konsequenzen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 554.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [
+    "zu lang: 338 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Wir finden das raus.",
+     "kriterium": "dialog",
+     "problem": "Diese Aussage ist zu vage und gibt dem Zuschauer keine klare Richtung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Vielleicht jemand, der dich erpressen will.",
+     "kriterium": "logik",
+     "problem": "Diese Vermutung ist unlogisch, da es keine Hinweise darauf gibt, dass Mia erpresst werden soll.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Ich war das.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Geständnis kommt zu plötzlich und ohne vorherige Anzeichen seines schlechten Gewissens.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Videos von sich gefunden, die sie nicht erkennt, und Jonas gibt zu, sie gemacht zu haben.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Rache an Mia wegen des Cheat-Vorfalls beim Sportwettbewerb",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet Videos von sich, an die sie sich nicht erinnern kann. Nex und sie versuchen herauszufinden, wer sie gemacht hat. Jonas gibt schließlich zu, dass er es war, um sich an Mia zu rächen, weil sie ihn bei einem Cheat beim Sportwettbewerb erwischt hatte.",
+   "anweisungen": [
+    "In Zeile 10: 'Wir finden das raus.' sollte klarer gemacht werden, wie sie es herausfinden werden.",
+    "In Zeile 18: 'Vielleicht jemand, der dich erpressen will.' sollte gestrichen werden, da es unlogisch ist.",
+    "In Zeile 24: 'Ich war das.' sollte durch ein Geständnis mit mehr Emotionen und einem Hinweis auf sein schlechtes Gewissen ersetzt werden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 312.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.15,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [
+    "zu lang: 338 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Das bin ich... aber ich weiß nicht",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und wirkt konstruiert. Die Formulierung ist zu förmlich für Teenager.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Vielleicht jemand, der dich nicht leiden kann.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell. Die Aussage ist offensichtlich und trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Wer macht denn so was?",
+     "kriterium": "straffheit",
+     "problem": "Die wiederholte Frage nach dem Täter ist unnötig und verlangsamt die Handlung. Die Antwort wird kurz darauf gegeben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Aber es ist nicht so, wie ihr denkt.",
+     "kriterium": "dialog",
+     "problem": "Diese Phrase ist ein Klischee und wirkt unauthentisch. Sie deutet auf eine komplizierte Erklärung hin, die aber nicht wirklich geliefert wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 29,
+     "Zitat": "Du kannst doch nicht einfach so Videos machen",
+     "kriterium": "konflikt",
+     "problem": "Nex' Reaktion wirkt zu mild angesichts der Schwere der Tat. Es fehlt an einer angemessenen Konfrontation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Ich gehe zur Lehrerin und sage die Wahrheit.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Reflexion über die Ereignisse und die Auswirkungen auf die Beziehungen der Charaktere.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Videos von sich selbst, an die sie sich nicht erinnert, und wird erpresst.",
+    "wer_ist_verantwortlich": "Jonas hat die Videos aufgenommen und sie auf einen USB-Stick kopiert.",
+    "motiv": "Jonas wollte sich an Mia rächen, weil sie ihn beim Schummeln beim Sportwettbewerb erwischt und bei der Lehrerin verpfiffen hat.",
+    "wendung": "Die Enthüllung, dass Jonas die Videos aufgenommen hat, ist die Überraschung.",
+    "offene_fragen": [
+     "Warum hat Jonas die Videos auf Jonas' Laptop hochgeladen?",
+     "Wie genau hat Mia Jonas beim Schummeln erwischt?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt mysteriöse Videos von sich selbst, an die sie sich nicht erinnern kann. Ihr Freund Nex und Jonas versuchen herauszufinden, wer die Videos aufgenommen hat, und die Ermittlungen führen zu Jonas, der Mia erpresst hat, weil sie ihn beim Schummeln beim Sportwettbewerb erwischt hat. Am Ende gesteht Jonas sein Unrecht, Mia geht zur Lehrerin und Nex ist erleichtert, dass es nicht schlimmer ausgegangen ist.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog. Lass Mia etwas sagen, das authentischer klingt und die Situation besser widerspiegelt.",
+    "Zeile 11: Streiche diese Zeile. Die Aussage ist offensichtlich und trägt nicht zur Handlung bei.",
+    "Zeile 17: Vermeide die wiederholte Frage nach dem Täter. Lass die Charaktere stattdessen aktiv nach Hinweisen suchen.",
+    "Zeile 26: Ersetze diese Phrase durch eine spezifischere Aussage, die Jonas' Motivation besser erklärt.",
+    "Zeile 29: Lass Nex wütender reagieren. Er sollte Jonas für seine Tat zur Rechenschaft ziehen.",
+    "Zeile 31-33: Erweitere das Ende. Lass Mia und Nex kurz über die Situation sprechen und die Konsequenzen für ihre Freundschaft und Jonas' Verhalten reflektieren. Zeige, wie sie mit der Situation umgehen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 536.3
+  }
+ ],
+ "dauer_s": 2183.4,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 129.5,
+  "plan_s": 336.5,
+  "dialog_s": 847.1,
+  "lektorat_s": 870.3,
+  "wiederholungen_entfernt": 0,
+  "ueberarbeitung_s": 931.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 5.3,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.46,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+    ],
+    "code_fehler": [
+     "zu lang: 338 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Wir finden das raus.",
+      "kriterium": "dialog",
+      "problem": "Diese Aussage ist zu vage und gibt dem Zuschauer keine klare Richtung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Vielleicht jemand, der dich erpressen will.",
+      "kriterium": "logik",
+      "problem": "Diese Vermutung ist unlogisch, da es keine Hinweise darauf gibt, dass Mia erpresst werden soll.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Ich war das.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Geständnis kommt zu plötzlich und ohne vorherige Anzeichen seines schlechten Gewissens.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Videos von sich gefunden, die sie nicht erkennt, und Jonas gibt zu, sie gemacht zu haben.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Rache an Mia wegen des Cheat-Vorfalls beim Sportwettbewerb",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet Videos von sich, an die sie sich nicht erinnern kann. Nex und sie versuchen herauszufinden, wer sie gemacht hat. Jonas gibt schließlich zu, dass er es war, um sich an Mia zu rächen, weil sie ihn bei einem Cheat beim Sportwettbewerb erwischt hatte.",
+    "anweisungen": [
+     "In Zeile 10: 'Wir finden das raus.' sollte klarer gemacht werden, wie sie es herausfinden werden.",
+     "In Zeile 18: 'Vielleicht jemand, der dich erpressen will.' sollte gestrichen werden, da es unlogisch ist.",
+     "In Zeile 24: 'Ich war das.' sollte durch ein Geständnis mit mehr Emotionen und einem Hinweis auf sein schlechtes Gewissen ersetzt werden."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 312.6
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 5.15,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+    ],
+    "code_fehler": [
+     "zu lang: 338 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Das bin ich... aber ich weiß nicht",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und wirkt konstruiert. Die Formulierung ist zu förmlich für Teenager.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Vielleicht jemand, der dich nicht leiden kann.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig originell. Die Aussage ist offensichtlich und trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Wer macht denn so was?",
+      "kriterium": "straffheit",
+      "problem": "Die wiederholte Frage nach dem Täter ist unnötig und verlangsamt die Handlung. Die Antwort wird kurz darauf gegeben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Aber es ist nicht so, wie ihr denkt.",
+      "kriterium": "dialog",
+      "problem": "Diese Phrase ist ein Klischee und wirkt unauthentisch. Sie deutet auf eine komplizierte Erklärung hin, die aber nicht wirklich geliefert wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 29,
+      "Zitat": "Du kannst doch nicht einfach so Videos machen",
+      "kriterium": "konflikt",
+      "problem": "Nex' Reaktion wirkt zu mild angesichts der Schwere der Tat. Es fehlt an einer angemessenen Konfrontation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Ich gehe zur Lehrerin und sage die Wahrheit.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Reflexion über die Ereignisse und die Auswirkungen auf die Beziehungen der Charaktere.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet Videos von sich selbst, an die sie sich nicht erinnert, und wird erpresst.",
+     "wer_ist_verantwortlich": "Jonas hat die Videos aufgenommen und sie auf einen USB-Stick kopiert.",
+     "motiv": "Jonas wollte sich an Mia rächen, weil sie ihn beim Schummeln beim Sportwettbewerb erwischt und bei der Lehrerin verpfiffen hat.",
+     "wendung": "Die Enthüllung, dass Jonas die Videos aufgenommen hat, ist die Überraschung.",
+     "offene_fragen": [
+      "Warum hat Jonas die Videos auf Jonas' Laptop hochgeladen?",
+      "Wie genau hat Mia Jonas beim Schummeln erwischt?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt mysteriöse Videos von sich selbst, an die sie sich nicht erinnern kann. Ihr Freund Nex und Jonas versuchen herauszufinden, wer die Videos aufgenommen hat, und die Ermittlungen führen zu Jonas, der Mia erpresst hat, weil sie ihn beim Schummeln beim Sportwettbewerb erwischt hat. Am Ende gesteht Jonas sein Unrecht, Mia geht zur Lehrerin und Nex ist erleichtert, dass es nicht schlimmer ausgegangen ist.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog. Lass Mia etwas sagen, das authentischer klingt und die Situation besser widerspiegelt.",
+     "Zeile 11: Streiche diese Zeile. Die Aussage ist offensichtlich und trägt nicht zur Handlung bei.",
+     "Zeile 17: Vermeide die wiederholte Frage nach dem Täter. Lass die Charaktere stattdessen aktiv nach Hinweisen suchen.",
+     "Zeile 26: Ersetze diese Phrase durch eine spezifischere Aussage, die Jonas' Motivation besser erklärt.",
+     "Zeile 29: Lass Nex wütender reagieren. Er sollte Jonas für seine Tat zur Rechenschaft ziehen.",
+     "Zeile 31-33: Erweitere das Ende. Lass Mia und Nex kurz über die Situation sprechen und die Konsequenzen für ihre Freundschaft und Jonas' Verhalten reflektieren. Zeige, wie sie mit der Situation umgehen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 536.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.46",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.15",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+  ],
+  "code_fehler": [
+   "zu lang: 338 Wörter"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist ja“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Wir finden das raus.",
+    "kriterium": "dialog",
+    "problem": "Diese Aussage ist zu vage und gibt dem Zuschauer keine klare Richtung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Vielleicht jemand, der dich erpressen will.",
+    "kriterium": "logik",
+    "problem": "Diese Vermutung ist unlogisch, da es keine Hinweise darauf gibt, dass Mia erpresst werden soll.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Ich war das.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Geständnis kommt zu plötzlich und ohne vorherige Anzeichen seines schlechten Gewissens.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Das bin ich... aber ich weiß nicht",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist unnatürlich und wirkt konstruiert. Die Formulierung ist zu förmlich für Teenager.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Vielleicht jemand, der dich nicht leiden kann.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig originell. Die Aussage ist offensichtlich und trägt nicht zur Handlung bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Wer macht denn so was?",
+    "kriterium": "straffheit",
+    "problem": "Die wiederholte Frage nach dem Täter ist unnötig und verlangsamt die Handlung. Die Antwort wird kurz darauf gegeben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Aber es ist nicht so, wie ihr denkt.",
+    "kriterium": "dialog",
+    "problem": "Diese Phrase ist ein Klischee und wirkt unauthentisch. Sie deutet auf eine komplizierte Erklärung hin, die aber nicht wirklich geliefert wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 29,
+    "Zitat": "Du kannst doch nicht einfach so Videos machen",
+    "kriterium": "konflikt",
+    "problem": "Nex' Reaktion wirkt zu mild angesichts der Schwere der Tat. Es fehlt an einer angemessenen Konfrontation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Ich gehe zur Lehrerin und sage die Wahrheit.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Reflexion über die Ereignisse und die Auswirkungen auf die Beziehungen der Charaktere.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet Videos von sich selbst, an die sie sich nicht erinnert, und wird erpresst.",
+   "wer_ist_verantwortlich": "Jonas hat die Videos aufgenommen und sie auf einen USB-Stick kopiert.",
+   "motiv": "Jonas wollte sich an Mia rächen, weil sie ihn beim Schummeln beim Sportwettbewerb erwischt und bei der Lehrerin verpfiffen hat.",
+   "wendung": "Die Enthüllung, dass Jonas die Videos aufgenommen hat, ist die Überraschung.",
+   "offene_fragen": [
+    "Warum hat Jonas die Videos auf Jonas' Laptop hochgeladen?",
+    "Wie genau hat Mia Jonas beim Schummeln erwischt?"
+   ]
+  },
+  "zusammenfassung": "Mia entdeckt mysteriöse Videos von sich selbst, an die sie sich nicht erinnern kann. Ihr Freund Nex und Jonas versuchen herauszufinden, wer die Videos aufgenommen hat, und die Ermittlungen führen zu Jonas, der Mia erpresst hat, weil sie ihn beim Schummeln beim Sportwettbewerb erwischt hat. Am Ende gesteht Jonas sein Unrecht, Mia geht zur Lehrerin und Nex ist erleichtert, dass es nicht schlimmer ausgegangen ist.",
+  "anweisungen": [
+   "In Zeile 10: 'Wir finden das raus.' sollte klarer gemacht werden, wie sie es herausfinden werden.",
+   "In Zeile 18: 'Vielleicht jemand, der dich erpressen will.' sollte gestrichen werden, da es unlogisch ist.",
+   "In Zeile 24: 'Ich war das.' sollte durch ein Geständnis mit mehr Emotionen und einem Hinweis auf sein schlechtes Gewissen ersetzt werden.",
+   "Zeile 2: Überarbeite den Dialog. Lass Mia etwas sagen, das authentischer klingt und die Situation besser widerspiegelt.",
+   "Zeile 11: Streiche diese Zeile. Die Aussage ist offensichtlich und trägt nicht zur Handlung bei.",
+   "Zeile 17: Vermeide die wiederholte Frage nach dem Täter. Lass die Charaktere stattdessen aktiv nach Hinweisen suchen.",
+   "Zeile 26: Ersetze diese Phrase durch eine spezifischere Aussage, die Jonas' Motivation besser erklärt.",
+   "Zeile 29: Lass Nex wütender reagieren. Er sollte Jonas für seine Tat zur Rechenschaft ziehen.",
+   "Zeile 31-33: Erweitere das Ende. Lass Mia und Nex kurz über die Situation sprechen und die Konsequenzen für ihre Freundschaft und Jonas' Verhalten reflektieren. Zeige, wie sie mit der Situation umgehen."
+  ]
+ },
+ "werkstatt_lauf": "19"
+}

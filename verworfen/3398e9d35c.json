@@ -1,0 +1,633 @@
+{
+ "saetze": [
+  "Anna postet heimlich meine Fotos – jetzt schlage ich zurück!",
+  "Brudda, Lena hat gesehen, dass du ihre Fotos postest.",
+  "Ohne Spaß jetzt? Anna, echt?",
+  "Haha, das wird episch.",
+  "Leute, bitte nicht. Das endet nur im Chaos.",
+  "Wallah, das ist der beste Shit ever.",
+  "Lena, bitte, hör auf.",
+  "Digga, Lena, du bist ja krasser als ich dachte.",
+  "Leute, beruhigt euch. Das bringt doch nichts.",
+  "Haha, das ist wie in einem schlechten Film.",
+  "Jonas, sei still! Du machst alles nur schlimmer.",
+  "Brudda, das ist doch nur ein Missverständnis.",
+  "Ja, ihr müsst reden. Ohne Drama.",
+  "Wallah, das war mal ein Drama.",
+  "Jetzt seid ihr wieder normal? Cool, ich geh dann mal.",
+  "Haha, ihr seid ja süß. Wie ein altes Ehepaar.",
+  "Jetzt übertreib mal nicht, Jonas.",
+  "Wer hat schon mal heimlich Fotos von Freunden gepostet? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Rache",
+  "Geheimnis",
+  "Schule",
+  "peinlich",
+  "Entschuldigung",
+  "Social Media",
+  "Gefühle"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Rache",
+  "#Geheimnis",
+  "#SocialMedia",
+  "#Schule",
+  "#Gefühle",
+  "#NEXUS",
+  "#Storytime"
+ ],
+ "titel": "Freundinnen im Fadenkreuz",
+ "stimmung": "emotional",
+ "beschreibung": "Lena entdeckt, dass ihre beste Freundin Anna heimlich ihre Fotos postet. Es kommt zum Streit, doch am Ende offenbaren beide ihre wahren Gefühle.",
+ "pruef_fehler": [
+  "zu kurz: 136 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 136,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin"
+ ],
+ "idee": "Lena erfährt, dass ihre beste Freundin Anna heimlich Fotos von ihr auf Social Media postet, um Aufmerksamkeit zu bekommen, und plant eine List, um Anna die gleichen Gefühle spüren zu lassen.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Anna postet heimlich Lenas Fotos, weil sie sich unsichtbar fühlt und Aufmerksamkeit braucht. Lena plant eine List, um Anna dieselbe Demütigung spüren zu lassen.\n\nMOTIVE:\n- Lena: Will Anna stoppen, fühlt sich verraten und will Rache.\n- Anna: Fühlt sich unsichtbar, will Aufmerksamkeit, ist eifersüchtig auf Lenas Beliebtheit.\n- Jonas: Will Chaos stiften, findet die Situation lustig.\n- Robin: Will Frieden stiften, versteht die Situation nicht ganz.\n\nHOOK: \"Anna postet heimlich meine Fotos – jetzt schlage ich zurück!\"\n\nKONFLIKT: Lena vs. Anna – Lena will Rache für die Verletzung ihrer Privatsphäre, Anna will Aufmerksamkeit und Anerkennung.\n\nHINWEISE:\n- Anna: \"Ich wünschte, die Leute würden mich mal so sehen.\"\n- Lena: \"Du postest meine Fotos, aber wer sieht dich schon?\"\n\nFALSCHE_FAEHRTE: Jonas scheint die Situation anzuheizen, als ob er der Drahtzieher wäre.\n\nESKALATION: Lena postet ein Foto von Anna in einer peinlichen Situation, das eigentlich Robin gemacht hat. Die Schule beginnt zu lachen.\n\nWENDUNG: Anna gesteht, dass sie Lenas Fotos nur gepostet hat, weil sie sich unsichtbar fühlte.\n\nAUFLOESUNG: Anna: \"Ich hab deine Fotos gepostet, weil ich mich unsichtbar fühle. Es tut mir leid.\"\n\nENDE: Lena entschuldigt sich für ihr eigenes Handeln und die beiden versprechen, offener miteinander zu reden.\n\nSTIMMUNG: emotional|spannung\n\nORTE: jugendzimmer|schulhof",
+ "versuch": 1,
+ "dauer_s": 2170.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 190.6,
+  "plan_s": 384.7,
+  "dialog_s": 614.1,
+  "lektorat_s": 550.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "3398e9d35c",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.17,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 136 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Anna postet heimlich meine Fotos – jetzt schlage ich zurück!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist schwach und gibt keine klare Vorstellung davon, was passieren wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Leute, bitte nicht. Das endet nur im Chaos.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird nicht ausreichend entwickelt und es gibt keine echte Anspannung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Wer hat schon mal heimlich Fotos von Freunden gepostet? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und es gibt keine Pointe oder Entscheidung, die nachwirkt.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Anna hat Nex' Fotos heimlich gepostet, was zu einem Konflikt mit Lena führt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist Anna?",
+     "Was ist der Hintergrund des Konflikts zwischen Anna und Lena?",
+     "Was hat Jonas mit der Situation zu tun?"
+    ]
+   },
+   "zusammenfassung": "Nex' Fotos werden von Anna heimlich gepostet, was zu einem Konflikt mit Lena führt. Jonas macht dabei freche Sprüche und Robin versucht, die Situation zu beruhigen. Am Ende wird das Missverständnis aufgeklärt und alle sind wieder normal.",
+   "anweisungen": [
+    "Bearbeite die Einleitung, um eine klarere Vorstellung davon zu geben, was passieren wird.",
+    "Entwickle den Konflikt weiter, um mehr Anspannung zu schaffen.",
+    "Füge eine Pointe oder Entscheidung am Ende hinzu, die nachwirkt.",
+    "Kläre die offenen Fragen im Text, um die Geschichte verständlicher zu machen.",
+    "Verwende mehr Slang oder eine Sprache, die echter für 16- bis 18-Jährige klingt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 388.2
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 3.41,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 136 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Anna postet heimlich meine Fotos",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu passiv und wenig aufregend. Es fehlt ein Gefühl von Dringlichkeit oder Neugier.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "zitat": "Haha, das wird episch.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar ist klischeehaft und wenig originell. Er trägt nicht zur Geschichte bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "zitat": "Wallah, das ist der beste Shit ever.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Es ist schwer zu glauben, dass Teenager so sprechen würden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "zitat": "Das bringt doch nichts.",
+     "kriterium": "figuren",
+     "problem": "Robins Reaktion ist passiv und wenig überzeugend. Er scheint nicht wirklich besorgt zu sein, obwohl er sich 'nervoes' fühlt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Wallah, das war mal ein Drama.",
+     "kriterium": "dialog",
+     "problem": "Wiederholter, unnatürlicher Slang. Der Kommentar ist redundant und trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Cool, ich geh dann mal.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich und lässt den Zuschauer mit Fragen zurück.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Haha, ihr seid ja süß.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Kommentar ist spöttisch und unangebracht, ohne dass eine Auflösung des Konflikts stattfindet. Es wirkt unsympathisch.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Anna hat heimlich Fotos von ihren Freunden gepostet, was zu einem Streit führt.",
+    "wer_ist_verantwortlich": "Anna hat die Fotos gepostet, Jonas schürt das Drama.",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Anna die Fotos gepostet?",
+     "Was genau hat Lena gesehen?",
+     "Was ist das 'Drama', auf das Jonas anspielt?",
+     "Warum sind die Freunde plötzlich wieder 'normal'?"
+    ]
+   },
+   "zusammenfassung": "Anna hat heimlich Fotos von ihren Freunden gepostet, was zu einer Konfrontation führt. Jonas schürt das Drama, während Robin versucht, die Situation zu beruhigen. Am Ende scheinen alle wieder normal zu sein, aber Jonas macht einen spöttischen Kommentar.",
+   "anweisungen": [
+    "Zeile 0: Ersetze die passive Eröffnung durch eine direktere und spannendere Aussage, z.B. 'Ich habe einen Fehler gemacht. Anna hat meine Fotos gepostet.'",
+    "Zeile 6 & 14: Entferne den Slang 'Wallah' und finde natürlichere Formulierungen für Jonas' Kommentare.",
+    "Zeile 9: Gib Robin eine aktivere Rolle. Lass ihn versuchen, die Situation zu deeskalieren, anstatt nur nervös zu sein.",
+    "Zeile 15: Entwickle das Ende weiter. Lass die Freunde eine Lösung finden oder zumindest einen Schritt in Richtung Versöhnung machen.",
+    "Zeile 16: Überdenke Jonas' letzten Kommentar. Er sollte nicht spöttisch sein, sondern eher einen Hauch von Humor oder Einsicht zeigen.",
+    "Füge eine Zeile hinzu, die Annas Motiv für das Posten der Fotos andeutet (oder enthüllt). Dies würde der Geschichte mehr Tiefe verleihen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 575.8
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.0,
+   "dialog": 4.5,
+   "wendung": 2.5,
+   "ende": 2.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 3.79,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.17,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 136 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Anna postet heimlich meine Fotos – jetzt schlage ich zurück!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist schwach und gibt keine klare Vorstellung davon, was passieren wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Leute, bitte nicht. Das endet nur im Chaos.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt wird nicht ausreichend entwickelt und es gibt keine echte Anspannung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Wer hat schon mal heimlich Fotos von Freunden gepostet? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und es gibt keine Pointe oder Entscheidung, die nachwirkt.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Anna hat Nex' Fotos heimlich gepostet, was zu einem Konflikt mit Lena führt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist Anna?",
+      "Was ist der Hintergrund des Konflikts zwischen Anna und Lena?",
+      "Was hat Jonas mit der Situation zu tun?"
+     ]
+    },
+    "zusammenfassung": "Nex' Fotos werden von Anna heimlich gepostet, was zu einem Konflikt mit Lena führt. Jonas macht dabei freche Sprüche und Robin versucht, die Situation zu beruhigen. Am Ende wird das Missverständnis aufgeklärt und alle sind wieder normal.",
+    "anweisungen": [
+     "Bearbeite die Einleitung, um eine klarere Vorstellung davon zu geben, was passieren wird.",
+     "Entwickle den Konflikt weiter, um mehr Anspannung zu schaffen.",
+     "Füge eine Pointe oder Entscheidung am Ende hinzu, die nachwirkt.",
+     "Kläre die offenen Fragen im Text, um die Geschichte verständlicher zu machen.",
+     "Verwende mehr Slang oder eine Sprache, die echter für 16- bis 18-Jährige klingt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 388.2
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 3.41,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 136 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Anna postet heimlich meine Fotos",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu passiv und wenig aufregend. Es fehlt ein Gefühl von Dringlichkeit oder Neugier.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "zitat": "Haha, das wird episch.",
+      "kriterium": "dialog",
+      "problem": "Der Kommentar ist klischeehaft und wenig originell. Er trägt nicht zur Geschichte bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "zitat": "Wallah, das ist der beste Shit ever.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Es ist schwer zu glauben, dass Teenager so sprechen würden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "zitat": "Das bringt doch nichts.",
+      "kriterium": "figuren",
+      "problem": "Robins Reaktion ist passiv und wenig überzeugend. Er scheint nicht wirklich besorgt zu sein, obwohl er sich 'nervoes' fühlt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Wallah, das war mal ein Drama.",
+      "kriterium": "dialog",
+      "problem": "Wiederholter, unnatürlicher Slang. Der Kommentar ist redundant und trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Cool, ich geh dann mal.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich und lässt den Zuschauer mit Fragen zurück.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Haha, ihr seid ja süß.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Kommentar ist spöttisch und unangebracht, ohne dass eine Auflösung des Konflikts stattfindet. Es wirkt unsympathisch.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Anna hat heimlich Fotos von ihren Freunden gepostet, was zu einem Streit führt.",
+     "wer_ist_verantwortlich": "Anna hat die Fotos gepostet, Jonas schürt das Drama.",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Anna die Fotos gepostet?",
+      "Was genau hat Lena gesehen?",
+      "Was ist das 'Drama', auf das Jonas anspielt?",
+      "Warum sind die Freunde plötzlich wieder 'normal'?"
+     ]
+    },
+    "zusammenfassung": "Anna hat heimlich Fotos von ihren Freunden gepostet, was zu einer Konfrontation führt. Jonas schürt das Drama, während Robin versucht, die Situation zu beruhigen. Am Ende scheinen alle wieder normal zu sein, aber Jonas macht einen spöttischen Kommentar.",
+    "anweisungen": [
+     "Zeile 0: Ersetze die passive Eröffnung durch eine direktere und spannendere Aussage, z.B. 'Ich habe einen Fehler gemacht. Anna hat meine Fotos gepostet.'",
+     "Zeile 6 & 14: Entferne den Slang 'Wallah' und finde natürlichere Formulierungen für Jonas' Kommentare.",
+     "Zeile 9: Gib Robin eine aktivere Rolle. Lass ihn versuchen, die Situation zu deeskalieren, anstatt nur nervös zu sein.",
+     "Zeile 15: Entwickle das Ende weiter. Lass die Freunde eine Lösung finden oder zumindest einen Schritt in Richtung Versöhnung machen.",
+     "Zeile 16: Überdenke Jonas' letzten Kommentar. Er sollte nicht spöttisch sein, sondern eher einen Hauch von Humor oder Einsicht zeigen.",
+     "Füge eine Zeile hinzu, die Annas Motiv für das Posten der Fotos andeutet (oder enthüllt). Dies würde der Geschichte mehr Tiefe verleihen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 575.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.17",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.41",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 136 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Anna postet heimlich meine Fotos – jetzt schlage ich zurück!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist schwach und gibt keine klare Vorstellung davon, was passieren wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Leute, bitte nicht. Das endet nur im Chaos.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird nicht ausreichend entwickelt und es gibt keine echte Anspannung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Wer hat schon mal heimlich Fotos von Freunden gepostet? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und es gibt keine Pointe oder Entscheidung, die nachwirkt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Anna postet heimlich meine Fotos",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu passiv und wenig aufregend. Es fehlt ein Gefühl von Dringlichkeit oder Neugier.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "zitat": "Haha, das wird episch.",
+    "kriterium": "dialog",
+    "problem": "Der Kommentar ist klischeehaft und wenig originell. Er trägt nicht zur Geschichte bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "zitat": "Wallah, das ist der beste Shit ever.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Es ist schwer zu glauben, dass Teenager so sprechen würden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "zitat": "Das bringt doch nichts.",
+    "kriterium": "figuren",
+    "problem": "Robins Reaktion ist passiv und wenig überzeugend. Er scheint nicht wirklich besorgt zu sein, obwohl er sich 'nervoes' fühlt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Wallah, das war mal ein Drama.",
+    "kriterium": "dialog",
+    "problem": "Wiederholter, unnatürlicher Slang. Der Kommentar ist redundant und trägt nicht zur Handlung bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Cool, ich geh dann mal.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich und lässt den Zuschauer mit Fragen zurück.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Haha, ihr seid ja süß.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Kommentar ist spöttisch und unangebracht, ohne dass eine Auflösung des Konflikts stattfindet. Es wirkt unsympathisch.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Anna hat heimlich Fotos von ihren Freunden gepostet, was zu einem Streit führt.",
+   "wer_ist_verantwortlich": "Anna hat die Fotos gepostet, Jonas schürt das Drama.",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Anna die Fotos gepostet?",
+    "Was genau hat Lena gesehen?",
+    "Was ist das 'Drama', auf das Jonas anspielt?",
+    "Warum sind die Freunde plötzlich wieder 'normal'?"
+   ]
+  },
+  "zusammenfassung": "Anna hat heimlich Fotos von ihren Freunden gepostet, was zu einer Konfrontation führt. Jonas schürt das Drama, während Robin versucht, die Situation zu beruhigen. Am Ende scheinen alle wieder normal zu sein, aber Jonas macht einen spöttischen Kommentar.",
+  "anweisungen": [
+   "Bearbeite die Einleitung, um eine klarere Vorstellung davon zu geben, was passieren wird.",
+   "Entwickle den Konflikt weiter, um mehr Anspannung zu schaffen.",
+   "Füge eine Pointe oder Entscheidung am Ende hinzu, die nachwirkt.",
+   "Kläre die offenen Fragen im Text, um die Geschichte verständlicher zu machen.",
+   "Verwende mehr Slang oder eine Sprache, die echter für 16- bis 18-Jährige klingt.",
+   "Zeile 0: Ersetze die passive Eröffnung durch eine direktere und spannendere Aussage, z.B. 'Ich habe einen Fehler gemacht. Anna hat meine Fotos gepostet.'",
+   "Zeile 6 & 14: Entferne den Slang 'Wallah' und finde natürlichere Formulierungen für Jonas' Kommentare.",
+   "Zeile 9: Gib Robin eine aktivere Rolle. Lass ihn versuchen, die Situation zu deeskalieren, anstatt nur nervös zu sein.",
+   "Zeile 15: Entwickle das Ende weiter. Lass die Freunde eine Lösung finden oder zumindest einen Schritt in Richtung Versöhnung machen.",
+   "Zeile 16: Überdenke Jonas' letzten Kommentar. Er sollte nicht spöttisch sein, sondern eher einen Hauch von Humor oder Einsicht zeigen.",
+   "Füge eine Zeile hinzu, die Annas Motiv für das Posten der Fotos andeutet (oder enthüllt). Dies würde der Geschichte mehr Tiefe verleihen."
+  ]
+ },
+ "werkstatt_lauf": "19"
+}

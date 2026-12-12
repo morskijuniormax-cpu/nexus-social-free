@@ -1,0 +1,797 @@
+{
+ "saetze": [
+  "Mia verbringt plötzlich jede freie Minute mit ihrem neuen Nachbarn.",
+  "Mia, du bist ständig bei ihm. Was ist da los?",
+  "Kiki, ich kann jetzt nicht. Ich hab was Wichtiges vor.",
+  "Leute, ich muss los. Hab noch Training. Passt ihr allein auf euch auf?",
+  "Mia, du verheimlichst doch was. Ich seh's dir an.",
+  "Kiki, bitte, es ist nicht, was du denkst.",
+  "Ich muss wissen, was du vor mir verbirgst.",
+  "Hey, du bist ja heute auch hier. Komm doch rein.",
+  "Was macht ihr hier? Warum bist du so geheimnisvoll?",
+  "Kiki, es ist nichts Schlimmes. Ich schwöre.",
+  "Was ist hier los? Warum streitet ihr?",
+  "Mia verheimlicht was vor mir! Das verletzt mich.",
+  "Kiki, ich wollte dich nicht verletzen. Ich babysitte für den Nachbarn, um mir ein neues Skateboard zu kaufen.",
+  "Digga, das ist ja mal wild! Warum hast du nichts gesagt?",
+  "Mia, ich dachte, wir sind beste Freundinnen. Warum hast du mich ausgeschlossen?",
+  "Ich hatte Angst, du würdest mich ausfragen und ich könnte nicht genug babysitten. Das Skateboard ist mein Traum.",
+  "Ich hätte dich verstanden, Mia. Aber du hast mir nicht vertraut.",
+  "Es tut mir leid, Kiki. Ich wollte dich nicht verletzen.",
+  "Okay, ich verstehe. Aber versprich mir, beim nächsten Mal mit mir zu reden.",
+  "Versprochen. Ich werde es nicht wieder geheim halten.",
+  "Cool, dann können wir jetzt alle zusammen skateboarden gehen!",
+  "Kiki, ich hab was für dich.",
+  "Was ist das?",
+  "Ein neues Skateboard. Für dich. Als Entschuldigung.",
+  "Mia, das ist zu viel.",
+  "Nein, es ist genug. Du bist meine beste Freundin.",
+  "Danke, Mia. Ich liebe dich, Bruder.",
+  "Ich liebe dich auch.",
+  "Und du? Hättest du Mia verziehen?",
+  "Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "nex",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "aufgeregt",
+  "wütend",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Geheimnis",
+  "Babysitting",
+  "Skateboard",
+  "Freundschaft"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Eifersucht",
+  "#Skateboard",
+  "#Jugendgeschichten"
+ ],
+ "titel": "Mias Babysitting-Bombe",
+ "stimmung": "emotional",
+ "beschreibung": "Kiki ist eifersüchtig, weil Mia plötzlich viel Zeit mit ihrem neuen Nachbarn verbringt. Doch die Wahrheit ist überraschend – und die Freundschaft wird gestärkt.",
+ "pruef_fehler": [],
+ "woerter": 270,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Kiki ist eifersüchtig, weil Mia plötzlich viel Zeit mit ihrem neuen Nachbarn verbringt, doch die Wahrheit ist, dass sie heimlich für ihn babysittet, um sich ein neues Skateboard zu leisten.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Mia babysittet heimlich für ihren neuen Nachbarn, um sich ein neues Skateboard zu kaufen, und hat Kiki nichts davon erzählt, weil sie ihre Privatsphäre respektiert.\n\nMOTIVE:\n- Nex: Will Kiki und Mia wieder versöhnen, weil er Streit hasst.\n- Kiki: Will wissen, was Mia vor ihr verbirgt, und ist eifersüchtig, weil sie denkt, Mia vernachlässigt ihre Freundschaft.\n- Mia: Will sich ein neues Skateboard leisten und behält ihr Babysitting für sich, um nicht gedrängt zu werden.\n\nHOOK: \"Mia verbringt plötzlich jede freie Minute mit ihrem neuen Nachbarn.\"\n\nKONFLIKT: Kiki will wissen, was Mia vor ihr verbirgt, und Mia will ihr Geheimnis bewahren, um nicht unter Druck gesetzt zu werden. Kiki fürchtet, ihre Freundschaft zu Mia zu verlieren.\n\nHINWEISE:\n- Kiki: \"Du bist ständig bei ihm, aber ich sehe nie, was ihr da macht.\"\n- Mia: \"Ich kann nicht immer mit dir quatschen, Kiki. Ich habe auch andere Verpflichtungen.\"\n\nFALSCHE_FAEHRTE: Kiki verdächtigt Mia, sich in den Nachbarn verliebt zu haben, weil sie so viel Zeit mit ihm verbringt und geheimnisvoll tut.\n\nESKALATION: Kiki folgt Mia und sieht sie mit dem Nachbarn, der ein kleines Kind dabei hat. Sie denkt, Mia verheimlicht eine Romanze, und konfrontiert sie wütend.\n\nWENDUNG: Als Kiki Mia zur Rede stellt, stellt sich heraus, dass Mia eigentlich für den Nachbarn babysittet, um sich ein neues Skateboard zu kaufen.\n\nAUFLOESUNG: Mia: \"Ich wollte es dir sagen, Kiki, aber ich wusste nicht, wie du reagieren würdest.\"\n\nENDE: Kiki entschuldigt sich und bietet an, Mia beim nächsten Mal beim Babysitting zu helfen, damit sie schneller ihr Skateboard bekommt. Nex lacht und sagt: \"Endlich kein Streit mehr – jetzt können wir alle zusammen skateboarden gehen!\"\n\nSTIMMUNG: lustig|emotional\n\nORTE: wohnzimmer|hochhaus",
+ "id": "99d4e98806",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte, es ist nicht so, wie du denkst.“ / „Kiki, bitte, es ist nicht, was du denkst.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Kiki, bitte, es ist nicht so, wie du denkst.“ / „Kiki, bitte, es ist nicht, was du denkst.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 14,
+     "zitat": "Ich wollte es dir sagen, Kiki, aber ich wusste nicht, wie du reagieren würdest.",
+     "kriterium": "dialog",
+     "problem": "Mia gibt keine klare Erklärung für ihr Verhalten und klingt unaufrichtig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Du hättest mir vertrauen sollen, Mia. Das tut weh.",
+     "kriterium": "konflikt",
+     "problem": "Kiki reagiert übertrieben emotional auf Mias Geheimnis und es fehlt eine tiefere emotionale Verbindung zwischen den Figuren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 29,
+     "zitat": "Und du? Wärst du eifersüchtig gewesen?",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer bricht den Fluss der Geschichte ab und ist nicht Teil der eigentlichen Handlung.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Geheimnisse vor Kiki und verbringt viel Zeit mit ihrem neuen Nachbarn, ohne ihr zu sagen, dass sie für ihn babysittet.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte sich ein neues Skateboard kaufen und hatte Angst, dass Kiki sie ausfragen würde.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia verbringt viel Zeit mit ihrem neuen Nachbarn, was Kiki misstrauisch macht. Mia gibt zu, dass sie für den Nachbarn babysittet, um sich ein neues Skateboard zu kaufen. Kiki fühlt sich ausgeschlossen und ist traurig, aber am Ende versöhnen sie sich.",
+   "anweisungen": [
+    "In Zeile 14 sollte Mia eine klare und ehrliche Erklärung für ihr Verhalten geben.",
+    "In Zeile 22 sollte Kiki eine tiefere emotionale Verbindung zu Mia zeigen, um ihre Reaktion glaubwürdiger zu machen.",
+    "Entferne die Frage in Zeile 29, um den Fluss der Geschichte nicht zu unterbrechen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Entferne einige Füllsätze, um die Straffheit der Geschichte zu verbessern."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 399.3
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, bitte, es ist nicht so, wie du denkst.“ / „Kiki, bitte, es ist nicht, was du denkst.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Kiki, bitte, es ist nicht so, wie du denkst.“ / „Kiki, bitte, es ist nicht, was du denkst.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Mia, was läuft da",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Nex, halt dich da raus!",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion ist unmotiviert. Warum sollte Kiki ihn bitten, sich rauszuhalten?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Was ist los? Warum so",
+     "kriterium": "dialog",
+     "problem": "Wiederholende Frage, die wenig zur Handlung beiträgt. Nex wiederholt nur Kikis Frage.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Mia, du hast Geheimnisse vor mir!",
+     "kriterium": "dialog",
+     "problem": "Die Formulierung 'cringe' ist unpassend für den Kontext und wirkt aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Du hättest mir vertrauen sollen, Mia.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt ist zu schnell gelöst und oberflächlich. Kikis Reaktion wirkt übertrieben und wenig nuanciert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Ich hatte Angst, dass sie mich ausfragt",
+     "kriterium": "logik",
+     "problem": "Mias Begründung ist schwach. Sie hätte einfach mit Kiki reden können.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Was hättet ihr gemacht? Folg NEXUS",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist ein Standard-Outro, aber die Geschichte selbst endet abrupt. Es fehlt eine echte Pointe oder Reflexion.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki beobachtet Mia und ihren Nachbarn und vermutet, dass sie etwas verheimlichen.",
+    "wer_ist_verantwortlich": "Kiki hat die Beobachtung ausgelöst, Mia hat das Geheimnis (zunächst) verschwiegen.",
+    "motiv": "Mia wollte Kiki nicht ausfragen lassen und hat sich Sorgen gemacht, wie Kiki reagieren würde.",
+    "wendung": "Mia babysittet, um sich ein Skateboard zu kaufen, anstatt etwas Verbotenes zu tun.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia verbringt viel Zeit mit ihrem neuen Nachbarn, was bei ihrer Freundin Kiki Misstrauen weckt. Kiki spioniert Mia aus und entdeckt, dass Mia babysittet, um sich ein neues Skateboard zu kaufen. Nachdem die Missverständnisse ausgeräumt sind, versöhnen sich Mia und Kiki, und alle planen, zusammen zu skateboarden.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch natürlichere Sprache. Überdenke den Slang insgesamt.",
+    "Zeile 5: Gib Nex einen Grund, warum er sich raushalten soll (z.B. er hat gerade etwas Wichtiges zu tun).",
+    "Zeile 12: Lass Nex eine spezifischere Frage stellen, die über Kikis Frage hinausgeht.",
+    "Zeile 13: Ersetze 'cringe' durch eine passendere Beschreibung von Kikis Gefühl (z.B. 'Das verletzt mich').",
+    "Zeile 22: Gib Kikis Reaktion mehr Tiefe. Lass sie ihre Gefühle besser erklären.",
+    "Zeile 25: Gib Mia eine stärkere Begründung für ihr Schweigen, die über Angst vor Fragen hinausgeht.",
+    "Zeile 30: Ersetze das Outro durch eine kurze, wirkungsvolle Szene, die die Versöhnung von Mia und Kiki zeigt oder eine Andeutung für zukünftige Abenteuer gibt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 580.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "gesamt": 6.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Was ist hier los? Warum streitet ihr?",
+     "kriterium": "dialog",
+     "problem": "Nex' Frage klingt zu neutral, um den Konflikt zwischen Kiki und Mia zu unterstreichen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Ich hätte dich verstanden, Mia. Aber du hast mir nicht vertraut.",
+     "kriterium": "figuren",
+     "problem": "Kiki klingt zu nachgiebig, nachdem sie sich so aufgeregt hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Mia, das ist zu viel.",
+     "kriterium": "dialog",
+     "problem": "Kiki reagiert zu bescheiden auf das Geschenk von Mia.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Kiki angelogen und sie hat es herausgefunden.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte ein neues Skateboard und hatte Angst, dass Kiki sie davon abhalten würde.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia verheimlicht ihrer besten Freundin Kiki, dass sie für den Nachbarn babysittet, um sich ein neues Skateboard zu kaufen. Als Kiki es herausfindet, fühlt sie sich verletzt und Mia muss sich entschuldigen. Am Ende versöhnen sie sich und Mia schenkt Kiki auch ein Skateboard.",
+   "anweisungen": [
+    "In Zeile 11 sollte Nex' Frage dringlicher formuliert werden, um den Konflikt zwischen Kiki und Mia zu betonen.",
+    "In Zeile 17 sollte Kiki ihre Enttäuschung über Mias Lüge stärker zum Ausdruck bringen, bevor sie ihr vergibt.",
+    "In Zeile 24 sollte Kiki ihre Dankbarkeit und Freude über das Geschenk von Mia stärker zeigen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 365.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.41,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Mia, du bist ständig bei ihm.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und unnatürlich. Es klingt wie eine Anklage, nicht wie ein Gespräch zwischen Freundinnen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Kiki, bitte, es ist nicht, was du denkst.",
+     "Kriterium": "dialog",
+     "problem": "Diese Zeile ist eine Klischee und vermeidet es, das Problem direkt anzusprechen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Digga, das ist ja mal wild!",
+     "Kriterium": "dialog",
+     "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zum Rest des Dialogs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich hatte Angst, du würdest mich ausfragen.",
+     "Kriterium": "figuren",
+     "problem": "Mias Angst wirkt unplausibel. Warum sollte Kiki sie ausfragen, wenn sie weiß, dass Mia sich ein Skateboard wünscht?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Ein neues Skateboard. Für dich.",
+     "Kriterium": "ende",
+     "problem": "Die Lösung ist zu einfach und kitschig. Ein Skateboard als Entschädigung für einen Vertrauensbruch ist nicht überzeugend.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Ich liebe dich, Bruder.",
+     "Kriterium": "dialog",
+     "problem": "Die Formulierung 'Ich liebe dich, Bruder' wirkt unnatürlich und distanziert, besonders nach der Versöhnung.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia verbringt viel Zeit mit ihrem Nachbarn, was zu einem Streit mit ihrer Freundin Kiki führt.",
+    "wer_ist_verantwortlich": "Mia hat die Situation ausgelöst, indem sie Kiki nicht in ihre Pläne einbezogen hat.",
+    "motiv": "Mia wollte Kiki nicht verletzen, hatte aber Angst, dass Kiki sie wegen des Babysitting-Jobs ausfragen würde, um sich das Skateboard zu kaufen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist der Nachbar und warum muss Mia für ihn babysitten?",
+     "Warum ist es so wichtig, dass Mia sich ein neues Skateboard kauft?"
+    ]
+   },
+   "zusammenfassung": "Mia verbringt viel Zeit mit ihrem neuen Nachbarn, was bei ihrer Freundin Kiki Eifersucht auslöst. Mia gesteht, dass sie für ein neues Skateboard babysittet und Kiki ausgeschlossen hat. Nachdem Mia Kiki ein neues Skateboard schenkt, versöhnen sich die beiden und planen, gemeinsam zu fahren.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog. Lass Kiki ihre Sorge subtiler ausdrücken, z.B. 'Du verbringst echt viel Zeit dort. Alles okay?', um den Konflikt natürlicher zu gestalten.",
+    "Zeile 6: Vermeide Klischees. Lass Mia ehrlich sagen, warum sie Kiki nicht einbezogen hat, anstatt eine vage Aussage zu treffen.",
+    "Zeile 13: Entferne 'Digga'. Der Ausdruck passt nicht zum Ton der Geschichte.",
+    "Zeile 16: Überarbeite Mias Motiv. Gib Kiki einen Grund, Mia ausfragen zu wollen, z.B. weil sie befürchtet, Mia würde etwas Illegales tun.",
+    "Zeile 24: Finde eine andere Lösung als das Skateboard. Vielleicht kann Mia Kiki in ihre Babysitting-Pläne einbeziehen oder ihr etwas anderes schenken, das ihre Freundschaft symbolisiert.",
+    "Zeile 27: Ersetze 'Ich liebe dich, Bruder' durch eine natürlichere Formulierung, z.B. 'Ich bin froh, dass wir wieder cool sind.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 538.7
+  }
+ ],
+ "dauer_s": 1729.2,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 141.8,
+  "plan_s": 395.5,
+  "dialog_s": 561.9,
+  "lektorat_s": 495.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 882.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 5.0,
+   "straffheit": 7.0
+  },
+  "gesamt": 5.24,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 7,
+     "straffheit": 8
+    },
+    "gesamt": 6.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 7,
+     "straffheit": 8
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Was ist hier los? Warum streitet ihr?",
+      "kriterium": "dialog",
+      "problem": "Nex' Frage klingt zu neutral, um den Konflikt zwischen Kiki und Mia zu unterstreichen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Ich hätte dich verstanden, Mia. Aber du hast mir nicht vertraut.",
+      "kriterium": "figuren",
+      "problem": "Kiki klingt zu nachgiebig, nachdem sie sich so aufgeregt hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Mia, das ist zu viel.",
+      "kriterium": "dialog",
+      "problem": "Kiki reagiert zu bescheiden auf das Geschenk von Mia.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Kiki angelogen und sie hat es herausgefunden.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte ein neues Skateboard und hatte Angst, dass Kiki sie davon abhalten würde.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia verheimlicht ihrer besten Freundin Kiki, dass sie für den Nachbarn babysittet, um sich ein neues Skateboard zu kaufen. Als Kiki es herausfindet, fühlt sie sich verletzt und Mia muss sich entschuldigen. Am Ende versöhnen sie sich und Mia schenkt Kiki auch ein Skateboard.",
+    "anweisungen": [
+     "In Zeile 11 sollte Nex' Frage dringlicher formuliert werden, um den Konflikt zwischen Kiki und Mia zu betonen.",
+     "In Zeile 17 sollte Kiki ihre Enttäuschung über Mias Lüge stärker zum Ausdruck bringen, bevor sie ihr vergibt.",
+     "In Zeile 24 sollte Kiki ihre Dankbarkeit und Freude über das Geschenk von Mia stärker zeigen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 365.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.41,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Mia, du bist ständig bei ihm.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und unnatürlich. Es klingt wie eine Anklage, nicht wie ein Gespräch zwischen Freundinnen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Kiki, bitte, es ist nicht, was du denkst.",
+      "Kriterium": "dialog",
+      "problem": "Diese Zeile ist eine Klischee und vermeidet es, das Problem direkt anzusprechen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Digga, das ist ja mal wild!",
+      "Kriterium": "dialog",
+      "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zum Rest des Dialogs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich hatte Angst, du würdest mich ausfragen.",
+      "Kriterium": "figuren",
+      "problem": "Mias Angst wirkt unplausibel. Warum sollte Kiki sie ausfragen, wenn sie weiß, dass Mia sich ein Skateboard wünscht?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Ein neues Skateboard. Für dich.",
+      "Kriterium": "ende",
+      "problem": "Die Lösung ist zu einfach und kitschig. Ein Skateboard als Entschädigung für einen Vertrauensbruch ist nicht überzeugend.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Ich liebe dich, Bruder.",
+      "Kriterium": "dialog",
+      "problem": "Die Formulierung 'Ich liebe dich, Bruder' wirkt unnatürlich und distanziert, besonders nach der Versöhnung.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia verbringt viel Zeit mit ihrem Nachbarn, was zu einem Streit mit ihrer Freundin Kiki führt.",
+     "wer_ist_verantwortlich": "Mia hat die Situation ausgelöst, indem sie Kiki nicht in ihre Pläne einbezogen hat.",
+     "motiv": "Mia wollte Kiki nicht verletzen, hatte aber Angst, dass Kiki sie wegen des Babysitting-Jobs ausfragen würde, um sich das Skateboard zu kaufen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist der Nachbar und warum muss Mia für ihn babysitten?",
+      "Warum ist es so wichtig, dass Mia sich ein neues Skateboard kauft?"
+     ]
+    },
+    "zusammenfassung": "Mia verbringt viel Zeit mit ihrem neuen Nachbarn, was bei ihrer Freundin Kiki Eifersucht auslöst. Mia gesteht, dass sie für ein neues Skateboard babysittet und Kiki ausgeschlossen hat. Nachdem Mia Kiki ein neues Skateboard schenkt, versöhnen sich die beiden und planen, gemeinsam zu fahren.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog. Lass Kiki ihre Sorge subtiler ausdrücken, z.B. 'Du verbringst echt viel Zeit dort. Alles okay?', um den Konflikt natürlicher zu gestalten.",
+     "Zeile 6: Vermeide Klischees. Lass Mia ehrlich sagen, warum sie Kiki nicht einbezogen hat, anstatt eine vage Aussage zu treffen.",
+     "Zeile 13: Entferne 'Digga'. Der Ausdruck passt nicht zum Ton der Geschichte.",
+     "Zeile 16: Überarbeite Mias Motiv. Gib Kiki einen Grund, Mia ausfragen zu wollen, z.B. weil sie befürchtet, Mia würde etwas Illegales tun.",
+     "Zeile 24: Finde eine andere Lösung als das Skateboard. Vielleicht kann Mia Kiki in ihre Babysitting-Pläne einbeziehen oder ihr etwas anderes schenken, das ihre Freundschaft symbolisiert.",
+     "Zeile 27: Ersetze 'Ich liebe dich, Bruder' durch eine natürlichere Formulierung, z.B. 'Ich bin froh, dass wir wieder cool sind.'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 538.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.41"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Was ist hier los? Warum streitet ihr?",
+    "kriterium": "dialog",
+    "problem": "Nex' Frage klingt zu neutral, um den Konflikt zwischen Kiki und Mia zu unterstreichen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Ich hätte dich verstanden, Mia. Aber du hast mir nicht vertraut.",
+    "kriterium": "figuren",
+    "problem": "Kiki klingt zu nachgiebig, nachdem sie sich so aufgeregt hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Mia, das ist zu viel.",
+    "kriterium": "dialog",
+    "problem": "Kiki reagiert zu bescheiden auf das Geschenk von Mia.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Mia, du bist ständig bei ihm.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und unnatürlich. Es klingt wie eine Anklage, nicht wie ein Gespräch zwischen Freundinnen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Kiki, bitte, es ist nicht, was du denkst.",
+    "Kriterium": "dialog",
+    "problem": "Diese Zeile ist eine Klischee und vermeidet es, das Problem direkt anzusprechen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Digga, das ist ja mal wild!",
+    "Kriterium": "dialog",
+    "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zum Rest des Dialogs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ich hatte Angst, du würdest mich ausfragen.",
+    "Kriterium": "figuren",
+    "problem": "Mias Angst wirkt unplausibel. Warum sollte Kiki sie ausfragen, wenn sie weiß, dass Mia sich ein Skateboard wünscht?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Ein neues Skateboard. Für dich.",
+    "Kriterium": "ende",
+    "problem": "Die Lösung ist zu einfach und kitschig. Ein Skateboard als Entschädigung für einen Vertrauensbruch ist nicht überzeugend.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Ich liebe dich, Bruder.",
+    "Kriterium": "dialog",
+    "problem": "Die Formulierung 'Ich liebe dich, Bruder' wirkt unnatürlich und distanziert, besonders nach der Versöhnung.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia verbringt viel Zeit mit ihrem Nachbarn, was zu einem Streit mit ihrer Freundin Kiki führt.",
+   "wer_ist_verantwortlich": "Mia hat die Situation ausgelöst, indem sie Kiki nicht in ihre Pläne einbezogen hat.",
+   "motiv": "Mia wollte Kiki nicht verletzen, hatte aber Angst, dass Kiki sie wegen des Babysitting-Jobs ausfragen würde, um sich das Skateboard zu kaufen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer ist der Nachbar und warum muss Mia für ihn babysitten?",
+    "Warum ist es so wichtig, dass Mia sich ein neues Skateboard kauft?"
+   ]
+  },
+  "zusammenfassung": "Mia verbringt viel Zeit mit ihrem neuen Nachbarn, was bei ihrer Freundin Kiki Eifersucht auslöst. Mia gesteht, dass sie für ein neues Skateboard babysittet und Kiki ausgeschlossen hat. Nachdem Mia Kiki ein neues Skateboard schenkt, versöhnen sich die beiden und planen, gemeinsam zu fahren.",
+  "anweisungen": [
+   "In Zeile 11 sollte Nex' Frage dringlicher formuliert werden, um den Konflikt zwischen Kiki und Mia zu betonen.",
+   "In Zeile 17 sollte Kiki ihre Enttäuschung über Mias Lüge stärker zum Ausdruck bringen, bevor sie ihr vergibt.",
+   "In Zeile 24 sollte Kiki ihre Dankbarkeit und Freude über das Geschenk von Mia stärker zeigen.",
+   "Zeile 2: Überarbeite den Dialog. Lass Kiki ihre Sorge subtiler ausdrücken, z.B. 'Du verbringst echt viel Zeit dort. Alles okay?', um den Konflikt natürlicher zu gestalten.",
+   "Zeile 6: Vermeide Klischees. Lass Mia ehrlich sagen, warum sie Kiki nicht einbezogen hat, anstatt eine vage Aussage zu treffen.",
+   "Zeile 13: Entferne 'Digga'. Der Ausdruck passt nicht zum Ton der Geschichte.",
+   "Zeile 16: Überarbeite Mias Motiv. Gib Kiki einen Grund, Mia ausfragen zu wollen, z.B. weil sie befürchtet, Mia würde etwas Illegales tun.",
+   "Zeile 24: Finde eine andere Lösung als das Skateboard. Vielleicht kann Mia Kiki in ihre Babysitting-Pläne einbeziehen oder ihr etwas anderes schenken, das ihre Freundschaft symbolisiert.",
+   "Zeile 27: Ersetze 'Ich liebe dich, Bruder' durch eine natürlichere Formulierung, z.B. 'Ich bin froh, dass wir wieder cool sind.'"
+  ]
+ },
+ "werkstatt_lauf": "19"
+}

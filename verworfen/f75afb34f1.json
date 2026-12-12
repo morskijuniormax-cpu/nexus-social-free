@@ -1,0 +1,656 @@
+{
+ "saetze": [
+  "Lena hat 200 Euro gefunden – und weiß genau, wem sie gehören.",
+  "Wild! Was machst du damit?",
+  "Cringe.",
+  "Ich habe gehört, Tom sammelt immer Geld für irgendwas.",
+  "Alle, Tom sammelt Geld für Obdachlose! Wild!",
+  "Endlich mal was Gutes.",
+  "Was? Nein, du kannst ihn nicht gewinnen lassen!",
+  "Digga, bitte.",
+  "Das ist so krank! Du gibst ihm das Geld?",
+  "Okay, okay. Aber ich finde das total unfair.",
+  "Wild.",
+  "Ich kann nicht glauben, dass du ihm das Geld gibst.",
+  "Okay, okay. Aber ich finde es trotzdem unfair.",
+  "Digga, bitte.",
+  "Was wird die Klasse als Nächstes machen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "lea",
+  "kiki",
+  "lea",
+  "lea",
+  "kiki",
+  "lea",
+  "kiki",
+  "lea",
+  "lea",
+  "kiki",
+  "lea",
+  "lea",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geldbeutel",
+  "Spendenaktion",
+  "Rivalität",
+  "Entschuldigung",
+  "Obdachlose"
+ ],
+ "hashtags": [
+  "#Geld",
+  "#Entscheidung",
+  "#Rivalität",
+  "#Spendenaktion",
+  "#Entschuldigung",
+  "#Obdachlose",
+  "#Schulhof",
+  "#Klassenzimmer"
+ ],
+ "titel": "Geld oder Gewissen?",
+ "stimmung": "emotional",
+ "beschreibung": "Lena findet Toms Geldbeutel und muss eine schwere Entscheidung treffen. Wird sie das Geld behalten oder die richtige Wahl treffen?",
+ "pruef_fehler": [
+  "zu kurz: 98 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 98,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "kiki"
+ ],
+ "idee": "Lena findet einen verlorenen Geldbeutel mit 200 Euro und erkennt ihn als den ihres rivalisierenden Mitschülers Tom, der sie immer ärgert; sie muss entscheiden, ob sie das Geld abgibt oder behält, bis sie erfährt, dass er es für eine Spendenaktion gesammelt hat.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "**WAHRHEIT:** Tom hat das Geld für eine Spendenaktion für obdachlose Jugendliche gesammelt, was Lena nicht wusste. Er ärgert sie nur, weil er unsicher ist und Aufmerksamkeit sucht.\n\n**MOTIVE:**\n- **Lena:** Will Tom eins auswischen, weil er sie immer ärgert.\n- **Tom:** Sammelt Geld für Obdachlose, ist unsicher und sucht Aufmerksamkeit.\n- **Lea:** Will den Klatsch verbreiten und die Situation dramatisieren.\n- **Kiki:** Durchschaut alle, sagt aber nichts, weil es ihr Spaß macht, die anderen zappeln zu sehen.\n\n**HOOK:** \"Lena hat 200 Euro gefunden – und weiß genau, wem sie gehören.\"\n\n**KONFLIKT:** Lena will das Geld behalten, um Tom zu ärgern, während Tom das Geld dringend für seine Spendenaktion braucht. Für Lena steht ihr Stolz auf dem Spiel, für Tom die Chance, etwas Gutes zu tun.\n\n**HINWEISE:**\n1. Tom sagt: \"Das Geld ist wichtig, Lena. Bitte gib es mir zurück.\"\n2. Lea erwähnt: \"Ich habe gehört, Tom sammelt immer Geld für irgendwas.\"\n\n**FALSCHE_FAEHRTE:** Lena denkt, Tom hat das Geld gestohlen oder für etwas Illegales gespart.\n\n**ESKALATION:** Lena verweigert die Rückgabe, Tom wird verzweifelt und bittet sie öffentlich in der Schule um das Geld. Die ganze Klasse beginnt zu diskutieren und zu lachen.\n\n**WENDUNG:** Lena findet heraus, dass Tom das Geld für eine Spendenaktion gesammelt hat, als sie zufällig ein Plakat in der Schule sieht.\n\n**AUFLOESUNG:** Tom erklärt: \"Ich sammle seit Wochen für obdachlose Jugendliche. Das Geld ist für sie, nicht für mich.\"\n\n**ENDE:** Lena gibt Tom das Geld zurück und entschuldigt sich. Tom ist gerührt, und die Klasse applaudiert. Kiki kommentiert trocken: \"Endlich mal was Gutes.\" (Cliffhanger: Was wird die Klasse als Nächstes machen?)\n\n**STIMMUNG:** emotional\n\n**ORTE:** schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1666.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 151.0,
+  "plan_s": 374.0,
+  "dialog_s": 464.7,
+  "lektorat_s": 371.4,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "f75afb34f1",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 98 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„wild“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Ich habe gehört, Tom sammelt immer Geld für irgendwas.",
+     "kriterium": "dialog",
+     "problem": "Lea übertreibt maßlos und verbreitet Gerüchte, aber hier ist es unklar, was sie gehört hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Alle, Tom sammelt Geld für Obdachlose! Wild!",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Lea so schnell herausgefunden hat, wofür Tom das Geld sammelt.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 11,
+     "zitat": "Wild.",
+     "kriterium": "dialog",
+     "problem": "Kiki antwortet sehr knapp und unklar, was den Dialog abschließt.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena hat Geld gefunden und gibt es an Tom weiter.",
+    "wer_ist_verantwortlich": "Lena",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lena findet 200 Euro und gibt sie an Tom weiter, der Geld für Obdachlose sammelt. Lea findet das unfair und diskutiert mit Kiki darüber.",
+   "anweisungen": [
+    "Klarstellen, warum Lena das Geld an Tom gibt.",
+    "Erklären, wie Lea so schnell herausgefunden hat, wofür Tom das Geld sammelt.",
+    "Kiki sollte eine klarere Antwort geben, um den Dialog abschließend zu gestalten.",
+    "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+    "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 258.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 2,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 3.68,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 98 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„wild“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lena hat 200 Euro gefunden",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Lea das Geld gefunden hat und warum sie denkt, es gehört jemand anderem.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "zitat": "Ich habe gehört, Tom sammelt immer Geld",
+     "kriterium": "logik",
+     "problem": "Die Information, dass Tom Geld sammelt, kommt ohne Vorwarnung. Es ist unklar, wo Lea das her hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Alle, Tom sammelt Geld für Obdachlose!",
+     "kriterium": "dialog",
+     "problem": "Leas Ausruf wirkt übertrieben und unnatürlich. Der Satz ist zu lang und holprig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Das ist so krank!",
+     "kriterium": "dialog",
+     "problem": "Leas Ausdruck ist unpassend und wirkt gezwungen. Es ist kein natürlicher Slang.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Ich kann nicht glauben, dass du ihm das Geld gibst.",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile wird in Zeile 13 wiederholt, was die Geschichte unnötig in die Länge zieht.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 3,
+     "zitat": "Cringe.",
+     "kriterium": "figuren",
+     "problem": "Kikis Kommentar ist unmotiviert und trägt nicht zur Handlung bei. Es wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Digga, bitte.",
+     "kriterium": "dialog",
+     "problem": "Kikis Kommentar ist wieder unmotiviert und wirkt wie ein billiger Versuch, Slang zu imitieren.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lea findet 200 Euro und Kiki gibt sie Tom.",
+    "wer_ist_verantwortlich": "Lea findet das Geld, Kiki gibt es an Tom.",
+    "motiv": "Lea vermutet, dass Tom das Geld für Obdachlose sammelt. Kiki möchte Tom helfen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum gehört das Geld Lea?",
+     "Warum sammelt Tom Geld für Obdachlose?",
+     "Was wird die Klasse als Nächstes tun?"
+    ]
+   },
+   "zusammenfassung": "Lea findet 200 Euro und vermutet, dass sie Tom gehören, der damit Geld für Obdachlose sammelt. Lea ist wütend, weil Kiki ihr das Geld gibt, findet es unfair und versucht, Kiki davon zu überzeugen, es nicht zu tun. Die Geschichte endet mit der Frage, was die Klasse als Nächstes tun wird.",
+   "anweisungen": [
+    "Zeile 1: Erkläre kurz, wo Lea das Geld gefunden hat und warum sie denkt, es gehört jemand anderem. (z.B. 'Lea findet einen Umschlag mit 200 Euro auf dem Schulhof – und weiß sofort, wem er gehört.')",
+    "Zeile 4: Zeige, wie Lea von Toms Spendenaktion erfahren hat. (z.B. 'Lea hat gehört, dass Tom eine Spendenaktion für Obdachlose startet.')",
+    "Zeile 5: Vereinfache Leas Ausruf. (z.B. 'Wild! Tom sammelt für Obdachlose!')",
+    "Zeile 7: Ersetze 'Das ist so krank!' durch einen natürlicheren Ausdruck. (z.B. 'Das ist unfair!')",
+    "Zeile 12 & 13: Entferne eine der beiden Zeilen, um Wiederholungen zu vermeiden.",
+    "Zeile 15: Füge eine kurze Andeutung hinzu, was als Nächstes passieren könnte, um die Spannung zu erhöhen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 508.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 2.5,
+   "wendung": 2.5,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.33,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 98 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„wild“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 4,
+      "zitat": "Ich habe gehört, Tom sammelt immer Geld für irgendwas.",
+      "kriterium": "dialog",
+      "problem": "Lea übertreibt maßlos und verbreitet Gerüchte, aber hier ist es unklar, was sie gehört hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Alle, Tom sammelt Geld für Obdachlose! Wild!",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Lea so schnell herausgefunden hat, wofür Tom das Geld sammelt.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 11,
+      "zitat": "Wild.",
+      "kriterium": "dialog",
+      "problem": "Kiki antwortet sehr knapp und unklar, was den Dialog abschließt.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena hat Geld gefunden und gibt es an Tom weiter.",
+     "wer_ist_verantwortlich": "Lena",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lena findet 200 Euro und gibt sie an Tom weiter, der Geld für Obdachlose sammelt. Lea findet das unfair und diskutiert mit Kiki darüber.",
+    "anweisungen": [
+     "Klarstellen, warum Lena das Geld an Tom gibt.",
+     "Erklären, wie Lea so schnell herausgefunden hat, wofür Tom das Geld sammelt.",
+     "Kiki sollte eine klarere Antwort geben, um den Dialog abschließend zu gestalten.",
+     "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+     "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 258.1
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 2,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 3.68,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 98 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„wild“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lena hat 200 Euro gefunden",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Lea das Geld gefunden hat und warum sie denkt, es gehört jemand anderem.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "zitat": "Ich habe gehört, Tom sammelt immer Geld",
+      "kriterium": "logik",
+      "problem": "Die Information, dass Tom Geld sammelt, kommt ohne Vorwarnung. Es ist unklar, wo Lea das her hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Alle, Tom sammelt Geld für Obdachlose!",
+      "kriterium": "dialog",
+      "problem": "Leas Ausruf wirkt übertrieben und unnatürlich. Der Satz ist zu lang und holprig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Das ist so krank!",
+      "kriterium": "dialog",
+      "problem": "Leas Ausdruck ist unpassend und wirkt gezwungen. Es ist kein natürlicher Slang.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Ich kann nicht glauben, dass du ihm das Geld gibst.",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile wird in Zeile 13 wiederholt, was die Geschichte unnötig in die Länge zieht.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 3,
+      "zitat": "Cringe.",
+      "kriterium": "figuren",
+      "problem": "Kikis Kommentar ist unmotiviert und trägt nicht zur Handlung bei. Es wirkt aufgesetzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Digga, bitte.",
+      "kriterium": "dialog",
+      "problem": "Kikis Kommentar ist wieder unmotiviert und wirkt wie ein billiger Versuch, Slang zu imitieren.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Lea findet 200 Euro und Kiki gibt sie Tom.",
+     "wer_ist_verantwortlich": "Lea findet das Geld, Kiki gibt es an Tom.",
+     "motiv": "Lea vermutet, dass Tom das Geld für Obdachlose sammelt. Kiki möchte Tom helfen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum gehört das Geld Lea?",
+      "Warum sammelt Tom Geld für Obdachlose?",
+      "Was wird die Klasse als Nächstes tun?"
+     ]
+    },
+    "zusammenfassung": "Lea findet 200 Euro und vermutet, dass sie Tom gehören, der damit Geld für Obdachlose sammelt. Lea ist wütend, weil Kiki ihr das Geld gibt, findet es unfair und versucht, Kiki davon zu überzeugen, es nicht zu tun. Die Geschichte endet mit der Frage, was die Klasse als Nächstes tun wird.",
+    "anweisungen": [
+     "Zeile 1: Erkläre kurz, wo Lea das Geld gefunden hat und warum sie denkt, es gehört jemand anderem. (z.B. 'Lea findet einen Umschlag mit 200 Euro auf dem Schulhof – und weiß sofort, wem er gehört.')",
+     "Zeile 4: Zeige, wie Lea von Toms Spendenaktion erfahren hat. (z.B. 'Lea hat gehört, dass Tom eine Spendenaktion für Obdachlose startet.')",
+     "Zeile 5: Vereinfache Leas Ausruf. (z.B. 'Wild! Tom sammelt für Obdachlose!')",
+     "Zeile 7: Ersetze 'Das ist so krank!' durch einen natürlicheren Ausdruck. (z.B. 'Das ist unfair!')",
+     "Zeile 12 & 13: Entferne eine der beiden Zeilen, um Wiederholungen zu vermeiden.",
+     "Zeile 15: Füge eine kurze Andeutung hinzu, was als Nächstes passieren könnte, um die Spannung zu erhöhen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 508.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.68",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort",
+   "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "dialog −1 (Code-Prüfung): Slang in 7 von 13 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „wild“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [
+   "zu kurz: 98 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 7 von 13 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„wild“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 4,
+    "zitat": "Ich habe gehört, Tom sammelt immer Geld für irgendwas.",
+    "kriterium": "dialog",
+    "problem": "Lea übertreibt maßlos und verbreitet Gerüchte, aber hier ist es unklar, was sie gehört hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Alle, Tom sammelt Geld für Obdachlose! Wild!",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Lea so schnell herausgefunden hat, wofür Tom das Geld sammelt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 1,
+    "zitat": "Lena hat 200 Euro gefunden",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Lea das Geld gefunden hat und warum sie denkt, es gehört jemand anderem.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "zitat": "Ich habe gehört, Tom sammelt immer Geld",
+    "kriterium": "logik",
+    "problem": "Die Information, dass Tom Geld sammelt, kommt ohne Vorwarnung. Es ist unklar, wo Lea das her hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Alle, Tom sammelt Geld für Obdachlose!",
+    "kriterium": "dialog",
+    "problem": "Leas Ausruf wirkt übertrieben und unnatürlich. Der Satz ist zu lang und holprig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Das ist so krank!",
+    "kriterium": "dialog",
+    "problem": "Leas Ausdruck ist unpassend und wirkt gezwungen. Es ist kein natürlicher Slang.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Ich kann nicht glauben, dass du ihm das Geld gibst.",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile wird in Zeile 13 wiederholt, was die Geschichte unnötig in die Länge zieht.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lea findet 200 Euro und Kiki gibt sie Tom.",
+   "wer_ist_verantwortlich": "Lea findet das Geld, Kiki gibt es an Tom.",
+   "motiv": "Lea vermutet, dass Tom das Geld für Obdachlose sammelt. Kiki möchte Tom helfen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum gehört das Geld Lea?",
+    "Warum sammelt Tom Geld für Obdachlose?",
+    "Was wird die Klasse als Nächstes tun?"
+   ]
+  },
+  "zusammenfassung": "Lea findet 200 Euro und vermutet, dass sie Tom gehören, der damit Geld für Obdachlose sammelt. Lea ist wütend, weil Kiki ihr das Geld gibt, findet es unfair und versucht, Kiki davon zu überzeugen, es nicht zu tun. Die Geschichte endet mit der Frage, was die Klasse als Nächstes tun wird.",
+  "anweisungen": [
+   "Klarstellen, warum Lena das Geld an Tom gibt.",
+   "Erklären, wie Lea so schnell herausgefunden hat, wofür Tom das Geld sammelt.",
+   "Kiki sollte eine klarere Antwort geben, um den Dialog abschließend zu gestalten.",
+   "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+   "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt.",
+   "Zeile 1: Erkläre kurz, wo Lea das Geld gefunden hat und warum sie denkt, es gehört jemand anderem. (z.B. 'Lea findet einen Umschlag mit 200 Euro auf dem Schulhof – und weiß sofort, wem er gehört.')",
+   "Zeile 4: Zeige, wie Lea von Toms Spendenaktion erfahren hat. (z.B. 'Lea hat gehört, dass Tom eine Spendenaktion für Obdachlose startet.')",
+   "Zeile 5: Vereinfache Leas Ausruf. (z.B. 'Wild! Tom sammelt für Obdachlose!')",
+   "Zeile 7: Ersetze 'Das ist so krank!' durch einen natürlicheren Ausdruck. (z.B. 'Das ist unfair!')",
+   "Zeile 12 & 13: Entferne eine der beiden Zeilen, um Wiederholungen zu vermeiden.",
+   "Zeile 15: Füge eine kurze Andeutung hinzu, was als Nächstes passieren könnte, um die Spannung zu erhöhen."
+  ]
+ },
+ "werkstatt_lauf": "19"
+}

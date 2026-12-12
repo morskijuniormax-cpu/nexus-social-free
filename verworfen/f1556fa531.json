@@ -1,0 +1,923 @@
+{
+ "saetze": [
+  "Jonas' USB-Stick ist leer – doch wer hat die peinlichen Fotos gelöscht?",
+  "Jonas, was ist los? Die Fotos sind weg!",
+  "Keine Ahnung, Nex. Ich hab sie nicht angerührt.",
+  "Funny, wie die Fotos immer verschwinden, wenn Jonas in der Nähe ist.",
+  "Die Fotos waren privat. Wenn die rauskommen, gibt es Ärger für alle.",
+  "Ich hab sie nicht gelöscht. Warum sollte ich?",
+  "Vielleicht, weil du die Kontrolle behalten willst?",
+  "Ich behalte die Kontrolle, weil ich clever bin. Ich hab die Fotos gesichert, bevor sie jemand anderes findet.",
+  "Du hast die Fotos gesichert? Das ist gegen die Abmachung! Wir haben gesagt, die Fotos bleiben privat.",
+  "Ich hab sie gesichert, um sie zu schützen. Nicht, um sie zu veröffentlichen.",
+  "Kiki, hast du eine Idee, wie wir die Fotos zurückbekommen?",
+  "Ich hab sie auf einen anderen Stick kopiert. Nur für den Fall.",
+  "Kiki, du bist genial! Jonas, du bist so ein Heuchler!",
+  "Ich bin kein Heuchler! Ich hab die Fotos gesichert, weil sie gefährlich sind.",
+  "Gefährlich? Oder einfach nur peinlich?",
+  "Beides. Aber vor allem gefährlich. Weil sie kompromittierende Informationen enthalten, die uns in Schwierigkeiten bringen könnten.",
+  "Also gibst du zu, dass du die Fotos gelöscht hast?",
+  "Ja, ich geb's zu. Aber ich hab es für uns alle getan.",
+  "Für uns alle? Oder für dich selbst?",
+  "Für uns alle. Aber vor allem, weil ich die Kontrolle behalten wollte.",
+  "Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.",
+  "Aber ich bin der beste Arsch, den ihr habt.",
+  "Kiki hat die Fotos gerettet – aber Jonas' Verhalten wirft Fragen auf. Warum hat er die Fotos gelöscht, wenn er sie gesichert hat?",
+  "Jonas, du bist so ein Heuchler! Erst die Fotos klauen und dann tun, als wärst du unschuldig.",
+  "Ich hab sie nicht geklaut! Ich hab sie gelöscht, um sie zu schützen.",
+  "Aber du hast sie nicht zurückgegeben. Das ist gegen die Abmachung.",
+  "Ich hab sie nicht zurückgegeben, weil ich die Kontrolle behalten wollte.",
+  "Kiki, du bist genial! Jonas, du bist echt ein Arsch.",
+  "Wer hätte gedacht, dass Kiki die Heldin des Tages ist? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Fotos",
+  "gelöscht",
+  "USB-Stick",
+  "Kiki",
+  "Jonas",
+  "Nex",
+  "peinlich",
+  "Heldin"
+ ],
+ "hashtags": [
+  "#FriendlyFire",
+  "#NEXUS",
+  "#Freundschaft",
+  "#Peinlich",
+  "#Loyalität"
+ ],
+ "titel": "Die verschwundenen peinlichen Fotos",
+ "stimmung": "lustig",
+ "beschreibung": "Nex ist sauer, weil die peinlichen Fotos verschwunden sind. Wer hat sie gelöscht und warum? Kiki hat die Lösung!",
+ "pruef_fehler": [
+  "zu lang: 342 Wörter"
+ ],
+ "woerter": 342,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "kiki"
+ ],
+ "idee": "Jonas findet einen USB-Stick mit geheimen Fotos von sich und seinen Freunden, die für eine peinliche Challenge gemacht wurden, doch plötzlich verschwinden die Bilder mysteriös.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Jonas hat die Fotos gelöscht, um Nex zu ärgern und seine Autorität zu behalten, aber Kiki hat sie versehentlich auf einen anderen Stick kopiert.\n\nMOTIVE:\n- Nex: Will die Fotos zurück, um seine Freunde zu beschützen und Jonas' Hinterhältigkeit zu stoppen.\n- Jonas: Will die Kontrolle behalten und Nex unter Druck setzen.\n- Kiki: Will die Wahrheit herausfinden und Jonas' Plan durchkreuzen.\n\nHOOK: Jonas' USB-Stick ist leer – doch wer hat die Fotos gelöscht?\n\nKONFLIKT: Nex will die peinlichen Fotos zurück, Jonas will sie kontrollieren, Kiki will die Wahrheit aufdecken.\n\nHINWEISE:\n- Jonas: \"Ich hab doch nichts gemacht, Nex. Warum siehst du mich immer so an?\"\n- Kiki: \"Funny, wie Jonas immer weiß, was wo passiert...\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex Jonas, weil er oft hinterhältig ist und die Fotos kontrollieren will.\n\nESKALATION: Nex konfrontiert Jonas, die Fotos sind weg, Kiki findet heraus, dass Jonas sie gelöscht hat, aber Nex glaubt es nicht.\n\nWENDUNG: Kiki zeigt, dass sie die Fotos auf einen anderen Stick kopiert hat, weil sie Jonas nicht traut.\n\nAUFLOESUNG: Kiki: \"Ich wusste, dass Jonas etwas im Schilde führt. Also hab ich die Fotos gesichert.\"\n\nENDE: Nex lacht und sagt: \"Danke, Kiki. Jonas, du bist echt ein Arsch.\" Jonas grinst und sagt: \"Aber ich bin der beste Arsch, den ihr habt.\"\n\nSTIMMUNG: lustig|spannung\n\nORTE: jugendzimmer|schulhof",
+ "id": "f1556fa531",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „jonas du bist“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich hab sie“, „jonas du bist“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jonas' USB-Stick ist leer",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Die waren privat! Wenn die rauskommen, sind wir alle am Arsch.",
+     "kriterium": "konflikt",
+     "problem": "Nex' Reaktion ist zu übertrieben und nimmt dem Konflikt die Glaubwürdigkeit.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Also gibst du zu, dass du sie gelöscht hast?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Kiki und Jonas wirkt gezwungen und unnatürlich.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas' USB-Stick mit privaten Fotos ist leer.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Um die Fotos vor der Öffentlichkeit zu schützen",
+    "wendung": "Kiki hat die Fotos kopiert",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas' USB-Stick ist leer, Nex vermutet, dass Jonas die Fotos gelöscht hat. Kiki offenbart, dass sie die Fotos kopiert hat, Jonas gibt zu, sie gelöscht zu haben, um sie vor der Öffentlichkeit zu schützen.",
+   "anweisungen": [
+    "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
+    "Nex' Reaktion in Zeile 5 sollte angepasst werden, um glaubwürdiger zu wirken.",
+    "Der Dialog zwischen Kiki und Jonas in Zeile 16 sollte natürlicher und flüssiger gestaltet werden.",
+    "Die Motivationen der Charaktere sollten klarer kommuniziert werden, um das Verständnis des Publikums zu erleichtern.",
+    "Die Geschichte sollte eine überraschendere Wendung haben, um das Interesse des Publikums zu halten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 328.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.1,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „jonas du bist“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich hab sie“, „jonas du bist“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Jonas, was hast du",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und wenig authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Wenn die rauskommen, sind wir alle am Arsch.",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu derb für eine animierte Kurzgeschichte für Jugendliche. Es wirkt unpassend und könnte abschreckend wirken.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich bin einfach clever.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Charakterisierung als 'clever' ist flach und wenig überzeugend. Es ist eine reine Behauptung ohne Beleg.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Das ist gegen die Regeln!",
+     "kriterium": "konflikt",
+     "problem": "Es fehlt eine Erklärung, welche Regeln Jonas verletzt. Das macht den Konflikt ungreifbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Aber vor allem, weil die Fotos gefährlich waren.",
+     "kriterium": "logik",
+     "problem": "Die plötzliche Erwähnung der 'Gefährlichkeit' wirkt unmotiviert und kommt zu spät. Es wird nicht erklärt, warum die Fotos gefährlich sind.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Wer hätte gedacht, dass Kiki die Heldin des Tages ist?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist banal und bietet keine echte Pointe oder Reflexion. Es ist eine reine Feststellung, die wenig Eindruck hinterlässt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas' USB-Stick ist leer, die Fotos darauf gelöscht.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Um Nex zu ärgern und weil die Fotos peinlich waren.",
+    "wendung": "Kiki hat die Fotos auf einen anderen Stick kopiert.",
+    "offene_fragen": [
+     "Warum waren die Fotos gefährlich/peinlich?",
+     "Was genau ist auf den Fotos zu sehen?"
+    ]
+   },
+   "zusammenfassung": "Jonas' USB-Stick ist leer, und alle beschuldigen sich gegenseitig, die Fotos gelöscht zu haben. Kiki gibt zu, die Fotos auf einen anderen Stick kopiert zu haben, um sie zu schützen. Jonas gesteht schließlich, die Fotos gelöscht zu haben, um Nex zu ärgern und weil sie peinlich waren.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, Jonas, was hast du' durch eine natürlichere Anrede, die zur Zielgruppe passt (z.B. 'Jonas, was ist los?').",
+    "Zeile 5: Formuliere den Satz 'Wenn die rauskommen, sind wir alle am Arsch' um. Wähle eine weniger drastische Formulierung, die den Ernst der Lage vermittelt, ohne zu übertreiben (z.B. 'Wenn die rauskommen, gibt es Ärger für alle').",
+    "Zeile 16: Füge eine Zeile hinzu, die erklärt, welche Regeln Jonas verletzt hat (z.B. 'Das ist gegen die Abmachung! Wir haben gesagt, die Fotos bleiben privat!').",
+    "Zeile 23: Erkläre kurz und prägnant, warum die Fotos gefährlich sind. (z.B. 'Weil sie kompromittierende Informationen enthalten, die uns in Schwierigkeiten bringen könnten.')",
+    "Zeile 27: Überarbeite das Ende, um eine stärkere Pointe oder Reflexion zu schaffen. (z.B. 'Kiki hat die Fotos gerettet – aber Jonas' Verhalten wirft Fragen auf.').",
+    "Zeile 9: Zeige, dass Jonas clever ist, indem er eine clevere Aktion ausführt, anstatt es nur zu behaupten."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 592.1
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.44,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“",
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu lang: 342 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jonas' USB-Stick ist leer",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ich hab sie gelöscht, um sie zu schützen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Jonas die Fotos gelöscht hat, wenn er sie zuvor gesichert hat.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Jonas, du bist so ein Heuchler!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Nex und Jonas ist zu einseitig und es fehlt an echter Diskussion oder Argumentation.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas' USB-Stick mit privaten Fotos ist leer.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Fotos gelöscht?",
+     "Warum hat Jonas die Fotos gelöscht, wenn er sie gesichert hat?"
+    ]
+   },
+   "zusammenfassung": "Jonas' USB-Stick mit privaten Fotos ist leer, Nex und Kiki verdächtigen Jonas, die Fotos gelöscht zu haben. Kiki hat die Fotos jedoch auf einem anderen Stick gesichert, Jonas gibt zu, die Fotos gelöscht zu haben, um sie zu schützen und die Kontrolle zu behalten.",
+   "anweisungen": [
+    "In der Einleitung mehr Spannung und Neugierde erzeugen.",
+    "Das Motiv von Jonas für das Löschen der Fotos klarer machen.",
+    "Mehr Diskussion und Argumentation zwischen Nex und Jonas einführen.",
+    "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+    "Das Ende überarbeiten, um eine stärkere Pointe zu erzielen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 336.8
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 4
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“",
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu lang: 342 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Jonas, was ist los? Die Fotos sind weg!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex reagiert übertrieben auf Jonas' Problem.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Keine Ahnung, Nex. Ich hab sie nicht angerührt.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Jonas ist zu passiv und wenig überzeugend. Er könnte defensiver oder überraschter reagieren.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich hab sie nicht gelöscht. Warum sollte ich?",
+     "kriterium": "dialog",
+     "problem": "Wiederholung des Nicht-Geständnisses. Kann man kürzer und pointierter formulieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Ich bin kein Heuchler! Ich hab die Fotos gesichert, weil sie gefährlich sind.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Verteidigung wirkt unaufrichtig und wenig glaubwürdig. Seine Aussage 'Ich bin kein Heuchler!' ist plump.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Weil sie kompromittierende Informationen enthalten, die uns in Schwierigkeiten bringen könnten.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage kommt ohne Vorwarnung. Was für Informationen? Warum sind sie gefährlich? Das ist eine wichtige Information, die fehlt.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Für uns alle. Aber vor allem, weil ich die Kontrolle behalten wollte.",
+     "kriterium": "figuren",
+     "problem": "Die wiederholte Betonung der Kontrolle wirkt repetitiv und wenig nuanciert. Jonas' Motiv ist zu einfach.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Erst die Fotos klauen und dann tun, als wärst du unschuldig.",
+     "kriterium": "dialog",
+     "problem": "Der Vorwurf ist zu direkt und aggressiv. Nex' Reaktion wirkt überzogen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas' USB-Stick mit peinlichen Fotos ist leer.",
+    "wer_ist_verantwortlich": "Jonas hat die Fotos gelöscht, Kiki hat sie kopiert und gespeichert.",
+    "motiv": "Jonas wollte die Kontrolle behalten und die Fotos angeblich schützen, Kiki hat sie gerettet, um für den Fall der Fälle gewappnet zu sein.",
+    "wendung": "Kiki hat die Fotos kopiert und gespeichert, was überraschend ist, da sie zunächst als Beobachterin dargestellt wird.",
+    "offene_fragen": [
+     "Was genau ist an den Fotos so gefährlich?",
+     "Warum hat Jonas die Fotos zuerst gesichert und dann gelöscht?"
+    ]
+   },
+   "zusammenfassung": "Jonas' USB-Stick mit peinlichen Fotos ist plötzlich leer, was zu Anschuldigungen und Misstrauen führt. Kiki, die freche Katze, gibt zu, die Fotos gerettet zu haben, während Jonas sich als derjenige entpuppt, der sie gelöscht hat, um die Kontrolle zu behalten. Am Ende stellt sich heraus, dass Jonas' Handlungen zwar egoistisch, aber auch aus dem Wunsch heraus entstanden sind, seine Freunde zu schützen.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog. Lass Nex etwas subtiler reagieren, z.B. 'Was ist passiert, Jonas? Du siehst blass aus.'",
+    "Zeile 16: Füge eine kurze Andeutung hinzu, was die 'kompromittierenden Informationen' sind, um die Spannung zu erhöhen (z.B. 'Es geht um eine Party, die wir nicht hätten besuchen sollen...').",
+    "Zeile 14: Entferne die Zeile 'Ich bin kein Heuchler!'. Lass Jonas' Handlungen für sich sprechen.",
+    "Zeile 20: Reduziere die Wiederholungen bezüglich der Kontrolle. Konzentriere dich auf Jonas' Angst vor den Konsequenzen.",
+    "Zeile 24: Formuliere Nex' Vorwurf weniger aggressiv, z.B. 'Du hast zuerst so getan, als wärst du unschuldig.'",
+    "Zeile 27: Lass Kiki einen sarkastischen Kommentar abgeben, der Jonas' Verhalten unterstreicht, anstatt nur zu wiederholen, dass er die Kontrolle behalten wollte."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 641.8
+  }
+ ],
+ "dauer_s": 1635.8,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 132.8,
+  "plan_s": 328.4,
+  "dialog_s": 513.8,
+  "lektorat_s": 385.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1033.6,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 3.5,
+   "wendung": 4.5,
+   "ende": 6.0,
+   "straffheit": 4.5
+  },
+  "gesamt": 4.76,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.44,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“",
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu lang: 342 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jonas' USB-Stick ist leer",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Ich hab sie gelöscht, um sie zu schützen.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Jonas die Fotos gelöscht hat, wenn er sie zuvor gesichert hat.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Jonas, du bist so ein Heuchler!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Nex und Jonas ist zu einseitig und es fehlt an echter Diskussion oder Argumentation.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas' USB-Stick mit privaten Fotos ist leer.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Fotos gelöscht?",
+      "Warum hat Jonas die Fotos gelöscht, wenn er sie gesichert hat?"
+     ]
+    },
+    "zusammenfassung": "Jonas' USB-Stick mit privaten Fotos ist leer, Nex und Kiki verdächtigen Jonas, die Fotos gelöscht zu haben. Kiki hat die Fotos jedoch auf einem anderen Stick gesichert, Jonas gibt zu, die Fotos gelöscht zu haben, um sie zu schützen und die Kontrolle zu behalten.",
+    "anweisungen": [
+     "In der Einleitung mehr Spannung und Neugierde erzeugen.",
+     "Das Motiv von Jonas für das Löschen der Fotos klarer machen.",
+     "Mehr Diskussion und Argumentation zwischen Nex und Jonas einführen.",
+     "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+     "Das Ende überarbeiten, um eine stärkere Pointe zu erzielen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 336.8
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 4
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“",
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu lang: 342 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Jonas, was ist los? Die Fotos sind weg!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex reagiert übertrieben auf Jonas' Problem.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Keine Ahnung, Nex. Ich hab sie nicht angerührt.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion von Jonas ist zu passiv und wenig überzeugend. Er könnte defensiver oder überraschter reagieren.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ich hab sie nicht gelöscht. Warum sollte ich?",
+      "kriterium": "dialog",
+      "problem": "Wiederholung des Nicht-Geständnisses. Kann man kürzer und pointierter formulieren.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Ich bin kein Heuchler! Ich hab die Fotos gesichert, weil sie gefährlich sind.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Verteidigung wirkt unaufrichtig und wenig glaubwürdig. Seine Aussage 'Ich bin kein Heuchler!' ist plump.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Weil sie kompromittierende Informationen enthalten, die uns in Schwierigkeiten bringen könnten.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage kommt ohne Vorwarnung. Was für Informationen? Warum sind sie gefährlich? Das ist eine wichtige Information, die fehlt.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Für uns alle. Aber vor allem, weil ich die Kontrolle behalten wollte.",
+      "kriterium": "figuren",
+      "problem": "Die wiederholte Betonung der Kontrolle wirkt repetitiv und wenig nuanciert. Jonas' Motiv ist zu einfach.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Erst die Fotos klauen und dann tun, als wärst du unschuldig.",
+      "kriterium": "dialog",
+      "problem": "Der Vorwurf ist zu direkt und aggressiv. Nex' Reaktion wirkt überzogen.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas' USB-Stick mit peinlichen Fotos ist leer.",
+     "wer_ist_verantwortlich": "Jonas hat die Fotos gelöscht, Kiki hat sie kopiert und gespeichert.",
+     "motiv": "Jonas wollte die Kontrolle behalten und die Fotos angeblich schützen, Kiki hat sie gerettet, um für den Fall der Fälle gewappnet zu sein.",
+     "wendung": "Kiki hat die Fotos kopiert und gespeichert, was überraschend ist, da sie zunächst als Beobachterin dargestellt wird.",
+     "offene_fragen": [
+      "Was genau ist an den Fotos so gefährlich?",
+      "Warum hat Jonas die Fotos zuerst gesichert und dann gelöscht?"
+     ]
+    },
+    "zusammenfassung": "Jonas' USB-Stick mit peinlichen Fotos ist plötzlich leer, was zu Anschuldigungen und Misstrauen führt. Kiki, die freche Katze, gibt zu, die Fotos gerettet zu haben, während Jonas sich als derjenige entpuppt, der sie gelöscht hat, um die Kontrolle zu behalten. Am Ende stellt sich heraus, dass Jonas' Handlungen zwar egoistisch, aber auch aus dem Wunsch heraus entstanden sind, seine Freunde zu schützen.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog. Lass Nex etwas subtiler reagieren, z.B. 'Was ist passiert, Jonas? Du siehst blass aus.'",
+     "Zeile 16: Füge eine kurze Andeutung hinzu, was die 'kompromittierenden Informationen' sind, um die Spannung zu erhöhen (z.B. 'Es geht um eine Party, die wir nicht hätten besuchen sollen...').",
+     "Zeile 14: Entferne die Zeile 'Ich bin kein Heuchler!'. Lass Jonas' Handlungen für sich sprechen.",
+     "Zeile 20: Reduziere die Wiederholungen bezüglich der Kontrolle. Konzentriere dich auf Jonas' Angst vor den Konsequenzen.",
+     "Zeile 24: Formuliere Nex' Vorwurf weniger aggressiv, z.B. 'Du hast zuerst so getan, als wärst du unschuldig.'",
+     "Zeile 27: Lass Kiki einen sarkastischen Kommentar abgeben, der Jonas' Verhalten unterstreicht, anstatt nur zu wiederholen, dass er die Kontrolle behalten wollte."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 641.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.44",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.07",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [
+   "zu lang: 342 Wörter"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Kiki, du bist die Beste! Jonas, du bist echt ein Arsch.“ / „Kiki, du bist genial! Jonas, du bist echt ein Arsch.“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich hab sie“, „hab sie nicht“, „die kontrolle behalten“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jonas' USB-Stick ist leer",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Ich hab sie gelöscht, um sie zu schützen.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Jonas die Fotos gelöscht hat, wenn er sie zuvor gesichert hat.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Jonas, du bist so ein Heuchler!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Nex und Jonas ist zu einseitig und es fehlt an echter Diskussion oder Argumentation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Jonas, was ist los? Die Fotos sind weg!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und wenig natürlich. Nex reagiert übertrieben auf Jonas' Problem.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Keine Ahnung, Nex. Ich hab sie nicht angerührt.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion von Jonas ist zu passiv und wenig überzeugend. Er könnte defensiver oder überraschter reagieren.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ich hab sie nicht gelöscht. Warum sollte ich?",
+    "kriterium": "dialog",
+    "problem": "Wiederholung des Nicht-Geständnisses. Kann man kürzer und pointierter formulieren.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Ich bin kein Heuchler! Ich hab die Fotos gesichert, weil sie gefährlich sind.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Verteidigung wirkt unaufrichtig und wenig glaubwürdig. Seine Aussage 'Ich bin kein Heuchler!' ist plump.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Weil sie kompromittierende Informationen enthalten, die uns in Schwierigkeiten bringen könnten.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage kommt ohne Vorwarnung. Was für Informationen? Warum sind sie gefährlich? Das ist eine wichtige Information, die fehlt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Für uns alle. Aber vor allem, weil ich die Kontrolle behalten wollte.",
+    "kriterium": "figuren",
+    "problem": "Die wiederholte Betonung der Kontrolle wirkt repetitiv und wenig nuanciert. Jonas' Motiv ist zu einfach.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Erst die Fotos klauen und dann tun, als wärst du unschuldig.",
+    "kriterium": "dialog",
+    "problem": "Der Vorwurf ist zu direkt und aggressiv. Nex' Reaktion wirkt überzogen.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas' USB-Stick mit peinlichen Fotos ist leer.",
+   "wer_ist_verantwortlich": "Jonas hat die Fotos gelöscht, Kiki hat sie kopiert und gespeichert.",
+   "motiv": "Jonas wollte die Kontrolle behalten und die Fotos angeblich schützen, Kiki hat sie gerettet, um für den Fall der Fälle gewappnet zu sein.",
+   "wendung": "Kiki hat die Fotos kopiert und gespeichert, was überraschend ist, da sie zunächst als Beobachterin dargestellt wird.",
+   "offene_fragen": [
+    "Was genau ist an den Fotos so gefährlich?",
+    "Warum hat Jonas die Fotos zuerst gesichert und dann gelöscht?"
+   ]
+  },
+  "zusammenfassung": "Jonas' USB-Stick mit peinlichen Fotos ist plötzlich leer, was zu Anschuldigungen und Misstrauen führt. Kiki, die freche Katze, gibt zu, die Fotos gerettet zu haben, während Jonas sich als derjenige entpuppt, der sie gelöscht hat, um die Kontrolle zu behalten. Am Ende stellt sich heraus, dass Jonas' Handlungen zwar egoistisch, aber auch aus dem Wunsch heraus entstanden sind, seine Freunde zu schützen.",
+  "anweisungen": [
+   "In der Einleitung mehr Spannung und Neugierde erzeugen.",
+   "Das Motiv von Jonas für das Löschen der Fotos klarer machen.",
+   "Mehr Diskussion und Argumentation zwischen Nex und Jonas einführen.",
+   "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+   "Das Ende überarbeiten, um eine stärkere Pointe zu erzielen.",
+   "Zeile 2: Überarbeite den Dialog. Lass Nex etwas subtiler reagieren, z.B. 'Was ist passiert, Jonas? Du siehst blass aus.'",
+   "Zeile 16: Füge eine kurze Andeutung hinzu, was die 'kompromittierenden Informationen' sind, um die Spannung zu erhöhen (z.B. 'Es geht um eine Party, die wir nicht hätten besuchen sollen...').",
+   "Zeile 14: Entferne die Zeile 'Ich bin kein Heuchler!'. Lass Jonas' Handlungen für sich sprechen.",
+   "Zeile 20: Reduziere die Wiederholungen bezüglich der Kontrolle. Konzentriere dich auf Jonas' Angst vor den Konsequenzen.",
+   "Zeile 24: Formuliere Nex' Vorwurf weniger aggressiv, z.B. 'Du hast zuerst so getan, als wärst du unschuldig.'",
+   "Zeile 27: Lass Kiki einen sarkastischen Kommentar abgeben, der Jonas' Verhalten unterstreicht, anstatt nur zu wiederholen, dass er die Kontrolle behalten wollte."
+  ]
+ },
+ "werkstatt_lauf": "19"
+}
