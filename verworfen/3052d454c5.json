@@ -1,0 +1,643 @@
+{
+ "saetze": [
+  "Alter, Nex hat den Ring der Queen gefunden!",
+  "Digga, schaut mal, was ich hier hab! Der Ring glitzert wie verrückt!",
+  "Jemand hat mir meinen Ring geklaut, ich bringe den Dieb um!",
+  "Boah, Lea, der Ring steht dir ja mega!",
+  "Der ist aber nicht für dich, Lea. Den hab ich grad auf dem Boden gefunden.",
+  "Komplett lost! Der ist von meiner Oma! Wer klaut mir denn so was?",
+  "Äh, Nex, du solltest den Ring besser abgeben, bevor du in Ärger gerätst.",
+  "Bruder, warum regst du dich so auf? Ich überleg ja noch!",
+  "Leute, jemand hat meinen Ring geklaut! Das ist so krass!",
+  "Ich weiß nicht, wer das war, aber ich hab den Ring gefunden.",
+  "Und du hast ihn nicht abgegeben? Du bist so egoistisch!",
+  "Lea, chill mal. Nex hat ihn doch gerade erst gefunden.",
+  "Ich will das Konzertticket, aber ich will keinen Ärger machen.",
+  "Ich schwöre, Nex, du solltest den Ring abgeben. Es ist nicht dein Problem.",
+  "Jonas, gib's zu, du hast den Ring geklaut, weil du Lea beeindrucken wolltest!",
+  "Okay, okay, ich war es. Aber bitte verrat mich nicht.",
+  "Deal. Besorg mir das Konzertticket, und ich halt die Klappe.",
+  "Jonas, du hast meinen Ring geklaut? Das ist ja wild!",
+  "Ja, Lea, es tut mir leid. Hier, nimm deinen Ring zurück.",
+  "Ich vergebe dir, Jonas. Aber das nächste Mal klaut du besser nichts!",
+  "Nächstes Mal checke ich erst die Wahrheit, bevor ich mich in die Scheiße reite.",
+  "Und Nex? Findet sie die Wahrheit immer? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "lea",
+  "jonas",
+  "lea",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Ring",
+  "Konzert",
+  "Jonas",
+  "Lea",
+  "Wahrheit",
+  "Diebstahl",
+  "Schulhof",
+  "Klassenzimmer"
+ ],
+ "hashtags": [
+  "#TikTokStory",
+  "#NEXUS",
+  "#Kurzgeschichte",
+  "#MoralischeEntscheidung",
+  "#Jugendsprache",
+  "#AnimierteGeschichte",
+  "#Schulchaos",
+  "#Wahrheit"
+ ],
+ "titel": "Ringraub und Konzertchaos",
+ "stimmung": "lustig",
+ "beschreibung": "Nex findet einen teuren Ring und muss entscheiden, ob sie ihn abgibt oder für ein Konzertticket verkauft. Dabei entdeckt sie die Wahrheit über Jonas' Diebstahl.",
+ "pruef_fehler": [],
+ "woerter": 248,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "lea"
+ ],
+ "idee": "Lena findet auf ihrem Schulweg einen teuren Ring, der einer Mitschülerin gestohlen wurde, und muss entscheiden, ob sie ihn abgeben oder für ein lang ersehntes Konzertticket verkaufen soll.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Jonas hat den Ring gestohlen, um Lea zu beeindrucken, weil er heimlich in sie verliebt ist.\n\nMOTIVE:\n- Nex: Will das Konzertticket, aber nicht um jeden Preis; will die Wahrheit herausfinden.\n- Jonas: Will Leas Aufmerksamkeit, gesteht aber seinen Diebstahl nicht.\n- Lea: Will der Beliebteste in der Klasse sein, nutzt den Klatsch über den Ring.\n\nHOOK: \"Alter, Nex hat den Ring der Queen gefunden!\"\n\nKONFLIKT: Nex will das Konzertticket, aber muss entscheiden, ob sie den Ring abgibt oder verkauft. Jonas will Leas Anerkennung, Lea will die Drama-Queen spielen.\n\nHINWEISE:\n- Jonas: \"Boah, Lea, der Ring steht dir ja mega!\" (früher Hinweis auf seine Verliebtheit)\n- Lea: \"Jemand hat mir meinen Ring geklaut, ich bringe den Dieb um!\" (Übertreibt wie immer)\n\nFALSCHE_FAEHRTE: Man denkt zuerst, dass Lea den Ring selbst verloren hat und es ein Missverständnis ist, weil sie so dramatisch reagiert.\n\nESKALATION: Das ganze Schulgebäude redet über den Ring und den Diebstahl. Nex wird verdächtigt, weil sie ihn gefunden hat.\n\nWENDUNG: Nex erpresst Jonas, indem sie droht, seinen Diebstahl zu verraten, wenn er ihr nicht das Konzertticket besorgt.\n\nAUFLOESUNG: In der Zeile: \"Jonas, gib's zu, du hast den Ring geklaut, weil du Lea beeindrucken wolltest!\"\n\nENDE: Nex geht mit dem Konzertticket, Jonas gesteht Lea seine Tat (aber nicht seine Gefühle), und Lea ist die Heldin, weil sie \"vergeben\" hat. Nex denkt: \"Nächstes Mal checke ich erst die Wahrheit, bevor ich mich in die Scheiße reite.\"\n\nSTIMMUNG: lustig\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 2395.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 328.0,
+  "plan_s": 441.1,
+  "dialog_s": 854.7,
+  "lektorat_s": 771.8,
+  "wiederholungen_entfernt": 0
+ },
+ "id": "3052d454c5",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „meinen ring geklaut“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „meinen ring geklaut“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "zitat": "Jemand hat mir meinen Ring geklaut, ich bringe den Dieb um!",
+     "kriterium": "dialog",
+     "problem": "Leas Reaktion ist übertrieben und unrealistisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ich weiß nicht, wer das war, aber ich hab den Ring gefunden.",
+     "kriterium": "logik",
+     "problem": "Nex gibt an, nicht zu wissen, wem der Ring gehört, obwohl er gerade von Lea gehört hat, dass es ihr Ring ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Jonas, gib's zu, du hast den Ring geklaut, weil du Lea beeindrucken wolltest!",
+     "kriterium": "dialog",
+     "problem": "Nex' Vorwurf an Jonas erscheint aus dem Nichts und ist nicht begründet.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat einen Ring gefunden und Jonas hat ihn gestohlen, um Lea zu beeindrucken.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Um Lea zu beeindrucken",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex findet einen Ring und gerät in einen Konflikt mit Lea, die behauptet, der Ring gehöre ihr. Jonas gibt schließlich zu, den Ring gestohlen zu haben, um Lea zu beeindrucken. Nex entscheidet sich, den Ring zurückzugeben und bekommt im Gegenzug ein Konzertticket.",
+   "anweisungen": [
+    "In Zeile 3 sollte Leas Reaktion weniger dramatisch sein.",
+    "In Zeile 11 sollte Nex anmerken, dass er weiß, wem der Ring gehört.",
+    "In Zeile 15 sollte Nex seinen Vorwurf an Jonas begründen.",
+    "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 398.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „meinen ring geklaut“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „meinen ring geklaut“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Der Ring glitzert wie verrückt!",
+     "kriterium": "dialog",
+     "problem": "Überflüssige, klischeehafte Beschreibung. Wirkt unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Jemand hat mir meinen Ring geklaut",
+     "kriterium": "dialog",
+     "problem": "Lea schreit sofort 'Ich bringe den Dieb um!' - übertrieben und unrealistisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Äh, Nex, du solltest den Ring",
+     "kriterium": "dialog",
+     "problem": "Jonas' Warnung wirkt aufgesetzt und unmotiviert. Warum sollte er Nex warnen?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Bruder, warum regst du dich so",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unpassend für die Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich will das Konzertticket, aber",
+     "kriterium": "logik",
+     "problem": "Nex' Wunsch nach einem Konzertticket kommt ohne Vorwarnung und wirkt willkürlich. Warum sollte Jonas ihm das geben?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "du hast den Ring geklaut, weil",
+     "kriterium": "dialog",
+     "problem": "Die Anschuldigung wirkt aus dem Nichts. Es gibt keine Hinweise darauf, dass Jonas den Ring wollte.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Nächstes Mal checke ich erst",
+     "kriterium": "ende",
+     "problem": "Die letzte Zeile ist eine generische Reflexion, die wenig zur Geschichte beiträgt und keinen nachhaltigen Eindruck hinterlässt.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Ring wird gestohlen und dann von Nex gefunden.",
+    "wer_ist_verantwortlich": "Jonas hat den Ring gestohlen.",
+    "motiv": "Jonas wollte Lea beeindrucken.",
+    "wendung": "Jonas gesteht den Diebstahl.",
+    "offene_fragen": [
+     "Warum hat Lea den Ring auf dem Boden liegen lassen?",
+     "Woher weiß Nex, dass Jonas den Ring gestohlen hat?"
+    ]
+   },
+   "zusammenfassung": "Nex findet einen Ring, der sich als Leas Ring herausstellt. Jonas gesteht, den Ring gestohlen zu haben, um Lea zu beeindrucken, und Nex handelt mit ihm, um ein Konzertticket zu bekommen. Am Ende reflektiert Nex über ihre voreiligen Schlüsse.",
+   "anweisungen": [
+    "Zeile 3: Entferne die übertriebene Drohung von Lea. Lass sie frustriert und besorgt wirken.",
+    "Zeile 7: Gib Jonas einen plausiblen Grund, Nex zu warnen (z.B. er kennt Lea gut und weiß, wie sie reagieren wird).",
+    "Zeile 13: Baue einen Hinweis darauf ein, dass Nex ein Konzertticket möchte, bevor sie den Deal mit Jonas vorschlägt. Vielleicht hat sie es erwähnt, bevor der Ring verschwand.",
+    "Zeile 15: Lass Jonas' Motiv für den Diebstahl deutlicher werden. Vielleicht hat er Lea zuvor Komplimente gemacht und wollte sie mit dem Ring beeindrucken.",
+    "Zeile 21: Ersetze die generische Reflexion durch eine spezifischere Erkenntnis, die sich direkt auf die Handlung bezieht (z.B. 'Nächstes Mal werde ich Jonas nicht sofort beschuldigen').",
+    "Überprüfe den gesamten Dialog auf übertriebenen Slang und mache ihn natürlicher."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 529.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.82,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „meinen ring geklaut“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „meinen ring geklaut“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 3,
+      "zitat": "Jemand hat mir meinen Ring geklaut, ich bringe den Dieb um!",
+      "kriterium": "dialog",
+      "problem": "Leas Reaktion ist übertrieben und unrealistisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ich weiß nicht, wer das war, aber ich hab den Ring gefunden.",
+      "kriterium": "logik",
+      "problem": "Nex gibt an, nicht zu wissen, wem der Ring gehört, obwohl er gerade von Lea gehört hat, dass es ihr Ring ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Jonas, gib's zu, du hast den Ring geklaut, weil du Lea beeindrucken wolltest!",
+      "kriterium": "dialog",
+      "problem": "Nex' Vorwurf an Jonas erscheint aus dem Nichts und ist nicht begründet.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex hat einen Ring gefunden und Jonas hat ihn gestohlen, um Lea zu beeindrucken.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Um Lea zu beeindrucken",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex findet einen Ring und gerät in einen Konflikt mit Lea, die behauptet, der Ring gehöre ihr. Jonas gibt schließlich zu, den Ring gestohlen zu haben, um Lea zu beeindrucken. Nex entscheidet sich, den Ring zurückzugeben und bekommt im Gegenzug ein Konzertticket.",
+    "anweisungen": [
+     "In Zeile 3 sollte Leas Reaktion weniger dramatisch sein.",
+     "In Zeile 11 sollte Nex anmerken, dass er weiß, wem der Ring gehört.",
+     "In Zeile 15 sollte Nex seinen Vorwurf an Jonas begründen.",
+     "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 398.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 4.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „meinen ring geklaut“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „meinen ring geklaut“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Der Ring glitzert wie verrückt!",
+      "kriterium": "dialog",
+      "problem": "Überflüssige, klischeehafte Beschreibung. Wirkt unnatürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Jemand hat mir meinen Ring geklaut",
+      "kriterium": "dialog",
+      "problem": "Lea schreit sofort 'Ich bringe den Dieb um!' - übertrieben und unrealistisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Äh, Nex, du solltest den Ring",
+      "kriterium": "dialog",
+      "problem": "Jonas' Warnung wirkt aufgesetzt und unmotiviert. Warum sollte er Nex warnen?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Bruder, warum regst du dich so",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und unpassend für die Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich will das Konzertticket, aber",
+      "kriterium": "logik",
+      "problem": "Nex' Wunsch nach einem Konzertticket kommt ohne Vorwarnung und wirkt willkürlich. Warum sollte Jonas ihm das geben?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "du hast den Ring geklaut, weil",
+      "kriterium": "dialog",
+      "problem": "Die Anschuldigung wirkt aus dem Nichts. Es gibt keine Hinweise darauf, dass Jonas den Ring wollte.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Nächstes Mal checke ich erst",
+      "kriterium": "ende",
+      "problem": "Die letzte Zeile ist eine generische Reflexion, die wenig zur Geschichte beiträgt und keinen nachhaltigen Eindruck hinterlässt.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Ring wird gestohlen und dann von Nex gefunden.",
+     "wer_ist_verantwortlich": "Jonas hat den Ring gestohlen.",
+     "motiv": "Jonas wollte Lea beeindrucken.",
+     "wendung": "Jonas gesteht den Diebstahl.",
+     "offene_fragen": [
+      "Warum hat Lea den Ring auf dem Boden liegen lassen?",
+      "Woher weiß Nex, dass Jonas den Ring gestohlen hat?"
+     ]
+    },
+    "zusammenfassung": "Nex findet einen Ring, der sich als Leas Ring herausstellt. Jonas gesteht, den Ring gestohlen zu haben, um Lea zu beeindrucken, und Nex handelt mit ihm, um ein Konzertticket zu bekommen. Am Ende reflektiert Nex über ihre voreiligen Schlüsse.",
+    "anweisungen": [
+     "Zeile 3: Entferne die übertriebene Drohung von Lea. Lass sie frustriert und besorgt wirken.",
+     "Zeile 7: Gib Jonas einen plausiblen Grund, Nex zu warnen (z.B. er kennt Lea gut und weiß, wie sie reagieren wird).",
+     "Zeile 13: Baue einen Hinweis darauf ein, dass Nex ein Konzertticket möchte, bevor sie den Deal mit Jonas vorschlägt. Vielleicht hat sie es erwähnt, bevor der Ring verschwand.",
+     "Zeile 15: Lass Jonas' Motiv für den Diebstahl deutlicher werden. Vielleicht hat er Lea zuvor Komplimente gemacht und wollte sie mit dem Ring beeindrucken.",
+     "Zeile 21: Ersetze die generische Reflexion durch eine spezifischere Erkenntnis, die sich direkt auf die Handlung bezieht (z.B. 'Nächstes Mal werde ich Jonas nicht sofort beschuldigen').",
+     "Überprüfe den gesamten Dialog auf übertriebenen Slang und mache ihn natürlicher."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 529.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „meinen ring geklaut“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „meinen ring geklaut“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „meinen ring geklaut“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 3,
+    "zitat": "Jemand hat mir meinen Ring geklaut, ich bringe den Dieb um!",
+    "kriterium": "dialog",
+    "problem": "Leas Reaktion ist übertrieben und unrealistisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ich weiß nicht, wer das war, aber ich hab den Ring gefunden.",
+    "kriterium": "logik",
+    "problem": "Nex gibt an, nicht zu wissen, wem der Ring gehört, obwohl er gerade von Lea gehört hat, dass es ihr Ring ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Jonas, gib's zu, du hast den Ring geklaut, weil du Lea beeindrucken wolltest!",
+    "kriterium": "dialog",
+    "problem": "Nex' Vorwurf an Jonas erscheint aus dem Nichts und ist nicht begründet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Der Ring glitzert wie verrückt!",
+    "kriterium": "dialog",
+    "problem": "Überflüssige, klischeehafte Beschreibung. Wirkt unnatürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Jemand hat mir meinen Ring geklaut",
+    "kriterium": "dialog",
+    "problem": "Lea schreit sofort 'Ich bringe den Dieb um!' - übertrieben und unrealistisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Äh, Nex, du solltest den Ring",
+    "kriterium": "dialog",
+    "problem": "Jonas' Warnung wirkt aufgesetzt und unmotiviert. Warum sollte er Nex warnen?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Bruder, warum regst du dich so",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und unpassend für die Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich will das Konzertticket, aber",
+    "kriterium": "logik",
+    "problem": "Nex' Wunsch nach einem Konzertticket kommt ohne Vorwarnung und wirkt willkürlich. Warum sollte Jonas ihm das geben?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "du hast den Ring geklaut, weil",
+    "kriterium": "dialog",
+    "problem": "Die Anschuldigung wirkt aus dem Nichts. Es gibt keine Hinweise darauf, dass Jonas den Ring wollte.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Nächstes Mal checke ich erst",
+    "kriterium": "ende",
+    "problem": "Die letzte Zeile ist eine generische Reflexion, die wenig zur Geschichte beiträgt und keinen nachhaltigen Eindruck hinterlässt.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Ring wird gestohlen und dann von Nex gefunden.",
+   "wer_ist_verantwortlich": "Jonas hat den Ring gestohlen.",
+   "motiv": "Jonas wollte Lea beeindrucken.",
+   "wendung": "Jonas gesteht den Diebstahl.",
+   "offene_fragen": [
+    "Warum hat Lea den Ring auf dem Boden liegen lassen?",
+    "Woher weiß Nex, dass Jonas den Ring gestohlen hat?"
+   ]
+  },
+  "zusammenfassung": "Nex findet einen Ring, der sich als Leas Ring herausstellt. Jonas gesteht, den Ring gestohlen zu haben, um Lea zu beeindrucken, und Nex handelt mit ihm, um ein Konzertticket zu bekommen. Am Ende reflektiert Nex über ihre voreiligen Schlüsse.",
+  "anweisungen": [
+   "In Zeile 3 sollte Leas Reaktion weniger dramatisch sein.",
+   "In Zeile 11 sollte Nex anmerken, dass er weiß, wem der Ring gehört.",
+   "In Zeile 15 sollte Nex seinen Vorwurf an Jonas begründen.",
+   "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+   "Zeile 3: Entferne die übertriebene Drohung von Lea. Lass sie frustriert und besorgt wirken.",
+   "Zeile 7: Gib Jonas einen plausiblen Grund, Nex zu warnen (z.B. er kennt Lea gut und weiß, wie sie reagieren wird).",
+   "Zeile 13: Baue einen Hinweis darauf ein, dass Nex ein Konzertticket möchte, bevor sie den Deal mit Jonas vorschlägt. Vielleicht hat sie es erwähnt, bevor der Ring verschwand.",
+   "Zeile 15: Lass Jonas' Motiv für den Diebstahl deutlicher werden. Vielleicht hat er Lea zuvor Komplimente gemacht und wollte sie mit dem Ring beeindrucken.",
+   "Zeile 21: Ersetze die generische Reflexion durch eine spezifischere Erkenntnis, die sich direkt auf die Handlung bezieht (z.B. 'Nächstes Mal werde ich Jonas nicht sofort beschuldigen').",
+   "Überprüfe den gesamten Dialog auf übertriebenen Slang und mache ihn natürlicher."
+  ]
+ },
+ "werkstatt_lauf": "20"
+}

@@ -1,0 +1,668 @@
+{
+ "saetze": [
+  "Sophie hat unsere peinlichsten Geheimnisse veröffentlicht – und ich weiß warum.",
+  "Sophie, du warst immer so verschlossen, warum plötzlich so offenkundig?",
+  "Digga, sie hat sogar deine peinliche Tanzeinlage veröffentlicht.",
+  "Chill mal. Lass uns erst reden, bevor du was Falsches tust.",
+  "Falsch? Sophie hat unsere Geheimnisse verkauft! Das ist Verrat!",
+  "Klar, du wolltest einfach nur Geld verdienen, oder?",
+  "Warum hast du mir das nicht früher gesagt?",
+  "Safe. Wir finden eine Lösung.",
+  "Wallah, das ist ja mal heftig. Aber okay, ich bin dabei.",
+  "Wir starten eine Spendenaktion für deine Mutter, Sophie.",
+  "Und was ist mit meinem Geheimnis, Sophie? Das war privat!",
+  "Digga, Nex, du hast doch auch Geheimnisse. Wer ist jetzt die Heuchlerin?",
+  "Bruder, hör zu. Das bringt uns nicht weiter.",
+  "Ach, und was schlägst du vor, Can? Dass wir einfach vergessen, was sie getan hat?",
+  "Nein. Aber lass uns erst die Fakten klären.",
+  "Ein Unfall? Das glaubst du doch selbst nicht!",
+  "Mann, Nex, reg dich ab. Sophie hat doch schon gesagt, warum sie das gemacht hat.",
+  "Jonas hat recht. Wir sollten uns auf das Wesentliche konzentrieren.",
+  "Und was ist mit den anderen? Denen hast du auch wehgetan.",
+  "Okay, okay. Wir machen das so: Wir organisieren die Spendenaktion, und Sophie hört auf, die Nachrichten zu schreiben.",
+  "Safe. Das klingt fair.",
+  "Und was, wenn die anderen das nicht akzeptieren?",
+  "Dann müssen wir sie überzeugen. Zusammen.",
+  "Und Jonas? Der war mal wieder überrascht, dass er nicht der Böse ist. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Verrat",
+  "Freundschaft",
+  "Mutter",
+  "Spendenaktion"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Verrat",
+  "#Schülerinachrichten",
+  "#Spendenaktion",
+  "#NEXUS"
+ ],
+ "titel": "Sophies Geheimnis – Die Schülerinachrichten",
+ "stimmung": "emotional",
+ "beschreibung": "Nex entdeckt, dass ihre beste Freundin Sophie heimlich peinliche Geheimnisse der Mitschüler veröffentlicht – doch der Grund ist überraschend. Werden sie die Situation klären können?",
+ "pruef_fehler": [],
+ "woerter": 240,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "can"
+ ],
+ "idee": "Lena entdeckt, dass ihre beste Freundin Sophie heimlich für die Schülerinachrichten schreibt und peinliche Geheimnisse der Mitschüler verrät – bis Lena herausfindet, dass Sophie damit eigentlich nur ihre kranke Mutter unterstützt.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Sophie schreibt die Schülerinachrichten, um das Geld für die Behandlung ihrer kranken Mutter zu verdienen. Sie wollte es niemandem sagen, weil sie sich schämte.\n\nMOTIVE:\n- Nex: Will Sophie stoppen, weil sie ihre Geheimnisse veröffentlicht hat. Verbirgt, dass sie selbst auch peinliche Fakten über andere kennt.\n- Jonas: Will die Situation ausnutzen, um Sophie zu erpressen. Verbirgt, dass er selbst schon mal in einer ähnlichen Situation war.\n- Can: Will einen Kompromiss finden. Verbirgt, dass er von Sophies Situation wusste, aber Schweigen gelobt hat.\n- Sophie: Will das Geld für ihre Mutter verdienen. Verbirgt ihre Notlage.\n\nHOOK: \"Sophie hat unsere peinlichsten Geheimnisse veröffentlicht – und ich weiß warum.\"\n\nKONFLIKT: Nex will Sophie stoppen, weil sie ihre Geheimnisse veröffentlicht hat. Sie fürchtet, dass ihre Freundschaft zerstört wird und ihre eigenen Geheimnisse ans Licht kommen.\n\nHINWEISE:\n- Nex: \"Sophie, du warst immer so verschlossen, warum plötzlich so offenkundig?\"\n- Sophie: \"Ich kann nicht ewig schweigen, Nex. Es gibt Dinge, die müssen gesagt werden.\"\n\nFALSCHE_FAEHRTE: Jonas, weil er oft hinterhältig ist und die Situation ausnutzen könnte.\n\nESKALATION: Nex konfrontiert Sophie öffentlich, die Schülerinachrichten werden immer persönlicher und Nex' Freunde distanzieren sich von ihr.\n\nWENDUNG: Sophie gesteht, dass sie das Geld für ihre kranke Mutter braucht.\n\nAUFLOESUNG: Sophie: \"Ich wollte es niemandem sagen, Nex. Aber ich konnte das Geld für die Behandlung meiner Mutter nicht anders beschaffen.\"\n\nENDE: Nex entschuldigt sich bei Sophie und die Gruppe beschließt, gemeinsam eine Spendenaktion für Sophies Mutter zu starten. Jonas ist überrascht, dass er nicht der Böse ist.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1659.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 127.4,
+  "plan_s": 339.2,
+  "dialog_s": 488.7,
+  "lektorat_s": 409.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ae4042ce9d",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 7,
+     "zitat": "Warum hast du mir das nicht früher gesagt?",
+     "kriterium": "dialog",
+     "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Ein Unfall? Das glaubst du doch selbst nicht!",
+     "kriterium": "logik",
+     "problem": "Nex' Aussage ist unlogisch, da das Motiv von Sophie nicht bekannt ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Und was, wenn die anderen das nicht akzeptieren?",
+     "kriterium": "konflikt",
+     "problem": "Die Frage von Nex schwächt den Konflikt, da die anderen nicht explizit eingeführt wurden.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat Geheimnisse veröffentlicht",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Sophie die Geheimnisse veröffentlicht?"
+    ],
+    "unklar": "unklar"
+   },
+   "zusammenfassung": "Sophie hat Geheimnisse von Nex und anderen veröffentlicht, Nex ist wütend und will Rache, aber Can und Jonas versuchen, die Situation zu klären und eine Lösung zu finden.",
+   "anweisungen": [
+    "In Zeile 7: Kläre Sophies Motiv auf, um die Frage von Nex zu beantworten.",
+    "In Zeile 14: Biete eine logische Alternative zu Nex' Aussage an, um die Unklarheit zu beseitigen.",
+    "In Zeile 22: Führe die anderen explizit ein, um den Konflikt zu stärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 267.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.22,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Sophie hat unsere peinlichsten Geheimnisse veröffentlicht",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu allgemein und wenig fesselnd. Es fehlt ein konkretes Detail, das sofort Interesse weckt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Digga, sie hat sogar deine peinliche Tanzeinlage veröffentlicht.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' und die allgemeine Ausdrucksweise sind nicht überzeugend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Sophie hat unsere Geheimnisse verkauft! Das ist Verrat!",
+     "kriterium": "konflikt",
+     "problem": "Die Reaktion ist übertrieben und wenig nuanciert. Verrat ist ein starkes Wort, das nicht angemessen ist, ohne mehr Kontext.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "zitat": "Wallah, das ist ja mal heftig. Aber okay, ich bin dabei.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt hier noch unpassender und die Aussage ist wenig aussagekräftig. Es fehlt eine Begründung für Jonas' Teilnahme.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Wir starten eine Spendenaktion für deine Mutter, Sophie.",
+     "kriterium": "logik",
+     "problem": "Die Spendenaktion für Sophies Mutter wirkt willkürlich und unlogisch. Warum sollte das Sophie davon abhalten, Geheimnisse zu veröffentlichen?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Digga, Nex, du hast doch auch Geheimnisse. Wer ist jetzt die Heuchlerin?",
+     "kriterium": "figuren",
+     "problem": "Jonas' Aussage ist platt und dient nur dazu, den Konflikt zu verlängern. Es ist eine billige Taktik, um Nex zu provozieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Ein Unfall? Das glaubst du doch selbst nicht!",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unklar und unmotiviert. Es wird nicht erklärt, warum Sophie einen Unfall als Erklärung angeführt haben sollte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Wir organisieren die Spendenaktion, und Sophie hört auf, die Nachrichten zu schreiben.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es wird nicht gezeigt, wie die Freunde Sophie überzeugen oder wie die anderen Personen auf die Veröffentlichung reagieren.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Und Jonas? Der war mal wieder überrascht, dass er nicht der Böse ist.",
+     "kriterium": "figuren",
+     "problem": "Diese Zeile ist unnötig und wirkt wie ein billiger Witz. Sie untergräbt die Ernsthaftigkeit der Situation.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat peinliche Geheimnisse der Gruppe veröffentlicht.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "Geld verdienen (impliziert)",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Sophie die Geheimnisse veröffentlicht?",
+     "Was genau sind die Geheimnisse?",
+     "Wie reagieren die anderen Personen, deren Geheimnisse veröffentlicht wurden?"
+    ]
+   },
+   "zusammenfassung": "Sophie hat peinliche Geheimnisse der Gruppe veröffentlicht, was zu Wut und Misstrauen führt. Nex schlägt eine Spendenaktion für Sophies Mutter vor, um die Situation zu entschärfen. Am Ende einigen sich die Freunde auf einen Plan, um Sophie zu überzeugen, damit sie aufhört und die anderen zu überzeugen, die Situation zu akzeptieren.",
+   "anweisungen": [
+    "Zeile 0: Ersetze die allgemeine Eröffnung durch eine konkrete und fesselnde Szene, die das Geheimnis enthüllt.",
+    "Zeile 3 & 9: Überarbeite den Slang, um ihn authentischer und weniger erzwungen klingen zu lassen. Vermeide übermäßige Verwendung von 'Digga' und anderen Klischees.",
+    "Zeile 5: Reduziere die Dramatik der Reaktion auf Sophies Verhalten. Zeige stattdessen die Verwirrung und den Schock der Gruppe.",
+    "Zeile 11: Lösche die Spendenaktion für Sophies Mutter. Finde eine logischere Motivation für Sophie und eine überzeugendere Lösung für den Konflikt.",
+    "Zeile 16: Erkläre, warum Sophie einen Unfall als Erklärung angeführt hat, um die Szene verständlicher zu machen.",
+    "Zeile 20: Entwickle das Ende weiter. Zeige, wie die Freunde Sophie überzeugen und wie die anderen Personen auf die Veröffentlichung reagieren. Vermeide ein abruptes und unbefriedigendes Ende.",
+    "Zeile 24: Streiche diese Zeile. Sie ist unnötig und untergräbt die Ernsthaftigkeit der Geschichte."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 592.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.74,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 7,
+      "zitat": "Warum hast du mir das nicht früher gesagt?",
+      "kriterium": "dialog",
+      "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Ein Unfall? Das glaubst du doch selbst nicht!",
+      "kriterium": "logik",
+      "problem": "Nex' Aussage ist unlogisch, da das Motiv von Sophie nicht bekannt ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Und was, wenn die anderen das nicht akzeptieren?",
+      "kriterium": "konflikt",
+      "problem": "Die Frage von Nex schwächt den Konflikt, da die anderen nicht explizit eingeführt wurden.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat Geheimnisse veröffentlicht",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Sophie die Geheimnisse veröffentlicht?"
+     ],
+     "unklar": "unklar"
+    },
+    "zusammenfassung": "Sophie hat Geheimnisse von Nex und anderen veröffentlicht, Nex ist wütend und will Rache, aber Can und Jonas versuchen, die Situation zu klären und eine Lösung zu finden.",
+    "anweisungen": [
+     "In Zeile 7: Kläre Sophies Motiv auf, um die Frage von Nex zu beantworten.",
+     "In Zeile 14: Biete eine logische Alternative zu Nex' Aussage an, um die Unklarheit zu beseitigen.",
+     "In Zeile 22: Führe die anderen explizit ein, um den Konflikt zu stärken."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 267.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.22,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Sophie hat unsere peinlichsten Geheimnisse veröffentlicht",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu allgemein und wenig fesselnd. Es fehlt ein konkretes Detail, das sofort Interesse weckt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Digga, sie hat sogar deine peinliche Tanzeinlage veröffentlicht.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' und die allgemeine Ausdrucksweise sind nicht überzeugend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Sophie hat unsere Geheimnisse verkauft! Das ist Verrat!",
+      "kriterium": "konflikt",
+      "problem": "Die Reaktion ist übertrieben und wenig nuanciert. Verrat ist ein starkes Wort, das nicht angemessen ist, ohne mehr Kontext.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "zitat": "Wallah, das ist ja mal heftig. Aber okay, ich bin dabei.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt hier noch unpassender und die Aussage ist wenig aussagekräftig. Es fehlt eine Begründung für Jonas' Teilnahme.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Wir starten eine Spendenaktion für deine Mutter, Sophie.",
+      "kriterium": "logik",
+      "problem": "Die Spendenaktion für Sophies Mutter wirkt willkürlich und unlogisch. Warum sollte das Sophie davon abhalten, Geheimnisse zu veröffentlichen?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Digga, Nex, du hast doch auch Geheimnisse. Wer ist jetzt die Heuchlerin?",
+      "kriterium": "figuren",
+      "problem": "Jonas' Aussage ist platt und dient nur dazu, den Konflikt zu verlängern. Es ist eine billige Taktik, um Nex zu provozieren.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Ein Unfall? Das glaubst du doch selbst nicht!",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist unklar und unmotiviert. Es wird nicht erklärt, warum Sophie einen Unfall als Erklärung angeführt haben sollte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Wir organisieren die Spendenaktion, und Sophie hört auf, die Nachrichten zu schreiben.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es wird nicht gezeigt, wie die Freunde Sophie überzeugen oder wie die anderen Personen auf die Veröffentlichung reagieren.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Und Jonas? Der war mal wieder überrascht, dass er nicht der Böse ist.",
+      "kriterium": "figuren",
+      "problem": "Diese Zeile ist unnötig und wirkt wie ein billiger Witz. Sie untergräbt die Ernsthaftigkeit der Situation.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat peinliche Geheimnisse der Gruppe veröffentlicht.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "Geld verdienen (impliziert)",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Sophie die Geheimnisse veröffentlicht?",
+      "Was genau sind die Geheimnisse?",
+      "Wie reagieren die anderen Personen, deren Geheimnisse veröffentlicht wurden?"
+     ]
+    },
+    "zusammenfassung": "Sophie hat peinliche Geheimnisse der Gruppe veröffentlicht, was zu Wut und Misstrauen führt. Nex schlägt eine Spendenaktion für Sophies Mutter vor, um die Situation zu entschärfen. Am Ende einigen sich die Freunde auf einen Plan, um Sophie zu überzeugen, damit sie aufhört und die anderen zu überzeugen, die Situation zu akzeptieren.",
+    "anweisungen": [
+     "Zeile 0: Ersetze die allgemeine Eröffnung durch eine konkrete und fesselnde Szene, die das Geheimnis enthüllt.",
+     "Zeile 3 & 9: Überarbeite den Slang, um ihn authentischer und weniger erzwungen klingen zu lassen. Vermeide übermäßige Verwendung von 'Digga' und anderen Klischees.",
+     "Zeile 5: Reduziere die Dramatik der Reaktion auf Sophies Verhalten. Zeige stattdessen die Verwirrung und den Schock der Gruppe.",
+     "Zeile 11: Lösche die Spendenaktion für Sophies Mutter. Finde eine logischere Motivation für Sophie und eine überzeugendere Lösung für den Konflikt.",
+     "Zeile 16: Erkläre, warum Sophie einen Unfall als Erklärung angeführt hat, um die Szene verständlicher zu machen.",
+     "Zeile 20: Entwickle das Ende weiter. Zeige, wie die Freunde Sophie überzeugen und wie die anderen Personen auf die Veröffentlichung reagieren. Vermeide ein abruptes und unbefriedigendes Ende.",
+     "Zeile 24: Streiche diese Zeile. Sie ist unnötig und untergräbt die Ernsthaftigkeit der Geschichte."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 592.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.22",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 7,
+    "zitat": "Warum hast du mir das nicht früher gesagt?",
+    "kriterium": "dialog",
+    "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Ein Unfall? Das glaubst du doch selbst nicht!",
+    "kriterium": "logik",
+    "problem": "Nex' Aussage ist unlogisch, da das Motiv von Sophie nicht bekannt ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Und was, wenn die anderen das nicht akzeptieren?",
+    "kriterium": "konflikt",
+    "problem": "Die Frage von Nex schwächt den Konflikt, da die anderen nicht explizit eingeführt wurden.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Sophie hat unsere peinlichsten Geheimnisse veröffentlicht",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu allgemein und wenig fesselnd. Es fehlt ein konkretes Detail, das sofort Interesse weckt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Digga, sie hat sogar deine peinliche Tanzeinlage veröffentlicht.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' und die allgemeine Ausdrucksweise sind nicht überzeugend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Sophie hat unsere Geheimnisse verkauft! Das ist Verrat!",
+    "kriterium": "konflikt",
+    "problem": "Die Reaktion ist übertrieben und wenig nuanciert. Verrat ist ein starkes Wort, das nicht angemessen ist, ohne mehr Kontext.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "zitat": "Wallah, das ist ja mal heftig. Aber okay, ich bin dabei.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt hier noch unpassender und die Aussage ist wenig aussagekräftig. Es fehlt eine Begründung für Jonas' Teilnahme.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Wir starten eine Spendenaktion für deine Mutter, Sophie.",
+    "kriterium": "logik",
+    "problem": "Die Spendenaktion für Sophies Mutter wirkt willkürlich und unlogisch. Warum sollte das Sophie davon abhalten, Geheimnisse zu veröffentlichen?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Digga, Nex, du hast doch auch Geheimnisse. Wer ist jetzt die Heuchlerin?",
+    "kriterium": "figuren",
+    "problem": "Jonas' Aussage ist platt und dient nur dazu, den Konflikt zu verlängern. Es ist eine billige Taktik, um Nex zu provozieren.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Ein Unfall? Das glaubst du doch selbst nicht!",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist unklar und unmotiviert. Es wird nicht erklärt, warum Sophie einen Unfall als Erklärung angeführt haben sollte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Wir organisieren die Spendenaktion, und Sophie hört auf, die Nachrichten zu schreiben.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es wird nicht gezeigt, wie die Freunde Sophie überzeugen oder wie die anderen Personen auf die Veröffentlichung reagieren.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Und Jonas? Der war mal wieder überrascht, dass er nicht der Böse ist.",
+    "kriterium": "figuren",
+    "problem": "Diese Zeile ist unnötig und wirkt wie ein billiger Witz. Sie untergräbt die Ernsthaftigkeit der Situation.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sophie hat peinliche Geheimnisse der Gruppe veröffentlicht.",
+   "wer_ist_verantwortlich": "Sophie",
+   "motiv": "Geld verdienen (impliziert)",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Sophie die Geheimnisse veröffentlicht?",
+    "Was genau sind die Geheimnisse?",
+    "Wie reagieren die anderen Personen, deren Geheimnisse veröffentlicht wurden?"
+   ]
+  },
+  "zusammenfassung": "Sophie hat peinliche Geheimnisse der Gruppe veröffentlicht, was zu Wut und Misstrauen führt. Nex schlägt eine Spendenaktion für Sophies Mutter vor, um die Situation zu entschärfen. Am Ende einigen sich die Freunde auf einen Plan, um Sophie zu überzeugen, damit sie aufhört und die anderen zu überzeugen, die Situation zu akzeptieren.",
+  "anweisungen": [
+   "In Zeile 7: Kläre Sophies Motiv auf, um die Frage von Nex zu beantworten.",
+   "In Zeile 14: Biete eine logische Alternative zu Nex' Aussage an, um die Unklarheit zu beseitigen.",
+   "In Zeile 22: Führe die anderen explizit ein, um den Konflikt zu stärken.",
+   "Zeile 0: Ersetze die allgemeine Eröffnung durch eine konkrete und fesselnde Szene, die das Geheimnis enthüllt.",
+   "Zeile 3 & 9: Überarbeite den Slang, um ihn authentischer und weniger erzwungen klingen zu lassen. Vermeide übermäßige Verwendung von 'Digga' und anderen Klischees.",
+   "Zeile 5: Reduziere die Dramatik der Reaktion auf Sophies Verhalten. Zeige stattdessen die Verwirrung und den Schock der Gruppe.",
+   "Zeile 11: Lösche die Spendenaktion für Sophies Mutter. Finde eine logischere Motivation für Sophie und eine überzeugendere Lösung für den Konflikt.",
+   "Zeile 16: Erkläre, warum Sophie einen Unfall als Erklärung angeführt hat, um die Szene verständlicher zu machen.",
+   "Zeile 20: Entwickle das Ende weiter. Zeige, wie die Freunde Sophie überzeugen und wie die anderen Personen auf die Veröffentlichung reagieren. Vermeide ein abruptes und unbefriedigendes Ende.",
+   "Zeile 24: Streiche diese Zeile. Sie ist unnötig und untergräbt die Ernsthaftigkeit der Geschichte."
+  ]
+ },
+ "werkstatt_lauf": "20"
+}

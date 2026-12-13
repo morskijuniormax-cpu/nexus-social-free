@@ -1,0 +1,737 @@
+{
+ "saetze": [
+  "Kiki, was zum Teufel ist das schon wieder?",
+  "Digga, schon wieder so ein mysteriöses Paket! Was ist das jetzt?",
+  "Ein altes Fliegerabzeichen. Wild.",
+  "Das ist ja süß. Aber wer schickt dir die eigentlich?",
+  "Keine Ahnung. Und es ist mir auch egal.",
+  "Bruder, das ist doch nicht normal. Wir müssen das rausfinden!",
+  "Vielleicht ist es jemand, der dir nahesteht.",
+  "Oder jemand, der mich ärgern will.",
+  "Huzz, dann haben wir keine Spur.",
+  "Moment mal. Schaut mal hier.",
+  "Ein Zettel! Was steht da?",
+  "Kiki, bitte vergiss deine Träume nicht.",
+  "Das klingt wie... wie meine Oma.",
+  "Die Schrift sieht auch so aus.",
+  "Aber... warum sollte sie das tun?",
+  "Vielleicht will sie dir etwas sagen.",
+  "Ich wollte nicht, dass du denkst, ich bin sentimental, Nex.",
+  "Digga, das ist doch kein Grund, sich zu schämen.",
+  "Ich vermisse sie einfach.",
+  "Dann sollten wir sie anrufen.",
+  "Ja, das sollten wir.",
+  "Und was ist mit den Flugstunden, die deine Oma dir bezahlt hat?",
+  "Die habe ich aufgehoben.",
+  "Vielleicht ist das ein Zeichen, sie wieder aufzunehmen.",
+  "Ja, vielleicht hast du recht.",
+  "Digga, aber warum hat deine Oma das nicht einfach gesagt?",
+  "Ja, genau! Warum macht sie so ein Geheimnis draus?",
+  "Vielleicht hatte sie Angst, dass du nicht zuhörst.",
+  "Huzz, als ob ich so kindisch wäre.",
+  "Bruder, du bist manchmal echt stur.",
+  "Und du bist manchmal echt nervig!",
+  "Leute, bitte. Denkt doch mal an die Pakete. Das ist doch etwas Schönes.",
+  "Okay, okay. Entschuldigung. Aber du weißt, dass ich recht habe, Kiki.",
+  "Ja, ja. Aber ich will trotzdem erst mit meiner Oma reden, bevor ich etwas entscheide.",
+  "Und Kiki beschließt, ihre Flugstunden wieder aufzunehmen. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "sanft",
+  "neutral",
+  "aufgeregt",
+  "sanft",
+  "aufgeregt",
+  "sanft",
+  "traurig",
+  "sanft",
+  "traurig",
+  "sanft",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "sanft",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "sanft",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "sanft",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "mysteriöse Pakete",
+  "Fliegerabzeichen",
+  "Oma",
+  "Flugstunden",
+  "Träume",
+  "Freundschaft",
+  "Geheimnis",
+  "Enthüllung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Überraschung",
+  "#Jugend",
+  "#Emotionen",
+  "#Kurzgeschichte",
+  "#TikTok",
+  "#NEXUS"
+ ],
+ "titel": "Wer schickt Kiki die Pakete?",
+ "stimmung": "emotional",
+ "beschreibung": "Kiki bekommt mysteriöse Pakete mit Gegenständen aus ihrer Kindheit. Gemeinsam mit Nex und Mia findet sie heraus, dass ihre Oma die Pakete schickt, um sie an ihre Träume zu erinnern. Am Ende beschließt Kiki, ihre Flugstunden wieder aufzunehmen.",
+ "pruef_fehler": [],
+ "woerter": 268,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Kiki bekommt täglich mysteriöse Pakete mit Gegenständen, die an ihre Kindheit erinnern, aber niemand weiß, wer sie schickt – bis Mia einen Zettel mit einer ungewöhnlichen Bitte findet.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Kikis Oma schickt die Pakete, um Kiki daran zu erinnern, dass sie ihre Träume vom Fliegen nicht aufgeben soll. Die Oma hat selbst als junge Frau ein Fliegerabzeichen verdient, hat es aber nie genutzt.\nMOTIVE:\n- Nex: Will helfen und das Rätsel lösen, weil Kiki seine beste Freundin ist.\n- Kiki: Tut erst so, als ob es ihr egal ist, will aber eigentlich herausfinden, wer die Pakete schickt.\n- Mia: Will Kiki helfen, weil sie weiß, dass die Pakete Kiki mehr bedeuten, als sie zugibt.\nHOOK: \"Kiki, was zum Teufel ist das schon wieder?\"\nKONFLIKT: Kiki will wissen, wer die Pakete schickt, aber hat Angst vor den Erinnerungen. Mia will Kiki unterstützen, Nex will das Rätsel lösen.\nHINWEISE:\n- Kiki erwähnt, dass ihre Oma früher immer Fliegerabzeichen sammelte.\n- Mia bemerkt, dass die Schrift auf dem Zettel der Oma ähnlich sieht.\nFALSCHE_FAEHRTE: Sie verdächtigen zuerst einen alten Mitschüler, der Kiki früher immer ärgerte.\nESKALATION: Die Pakete werden immer persönlicher, bis ein Paket mit einem alten Flugticket von Kikis Oma kommt.\nWENDUNG: Mia erkennt, dass die Schrift auf dem Zettel der Oma gehört und Kiki gesteht, dass sie ihre Oma sehr vermisst.\nAUFLOESUNG: \"Ich wollte nicht, dass du denkst, ich bin sentimental, Nex.\"\nENDE: Kiki beschließt, die Flugstunden wieder aufzunehmen, die ihre Oma ihr bezahlt hat.\nSTIMMUNG: emotional\nORTE: wohnzimmer, park",
+ "versuch": 1,
+ "dauer_s": 1824.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 138.3,
+  "plan_s": 331.3,
+  "dialog_s": 603.2,
+  "lektorat_s": 551.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "c019191305",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.78,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Ein altes Fliegerabzeichen. Wild.",
+     "kriterium": "dialog",
+     "problem": "Die Antwort von Kiki auf die Frage von Nex wirkt uninteressiert und desinteressiert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Huzz, dann haben wir keine Spur.",
+     "kriterium": "logik",
+     "problem": "Nex gibt hier auf, obwohl es noch eine Spur gibt, nämlich den Zettel.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Ja, genau! Warum macht sie so ein Geheimnis draus?",
+     "kriterium": "dialog",
+     "problem": "Kiki wiederholt hier nur noch einmal seine Frage, anstatt eine Lösung zu finden oder weiter nachzuforschen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki erhält mysteriöse Pakete mit einem alten Fliegerabzeichen und einer Botschaft von seiner Oma.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Kiki die Pakete geschickt?",
+     "Warum hat Kikis Oma ihm die Pakete geschickt?"
+    ]
+   },
+   "zusammenfassung": "Kiki erhält mysteriöse Pakete mit einem alten Fliegerabzeichen und einer Botschaft von seiner Oma. Nex und Mia helfen Kiki dabei, das Rätsel zu lösen und Kiki entscheidet sich, seine Flugstunden wieder aufzunehmen.",
+   "anweisungen": [
+    "In Zeile 5: Kiki sollte eine interessierte oder neugierige Antwort geben, um das Interesse des Zuschauers zu wecken.",
+    "In Zeile 10: Nex sollte die Spur des Zettels erwähnen und weiter nachforschen.",
+    "In Zeile 26: Kiki sollte eine Lösung vorschlagen oder weiter nachforschen, anstatt nur seine Frage zu wiederholen.",
+    "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse des Zuschauers zu halten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 388.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 5,
+    "straffheit": 4
+   },
+   "gesamt": 3.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Kiki, was zum Teufel ist das schon wieder?",
+     "Kriterium": "dialog",
+     "Problem": "Der Erzähler-Dialog ist unnatürlich und wirkt aufgesetzt. Es ist ein billiger Versuch, Spannung zu erzeugen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Und es ist mir auch egal.",
+     "Kriterium": "figuren",
+     "Problem": "Kikis plötzliche Gleichgültigkeit wirkt unmotiviert und widerspricht ihrem sonstigen Charakter.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Huzz, dann haben wir keine Spur.",
+     "Kriterium": "dialog",
+     "Problem": "Die Verwendung von 'Huzz' ist unpassend und wirkt gezwungen. Der Dialog wirkt insgesamt unnatürlich und wenig authentisch.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich wollte nicht, dass du denkst, ich bin sentimental, Nex.",
+     "Kriterium": "figuren",
+     "Problem": "Kikis Aussage wirkt aufgesetzt und dient nur dazu, einen Konflikt zu erzeugen, der nicht wirklich notwendig ist.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Aber warum hat deine Oma das nicht einfach gesagt?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist zu direkt und nimmt Kiki die Möglichkeit, selbst eine Lösung zu finden. Der Dialog wirkt dadurch etwas steif.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Und du bist manchmal echt nervig!",
+     "Kriterium": "konflikt",
+     "Problem": "Der Streit zwischen Kiki und Nex ist oberflächlich und wenig überzeugend. Er wirkt eher wie eine billige Füllung als ein echter Konflikt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 33,
+     "Zitat": "Okay, okay. Entschuldigung.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Entschuldigung wirkt abrupt und unmotiviert. Es fehlt eine angemessene Reaktion auf den Streit.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki erhält ein Paket mit einem Fliegerabzeichen und beschließt, ihre Oma anzurufen, um über die Flugstunden zu sprechen.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Paket geschickt und warum?",
+     "Warum hat Kiki ihre Flugstunden aufgegeben?",
+     "Warum hat die Oma das Abzeichen nicht direkt geschickt?"
+    ]
+   },
+   "zusammenfassung": "Kiki erhält ein mysteriöses Paket mit einem alten Fliegerabzeichen, das sie an ihre verstorbene Oma erinnert. Mia erkennt die Handschrift und ermutigt Kiki, ihre Oma anzurufen und die alten Flugstunden wieder aufzunehmen. Kiki entscheidet sich, mit ihrer Oma zu sprechen, bevor sie eine Entscheidung trifft.",
+   "anweisungen": [
+    "Zeile 1: Erzähler-Dialog entfernen und Nex direkt mit der Frage beginnen: 'Digga, schon wieder so ein mysteriöses Paket! Was ist das jetzt?'",
+    "Zeile 5: Kikis Gleichgültigkeit entfernen und stattdessen eine neugierige Reaktion einbauen.",
+    "Zeile 9: 'Huzz' durch eine natürlichere Reaktion ersetzen, z.B. 'Verdammt, das macht die Sache komplizierter.'",
+    "Zeile 17: Kikis Aussage über Sentimentalität entfernen oder umschreiben, um sie glaubwürdiger zu machen.",
+    "Zeile 26: Die Frage umformulieren, um Kiki mehr Raum für ihre eigenen Gedanken zu geben, z.B. 'Warum hat sie es nicht direkt angesprochen?'",
+    "Zeile 31: Den Streit zwischen Kiki und Nex subtiler gestalten und vermeiden, dass er so abrupt endet."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 557.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 3.5,
+   "wendung": 2.5,
+   "ende": 5.5,
+   "straffheit": 4.5
+  },
+  "gesamt": 4.3,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.78,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Ein altes Fliegerabzeichen. Wild.",
+      "kriterium": "dialog",
+      "problem": "Die Antwort von Kiki auf die Frage von Nex wirkt uninteressiert und desinteressiert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Huzz, dann haben wir keine Spur.",
+      "kriterium": "logik",
+      "problem": "Nex gibt hier auf, obwohl es noch eine Spur gibt, nämlich den Zettel.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Ja, genau! Warum macht sie so ein Geheimnis draus?",
+      "kriterium": "dialog",
+      "problem": "Kiki wiederholt hier nur noch einmal seine Frage, anstatt eine Lösung zu finden oder weiter nachzuforschen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki erhält mysteriöse Pakete mit einem alten Fliegerabzeichen und einer Botschaft von seiner Oma.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Kiki die Pakete geschickt?",
+      "Warum hat Kikis Oma ihm die Pakete geschickt?"
+     ]
+    },
+    "zusammenfassung": "Kiki erhält mysteriöse Pakete mit einem alten Fliegerabzeichen und einer Botschaft von seiner Oma. Nex und Mia helfen Kiki dabei, das Rätsel zu lösen und Kiki entscheidet sich, seine Flugstunden wieder aufzunehmen.",
+    "anweisungen": [
+     "In Zeile 5: Kiki sollte eine interessierte oder neugierige Antwort geben, um das Interesse des Zuschauers zu wecken.",
+     "In Zeile 10: Nex sollte die Spur des Zettels erwähnen und weiter nachforschen.",
+     "In Zeile 26: Kiki sollte eine Lösung vorschlagen oder weiter nachforschen, anstatt nur seine Frage zu wiederholen.",
+     "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse des Zuschauers zu halten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 388.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 5,
+     "straffheit": 4
+    },
+    "gesamt": 3.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Kiki, was zum Teufel ist das schon wieder?",
+      "Kriterium": "dialog",
+      "Problem": "Der Erzähler-Dialog ist unnatürlich und wirkt aufgesetzt. Es ist ein billiger Versuch, Spannung zu erzeugen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Und es ist mir auch egal.",
+      "Kriterium": "figuren",
+      "Problem": "Kikis plötzliche Gleichgültigkeit wirkt unmotiviert und widerspricht ihrem sonstigen Charakter.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Huzz, dann haben wir keine Spur.",
+      "Kriterium": "dialog",
+      "Problem": "Die Verwendung von 'Huzz' ist unpassend und wirkt gezwungen. Der Dialog wirkt insgesamt unnatürlich und wenig authentisch.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich wollte nicht, dass du denkst, ich bin sentimental, Nex.",
+      "Kriterium": "figuren",
+      "Problem": "Kikis Aussage wirkt aufgesetzt und dient nur dazu, einen Konflikt zu erzeugen, der nicht wirklich notwendig ist.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Aber warum hat deine Oma das nicht einfach gesagt?",
+      "Kriterium": "dialog",
+      "Problem": "Die Frage ist zu direkt und nimmt Kiki die Möglichkeit, selbst eine Lösung zu finden. Der Dialog wirkt dadurch etwas steif.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Und du bist manchmal echt nervig!",
+      "Kriterium": "konflikt",
+      "Problem": "Der Streit zwischen Kiki und Nex ist oberflächlich und wenig überzeugend. Er wirkt eher wie eine billige Füllung als ein echter Konflikt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 33,
+      "Zitat": "Okay, okay. Entschuldigung.",
+      "Kriterium": "figuren",
+      "Problem": "Nex' Entschuldigung wirkt abrupt und unmotiviert. Es fehlt eine angemessene Reaktion auf den Streit.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki erhält ein Paket mit einem Fliegerabzeichen und beschließt, ihre Oma anzurufen, um über die Flugstunden zu sprechen.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat das Paket geschickt und warum?",
+      "Warum hat Kiki ihre Flugstunden aufgegeben?",
+      "Warum hat die Oma das Abzeichen nicht direkt geschickt?"
+     ]
+    },
+    "zusammenfassung": "Kiki erhält ein mysteriöses Paket mit einem alten Fliegerabzeichen, das sie an ihre verstorbene Oma erinnert. Mia erkennt die Handschrift und ermutigt Kiki, ihre Oma anzurufen und die alten Flugstunden wieder aufzunehmen. Kiki entscheidet sich, mit ihrer Oma zu sprechen, bevor sie eine Entscheidung trifft.",
+    "anweisungen": [
+     "Zeile 1: Erzähler-Dialog entfernen und Nex direkt mit der Frage beginnen: 'Digga, schon wieder so ein mysteriöses Paket! Was ist das jetzt?'",
+     "Zeile 5: Kikis Gleichgültigkeit entfernen und stattdessen eine neugierige Reaktion einbauen.",
+     "Zeile 9: 'Huzz' durch eine natürlichere Reaktion ersetzen, z.B. 'Verdammt, das macht die Sache komplizierter.'",
+     "Zeile 17: Kikis Aussage über Sentimentalität entfernen oder umschreiben, um sie glaubwürdiger zu machen.",
+     "Zeile 26: Die Frage umformulieren, um Kiki mehr Raum für ihre eigenen Gedanken zu geben, z.B. 'Warum hat sie es nicht direkt angesprochen?'",
+     "Zeile 31: Den Streit zwischen Kiki und Nex subtiler gestalten und vermeiden, dass er so abrupt endet."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 557.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.78",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.83",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist doch“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Ein altes Fliegerabzeichen. Wild.",
+    "kriterium": "dialog",
+    "problem": "Die Antwort von Kiki auf die Frage von Nex wirkt uninteressiert und desinteressiert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Huzz, dann haben wir keine Spur.",
+    "kriterium": "logik",
+    "problem": "Nex gibt hier auf, obwohl es noch eine Spur gibt, nämlich den Zettel.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Ja, genau! Warum macht sie so ein Geheimnis draus?",
+    "kriterium": "dialog",
+    "problem": "Kiki wiederholt hier nur noch einmal seine Frage, anstatt eine Lösung zu finden oder weiter nachzuforschen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Kiki, was zum Teufel ist das schon wieder?",
+    "Kriterium": "dialog",
+    "Problem": "Der Erzähler-Dialog ist unnatürlich und wirkt aufgesetzt. Es ist ein billiger Versuch, Spannung zu erzeugen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Und es ist mir auch egal.",
+    "Kriterium": "figuren",
+    "Problem": "Kikis plötzliche Gleichgültigkeit wirkt unmotiviert und widerspricht ihrem sonstigen Charakter.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Huzz, dann haben wir keine Spur.",
+    "Kriterium": "dialog",
+    "Problem": "Die Verwendung von 'Huzz' ist unpassend und wirkt gezwungen. Der Dialog wirkt insgesamt unnatürlich und wenig authentisch.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich wollte nicht, dass du denkst, ich bin sentimental, Nex.",
+    "Kriterium": "figuren",
+    "Problem": "Kikis Aussage wirkt aufgesetzt und dient nur dazu, einen Konflikt zu erzeugen, der nicht wirklich notwendig ist.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Aber warum hat deine Oma das nicht einfach gesagt?",
+    "Kriterium": "dialog",
+    "Problem": "Die Frage ist zu direkt und nimmt Kiki die Möglichkeit, selbst eine Lösung zu finden. Der Dialog wirkt dadurch etwas steif.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Und du bist manchmal echt nervig!",
+    "Kriterium": "konflikt",
+    "Problem": "Der Streit zwischen Kiki und Nex ist oberflächlich und wenig überzeugend. Er wirkt eher wie eine billige Füllung als ein echter Konflikt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 33,
+    "Zitat": "Okay, okay. Entschuldigung.",
+    "Kriterium": "figuren",
+    "Problem": "Nex' Entschuldigung wirkt abrupt und unmotiviert. Es fehlt eine angemessene Reaktion auf den Streit.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Kiki erhält ein Paket mit einem Fliegerabzeichen und beschließt, ihre Oma anzurufen, um über die Flugstunden zu sprechen.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat das Paket geschickt und warum?",
+    "Warum hat Kiki ihre Flugstunden aufgegeben?",
+    "Warum hat die Oma das Abzeichen nicht direkt geschickt?"
+   ]
+  },
+  "zusammenfassung": "Kiki erhält ein mysteriöses Paket mit einem alten Fliegerabzeichen, das sie an ihre verstorbene Oma erinnert. Mia erkennt die Handschrift und ermutigt Kiki, ihre Oma anzurufen und die alten Flugstunden wieder aufzunehmen. Kiki entscheidet sich, mit ihrer Oma zu sprechen, bevor sie eine Entscheidung trifft.",
+  "anweisungen": [
+   "In Zeile 5: Kiki sollte eine interessierte oder neugierige Antwort geben, um das Interesse des Zuschauers zu wecken.",
+   "In Zeile 10: Nex sollte die Spur des Zettels erwähnen und weiter nachforschen.",
+   "In Zeile 26: Kiki sollte eine Lösung vorschlagen oder weiter nachforschen, anstatt nur seine Frage zu wiederholen.",
+   "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse des Zuschauers zu halten.",
+   "Zeile 1: Erzähler-Dialog entfernen und Nex direkt mit der Frage beginnen: 'Digga, schon wieder so ein mysteriöses Paket! Was ist das jetzt?'",
+   "Zeile 5: Kikis Gleichgültigkeit entfernen und stattdessen eine neugierige Reaktion einbauen.",
+   "Zeile 9: 'Huzz' durch eine natürlichere Reaktion ersetzen, z.B. 'Verdammt, das macht die Sache komplizierter.'",
+   "Zeile 17: Kikis Aussage über Sentimentalität entfernen oder umschreiben, um sie glaubwürdiger zu machen.",
+   "Zeile 26: Die Frage umformulieren, um Kiki mehr Raum für ihre eigenen Gedanken zu geben, z.B. 'Warum hat sie es nicht direkt angesprochen?'",
+   "Zeile 31: Den Streit zwischen Kiki und Nex subtiler gestalten und vermeiden, dass er so abrupt endet."
+  ]
+ },
+ "werkstatt_lauf": "20"
+}

@@ -1,0 +1,590 @@
+{
+ "saetze": [
+  "Wieder ein Ausweis – wieder mein Name. Aber ich war es nicht!",
+  "Digga, Jonas, guck mal! Der Ausweis ist von 2003, aber mein Name steht drauf.",
+  "Warum sollte Max so einen alten Ausweis fälschen? Das ergibt keinen Sinn.",
+  "Interessant. 2003 gab es noch keine Sicherheitsfeatures.",
+  "Der Hausmeister wird komisch, wenn ich ihn darauf anspreche. Der steckt da mit drin.",
+  "Hausmeister, was weißt du über den Ausweis? Raus mit der Sprache!",
+  "Der lügt. Der weiß mehr, als er zugibt.",
+  "Mann, Nex, lass den alten Mann in Ruhe. Das bringt uns nicht weiter.",
+  "Der Rektor hat Max gerade gedroht. Wenn er den Ausweis nicht findet, fliegt er von der Schule!",
+  "Shit, das wird immer schlimmer. Ich muss was unternehmen.",
+  "Ich habe etwas gefunden. Ein Flyer für die Party mit Jonas' Nummer drauf.",
+  "Jonas, du hast den Ausweis gefälscht, um die Party zu schmuggeln. Dein Name ist halb wegradiert – Max Jonas.",
+  "Okay, okay, ich war es. Ich wollte die Party retten.",
+  "Nex, du hast doch keine Beweise! Das ist alles Spekulation.",
+  "Doch, ich habe Fotos von dir, wie du den Flyer druckst.",
+  "Und ich habe gesehen, wie du den Ausweis in deiner Tasche hattest.",
+  "Okay, okay, vielleicht habe ich den Ausweis gemacht. Aber ich wollte doch nur eine coole Party schmeißen.",
+  "Und dabei hast du Max in die Scheiße geritten.",
+  "Ja, und jetzt muss er die Konsequenzen tragen.",
+  "Es tut mir leid, Max. Ich habe nicht nachgedacht.",
+  "Max wird freigesprochen, Jonas muss die Party absagen. Kiki lacht trocken: \"Und ich dachte schon, ich muss mir neue Freunde suchen.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "nex",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "wütend",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Ausweis",
+  "gefälscht",
+  "Party",
+  "Jonas",
+  "Max",
+  "Hausmeister",
+  "Flyer",
+  "Nummer"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#School",
+  "#Friends",
+  "#Truth",
+  "#Party",
+  "#Secret",
+  "#TikTokStory"
+ ],
+ "titel": "Wer hat den Ausweis gefälscht?",
+ "stimmung": "spannung",
+ "beschreibung": "Nex entdeckt einen alten Schulleiter-Ausweis mit seinem Namen. Wer hat ihn gefälscht? Die Suche führt zu unerwarteten Enthüllungen.",
+ "pruef_fehler": [],
+ "woerter": 265,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "jonas"
+ ],
+ "idee": "Jeden Morgen findet Max einen neuen, alten Schulleiter-Ausweis in seinem Schrank, der auf das Jahr 2003 datiert ist, in dem sein Name steht – doch er hat nie vorher von diesem Ausweis gehört.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Jonas hat den Ausweis 2003 gefälscht, um als Schulleiter eine Party im Schulgebäude zu schmeißen. Max wurde fälschlich beschuldigt, weil Jonas' Name auf dem Ausweis als \"Max Jonas\" geschrieben stand.\n\nMOTIVE:\n- Nex: Will den Schuldigen finden und beweisen, dass Max unschuldig ist.\n- Kiki: Will wissen, wer hinter der Sache steckt, und hat heimlich Beweise gesammelt.\n- Jonas: Will sich aus der Affäre ziehen und die Party retten, ohne erwischt zu werden.\n\nHOOK: \"Wieder ein Ausweis – wieder mein Name. Aber ich war es nicht!\"\n\nKONFLIKT: Nex und Kiki wollen beweisen, dass Max unschuldig ist, während Jonas versucht, seine Spur zu verwischen. Max riskiert, von der Schule zu fliegen.\n\nHINWEISE:\n- Kiki: \"Funny, der Ausweis ist von 2003. Damals gab es noch keine Sicherheitsfeatures.\"\n- Jonas: \"Warum sollte Max so einen alten Ausweis fälschen? Das macht doch keinen Sinn.\"\n\nFALSCHE_FAEHRTE: Anfangs verdächtigt man den Hausmeister, weil er Zugang zu alten Schulleiter-Ausweisen hat und immer seltsam reagiert, wenn man ihn darauf anspricht.\n\nESKALATION: Der Rektor droht Max mit Schulverweis, wenn er den Ausweis nicht findet. Jonas wird immer nervöser und macht Fehler.\n\nWENDUNG: Kiki findet einen Flyer für die Party mit Jonas' Handynummer als Kontakt.\n\nAUFLOESUNG: Nex: \"Jonas, du hast den Ausweis gefälscht, um die Party zu schmuggeln. Dein Name ist halb wegradiert – Max Jonas.\"\n\nENDE: Max wird freigesprochen, Jonas muss die Party absagen und wird vom Rektor bestraft. Kiki sagt trocken: \"Und ich dachte schon, ich muss mir neue Freunde suchen.\"\n\nSTIMMUNG: spannung\n\nORTE: klassenzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1501.2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 134.5,
+  "plan_s": 327.2,
+  "dialog_s": 471.4,
+  "lektorat_s": 407.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "3375091e4a",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.73,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Wieder ein Ausweis – wieder mein Name. Aber ich war es nicht!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Nex, du hast doch keine Beweise! Das ist alles Spekulation.",
+     "kriterium": "dialog",
+     "problem": "Dieser Dialog wirkt unecht und gezwungen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist schwach und bietet keine Pointe oder Entscheidungen, die nachwirken.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein gefälschter Ausweis wurde gefunden und Jonas wurde als Täter enttarnt.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte eine coole Party schmeißen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und seine Freunde müssen herausfinden, wer einen alten Ausweis gefälscht hat, um eine Party zu schmuggeln. Sie entdecken, dass Jonas der Täter ist, und müssen ihn zur Verantwortung ziehen.",
+   "anweisungen": [
+    "Bessere die Einleitung, um das Interesse der Zuschauer von Anfang an zu wecken.",
+    "Arbeite an den Dialogen, um sie natürlicher und echter klingen zu lassen.",
+    "Stärke das Ende, indem du eine Pointe oder Entscheidungen einführst, die nachwirken.",
+    "Entwickle den Konflikt weiter, um ihn packender und persönlicher zu gestalten.",
+    "Füge mehr überraschende Wendungen ein, um die Geschichte interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 303.9
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Jonas, guck mal!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Digga' ist überstrapaziert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Warum sollte Max so einen alten Ausweis fälschen?",
+     "kriterium": "logik",
+     "problem": "Die Frage ist unlogisch. Es wird impliziert, dass Max den Ausweis gefälscht hat, obwohl Jonas der Schuldige ist. Das verwirrt den Zuschauer.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Der Hausmeister wird komisch, wenn ich ihn darauf anspreche.",
+     "kriterium": "figuren",
+     "problem": "Die Andeutung des Hausmeisters als Komplize ist unklar und wird nicht weiter ausgeführt. Er dient nur als Plot Device.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Mann, Nex, lass den alten Mann in Ruhe.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist steif und wenig natürlich. Jonas' Reaktion wirkt unpassend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Nex, du hast doch keine Beweise!",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Einwand ist schwach, da Kiki und Nex bereits Beweise vorgelegt haben. Es fehlt an Spannung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Und ich dachte schon, ich muss mir neue Freunde suchen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Kikis Kommentar wirkt deplatziert und löst keine Spannung auf.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein gefälschter Ausweis taucht auf, der Nex' Namen trägt, und führt zu einer Untersuchung, die letztendlich Jonas' Fälschung aufdeckt.",
+    "wer_ist_verantwortlich": "Jonas hat den Ausweis gefälscht.",
+    "motiv": "Jonas wollte eine Party veranstalten und dabei Max in Schwierigkeiten bringen.",
+    "wendung": "Die Enthüllung, dass Jonas den Ausweis gefälscht hat, um die Party zu retten, und dass er Fotos von sich beim Drucken des Flyers hat.",
+    "offene_fragen": [
+     "Warum wurde Max' Ausweis gefälscht und Nex' Name darauf gesetzt?",
+     "Warum hat Jonas Max in Schwierigkeiten gebracht?"
+    ]
+   },
+   "zusammenfassung": "Ein gefälschter Ausweis taucht auf, der Nex' Namen trägt, was zu Verdächtigungen und Ermittlungen führt. Nex deckt auf, dass Jonas den Ausweis gefälscht hat, um eine Party zu veranstalten und Max in Schwierigkeiten gebracht hat. Am Ende wird Max freigesprochen, Jonas muss die Party absagen, und Kiki kommentiert die Situation sarkastisch.",
+   "anweisungen": [
+    "Zeile 3: Lösche die Zeile komplett. Sie ist verwirrend und trägt nicht zur Geschichte bei.",
+    "Zeile 5: Entferne die Erwähnung des Hausmeisters, da sie nicht weitergeführt wird.",
+    "Zeile 8: Überarbeite den Dialog, um ihn natürlicher und weniger steif zu gestalten. Lass Jonas' Reaktion auf Nex' Ermittlungen glaubwürdiger wirken.",
+    "Zeile 14: Lass Jonas' Einwand fallen. Die Beweise sind bereits vorgelegt, und ein weiterer Streit würde die Handlung verlangsamen.",
+    "Zeile 21: Ersetze Kikis Kommentar durch eine prägnantere und wirkungsvollere Abschlusszeile, die die Konsequenzen von Jonas' Handlungen hervorhebt oder einen subtilen Hinweis auf zukünftige Ereignisse gibt.",
+    "Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßigen Slang. Konzentriere dich auf natürliche Gesprächsmuster."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 478.2
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 3.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.89,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.73,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Wieder ein Ausweis – wieder mein Name. Aber ich war es nicht!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist langweilig und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Nex, du hast doch keine Beweise! Das ist alles Spekulation.",
+      "kriterium": "dialog",
+      "problem": "Dieser Dialog wirkt unecht und gezwungen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist schwach und bietet keine Pointe oder Entscheidungen, die nachwirken.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein gefälschter Ausweis wurde gefunden und Jonas wurde als Täter enttarnt.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Er wollte eine coole Party schmeißen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex und seine Freunde müssen herausfinden, wer einen alten Ausweis gefälscht hat, um eine Party zu schmuggeln. Sie entdecken, dass Jonas der Täter ist, und müssen ihn zur Verantwortung ziehen.",
+    "anweisungen": [
+     "Bessere die Einleitung, um das Interesse der Zuschauer von Anfang an zu wecken.",
+     "Arbeite an den Dialogen, um sie natürlicher und echter klingen zu lassen.",
+     "Stärke das Ende, indem du eine Pointe oder Entscheidungen einführst, die nachwirken.",
+     "Entwickle den Konflikt weiter, um ihn packender und persönlicher zu gestalten.",
+     "Füge mehr überraschende Wendungen ein, um die Geschichte interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 303.9
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.05,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Jonas, guck mal!",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Digga' ist überstrapaziert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Warum sollte Max so einen alten Ausweis fälschen?",
+      "kriterium": "logik",
+      "problem": "Die Frage ist unlogisch. Es wird impliziert, dass Max den Ausweis gefälscht hat, obwohl Jonas der Schuldige ist. Das verwirrt den Zuschauer.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Der Hausmeister wird komisch, wenn ich ihn darauf anspreche.",
+      "kriterium": "figuren",
+      "problem": "Die Andeutung des Hausmeisters als Komplize ist unklar und wird nicht weiter ausgeführt. Er dient nur als Plot Device.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Mann, Nex, lass den alten Mann in Ruhe.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist steif und wenig natürlich. Jonas' Reaktion wirkt unpassend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Nex, du hast doch keine Beweise!",
+      "kriterium": "konflikt",
+      "problem": "Jonas' Einwand ist schwach, da Kiki und Nex bereits Beweise vorgelegt haben. Es fehlt an Spannung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Und ich dachte schon, ich muss mir neue Freunde suchen.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Kikis Kommentar wirkt deplatziert und löst keine Spannung auf.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein gefälschter Ausweis taucht auf, der Nex' Namen trägt, und führt zu einer Untersuchung, die letztendlich Jonas' Fälschung aufdeckt.",
+     "wer_ist_verantwortlich": "Jonas hat den Ausweis gefälscht.",
+     "motiv": "Jonas wollte eine Party veranstalten und dabei Max in Schwierigkeiten bringen.",
+     "wendung": "Die Enthüllung, dass Jonas den Ausweis gefälscht hat, um die Party zu retten, und dass er Fotos von sich beim Drucken des Flyers hat.",
+     "offene_fragen": [
+      "Warum wurde Max' Ausweis gefälscht und Nex' Name darauf gesetzt?",
+      "Warum hat Jonas Max in Schwierigkeiten gebracht?"
+     ]
+    },
+    "zusammenfassung": "Ein gefälschter Ausweis taucht auf, der Nex' Namen trägt, was zu Verdächtigungen und Ermittlungen führt. Nex deckt auf, dass Jonas den Ausweis gefälscht hat, um eine Party zu veranstalten und Max in Schwierigkeiten gebracht hat. Am Ende wird Max freigesprochen, Jonas muss die Party absagen, und Kiki kommentiert die Situation sarkastisch.",
+    "anweisungen": [
+     "Zeile 3: Lösche die Zeile komplett. Sie ist verwirrend und trägt nicht zur Geschichte bei.",
+     "Zeile 5: Entferne die Erwähnung des Hausmeisters, da sie nicht weitergeführt wird.",
+     "Zeile 8: Überarbeite den Dialog, um ihn natürlicher und weniger steif zu gestalten. Lass Jonas' Reaktion auf Nex' Ermittlungen glaubwürdiger wirken.",
+     "Zeile 14: Lass Jonas' Einwand fallen. Die Beweise sind bereits vorgelegt, und ein weiterer Streit würde die Handlung verlangsamen.",
+     "Zeile 21: Ersetze Kikis Kommentar durch eine prägnantere und wirkungsvollere Abschlusszeile, die die Konsequenzen von Jonas' Handlungen hervorhebt oder einen subtilen Hinweis auf zukünftige Ereignisse gibt.",
+     "Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßigen Slang. Konzentriere dich auf natürliche Gesprächsmuster."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 478.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.73",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.05"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Wieder ein Ausweis – wieder mein Name. Aber ich war es nicht!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist langweilig und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Nex, du hast doch keine Beweise! Das ist alles Spekulation.",
+    "kriterium": "dialog",
+    "problem": "Dieser Dialog wirkt unecht und gezwungen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist schwach und bietet keine Pointe oder Entscheidungen, die nachwirken.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Jonas, guck mal!",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Digga' ist überstrapaziert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Warum sollte Max so einen alten Ausweis fälschen?",
+    "kriterium": "logik",
+    "problem": "Die Frage ist unlogisch. Es wird impliziert, dass Max den Ausweis gefälscht hat, obwohl Jonas der Schuldige ist. Das verwirrt den Zuschauer.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Der Hausmeister wird komisch, wenn ich ihn darauf anspreche.",
+    "kriterium": "figuren",
+    "problem": "Die Andeutung des Hausmeisters als Komplize ist unklar und wird nicht weiter ausgeführt. Er dient nur als Plot Device.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Mann, Nex, lass den alten Mann in Ruhe.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist steif und wenig natürlich. Jonas' Reaktion wirkt unpassend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Nex, du hast doch keine Beweise!",
+    "kriterium": "konflikt",
+    "problem": "Jonas' Einwand ist schwach, da Kiki und Nex bereits Beweise vorgelegt haben. Es fehlt an Spannung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Und ich dachte schon, ich muss mir neue Freunde suchen.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Kikis Kommentar wirkt deplatziert und löst keine Spannung auf.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein gefälschter Ausweis taucht auf, der Nex' Namen trägt, und führt zu einer Untersuchung, die letztendlich Jonas' Fälschung aufdeckt.",
+   "wer_ist_verantwortlich": "Jonas hat den Ausweis gefälscht.",
+   "motiv": "Jonas wollte eine Party veranstalten und dabei Max in Schwierigkeiten bringen.",
+   "wendung": "Die Enthüllung, dass Jonas den Ausweis gefälscht hat, um die Party zu retten, und dass er Fotos von sich beim Drucken des Flyers hat.",
+   "offene_fragen": [
+    "Warum wurde Max' Ausweis gefälscht und Nex' Name darauf gesetzt?",
+    "Warum hat Jonas Max in Schwierigkeiten gebracht?"
+   ]
+  },
+  "zusammenfassung": "Ein gefälschter Ausweis taucht auf, der Nex' Namen trägt, was zu Verdächtigungen und Ermittlungen führt. Nex deckt auf, dass Jonas den Ausweis gefälscht hat, um eine Party zu veranstalten und Max in Schwierigkeiten gebracht hat. Am Ende wird Max freigesprochen, Jonas muss die Party absagen, und Kiki kommentiert die Situation sarkastisch.",
+  "anweisungen": [
+   "Bessere die Einleitung, um das Interesse der Zuschauer von Anfang an zu wecken.",
+   "Arbeite an den Dialogen, um sie natürlicher und echter klingen zu lassen.",
+   "Stärke das Ende, indem du eine Pointe oder Entscheidungen einführst, die nachwirken.",
+   "Entwickle den Konflikt weiter, um ihn packender und persönlicher zu gestalten.",
+   "Füge mehr überraschende Wendungen ein, um die Geschichte interessanter zu machen.",
+   "Zeile 3: Lösche die Zeile komplett. Sie ist verwirrend und trägt nicht zur Geschichte bei.",
+   "Zeile 5: Entferne die Erwähnung des Hausmeisters, da sie nicht weitergeführt wird.",
+   "Zeile 8: Überarbeite den Dialog, um ihn natürlicher und weniger steif zu gestalten. Lass Jonas' Reaktion auf Nex' Ermittlungen glaubwürdiger wirken.",
+   "Zeile 14: Lass Jonas' Einwand fallen. Die Beweise sind bereits vorgelegt, und ein weiterer Streit würde die Handlung verlangsamen.",
+   "Zeile 21: Ersetze Kikis Kommentar durch eine prägnantere und wirkungsvollere Abschlusszeile, die die Konsequenzen von Jonas' Handlungen hervorhebt oder einen subtilen Hinweis auf zukünftige Ereignisse gibt.",
+   "Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßigen Slang. Konzentriere dich auf natürliche Gesprächsmuster."
+  ]
+ },
+ "werkstatt_lauf": "20"
+}

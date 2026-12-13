@@ -1,0 +1,735 @@
+{
+ "saetze": [
+  "Warum hängst du plötzlich nur noch mit Ben ab, Em?",
+  "Digga, Emma, was läuft hier? Du vernachlässigst mich total!",
+  "Alter, seit wann seid ihr zwei unzertrennlich?",
+  "Chill mal. Vielleicht solltet ihr reden.",
+  "Ich versuche es ja! Aber sie blockt mich ab.",
+  "Leute, ich hab was gefunden. Schaut her!",
+  "Was ist das?",
+  "Ein Zettel unter Emmas Bett. \"Ich passe auf dich auf.",
+  "Klingt nicht gut.",
+  "Ben! Er hat das geschrieben, oder?",
+  "Warum? Was ist hier los?",
+  "Warum hast du nichts gesagt, Em?",
+  "Es tut mir leid. Lass uns das zusammen regeln.",
+  "Und warum erzählst du mir das erst jetzt?",
+  "Das ist doch verrückt! Wer stalkt dich denn?",
+  "Hast du das der Polizei gesagt?",
+  "Das ist doch Quatsch! Die Polizei muss das wissen.",
+  "Und was sagen sie?",
+  "Das ist doch nicht dein Ernst! Du lässt sie einfach weiter in Gefahr leben?",
+  "Vielleicht nicht. Aber ich will helfen.",
+  "Dann hör auf, sie anzugreifen. Zusammen finden wir eine Lösung.",
+  "Und was können wir tun?",
+  "Erstmal abwarten. Aber wir sind für dich da, Em.",
+  "Ja, das sind wir. Tut mir leid, dass ich so ausgeflippt bin.",
+  "Also, was machen wir jetzt?",
+  "Wir halten zusammen. Und passen aufeinander auf.",
+  "Und du? Würdest du deinen Freunden vertrauen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "can",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Geheimnis",
+  "Stalker",
+  "Vertrauen",
+  "Freundschaft",
+  "Jugendzimmer",
+  "Schulhof"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Vertrauen",
+  "#Eifersucht",
+  "#Jugend",
+  "#Drama",
+  "#NEXUS"
+ ],
+ "titel": "Emmas geheimnisvoller Beschützer",
+ "stimmung": "emotional",
+ "beschreibung": "Nex ist sauer, weil seine beste Freundin Emma plötzlich nur noch mit Ben abhängt. Als er herausfindet, dass Ben eigentlich Emmas Cousin ist, der sie vor einem Stalker beschützt, entschuldigt er sich und bietet an, gemeinsam eine Lösung zu finden.",
+ "pruef_fehler": [
+  "zu kurz: 205 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 205,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "robin"
+ ],
+ "idee": "Lena ist eifersüchtig, weil ihre beste Freundin Emma plötzlich viel Zeit mit dem neuen Mitschüler Ben verbringt, und findet heraus, dass Ben eigentlich Emmas Cousin ist, der sie vor einem Stalker beschützen soll.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Ben ist Emmas Cousin und soll sie vor einem Stalker beschützen, den Emma niemandem erzählt hat.\nMOTIVE: Nex ist eifersüchtig und fühlt sich von Emma vernachlässigt. Emma will ihre Familie beschützen und vertraut nur Ben. Can versucht, den Frieden zu wahren, und Robin ist neugierig und will helfen.\nHOOK: \"Warum hängst du plötzlich nur noch mit Ben ab, Em?\"\nKONFLIKT: Nex will Emma zurückgewinnen und verstehen, was los ist. Emma will ihre Privatsphäre schützen. Can will den Streit schlichten, Robin will helfen.\nHINWEISE: Emma sagt: \"Ben versteht das einfach.\" (Andeutung, dass Ben mehr weiß.) Ben sagt: \"Ich passe auf sie auf.\" (Direkt, aber nicht offensichtlich.)\nFALSCHE_FAEHRTE: Man denkt, Ben ist an Emma interessiert und will Nex' Freundschaft sabotieren.\nESKALATION: Nex konfrontiert Ben, Emma wird wütend und geht weg. Robin findet zufällig einen Zettel mit einer Drohung.\nWENDUNG: Ben erklärt, dass er Emmas Cousin ist und sie vor einem Stalker beschützt.\nAUFLOESUNG: \"Ich bin ihr Cousin, und ich beschütze sie vor jemandem, der sie stalkt.\"\nENDE: Nex entschuldigt sich bei Emma und bietet an, gemeinsam eine Lösung zu finden.\nSTIMMUNG: emotional\nORTE: schulhof, jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1585.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 135.3,
+  "plan_s": 254.2,
+  "dialog_s": 470.4,
+  "lektorat_s": 406.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "8a12d47eab",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert, wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+   ],
+   "code_fehler": [
+    "zu kurz: 205 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Warum hängst du plötzlich nur noch mit Ben ab, Em?",
+     "kriterium": "hook",
+     "problem": "Die Frage ist zu vage und gibt keinen Hinweis auf den Konflikt in der Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Warum hast du nichts gesagt, Em?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist redundant, da Nex bereits weiß, dass Emma gestalkt wird.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Ja, das sind wir. Tut mir leid, dass ich so ausgeflippt bin.",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer Entschuldigung, ohne dass der Konflikt gelöst wurde.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Emma wird von einem Unbekannten gestalkt.",
+    "wer_ist_verantwortlich": "Unklar",
+    "motiv": "Unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist der Unbekannte, der Emma stalkt?",
+     "Was ist das Motiv hinter dem Stalking?"
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass seine Freundin Emma von einem Unbekannten gestalkt wird. Er ist wütend und aufgeregt, aber Can und Robin helfen ihm, die Situation zu klären und Emma zu unterstützen.",
+   "anweisungen": [
+    "Die Einführung sollte klarer sein und direkt auf den Konflikt hinweisen.",
+    "Die Frage in Zeile 12 sollte gestrichen werden, da sie redundant ist.",
+    "Die Geschichte sollte mit einer Lösung für den Konflikt enden, anstatt nur mit einer Entschuldigung.",
+    "Es sollten mehr Hinweise auf den Stalker und sein Motiv gegeben werden, um die Spannung aufrechtzuerhalten.",
+    "Die Charaktere sollten mehr Emotionen zeigen, um den Konflikt echter wirken zu lassen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 303.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 4.15,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+   ],
+   "code_fehler": [
+    "zu kurz: 205 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Emma, was läuft hier?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und erzwungen. 'Digga' passt nicht zu der sonst eher neutralen Sprache.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Warum? Was ist hier los?",
+     "Kriterium": "konflikt",
+     "problem": "Die Frage ist zu allgemein und wenig dramatisch. Nex' Wut wirkt dadurch nicht authentisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Es tut mir leid.",
+     "Kriterium": "figuren",
+     "problem": "Nex' Entschuldigung kommt ohne erkennbaren Anlass und wirkt unmotiviert. Was genau bereut sie?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Hast du das der Polizei gesagt?",
+     "Kriterium": "logik",
+     "problem": "Die Frage ist angesichts der beschriebenen Situation (Stalker-Hinweise) unrealistisch. Die Figuren sollten hier proaktiver handeln.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Du lässt sie einfach weiter in Gefahr leben?",
+     "Kriterium": "konflikt",
+     "problem": "Die Anschuldigung ist übertrieben und wirkt konstruiert. Der Konflikt eskaliert ohne nachvollziehbaren Grund.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Dann hör auf, sie anzugreifen.",
+     "Kriterium": "dialog",
+     "problem": "Der Rat ist widersprüchlich, da Nex gerade versucht, das Problem anzusprechen. Der Dialog wirkt unlogisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Aber wir sind für dich da, Em.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine Lösung oder Auflösung des Konflikts.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Also, was machen wir jetzt?",
+     "Kriterium": "straffheit",
+     "problem": "Die Frage ist redundant, da die Antwort bereits in der vorherigen Zeile gegeben wurde.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 4,
+     "Zitat": "Chill mal.",
+     "Kriterium": "dialog",
+     "problem": "Der Rat ist klischeehaft und wenig hilfreich. 'Chill mal' ist ein abgedroschener Ratschlag.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Emma distanziert sich von Nex, und ein Zettel unter Emmas Bett deutet auf eine mögliche Stalker-Situation hin, bei der Ben involviert sein könnte.",
+    "wer_ist_verantwortlich": "Ben wird verdächtigt, den Zettel geschrieben zu haben, aber es ist unklar, ob er tatsächlich der Stalker ist.",
+    "motiv": "unklar",
+    "wendung": "Die Entdeckung des Zettels unter Emmas Bett.",
+    "offene_fragen": [
+     "Warum distanziert sich Emma von Nex?",
+     "Warum hat Ben den Zettel geschrieben (wenn er ihn geschrieben hat)?",
+     "Was genau ist das Ziel des Stalkers?",
+     "Warum zögern sie, die Polizei zu informieren?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil Emma sich von ihr distanziert hat. Robin findet einen Zettel, der darauf hindeutet, dass Ben etwas damit zu tun hat. Die Freunde beschließen, zusammenzuhalten und zu warten, was passiert, ohne die Polizei einzuschalten.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg. Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßigen Slang.",
+    "Zeile 16: Lass Robin oder Nex die Polizei kontaktieren. Das Ignorieren der Situation ist unrealistisch und untergräbt die Spannung.",
+    "Zeile 19: Überarbeite die Anschuldigung, um sie weniger übertrieben und konstruiert zu gestalten. Konzentriere dich auf die Fakten und die Sorgen.",
+    "Zeile 21: Entferne die widersprüchliche Aussage. Can sollte einen konstruktiveren Rat geben.",
+    "Zeile 23: Entwickle ein konkreteres Ende. Zeige, wie die Freunde Emma helfen oder wie sie die Situation angehen.",
+    "Zeile 26: Gib den Freunden eine aktive Rolle bei der Lösung des Problems. 'Zusammenhalten' ist zu passiv.",
+    "Zeile 27: Überarbeite das Outro, um es an das überarbeitete Ende anzupassen und einen Cliffhanger oder eine Frage zu hinterlassen, die zum Weitersehen anregt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 509.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 6.0,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 2.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.45,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert, wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+    ],
+    "code_fehler": [
+     "zu kurz: 205 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Warum hängst du plötzlich nur noch mit Ben ab, Em?",
+      "kriterium": "hook",
+      "problem": "Die Frage ist zu vage und gibt keinen Hinweis auf den Konflikt in der Geschichte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Warum hast du nichts gesagt, Em?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist redundant, da Nex bereits weiß, dass Emma gestalkt wird.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Ja, das sind wir. Tut mir leid, dass ich so ausgeflippt bin.",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer Entschuldigung, ohne dass der Konflikt gelöst wurde.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Emma wird von einem Unbekannten gestalkt.",
+     "wer_ist_verantwortlich": "Unklar",
+     "motiv": "Unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist der Unbekannte, der Emma stalkt?",
+      "Was ist das Motiv hinter dem Stalking?"
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass seine Freundin Emma von einem Unbekannten gestalkt wird. Er ist wütend und aufgeregt, aber Can und Robin helfen ihm, die Situation zu klären und Emma zu unterstützen.",
+    "anweisungen": [
+     "Die Einführung sollte klarer sein und direkt auf den Konflikt hinweisen.",
+     "Die Frage in Zeile 12 sollte gestrichen werden, da sie redundant ist.",
+     "Die Geschichte sollte mit einer Lösung für den Konflikt enden, anstatt nur mit einer Entschuldigung.",
+     "Es sollten mehr Hinweise auf den Stalker und sein Motiv gegeben werden, um die Spannung aufrechtzuerhalten.",
+     "Die Charaktere sollten mehr Emotionen zeigen, um den Konflikt echter wirken zu lassen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 303.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 4.15,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+    ],
+    "code_fehler": [
+     "zu kurz: 205 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist doch“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Emma, was läuft hier?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und erzwungen. 'Digga' passt nicht zu der sonst eher neutralen Sprache.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Warum? Was ist hier los?",
+      "Kriterium": "konflikt",
+      "problem": "Die Frage ist zu allgemein und wenig dramatisch. Nex' Wut wirkt dadurch nicht authentisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Es tut mir leid.",
+      "Kriterium": "figuren",
+      "problem": "Nex' Entschuldigung kommt ohne erkennbaren Anlass und wirkt unmotiviert. Was genau bereut sie?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Hast du das der Polizei gesagt?",
+      "Kriterium": "logik",
+      "problem": "Die Frage ist angesichts der beschriebenen Situation (Stalker-Hinweise) unrealistisch. Die Figuren sollten hier proaktiver handeln.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Du lässt sie einfach weiter in Gefahr leben?",
+      "Kriterium": "konflikt",
+      "problem": "Die Anschuldigung ist übertrieben und wirkt konstruiert. Der Konflikt eskaliert ohne nachvollziehbaren Grund.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Dann hör auf, sie anzugreifen.",
+      "Kriterium": "dialog",
+      "problem": "Der Rat ist widersprüchlich, da Nex gerade versucht, das Problem anzusprechen. Der Dialog wirkt unlogisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Aber wir sind für dich da, Em.",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine Lösung oder Auflösung des Konflikts.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Also, was machen wir jetzt?",
+      "Kriterium": "straffheit",
+      "problem": "Die Frage ist redundant, da die Antwort bereits in der vorherigen Zeile gegeben wurde.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 4,
+      "Zitat": "Chill mal.",
+      "Kriterium": "dialog",
+      "problem": "Der Rat ist klischeehaft und wenig hilfreich. 'Chill mal' ist ein abgedroschener Ratschlag.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Emma distanziert sich von Nex, und ein Zettel unter Emmas Bett deutet auf eine mögliche Stalker-Situation hin, bei der Ben involviert sein könnte.",
+     "wer_ist_verantwortlich": "Ben wird verdächtigt, den Zettel geschrieben zu haben, aber es ist unklar, ob er tatsächlich der Stalker ist.",
+     "motiv": "unklar",
+     "wendung": "Die Entdeckung des Zettels unter Emmas Bett.",
+     "offene_fragen": [
+      "Warum distanziert sich Emma von Nex?",
+      "Warum hat Ben den Zettel geschrieben (wenn er ihn geschrieben hat)?",
+      "Was genau ist das Ziel des Stalkers?",
+      "Warum zögern sie, die Polizei zu informieren?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil Emma sich von ihr distanziert hat. Robin findet einen Zettel, der darauf hindeutet, dass Ben etwas damit zu tun hat. Die Freunde beschließen, zusammenzuhalten und zu warten, was passiert, ohne die Polizei einzuschalten.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg. Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßigen Slang.",
+     "Zeile 16: Lass Robin oder Nex die Polizei kontaktieren. Das Ignorieren der Situation ist unrealistisch und untergräbt die Spannung.",
+     "Zeile 19: Überarbeite die Anschuldigung, um sie weniger übertrieben und konstruiert zu gestalten. Konzentriere dich auf die Fakten und die Sorgen.",
+     "Zeile 21: Entferne die widersprüchliche Aussage. Can sollte einen konstruktiveren Rat geben.",
+     "Zeile 23: Entwickle ein konkreteres Ende. Zeige, wie die Freunde Emma helfen oder wie sie die Situation angehen.",
+     "Zeile 26: Gib den Freunden eine aktive Rolle bei der Lösung des Problems. 'Zusammenhalten' ist zu passiv.",
+     "Zeile 27: Überarbeite das Outro, um es an das überarbeitete Ende anzupassen und einen Cliffhanger oder eine Frage zu hinterlassen, die zum Weitersehen anregt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 509.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.76",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.15",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert, wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+  ],
+  "code_fehler": [
+   "zu kurz: 205 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist doch“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Warum hängst du plötzlich nur noch mit Ben ab, Em?",
+    "kriterium": "hook",
+    "problem": "Die Frage ist zu vage und gibt keinen Hinweis auf den Konflikt in der Geschichte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Warum hast du nichts gesagt, Em?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist redundant, da Nex bereits weiß, dass Emma gestalkt wird.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Ja, das sind wir. Tut mir leid, dass ich so ausgeflippt bin.",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer Entschuldigung, ohne dass der Konflikt gelöst wurde.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Emma, was läuft hier?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und erzwungen. 'Digga' passt nicht zu der sonst eher neutralen Sprache.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Warum? Was ist hier los?",
+    "Kriterium": "konflikt",
+    "problem": "Die Frage ist zu allgemein und wenig dramatisch. Nex' Wut wirkt dadurch nicht authentisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Es tut mir leid.",
+    "Kriterium": "figuren",
+    "problem": "Nex' Entschuldigung kommt ohne erkennbaren Anlass und wirkt unmotiviert. Was genau bereut sie?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Hast du das der Polizei gesagt?",
+    "Kriterium": "logik",
+    "problem": "Die Frage ist angesichts der beschriebenen Situation (Stalker-Hinweise) unrealistisch. Die Figuren sollten hier proaktiver handeln.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Du lässt sie einfach weiter in Gefahr leben?",
+    "Kriterium": "konflikt",
+    "problem": "Die Anschuldigung ist übertrieben und wirkt konstruiert. Der Konflikt eskaliert ohne nachvollziehbaren Grund.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Dann hör auf, sie anzugreifen.",
+    "Kriterium": "dialog",
+    "problem": "Der Rat ist widersprüchlich, da Nex gerade versucht, das Problem anzusprechen. Der Dialog wirkt unlogisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Aber wir sind für dich da, Em.",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine Lösung oder Auflösung des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Also, was machen wir jetzt?",
+    "Kriterium": "straffheit",
+    "problem": "Die Frage ist redundant, da die Antwort bereits in der vorherigen Zeile gegeben wurde.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Emma distanziert sich von Nex, und ein Zettel unter Emmas Bett deutet auf eine mögliche Stalker-Situation hin, bei der Ben involviert sein könnte.",
+   "wer_ist_verantwortlich": "Ben wird verdächtigt, den Zettel geschrieben zu haben, aber es ist unklar, ob er tatsächlich der Stalker ist.",
+   "motiv": "unklar",
+   "wendung": "Die Entdeckung des Zettels unter Emmas Bett.",
+   "offene_fragen": [
+    "Warum distanziert sich Emma von Nex?",
+    "Warum hat Ben den Zettel geschrieben (wenn er ihn geschrieben hat)?",
+    "Was genau ist das Ziel des Stalkers?",
+    "Warum zögern sie, die Polizei zu informieren?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil Emma sich von ihr distanziert hat. Robin findet einen Zettel, der darauf hindeutet, dass Ben etwas damit zu tun hat. Die Freunde beschließen, zusammenzuhalten und zu warten, was passiert, ohne die Polizei einzuschalten.",
+  "anweisungen": [
+   "Die Einführung sollte klarer sein und direkt auf den Konflikt hinweisen.",
+   "Die Frage in Zeile 12 sollte gestrichen werden, da sie redundant ist.",
+   "Die Geschichte sollte mit einer Lösung für den Konflikt enden, anstatt nur mit einer Entschuldigung.",
+   "Es sollten mehr Hinweise auf den Stalker und sein Motiv gegeben werden, um die Spannung aufrechtzuerhalten.",
+   "Die Charaktere sollten mehr Emotionen zeigen, um den Konflikt echter wirken zu lassen.",
+   "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg. Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßigen Slang.",
+   "Zeile 16: Lass Robin oder Nex die Polizei kontaktieren. Das Ignorieren der Situation ist unrealistisch und untergräbt die Spannung.",
+   "Zeile 19: Überarbeite die Anschuldigung, um sie weniger übertrieben und konstruiert zu gestalten. Konzentriere dich auf die Fakten und die Sorgen.",
+   "Zeile 21: Entferne die widersprüchliche Aussage. Can sollte einen konstruktiveren Rat geben.",
+   "Zeile 23: Entwickle ein konkreteres Ende. Zeige, wie die Freunde Emma helfen oder wie sie die Situation angehen.",
+   "Zeile 26: Gib den Freunden eine aktive Rolle bei der Lösung des Problems. 'Zusammenhalten' ist zu passiv.",
+   "Zeile 27: Überarbeite das Outro, um es an das überarbeitete Ende anzupassen und einen Cliffhanger oder eine Frage zu hinterlassen, die zum Weitersehen anregt."
+  ]
+ },
+ "werkstatt_lauf": "20"
+}
