@@ -1,0 +1,793 @@
+{
+ "saetze": [
+  "Jonas, du hast wieder Post – und das ist nicht von Amazon!",
+  "Alter, schon wieder so ein teures Paket! Wer schickt mir denn dauernd Kaffee?",
+  "Digga, das ist schon das dritte Paket diese Woche. Das muss doch einen Grund haben!",
+  "Jonas, du bist doch so begeistert von Kaffee. Vielleicht hat jemand deine Reviews gesehen und will dich unterstützen.",
+  "Meine Reviews? Die schaut doch niemand!",
+  "Bruder, du unterschätzt dich. Vielleicht hat dich jemand adoptiert?",
+  "Ich schwöre, wenn das ein Scherz ist, krieg ich Riesenärger.",
+  "Jonas, beruhig dich. Vielleicht sollten wir erst mal herausfinden, wer es ist.",
+  "Mia, du bist doch immer so ruhig. Aber das ist nicht normal! Irgendwer verfolgt mich!",
+  "Jonas, bitte. Ich... ich könnte mir vorstellen, dass es jemand ist, der dich bewundert.",
+  "Bewundert? Wer soll mich denn bewundern?",
+  "Ich meine... jemand, der deine Leidenschaft sieht und dich unterstützen will.",
+  "Mia, was willst du mir sagen?",
+  "Es war ich. Ich wollte dich unterstützen, ohne dass du denkst, ich wäre weird.",
+  "Mia... das ist... ich weiß nicht, was ich sagen soll.",
+  "Digga, das ist ja mal eine Überraschung!",
+  "Mia, warum hast du das gemacht? Und warum hast du es nicht einfach gesagt?",
+  "Ich hatte Angst, dass du mich auslachen würdest. Ich wollte nur deine Leidenschaft unterstützen.",
+  "Mia, das ist... sweet. Aber du hättest einfach mit mir reden sollen.",
+  "Wirklich?",
+  "Klar, warum nicht? Das wäre cool. Lass uns zusammen einen Kaffee testen.",
+  "Okay...",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Kaffee",
+  "Geheimnis",
+  "Bewunderer",
+  "TikTok",
+  "Geständnis",
+  "Freundschaft",
+  "Unterstützung",
+  "Überraschung"
+ ],
+ "hashtags": [
+  "#KaffeeLiebe",
+  "#Geheimnis",
+  "#Bewunderer",
+  "#TikTok",
+  "#Freundschaft",
+  "#Geständnis",
+  "#Support",
+  "#Überraschung"
+ ],
+ "titel": "Wer ist der Kaffee-König?",
+ "stimmung": "spannung",
+ "beschreibung": "Jonas erhält mysteriöse Kaffee-Pakete und findet heraus, dass seine Freundin Mia dahintersteckt. Eine spannende Geschichte über heimliche Bewunderung und echte Freundschaft.",
+ "pruef_fehler": [],
+ "woerter": 241,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "mia"
+ ],
+ "idee": "Jonas findet jeden Morgen ein mysteriöses Paket mit einem neuen, teuren Kaffee vor seiner Tür, ohne Absender, bis er herausfindet, dass es von einem anonymen Bewunderer seiner TikTok-Kaffee-Reviews kommt.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Mia bewundert Jonas' Kaffee-Reviews heimlich und schickt ihm die Pakete, weil sie seine Leidenschaft unterstützen will, ohne dass er es erfährt. Sie hat Angst, dass er sie auslacht, wenn sie sich outet.\nMOTIVE: <Nex: Will Jonas' Geheimnis lösen, weil er Chaos liebt und Jonas ärgern will. / Jonas: Will den mysteriösen Absender finden, um Ruhm zu ernten und sich als Star zu präsentieren. / Mia: Will Jonas' Leidenschaft unterstützen, ohne dass er von ihrer Bewunderung erfährt.>\nHOOK: \"Jonas, du hast wieder Post – und das ist nicht von Amazon!\"\nKONFLIKT: <Nex will Jonas' Geheimnis lüften, Jonas will den Absender finden und berühmt werden, Mia will anonym bleiben.>\nHINWEISE: <Mia sagt: \"Ich finde es toll, wie du dich für Kaffee begeistern kannst.\" / Mia wirkt nervös, als Jonas über den Absender spricht.>\nFALSCHE_FAEHRTE: <Nex verdächtigt zuerst Jonas' Ex-Freundin, weil sie eifersüchtig sein könnte.>\nESKALATION: <Jonas postet die mysteriösen Pakete auf TikTok und zieht Aufmerksamkeit auf sich. Der Absender droht, die Pakete zu stoppen.>\nWENDUNG: <Mia gesteht, dass sie die Pakete schickt, weil sie Jonas' Leidenschaft bewundert.>\nAUFLOESUNG: <Mia: \"Es war ich. Ich wollte dich unterstützen, ohne dass du denkst, ich wäre weird.\">\nENDE: <Jonas ist gerührt, aber Nex lacht und sagt: \"Und ich dachte schon, du hast einen geheimen Fanboy!\" Mia läuft rot an und geht schnell weg. Jonas ruft ihr nach: \"Hey, lass uns zusammen einen Kaffee testen!\" – Mia lächelt.>\nSTIMMUNG: <emotional|spannung>\nORTE: <stadt|hochhaus>",
+ "id": "fab41f2f30",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 8
+   },
+   "gesamt": 6.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 8
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "3 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 11,
+     "zitat": "Jonas (wuetend): Nein, Mia, das geht zu weit. Ich lass mir meinen Ruhm nicht klauen!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Reaktion erscheint übertrieben und unhöflich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Jonas (wuetend): Nex, das ist nicht lustig! Mia hat mich belogen. Wer weiß, was sie sonst noch vor mir verbirgt.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Wut auf Mia erscheint unangemessen, da sie ihm nichts Böses wollte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Jonas (neutral): Ich weiß, Nex. Es ist nur... überraschend. Und ein bisschen unheimlich.",
+     "kriterium": "ende",
+     "problem": "Das Ende der Geschichte erscheint etwas unzufriedenstellend, da Jonas' Gefühle gegenüber Mia unklar bleiben.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas erhält Kaffee-Pakete von einem unbekannten Absender.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Jonas unterstützen, ohne dass er denkt, sie wäre weird.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas erhält mysteriöse Kaffee-Pakete und vermutet, dass seine Ex ihn stalkt. Nex und Mia verdächtigen Mia, die jedoch gesteht, dass sie Jonas heimlich Kaffee schickt, um ihn zu unterstützen. Jonas ist initially wütend, aber Nex und Mia überreden ihn, Mia eine Chance zu geben.",
+   "anweisungen": [
+    "In Zeile 11 Jonas' Reaktion abmildern, um seine Wut auf Mia verständlicher zu machen.",
+    "In Zeile 23 Jonas' Konflikt mit Mia nuancieren, um seine Wut auf sie weniger übertrieben wirken zu lassen.",
+    "In Zeile 26 Jonas' Gefühle gegenüber Mia klarer formulieren, um das Ende der Geschichte befriedigender zu gestalten.",
+    "Die Geschichte könnte von einer klareren Motivation für Jonas' initiallyes Misstrauen gegenüber Mia profitieren.",
+    "Die Entwicklung von Jonas' Beziehung zu Mia könnte vertieft werden, um den Konflikt zwischen ihnen besser zu lösen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 375.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, schon wieder so ein teures Paket!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ich finde es toll, wie du dich",
+     "kriterium": "figuren",
+     "problem": "Mias Kommentar wirkt deplatziert und unpassend im Kontext der Aufregung der anderen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Die ist doch immer noch eifersüchtig",
+     "kriterium": "logik",
+     "problem": "Die Annahme, dass die Ex-Freundin Kaffee-Pakete schickt, ist weit hergeholt und unlogisch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Bruder, du musst das auf TikTok",
+     "kriterium": "dialog",
+     "problem": "Nex' Kommentar wirkt aufgesetzt und dient nur dazu, die Handlung voranzutreiben, ohne organisch in den Dialog zu passen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Es war ich. Ich wollte dich",
+     "kriterium": "endung",
+     "problem": "Die Enthüllung ist abrupt und wenig überzeugend. Es fehlt eine Vorbereitung oder subtile Hinweise.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und ich dachte schon, du hast",
+     "kriterium": "dialog",
+     "problem": "Nex' Kommentar ist unnötig und trivialisiert die Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Nex, das ist nicht lustig!",
+     "kriterium": "konflikt",
+     "problem": "Der Streit zwischen Jonas und Nex wirkt erzwungen und wenig überzeugend.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas erhält Kaffee-Pakete, die sich als von Mia entpuppen.",
+    "wer_ist_verantwortlich": "Mia hat die Kaffee-Pakete geschickt.",
+    "motiv": "Mia wollte Jonas unterstützen, ohne dass er denkt, sie wäre 'weird'.",
+    "wendung": "Mia gesteht, dass sie die Pakete geschickt hat.",
+    "offene_fragen": [
+     "Warum hat Mia Angst, offen mit Jonas zu sprechen?",
+     "Warum glaubt Jonas sofort, dass es seine Ex-Freundin ist?"
+    ]
+   },
+   "zusammenfassung": "Jonas erhält unerwartet Kaffee-Pakete und vermutet eine eifersüchtige Ex-Freundin. Mia gesteht, dass sie die Pakete geschickt hat, um Jonas heimlich zu unterstützen. Nach anfänglichem Zorn und Verwirrung akzeptieren Jonas und Mia die Situation und beschließen, gemeinsam Kaffee zu testen.",
+   "anweisungen": [
+    "Zeile 8: Die Vermutung, dass es die Ex-Freundin ist, sollte entweder gestrichen oder durch eine plausiblere Erklärung ersetzt werden.",
+    "Zeile 15: Die Enthüllung von Mia sollte subtiler und glaubwürdiger gestaltet werden. Füge vorherige Hinweise ein.",
+    "Zeile 5: Mias Kommentar sollte entweder entfernt oder durch eine passendere Reaktion ersetzt werden, die besser zu ihrer Persönlichkeit passt.",
+    "Zeile 2: Überarbeite den Slang, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übertriebene Ausdrücke.",
+    "Zeile 12: Nex' Kommentar sollte entweder entfernt oder in den Kontext der Geschichte integriert werden, um ihn weniger aufgesetzt wirken zu lassen.",
+    "Zeile 23: Der Streit zwischen Jonas und Nex sollte entweder gestrichen oder durch einen überzeugenderen Konflikt ersetzt werden, der die Charaktere besser widerspiegelt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 507.5
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.66,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jonas, du hast wieder Post - und das ist nicht von Amazon!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Meine Reviews? Die schaut doch niemand!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort klingt nicht authentisch für einen Teenager.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Es war ich. Ich wollte dich unterstützen, ohne dass du denkst, ich wäre weird.",
+     "kriterium": "logik",
+     "problem": "Mias Motiv für ihr Handeln ist nicht klar kommuniziert und wirkt unglaubwürdig.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas erhält mysteriöse Pakete mit Kaffee und findet heraus, dass Mia dahintersteckt.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Jonas unterstützen und seine Leidenschaft für Kaffee fördern.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas erhält mysteriöse Pakete mit Kaffee. Nex und Mia helfen ihm herauszufinden, wer der Absender ist. Es stellt sich heraus, dass Mia es ist, die Jonas unterstützen wollte.",
+   "anweisungen": [
+    "Bessere die Einleitung, um den Zuschauer neugierig zu machen.",
+    "Passe den Dialog an, um Jonas' Antwort authentischer klingen zu lassen.",
+    "Kläre Mias Motiv für ihr Handeln klarer und glaubwürdiger.",
+    "Erhöhe den Konflikt zwischen den Figuren, um die Geschichte spannender zu gestalten.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 309.8
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, schon wieder so ein teures Paket!",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt gezwungen und unnatürlich.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Digga, das ist ja mal eine Überraschung!",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt gezwungen und unnatürlich.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Mia, du bist doch immer so ruhig.",
+     "Kriterium": "figuren",
+     "Problem": "Die Aussage über Mias Charakter ist unbegründet und wirkt aufgesetzt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Wer soll mich denn bewundern?",
+     "Kriterium": "logik",
+     "Problem": "Jonas hat Kaffee-Reviews online. Es ist logisch, dass jemand diese sieht und ihn bewundert.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Es war ich. Ich wollte dich unterstützen,",
+     "Kriterium": "konflikt",
+     "Problem": "Die Enthüllung ist zu abrupt und wenig dramatisch. Es fehlt eine Steigerung der Spannung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Ich wollte nur deine Leidenschaft unterstützen.",
+     "Kriterium": "motiv",
+     "Problem": "Das Motiv wirkt schwach und wenig überzeugend. Warum ist Mia so zurückhaltend?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Klar, warum nicht? Das wäre cool.",
+     "Kriterium": "dialog",
+     "Problem": "Jonas' Reaktion wirkt unnatürlich schnell und wenig emotional. Er geht von Misstrauen zu Akzeptanz ohne erkennbaren Grund über.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas erhält unerklärliche Kaffeepakete, und Mia gesteht, dass sie diese geschickt hat.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Jonas unterstützen, ohne dass er sich unwohl fühlt.",
+    "wendung": "Mia gesteht, dass sie die Pakete geschickt hat.",
+    "offene_fragen": [
+     "Warum hat Mia Angst, Jonas direkt zu sagen, dass sie ihn unterstützt?",
+     "Warum hat Jonas so viele Kaffee-Reviews online?"
+    ]
+   },
+   "zusammenfassung": "Jonas erhält unerklärliche Kaffeepakete und vermutet eine Verfolgung. Mia gesteht, dass sie die Pakete geschickt hat, um seine Leidenschaft für Kaffee zu unterstützen. Jonas ist überrascht, aber letztendlich verständnisvoll und schlägt vor, gemeinsam Kaffee zu testen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Alter, schon wieder so ein teures Paket!\" durch eine natürlichere Reaktion, die Jonas' Überraschung und leichte Verärgerung zeigt.",
+    "Zeile 6: Vermeide den Slang \"Digga\" und formuliere die Aussage um, um sie natürlicher klingen zu lassen.",
+    "Zeile 9: Entferne die Aussage über Mias Ruhe. Sie ist nicht relevant für die Handlung und wirkt aufgesetzt.",
+    "Zeile 11: Füge eine Zeile hinzu, in der Jonas seine Kaffee-Reviews erwähnt, um die Frage nach dem Bewunderer logischer zu machen.",
+    "Zeile 14-18: Baue die Enthüllung von Mia aus. Lass Jonas langsam Verdacht schöpfen und Mia zögern, bevor sie es gesteht. Zeige ihre Unsicherheit deutlicher.",
+    "Zeile 21: Lass Jonas' Reaktion auf Mias Geständnis nuancierter sein. Zeige, dass er überrascht und vielleicht auch etwas verunsichert ist, bevor er zustimmt, gemeinsam Kaffee zu testen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 511.6
+  }
+ ],
+ "dauer_s": 1815.8,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 142.1,
+  "plan_s": 364.3,
+  "dialog_s": 592.6,
+  "lektorat_s": 533.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 779.3,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 6.0,
+   "ende": 6.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.51,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.66,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jonas, du hast wieder Post - und das ist nicht von Amazon!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Meine Reviews? Die schaut doch niemand!",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort klingt nicht authentisch für einen Teenager.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Es war ich. Ich wollte dich unterstützen, ohne dass du denkst, ich wäre weird.",
+      "kriterium": "logik",
+      "problem": "Mias Motiv für ihr Handeln ist nicht klar kommuniziert und wirkt unglaubwürdig.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas erhält mysteriöse Pakete mit Kaffee und findet heraus, dass Mia dahintersteckt.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte Jonas unterstützen und seine Leidenschaft für Kaffee fördern.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jonas erhält mysteriöse Pakete mit Kaffee. Nex und Mia helfen ihm herauszufinden, wer der Absender ist. Es stellt sich heraus, dass Mia es ist, die Jonas unterstützen wollte.",
+    "anweisungen": [
+     "Bessere die Einleitung, um den Zuschauer neugierig zu machen.",
+     "Passe den Dialog an, um Jonas' Antwort authentischer klingen zu lassen.",
+     "Kläre Mias Motiv für ihr Handeln klarer und glaubwürdiger.",
+     "Erhöhe den Konflikt zwischen den Figuren, um die Geschichte spannender zu gestalten.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 309.8
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Alter, schon wieder so ein teures Paket!",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt gezwungen und unnatürlich.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Digga, das ist ja mal eine Überraschung!",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt gezwungen und unnatürlich.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Mia, du bist doch immer so ruhig.",
+      "Kriterium": "figuren",
+      "Problem": "Die Aussage über Mias Charakter ist unbegründet und wirkt aufgesetzt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Wer soll mich denn bewundern?",
+      "Kriterium": "logik",
+      "Problem": "Jonas hat Kaffee-Reviews online. Es ist logisch, dass jemand diese sieht und ihn bewundert.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Es war ich. Ich wollte dich unterstützen,",
+      "Kriterium": "konflikt",
+      "Problem": "Die Enthüllung ist zu abrupt und wenig dramatisch. Es fehlt eine Steigerung der Spannung.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Ich wollte nur deine Leidenschaft unterstützen.",
+      "Kriterium": "motiv",
+      "Problem": "Das Motiv wirkt schwach und wenig überzeugend. Warum ist Mia so zurückhaltend?",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Klar, warum nicht? Das wäre cool.",
+      "Kriterium": "dialog",
+      "Problem": "Jonas' Reaktion wirkt unnatürlich schnell und wenig emotional. Er geht von Misstrauen zu Akzeptanz ohne erkennbaren Grund über.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas erhält unerklärliche Kaffeepakete, und Mia gesteht, dass sie diese geschickt hat.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte Jonas unterstützen, ohne dass er sich unwohl fühlt.",
+     "wendung": "Mia gesteht, dass sie die Pakete geschickt hat.",
+     "offene_fragen": [
+      "Warum hat Mia Angst, Jonas direkt zu sagen, dass sie ihn unterstützt?",
+      "Warum hat Jonas so viele Kaffee-Reviews online?"
+     ]
+    },
+    "zusammenfassung": "Jonas erhält unerklärliche Kaffeepakete und vermutet eine Verfolgung. Mia gesteht, dass sie die Pakete geschickt hat, um seine Leidenschaft für Kaffee zu unterstützen. Jonas ist überrascht, aber letztendlich verständnisvoll und schlägt vor, gemeinsam Kaffee zu testen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Alter, schon wieder so ein teures Paket!\" durch eine natürlichere Reaktion, die Jonas' Überraschung und leichte Verärgerung zeigt.",
+     "Zeile 6: Vermeide den Slang \"Digga\" und formuliere die Aussage um, um sie natürlicher klingen zu lassen.",
+     "Zeile 9: Entferne die Aussage über Mias Ruhe. Sie ist nicht relevant für die Handlung und wirkt aufgesetzt.",
+     "Zeile 11: Füge eine Zeile hinzu, in der Jonas seine Kaffee-Reviews erwähnt, um die Frage nach dem Bewunderer logischer zu machen.",
+     "Zeile 14-18: Baue die Enthüllung von Mia aus. Lass Jonas langsam Verdacht schöpfen und Mia zögern, bevor sie es gesteht. Zeige ihre Unsicherheit deutlicher.",
+     "Zeile 21: Lass Jonas' Reaktion auf Mias Geständnis nuancierter sein. Zeige, dass er überrascht und vielleicht auch etwas verunsichert ist, bevor er zustimmt, gemeinsam Kaffee zu testen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 511.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.66",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.37"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jonas, du hast wieder Post - und das ist nicht von Amazon!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Meine Reviews? Die schaut doch niemand!",
+    "kriterium": "dialog",
+    "problem": "Jonas' Antwort klingt nicht authentisch für einen Teenager.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Es war ich. Ich wollte dich unterstützen, ohne dass du denkst, ich wäre weird.",
+    "kriterium": "logik",
+    "problem": "Mias Motiv für ihr Handeln ist nicht klar kommuniziert und wirkt unglaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Alter, schon wieder so ein teures Paket!",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt gezwungen und unnatürlich.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Digga, das ist ja mal eine Überraschung!",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt gezwungen und unnatürlich.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Mia, du bist doch immer so ruhig.",
+    "Kriterium": "figuren",
+    "Problem": "Die Aussage über Mias Charakter ist unbegründet und wirkt aufgesetzt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Wer soll mich denn bewundern?",
+    "Kriterium": "logik",
+    "Problem": "Jonas hat Kaffee-Reviews online. Es ist logisch, dass jemand diese sieht und ihn bewundert.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Es war ich. Ich wollte dich unterstützen,",
+    "Kriterium": "konflikt",
+    "Problem": "Die Enthüllung ist zu abrupt und wenig dramatisch. Es fehlt eine Steigerung der Spannung.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Ich wollte nur deine Leidenschaft unterstützen.",
+    "Kriterium": "motiv",
+    "Problem": "Das Motiv wirkt schwach und wenig überzeugend. Warum ist Mia so zurückhaltend?",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Klar, warum nicht? Das wäre cool.",
+    "Kriterium": "dialog",
+    "Problem": "Jonas' Reaktion wirkt unnatürlich schnell und wenig emotional. Er geht von Misstrauen zu Akzeptanz ohne erkennbaren Grund über.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas erhält unerklärliche Kaffeepakete, und Mia gesteht, dass sie diese geschickt hat.",
+   "wer_ist_verantwortlich": "Mia",
+   "motiv": "Mia wollte Jonas unterstützen, ohne dass er sich unwohl fühlt.",
+   "wendung": "Mia gesteht, dass sie die Pakete geschickt hat.",
+   "offene_fragen": [
+    "Warum hat Mia Angst, Jonas direkt zu sagen, dass sie ihn unterstützt?",
+    "Warum hat Jonas so viele Kaffee-Reviews online?"
+   ]
+  },
+  "zusammenfassung": "Jonas erhält unerklärliche Kaffeepakete und vermutet eine Verfolgung. Mia gesteht, dass sie die Pakete geschickt hat, um seine Leidenschaft für Kaffee zu unterstützen. Jonas ist überrascht, aber letztendlich verständnisvoll und schlägt vor, gemeinsam Kaffee zu testen.",
+  "anweisungen": [
+   "Bessere die Einleitung, um den Zuschauer neugierig zu machen.",
+   "Passe den Dialog an, um Jonas' Antwort authentischer klingen zu lassen.",
+   "Kläre Mias Motiv für ihr Handeln klarer und glaubwürdiger.",
+   "Erhöhe den Konflikt zwischen den Figuren, um die Geschichte spannender zu gestalten.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+   "Zeile 2: Ersetze \"Alter, schon wieder so ein teures Paket!\" durch eine natürlichere Reaktion, die Jonas' Überraschung und leichte Verärgerung zeigt.",
+   "Zeile 6: Vermeide den Slang \"Digga\" und formuliere die Aussage um, um sie natürlicher klingen zu lassen.",
+   "Zeile 9: Entferne die Aussage über Mias Ruhe. Sie ist nicht relevant für die Handlung und wirkt aufgesetzt.",
+   "Zeile 11: Füge eine Zeile hinzu, in der Jonas seine Kaffee-Reviews erwähnt, um die Frage nach dem Bewunderer logischer zu machen.",
+   "Zeile 14-18: Baue die Enthüllung von Mia aus. Lass Jonas langsam Verdacht schöpfen und Mia zögern, bevor sie es gesteht. Zeige ihre Unsicherheit deutlicher.",
+   "Zeile 21: Lass Jonas' Reaktion auf Mias Geständnis nuancierter sein. Zeige, dass er überrascht und vielleicht auch etwas verunsichert ist, bevor er zustimmt, gemeinsam Kaffee zu testen."
+  ]
+ },
+ "werkstatt_lauf": "21"
+}

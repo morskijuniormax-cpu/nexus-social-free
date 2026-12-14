@@ -1,0 +1,632 @@
+{
+ "saetze": [
+  "Lina findet ein Video, das alles ändert.",
+  "Digga, was ist denn los?",
+  "Ohne Spaß jetzt? Tom wollte Model werden?",
+  "Cringe.",
+  "Okay, okay. Lass uns mal mit ihm reden. Vielleicht gibt es eine Erklärung.",
+  "Tom war in letzter Zeit oft bei seinem Dad. Vielleicht hat das was damit zu tun?",
+  "Die Modelagentur zahlt gut, oder?",
+  "Bruder, das war echt dumm. Aber wir kriegen das schon hin.",
+  "Ich bin froh, dass ich nicht lügen musste.",
+  "Digga, das ist doch Mist. Aber Lina, er wollte dich nur schützen.",
+  "Vielleicht sollten wir alle mal deep breaths nehmen.",
+  "Oder ihr lasst die Drama-Queen mal durchatmen.",
+  "Okay, okay. Aber jetzt wissen wir Bescheid. Was machen wir jetzt?",
+  "Vielleicht können wir ihm helfen? Zusammen?",
+  "Wild, wie sich alles ändert.",
+  "Huzz, das klingt nach einem Plan.",
+  "Ich bin froh, dass wir das klären konnten.",
+  "Wärt ihr eurem Freund oder eurer Freundin in so einer Situation gefolgt?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "kiki",
+  "nex",
+  "robin",
+  "kiki",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "kiki",
+  "nex",
+  "robin",
+  "kiki",
+  "nex",
+  "robin",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "erleichtert",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "erleichtert",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Video",
+  "Geheimnis",
+  "Modelagentur",
+  "Krankheit",
+  "Vater",
+  "Unterstützung",
+  "Lüge",
+  "Lösung"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Vertrauen",
+  "#Zusammenhalt",
+  "#Emotional",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Toms geheimnisvolle Träume",
+ "stimmung": "emotional",
+ "beschreibung": "Lina entdeckt ein Video von Tom, das alles verändert. Doch hinter seinem Geheimnis steckt mehr, als sie denkt. Eine emotionale Geschichte über Vertrauen und Zusammenhalt.",
+ "pruef_fehler": [
+  "zu kurz: 157 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 157,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "kiki"
+ ],
+ "idee": "Lina findet einen USB-Stick mit einem Video, das zeigt, wie ihr Freund Tom heimlich für eine Modelagentur vorsprach – genau das, wovon er immer träumte, aber ihr gegenüber nie erwähnte.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Toms Vater ist krank und die Modelagentur zahlt für die Behandlung. Er wollte es Lina nicht sagen, um sie nicht zu beunruhigen.\n\nMOTIVE:\n- Nex: Will Tom helfen, aber auch Lina nicht verletzen.\n- Robin: Will Lina trösten und verstehen, was passiert ist.\n- Kiki: Will Klarheit und findet die Wahrheit heraus.\n- Tom: Will seinen Vater schützen und seine Träume nicht aufgeben.\n\nHOOK: \"Lina findet ein Video, das alles ändert.\"\n\nKONFLIKT: Nex und Robin müssen entscheiden, ob sie Lina die Wahrheit sagen oder Toms Geheimnis bewahren.\n\nHINWEISE:\n- Robin: \"Tom war in letzter Zeit oft bei seinem Dad.\"\n- Kiki: \"Die Modelagentur zahlt gut, oder?\"\n\nFALSCHE_FAEHRTE: Lina verdächtigt Tom, er würde sie betrügen, weil er nie über seine Träume spricht.\n\nESKALATION: Lina konfrontiert Tom, der sich immer mehr in Widersprüche verstrickt.\n\nWENDUNG: Tom bricht zusammen und gesteht, dass er das Geld für die Behandlung seines Vaters braucht.\n\nAUFLOESUNG: \"Ich wollte dich nicht belügen, Lina. Ich hatte Angst, du würdest dir Sorgen machen.\" - Tom\n\nENDE: Lina und Nex entscheiden, Tom zu unterstützen und gemeinsam eine Lösung zu finden. Robin ist erleichtert, dass er nicht lügen musste.\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1579.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 136.9,
+  "plan_s": 264.1,
+  "dialog_s": 464.4,
+  "lektorat_s": 443.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "b5861325a6",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 157 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "zitat": "Tom wollte Model werden?",
+     "kriterium": "dialog",
+     "problem": "Die Frage von Robin ist mehr eine Feststellung und klingt nicht sehr besorgt oder neugierig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Die Modelagentur zahlt gut, oder?",
+     "kriterium": "figuren",
+     "problem": "Kikis Kommentar passt nicht zu ihrer sonstigen Art und scheint eher nebensächlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Wärt ihr eurem Freund oder eurer Freundin in so einer Situation gefolgt?",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer bricht die Geschichte ab und gibt keine Auflösung des Konflikts.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina hat ein Video von Tom in einer Modelagentur gefunden.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Video von Tom gemacht?",
+     "Warum hat Tom Lina angelogen?"
+    ]
+   },
+   "zusammenfassung": "Lina findet ein Video, das Tom in einer Modelagentur zeigt, was Nex, Robin und Kiki überrascht. Sie versuchen herauszufinden, warum Tom Lina angelogen hat und wie sie ihm helfen können.",
+   "anweisungen": [
+    "In Zeile 3 sollte Robin seine Frage anders formulieren, um mehr Interesse und Besorgnis auszudrücken.",
+    "In Zeile 7 sollte Kikis Kommentar wegfallen oder durch einen passenderen ersetzt werden.",
+    "In Zeile 18 sollte eine Auflösung des Konflikts gegeben werden, anstatt eine Frage an die Zuschauer zu stellen.",
+    "Es wäre hilfreich, wenn mehr Informationen über Toms Motiv und die Hintergründe gegeben würden, um die Geschichte verständlicher zu machen.",
+    "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 302.6
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.1,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+   ],
+   "code_fehler": [
+    "zu kurz: 157 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lina findet ein Video, das alles ändert.",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu vage und wenig ansprechend. Was ändert das Video?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Tom wollte Model werden?",
+     "kriterium": "logik",
+     "problem": "Die Reaktion von Robin ist übertrieben und unlogisch. Warum ist er so nervös?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Okay, okay. Lass uns mal mit ihm reden.",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und verlangsamt die Handlung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "zitat": "Bruder, das war echt dumm.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Vielleicht sollten wir alle mal deep breaths nehmen.",
+     "kriterium": "dialog",
+     "problem": "Die Zeile ist klischeehaft und lenkt von der Handlung ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Oder ihr lasst die Drama-Queen mal durchatmen.",
+     "kriterium": "figuren",
+     "problem": "Kikis Kommentar ist unnötig sarkastisch und trägt nicht zur Geschichte bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Vielleicht können wir ihm helfen? Zusammen?",
+     "kriterium": "ende",
+     "problem": "Die Lösung ist zu einfach und unbefriedigend. Es fehlt eine echte Konsequenz oder ein tieferer Einblick in Toms Motivation.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Tom hat ein Video veröffentlicht, in dem er Model werden will.",
+    "wer_ist_verantwortlich": "Tom (und möglicherweise eine Modelagentur, aber das ist unklar)",
+    "motiv": "Tom wollte Lina schützen (aber warum das durch Model werden?).",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum wollte Tom Lina schützen, indem er Model wird?",
+     "Wer hat das Video veröffentlicht und warum?",
+     "Was genau ist der Grund für Toms plötzlichen Wunsch, Model zu werden?"
+    ]
+   },
+   "zusammenfassung": "Ein Video taucht auf, das zeigt, wie Toms Wunsch, Model zu werden, plötzlich in Erfüllung geht. Nex, Robin und Kiki versuchen herauszufinden, was hinter Toms Verhalten steckt und ob sie ihm helfen können. Am Ende klären sie die Situation und sind erleichtert, dass alles gut ausgegangen ist.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die vage Eröffnung durch eine konkretere Beschreibung des Videos und seiner Auswirkungen. Zum Beispiel: 'Lina entdeckt ein Video, das Tom in einem glamourösen Fotoshooting zeigt – und alles, was sie bisher über ihn zu wissen glaubte, wird auf den Kopf gestellt.'",
+    "Zeile 3: Ändere Robins Reaktion. Statt nervös, könnte er überrascht oder besorgt sein. Zum Beispiel: 'Robin: 'Was zur Hölle? Tom will Model werden? Das ist ja krass!''",
+    "Zeile 5: Entferne die Zeile. Die Handlung sollte direkt zum Gespräch mit Tom übergehen.",
+    "Zeile 8: Ersetze den Slang durch natürlicheren Dialog. Zum Beispiel: 'Nex: 'Das war echt nicht deine beste Idee, Tom. Aber wir kriegen das schon irgendwie hin.''",
+    "Zeile 12: Entferne Kiki's sarkastischen Kommentar. Er ist unnötig und trägt nicht zur Geschichte bei.",
+    "Zeile 14: Gib der Lösung mehr Gewicht. Lass die Gruppe Tom tatsächlich helfen, aber mit Konsequenzen oder einem tieferen Verständnis seiner Motivation. Zum Beispiel: 'Nex: 'Okay, wir helfen dir. Aber du musst uns erklären, was wirklich los ist.''",
+    "Zeile 16: Ersetze 'Huzz' durch etwas passenderes und natürliches. Zum Beispiel: 'Nex: 'Das klingt nach einem Plan.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 464.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 6.0,
+   "konflikt": 4.5,
+   "dialog": 5.5,
+   "wendung": 3.0,
+   "ende": 3.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.45,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 157 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 3,
+      "zitat": "Tom wollte Model werden?",
+      "kriterium": "dialog",
+      "problem": "Die Frage von Robin ist mehr eine Feststellung und klingt nicht sehr besorgt oder neugierig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Die Modelagentur zahlt gut, oder?",
+      "kriterium": "figuren",
+      "problem": "Kikis Kommentar passt nicht zu ihrer sonstigen Art und scheint eher nebensächlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Wärt ihr eurem Freund oder eurer Freundin in so einer Situation gefolgt?",
+      "kriterium": "ende",
+      "problem": "Die Frage an die Zuschauer bricht die Geschichte ab und gibt keine Auflösung des Konflikts.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina hat ein Video von Tom in einer Modelagentur gefunden.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat das Video von Tom gemacht?",
+      "Warum hat Tom Lina angelogen?"
+     ]
+    },
+    "zusammenfassung": "Lina findet ein Video, das Tom in einer Modelagentur zeigt, was Nex, Robin und Kiki überrascht. Sie versuchen herauszufinden, warum Tom Lina angelogen hat und wie sie ihm helfen können.",
+    "anweisungen": [
+     "In Zeile 3 sollte Robin seine Frage anders formulieren, um mehr Interesse und Besorgnis auszudrücken.",
+     "In Zeile 7 sollte Kikis Kommentar wegfallen oder durch einen passenderen ersetzt werden.",
+     "In Zeile 18 sollte eine Auflösung des Konflikts gegeben werden, anstatt eine Frage an die Zuschauer zu stellen.",
+     "Es wäre hilfreich, wenn mehr Informationen über Toms Motiv und die Hintergründe gegeben würden, um die Geschichte verständlicher zu machen.",
+     "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 302.6
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.1,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+    ],
+    "code_fehler": [
+     "zu kurz: 157 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lina findet ein Video, das alles ändert.",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu vage und wenig ansprechend. Was ändert das Video?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Tom wollte Model werden?",
+      "kriterium": "logik",
+      "problem": "Die Reaktion von Robin ist übertrieben und unlogisch. Warum ist er so nervös?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Okay, okay. Lass uns mal mit ihm reden.",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und verlangsamt die Handlung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "zitat": "Bruder, das war echt dumm.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Vielleicht sollten wir alle mal deep breaths nehmen.",
+      "kriterium": "dialog",
+      "problem": "Die Zeile ist klischeehaft und lenkt von der Handlung ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Oder ihr lasst die Drama-Queen mal durchatmen.",
+      "kriterium": "figuren",
+      "problem": "Kikis Kommentar ist unnötig sarkastisch und trägt nicht zur Geschichte bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Vielleicht können wir ihm helfen? Zusammen?",
+      "kriterium": "ende",
+      "problem": "Die Lösung ist zu einfach und unbefriedigend. Es fehlt eine echte Konsequenz oder ein tieferer Einblick in Toms Motivation.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Tom hat ein Video veröffentlicht, in dem er Model werden will.",
+     "wer_ist_verantwortlich": "Tom (und möglicherweise eine Modelagentur, aber das ist unklar)",
+     "motiv": "Tom wollte Lina schützen (aber warum das durch Model werden?).",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum wollte Tom Lina schützen, indem er Model wird?",
+      "Wer hat das Video veröffentlicht und warum?",
+      "Was genau ist der Grund für Toms plötzlichen Wunsch, Model zu werden?"
+     ]
+    },
+    "zusammenfassung": "Ein Video taucht auf, das zeigt, wie Toms Wunsch, Model zu werden, plötzlich in Erfüllung geht. Nex, Robin und Kiki versuchen herauszufinden, was hinter Toms Verhalten steckt und ob sie ihm helfen können. Am Ende klären sie die Situation und sind erleichtert, dass alles gut ausgegangen ist.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die vage Eröffnung durch eine konkretere Beschreibung des Videos und seiner Auswirkungen. Zum Beispiel: 'Lina entdeckt ein Video, das Tom in einem glamourösen Fotoshooting zeigt – und alles, was sie bisher über ihn zu wissen glaubte, wird auf den Kopf gestellt.'",
+     "Zeile 3: Ändere Robins Reaktion. Statt nervös, könnte er überrascht oder besorgt sein. Zum Beispiel: 'Robin: 'Was zur Hölle? Tom will Model werden? Das ist ja krass!''",
+     "Zeile 5: Entferne die Zeile. Die Handlung sollte direkt zum Gespräch mit Tom übergehen.",
+     "Zeile 8: Ersetze den Slang durch natürlicheren Dialog. Zum Beispiel: 'Nex: 'Das war echt nicht deine beste Idee, Tom. Aber wir kriegen das schon irgendwie hin.''",
+     "Zeile 12: Entferne Kiki's sarkastischen Kommentar. Er ist unnötig und trägt nicht zur Geschichte bei.",
+     "Zeile 14: Gib der Lösung mehr Gewicht. Lass die Gruppe Tom tatsächlich helfen, aber mit Konsequenzen oder einem tieferen Verständnis seiner Motivation. Zum Beispiel: 'Nex: 'Okay, wir helfen dir. Aber du musst uns erklären, was wirklich los ist.''",
+     "Zeile 16: Ersetze 'Huzz' durch etwas passenderes und natürliches. Zum Beispiel: 'Nex: 'Das klingt nach einem Plan.'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 464.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.1",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+  ],
+  "code_fehler": [
+   "zu kurz: 157 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 3,
+    "zitat": "Tom wollte Model werden?",
+    "kriterium": "dialog",
+    "problem": "Die Frage von Robin ist mehr eine Feststellung und klingt nicht sehr besorgt oder neugierig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Die Modelagentur zahlt gut, oder?",
+    "kriterium": "figuren",
+    "problem": "Kikis Kommentar passt nicht zu ihrer sonstigen Art und scheint eher nebensächlich.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Wärt ihr eurem Freund oder eurer Freundin in so einer Situation gefolgt?",
+    "kriterium": "ende",
+    "problem": "Die Frage an die Zuschauer bricht die Geschichte ab und gibt keine Auflösung des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 1,
+    "zitat": "Lina findet ein Video, das alles ändert.",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu vage und wenig ansprechend. Was ändert das Video?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Tom wollte Model werden?",
+    "kriterium": "logik",
+    "problem": "Die Reaktion von Robin ist übertrieben und unlogisch. Warum ist er so nervös?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Okay, okay. Lass uns mal mit ihm reden.",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und verlangsamt die Handlung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "zitat": "Bruder, das war echt dumm.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Vielleicht sollten wir alle mal deep breaths nehmen.",
+    "kriterium": "dialog",
+    "problem": "Die Zeile ist klischeehaft und lenkt von der Handlung ab.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Oder ihr lasst die Drama-Queen mal durchatmen.",
+    "kriterium": "figuren",
+    "problem": "Kikis Kommentar ist unnötig sarkastisch und trägt nicht zur Geschichte bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Vielleicht können wir ihm helfen? Zusammen?",
+    "kriterium": "ende",
+    "problem": "Die Lösung ist zu einfach und unbefriedigend. Es fehlt eine echte Konsequenz oder ein tieferer Einblick in Toms Motivation.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Tom hat ein Video veröffentlicht, in dem er Model werden will.",
+   "wer_ist_verantwortlich": "Tom (und möglicherweise eine Modelagentur, aber das ist unklar)",
+   "motiv": "Tom wollte Lina schützen (aber warum das durch Model werden?).",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum wollte Tom Lina schützen, indem er Model wird?",
+    "Wer hat das Video veröffentlicht und warum?",
+    "Was genau ist der Grund für Toms plötzlichen Wunsch, Model zu werden?"
+   ]
+  },
+  "zusammenfassung": "Ein Video taucht auf, das zeigt, wie Toms Wunsch, Model zu werden, plötzlich in Erfüllung geht. Nex, Robin und Kiki versuchen herauszufinden, was hinter Toms Verhalten steckt und ob sie ihm helfen können. Am Ende klären sie die Situation und sind erleichtert, dass alles gut ausgegangen ist.",
+  "anweisungen": [
+   "In Zeile 3 sollte Robin seine Frage anders formulieren, um mehr Interesse und Besorgnis auszudrücken.",
+   "In Zeile 7 sollte Kikis Kommentar wegfallen oder durch einen passenderen ersetzt werden.",
+   "In Zeile 18 sollte eine Auflösung des Konflikts gegeben werden, anstatt eine Frage an die Zuschauer zu stellen.",
+   "Es wäre hilfreich, wenn mehr Informationen über Toms Motiv und die Hintergründe gegeben würden, um die Geschichte verständlicher zu machen.",
+   "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+   "Zeile 1: Ersetze die vage Eröffnung durch eine konkretere Beschreibung des Videos und seiner Auswirkungen. Zum Beispiel: 'Lina entdeckt ein Video, das Tom in einem glamourösen Fotoshooting zeigt – und alles, was sie bisher über ihn zu wissen glaubte, wird auf den Kopf gestellt.'",
+   "Zeile 3: Ändere Robins Reaktion. Statt nervös, könnte er überrascht oder besorgt sein. Zum Beispiel: 'Robin: 'Was zur Hölle? Tom will Model werden? Das ist ja krass!''",
+   "Zeile 5: Entferne die Zeile. Die Handlung sollte direkt zum Gespräch mit Tom übergehen.",
+   "Zeile 8: Ersetze den Slang durch natürlicheren Dialog. Zum Beispiel: 'Nex: 'Das war echt nicht deine beste Idee, Tom. Aber wir kriegen das schon irgendwie hin.''",
+   "Zeile 12: Entferne Kiki's sarkastischen Kommentar. Er ist unnötig und trägt nicht zur Geschichte bei.",
+   "Zeile 14: Gib der Lösung mehr Gewicht. Lass die Gruppe Tom tatsächlich helfen, aber mit Konsequenzen oder einem tieferen Verständnis seiner Motivation. Zum Beispiel: 'Nex: 'Okay, wir helfen dir. Aber du musst uns erklären, was wirklich los ist.''",
+   "Zeile 16: Ersetze 'Huzz' durch etwas passenderes und natürliches. Zum Beispiel: 'Nex: 'Das klingt nach einem Plan.'"
+  ]
+ },
+ "werkstatt_lauf": "21"
+}

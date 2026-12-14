@@ -1,0 +1,629 @@
+{
+ "saetze": [
+  "Sophie, meine 'beste' Freundin, hat mich verraten – und ich weiß warum.",
+  "Digga, Sophie, was soll der Scheiß? Warum postest du diese peinlichen Fotos von mir?",
+  "Wild! Sophie, du bist ja komplett lost! Das ist ja noch besser als die Gerüchte über Herrn Meier!",
+  "Warte, was? Sophie, das ist nicht cool. Nex ist doch deine Freundin!",
+  "Warum hast du mir das nicht einfach gesagt?",
+  "Krank! Das ist ja noch krasser! Sophie, du bist ja richtig tief gefallen!",
+  "Ohne Spaß jetzt? Sophie, das ist ja richtig schwer. Wie können wir helfen?",
+  "Ich dachte, wir sind Freundinnen. Wie konntest du das tun?",
+  "Boah, Nex, du musst dich rächen! Das ist ja mal richtig fies von Sophie!",
+  "Nex, vielleicht gibt es eine Erklärung. Lass uns erst mal reden.",
+  "Nein, Robin. Sie hat mich blamiert. Ich will, dass sie auch leidet.",
+  "Ohne Scheiß, Sophie? Du nutzt deine Schwester als Ausrede?",
+  "Lea, halt die Klappe! Das ist ernst.",
+  "Ich poste jetzt ein Foto von dir, Sophie. Mal sehen, wie dir das gefällt.",
+  "Boom! Das wird richtig krass! Alle werden Sophie hassen!",
+  "Nex, bitte nicht. Das ist nicht der richtige Weg.",
+  "Zu spät. Das Foto ist schon online.",
+  "Was? Warum?",
+  "Ich habe ein peinliches Foto von dir gepostet, Sophie. Das war falsch. Lass uns gemeinsam eine Spendenaktion starten, um deiner Schwester zu helfen.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "nex",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "wütend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Verrat",
+  "Spenden",
+  "Krankheit",
+  "Freundschaft",
+  "Rache",
+  "Vertrauen"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Verrat",
+  "#Spendenaktion",
+  "#Emotional",
+  "#Jugendliche",
+  "#TikTokStory"
+ ],
+ "titel": "Die beste Lüge",
+ "stimmung": "emotional",
+ "beschreibung": "Nex entdeckt, dass ihre 'beste' Freundin Sophie peinliche Fotos von ihr postet. Doch die Wahrheit ist überraschend und emotional. Können sie ihre Freundschaft retten?",
+ "pruef_fehler": [],
+ "woerter": 226,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "robin"
+ ],
+ "idee": "Lena entdeckt, dass ihre \"beste\" Freundin Sophie heimlich Fotos von ihr in peinlichen Momenten postet, um selbst beliebter zu werden, doch als Lena sich rächt, stellt sich heraus, dass Sophie nur für ihre kranke Schwester Spenden sammeln wollte.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Sophie postete die Fotos, um Spenden für ihre kranke Schwester zu sammeln, ohne es zuzugeben, weil sie sich schämte.\n\nMOTIVE:\n- Nex: Will Sophies Vertrauen zurückgewinnen und herausfinden, warum sie die Fotos postet.\n- Lea: Will den Klatsch nutzen, um selbst populärer zu werden.\n- Robin: Will Sophie helfen, ohne zu wissen, was wirklich los ist.\n- Sophie: Will Spenden für ihre Schwester sammeln, ohne ihre Privatsphäre zu opfern.\n\nHOOK: \"Sophie, meine 'beste' Freundin, hat mich verraten – und ich weiß warum.\"\n\nKONFLIKT: Nex will Sophie zur Rede stellen, weil ihre Fotos sie blamieren, während Sophie heimlich Spenden für ihre kranke Schwester sammelt.\n\nHINWEISE:\n- Sophie erwähnt beiläufig, dass ihre Schwester krank ist.\n- Sophie wirkt nervös, als Nex sie mit den Fotos konfrontiert.\n\nFALSCHE_FAEHRTE: Lea, weil sie gerne Klatsch verbreitet und von Sophies Popularität profitieren könnte.\n\nESKALATION: Nex postet ein peinliches Foto von Sophie als Rache, was die Situation verschlimmert.\n\nWENDUNG: Sophie enthüllt, dass sie die Fotos nur gepostet hat, um Spenden für ihre kranke Schwester zu sammeln.\n\nAUFLOESUNG: \"Ich habe die Fotos gepostet, um Geld für meine Schwester zu sammeln. Ich wollte es niemandem sagen, weil ich mich schäme.\"\n\nENDE: Nex entschuldigt sich und schlägt vor, gemeinsam eine Spendenaktion zu starten, um Sophies Schwester zu helfen.\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1430.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 139.3,
+  "plan_s": 285.6,
+  "dialog_s": 399.4,
+  "lektorat_s": 334.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "247168b980",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 4,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.32,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 4,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Ich dachte, wir sind Freundinnen. Wie konntest du das tun?",
+     "kriterium": "dialog",
+     "problem": "Die Frage an Sophie ist unlogisch, da Nex nicht weiß, warum Sophie die Fotos veröffentlicht hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ich poste jetzt ein Foto von dir, Sophie. Mal sehen, wie dir das gefällt.",
+     "kriterium": "logik",
+     "problem": "Nex' Entscheidung, ein peinliches Foto von Sophie zu posten, ist unlogisch, da sie zuvor gesagt hat, dass sie Sophie als Freundin betrachtet.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Ich habe ein peinliches Foto von dir gepostet, Sophie. Das war falsch. Lass uns gemeinsam eine Spendenaktion starten, um deiner Schwester zu helfen.",
+     "kriterium": "wendung",
+     "problem": "Die plötzliche Wendung in der Geschichte ist unlogisch und überraschend, ohne dass sie vorher angedeutet wurde.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat peinliche Fotos von Nex veröffentlicht.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "Nex entscheidet sich, eine Spendenaktion für Sophies Schwester zu starten.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex ist wütend auf ihre 'beste' Freundin Sophie, die peinliche Fotos von ihr veröffentlicht hat. Nex will sich rächen, aber Robin und Lea versuchen, sie davon abzuhalten. Schließlich entscheidet Nex, eine Spendenaktion für Sophies Schwester zu starten.",
+   "anweisungen": [
+    "In Zeile 5 sollte Nex fragen, warum Sophie die Fotos veröffentlicht hat, anstatt eine unlogische Frage zu stellen.",
+    "In Zeile 11 sollte Nex ihre Entscheidung, ein peinliches Foto von Sophie zu posten, überdenken und eine andere Möglichkeit finden, mit der Situation umzugehen.",
+    "In Zeile 19 sollte die plötzliche Wendung in der Geschichte logischer und vorhersehbarer sein, indem sie bereits früher in der Geschichte angedeutet wird."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 317.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 4,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 4.24,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 4,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Sophie, was soll der Scheiß?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zum Ton der Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Wild! Sophie, du bist ja komplett lost!",
+     "kriterium": "dialog",
+     "problem": "Leas Dialog ist übertrieben und unrealistisch. Die Reaktion ist zu dramatisch für die Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Boah, Nex, du musst dich rächen!",
+     "kriterium": "konflikt",
+     "problem": "Die Ratschläge zur Rache sind zu explizit und passen nicht zum späteren, versöhnlichen Ende.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Nein, Robin. Sie hat mich blamiert.",
+     "kriterium": "figuren",
+     "problem": "Nex' schnelle Reaktion und ihr Wunsch nach Rache wirken unpassend für ihren Charakter, der als 'großes Herz' beschrieben wird.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Ich poste jetzt ein Foto von dir, Sophie.",
+     "kriterium": "logik",
+     "problem": "Die Handlung, ein Foto zu posten, um sich zu rächen, ist unlogisch und widerspricht Nex' Charakterisierung als 'mutig' und 'loyal'.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Das Foto ist schon online.",
+     "kriterium": "straffheit",
+     "problem": "Die Handlung erfolgt zu schnell. Es fehlt die Spannung und die Konsequenzen des Postens.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Das war falsch. Lass uns gemeinsam eine Spendenaktion starten",
+     "kriterium": "ende",
+     "problem": "Die plötzliche Reue und die Spendenaktion wirken abrupt und unverdient. Die Wendung ist nicht glaubwürdig.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat peinliche Fotos von Nex online gestellt.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "Nex postet das Foto von Sophie und bereut es sofort, was zu einer Spendenaktion führt.",
+    "offene_fragen": [
+     "Warum hat Sophie die Fotos gepostet?",
+     "Warum braucht Sophies Schwester eine Spende?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil ihre Freundin Sophie peinliche Fotos von ihr online stellt. Lea schürt den Konflikt und rät zur Rache, während Robin versucht, zu vermitteln. Nex will sich rächen, postet dann aber das Foto und bereut es sofort, indem sie eine Spendenaktion für Sophies Schwester vorschlägt.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede. Zum Beispiel: 'Sophie, was ist los?'",
+    "Zeile 3: Reduziere Leas Dialog. Eine weniger dramatische Reaktion wäre glaubwürdiger.",
+    "Zeile 9: Entferne die Ratschläge zur Rache. Konzentriere dich auf Nex' inneren Konflikt.",
+    "Zeile 11-14: Überarbeite Nex' Entscheidung, ein Foto zu posten. Zeige stattdessen, wie sie mit ihrer Wut und ihrem Ärger umgeht, ohne andere zu verletzen.",
+    "Zeile 17-19: Entwickle die Konsequenzen des Postens weiter. Zeige, wie Sophie reagiert und wie Nex ihre Tat bereut.",
+    "Zeile 19: Die Spendenaktion ist ein guter Ansatz, aber die Wendung muss glaubwürdiger sein. Zeige, wie Nex zu dieser Entscheidung kommt und wie sie Sophie um Verzeihung bittet."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 476.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 4.0,
+   "ende": 4.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.78,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 4,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.32,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 4,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Ich dachte, wir sind Freundinnen. Wie konntest du das tun?",
+      "kriterium": "dialog",
+      "problem": "Die Frage an Sophie ist unlogisch, da Nex nicht weiß, warum Sophie die Fotos veröffentlicht hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ich poste jetzt ein Foto von dir, Sophie. Mal sehen, wie dir das gefällt.",
+      "kriterium": "logik",
+      "problem": "Nex' Entscheidung, ein peinliches Foto von Sophie zu posten, ist unlogisch, da sie zuvor gesagt hat, dass sie Sophie als Freundin betrachtet.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Ich habe ein peinliches Foto von dir gepostet, Sophie. Das war falsch. Lass uns gemeinsam eine Spendenaktion starten, um deiner Schwester zu helfen.",
+      "kriterium": "wendung",
+      "problem": "Die plötzliche Wendung in der Geschichte ist unlogisch und überraschend, ohne dass sie vorher angedeutet wurde.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat peinliche Fotos von Nex veröffentlicht.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "Nex entscheidet sich, eine Spendenaktion für Sophies Schwester zu starten.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex ist wütend auf ihre 'beste' Freundin Sophie, die peinliche Fotos von ihr veröffentlicht hat. Nex will sich rächen, aber Robin und Lea versuchen, sie davon abzuhalten. Schließlich entscheidet Nex, eine Spendenaktion für Sophies Schwester zu starten.",
+    "anweisungen": [
+     "In Zeile 5 sollte Nex fragen, warum Sophie die Fotos veröffentlicht hat, anstatt eine unlogische Frage zu stellen.",
+     "In Zeile 11 sollte Nex ihre Entscheidung, ein peinliches Foto von Sophie zu posten, überdenken und eine andere Möglichkeit finden, mit der Situation umzugehen.",
+     "In Zeile 19 sollte die plötzliche Wendung in der Geschichte logischer und vorhersehbarer sein, indem sie bereits früher in der Geschichte angedeutet wird."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 317.0
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 4,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 4.24,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 4,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Sophie, was soll der Scheiß?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zum Ton der Geschichte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Wild! Sophie, du bist ja komplett lost!",
+      "kriterium": "dialog",
+      "problem": "Leas Dialog ist übertrieben und unrealistisch. Die Reaktion ist zu dramatisch für die Situation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Boah, Nex, du musst dich rächen!",
+      "kriterium": "konflikt",
+      "problem": "Die Ratschläge zur Rache sind zu explizit und passen nicht zum späteren, versöhnlichen Ende.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Nein, Robin. Sie hat mich blamiert.",
+      "kriterium": "figuren",
+      "problem": "Nex' schnelle Reaktion und ihr Wunsch nach Rache wirken unpassend für ihren Charakter, der als 'großes Herz' beschrieben wird.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Ich poste jetzt ein Foto von dir, Sophie.",
+      "kriterium": "logik",
+      "problem": "Die Handlung, ein Foto zu posten, um sich zu rächen, ist unlogisch und widerspricht Nex' Charakterisierung als 'mutig' und 'loyal'.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Das Foto ist schon online.",
+      "kriterium": "straffheit",
+      "problem": "Die Handlung erfolgt zu schnell. Es fehlt die Spannung und die Konsequenzen des Postens.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Das war falsch. Lass uns gemeinsam eine Spendenaktion starten",
+      "kriterium": "ende",
+      "problem": "Die plötzliche Reue und die Spendenaktion wirken abrupt und unverdient. Die Wendung ist nicht glaubwürdig.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat peinliche Fotos von Nex online gestellt.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "Nex postet das Foto von Sophie und bereut es sofort, was zu einer Spendenaktion führt.",
+     "offene_fragen": [
+      "Warum hat Sophie die Fotos gepostet?",
+      "Warum braucht Sophies Schwester eine Spende?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil ihre Freundin Sophie peinliche Fotos von ihr online stellt. Lea schürt den Konflikt und rät zur Rache, während Robin versucht, zu vermitteln. Nex will sich rächen, postet dann aber das Foto und bereut es sofort, indem sie eine Spendenaktion für Sophies Schwester vorschlägt.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede. Zum Beispiel: 'Sophie, was ist los?'",
+     "Zeile 3: Reduziere Leas Dialog. Eine weniger dramatische Reaktion wäre glaubwürdiger.",
+     "Zeile 9: Entferne die Ratschläge zur Rache. Konzentriere dich auf Nex' inneren Konflikt.",
+     "Zeile 11-14: Überarbeite Nex' Entscheidung, ein Foto zu posten. Zeige stattdessen, wie sie mit ihrer Wut und ihrem Ärger umgeht, ohne andere zu verletzen.",
+     "Zeile 17-19: Entwickle die Konsequenzen des Postens weiter. Zeige, wie Sophie reagiert und wie Nex ihre Tat bereut.",
+     "Zeile 19: Die Spendenaktion ist ein guter Ansatz, aber die Wendung muss glaubwürdiger sein. Zeige, wie Nex zu dieser Entscheidung kommt und wie sie Sophie um Verzeihung bittet."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 476.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.32",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.24",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist ja“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Ich dachte, wir sind Freundinnen. Wie konntest du das tun?",
+    "kriterium": "dialog",
+    "problem": "Die Frage an Sophie ist unlogisch, da Nex nicht weiß, warum Sophie die Fotos veröffentlicht hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ich poste jetzt ein Foto von dir, Sophie. Mal sehen, wie dir das gefällt.",
+    "kriterium": "logik",
+    "problem": "Nex' Entscheidung, ein peinliches Foto von Sophie zu posten, ist unlogisch, da sie zuvor gesagt hat, dass sie Sophie als Freundin betrachtet.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Ich habe ein peinliches Foto von dir gepostet, Sophie. Das war falsch. Lass uns gemeinsam eine Spendenaktion starten, um deiner Schwester zu helfen.",
+    "kriterium": "wendung",
+    "problem": "Die plötzliche Wendung in der Geschichte ist unlogisch und überraschend, ohne dass sie vorher angedeutet wurde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Sophie, was soll der Scheiß?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zum Ton der Geschichte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Wild! Sophie, du bist ja komplett lost!",
+    "kriterium": "dialog",
+    "problem": "Leas Dialog ist übertrieben und unrealistisch. Die Reaktion ist zu dramatisch für die Situation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Boah, Nex, du musst dich rächen!",
+    "kriterium": "konflikt",
+    "problem": "Die Ratschläge zur Rache sind zu explizit und passen nicht zum späteren, versöhnlichen Ende.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Nein, Robin. Sie hat mich blamiert.",
+    "kriterium": "figuren",
+    "problem": "Nex' schnelle Reaktion und ihr Wunsch nach Rache wirken unpassend für ihren Charakter, der als 'großes Herz' beschrieben wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Ich poste jetzt ein Foto von dir, Sophie.",
+    "kriterium": "logik",
+    "problem": "Die Handlung, ein Foto zu posten, um sich zu rächen, ist unlogisch und widerspricht Nex' Charakterisierung als 'mutig' und 'loyal'.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Das Foto ist schon online.",
+    "kriterium": "straffheit",
+    "problem": "Die Handlung erfolgt zu schnell. Es fehlt die Spannung und die Konsequenzen des Postens.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Das war falsch. Lass uns gemeinsam eine Spendenaktion starten",
+    "kriterium": "ende",
+    "problem": "Die plötzliche Reue und die Spendenaktion wirken abrupt und unverdient. Die Wendung ist nicht glaubwürdig.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sophie hat peinliche Fotos von Nex online gestellt.",
+   "wer_ist_verantwortlich": "Sophie",
+   "motiv": "unklar",
+   "wendung": "Nex postet das Foto von Sophie und bereut es sofort, was zu einer Spendenaktion führt.",
+   "offene_fragen": [
+    "Warum hat Sophie die Fotos gepostet?",
+    "Warum braucht Sophies Schwester eine Spende?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil ihre Freundin Sophie peinliche Fotos von ihr online stellt. Lea schürt den Konflikt und rät zur Rache, während Robin versucht, zu vermitteln. Nex will sich rächen, postet dann aber das Foto und bereut es sofort, indem sie eine Spendenaktion für Sophies Schwester vorschlägt.",
+  "anweisungen": [
+   "In Zeile 5 sollte Nex fragen, warum Sophie die Fotos veröffentlicht hat, anstatt eine unlogische Frage zu stellen.",
+   "In Zeile 11 sollte Nex ihre Entscheidung, ein peinliches Foto von Sophie zu posten, überdenken und eine andere Möglichkeit finden, mit der Situation umzugehen.",
+   "In Zeile 19 sollte die plötzliche Wendung in der Geschichte logischer und vorhersehbarer sein, indem sie bereits früher in der Geschichte angedeutet wird.",
+   "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede. Zum Beispiel: 'Sophie, was ist los?'",
+   "Zeile 3: Reduziere Leas Dialog. Eine weniger dramatische Reaktion wäre glaubwürdiger.",
+   "Zeile 9: Entferne die Ratschläge zur Rache. Konzentriere dich auf Nex' inneren Konflikt.",
+   "Zeile 11-14: Überarbeite Nex' Entscheidung, ein Foto zu posten. Zeige stattdessen, wie sie mit ihrer Wut und ihrem Ärger umgeht, ohne andere zu verletzen.",
+   "Zeile 17-19: Entwickle die Konsequenzen des Postens weiter. Zeige, wie Sophie reagiert und wie Nex ihre Tat bereut.",
+   "Zeile 19: Die Spendenaktion ist ein guter Ansatz, aber die Wendung muss glaubwürdiger sein. Zeige, wie Nex zu dieser Entscheidung kommt und wie sie Sophie um Verzeihung bittet."
+  ]
+ },
+ "werkstatt_lauf": "21"
+}

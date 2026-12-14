@@ -1,0 +1,627 @@
+{
+ "saetze": [
+  "Sophie verkauft meine Hausaufgaben – für ein neues Handy?",
+  "Sophie, digga, was soll der Scheiß? Meine Mathehausaufgaben bei eBay?",
+  "Bruder, hör zu. Lass sie erst mal reden.",
+  "Nichts da! Sie hat meine Arbeit verkauft!",
+  "Vielleicht hat sie gute Gründe, Nex. Sophie ist doch nicht blöd.",
+  "Okay, Leute. Wir helfen Sophie, das Geld zurückzubekommen.",
+  "Klar, wir kriegen das hin! Ich frag meine Eltern, ob sie helfen können.",
+  "Safe. Und wir halten das geheim.",
+  "Warte, was? Du hast deine eigene Arbeit verkauft, Sophie? Warum hast du das nicht einfach gesagt?",
+  "Aber du hast gelogen! Das ist doch das Gleiche!",
+  "Ohne Spaß jetzt? Du hättest uns doch fragen können!",
+  "Ja, wir wären für dich da gewesen.",
+  "Das ist keine Entschuldigung, Sophie. Du hast uns alle reingezogen.",
+  "Nex, bitte. Sophie hat ein Problem. Wir müssen ihr helfen.",
+  "Nex, Bruder. Denk mal nach. Sophie braucht Hilfe, nicht Vorwürfe.",
+  "Aber sie hat uns belogen! Das kann doch nicht einfach so vergessen werden.",
+  "Also, was machen wir jetzt? Wie können wir Sophie helfen?",
+  "Wir helfen ihr, das Geld zurückzubekommen. Und wir halten das geheim.",
+  "Okay, Leute. Ich bin dabei. Aber Sophie, du schuldest uns eine echte Entschuldigung.",
+  "Wie würdest du an Lenas Stelle reagieren? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "can",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Verrat",
+  "Freundschaft",
+  "Wahrheit",
+  "Mutter",
+  "Handy",
+  "Geheimnis",
+  "Unterstützung",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Verrat",
+  "#Freundschaft",
+  "#Wahrheit",
+  "#Geheimnis",
+  "#Unterstützung",
+  "#TikTokStory",
+  "#NEXUS",
+  "#Emotional"
+ ],
+ "titel": "Sophie verkauft meine Arbeit – oder?",
+ "stimmung": "emotional",
+ "beschreibung": "Lena entdeckt, dass ihre beste Freundin Sophie heimlich ihre Hausaufgaben verkauft. Doch die Wahrheit ist viel unerwarteter. Eine emotionale Geschichte über Verrat und die Suche nach der Wahrheit.",
+ "pruef_fehler": [
+  "zu kurz: 202 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 202,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "can"
+ ],
+ "idee": "Lena entdeckt, dass ihre beste Freundin Sophie heimlich ihre Hausaufgaben verkauft, um sich ein neues Handy zu leisten, doch die Wahrheit ist viel unerwarteter.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Sophie hat nicht Lenas Hausaufgaben verkauft, sondern ihre eigenen, um Geld für ein Handy zu haben, mit dem sie ihre verschwundene Mutter kontaktieren kann.\nMOTIVE: Lena will Gerechtigkeit und Wahrheit, Sophie will ihre Mutter finden, Robin will helfen, aber macht alles schlimmer, Can will die Situation beruhigen.\nHOOK: \"Sophie verkauft meine Hausaufgaben – für ein neues Handy?\"\nKONFLIKT: Lena vs. Sophie – Lena will wissen, warum Sophie ihre Arbeit verkauft, Sophie will ihre Privatsphäre schützen.\nHINWEISE: Sophie sagt: \"Es ist nicht, was du denkst, Lena.\" und \"Ich brauche das Handy wirklich dringend.\"\nFALSCHE_FAEHRTE: Nex verdächtigt Robin, weil sie oft Sachen verliert und vergisst.\nESKALATION: Lena postet Sophies Geheimnis online, die ganze Schule weiß Bescheid.\nWENDUNG: Sophie zeigt Lena eine alte SMS von ihrer Mutter, die sie mit dem neuen Handy erreichen will.\nAUFLOESUNG: \"Ich wollte meine Mutter erreichen, Lena. Sie ist weg, seit ich klein war.\" – Sophie\nENDE: Lena hilft Sophie, das Geld zurückzubekommen, und alle versprechen, das Geheimnis zu bewahren.\nSTIMMUNG: emotional\nORTE: klassenzimmer, stadt",
+ "versuch": 1,
+ "dauer_s": 2603.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 346.7,
+  "plan_s": 375.0,
+  "dialog_s": 774.9,
+  "lektorat_s": 606.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "7230b01ac3",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 202 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Vielleicht hat sie gute Gründe, Nex. Sophie ist doch nicht blöd.",
+     "kriterium": "dialog",
+     "problem": "Robin verteidigt Sophie, ohne zu wissen, warum sie die Hausaufgaben verkauft hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Aber du hast gelogen! Das ist doch das Gleiche!",
+     "kriterium": "logik",
+     "problem": "Nex' Argumentation ist unlogisch, da er selbst auch nicht die Wahrheit sagt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Okay, Leute. Ich bin dabei. Aber Sophie, du schuldest uns eine echte Entschuldigung.",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer offenen Frage, da Sophies Motiv und ihre Entschuldigung nicht deutlich werden.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat Nex' Hausaufgaben verkauft.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Sophie Nex' Hausaufgaben verkauft?"
+    ]
+   },
+   "zusammenfassung": "Sophie verkauft Nex' Hausaufgaben für ein neues Handy, Nex ist wütend und will Sophie helfen, das Geld zurückzubekommen, während Robin und Can vermitteln und Sophie dazu bringen, sich zu entschuldigen.",
+   "anweisungen": [
+    "In Zeile 1: Sophies Motiv für den Verkauf der Hausaufgaben sollte bereits angedeutet werden.",
+    "In Zeile 5: Robin sollte Sophies Handeln nicht verteidigen, ohne mehr Informationen zu haben.",
+    "In Zeile 10: Nex' Argumentation sollte klarer und logischer formuliert werden.",
+    "Am Ende: Sophies Motiv und ihre Entschuldigung sollten klarer herausgearbeitet werden, um die Geschichte abschließend zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 387.3
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 202 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Sophie, digga, was soll der Scheiß?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Vielleicht hat sie gute Gründe, Nex.",
+     "kriterium": "dialog",
+     "problem": "Die Zeile ist zu vage und dient nur dazu, den Konflikt kurz zu unterbrechen. Es fehlt eine konkrete Vermutung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ich frag meine Eltern, ob sie helfen können.",
+     "kriterium": "logik",
+     "problem": "Die Lösung, die Eltern zu fragen, ist unrealistisch und unpassend für das Problem. Es wirkt wie eine billige Lösung, um die Handlung voranzutreiben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Warum hast du das nicht einfach gesagt?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt eine emotionale Tiefe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ohne Spaß jetzt? Du hättest uns doch fragen können!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion wirkt übertrieben und wenig authentisch. Es fehlt die subtile Frustration, die in der Situation angebracht wäre.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Das ist keine Entschuldigung, Sophie.",
+     "kriterium": "konflikt",
+     "problem": "Die Aussage ist repetitiv und trägt nicht zur Entwicklung des Konflikts bei. Nex wiederholt nur seine Wut.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Und wir halten das geheim.",
+     "kriterium": "straffheit",
+     "problem": "Diese Zeile wird zweimal wiederholt (Zeile 8 und 18) und fügt der Handlung nichts Neues hinzu.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat die Hausaufgaben von Nex auf eBay verkauft.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "Sophie hat auch eigene Hausaufgaben verkauft.",
+    "offene_fragen": [
+     "Warum hat Sophie die Hausaufgaben verkauft?",
+     "Warum hat Sophie das nicht gleich gesagt?"
+    ]
+   },
+   "zusammenfassung": "Sophie hat die Hausaufgaben von Nex auf eBay verkauft, was Nex wütend macht. Die Freunde beschließen, Sophie zu helfen, das Geld zurückzubekommen, nachdem sie herausgefunden haben, dass auch Sophie eigene Hausaufgaben verkauft hat. Am Ende entschuldigt sich Sophie und die Freunde helfen ihr.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'digga' durch eine natürlichere Formulierung, die zum Charakter von Nex passt. Zum Beispiel: 'Sophie, was ist los mit dir?!'",
+    "Zeile 5: Gib Robin eine konkrete Vermutung, warum Sophie das getan haben könnte. Zum Beispiel: 'Vielleicht braucht sie dringend Geld, Nex.'",
+    "Zeile 7: Entferne die Szene mit den Eltern. Finde eine realistischere Lösung, wie die Freunde Sophie helfen können, das Geld zurückzubekommen.",
+    "Zeile 9: Formuliere die Frage sensibler um. Zum Beispiel: 'Warum hast du uns das nicht erzählt, Sophie? Wir hätten dir doch helfen können.'",
+    "Zeile 16: Gib Nex einen überzeugenderen Grund, warum er Sophies Entschuldigung nicht akzeptiert. Zeige seine Verletzlichkeit und seinen Vertrauensbruch.",
+    "Zeile 18: Entferne die Wiederholung der Zeile über das Geheimhalten. Es ist unnötig und stört den Fluss der Geschichte."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 561.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.9,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "gesamt": 5.0,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 202 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Vielleicht hat sie gute Gründe, Nex. Sophie ist doch nicht blöd.",
+      "kriterium": "dialog",
+      "problem": "Robin verteidigt Sophie, ohne zu wissen, warum sie die Hausaufgaben verkauft hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Aber du hast gelogen! Das ist doch das Gleiche!",
+      "kriterium": "logik",
+      "problem": "Nex' Argumentation ist unlogisch, da er selbst auch nicht die Wahrheit sagt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Okay, Leute. Ich bin dabei. Aber Sophie, du schuldest uns eine echte Entschuldigung.",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer offenen Frage, da Sophies Motiv und ihre Entschuldigung nicht deutlich werden.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat Nex' Hausaufgaben verkauft.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Sophie Nex' Hausaufgaben verkauft?"
+     ]
+    },
+    "zusammenfassung": "Sophie verkauft Nex' Hausaufgaben für ein neues Handy, Nex ist wütend und will Sophie helfen, das Geld zurückzubekommen, während Robin und Can vermitteln und Sophie dazu bringen, sich zu entschuldigen.",
+    "anweisungen": [
+     "In Zeile 1: Sophies Motiv für den Verkauf der Hausaufgaben sollte bereits angedeutet werden.",
+     "In Zeile 5: Robin sollte Sophies Handeln nicht verteidigen, ohne mehr Informationen zu haben.",
+     "In Zeile 10: Nex' Argumentation sollte klarer und logischer formuliert werden.",
+     "Am Ende: Sophies Motiv und ihre Entschuldigung sollten klarer herausgearbeitet werden, um die Geschichte abschließend zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 387.3
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 202 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Sophie, digga, was soll der Scheiß?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zum Ton der Geschichte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Vielleicht hat sie gute Gründe, Nex.",
+      "kriterium": "dialog",
+      "problem": "Die Zeile ist zu vage und dient nur dazu, den Konflikt kurz zu unterbrechen. Es fehlt eine konkrete Vermutung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Ich frag meine Eltern, ob sie helfen können.",
+      "kriterium": "logik",
+      "problem": "Die Lösung, die Eltern zu fragen, ist unrealistisch und unpassend für das Problem. Es wirkt wie eine billige Lösung, um die Handlung voranzutreiben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Warum hast du das nicht einfach gesagt?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt eine emotionale Tiefe.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ohne Spaß jetzt? Du hättest uns doch fragen können!",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion wirkt übertrieben und wenig authentisch. Es fehlt die subtile Frustration, die in der Situation angebracht wäre.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Das ist keine Entschuldigung, Sophie.",
+      "kriterium": "konflikt",
+      "problem": "Die Aussage ist repetitiv und trägt nicht zur Entwicklung des Konflikts bei. Nex wiederholt nur seine Wut.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Und wir halten das geheim.",
+      "kriterium": "straffheit",
+      "problem": "Diese Zeile wird zweimal wiederholt (Zeile 8 und 18) und fügt der Handlung nichts Neues hinzu.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat die Hausaufgaben von Nex auf eBay verkauft.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "Sophie hat auch eigene Hausaufgaben verkauft.",
+     "offene_fragen": [
+      "Warum hat Sophie die Hausaufgaben verkauft?",
+      "Warum hat Sophie das nicht gleich gesagt?"
+     ]
+    },
+    "zusammenfassung": "Sophie hat die Hausaufgaben von Nex auf eBay verkauft, was Nex wütend macht. Die Freunde beschließen, Sophie zu helfen, das Geld zurückzubekommen, nachdem sie herausgefunden haben, dass auch Sophie eigene Hausaufgaben verkauft hat. Am Ende entschuldigt sich Sophie und die Freunde helfen ihr.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'digga' durch eine natürlichere Formulierung, die zum Charakter von Nex passt. Zum Beispiel: 'Sophie, was ist los mit dir?!'",
+     "Zeile 5: Gib Robin eine konkrete Vermutung, warum Sophie das getan haben könnte. Zum Beispiel: 'Vielleicht braucht sie dringend Geld, Nex.'",
+     "Zeile 7: Entferne die Szene mit den Eltern. Finde eine realistischere Lösung, wie die Freunde Sophie helfen können, das Geld zurückzubekommen.",
+     "Zeile 9: Formuliere die Frage sensibler um. Zum Beispiel: 'Warum hast du uns das nicht erzählt, Sophie? Wir hätten dir doch helfen können.'",
+     "Zeile 16: Gib Nex einen überzeugenderen Grund, warum er Sophies Entschuldigung nicht akzeptiert. Zeige seine Verletzlichkeit und seinen Vertrauensbruch.",
+     "Zeile 18: Entferne die Wiederholung der Zeile über das Geheimhalten. Es ist unnötig und stört den Fluss der Geschichte."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 561.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.0",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.8",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 202 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Vielleicht hat sie gute Gründe, Nex. Sophie ist doch nicht blöd.",
+    "kriterium": "dialog",
+    "problem": "Robin verteidigt Sophie, ohne zu wissen, warum sie die Hausaufgaben verkauft hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Aber du hast gelogen! Das ist doch das Gleiche!",
+    "kriterium": "logik",
+    "problem": "Nex' Argumentation ist unlogisch, da er selbst auch nicht die Wahrheit sagt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Okay, Leute. Ich bin dabei. Aber Sophie, du schuldest uns eine echte Entschuldigung.",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer offenen Frage, da Sophies Motiv und ihre Entschuldigung nicht deutlich werden.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Sophie, digga, was soll der Scheiß?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' passt nicht zum Ton der Geschichte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Vielleicht hat sie gute Gründe, Nex.",
+    "kriterium": "dialog",
+    "problem": "Die Zeile ist zu vage und dient nur dazu, den Konflikt kurz zu unterbrechen. Es fehlt eine konkrete Vermutung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Ich frag meine Eltern, ob sie helfen können.",
+    "kriterium": "logik",
+    "problem": "Die Lösung, die Eltern zu fragen, ist unrealistisch und unpassend für das Problem. Es wirkt wie eine billige Lösung, um die Handlung voranzutreiben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Warum hast du das nicht einfach gesagt?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist zu direkt und wenig nuanciert. Es fehlt eine emotionale Tiefe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ohne Spaß jetzt? Du hättest uns doch fragen können!",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion wirkt übertrieben und wenig authentisch. Es fehlt die subtile Frustration, die in der Situation angebracht wäre.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Das ist keine Entschuldigung, Sophie.",
+    "kriterium": "konflikt",
+    "problem": "Die Aussage ist repetitiv und trägt nicht zur Entwicklung des Konflikts bei. Nex wiederholt nur seine Wut.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Und wir halten das geheim.",
+    "kriterium": "straffheit",
+    "problem": "Diese Zeile wird zweimal wiederholt (Zeile 8 und 18) und fügt der Handlung nichts Neues hinzu.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sophie hat die Hausaufgaben von Nex auf eBay verkauft.",
+   "wer_ist_verantwortlich": "Sophie",
+   "motiv": "unklar",
+   "wendung": "Sophie hat auch eigene Hausaufgaben verkauft.",
+   "offene_fragen": [
+    "Warum hat Sophie die Hausaufgaben verkauft?",
+    "Warum hat Sophie das nicht gleich gesagt?"
+   ]
+  },
+  "zusammenfassung": "Sophie hat die Hausaufgaben von Nex auf eBay verkauft, was Nex wütend macht. Die Freunde beschließen, Sophie zu helfen, das Geld zurückzubekommen, nachdem sie herausgefunden haben, dass auch Sophie eigene Hausaufgaben verkauft hat. Am Ende entschuldigt sich Sophie und die Freunde helfen ihr.",
+  "anweisungen": [
+   "In Zeile 1: Sophies Motiv für den Verkauf der Hausaufgaben sollte bereits angedeutet werden.",
+   "In Zeile 5: Robin sollte Sophies Handeln nicht verteidigen, ohne mehr Informationen zu haben.",
+   "In Zeile 10: Nex' Argumentation sollte klarer und logischer formuliert werden.",
+   "Am Ende: Sophies Motiv und ihre Entschuldigung sollten klarer herausgearbeitet werden, um die Geschichte abschließend zu gestalten.",
+   "Zeile 2: Ersetze 'digga' durch eine natürlichere Formulierung, die zum Charakter von Nex passt. Zum Beispiel: 'Sophie, was ist los mit dir?!'",
+   "Zeile 5: Gib Robin eine konkrete Vermutung, warum Sophie das getan haben könnte. Zum Beispiel: 'Vielleicht braucht sie dringend Geld, Nex.'",
+   "Zeile 7: Entferne die Szene mit den Eltern. Finde eine realistischere Lösung, wie die Freunde Sophie helfen können, das Geld zurückzubekommen.",
+   "Zeile 9: Formuliere die Frage sensibler um. Zum Beispiel: 'Warum hast du uns das nicht erzählt, Sophie? Wir hätten dir doch helfen können.'",
+   "Zeile 16: Gib Nex einen überzeugenderen Grund, warum er Sophies Entschuldigung nicht akzeptiert. Zeige seine Verletzlichkeit und seinen Vertrauensbruch.",
+   "Zeile 18: Entferne die Wiederholung der Zeile über das Geheimhalten. Es ist unnötig und stört den Fluss der Geschichte."
+  ]
+ },
+ "werkstatt_lauf": "21"
+}
