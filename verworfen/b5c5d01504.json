@@ -1,0 +1,625 @@
+{
+ "saetze": [
+  "Lena, ich schwöre, ich wusste nichts davon!",
+  "Vielleicht gibt es eine Erklärung, die du nicht kennst.",
+  "Bruder, ich hab ihn erwischt, wie er sie kopiert hat. Digga, der will nur Ruhm abgreifen.",
+  "Lena, schau mal hier.\" Sie hält einen Brief hoch.",
+  "Ein Einladungsschreiben für dich. Vom Kunstworkshop.",
+  "Ich schwöre, ich wusste, dass Tom unschuldig ist.",
+  "Digga, du hast dich doch selbst reingeritten. Was hast du erwartet?",
+  "Jonas, halt doch einfach mal die Klappe. Das hilft jetzt niemandem.",
+  "Bruder, ich sag nur die Wahrheit. Tom ist ein Betrüger.",
+  "Lena, schau mal hier. Vielleicht gibt es einen Grund.",
+  "Lena, denk doch mal nach. Er wollte dir eine Freude machen.",
+  "Wallah, Lena, du bist so naiv. Tom wollte nur sich selbst profilieren.",
+  "Lena, bitte beruhige dich. Schau dir den Brief an.",
+  "Und ihr, hättet ihr Tom verziehen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "jonas",
+  "mia",
+  "mia",
+  "jonas",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "mia",
+  "jonas",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "traurig",
+  "frech",
+  "traurig",
+  "sanft",
+  "frech",
+  "frech",
+  "traurig",
+  "frech",
+  "sanft",
+  "sanft",
+  "frech",
+  "sanft",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Betrug",
+  "Kunst",
+  "Rache",
+  "Überraschung",
+  "Schuld",
+  "Vergebung",
+  "Mobbing"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Betrug",
+  "#Rache",
+  "#Überraschung",
+  "#Kunst",
+  "#NEXUS"
+ ],
+ "titel": "Betrogen & Backfired",
+ "stimmung": "emotional",
+ "beschreibung": "Lena entdeckt, dass ihr bester Freund Tom ihre Kunstwerke als seine eigenen ausgegeben hat. Doch die Wahrheit ist überraschender, als sie denkt.",
+ "pruef_fehler": [
+  "zu kurz: 139 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 139,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Lena entdeckt, dass ihr \"bester\" Freund Tom heimlich ihre Kunstwerke als seine eigenen bei einem Wettbewerb einreicht, aber als sie sich rächen will, stellt sich heraus, dass er es tat, um ihr eine Überraschung zu bereiten.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Tom hat Lenas Kunstwerke als seine eigenen eingereicht, um sie für einen exklusiven Kunstworkshop zu nominieren, von dem sie träumt, ohne dass sie es weiß. Er wollte sie überraschen, wusste aber nicht, wie er es ihr sagen sollte.\n\nMOTIVE:\n- Lena: Will sich an Tom rächen, weil sie denkt, er hat sie betrogen. Sie will ihren Stolz und ihre Ehre wiederherstellen.\n- Tom: Will Lena eine Freude machen und ihr den Workshop ermöglichen. Er verbirgt, dass er die Wahrheit sagen wollte, aber Angst vor ihrer Reaktion hatte.\n- Mia: Will die Wahrheit sagen, aber fürchtet, dass Lena nicht auf sie hören wird.\n- Jonas: Will die Situation ausnutzen, um Tom zu demütigen und sich selbst zu profilieren.\n\nHOOK: \"Lena, ich schwöre, ich wusste nichts davon!\"\n\nKONFLIKT: Lena will sich an Tom rächen, weil er ihre Kunstwerke als seine eigenen ausgegeben hat. Persönlich steht ihr Vertrauen und ihre Freundschaft auf dem Spiel.\n\nHINWEISE:\n- Tom: \"Lena, ich wollte dir doch nur eine Freude machen.\"\n- Mia: \"Vielleicht gibt es eine Erklärung, die du nicht kennst.\"\n\nFALSCHE_FAEHRTE: Jonas behauptet, er habe Tom dabei ertappt, wie er Lenas Kunstwerke kopierte, um sich selbst zu profilieren.\n\nESKALATION: Lena postet Toms \"gefälschte\" Kunstwerke im Schulforum und fordert ihn öffentlich heraus, es zuzugeben. Tom wird ausgebuht und gemobbt.\n\nWENDUNG: Mia zeigt Lena einen Brief, der an sie adressiert ist und sie zum Kunstworkshop einlädt – unter Toms Namen.\n\nAUFLOESUNG: Tom: \"Ich wollte dich überraschen, Lena. Ich wusste nicht, wie ich es dir sagen sollte.\"\n\nENDE: Lena entschuldigt sich bei Tom, aber Jonas nutzt die Situation aus und behauptet, er habe immer gewusst, dass Tom unschuldig ist. Die Klasse lacht über ihn.\n\nSTIMMUNG: emotional|spannung\n\nORTE: klassenzimmer|jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 2041.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 156.4,
+  "plan_s": 429.2,
+  "dialog_s": 503.0,
+  "lektorat_s": 424.0,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "b5c5d01504",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.46,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "3 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "dialog −1 (Code-Prüfung): Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 139 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [],
+   "maengel_unbelegt": [
+    {
+     "zeile": 3,
+     "zitat": "Jonas (frech): Bruder, ich hab ihn erwischt, wie er sie kopiert hat.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wer Jonas' Bruder ist und wer 'er' ist, den er erwischt hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Jonas (frech): Wallah, Lena, du bist so naiv. Tom wollte nur sich selbst profilieren.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Charakter ist unlogisch. Er gibt freche Kommentare ab, aber dann gibt er auch zu, dass er unrecht haben könnte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Erzähler (neutral): Und ihr, hättet ihr Tom verziehen? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unklar und es gibt keine Pointe oder Entscheidung, die nachwirkt.",
+     "schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena ist traurig wegen Tom",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist Tom?",
+     "Was hat Tom gemacht?",
+     "Warum ist Lena traurig?"
+    ]
+   },
+   "zusammenfassung": "Lena ist traurig, weil sie glaubt, dass Tom ihre Kunst kopiert hat. Mia versucht, Lena zu trösten und Jonas gibt freche Kommentare ab. Am Ende zeigt Mia Lena einen Brief, der eine Einladung für Lena zu einem Kunstworkshop enthält.",
+   "anweisungen": [
+    "Kläre die Identität von Jonas' Bruder und 'er' in Zeile 3 auf.",
+    "Entscheide dich für Jonas' Charakter. Entweder er gibt immer freche Kommentare ab oder er gibt zu, dass er unrecht haben könnte.",
+    "Füge eine Pointe oder Entscheidung am Ende hinzu, die nachwirkt.",
+    "Kläre die Identität von Tom und was er gemacht hat, um Lenas Traurigkeit zu erklären.",
+    "Füge mehr Konflikte zwischen den Figuren hinzu, um die Geschichte interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 340.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 3.66,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 139 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Lena, ich schwöre, ich wusste nichts davon!",
+     "kriterium": "figuren",
+     "problem": "Die Erzählerfigur taucht ohne Vorwarnung auf und ist irrelevant. Wer ist das?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Digga, der will nur Ruhm abgreifen.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' wird zu oft verwendet.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Digga, du hast dich doch selbst reingeritten.",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang, unklarer Bezug. Was bedeutet das?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "zitat": "Bruder, ich sag nur die Wahrheit.",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang, wirkt repetitiv und wenig informativ.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Wallah, Lena, du bist so naiv.",
+     "kriterium": "dialog",
+     "problem": "Slang wirkt erzwungen und der Vorwurf 'naiv' ist unangebracht und wenig zielführend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Lena, bitte beruhige dich.",
+     "kriterium": "figuren",
+     "problem": "Lena reagiert nicht auf die Anschuldigungen und bleibt passiv. Sie ist eine Zuschauerin in ihrer eigenen Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Und ihr, hättet ihr Tom verziehen?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist zu abrupt und unbefriedigend. Es fehlt eine Auflösung oder zumindest eine Andeutung, was Lena tun wird.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena wird beschuldigt, von Tom etwas gestohlen zu haben, was zu einem Streit führt.",
+    "wer_ist_verantwortlich": "Tom wird beschuldigt, Lena etwas gestohlen zu haben. Jonas macht diese Anschuldigung.",
+    "motiv": "Jonas behauptet, Tom wolle sich selbst profilieren und Lena betrügen. Mia glaubt, Tom wollte Lena eine Freude machen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was genau hat Tom Lena gestohlen?",
+     "Was steht im Brief?",
+     "Wer ist Lena?"
+    ]
+   },
+   "zusammenfassung": "Lena wird beschuldigt, von Tom bestohlen worden zu sein, was zu einem Streit zwischen ihr und Jonas führt. Mia versucht, Lena zu beruhigen und ihr zu helfen, die Situation zu verstehen, indem sie ihr einen Brief von Tom zeigt. Die Geschichte endet mit der Frage, ob Lena Tom verzeihen würde.",
+   "anweisungen": [
+    "Zeile 0: Entferne die Erzählerfigur oder gib ihr einen klaren Zweck und eine Einführung.",
+    "Zeile 3-12: Reduziere den Slang drastisch und sorge für natürlichere Dialoge. Vermeide Wiederholungen.",
+    "Zeile 13: Gib Lena eine Reaktion auf die Anschuldigungen. Lass sie zumindest etwas sagen oder eine Frage stellen.",
+    "Zeile 14: Ersetze die Frage durch eine kurze, prägnante Pointe oder eine Andeutung, wie Lena sich entscheidet. Vermeide die Frage an die Zuschauer.",
+    "Füge eine kurze Szene hinzu, die zeigt, was Tom Lena eigentlich geschenkt hat, um seinen Motiv zu verdeutlichen.",
+    "Überarbeite die Dialoge so, dass sie die Persönlichkeiten der Charaktere widerspiegeln und die Handlung vorantreiben."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 499.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.5,
+   "figuren": 4.5,
+   "konflikt": 5.5,
+   "dialog": 3.5,
+   "wendung": 2.5,
+   "ende": 2.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.06,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.46,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "3 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "dialog −1 (Code-Prüfung): Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 139 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [],
+    "maengel_unbelegt": [
+     {
+      "zeile": 3,
+      "zitat": "Jonas (frech): Bruder, ich hab ihn erwischt, wie er sie kopiert hat.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wer Jonas' Bruder ist und wer 'er' ist, den er erwischt hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Jonas (frech): Wallah, Lena, du bist so naiv. Tom wollte nur sich selbst profilieren.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Charakter ist unlogisch. Er gibt freche Kommentare ab, aber dann gibt er auch zu, dass er unrecht haben könnte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Erzähler (neutral): Und ihr, hättet ihr Tom verziehen? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist unklar und es gibt keine Pointe oder Entscheidung, die nachwirkt.",
+      "schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena ist traurig wegen Tom",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist Tom?",
+      "Was hat Tom gemacht?",
+      "Warum ist Lena traurig?"
+     ]
+    },
+    "zusammenfassung": "Lena ist traurig, weil sie glaubt, dass Tom ihre Kunst kopiert hat. Mia versucht, Lena zu trösten und Jonas gibt freche Kommentare ab. Am Ende zeigt Mia Lena einen Brief, der eine Einladung für Lena zu einem Kunstworkshop enthält.",
+    "anweisungen": [
+     "Kläre die Identität von Jonas' Bruder und 'er' in Zeile 3 auf.",
+     "Entscheide dich für Jonas' Charakter. Entweder er gibt immer freche Kommentare ab oder er gibt zu, dass er unrecht haben könnte.",
+     "Füge eine Pointe oder Entscheidung am Ende hinzu, die nachwirkt.",
+     "Kläre die Identität von Tom und was er gemacht hat, um Lenas Traurigkeit zu erklären.",
+     "Füge mehr Konflikte zwischen den Figuren hinzu, um die Geschichte interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 340.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 2,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 3.66,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 139 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Lena, ich schwöre, ich wusste nichts davon!",
+      "kriterium": "figuren",
+      "problem": "Die Erzählerfigur taucht ohne Vorwarnung auf und ist irrelevant. Wer ist das?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Digga, der will nur Ruhm abgreifen.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' wird zu oft verwendet.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Digga, du hast dich doch selbst reingeritten.",
+      "kriterium": "dialog",
+      "problem": "Wiederholter Slang, unklarer Bezug. Was bedeutet das?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "zitat": "Bruder, ich sag nur die Wahrheit.",
+      "kriterium": "dialog",
+      "problem": "Wiederholter Slang, wirkt repetitiv und wenig informativ.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Wallah, Lena, du bist so naiv.",
+      "kriterium": "dialog",
+      "problem": "Slang wirkt erzwungen und der Vorwurf 'naiv' ist unangebracht und wenig zielführend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Lena, bitte beruhige dich.",
+      "kriterium": "figuren",
+      "problem": "Lena reagiert nicht auf die Anschuldigungen und bleibt passiv. Sie ist eine Zuschauerin in ihrer eigenen Geschichte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Und ihr, hättet ihr Tom verziehen?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist zu abrupt und unbefriedigend. Es fehlt eine Auflösung oder zumindest eine Andeutung, was Lena tun wird.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena wird beschuldigt, von Tom etwas gestohlen zu haben, was zu einem Streit führt.",
+     "wer_ist_verantwortlich": "Tom wird beschuldigt, Lena etwas gestohlen zu haben. Jonas macht diese Anschuldigung.",
+     "motiv": "Jonas behauptet, Tom wolle sich selbst profilieren und Lena betrügen. Mia glaubt, Tom wollte Lena eine Freude machen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was genau hat Tom Lena gestohlen?",
+      "Was steht im Brief?",
+      "Wer ist Lena?"
+     ]
+    },
+    "zusammenfassung": "Lena wird beschuldigt, von Tom bestohlen worden zu sein, was zu einem Streit zwischen ihr und Jonas führt. Mia versucht, Lena zu beruhigen und ihr zu helfen, die Situation zu verstehen, indem sie ihr einen Brief von Tom zeigt. Die Geschichte endet mit der Frage, ob Lena Tom verzeihen würde.",
+    "anweisungen": [
+     "Zeile 0: Entferne die Erzählerfigur oder gib ihr einen klaren Zweck und eine Einführung.",
+     "Zeile 3-12: Reduziere den Slang drastisch und sorge für natürlichere Dialoge. Vermeide Wiederholungen.",
+     "Zeile 13: Gib Lena eine Reaktion auf die Anschuldigungen. Lass sie zumindest etwas sagen oder eine Frage stellen.",
+     "Zeile 14: Ersetze die Frage durch eine kurze, prägnante Pointe oder eine Andeutung, wie Lena sich entscheidet. Vermeide die Frage an die Zuschauer.",
+     "Füge eine kurze Szene hinzu, die zeigt, was Tom Lena eigentlich geschenkt hat, um seinen Motiv zu verdeutlichen.",
+     "Überarbeite die Dialoge so, dass sie die Persönlichkeiten der Charaktere widerspiegeln und die Handlung vorantreiben."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 499.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.46",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.66",
+   "3 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "dialog −1 (Code-Prüfung): Slang in 5 von 12 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+  ],
+  "code_fehler": [
+   "zu kurz: 139 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 5 von 12 Zeilen – wirkt aufgesetzt"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 0,
+    "zitat": "Lena, ich schwöre, ich wusste nichts davon!",
+    "kriterium": "figuren",
+    "problem": "Die Erzählerfigur taucht ohne Vorwarnung auf und ist irrelevant. Wer ist das?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Digga, der will nur Ruhm abgreifen.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' wird zu oft verwendet.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Digga, du hast dich doch selbst reingeritten.",
+    "kriterium": "dialog",
+    "problem": "Wiederholter Slang, unklarer Bezug. Was bedeutet das?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "zitat": "Bruder, ich sag nur die Wahrheit.",
+    "kriterium": "dialog",
+    "problem": "Wiederholter Slang, wirkt repetitiv und wenig informativ.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Wallah, Lena, du bist so naiv.",
+    "kriterium": "dialog",
+    "problem": "Slang wirkt erzwungen und der Vorwurf 'naiv' ist unangebracht und wenig zielführend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Lena, bitte beruhige dich.",
+    "kriterium": "figuren",
+    "problem": "Lena reagiert nicht auf die Anschuldigungen und bleibt passiv. Sie ist eine Zuschauerin in ihrer eigenen Geschichte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Und ihr, hättet ihr Tom verziehen?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist zu abrupt und unbefriedigend. Es fehlt eine Auflösung oder zumindest eine Andeutung, was Lena tun wird.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lena wird beschuldigt, von Tom etwas gestohlen zu haben, was zu einem Streit führt.",
+   "wer_ist_verantwortlich": "Tom wird beschuldigt, Lena etwas gestohlen zu haben. Jonas macht diese Anschuldigung.",
+   "motiv": "Jonas behauptet, Tom wolle sich selbst profilieren und Lena betrügen. Mia glaubt, Tom wollte Lena eine Freude machen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was genau hat Tom Lena gestohlen?",
+    "Was steht im Brief?",
+    "Wer ist Lena?"
+   ]
+  },
+  "zusammenfassung": "Lena wird beschuldigt, von Tom bestohlen worden zu sein, was zu einem Streit zwischen ihr und Jonas führt. Mia versucht, Lena zu beruhigen und ihr zu helfen, die Situation zu verstehen, indem sie ihr einen Brief von Tom zeigt. Die Geschichte endet mit der Frage, ob Lena Tom verzeihen würde.",
+  "anweisungen": [
+   "Kläre die Identität von Jonas' Bruder und 'er' in Zeile 3 auf.",
+   "Entscheide dich für Jonas' Charakter. Entweder er gibt immer freche Kommentare ab oder er gibt zu, dass er unrecht haben könnte.",
+   "Füge eine Pointe oder Entscheidung am Ende hinzu, die nachwirkt.",
+   "Kläre die Identität von Tom und was er gemacht hat, um Lenas Traurigkeit zu erklären.",
+   "Füge mehr Konflikte zwischen den Figuren hinzu, um die Geschichte interessanter zu machen.",
+   "Zeile 0: Entferne die Erzählerfigur oder gib ihr einen klaren Zweck und eine Einführung.",
+   "Zeile 3-12: Reduziere den Slang drastisch und sorge für natürlichere Dialoge. Vermeide Wiederholungen.",
+   "Zeile 13: Gib Lena eine Reaktion auf die Anschuldigungen. Lass sie zumindest etwas sagen oder eine Frage stellen.",
+   "Zeile 14: Ersetze die Frage durch eine kurze, prägnante Pointe oder eine Andeutung, wie Lena sich entscheidet. Vermeide die Frage an die Zuschauer.",
+   "Füge eine kurze Szene hinzu, die zeigt, was Tom Lena eigentlich geschenkt hat, um seinen Motiv zu verdeutlichen.",
+   "Überarbeite die Dialoge so, dass sie die Persönlichkeiten der Charaktere widerspiegeln und die Handlung vorantreiben."
+  ]
+ },
+ "werkstatt_lauf": "22"
+}

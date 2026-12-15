@@ -1,0 +1,872 @@
+{
+ "saetze": [
+  "Emma schreibt heimlich über mich – und ich bin geschockt.",
+  "Bruder, Emma schreibt in der Schulzeitung über mich. Und ich dachte, es wäre was Negatives.",
+  "Ehrlich jetzt? Emma würde so was nie tun. Sie ist doch deine beste Freundin.",
+  "Ich hab ne Nachricht von ihr gesehen, wo sie schrieb: \"Ich arbeite an nem Artikel über dich.",
+  "Emma, Nex ist sauer. Er denkt, du schreibst was Schlechtes über ihn in der Schulzeitung.",
+  "Digga, jetzt erzähl mal. Was ist hier los?",
+  "Zeig uns die Artikel, Emma. Ich will wissen, was da steht.",
+  "Emma, bitte sag uns die Wahrheit. Nex ist total verwirrt.",
+  "Wallah, die sind alle positiv! Emma, warum hast du mir nichts davon erzählt?",
+  "Danke, Emma. Das war wirklich lieb von dir. Aber warum hast du Nex nichts gesagt?",
+  "Aber ich dachte, du verrätst mich. Tut mir leid, Emma.",
+  "Und ich dachte, ich hätte heute mal drama-free.",
+  "Aber warum hast du mir nichts gesagt, als ich dich gefragt habe?",
+  "Nex, beruhige dich. Emma hat nichts Falsches getan.",
+  "Aber ich dachte, du verrätst mich. Wie konntest du das tun?",
+  "Nex, schau dir die Artikel an. Sie sind alle positiv.",
+  "Nex, bitte glaub uns. Emma hat nichts Falsches getan.",
+  "Ich bin froh, dass ich mich geirrt habe, Emma. Danke, dass du immer an mich glaubst.",
+  "Wer von euch hat schon mal etwas Falsches angenommen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "sanft",
+  "neutral",
+  "wuetend",
+  "sanft",
+  "aufgeregt",
+  "sanft",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "sanft",
+  "wuetend",
+  "sanft",
+  "sanft",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Schulzeitung",
+  "Emma",
+  "Lena",
+  "Missverständnis",
+  "Wahrheit",
+  "Freundinnen"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Missverständnis",
+  "#Wahrheit",
+  "#Schulzeitung",
+  "#Emma",
+  "#Lena",
+  "#NEXUS"
+ ],
+ "titel": "Emmas heimliche Motivation",
+ "stimmung": "emotional",
+ "beschreibung": "Lena denkt, ihre beste Freundin Emma schreibt negative Artikel über sie in der Schulzeitung. Doch die Wahrheit ist ganz anders. Findet heraus, was wirklich passiert ist.",
+ "pruef_fehler": [
+  "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 226,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "kiki"
+ ],
+ "idee": "Lena erfährt, dass ihre beste Freundin Emma heimlich für die Schulzeitung schreibt und dort negative Dinge über sie verbreitet, doch die Wahrheit ist ganz anders.",
+ "kategorie": "Verrat",
+ "plan": "**WAHRHEIT:** Emma schreibt heimlich positive Artikel über Lena, um sie zu motivieren, aber ein falsch verstandener Satz im Chat führt dazu, dass Lena denkt, Emma verbreitet negative Dinge über sie.\n\n**MOTIVE:**\n- **Nex:** Will Lena verteidigen und Emma zur Rede stellen, weil sie denkt, dass Emma ihre beste Freundin verrät.\n- **Mia:** Will die Wahrheit herausfinden, weil sie merkt, dass etwas nicht stimmt, aber sagt nichts, um den Frieden zu wahren.\n- **Kiki:** Durchschaut die Situation, sagt aber nichts, weil sie denkt, dass es Nex Spaß machen wird, sich einzumischen.\n- **Emma:** Will Lena unterstützen, indem sie ihre Stärken in der Schulzeitung hervorhebt, aber ein Missverständnis führt zu einem großen Konflikt.\n\n**HOOK:** \"Emma schreibt heimlich über mich – und es ist nicht nett.\"\n\n**KONFLIKT:** Lena will wissen, warum Emma negative Dinge über sie schreibt, und Emma will nicht, dass Lena von ihren Artikeln erfährt, weil sie Angst hat, dass Lena sich verletzt fühlt.\n\n**HINWEISE:**\n- Emma erwähnt, dass sie oft bis spät in der Nacht am Laptop sitzt.\n- Lena findet einen Zettel mit Notizen über ihre Stärken in Emmas Tasche.\n\n**FALSCHE_FAEHRTE:** Nex verdächtigt Emmas neuen Freund, weil sie denkt, dass er Emma dazu drängt, negative Artikel zu schreiben, um Lena zu verletzen.\n\n**ESKALATION:** Nex konfrontiert Emma öffentlich auf dem Schulhof, und Lena fühlt sich noch mehr verraten.\n\n**WENDUNG:** Mia findet heraus, dass Emma positive Artikel über Lena geschrieben hat und zeigt Lena einen der Artikel.\n\n**AUFLOESUNG:** Emma erklärt: \"Ich wollte dich motivieren, Lena. Ich habe immer positive Dinge über dich geschrieben. Aber du hast meine Nachricht falsch verstanden.\"\n\n**ENDE:** Lena entschuldigt sich bei Emma und verspricht, in Zukunft besser zu kommunizieren. Kiki kommentiert trocken: \"Und ich dachte, ich hätte heute mal drama-free.\"\n\n**STIMMUNG:** emotional\n\n**ORTE:** Schulhof, Jugendzimmer",
+ "id": "b8f383a839",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.61,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Emma schreibt heimlich über mich – und es ist nicht nett.",
+     "kriterium": "wendung",
+     "problem": "Die Wendung, dass Emma nur positive Artikel geschrieben hat, wird erst später klar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Digga, Emma schreibt in der Schulzeitung über mich. Und es ist nicht nett.",
+     "kriterium": "dialog",
+     "problem": "Nex' Sprache ist zu gestelzt und passt nicht zu einem 17-jährigen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Aber ich habe gesehen, wie du nachts an deinem Laptop gesessen hast. Was hast du da gemacht?",
+     "kriterium": "logik",
+     "problem": "Nex' Frage ist unlogisch, da er bereits weiß, dass Emma positive Artikel geschrieben hat.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet heraus, dass Emma heimlich über ihn schreibt, und vermutet das Schlimmste.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt, dass Emma heimlich über ihn schreibt, und vermutet das Schlimmste. Mia und Kiki helfen ihm, die Wahrheit herauszufinden, dass Emma nur positive Artikel über ihn geschrieben hat.",
+   "anweisungen": [
+    "In Zeile 1 sollte die Wendung bereits angedeutet werden, dass Emma positive Artikel schreibt.",
+    "In Zeile 2 sollte Nexs Sprache angepasst werden, um natürlicher zu klingen.",
+    "In Zeile 14 sollte Nex' Frage logischer formuliert werden, da er bereits weiß, dass Emma positive Artikel geschrieben hat."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 278.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Emma schreibt in der Schulzeitung",
+     "Kriterium": "dialog",
+     "Problem": "Slang wirkt gezwungen und unnatürlich.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Cringe. Aber irgendwer hat was geschrieben.",
+     "Kriterium": "dialog",
+     "Problem": "Die Aussage ist unnötig und trägt nichts zur Handlung bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Zeig mal dein Handy, Emma.",
+     "Kriterium": "logik",
+     "Problem": "Die direkte Konfrontation und Forderung ohne Erklärung wirkt unlogisch und aggressiv.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Aber ich habe eine Nachricht gesehen",
+     "Kriterium": "logik",
+     "Problem": "Die Nachricht wird nicht erwähnt, wodurch die Motivation für Nex' Wut unklar bleibt.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Aber warum hast du mir nichts gesagt",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist redundant, da Nex bereits wütend ist und die Antwort offensichtlich ist.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Was hast du da gemacht?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist unnötig und lenkt von der eigentlichen Problematik ab.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Nex, bitte glaub uns.",
+     "Kriterium": "dialog",
+     "Problem": "Die wiederholte Aufforderung, Nex zu glauben, ist platt und wenig überzeugend.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Wer von euch hat schon mal etwas Falsches angenommen?",
+     "Kriterium": "ende",
+     "Problem": "Die Frage ist generisch und hat keinen Bezug zur Geschichte. Das Outro ist hier fehl am Platz.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex vermutet, dass Emma schlecht über ihn in der Schulzeitung schreibt, und konfrontiert sie damit.",
+    "wer_ist_verantwortlich": "Emma hat Artikel in der Schulzeitung veröffentlicht, die Nex zunächst als negativ interpretiert.",
+    "motiv": "Nex ist eifersüchtig und misstrauisch, weil er glaubt, Emma würde schlecht über ihn sprechen.",
+    "wendung": "Die Wendung ist, dass Emma positive Artikel über Nex geschrieben hat, was Nex überrascht.",
+    "offene_fragen": [
+     "Warum hat Emma Nex nicht direkt über die Artikel informiert?",
+     "Warum hat Nex Emma beschuldigt, ohne Beweise zu haben?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil er glaubt, dass Emma heimlich schlecht über ihn in der Schulzeitung schreibt. Mia und Kiki versuchen, die Situation zu klären, und es stellt sich heraus, dass Emma stattdessen positive Artikel über Nex geschrieben hat. Nex entschuldigt sich und erkennt, dass er Emma falsch verstanden hat.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, Emma schreibt in der Schulzeitung\" durch eine natürlichere Formulierung, die den Ton der Geschichte besser widerspiegelt.",
+    "Zeile 4: Entferne die Zeile \"Cringe. Aber irgendwer hat was geschrieben.\". Sie fügt nichts zur Handlung hinzu.",
+    "Zeile 6: Formuliere die Konfrontation um. Lass Mia oder Kiki die Situation vorsichtig ansprechen, anstatt Nex direkt Emma das Handy abzuverlangen.",
+    "Zeile 8: Füge eine kurze Beschreibung der Nachricht hinzu, die Nex gesehen hat, um seine Wut zu motivieren.",
+    "Zeile 14: Entferne die Frage \"Aber warum hast du mir nichts gesagt\".",
+    "Zeile 16: Entferne die Frage \"Was hast du da gemacht?\" und konzentriere dich stattdessen auf die positiven Artikel.",
+    "Zeile 22: Ersetze das Outro durch einen passenderen Abschluss, der die Geschichte zusammenfasst und einen bleibenden Eindruck hinterlässt. Zum Beispiel: Nex lächelt Emma an und sagt: 'Ich bin froh, dass ich mich geirrt habe.'",
+    "Überprüfe den gesamten Dialog auf unnötige Wiederholungen und formuliere ihn um, um ihn natürlicher und ansprechender zu gestalten."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 548.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+   ],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „warum hast du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Ehrlich jetzt? Emma würde so was nie tun. Sie ist doch deine beste Freundin.",
+     "kriterium": "dialog",
+     "problem": "Mia's Antwort klingt zu defensiv und nicht authentisch für ihre Charakterbeschreibung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Aber warum hast du mir nichts gesagt, als ich dich gefragt habe?",
+     "kriterium": "dialog",
+     "problem": "Nex' Frage klingt zu aggressiv und nicht authentisch für seinen Charakter.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Aber ich dachte, du verrätst mich. Wie konntest du das tun?",
+     "kriterium": "dialog",
+     "problem": "Nex' Frage klingt zu aggressiv und nicht authentisch für seinen Charakter.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet heraus, dass Emma heimlich Artikel über ihn schreibt und denkt initially, dass sie etwas Schlechtes über ihn schreibt.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt, dass seine beste Freundin Emma heimlich Artikel über ihn schreibt und ist initially wütend, bis er herausfindet, dass sie nur positive Dinge über ihn veröffentlicht hat. Mia und Kiki helfen ihm dabei, die Wahrheit herauszufinden.",
+   "anweisungen": [
+    "In Zeile 4 sollte Mia ihre Antwort etwas weniger defensiv formulieren, um authentischer zu klingen.",
+    "In Zeile 13 und 15 sollte Nex seine Fragen etwas weniger aggressiv formulieren, um authentischer zu klingen.",
+    "Es wäre hilfreich, Emmas Motiv für das Schreiben der Artikel klarer zu machen, um die Geschichte verständlicher zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 283.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 3
+   },
+   "gesamt": 4.51,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+   ],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „warum hast du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Emma schreibt heimlich über mich",
+     "kriterium": "figuren",
+     "problem": "„Heimlich“ ist unnötig und impliziert eine böse Absicht, die später nicht zutrifft. Macht Emma unnötig unsympathisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Bruder, Emma schreibt in der Schulzeitung",
+     "kriterium": "dialog",
+     "problem": "„Bruder“ wirkt in diesem Kontext unnatürlich und erzwungen. Nex ist kein Bruder von Emma.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Ehrlich jetzt? Emma würde so was nie tun.",
+     "kriterium": "dialog",
+     "problem": "Mia's Aussage ist zu früh und wirkt unlogisch, da Nex gerade erst die Nachricht erhalten hat. Sie kennt die Details nicht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "zitat": "Ich hab ne Nachricht von ihr gesehen",
+     "kriterium": "logik",
+     "problem": "Wie und wo hat Nex die Nachricht gesehen? Das ist wichtig für die Glaubwürdigkeit.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Zeig uns die Artikel, Emma.",
+     "kriterium": "dialog",
+     "problem": "Die Forderung ist abrupt und unhöflich. Es fehlt eine Einleitung oder Erklärung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Aber ich dachte, du verrätst mich.",
+     "kriterium": "figuren",
+     "problem": "Nex wiederholt diese Aussage mehrmals. Das wirkt repetitiv und wenig charakterlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Wie konntest du das tun?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist übertrieben dramatisch angesichts der Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Nex, bitte glaub uns.",
+     "kriterium": "dialog",
+     "problem": "Mia sagt „uns“, obwohl nur Emma die Person ist, die Nex überzeugen soll. Unklar, wer „uns“ ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Danke, dass du immer an mich glaubst.",
+     "kriterium": "dialog",
+     "problem": "Diese Aussage ist unpassend, da Emma Nex gerade erst von etwas überrascht hat, das er falsch interpretiert hat.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex entdeckt, dass Emma angeblich einen Artikel über ihn in der Schulzeitung schreibt und vermutet, dass dieser negativ sein wird.",
+    "wer_ist_verantwortlich": "Emma hat den Artikel geschrieben, aber Nex hat die Information darüber auf unkonventionelle Weise erhalten (Nachricht).",
+    "motiv": "Emma wollte Nex wohl positiv darstellen, Nex vermutete das Schlimmste.",
+    "wendung": "Die Artikel sind positiv, was Nex überrascht.",
+    "offene_fragen": [
+     "Wie hat Nex die Nachricht von Emma erhalten?",
+     "Warum hat Emma Nex nicht direkt über den Artikel informiert?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil er glaubt, seine beste Freundin Emma schreibt einen negativen Artikel über ihn in der Schulzeitung. Mia versucht, ihn zu beruhigen, und Kiki kommentiert sarkastisch. Am Ende stellt sich heraus, dass Emma positive Artikel geschrieben hat, und Nex entschuldigt sich.",
+   "anweisungen": [
+    "Zeile 0: Entferne „heimlich“. Formuliere um, um den Fokus auf Nex' Überraschung zu legen.",
+    "Zeile 2: Ersetze „Bruder“ durch eine natürlichere Anrede oder lasse es weg.",
+    "Zeile 3: Entferne diese Zeile oder formuliere sie um, um Mia's Reaktion glaubwürdiger zu machen.",
+    "Zeile 4: Füge eine kurze Erklärung hinzu, wie Nex die Nachricht erhalten hat (z.B. „Ich hab ne Nachricht in einer Gruppenchat gesehen…“).",
+    "Zeile 7: Lass Nex höflicher formulieren, z.B. „Emma, kannst du uns bitte die Artikel zeigen?“, um die Szene weniger konfrontativ zu gestalten.",
+    "Zeile 13 & 15: Reduziere die Wiederholungen von Nex' Vorwürfen. Konzentriere dich auf seine Emotionen, ohne sie zu übertreiben.",
+    "Zeile 17: Ändere „uns“ in „dich“.",
+    "Zeile 18: Formuliere die Aussage um, um sie an die Situation anzupassen (z.B. „Danke, dass du mir die Wahrheit gesagt hast.“)."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 560.9
+  }
+ ],
+ "dauer_s": 1685.4,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 131.2,
+  "plan_s": 361.1,
+  "dialog_s": 484.6,
+  "lektorat_s": 415.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 686.4,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 5.0,
+   "konflikt": 5.5,
+   "dialog": 4.0,
+   "wendung": 4.5,
+   "ende": 5.5,
+   "straffheit": 4.0
+  },
+  "gesamt": 4.74,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+    ],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „warum hast du“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 4,
+      "zitat": "Ehrlich jetzt? Emma würde so was nie tun. Sie ist doch deine beste Freundin.",
+      "kriterium": "dialog",
+      "problem": "Mia's Antwort klingt zu defensiv und nicht authentisch für ihre Charakterbeschreibung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Aber warum hast du mir nichts gesagt, als ich dich gefragt habe?",
+      "kriterium": "dialog",
+      "problem": "Nex' Frage klingt zu aggressiv und nicht authentisch für seinen Charakter.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Aber ich dachte, du verrätst mich. Wie konntest du das tun?",
+      "kriterium": "dialog",
+      "problem": "Nex' Frage klingt zu aggressiv und nicht authentisch für seinen Charakter.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex findet heraus, dass Emma heimlich Artikel über ihn schreibt und denkt initially, dass sie etwas Schlechtes über ihn schreibt.",
+     "wer_ist_verantwortlich": "Emma",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex entdeckt, dass seine beste Freundin Emma heimlich Artikel über ihn schreibt und ist initially wütend, bis er herausfindet, dass sie nur positive Dinge über ihn veröffentlicht hat. Mia und Kiki helfen ihm dabei, die Wahrheit herauszufinden.",
+    "anweisungen": [
+     "In Zeile 4 sollte Mia ihre Antwort etwas weniger defensiv formulieren, um authentischer zu klingen.",
+     "In Zeile 13 und 15 sollte Nex seine Fragen etwas weniger aggressiv formulieren, um authentischer zu klingen.",
+     "Es wäre hilfreich, Emmas Motiv für das Schreiben der Artikel klarer zu machen, um die Geschichte verständlicher zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 283.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 3
+    },
+    "gesamt": 4.51,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+    ],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „warum hast du“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Emma schreibt heimlich über mich",
+      "kriterium": "figuren",
+      "problem": "„Heimlich“ ist unnötig und impliziert eine böse Absicht, die später nicht zutrifft. Macht Emma unnötig unsympathisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Bruder, Emma schreibt in der Schulzeitung",
+      "kriterium": "dialog",
+      "problem": "„Bruder“ wirkt in diesem Kontext unnatürlich und erzwungen. Nex ist kein Bruder von Emma.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Ehrlich jetzt? Emma würde so was nie tun.",
+      "kriterium": "dialog",
+      "problem": "Mia's Aussage ist zu früh und wirkt unlogisch, da Nex gerade erst die Nachricht erhalten hat. Sie kennt die Details nicht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "zitat": "Ich hab ne Nachricht von ihr gesehen",
+      "kriterium": "logik",
+      "problem": "Wie und wo hat Nex die Nachricht gesehen? Das ist wichtig für die Glaubwürdigkeit.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Zeig uns die Artikel, Emma.",
+      "kriterium": "dialog",
+      "problem": "Die Forderung ist abrupt und unhöflich. Es fehlt eine Einleitung oder Erklärung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Aber ich dachte, du verrätst mich.",
+      "kriterium": "figuren",
+      "problem": "Nex wiederholt diese Aussage mehrmals. Das wirkt repetitiv und wenig charakterlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Wie konntest du das tun?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist übertrieben dramatisch angesichts der Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Nex, bitte glaub uns.",
+      "kriterium": "dialog",
+      "problem": "Mia sagt „uns“, obwohl nur Emma die Person ist, die Nex überzeugen soll. Unklar, wer „uns“ ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Danke, dass du immer an mich glaubst.",
+      "kriterium": "dialog",
+      "problem": "Diese Aussage ist unpassend, da Emma Nex gerade erst von etwas überrascht hat, das er falsch interpretiert hat.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex entdeckt, dass Emma angeblich einen Artikel über ihn in der Schulzeitung schreibt und vermutet, dass dieser negativ sein wird.",
+     "wer_ist_verantwortlich": "Emma hat den Artikel geschrieben, aber Nex hat die Information darüber auf unkonventionelle Weise erhalten (Nachricht).",
+     "motiv": "Emma wollte Nex wohl positiv darstellen, Nex vermutete das Schlimmste.",
+     "wendung": "Die Artikel sind positiv, was Nex überrascht.",
+     "offene_fragen": [
+      "Wie hat Nex die Nachricht von Emma erhalten?",
+      "Warum hat Emma Nex nicht direkt über den Artikel informiert?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil er glaubt, seine beste Freundin Emma schreibt einen negativen Artikel über ihn in der Schulzeitung. Mia versucht, ihn zu beruhigen, und Kiki kommentiert sarkastisch. Am Ende stellt sich heraus, dass Emma positive Artikel geschrieben hat, und Nex entschuldigt sich.",
+    "anweisungen": [
+     "Zeile 0: Entferne „heimlich“. Formuliere um, um den Fokus auf Nex' Überraschung zu legen.",
+     "Zeile 2: Ersetze „Bruder“ durch eine natürlichere Anrede oder lasse es weg.",
+     "Zeile 3: Entferne diese Zeile oder formuliere sie um, um Mia's Reaktion glaubwürdiger zu machen.",
+     "Zeile 4: Füge eine kurze Erklärung hinzu, wie Nex die Nachricht erhalten hat (z.B. „Ich hab ne Nachricht in einer Gruppenchat gesehen…“).",
+     "Zeile 7: Lass Nex höflicher formulieren, z.B. „Emma, kannst du uns bitte die Artikel zeigen?“, um die Szene weniger konfrontativ zu gestalten.",
+     "Zeile 13 & 15: Reduziere die Wiederholungen von Nex' Vorwürfen. Konzentriere dich auf seine Emotionen, ohne sie zu übertreiben.",
+     "Zeile 17: Ändere „uns“ in „dich“.",
+     "Zeile 18: Formuliere die Aussage um, um sie an die Situation anzupassen (z.B. „Danke, dass du mir die Wahrheit gesagt hast.“)."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 560.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.51",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+  ],
+  "code_fehler": [
+   "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „warum hast du“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 4,
+    "zitat": "Ehrlich jetzt? Emma würde so was nie tun. Sie ist doch deine beste Freundin.",
+    "kriterium": "dialog",
+    "problem": "Mia's Antwort klingt zu defensiv und nicht authentisch für ihre Charakterbeschreibung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Aber warum hast du mir nichts gesagt, als ich dich gefragt habe?",
+    "kriterium": "dialog",
+    "problem": "Nex' Frage klingt zu aggressiv und nicht authentisch für seinen Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Aber ich dachte, du verrätst mich. Wie konntest du das tun?",
+    "kriterium": "dialog",
+    "problem": "Nex' Frage klingt zu aggressiv und nicht authentisch für seinen Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Emma schreibt heimlich über mich",
+    "kriterium": "figuren",
+    "problem": "„Heimlich“ ist unnötig und impliziert eine böse Absicht, die später nicht zutrifft. Macht Emma unnötig unsympathisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Bruder, Emma schreibt in der Schulzeitung",
+    "kriterium": "dialog",
+    "problem": "„Bruder“ wirkt in diesem Kontext unnatürlich und erzwungen. Nex ist kein Bruder von Emma.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Ehrlich jetzt? Emma würde so was nie tun.",
+    "kriterium": "dialog",
+    "problem": "Mia's Aussage ist zu früh und wirkt unlogisch, da Nex gerade erst die Nachricht erhalten hat. Sie kennt die Details nicht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "zitat": "Ich hab ne Nachricht von ihr gesehen",
+    "kriterium": "logik",
+    "problem": "Wie und wo hat Nex die Nachricht gesehen? Das ist wichtig für die Glaubwürdigkeit.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Zeig uns die Artikel, Emma.",
+    "kriterium": "dialog",
+    "problem": "Die Forderung ist abrupt und unhöflich. Es fehlt eine Einleitung oder Erklärung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Aber ich dachte, du verrätst mich.",
+    "kriterium": "figuren",
+    "problem": "Nex wiederholt diese Aussage mehrmals. Das wirkt repetitiv und wenig charakterlich.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Wie konntest du das tun?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist übertrieben dramatisch angesichts der Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Nex, bitte glaub uns.",
+    "kriterium": "dialog",
+    "problem": "Mia sagt „uns“, obwohl nur Emma die Person ist, die Nex überzeugen soll. Unklar, wer „uns“ ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Danke, dass du immer an mich glaubst.",
+    "kriterium": "dialog",
+    "problem": "Diese Aussage ist unpassend, da Emma Nex gerade erst von etwas überrascht hat, das er falsch interpretiert hat.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex entdeckt, dass Emma angeblich einen Artikel über ihn in der Schulzeitung schreibt und vermutet, dass dieser negativ sein wird.",
+   "wer_ist_verantwortlich": "Emma hat den Artikel geschrieben, aber Nex hat die Information darüber auf unkonventionelle Weise erhalten (Nachricht).",
+   "motiv": "Emma wollte Nex wohl positiv darstellen, Nex vermutete das Schlimmste.",
+   "wendung": "Die Artikel sind positiv, was Nex überrascht.",
+   "offene_fragen": [
+    "Wie hat Nex die Nachricht von Emma erhalten?",
+    "Warum hat Emma Nex nicht direkt über den Artikel informiert?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil er glaubt, seine beste Freundin Emma schreibt einen negativen Artikel über ihn in der Schulzeitung. Mia versucht, ihn zu beruhigen, und Kiki kommentiert sarkastisch. Am Ende stellt sich heraus, dass Emma positive Artikel geschrieben hat, und Nex entschuldigt sich.",
+  "anweisungen": [
+   "In Zeile 4 sollte Mia ihre Antwort etwas weniger defensiv formulieren, um authentischer zu klingen.",
+   "In Zeile 13 und 15 sollte Nex seine Fragen etwas weniger aggressiv formulieren, um authentischer zu klingen.",
+   "Es wäre hilfreich, Emmas Motiv für das Schreiben der Artikel klarer zu machen, um die Geschichte verständlicher zu gestalten.",
+   "Zeile 0: Entferne „heimlich“. Formuliere um, um den Fokus auf Nex' Überraschung zu legen.",
+   "Zeile 2: Ersetze „Bruder“ durch eine natürlichere Anrede oder lasse es weg.",
+   "Zeile 3: Entferne diese Zeile oder formuliere sie um, um Mia's Reaktion glaubwürdiger zu machen.",
+   "Zeile 4: Füge eine kurze Erklärung hinzu, wie Nex die Nachricht erhalten hat (z.B. „Ich hab ne Nachricht in einer Gruppenchat gesehen…“).",
+   "Zeile 7: Lass Nex höflicher formulieren, z.B. „Emma, kannst du uns bitte die Artikel zeigen?“, um die Szene weniger konfrontativ zu gestalten.",
+   "Zeile 13 & 15: Reduziere die Wiederholungen von Nex' Vorwürfen. Konzentriere dich auf seine Emotionen, ohne sie zu übertreiben.",
+   "Zeile 17: Ändere „uns“ in „dich“.",
+   "Zeile 18: Formuliere die Aussage um, um sie an die Situation anzupassen (z.B. „Danke, dass du mir die Wahrheit gesagt hast.“)."
+  ]
+ },
+ "werkstatt_lauf": "22"
+}

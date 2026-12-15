@@ -1,0 +1,802 @@
+{
+ "saetze": [
+  "Lena hat gerade eine seltsame Nachricht bekommen – von jemandem, den sie nicht kennt.",
+  "Leute, ich hab gerade so eine krasse Nachricht gekriegt. \"Folge den Spuren, finde den Schatz.",
+  "Was? Zeig mal her!",
+  "Wer schickt dir denn so was?",
+  "Keine Ahnung! Aber ich schwöre, ich hab gerade jemanden gesehen, der mich beobachtet hat.",
+  "Vielleicht ist es Max? Der hat doch letztens auch so komische Nachrichten verschickt.",
+  "Oder es ist einfach nur ein Scherz.",
+  "Max war letzte Woche total sauer auf mich, weil ich seine Präsentation vergessen hab.",
+  "Aber warum sollte er dir dann so eine Nachricht schicken?",
+  "Vielleicht will er sich nur einen Scherz erlauben.",
+  "Okay, aber warum krieg ich dann diese komischen Nachrichten? Und warum war da jemand auf dem Schulhof?",
+  "Vielleicht ist es Emma? Sie war heute Morgen so nervös und hat dauernd auf ihr Handy geguckt.",
+  "Oder sie hat einfach nur Stress wegen der Prüfungen.",
+  "Nein, nein, nein. Ich weiß, dass da was im Busch ist. Lasst uns den Spuren folgen und rausfinden, was los ist.",
+  "Aber wir sollten vorsichtig sein. Vielleicht ist es ja doch Max.",
+  "Oder es ist jemand anderes, der uns einen Streich spielen will.",
+  "Egal! Ich will wissen, wer das ist!",
+  "Emma? Was machst du denn hier?",
+  "Also, wer schickt mir diese Nachrichten? Und warum?",
+  "Das war eine Schatzsuche? Cool!",
+  "Das ist echt nett von dir, Emma.",
+  "Also wirklich, Emma! Erst diese mysteriösen Nachrichten und jetzt so ein Geständnis!",
+  "Aber hey, es ist doch ein cooles Geschenk, oder?",
+  "Es ist auf jeden Fall kreativ.",
+  "Ja, stimmt. Okay, ich geb's zu: Es ist ein cooles Geschenk.",
+  "Wer hätte gedacht, dass eine vergessene Geburtstagsfeier zu einer solchen Schatzsuche führt? Was würdest du tun, wenn deine beste Freundin deinen Geburtstag vergisst? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "nex",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "mysteriöse Nachrichten",
+  "Schatzsuche",
+  "Geburtstagsgeschenk",
+  "beste Freundin",
+  "Überraschung"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#freundschaft",
+  "#geburtstag",
+  "#überraschung",
+  "#nexus"
+ ],
+ "titel": "Lenas mysteriöse Spur",
+ "stimmung": "lustig",
+ "beschreibung": "Lena erhält mysteriöse Nachrichten und macht sich auf die Suche nach dem Absender. Am Ende stellt sich heraus, dass ihre beste Freundin Emma ihr eine besondere Geburtstagsüberraschung bereiten wollte.",
+ "pruef_fehler": [],
+ "woerter": 290,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "mia"
+ ],
+ "idee": "Lena erhält mysteriöse Nachrichten, die sie zu verschiedenen Orten in der Schule führen, doch am Ende stellt sich heraus, dass ihre beste Freundin Emma sie auf eine Schatzsuche mitnimmt, um ihr Geburtstagsgeschenk zu verstecken.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Emma hat Lenas Geburtstag vergessen und organisiert im letzten Moment eine Schatzsuche, um es wieder gut zu machen. Die mysteriösen Nachrichten sind ihre Art, sich zu entschuldigen und Lena eine besondere Überraschung zu bereiten.\n\nMOTIVE:\n- Lena: Will wissen, wer ihr die Nachrichten schickt und was es damit auf sich hat.\n- Robin: Ist neugierig und will unbedingt das Rätsel lösen, um Lena zu helfen.\n- Mia: Hat von Emmas Vergesslichkeit gehört und versucht, sie zu decken, ohne Lena zu verletzen.\n\nHOOK: \"Lena, du wirst verfolgt!\"\n\nKONFLIKT: Lena will herausfinden, wer ihr die Nachrichten schickt und was es damit auf sich hat. Persönlich steht ihr Vertrauen in Emma auf dem Spiel, da sie denkt, ihre beste Freundin könnte sie betrügen.\n\nHINWEISE:\n- Mia: \"Emma war heute Morgen total nervös und hat etwas in ihren Rucksack gepackt.\"\n- Robin: \"Ich habe Emma heute in der Bibliothek gesehen, wie sie eine Karte gezeichnet hat.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Lena ihren Mitschüler Max, da er in letzter Zeit oft strange Nachrichten verschickt hat und sie für eine Schulprojektarbeit zusammenarbeiten mussten.\n\nESKALATION: Die Nachrichten werden immer rätselhafter und führen Lena und ihre Freunde durch die ganze Schule. Sie geraten in immer absurdere Situationen, wie zum Beispiel in der Schulkantine, wo sie einen \"Schatz\" in einer Schüssel Erbsensuppe finden.\n\nWENDUNG: Als Lena die letzte Nachricht folgt, findet sie Emma mit einem selbstgebastelten Schatzkasten. Emma gesteht, dass sie Lenas Geburtstag vergessen hat und die Schatzsuche als Ausgleich organisiert hat.\n\nAUFLOESUNG: Emma: \"Es tut mir leid, Lena. Ich habe deinen Geburtstag vergessen und wollte es wieder gut machen.\"\n\nENDE: Lena lacht und umarmt Emma. \"Das ist das beste Geburtstagsgeschenk ever!\"\n\nSTIMMUNG: lustig\n\nORTE: schulhof, klassenzimmer",
+ "id": "0e656fb874",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "gesamt": 6.41,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lena, du wirst verfolgt!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu vage und gibt keine Informationen über die Figur Lena.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Doch! Ich hab's gesehen! Ein Schatten, der mir gefolgt ist!",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Nex glaubt, verfolgt zu werden, da keine Beweise dafür vorliegen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Emma? Bist du das, die mir die Nachrichten geschickt hat?",
+     "kriterium": "dialog",
+     "problem": "Die Frage klingt zu förmlich und passt nicht zum Alter der Figuren.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat eine Schatzsuche erhalten, die sie für eine Verfolgung hielt.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "Ein Geburtstagsgeschenk",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex glaubt, verfolgt zu werden, und bekommt mysteriöse Nachrichten. Zusammen mit Robin und Mia folgt sie den Spuren und findet heraus, dass es sich um eine Schatzsuche handelt, die Emma für sie organisiert hat.",
+   "anweisungen": [
+    "In der Einleitung sollte klar gemacht werden, wer Lena ist und warum sie verfolgt wird.",
+    "Die Gründe für Nex' Glauben an eine Verfolgung sollten klarer kommuniziert werden.",
+    "Der Dialog sollte angepasst werden, um natürlicher und altersgerechter zu klingen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 344.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.2,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Robin, ich schwöre, da war jemand!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und passt nicht zum Rest des Dialogs.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Vielleicht ist es Max? Der ist doch immer so komisch!",
+     "kriterium": "logik",
+     "problem": "Die Begründung für den Verdacht ist schwach und unlogisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Vielleicht ist es Emma? Sie war heute Morgen so nervös!",
+     "kriterium": "logik",
+     "problem": "Die Begründung für den Verdacht ist schwach und unlogisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Okay, lass uns den Spuren folgen. Vielleicht finden wir den Schatz!",
+     "kriterium": "straffheit",
+     "problem": "Die Entscheidung, den Spuren zu folgen, ohne weitere Überlegung, wirkt unmotiviert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Emma? Bist du das, die mir die Nachrichten geschickt hat?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist direkt und wenig spannend. Es fehlt die Spannung einer Konfrontation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Also wirklich, Emma! Erst diese mysteriösen Nachrichten und jetzt so ein Geständnis!",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro ist ein Standard-Call-to-Action und fügt der Geschichte nichts hinzu.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex, Robin und Mia werden von mysteriösen Nachrichten gestört, die sie glauben lassen, sie würden verfolgt. Sie folgen den Hinweisen und entdecken, dass es sich um eine Schatzsuche von Emma handelt.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "Emma wollte Nex einen besonderen Geburtstagsgeschenk machen.",
+    "wendung": "Die mysteriösen Nachrichten waren eine Schatzsuche von Emma.",
+    "offene_fragen": [
+     "Warum hat Emma die Nachrichten so mysteriös gestaltet?",
+     "Wie haben Nex, Robin und Mia Emma kennengelernt?"
+    ]
+   },
+   "zusammenfassung": "Nex, Robin und Mia werden von mysteriösen Nachrichten gestört, die sie glauben lassen, sie würden verfolgt. Sie folgen den Hinweisen, die zu einem Schatz führen, und entdecken, dass Emma sie nur überraschen wollte. Am Ende gestehen sie, dass es ein cooles Geschenk war.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, Robin, ich schwöre, da war jemand!\" durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+    "Zeile 6 & 12: Überarbeite die Begründungen für den Verdacht gegen Max und Emma, um sie logischer und nachvollziehbarer zu machen.",
+    "Zeile 15: Füge eine kurze Überlegung oder Diskussion hinzu, bevor Nex, Robin und Mia beschließen, den Spuren zu folgen.",
+    "Zeile 18: Gestalte die Konfrontation mit Emma spannender und weniger direkt.",
+    "Zeile 22: Reduziere Nex' Reaktion auf Emmas Geständnis, um sie glaubwürdiger zu machen.",
+    "Zeile 30: Ersetze das Standard-Outro durch einen Cliffhanger oder eine Frage, die die Zuschauer zum Nachdenken anregt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 581.9
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 4
+   },
+   "gesamt": 5.9,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „vielleicht ist es“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „vielleicht ist es“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "vielleicht will er sich nur einen Scherz erlauben.",
+     "kriterium": "dialog",
+     "problem": "Die Figur Mia sagt etwas, das nicht zu ihrem Charakter passt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Emma? Was machst du denn hier?",
+     "kriterium": "straffheit",
+     "problem": "Die Frage von Nex an Emma ist unnötig und bremst die Handlung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Das ist echt nett von dir, Emma.",
+     "kriterium": "konflikt",
+     "problem": "Die Figur Mia sagt etwas, das den Konflikt zwischen Nex und Emma abbaut, bevor er richtig begonnen hat.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena hat eine Schatzsuche erhalten, die sie zusammen mit ihren Freunden Robin und Mia löst.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "Lena einen Geburtstag zu schenken",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lena erhält eine mysteriöse Nachricht und folgt den Spuren, um den Schatz zu finden. Sie vermutet, dass es Max oder Emma war, die ihr die Nachrichten schicken. Am Ende stellt sich heraus, dass es Emma war, die Lena eine Schatzsuche als Geburtstagsgeschenk organisiert hat.",
+   "anweisungen": [
+    "Entferne unnötige Fragen und Füllsätze, um die Handlung straffer zu gestalten.",
+    "Entwickle den Konflikt zwischen Nex und Emma weiter, um ihn glaubwürdiger zu machen.",
+    "Passe den Dialog der Figur Mia an, um ihn authentischer zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 349.3
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.59,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „vielleicht ist es“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „vielleicht ist es“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Folge den Spuren, finde den Schatz.",
+     "kriterium": "dialog",
+     "problem": "Die Nachricht wirkt klischeehaft und wenig originell. Es fehlt an Spannung und Individualität.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Der hat doch letztens auch so komische Nachrichten verschickt.",
+     "kriterium": "logik",
+     "problem": "Die Vermutung, dass Max die Nachrichten geschickt hat, ist unbegründet und wirkt willkürlich. Es gibt keinen Hinweis darauf, dass Max in der Vergangenheit ähnliche Nachrichten verschickt hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Sie war heute Morgen so nervös und hat dauernd auf ihr Handy geguckt.",
+     "kriterium": "figuren",
+     "problem": "Die Vermutung, dass Emma die Nachrichten geschickt hat, basiert auf einem schwachen Indiz (Nervosität und Handykonsultation). Es fehlt an einer glaubwürdigen Motivation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Lasst uns den Spuren folgen und rausfinden, was los ist.",
+     "kriterium": "straffheit",
+     "problem": "Die Entscheidung von Nex, den Spuren zu folgen, wirkt überhastet und unlogisch. Es fehlt an einer Abwägung der Risiken.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Das war eine Schatzsuche? Cool!",
+     "kriterium": "dialog",
+     "problem": "Robins Reaktion ist platt und wenig überraschend. Es fehlt an einer emotionalen Tiefe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Was würdest du tun, wenn deine beste Freundin deinen Geburtstag vergisst?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist generisch und wenig relevant für die Geschichte. Sie lenkt vom eigentlichen Ereignis ab.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex erhält eine mysteriöse Nachricht, die zu einer Schatzsuche führt, die von Emma organisiert wurde.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "Emma entschuldigt sich für das Vergessen von Nex' Geburtstag.",
+    "wendung": "Die mysteriösen Nachrichten sind eine Schatzsuche, die von Emma organisiert wurde, um sich für den vergessenen Geburtstag zu entschuldigen.",
+    "offene_fragen": [
+     "Warum hat Emma die Nachrichten erst jetzt verschickt?",
+     "Wie hat Emma die Spuren vorbereitet?"
+    ]
+   },
+   "zusammenfassung": "Nex erhält eine mysteriöse Nachricht, die zu einer Schatzsuche auffordert. Zusammen mit Robin und Mia vermutet Nex zunächst einen Scherz oder gar einen Racheakt, doch die Spur führt zu Emma, die sich für einen vergessenen Geburtstag entschuldigt. Am Ende stellt sich heraus, dass die Schatzsuche ein kreatives Geschenk war.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite die mysteriöse Nachricht, um sie spannender und weniger klischeehaft zu gestalten. Gib ihr einen individuellen Touch.",
+    "Zeile 6: Entferne die Vermutung bezüglich Max, da sie unbegründet ist. Konzentriere dich stattdessen auf andere mögliche Verdächtige oder auf Nex' eigene Unsicherheiten.",
+    "Zeile 12: Gib Emma eine stärkere Motivation für ihr Verhalten. Warum ist sie nervös? Was hat sie vor?",
+    "Zeile 14: Lass Nex kurz innehalten und die Risiken abwägen, bevor er sich entscheidet, den Spuren zu folgen. Zeige, dass er nicht leichtfertig handelt.",
+    "Zeile 20: Gib Robin eine nuanciertere Reaktion auf die Enthüllung. Zeige, dass er überrascht, aber auch amüsiert ist.",
+    "Zeile 26: Ersetze die generische Frage durch einen prägnanteren Abschluss, der die Geschichte zusammenfasst und zum Nachdenken anregt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 606.9
+  }
+ ],
+ "dauer_s": 1889.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 142.9,
+  "plan_s": 386.7,
+  "dialog_s": 583.4,
+  "lektorat_s": 555.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 914.5,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 4.0,
+   "dialog": 5.0,
+   "wendung": 6.0,
+   "ende": 5.0,
+   "straffheit": 4.5
+  },
+  "gesamt": 5.24,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 4
+    },
+    "gesamt": 5.9,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „vielleicht ist es“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „vielleicht ist es“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "vielleicht will er sich nur einen Scherz erlauben.",
+      "kriterium": "dialog",
+      "problem": "Die Figur Mia sagt etwas, das nicht zu ihrem Charakter passt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Emma? Was machst du denn hier?",
+      "kriterium": "straffheit",
+      "problem": "Die Frage von Nex an Emma ist unnötig und bremst die Handlung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Das ist echt nett von dir, Emma.",
+      "kriterium": "konflikt",
+      "problem": "Die Figur Mia sagt etwas, das den Konflikt zwischen Nex und Emma abbaut, bevor er richtig begonnen hat.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena hat eine Schatzsuche erhalten, die sie zusammen mit ihren Freunden Robin und Mia löst.",
+     "wer_ist_verantwortlich": "Emma",
+     "motiv": "Lena einen Geburtstag zu schenken",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lena erhält eine mysteriöse Nachricht und folgt den Spuren, um den Schatz zu finden. Sie vermutet, dass es Max oder Emma war, die ihr die Nachrichten schicken. Am Ende stellt sich heraus, dass es Emma war, die Lena eine Schatzsuche als Geburtstagsgeschenk organisiert hat.",
+    "anweisungen": [
+     "Entferne unnötige Fragen und Füllsätze, um die Handlung straffer zu gestalten.",
+     "Entwickle den Konflikt zwischen Nex und Emma weiter, um ihn glaubwürdiger zu machen.",
+     "Passe den Dialog der Figur Mia an, um ihn authentischer zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 349.3
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.59,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „vielleicht ist es“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „vielleicht ist es“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Folge den Spuren, finde den Schatz.",
+      "kriterium": "dialog",
+      "problem": "Die Nachricht wirkt klischeehaft und wenig originell. Es fehlt an Spannung und Individualität.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Der hat doch letztens auch so komische Nachrichten verschickt.",
+      "kriterium": "logik",
+      "problem": "Die Vermutung, dass Max die Nachrichten geschickt hat, ist unbegründet und wirkt willkürlich. Es gibt keinen Hinweis darauf, dass Max in der Vergangenheit ähnliche Nachrichten verschickt hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Sie war heute Morgen so nervös und hat dauernd auf ihr Handy geguckt.",
+      "kriterium": "figuren",
+      "problem": "Die Vermutung, dass Emma die Nachrichten geschickt hat, basiert auf einem schwachen Indiz (Nervosität und Handykonsultation). Es fehlt an einer glaubwürdigen Motivation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Lasst uns den Spuren folgen und rausfinden, was los ist.",
+      "kriterium": "straffheit",
+      "problem": "Die Entscheidung von Nex, den Spuren zu folgen, wirkt überhastet und unlogisch. Es fehlt an einer Abwägung der Risiken.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Das war eine Schatzsuche? Cool!",
+      "kriterium": "dialog",
+      "problem": "Robins Reaktion ist platt und wenig überraschend. Es fehlt an einer emotionalen Tiefe.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Was würdest du tun, wenn deine beste Freundin deinen Geburtstag vergisst?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist generisch und wenig relevant für die Geschichte. Sie lenkt vom eigentlichen Ereignis ab.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex erhält eine mysteriöse Nachricht, die zu einer Schatzsuche führt, die von Emma organisiert wurde.",
+     "wer_ist_verantwortlich": "Emma",
+     "motiv": "Emma entschuldigt sich für das Vergessen von Nex' Geburtstag.",
+     "wendung": "Die mysteriösen Nachrichten sind eine Schatzsuche, die von Emma organisiert wurde, um sich für den vergessenen Geburtstag zu entschuldigen.",
+     "offene_fragen": [
+      "Warum hat Emma die Nachrichten erst jetzt verschickt?",
+      "Wie hat Emma die Spuren vorbereitet?"
+     ]
+    },
+    "zusammenfassung": "Nex erhält eine mysteriöse Nachricht, die zu einer Schatzsuche auffordert. Zusammen mit Robin und Mia vermutet Nex zunächst einen Scherz oder gar einen Racheakt, doch die Spur führt zu Emma, die sich für einen vergessenen Geburtstag entschuldigt. Am Ende stellt sich heraus, dass die Schatzsuche ein kreatives Geschenk war.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite die mysteriöse Nachricht, um sie spannender und weniger klischeehaft zu gestalten. Gib ihr einen individuellen Touch.",
+     "Zeile 6: Entferne die Vermutung bezüglich Max, da sie unbegründet ist. Konzentriere dich stattdessen auf andere mögliche Verdächtige oder auf Nex' eigene Unsicherheiten.",
+     "Zeile 12: Gib Emma eine stärkere Motivation für ihr Verhalten. Warum ist sie nervös? Was hat sie vor?",
+     "Zeile 14: Lass Nex kurz innehalten und die Risiken abwägen, bevor er sich entscheidet, den Spuren zu folgen. Zeige, dass er nicht leichtfertig handelt.",
+     "Zeile 20: Gib Robin eine nuanciertere Reaktion auf die Enthüllung. Zeige, dass er überrascht, aber auch amüsiert ist.",
+     "Zeile 26: Ersetze die generische Frage durch einen prägnanteren Abschluss, der die Geschichte zusammenfasst und zum Nachdenken anregt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 606.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.9",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.59",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „vielleicht ist es“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „vielleicht ist es“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „vielleicht ist es“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "vielleicht will er sich nur einen Scherz erlauben.",
+    "kriterium": "dialog",
+    "problem": "Die Figur Mia sagt etwas, das nicht zu ihrem Charakter passt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Emma? Was machst du denn hier?",
+    "kriterium": "straffheit",
+    "problem": "Die Frage von Nex an Emma ist unnötig und bremst die Handlung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Das ist echt nett von dir, Emma.",
+    "kriterium": "konflikt",
+    "problem": "Die Figur Mia sagt etwas, das den Konflikt zwischen Nex und Emma abbaut, bevor er richtig begonnen hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Folge den Spuren, finde den Schatz.",
+    "kriterium": "dialog",
+    "problem": "Die Nachricht wirkt klischeehaft und wenig originell. Es fehlt an Spannung und Individualität.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Der hat doch letztens auch so komische Nachrichten verschickt.",
+    "kriterium": "logik",
+    "problem": "Die Vermutung, dass Max die Nachrichten geschickt hat, ist unbegründet und wirkt willkürlich. Es gibt keinen Hinweis darauf, dass Max in der Vergangenheit ähnliche Nachrichten verschickt hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Sie war heute Morgen so nervös und hat dauernd auf ihr Handy geguckt.",
+    "kriterium": "figuren",
+    "problem": "Die Vermutung, dass Emma die Nachrichten geschickt hat, basiert auf einem schwachen Indiz (Nervosität und Handykonsultation). Es fehlt an einer glaubwürdigen Motivation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Lasst uns den Spuren folgen und rausfinden, was los ist.",
+    "kriterium": "straffheit",
+    "problem": "Die Entscheidung von Nex, den Spuren zu folgen, wirkt überhastet und unlogisch. Es fehlt an einer Abwägung der Risiken.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Das war eine Schatzsuche? Cool!",
+    "kriterium": "dialog",
+    "problem": "Robins Reaktion ist platt und wenig überraschend. Es fehlt an einer emotionalen Tiefe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Was würdest du tun, wenn deine beste Freundin deinen Geburtstag vergisst?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist generisch und wenig relevant für die Geschichte. Sie lenkt vom eigentlichen Ereignis ab.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex erhält eine mysteriöse Nachricht, die zu einer Schatzsuche führt, die von Emma organisiert wurde.",
+   "wer_ist_verantwortlich": "Emma",
+   "motiv": "Emma entschuldigt sich für das Vergessen von Nex' Geburtstag.",
+   "wendung": "Die mysteriösen Nachrichten sind eine Schatzsuche, die von Emma organisiert wurde, um sich für den vergessenen Geburtstag zu entschuldigen.",
+   "offene_fragen": [
+    "Warum hat Emma die Nachrichten erst jetzt verschickt?",
+    "Wie hat Emma die Spuren vorbereitet?"
+   ]
+  },
+  "zusammenfassung": "Nex erhält eine mysteriöse Nachricht, die zu einer Schatzsuche auffordert. Zusammen mit Robin und Mia vermutet Nex zunächst einen Scherz oder gar einen Racheakt, doch die Spur führt zu Emma, die sich für einen vergessenen Geburtstag entschuldigt. Am Ende stellt sich heraus, dass die Schatzsuche ein kreatives Geschenk war.",
+  "anweisungen": [
+   "Entferne unnötige Fragen und Füllsätze, um die Handlung straffer zu gestalten.",
+   "Entwickle den Konflikt zwischen Nex und Emma weiter, um ihn glaubwürdiger zu machen.",
+   "Passe den Dialog der Figur Mia an, um ihn authentischer zu gestalten.",
+   "Zeile 2: Überarbeite die mysteriöse Nachricht, um sie spannender und weniger klischeehaft zu gestalten. Gib ihr einen individuellen Touch.",
+   "Zeile 6: Entferne die Vermutung bezüglich Max, da sie unbegründet ist. Konzentriere dich stattdessen auf andere mögliche Verdächtige oder auf Nex' eigene Unsicherheiten.",
+   "Zeile 12: Gib Emma eine stärkere Motivation für ihr Verhalten. Warum ist sie nervös? Was hat sie vor?",
+   "Zeile 14: Lass Nex kurz innehalten und die Risiken abwägen, bevor er sich entscheidet, den Spuren zu folgen. Zeige, dass er nicht leichtfertig handelt.",
+   "Zeile 20: Gib Robin eine nuanciertere Reaktion auf die Enthüllung. Zeige, dass er überrascht, aber auch amüsiert ist.",
+   "Zeile 26: Ersetze die generische Frage durch einen prägnanteren Abschluss, der die Geschichte zusammenfasst und zum Nachdenken anregt."
+  ]
+ },
+ "werkstatt_lauf": "22"
+}

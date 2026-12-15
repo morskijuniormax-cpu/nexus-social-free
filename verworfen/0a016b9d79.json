@@ -1,0 +1,683 @@
+{
+ "saetze": [
+  "Lukas' neues Handy ist der Wahnsinn – oder?",
+  "Digga, Lukas, wo hast du das Teil her? Das ist ja krass!",
+  "Warte, was? Das ist ja das neueste Modell! Hast du im Lotto gewonnen?",
+  "Bist du sicher, dass du es dir leisten kannst?",
+  "Dein Bruder hat doch auch so ein Handy, oder?",
+  "Bruder, du lügst doch! Dein Bruder hat doch noch sein altes Handy.",
+  "Also, ich post das Ding jetzt mal. Das müssen alle sehen!",
+  "Ohne Spaß jetzt? Das wird mega!",
+  "Chill mal.",
+  "Nein, Digga, das ist mein Ernst. Lukas hat das geilste Handy aller Zeiten!",
+  "Zu spät, Bruder. Das Ding ist schon online.",
+  "Also hast du das Handy eigentlich gar nicht gekauft?",
+  "Oh, Bruder. Tut mir leid.",
+  "Was machen wir jetzt?",
+  "Gebt das Handy zurück. Die Wahrheit ist wichtig.",
+  "Safe. Ich post ein neues Foto. \"Die Wahrheit ist wichtiger als ein Handy.",
+  "Alter, du hast mich total blamiert! Das Post ist jetzt überall!",
+  "Ja, und alle denken, du lügst! Was machen wir jetzt?",
+  "Lukas, sag die Wahrheit. Jetzt.",
+  "Warum nicht? Hat er Angst, dass wir denken, er ist ein Versager?",
+  "Oder dass er es verloren hat? Das wäre echt schlecht.",
+  "Bruder, hör zu. Wir sind nicht sauer auf dich. Aber du musst das Handy zurückgeben.",
+  "Ja, Digga. Es ist nicht unseres. Und Lügen bringt nichts.",
+  "Und die Gruppe lacht. Was würdet ihr tun? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "can",
+  "robin",
+  "nex",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "nex",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Handy",
+  "Lüge",
+  "Geheimnis",
+  "Freundschaft",
+  "Wahrheit",
+  "Post",
+  "Schule",
+  "Bruder"
+ ],
+ "hashtags": [
+  "#Handy",
+  "#Lüge",
+  "#Geheimnis",
+  "#Freundschaft",
+  "#Wahrheit",
+  "#Schule",
+  "#NEXUS",
+  "#Storytime"
+ ],
+ "titel": "Das geile Handy-Geheimnis",
+ "stimmung": "lustig",
+ "beschreibung": "Nex postet ein Foto von einem teuren Handy, doch bald kommt heraus, dass es nicht ihm gehört. Wer hat gelogen und warum? Lacht mit uns über die verrückten Verwicklungen!",
+ "pruef_fehler": [],
+ "woerter": 228,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "can"
+ ],
+ "idee": "Lukas postet ein Foto von sich und einem teuren neuen Handy, das er angeblich selbst gekauft hat, doch eigentlich von seinem Bruder geliehen ist - bis der es plötzlich zurückverlangt.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Lukas' Bruder braucht das Handy dringend zurück, weil er es eigentlich von einem Freund geborgt hat und dieser es heute Abend zurückhaben will. Er hat Lukas gebeten, es geheim zu halten, weil er Angst hatte, dass die anderen ihn für unverantwortlich halten würden.\n\nMOTIVE:\n- Nex: Will das Handy behalten, um nicht als Lügner dazustehen, aber fühlt sich auch schlecht, weil er weiß, dass es nicht fair ist.\n- Robin: Will helfen, aber macht alles schlimmer, weil er zu aufgeregt ist und nicht nachdenkt.\n- Can: Will die Wahrheit herausfinden und helfen, die Situation zu bereinigen, ohne dass jemand verletzt wird.\n\nHOOK: \"Lukas' neues Handy ist der Wahnsinn – oder?\"\n\nKONFLIKT: Nex will das Handy behalten, um sein Gesicht zu wahren, während Lukas' Bruder es dringend zurückverlangt. Für Nex steht sein Ruf auf dem Spiel, für Lukas' Bruder seine Freundschaft.\n\nHINWEISE:\n1. Can: \"Bist du sicher, dass du es dir leisten kannst?\" (Lukas: \"Klar, kein Problem.\")\n2. Robin: \"Dein Bruder hat doch auch so ein Handy, oder?\" (Lukas: \"Äh, ja, aber das ist kaputt.\")\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Robin, weil er immer wieder nervös nachfragt und alles verschlimmert.\n\nESKALATION: Nex postet ein Foto mit dem Handy, das schnell viral geht. Lukas' Bruder wird immer nervöser und verlangt das Handy zurück. Die anderen in der Schule fangen an, Nex zu fragen, wo er das teure Handy herhat.\n\nWENDUNG: Lukas' Bruder gesteht schließlich die Wahrheit, dass er das Handy geborgt hat und es heute Abend zurückgeben muss.\n\nAUFLOESUNG: Can: \"Also hast du das Handy eigentlich gar nicht gekauft?\" Lukas: \"Nein, es gehört meinem Bruder. Ich wollte nicht, dass Nex denkt, ich lüge.\"\n\nENDE: Nex entscheidet sich, das Handy zurückzugeben und die Wahrheit zu sagen. Er postet ein neues Foto mit der Aufschrift \"Die Wahrheit ist wichtiger als ein Handy.\" Die Gruppe lacht und verspricht, in Zukunft ehrlicher zu sein.\n\nSTIMMUNG: lustig\n\nORTE: schulhof, jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1186.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 76.3,
+  "plan_s": 269.2,
+  "dialog_s": 374.5,
+  "lektorat_s": 327.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "0a016b9d79",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Zu spät, Bruder. Das Ding ist schon online.",
+     "kriterium": "logik",
+     "problem": "Nex handelt ohne nachzudenken und ohne Lukas' Erlaubnis.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Oh, Bruder. Tut mir leid.",
+     "kriterium": "konflikt",
+     "problem": "Nex zeigt keine Reue oder Verantwortung für seine Handlung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Warum nicht? Hat er Angst, dass wir denken, er ist ein Versager?",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog ist unhöflich und unfair gegenüber Lukas.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat Lukas' neues Handy ohne Erlaubnis online gepostet und es stellt sich heraus, dass Lukas es nicht gekauft hat.",
+    "wer_ist_verantwortlich": "Nex",
+    "motiv": "Er wollte es allen zeigen und es war ein Impulshandeln.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lukas zeigt sein neues Handy, Nex postet es ohne zu fragen, es stellt sich heraus, dass Lukas es nicht gekauft hat, Nex gibt es zurück und postet die Wahrheit.",
+   "anweisungen": [
+    "In Zeile 10 sollte Nex zuerst Lukas fragen, ob er das Handy posten darf.",
+    "In Zeile 13 sollte Nex sich bei Lukas entschuldigen und die Verantwortung für seine Handlung übernehmen.",
+    "In Zeile 20 sollte Nex seine Aussage über Lukas überdenken und ihn nicht unfair beurteilen.",
+    "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+    "Der Konflikt zwischen Nex und Lukas sollte vertieft werden, um die Geschichte packender zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 189.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 1,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.22,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Lukas, wo hast du das Teil her?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Also, ich post das Ding jetzt mal.",
+     "Kriterium": "logik",
+     "problem": "Nex handelt impulsiv, ohne Konsequenzen zu bedenken. Das ist zwar Teil seines Charakters, aber hier wirkt es unlogisch, dass er einfach so etwas postet, was potenziell Ärger verursachen kann.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Nein, Digga, das ist mein Ernst.",
+     "Kriterium": "dialog",
+     "problem": "Wiederholter Slang, unnötig und wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Alter, du hast mich total blamiert!",
+     "Kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt übertrieben. Die Blamierung ist minimal, und seine Wut ist nicht nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Ja, Digga. Es ist nicht unseres.",
+     "Kriterium": "dialog",
+     "problem": "Wiederholter Slang, wirkt unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Was würdet ihr tun? Folg NEXUS …",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Pointe. Die Frage an die Zuschauer ist ein Standard-Outro, aber die Geschichte selbst endet ohne wirkliche Konsequenzen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex postet ein Foto von Lukas' vermeintlichem neuen Handy online, ohne dessen Erlaubnis.",
+    "wer_ist_verantwortlich": "Nex hat das Foto gepostet.",
+    "motiv": "Nex wollte das Handy von Lukas zeigen und fand es beeindruckend.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Woher hat Lukas das Handy?",
+     "Warum hat Lukas das Handy nicht gekauft/gestohlen?"
+    ]
+   },
+   "zusammenfassung": "Lukas zeigt seinen Freunden ein neues Handy, das verdächtig aussieht. Nex postet ein Foto davon, ohne zu fragen, woraufhin sich herausstellt, dass Lukas das Handy nicht besitzt. Schließlich gesteht Lukas die Wahrheit und die Gruppe überzeugt ihn, das Handy zurückzugeben und die Wahrheit zu sagen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede. Vermeide übermäßigen Slang.",
+    "Zeile 7: Gib Nex einen kurzen Moment des Zögerns oder eine kurze Überlegung, bevor sie das Foto postet, um die Handlung glaubwürdiger zu machen.",
+    "Zeile 17: Reduziere Nex' Reaktion auf die Blamierung. Eine leichte Irritation ist angemessener als Wut.",
+    "Zeile 23: Vermeide den Slang 'Digga'.",
+    "Zeile 24: Überarbeite das Ende. Gib Lukas eine konkrete Strafe oder Konsequenz für seine Lüge, oder zeige, wie er die Situation aktiv löst.",
+    "Gesamt: Überprüfe den gesamten Dialog auf unnötigen Slang und mache ihn authentischer für die Zielgruppe."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 291.2
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 1.5,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.6,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 2,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Zu spät, Bruder. Das Ding ist schon online.",
+      "kriterium": "logik",
+      "problem": "Nex handelt ohne nachzudenken und ohne Lukas' Erlaubnis.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Oh, Bruder. Tut mir leid.",
+      "kriterium": "konflikt",
+      "problem": "Nex zeigt keine Reue oder Verantwortung für seine Handlung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Warum nicht? Hat er Angst, dass wir denken, er ist ein Versager?",
+      "kriterium": "dialog",
+      "problem": "Nex' Dialog ist unhöflich und unfair gegenüber Lukas.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex hat Lukas' neues Handy ohne Erlaubnis online gepostet und es stellt sich heraus, dass Lukas es nicht gekauft hat.",
+     "wer_ist_verantwortlich": "Nex",
+     "motiv": "Er wollte es allen zeigen und es war ein Impulshandeln.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lukas zeigt sein neues Handy, Nex postet es ohne zu fragen, es stellt sich heraus, dass Lukas es nicht gekauft hat, Nex gibt es zurück und postet die Wahrheit.",
+    "anweisungen": [
+     "In Zeile 10 sollte Nex zuerst Lukas fragen, ob er das Handy posten darf.",
+     "In Zeile 13 sollte Nex sich bei Lukas entschuldigen und die Verantwortung für seine Handlung übernehmen.",
+     "In Zeile 20 sollte Nex seine Aussage über Lukas überdenken und ihn nicht unfair beurteilen.",
+     "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+     "Der Konflikt zwischen Nex und Lukas sollte vertieft werden, um die Geschichte packender zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 189.4
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 1,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.22,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Lukas, wo hast du das Teil her?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Also, ich post das Ding jetzt mal.",
+      "Kriterium": "logik",
+      "problem": "Nex handelt impulsiv, ohne Konsequenzen zu bedenken. Das ist zwar Teil seines Charakters, aber hier wirkt es unlogisch, dass er einfach so etwas postet, was potenziell Ärger verursachen kann.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Nein, Digga, das ist mein Ernst.",
+      "Kriterium": "dialog",
+      "problem": "Wiederholter Slang, unnötig und wirkt aufgesetzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Alter, du hast mich total blamiert!",
+      "Kriterium": "figuren",
+      "problem": "Nex' Reaktion wirkt übertrieben. Die Blamierung ist minimal, und seine Wut ist nicht nachvollziehbar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Ja, Digga. Es ist nicht unseres.",
+      "Kriterium": "dialog",
+      "problem": "Wiederholter Slang, wirkt unnatürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Was würdet ihr tun? Folg NEXUS …",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Pointe. Die Frage an die Zuschauer ist ein Standard-Outro, aber die Geschichte selbst endet ohne wirkliche Konsequenzen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex postet ein Foto von Lukas' vermeintlichem neuen Handy online, ohne dessen Erlaubnis.",
+     "wer_ist_verantwortlich": "Nex hat das Foto gepostet.",
+     "motiv": "Nex wollte das Handy von Lukas zeigen und fand es beeindruckend.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Woher hat Lukas das Handy?",
+      "Warum hat Lukas das Handy nicht gekauft/gestohlen?"
+     ]
+    },
+    "zusammenfassung": "Lukas zeigt seinen Freunden ein neues Handy, das verdächtig aussieht. Nex postet ein Foto davon, ohne zu fragen, woraufhin sich herausstellt, dass Lukas das Handy nicht besitzt. Schließlich gesteht Lukas die Wahrheit und die Gruppe überzeugt ihn, das Handy zurückzugeben und die Wahrheit zu sagen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede. Vermeide übermäßigen Slang.",
+     "Zeile 7: Gib Nex einen kurzen Moment des Zögerns oder eine kurze Überlegung, bevor sie das Foto postet, um die Handlung glaubwürdiger zu machen.",
+     "Zeile 17: Reduziere Nex' Reaktion auf die Blamierung. Eine leichte Irritation ist angemessener als Wut.",
+     "Zeile 23: Vermeide den Slang 'Digga'.",
+     "Zeile 24: Überarbeite das Ende. Gib Lukas eine konkrete Strafe oder Konsequenz für seine Lüge, oder zeige, wie er die Situation aktiv löst.",
+     "Gesamt: Überprüfe den gesamten Dialog auf unnötigen Slang und mache ihn authentischer für die Zielgruppe."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 291.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.22",
+   "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Zu spät, Bruder. Das Ding ist schon online.",
+    "kriterium": "logik",
+    "problem": "Nex handelt ohne nachzudenken und ohne Lukas' Erlaubnis.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Oh, Bruder. Tut mir leid.",
+    "kriterium": "konflikt",
+    "problem": "Nex zeigt keine Reue oder Verantwortung für seine Handlung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Warum nicht? Hat er Angst, dass wir denken, er ist ein Versager?",
+    "kriterium": "dialog",
+    "problem": "Nex' Dialog ist unhöflich und unfair gegenüber Lukas.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Lukas, wo hast du das Teil her?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Also, ich post das Ding jetzt mal.",
+    "Kriterium": "logik",
+    "problem": "Nex handelt impulsiv, ohne Konsequenzen zu bedenken. Das ist zwar Teil seines Charakters, aber hier wirkt es unlogisch, dass er einfach so etwas postet, was potenziell Ärger verursachen kann.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Nein, Digga, das ist mein Ernst.",
+    "Kriterium": "dialog",
+    "problem": "Wiederholter Slang, unnötig und wirkt aufgesetzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Alter, du hast mich total blamiert!",
+    "Kriterium": "figuren",
+    "problem": "Nex' Reaktion wirkt übertrieben. Die Blamierung ist minimal, und seine Wut ist nicht nachvollziehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Ja, Digga. Es ist nicht unseres.",
+    "Kriterium": "dialog",
+    "problem": "Wiederholter Slang, wirkt unnatürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Was würdet ihr tun? Folg NEXUS …",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Pointe. Die Frage an die Zuschauer ist ein Standard-Outro, aber die Geschichte selbst endet ohne wirkliche Konsequenzen.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex postet ein Foto von Lukas' vermeintlichem neuen Handy online, ohne dessen Erlaubnis.",
+   "wer_ist_verantwortlich": "Nex hat das Foto gepostet.",
+   "motiv": "Nex wollte das Handy von Lukas zeigen und fand es beeindruckend.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Woher hat Lukas das Handy?",
+    "Warum hat Lukas das Handy nicht gekauft/gestohlen?"
+   ]
+  },
+  "zusammenfassung": "Lukas zeigt seinen Freunden ein neues Handy, das verdächtig aussieht. Nex postet ein Foto davon, ohne zu fragen, woraufhin sich herausstellt, dass Lukas das Handy nicht besitzt. Schließlich gesteht Lukas die Wahrheit und die Gruppe überzeugt ihn, das Handy zurückzugeben und die Wahrheit zu sagen.",
+  "anweisungen": [
+   "In Zeile 10 sollte Nex zuerst Lukas fragen, ob er das Handy posten darf.",
+   "In Zeile 13 sollte Nex sich bei Lukas entschuldigen und die Verantwortung für seine Handlung übernehmen.",
+   "In Zeile 20 sollte Nex seine Aussage über Lukas überdenken und ihn nicht unfair beurteilen.",
+   "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+   "Der Konflikt zwischen Nex und Lukas sollte vertieft werden, um die Geschichte packender zu machen.",
+   "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede. Vermeide übermäßigen Slang.",
+   "Zeile 7: Gib Nex einen kurzen Moment des Zögerns oder eine kurze Überlegung, bevor sie das Foto postet, um die Handlung glaubwürdiger zu machen.",
+   "Zeile 17: Reduziere Nex' Reaktion auf die Blamierung. Eine leichte Irritation ist angemessener als Wut.",
+   "Zeile 23: Vermeide den Slang 'Digga'.",
+   "Zeile 24: Überarbeite das Ende. Gib Lukas eine konkrete Strafe oder Konsequenz für seine Lüge, oder zeige, wie er die Situation aktiv löst.",
+   "Gesamt: Überprüfe den gesamten Dialog auf unnötigen Slang und mache ihn authentischer für die Zielgruppe."
+  ]
+ },
+ "werkstatt_lauf": "22"
+}

@@ -1,0 +1,771 @@
+{
+ "saetze": [
+  "Lena, Finn ist nicht der, für den du ihn hältst...",
+  "Digga, wer behauptet so was?",
+  "Lena, jemand schreibt, Finn sammelt peinliche Geheimnisse!",
+  "Finn war letzte Woche nachts in der Schule. Er wollte nicht sagen warum.",
+  "Bruder, das klingt nicht gut.",
+  "Und jetzt verbreiten sich die Gerüchte wie wild!",
+  "Riskant? Bruder, du musst reden!",
+  "Finn, die Leute denken, du bist der Erpresser.",
+  "Zeig uns die Beweise, Finn!",
+  "Wallah, das ist krank!",
+  "Und Finn wollte uns schützen. Krank!",
+  "Ja, und jetzt schnappen wir uns den echten Erpresser!",
+  "Digga, Finn, warum hast du mir nichts gesagt?",
+  "Und jetzt sind alle gegen dich! Krank!",
+  "Finn, du hättest uns einweihen sollen.",
+  "Und was hast du vor?",
+  "Und wenn der Erpresser das rausfindet?",
+  "Finn, das ist zu riskant.",
+  "Wir müssen zusammenhalten, Bruder.",
+  "Und ich werde die Gerüchte stoppen!",
+  "Finn, ich hoffe, du verzeihst uns.",
+  "Huzz, wir kriegen das hin!",
+  "Wer erpresst die Mitschüler? Und wie werden sie es herausfinden? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "lea",
+  "nex",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Erpressung",
+  "Geheimnisse",
+  "Vertrauen",
+  "Schuld"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnisse",
+  "#Erpressung",
+  "#Vertrauen",
+  "#NEXUS"
+ ],
+ "titel": "Finns geheimes Doppelleben",
+ "stimmung": "spannung",
+ "beschreibung": "Als Lena erfährt, dass ihr bester Freund Finn peinliche Geheimnisse sammelt, ist sie schockiert. Doch die Wahrheit ist überraschend.",
+ "pruef_fehler": [
+  "zu kurz: 158 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 158,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "mia"
+ ],
+ "idee": "Lena bekommt einen anonymen Chat, in dem behauptet wird, ihr bester Freund Finn sammle peinliche Geheimnisse ihrer Mitschüler, um sie zu erpressen – doch die Wahrheit überrascht alle.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Finn sammelt die Geheimnisse, um die Mitschüler vor Erpressung durch einen Unbekannten zu schützen. Er wollte Lena nicht beunruhigen.\nMOTIVE:\n- Nex: Will Finn beschützen und die Wahrheit herausfinden.\n- Lea: Will das Drama genießen und Klatsch verbreiten.\n- Mia: Will die Wahrheit sagen, auch wenn sie unangenehm ist.\n- Finn: Will die Mitschüler beschützen und Lena nicht belasten.\n\nHOOK: \"Lena, Finn ist nicht der, für den du ihn hältst...\"\n\nKONFLIKT: Nex will Finns Unschuld beweisen, während Lea die Gerüchte schürt und Mia die Wahrheit kennt.\n\nHINWEISE:\n- Mia: \"Finn war letzte Woche nachts in der Schule, aber er wollte nicht sagen warum.\"\n- Finn: \"Ich kann Lena nicht alles sagen, es ist zu riskant.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Finn, weil er die Geheimnisse hat und geheimnisvoll ist.\n\nESKALATION: Die Gerüchte verbreiten sich, Lena ist verletzt und wütend, Finn wird gemobbt.\n\nWENDUNG: Finn zeigt Nex und Lena Beweise, dass jemand anderes die Mitschüler erpresst hat und er nur versucht hat, sie zu schützen.\n\nAUFLOESUNG: Finn erklärt: \"Ich wusste, dass jemand die Geheimnisse gegen die Mitschüler verwendet, also habe ich sie gesammelt, um sie zu schützen.\"\n\nENDE: Nex und Lena entschuldigen sich bei Finn und beschließen, den wahren Erpresser gemeinsam zu entlarven.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1493.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 133.3,
+  "plan_s": 281.9,
+  "dialog_s": 443.0,
+  "lektorat_s": 400.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1d53bd55a0",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 1,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.34,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 158 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lena, Finn ist nicht der, für den du ihn hältst...",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu vage und weckt kein Interesse.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Wallah, das ist krank!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu gestelzt und klingt nicht authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Und wenn der Erpresser das rausfindet?",
+     "kriterium": "logik",
+     "problem": "Es gibt keine Anzeichen dafür, dass der Erpresser etwas von ihren Plänen weiß.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Finn wird beschuldigt, Erpresser zu sein.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist der wahre Erpresser?",
+     "Was sind die Motive des Erpressers?",
+     "Was hat Finn in der Schule gemacht?"
+    ]
+   },
+   "zusammenfassung": "Finn wird fälschlicherweise beschuldigt, peinliche Geheimnisse zu sammeln und zu erpressen. Nex und seine Freunde versuchen, den wahren Erpresser zu finden und Finns Namen reinzuwaschen.",
+   "anweisungen": [
+    "Bilden Sie die Einleitung klarer und interessanter.",
+    "Arbeiten Sie an der Authentizität des Dialogs.",
+    "Klären Sie, ob der Erpresser von ihren Plänen weiß oder nicht.",
+    "Fügen Sie mehr Informationen über Finns nächtlichen Schulbesuch hinzu.",
+    "Entwickeln Sie die Motive des Erpressers."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 290.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 1,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 158 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, wer behauptet so was?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier zu viel.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Lena, jemand schreibt, Finn sammelt",
+     "Kriterium": "straffheit",
+     "problem": "Die Formulierung ist holprig und unnötig kompliziert. 'Lena, jemand schreibt...' ist ein schwacher Einstieg.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Und jetzt verbreiten sich die Gerüchte",
+     "Kriterium": "straffheit",
+     "problem": "Wiederholung von 'Und'. Die Zeile ist passiv und wenig informativ.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Bruder, du musst reden!",
+     "Kriterium": "dialog",
+     "problem": "Wiederholter Slang. Wirkt repetitiv und wenig authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Wallah, das ist krank!",
+     "Kriterium": "dialog",
+     "problem": "Übermäßiger Gebrauch von Slang. Verliert an Wirkung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Und jetzt sind alle gegen dich! Krank!",
+     "Kriterium": "dialog",
+     "problem": "Wiederholung von 'Und' und 'Krank'. Der Dialog wirkt gezwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und wenn der Erpresser das rausfindet?",
+     "Kriterium": "logik",
+     "problem": "Die Frage ist vage und wenig dramatisch. Was genau wird der Erpresser herausfinden?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Finn, ich hoffe, du verzeihst uns.",
+     "Kriterium": "figuren",
+     "problem": "Die Zeile wirkt aufgesetzt und wenig organisch. Mia's Reaktion ist zu passiv.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Huzz, wir kriegen das hin!",
+     "Kriterium": "dialog",
+     "problem": "Die Zeile ist unpassend und wirkt unaufrichtig. 'Huzz' ist ein seltsamer Ausruf.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Gerücht über einen Erpresser an der Schule verbreitet sich, der Finn beschuldigt.",
+    "wer_ist_verantwortlich": "Unklar. Es wird ein Erpresser gesucht.",
+    "motiv": "Finn wollte seine Freunde schützen, indem er die Situation vertuschte.",
+    "wendung": "Finn war in die Sache verwickelt und versuchte, seine Freunde zu schützen.",
+    "offene_fragen": [
+     "Warum war Finn nachts in der Schule?",
+     "Was genau hat Finn getan, um seine Freunde zu schützen?",
+     "Wer ist der eigentliche Erpresser?"
+    ]
+   },
+   "zusammenfassung": "Ein Gerücht über einen Erpresser an der Schule verbreitet sich, und Nex, Lea und Mia versuchen herauszufinden, wer dahintersteckt. Sie entdecken, dass Finn, ein Freund, in die Sache verwickelt ist und sie schützen wollte. Am Ende wollen sie den wahren Erpresser finden und zusammenhalten.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, wer behauptet so was?' durch eine direktere Frage, z.B. 'Wer sagt sowas über Finn?!'",
+    "Zeile 3: Formuliere 'Lena, jemand schreibt, Finn sammelt...' um in 'Lena, es gibt Gerüchte, Finn sammelt...'",
+    "Zeile 7: Ersetze 'Bruder, du musst reden!' durch eine dringlichere Formulierung, z.B. 'Finn, du musst uns alles erzählen!'",
+    "Zeile 14: Entferne 'Und' und 'Krank'. Formuliere um in 'Jetzt ist jeder gegen dich!'",
+    "Zeile 17: Konkretisiere die Frage: 'Und wenn der Erpresser herausfindet, was Finn versucht zu verbergen?'",
+    "Zeile 21: Überarbeite Mias Zeile, um ihr mehr Gewicht zu verleihen, z.B. 'Finn, wir hätten dir vertrauen sollen.'",
+    "Zeile 22: Ersetze 'Huzz, wir kriegen das hin!' durch eine selbstbewusstere Aussage, z.B. 'Wir kriegen das hin, wir werden ihn finden!'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 509.2
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 1.0,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.52,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 1,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.34,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 158 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 9 von 21 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lena, Finn ist nicht der, für den du ihn hältst...",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu vage und weckt kein Interesse.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Wallah, das ist krank!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu gestelzt und klingt nicht authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Und wenn der Erpresser das rausfindet?",
+      "kriterium": "logik",
+      "problem": "Es gibt keine Anzeichen dafür, dass der Erpresser etwas von ihren Plänen weiß.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Finn wird beschuldigt, Erpresser zu sein.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist der wahre Erpresser?",
+      "Was sind die Motive des Erpressers?",
+      "Was hat Finn in der Schule gemacht?"
+     ]
+    },
+    "zusammenfassung": "Finn wird fälschlicherweise beschuldigt, peinliche Geheimnisse zu sammeln und zu erpressen. Nex und seine Freunde versuchen, den wahren Erpresser zu finden und Finns Namen reinzuwaschen.",
+    "anweisungen": [
+     "Bilden Sie die Einleitung klarer und interessanter.",
+     "Arbeiten Sie an der Authentizität des Dialogs.",
+     "Klären Sie, ob der Erpresser von ihren Plänen weiß oder nicht.",
+     "Fügen Sie mehr Informationen über Finns nächtlichen Schulbesuch hinzu.",
+     "Entwickeln Sie die Motive des Erpressers."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 290.4
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 1,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.71,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+     "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 158 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 9 von 21 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, wer behauptet so was?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier zu viel.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Lena, jemand schreibt, Finn sammelt",
+      "Kriterium": "straffheit",
+      "problem": "Die Formulierung ist holprig und unnötig kompliziert. 'Lena, jemand schreibt...' ist ein schwacher Einstieg.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Und jetzt verbreiten sich die Gerüchte",
+      "Kriterium": "straffheit",
+      "problem": "Wiederholung von 'Und'. Die Zeile ist passiv und wenig informativ.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Bruder, du musst reden!",
+      "Kriterium": "dialog",
+      "problem": "Wiederholter Slang. Wirkt repetitiv und wenig authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Wallah, das ist krank!",
+      "Kriterium": "dialog",
+      "problem": "Übermäßiger Gebrauch von Slang. Verliert an Wirkung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Und jetzt sind alle gegen dich! Krank!",
+      "Kriterium": "dialog",
+      "problem": "Wiederholung von 'Und' und 'Krank'. Der Dialog wirkt gezwungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Und wenn der Erpresser das rausfindet?",
+      "Kriterium": "logik",
+      "problem": "Die Frage ist vage und wenig dramatisch. Was genau wird der Erpresser herausfinden?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Finn, ich hoffe, du verzeihst uns.",
+      "Kriterium": "figuren",
+      "problem": "Die Zeile wirkt aufgesetzt und wenig organisch. Mia's Reaktion ist zu passiv.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Huzz, wir kriegen das hin!",
+      "Kriterium": "dialog",
+      "problem": "Die Zeile ist unpassend und wirkt unaufrichtig. 'Huzz' ist ein seltsamer Ausruf.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Gerücht über einen Erpresser an der Schule verbreitet sich, der Finn beschuldigt.",
+     "wer_ist_verantwortlich": "Unklar. Es wird ein Erpresser gesucht.",
+     "motiv": "Finn wollte seine Freunde schützen, indem er die Situation vertuschte.",
+     "wendung": "Finn war in die Sache verwickelt und versuchte, seine Freunde zu schützen.",
+     "offene_fragen": [
+      "Warum war Finn nachts in der Schule?",
+      "Was genau hat Finn getan, um seine Freunde zu schützen?",
+      "Wer ist der eigentliche Erpresser?"
+     ]
+    },
+    "zusammenfassung": "Ein Gerücht über einen Erpresser an der Schule verbreitet sich, und Nex, Lea und Mia versuchen herauszufinden, wer dahintersteckt. Sie entdecken, dass Finn, ein Freund, in die Sache verwickelt ist und sie schützen wollte. Am Ende wollen sie den wahren Erpresser finden und zusammenhalten.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, wer behauptet so was?' durch eine direktere Frage, z.B. 'Wer sagt sowas über Finn?!'",
+     "Zeile 3: Formuliere 'Lena, jemand schreibt, Finn sammelt...' um in 'Lena, es gibt Gerüchte, Finn sammelt...'",
+     "Zeile 7: Ersetze 'Bruder, du musst reden!' durch eine dringlichere Formulierung, z.B. 'Finn, du musst uns alles erzählen!'",
+     "Zeile 14: Entferne 'Und' und 'Krank'. Formuliere um in 'Jetzt ist jeder gegen dich!'",
+     "Zeile 17: Konkretisiere die Frage: 'Und wenn der Erpresser herausfindet, was Finn versucht zu verbergen?'",
+     "Zeile 21: Überarbeite Mias Zeile, um ihr mehr Gewicht zu verleihen, z.B. 'Finn, wir hätten dir vertrauen sollen.'",
+     "Zeile 22: Ersetze 'Huzz, wir kriegen das hin!' durch eine selbstbewusstere Aussage, z.B. 'Wir kriegen das hin, wir werden ihn finden!'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 509.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.34",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.71",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+   "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [
+   "zu kurz: 158 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 9 von 21 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lena, Finn ist nicht der, für den du ihn hältst...",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu vage und weckt kein Interesse.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Wallah, das ist krank!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu gestelzt und klingt nicht authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Und wenn der Erpresser das rausfindet?",
+    "kriterium": "logik",
+    "problem": "Es gibt keine Anzeichen dafür, dass der Erpresser etwas von ihren Plänen weiß.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, wer behauptet so was?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier zu viel.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Lena, jemand schreibt, Finn sammelt",
+    "Kriterium": "straffheit",
+    "problem": "Die Formulierung ist holprig und unnötig kompliziert. 'Lena, jemand schreibt...' ist ein schwacher Einstieg.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Und jetzt verbreiten sich die Gerüchte",
+    "Kriterium": "straffheit",
+    "problem": "Wiederholung von 'Und'. Die Zeile ist passiv und wenig informativ.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Bruder, du musst reden!",
+    "Kriterium": "dialog",
+    "problem": "Wiederholter Slang. Wirkt repetitiv und wenig authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Wallah, das ist krank!",
+    "Kriterium": "dialog",
+    "problem": "Übermäßiger Gebrauch von Slang. Verliert an Wirkung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Und jetzt sind alle gegen dich! Krank!",
+    "Kriterium": "dialog",
+    "problem": "Wiederholung von 'Und' und 'Krank'. Der Dialog wirkt gezwungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Und wenn der Erpresser das rausfindet?",
+    "Kriterium": "logik",
+    "problem": "Die Frage ist vage und wenig dramatisch. Was genau wird der Erpresser herausfinden?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Finn, ich hoffe, du verzeihst uns.",
+    "Kriterium": "figuren",
+    "problem": "Die Zeile wirkt aufgesetzt und wenig organisch. Mia's Reaktion ist zu passiv.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Huzz, wir kriegen das hin!",
+    "Kriterium": "dialog",
+    "problem": "Die Zeile ist unpassend und wirkt unaufrichtig. 'Huzz' ist ein seltsamer Ausruf.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Gerücht über einen Erpresser an der Schule verbreitet sich, der Finn beschuldigt.",
+   "wer_ist_verantwortlich": "Unklar. Es wird ein Erpresser gesucht.",
+   "motiv": "Finn wollte seine Freunde schützen, indem er die Situation vertuschte.",
+   "wendung": "Finn war in die Sache verwickelt und versuchte, seine Freunde zu schützen.",
+   "offene_fragen": [
+    "Warum war Finn nachts in der Schule?",
+    "Was genau hat Finn getan, um seine Freunde zu schützen?",
+    "Wer ist der eigentliche Erpresser?"
+   ]
+  },
+  "zusammenfassung": "Ein Gerücht über einen Erpresser an der Schule verbreitet sich, und Nex, Lea und Mia versuchen herauszufinden, wer dahintersteckt. Sie entdecken, dass Finn, ein Freund, in die Sache verwickelt ist und sie schützen wollte. Am Ende wollen sie den wahren Erpresser finden und zusammenhalten.",
+  "anweisungen": [
+   "Bilden Sie die Einleitung klarer und interessanter.",
+   "Arbeiten Sie an der Authentizität des Dialogs.",
+   "Klären Sie, ob der Erpresser von ihren Plänen weiß oder nicht.",
+   "Fügen Sie mehr Informationen über Finns nächtlichen Schulbesuch hinzu.",
+   "Entwickeln Sie die Motive des Erpressers.",
+   "Zeile 2: Ersetze 'Digga, wer behauptet so was?' durch eine direktere Frage, z.B. 'Wer sagt sowas über Finn?!'",
+   "Zeile 3: Formuliere 'Lena, jemand schreibt, Finn sammelt...' um in 'Lena, es gibt Gerüchte, Finn sammelt...'",
+   "Zeile 7: Ersetze 'Bruder, du musst reden!' durch eine dringlichere Formulierung, z.B. 'Finn, du musst uns alles erzählen!'",
+   "Zeile 14: Entferne 'Und' und 'Krank'. Formuliere um in 'Jetzt ist jeder gegen dich!'",
+   "Zeile 17: Konkretisiere die Frage: 'Und wenn der Erpresser herausfindet, was Finn versucht zu verbergen?'",
+   "Zeile 21: Überarbeite Mias Zeile, um ihr mehr Gewicht zu verleihen, z.B. 'Finn, wir hätten dir vertrauen sollen.'",
+   "Zeile 22: Ersetze 'Huzz, wir kriegen das hin!' durch eine selbstbewusstere Aussage, z.B. 'Wir kriegen das hin, wir werden ihn finden!'"
+  ]
+ },
+ "werkstatt_lauf": "22"
+}

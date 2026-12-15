@@ -1,0 +1,619 @@
+{
+ "saetze": [
+  "Warum zeigt mein neues Foto Lena mit Fremden?",
+  "Digga, checkt das mal! Mia, was ist das für ne Clique?",
+  "Lena... ich...",
+  "Ohne Spaß jetzt, das sind ja total Fremde!",
+  "Chill mal.",
+  "Ich wollte es dir selbst sagen, Lena.",
+  "Was sagen? Dass du uns mit anderen abziehst?",
+  "Nein, so war das nicht.",
+  "Mia, du schaust immer so traurig, wenn wir über Cliquen reden.",
+  "Ich fühlte mich einfach nicht wohl bei euch.",
+  "Ich hatte Angst, du denkst, ich würde dich betrügen.",
+  "Bruder, hör zu. Wir können das klären.",
+  "Wallah, das ist doch scheiße! Aber wir finden eine Lösung.",
+  "Danke, Lena. Ich wollte nicht, dass du denkst, ich würde dich betrügen.",
+  "Dann bilden wir einfach eine neue Clique, in der sich alle wohlfühlen!",
+  "Und was ist mit unserem Trip nächsten Monat?",
+  "Die anderen haben auch was geplant.",
+  "Dann geht ihr halt beide.",
+  "Ja, warum nicht? Wir können doch zusammen feiern!",
+  "Lena, ich wollte nie, dass es so kommt.",
+  "Aber es ist so gekommen! Und jetzt?",
+  "Bruder, denk nach. Es geht um Mia.",
+  "Mia, warum hast du denn nichts gesagt?",
+  "Ich hatte Angst, ihr versteht mich nicht.",
+  "Und jetzt verstehen wir es?",
+  "Wir verstehen, dass es ihr schlecht ging.",
+  "Ich dachte, ihr lacht mich aus.",
+  "Das hätten wir nie getan!",
+  "Jetzt ist es raus. Lasst uns das klären.",
+  "Was würdest du tun, wenn dein bester Freund dich betrügt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "robin",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "mia",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "can",
+  "robin",
+  "mia",
+  "nex",
+  "can",
+  "robin",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "robin",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "erleichtert",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Foto",
+  "Clique",
+  "Freundschaft",
+  "Geheimnis",
+  "Entschuldigung",
+  "Verständnis",
+  "Lösung",
+  "Zukunft>"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Clique",
+  "#Probleme",
+  "#Lösung",
+  "#Vertrauen",
+  "#Jugend",
+  "#Drama>"
+ ],
+ "titel": "<Foto zeigt fremde Clique>",
+ "stimmung": "emotional",
+ "beschreibung": "Lena findet heraus, dass ihre beste Freundin Mia sich einer anderen Clique angeschlossen hat. Doch die Wahrheit ist komplizierter als gedacht. Werden sie ihre Freundschaft retten können?",
+ "pruef_fehler": [],
+ "woerter": 229,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "robin"
+ ],
+ "idee": "Lena findet eine alte Kamera mit der sie Fotos machen kann, die die Zukunft zeigen – doch als sie ein Foto von sich und ihrer besten Freundin macht, zeigt es sie mit einer anderen Clique.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: <Lenas beste Freundin Mia hat sich heimlich einer anderen Clique angeschlossen, weil sie sich von Lena und ihren Freunden nicht verstanden fühlte. Sie wollte es Lena schonend beibringen, aber die Kamera zeigte die Wahrheit früher als geplant.>\n\nMOTIVE: <Nex will herausfinden, was das Foto bedeutet und Mia helfen. Can will die Situation ruhig klären und Lena unterstützen. Robin will alles verstehen und Mia nicht verletzen. Mia will nicht, dass Lena denkt, sie würde sie betrügen, und ist unsicher, wie sie es ihr sagen soll.>\n\nHOOK: <\"Warum zeigt mein neues Foto Lena mit Fremden?\">\n\nKONFLIKT: <Lena will wissen, warum Mia auf dem Foto mit einer anderen Clique ist. Mia will nicht, dass Lena denkt, sie würde sie betrügen.>\n\nHINWEISE: <1. Mia sagt: \"Ich wollte es dir selbst sagen, Lena.\" 2. Robin bemerkt: \"Mia, du schaust immer so traurig, wenn wir über Cliquen reden.\">\n\nFALSCHE_FAEHRTE: <Zuerst denkt Nex, dass Mia Lena bewusst betrügt und heimlich eine andere Clique hat.>\n\nESKALATION: <Lena wird wütend und konfrontiert Mia. Die andere Clique wird mentioned und es scheint, als hätte Mia Geheimnisse vor Lena.>\n\nWENDUNG: <Mia gesteht, dass sie sich der anderen Clique angeschlossen hat, weil sie sich von Lena und ihren Freunden nicht verstanden fühlte.>\n\nAUFLOESUNG: <Mia: \"Ich wollte nicht, dass du denkst, ich würde dich betrügen. Ich fühlte mich einfach nicht wohl in unserer Clique.\">\n\nENDE: <Lena entschuldigt sich bei Mia und verspricht, in Zukunft besser auf ihre Gefühle zu achten. Mia lächelt erleichtert und die Gruppe beschließt, gemeinsam eine neue Clique zu bilden, in der sich alle wohlfühlen.>\n\nSTIMMUNG: <emotional>\n\nORTE: <schulhof, jugendzimmer>",
+ "versuch": 1,
+ "dauer_s": 1543.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 129.8,
+  "plan_s": 332.7,
+  "dialog_s": 453.4,
+  "lektorat_s": 401.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "a0f2f6e2cf",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Warum zeigt mein neues Foto Lena mit Fremden?",
+     "kriterium": "hook",
+     "problem": "Die Frage ist zu allgemein und gibt keinen Einblick in die Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ich fühlte mich einfach nicht wohl bei euch.",
+     "kriterium": "logik",
+     "problem": "Es wird nicht deutlich, warum Mia sich in der Clique nicht wohl fühlte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Und jetzt verstehen wir es?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unnötig und trägt nicht zum Konflikt bei.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat neue Freunde gefunden und fühlt sich in ihrer alten Clique nicht mehr wohl.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Sie fühlte sich nicht wohl in ihrer alten Clique.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia fühlt sich in ihrer Clique nicht wohl und sucht nach neuen Freunden, was zu Missverständnissen und Konflikten mit ihren Freunden Nex, Can und Robin führt.",
+   "anweisungen": [
+    "In Zeile 1: Die Frage sollte spezifischer sein und direkt auf die Handlung der Geschichte verweisen.",
+    "In Zeile 11: Mia sollte ihre Gründe für ihr Unwohlsein klarer formulieren.",
+    "In Zeile 25: Diese Frage ist unnötig und sollte gestrichen werden.",
+    "Die Geschichte sollte eine überraschende Wendung haben, um das Ende interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 294.2
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.27,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, checkt das mal! Mia,",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. \"Digga\" passt nicht zu dem sonst eher neutralen Ton.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Wallah, das ist doch scheiße!",
+     "kriterium": "dialog",
+     "problem": "Wieder sehr unnatürlicher Slang. Nex wirkt dadurch platt und wenig glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Dann bilden wir einfach eine neue Clique,",
+     "kriterium": "logik",
+     "problem": "Die Lösung, eine neue Clique zu bilden, ist unrealistisch und trivialisiert das Problem. Es wirkt, als ob die Charaktere das Problem nicht ernst nehmen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Dann geht ihr halt beide.",
+     "kriterium": "logik",
+     "problem": "Can's Antwort ist unpassend und zeigt wenig Empathie. Es ist eine sehr abweisende und wenig konstruktive Lösung.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Ich hatte Angst, ihr versteht mich nicht.",
+     "kriterium": "figuren",
+     "problem": "Mia wiederholt ihre Angst, ohne dass dies wirklich weiterentwickelt wird. Es wirkt wie eine leere Aussage.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Was würdest du tun, wenn dein bester Freund dich betrügt?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist generisch und wenig relevant für die Geschichte. Es ist ein billiger Versuch, Engagement zu erzeugen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia trifft sich heimlich mit einer neuen Clique und löst dadurch Misstrauen und Streit bei ihren Freunden Nex, Robin und Can aus.",
+    "wer_ist_verantwortlich": "Mia hat das Treffen mit der neuen Clique ausgelöst, aber Nex, Robin und Can reagieren darauf.",
+    "motiv": "Mia fühlte sich bei der ursprünglichen Clique nicht wohl und hatte Angst, sie zu verletzen oder zu betrügen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum fühlte sich Mia bei der ursprünglichen Clique nicht wohl?",
+     "Was genau hat Mia bei der ursprünglichen Clique erlebt, das sie dazu veranlasste, sich zurückzuziehen?"
+    ]
+   },
+   "zusammenfassung": "Mia hat heimlich begonnen, sich mit einer neuen Clique zu treffen, was Nex, Robin und Can beunruhigt. Es stellt sich heraus, dass Mia sich bei der ursprünglichen Gruppe nicht wohlfühlte und Angst hatte, sie zu verletzen. Nach einem Gespräch einigen sie sich darauf, dass Mia und Lena zusammen einen Trip machen, während die ursprüngliche Clique ihre eigenen Pläne schmiedet.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, checkt das mal!\" durch eine natürlichere Formulierung, z.B. \"Schaut euch das an! Was ist das?\"",
+    "Zeile 7: Entferne \"Wallah, das ist doch scheiße!\" und ersetze es durch eine angemessenere Reaktion von Nex, die seine Wut zeigt, ohne Slang zu verwenden.",
+    "Zeile 15: Überarbeite die Idee einer \"neuen Clique\". Das ist eine unrealistische Lösung. Lasse Robin stattdessen vorschlagen, dass sie alle zusammenarbeiten müssen, um die Situation zu lösen.",
+    "Zeile 18: Ändere Can's Antwort. Er sollte eine unterstützende und lösungsorientierte Aussage machen, z.B. \"Lasst uns darüber reden, wie wir das hinkriegen können.\"",
+    "Zeile 24: Gib Mia eine konkretere Erklärung, warum sie Angst hatte, verstanden zu werden. Zeige, dass sie in der Vergangenheit schlechte Erfahrungen gemacht hat.",
+    "Zeile 30: Ersetze die Frage durch eine prägnantere Zusammenfassung der Geschichte und einen Aufruf zum Abonnieren."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 500.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.7,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Warum zeigt mein neues Foto Lena mit Fremden?",
+      "kriterium": "hook",
+      "problem": "Die Frage ist zu allgemein und gibt keinen Einblick in die Geschichte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ich fühlte mich einfach nicht wohl bei euch.",
+      "kriterium": "logik",
+      "problem": "Es wird nicht deutlich, warum Mia sich in der Clique nicht wohl fühlte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Und jetzt verstehen wir es?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist unnötig und trägt nicht zum Konflikt bei.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat neue Freunde gefunden und fühlt sich in ihrer alten Clique nicht mehr wohl.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Sie fühlte sich nicht wohl in ihrer alten Clique.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia fühlt sich in ihrer Clique nicht wohl und sucht nach neuen Freunden, was zu Missverständnissen und Konflikten mit ihren Freunden Nex, Can und Robin führt.",
+    "anweisungen": [
+     "In Zeile 1: Die Frage sollte spezifischer sein und direkt auf die Handlung der Geschichte verweisen.",
+     "In Zeile 11: Mia sollte ihre Gründe für ihr Unwohlsein klarer formulieren.",
+     "In Zeile 25: Diese Frage ist unnötig und sollte gestrichen werden.",
+     "Die Geschichte sollte eine überraschende Wendung haben, um das Ende interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 294.2
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.27,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, checkt das mal! Mia,",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben. \"Digga\" passt nicht zu dem sonst eher neutralen Ton.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Wallah, das ist doch scheiße!",
+      "kriterium": "dialog",
+      "problem": "Wieder sehr unnatürlicher Slang. Nex wirkt dadurch platt und wenig glaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Dann bilden wir einfach eine neue Clique,",
+      "kriterium": "logik",
+      "problem": "Die Lösung, eine neue Clique zu bilden, ist unrealistisch und trivialisiert das Problem. Es wirkt, als ob die Charaktere das Problem nicht ernst nehmen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Dann geht ihr halt beide.",
+      "kriterium": "logik",
+      "problem": "Can's Antwort ist unpassend und zeigt wenig Empathie. Es ist eine sehr abweisende und wenig konstruktive Lösung.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Ich hatte Angst, ihr versteht mich nicht.",
+      "kriterium": "figuren",
+      "problem": "Mia wiederholt ihre Angst, ohne dass dies wirklich weiterentwickelt wird. Es wirkt wie eine leere Aussage.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Was würdest du tun, wenn dein bester Freund dich betrügt?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist generisch und wenig relevant für die Geschichte. Es ist ein billiger Versuch, Engagement zu erzeugen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia trifft sich heimlich mit einer neuen Clique und löst dadurch Misstrauen und Streit bei ihren Freunden Nex, Robin und Can aus.",
+     "wer_ist_verantwortlich": "Mia hat das Treffen mit der neuen Clique ausgelöst, aber Nex, Robin und Can reagieren darauf.",
+     "motiv": "Mia fühlte sich bei der ursprünglichen Clique nicht wohl und hatte Angst, sie zu verletzen oder zu betrügen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum fühlte sich Mia bei der ursprünglichen Clique nicht wohl?",
+      "Was genau hat Mia bei der ursprünglichen Clique erlebt, das sie dazu veranlasste, sich zurückzuziehen?"
+     ]
+    },
+    "zusammenfassung": "Mia hat heimlich begonnen, sich mit einer neuen Clique zu treffen, was Nex, Robin und Can beunruhigt. Es stellt sich heraus, dass Mia sich bei der ursprünglichen Gruppe nicht wohlfühlte und Angst hatte, sie zu verletzen. Nach einem Gespräch einigen sie sich darauf, dass Mia und Lena zusammen einen Trip machen, während die ursprüngliche Clique ihre eigenen Pläne schmiedet.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Digga, checkt das mal!\" durch eine natürlichere Formulierung, z.B. \"Schaut euch das an! Was ist das?\"",
+     "Zeile 7: Entferne \"Wallah, das ist doch scheiße!\" und ersetze es durch eine angemessenere Reaktion von Nex, die seine Wut zeigt, ohne Slang zu verwenden.",
+     "Zeile 15: Überarbeite die Idee einer \"neuen Clique\". Das ist eine unrealistische Lösung. Lasse Robin stattdessen vorschlagen, dass sie alle zusammenarbeiten müssen, um die Situation zu lösen.",
+     "Zeile 18: Ändere Can's Antwort. Er sollte eine unterstützende und lösungsorientierte Aussage machen, z.B. \"Lasst uns darüber reden, wie wir das hinkriegen können.\"",
+     "Zeile 24: Gib Mia eine konkretere Erklärung, warum sie Angst hatte, verstanden zu werden. Zeige, dass sie in der Vergangenheit schlechte Erfahrungen gemacht hat.",
+     "Zeile 30: Ersetze die Frage durch eine prägnantere Zusammenfassung der Geschichte und einen Aufruf zum Abonnieren."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 500.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.27"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Warum zeigt mein neues Foto Lena mit Fremden?",
+    "kriterium": "hook",
+    "problem": "Die Frage ist zu allgemein und gibt keinen Einblick in die Geschichte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ich fühlte mich einfach nicht wohl bei euch.",
+    "kriterium": "logik",
+    "problem": "Es wird nicht deutlich, warum Mia sich in der Clique nicht wohl fühlte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Und jetzt verstehen wir es?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist unnötig und trägt nicht zum Konflikt bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, checkt das mal! Mia,",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und übertrieben. \"Digga\" passt nicht zu dem sonst eher neutralen Ton.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Wallah, das ist doch scheiße!",
+    "kriterium": "dialog",
+    "problem": "Wieder sehr unnatürlicher Slang. Nex wirkt dadurch platt und wenig glaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Dann bilden wir einfach eine neue Clique,",
+    "kriterium": "logik",
+    "problem": "Die Lösung, eine neue Clique zu bilden, ist unrealistisch und trivialisiert das Problem. Es wirkt, als ob die Charaktere das Problem nicht ernst nehmen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Dann geht ihr halt beide.",
+    "kriterium": "logik",
+    "problem": "Can's Antwort ist unpassend und zeigt wenig Empathie. Es ist eine sehr abweisende und wenig konstruktive Lösung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Ich hatte Angst, ihr versteht mich nicht.",
+    "kriterium": "figuren",
+    "problem": "Mia wiederholt ihre Angst, ohne dass dies wirklich weiterentwickelt wird. Es wirkt wie eine leere Aussage.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Was würdest du tun, wenn dein bester Freund dich betrügt?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist generisch und wenig relevant für die Geschichte. Es ist ein billiger Versuch, Engagement zu erzeugen.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia trifft sich heimlich mit einer neuen Clique und löst dadurch Misstrauen und Streit bei ihren Freunden Nex, Robin und Can aus.",
+   "wer_ist_verantwortlich": "Mia hat das Treffen mit der neuen Clique ausgelöst, aber Nex, Robin und Can reagieren darauf.",
+   "motiv": "Mia fühlte sich bei der ursprünglichen Clique nicht wohl und hatte Angst, sie zu verletzen oder zu betrügen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum fühlte sich Mia bei der ursprünglichen Clique nicht wohl?",
+    "Was genau hat Mia bei der ursprünglichen Clique erlebt, das sie dazu veranlasste, sich zurückzuziehen?"
+   ]
+  },
+  "zusammenfassung": "Mia hat heimlich begonnen, sich mit einer neuen Clique zu treffen, was Nex, Robin und Can beunruhigt. Es stellt sich heraus, dass Mia sich bei der ursprünglichen Gruppe nicht wohlfühlte und Angst hatte, sie zu verletzen. Nach einem Gespräch einigen sie sich darauf, dass Mia und Lena zusammen einen Trip machen, während die ursprüngliche Clique ihre eigenen Pläne schmiedet.",
+  "anweisungen": [
+   "In Zeile 1: Die Frage sollte spezifischer sein und direkt auf die Handlung der Geschichte verweisen.",
+   "In Zeile 11: Mia sollte ihre Gründe für ihr Unwohlsein klarer formulieren.",
+   "In Zeile 25: Diese Frage ist unnötig und sollte gestrichen werden.",
+   "Die Geschichte sollte eine überraschende Wendung haben, um das Ende interessanter zu gestalten.",
+   "Zeile 2: Ersetze \"Digga, checkt das mal!\" durch eine natürlichere Formulierung, z.B. \"Schaut euch das an! Was ist das?\"",
+   "Zeile 7: Entferne \"Wallah, das ist doch scheiße!\" und ersetze es durch eine angemessenere Reaktion von Nex, die seine Wut zeigt, ohne Slang zu verwenden.",
+   "Zeile 15: Überarbeite die Idee einer \"neuen Clique\". Das ist eine unrealistische Lösung. Lasse Robin stattdessen vorschlagen, dass sie alle zusammenarbeiten müssen, um die Situation zu lösen.",
+   "Zeile 18: Ändere Can's Antwort. Er sollte eine unterstützende und lösungsorientierte Aussage machen, z.B. \"Lasst uns darüber reden, wie wir das hinkriegen können.\"",
+   "Zeile 24: Gib Mia eine konkretere Erklärung, warum sie Angst hatte, verstanden zu werden. Zeige, dass sie in der Vergangenheit schlechte Erfahrungen gemacht hat.",
+   "Zeile 30: Ersetze die Frage durch eine prägnantere Zusammenfassung der Geschichte und einen Aufruf zum Abonnieren."
+  ]
+ },
+ "werkstatt_lauf": "22"
+}

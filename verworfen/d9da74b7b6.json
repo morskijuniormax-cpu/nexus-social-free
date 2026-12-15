@@ -1,0 +1,753 @@
+{
+ "saetze": [
+  "Mia, du bekommst komische Nachrichten.",
+  "Digga, check mal mein Handy. Irgendwer hat sich als ich für ein Praktikum beworben.",
+  "Was? Zeig mal. Wer macht denn so'n Quatsch?",
+  "Keine Ahnung. Aber die schreiben alle, dass sie keine Zeit verschwenden wollen.",
+  "Vielleicht war's ein Versehen? So'n Forum ist doch voll unübersichtlich.",
+  "Oder jemand hat's mit Absicht gemacht. Mia, wer wusste von deiner Nummer?",
+  "Fast alle... aber wer würde das tun?",
+  "Ich mein ja nur... das Praktikum ist echt wichtig. Die nehmen nur die Besten.",
+  "Lea, du zitterst ja. Hast du was damit zu tun?",
+  "Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen. Ich hab deine Nummer genommen, Mia.",
+  "Und du dachtest, das merkt keiner? Die schreiben mir jetzt alle, dass ich sie verarscht hab!",
+  "Ich wollte es dir sagen, echt. Aber dann kam eine Zusage, und ich hab die Angst gekriegt.",
+  "Brother, das ist so daneben. Was, wenn die dich erwischt hätten?",
+  "Ich dachte, es wäre nur für eine Bewerbung. Ich wusste nicht, dass es so schlimm wird.",
+  "Und was, wenn sie mich jetzt alle hassen? Ich kriege keine Nachrichten mehr!",
+  "Es tut mir leid, Mia. Ich wollte das nicht.",
+  "Und was jetzt? Das Praktikum ist weg, oder?",
+  "Ja. Sie haben mich abgemeldet.",
+  "Das hast du dir selbst eingebrockt. Ich kann nichts dafür.",
+  "Ich weiß. Ich hab's verdient.",
+  "Okay, Leute. Mia, entschuldige dich bei denen, die sauer sind. Lea, versprich, ehrlich zu sein. Und nächstes Mal einfach fragen, Leute!",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "lea",
+  "mia",
+  "lea",
+  "nex",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "traurig",
+  "nervoes",
+  "wütend",
+  "traurig",
+  "wütend",
+  "traurig",
+  "wütend",
+  "traurig",
+  "wütend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Handynummer",
+  "Bewerbung",
+  "Geheimnis",
+  "Vertrauen",
+  "Geständnis",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#FakeBewerbung",
+  "#Geheimnis",
+  "#Vertrauen",
+  "#Geständnis",
+  "#Handynummer",
+  "#NEXUS"
+ ],
+ "titel": "Fake-Bewerbung mit Mias Nummer",
+ "stimmung": "emotional",
+ "beschreibung": "Mia findet heraus, dass jemand ihre Handynummer für eine gefälschte Bewerbung genutzt hat. Wer steckt dahinter und warum?",
+ "pruef_fehler": [],
+ "woerter": 249,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Mia findet heraus, dass jemand heimlich ihre Handynummer in einem Schulforum als Kontakt für eine gefälschte Online-Bewerbung nutzt, und deckt eine Überraschung auf, als sie den Täter konfrontiert.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Lea hat Mias Nummer genutzt, um sich für ein Praktikum zu bewerben, weil sie Angst hatte, wegen ihrer schlechten Noten abgelehnt zu werden. Sie wollte Mia später die Wahrheit sagen, aber die Situation eskalierte.\n\nMOTIVE:\n- Mia: Will wissen, wer ihre Nummer missbraucht hat, und stellt die Wahrheit über Lea.\n- Nex: Will Mia helfen und den Täter schnell finden.\n- Lea: Will das Praktikum unbedingt und fürchtet sich vor Ablehnung wegen ihrer Noten.\n\nHOOK: \"Mia, dein Handy brennt ab – wer hat deine Nummer an ein Fake-Unternehmen gegeben?\"\n\nKONFLIKT: Mia will herausfinden, wer ihre Nummer missbraucht hat, während Lea ihr Geheimnis bewahren will. Nex versucht, die Situation zu entschärfen.\n\nHINWEISE:\n1. Lea erwähnt beiläufig, wie wichtig das Praktikum für ihre Bewerbungen ist.\n2. Nex bemerkt, dass Lea nervös wird, als das Gespräch auf Bewerbungen kommt.\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Nex, weil sie oft unüberlegt handelt und Mia's Nummer kennt.\n\nESKALATION: Mia erhält wütende Nachrichten von Bewerbern, die denken, sie hat sie verarscht. Lea wird immer nervöser und fängt an zu weinen.\n\nWENDUNG: Lea gesteht, dass sie Mias Nummer genutzt hat, um sich für das Praktikum zu bewerben.\n\nAUFLOESUNG: \"Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen. Es tut mir leid, Mia.\" – Lea (unter Tränen)\n\nENDE: Mia entschuldigt sich bei den Betroffenen und Lea verspricht, ehrlich zu sein. Nex lacht und sagt: \"Nächstes Mal einfach fragen, Leute!\"\n\nSTIMMUNG: emotional|spannung\n\nORTE: schulhof|jugendzimmer",
+ "id": "d9da74b7b6",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen. Ich habe deine Nummer benutzt.“ / „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen. Ich habe deine Nummer benutzt.“ / „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen.",
+     "kriterium": "motiv",
+     "problem": "Das Motiv von Lea ist unklar und nicht nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Ich dachte, es wäre nur für eine Bewerbung.",
+     "kriterium": "logik",
+     "problem": "Dieser Satz ist unlogisch, da Lea wissen musste, dass die Verwendung von Mias Nummer ohne Erlaubnis Konsequenzen haben könnte.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Handy brennt ab aufgrund von Spam-Nachrichten.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Lea wollte das Praktikum und dachte, es wäre nur für eine Bewerbung.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mias Handy brennt ab, weil ihre Nummer an ein Fake-Unternehmen gegeben wurde. Sie will wissen, wer das getan hat. Es stellt sich heraus, dass Lea Mias Nummer ohne Erlaubnis für eine Bewerbung verwendet hat.",
+   "anweisungen": [
+    "Kläre das Motiv von Lea genauer und mache es nachvollziehbar.",
+    "Entscheide, ob die Geschichte eine überraschende Wendung braucht oder nicht.",
+    "Stelle sicher, dass die Handlungen der Figuren logisch sind und zu ihren Motiven passen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 276.9
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 4
+   },
+   "gesamt": 4.73,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen. Ich habe deine Nummer benutzt.“ / „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen. Ich habe deine Nummer benutzt.“ / „Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Mia, dein Handy brennt ab",
+     "Kriterium": "hook",
+     "Problem": "Die Eröffnung ist übertrieben und unpassend. Ein brennendes Handy hat nichts mit dem eigentlichen Problem zu tun.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ehrlich jetzt? Das klingt ja komplett lost.",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist unnatürlich und wirkt erzwungen. Lea spricht so, wie niemand wirklich sprechen würde.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Ich schwöre, wenn ich den erwische...",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Verhalten ist inkonsistent. Er handelt zuerst und denkt danach, aber hier droht er mit Gewalt, ohne weitere Überlegung.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich... ich wollte nicht, dass sie mich wegen meiner Noten ablehnen.",
+     "Kriterium": "straffheit",
+     "Problem": "Diese Zeile wird wiederholt und trägt nicht zur Geschichte bei. Sie ist redundant.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Okay, okay, wir regeln das.",
+     "Kriterium": "ende",
+     "Problem": "Die Lösung ist zu einfach und unbefriedigend. Es gibt keine Konsequenzen für Lea.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Okay, Leute. Mia, entschuldige dich bei den Betroffenen.",
+     "Kriterium": "dialog",
+     "Problem": "Die Anweisung von Nex wirkt aufgesetzt und unnatürlich. Es ist eine erzwungene Lösung.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Telefonnummer wurde an ein Fake-Unternehmen weitergegeben, was zu falschen Anschuldigungen gegen Mia führt.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Lea wollte verhindern, dass sie wegen ihrer Noten für ein Praktikum abgelehnt wird.",
+    "wendung": "Lea gesteht, Mias Nummer für ihre Bewerbung benutzt zu haben.",
+    "offene_fragen": [
+     "Warum hat Lea gedacht, dass die Benutzung von Mias Nummer für eine Bewerbung 'nur' eine Bewerbung wäre?",
+     "Wie hat Lea Mias Nummer bekommen?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt, dass ihre Telefonnummer an ein Fake-Unternehmen weitergegeben wurde, was zu Anschuldigungen führt, sie habe Leute betrogen. Es stellt sich heraus, dass Lea, die sich um einen Praktikumsplatz bemüht, Mias Nummer missbraucht hat, um sich einen Vorteil zu verschaffen. Am Ende entschuldigt sich Mia und Lea verspricht, ehrlich zu sein, während Nex die Situation als Lektion darstellt.",
+   "anweisungen": [
+    "Zeile 0: Ersetze die Eröffnung durch eine subtilere Andeutung des Problems, z.B. 'Mia, du bekommst komische Nachrichten.'",
+    "Zeile 5: Überarbeite den Dialog, um ihn natürlicher und weniger dramatisch zu gestalten. Vermeide Klischees.",
+    "Zeile 8: Lass Nex' Reaktion auf Leas Tat nuancierter wirken. Zeige, dass er enttäuscht ist, anstatt mit Gewalt zu drohen.",
+    "Zeile 16: Streiche die wiederholte Zeile. Es ist unnötig.",
+    "Zeile 21: Entwickle eine realistischere Lösung. Lea sollte Konsequenzen für ihr Handeln tragen, z.B. den Verlust des Praktikumsplatzes.",
+    "Zeile 26: Lasse Mia und Lea den Dialog selbst führen, anstatt dass Nex ihnen Anweisungen gibt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 555.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.95,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ich hab deine Nummer genommen, Mia.",
+     "kriterium": "konflikt",
+     "problem": "Leas Geständnis kommt zu spät und könnte die Spannung besser aufbauen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Und was, wenn sie mich jetzt alle hassen? Ich kriege keine Nachrichten mehr!",
+     "kriterium": "dialog",
+     "problem": "Mias Dialog wirkt übertrieben und passt nicht zu ihrer sonstigen Charakterisierung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Okay, Leute. Mia, entschuldige dich bei denen, die sauer sind. Lea, versprich, ehrlich zu sein. Und nächstes Mal einfach fragen, Leute!",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu einfach und löscht den Konflikt nicht ausreichend auf.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat sich als Mia für ein Praktikum beworben und Mia bekommt deswegen merkwürdige Nachrichten.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Lea wollte das Praktikum und hatte Angst, wegen ihrer Noten abgelehnt zu werden.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia bekommt merkwürdige Nachrichten, in denen sich jemand als sie für ein Praktikum beworben hat. Nex und Mia versuchen herauszufinden, wer dahintersteckt, während Lea, die Schuldige, sich windet. Schließlich gesteht Lea, dass sie Mias Nummer verwendet hat, um ihre Chancen auf das Praktikum zu erhöhen. Mia und Nex sind wütend, aber Nex findet eine Lösung.",
+   "anweisungen": [
+    "Verstärken Sie den Konflikt zwischen Mia und Lea, indem Sie Mias Reaktionen detaillierter beschreiben.",
+    "Zeigen Sie, wie Lea mit ihrem schlechten Gewissen kämpft, bevor sie gesteht.",
+    "Entwickeln Sie das Ende, um sicherzustellen, dass der Konflikt vollständig gelöst wird und die Charaktere Wachstum zeigen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 349.2
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, check mal mein Handy.",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Es klingt, als hätte jemand versucht, 'cool' zu klingen, anstatt einen authentischen Teenager zu schreiben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "So'n Forum ist doch voll unübersichtlich.",
+     "Kriterium": "logik",
+     "problem": "Diese Aussage ist irrelevant und lenkt von der eigentlichen Problematik ab. Sie erklärt nicht, warum Lea dachte, sie könnte unentdeckt bleiben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Hast du was damit zu tun?",
+     "Kriterium": "konflikt",
+     "problem": "Nex' Frage wirkt abrupt und wenig überzeugend. Es fehlt eine Steigerung der Spannung und eine subtilere Andeutung von Leas Schuld.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich wollte es dir sagen, echt.",
+     "Kriterium": "figuren",
+     "problem": "Diese Aussage ist unglaubwürdig. Lea hat die Situation absichtlich verschlimmert und hätte die Möglichkeit gehabt, es Mia früher zu sagen. Die Rechtfertigung wirkt schwach.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Und was, wenn sie mich jetzt alle hassen?",
+     "Kriterium": "dialog",
+     "problem": "Mias Reaktion wirkt übertrieben. Es ist unwahrscheinlich, dass sie von allen gehasst wird, nur weil jemand sich fälschlicherweise als sie beworben hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Okay, Leute. Mia, entschuldige dich bei denen...",
+     "Kriterium": "ende",
+     "problem": "Die Lösung ist zu einfach und unbefriedigend. Es fehlt eine Konsequenz für Leas Handlungen und eine tiefere Auseinandersetzung mit den Folgen des Betrugs.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia erhält komische Nachrichten bezüglich eines Praktikums, stellt fest, dass sich jemand als sie beworben hat und wird von den Praktikumsanbietern abgewiesen.",
+    "wer_ist_verantwortlich": "Lea hat sich als Mia für das Praktikum beworben.",
+    "motiv": "Lea wollte verhindern, dass sie aufgrund ihrer Noten abgelehnt wird und hoffte, so eine Chance auf das Praktikum zu bekommen.",
+    "wendung": "Lea gesteht, die Bewerbung gefälscht zu haben, nachdem sie eine Zusage erhalten hat.",
+    "offene_fragen": [
+     "Warum hat Lea gedacht, dass niemand den Betrug bemerken würde?",
+     "Wie hat Lea Mias Nummer bekommen, und warum haben 'fast alle' Mias Nummer?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt, dass sich jemand als sie für ein Praktikum beworben hat und Ablehnungen erhält. Lea gesteht, dies getan zu haben, um selbst eine Chance zu bekommen. Die Freundinnen lösen die Situation, indem Mia sich entschuldigt und Lea verspricht, ehrlich zu sein.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, check mal mein Handy.\" durch eine natürlichere Formulierung, die zum Charakter von Mia passt. Vermeide übertriebenen Slang.",
+    "Zeile 5: Entferne die Zeile \"Vielleicht war's ein Versehen? So'n Forum ist doch voll unübersichtlich.\" Sie fügt nichts zur Handlung hinzu.",
+    "Zeile 9: Baue die Spannung langsam auf. Lass Nex subtile Hinweise auf Leas Schuld geben, bevor er sie direkt konfrontiert.",
+    "Zeile 12: Überarbeite Leas Rechtfertigung. Gib ihr einen glaubwürdigeren Grund, warum sie es Mia nicht früher gesagt hat, der ihre Persönlichkeit widerspiegelt.",
+    "Zeile 15: Reduziere Mias Reaktion. Lass sie besorgter sein, aber vermeide die Übertreibung des Hasses.",
+    "Zeile 21: Entwickle ein realistischeres und konsequenteres Ende. Lass Lea für ihre Taten Verantwortung übernehmen und Mia eine Möglichkeit geben, ihre Reputation wiederherzustellen. Zeige die langfristigen Folgen des Vorfalls."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 566.5
+  }
+ ],
+ "dauer_s": 1755.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 143.2,
+  "plan_s": 350.1,
+  "dialog_s": 602.6,
+  "lektorat_s": 443.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 893.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.38,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.95,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Ich hab deine Nummer genommen, Mia.",
+      "kriterium": "konflikt",
+      "problem": "Leas Geständnis kommt zu spät und könnte die Spannung besser aufbauen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Und was, wenn sie mich jetzt alle hassen? Ich kriege keine Nachrichten mehr!",
+      "kriterium": "dialog",
+      "problem": "Mias Dialog wirkt übertrieben und passt nicht zu ihrer sonstigen Charakterisierung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Okay, Leute. Mia, entschuldige dich bei denen, die sauer sind. Lea, versprich, ehrlich zu sein. Und nächstes Mal einfach fragen, Leute!",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu einfach und löscht den Konflikt nicht ausreichend auf.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jemand hat sich als Mia für ein Praktikum beworben und Mia bekommt deswegen merkwürdige Nachrichten.",
+     "wer_ist_verantwortlich": "Lea",
+     "motiv": "Lea wollte das Praktikum und hatte Angst, wegen ihrer Noten abgelehnt zu werden.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia bekommt merkwürdige Nachrichten, in denen sich jemand als sie für ein Praktikum beworben hat. Nex und Mia versuchen herauszufinden, wer dahintersteckt, während Lea, die Schuldige, sich windet. Schließlich gesteht Lea, dass sie Mias Nummer verwendet hat, um ihre Chancen auf das Praktikum zu erhöhen. Mia und Nex sind wütend, aber Nex findet eine Lösung.",
+    "anweisungen": [
+     "Verstärken Sie den Konflikt zwischen Mia und Lea, indem Sie Mias Reaktionen detaillierter beschreiben.",
+     "Zeigen Sie, wie Lea mit ihrem schlechten Gewissen kämpft, bevor sie gesteht.",
+     "Entwickeln Sie das Ende, um sicherzustellen, dass der Konflikt vollständig gelöst wird und die Charaktere Wachstum zeigen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 349.2
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, check mal mein Handy.",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Es klingt, als hätte jemand versucht, 'cool' zu klingen, anstatt einen authentischen Teenager zu schreiben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "So'n Forum ist doch voll unübersichtlich.",
+      "Kriterium": "logik",
+      "problem": "Diese Aussage ist irrelevant und lenkt von der eigentlichen Problematik ab. Sie erklärt nicht, warum Lea dachte, sie könnte unentdeckt bleiben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Hast du was damit zu tun?",
+      "Kriterium": "konflikt",
+      "problem": "Nex' Frage wirkt abrupt und wenig überzeugend. Es fehlt eine Steigerung der Spannung und eine subtilere Andeutung von Leas Schuld.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ich wollte es dir sagen, echt.",
+      "Kriterium": "figuren",
+      "problem": "Diese Aussage ist unglaubwürdig. Lea hat die Situation absichtlich verschlimmert und hätte die Möglichkeit gehabt, es Mia früher zu sagen. Die Rechtfertigung wirkt schwach.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Und was, wenn sie mich jetzt alle hassen?",
+      "Kriterium": "dialog",
+      "problem": "Mias Reaktion wirkt übertrieben. Es ist unwahrscheinlich, dass sie von allen gehasst wird, nur weil jemand sich fälschlicherweise als sie beworben hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Okay, Leute. Mia, entschuldige dich bei denen...",
+      "Kriterium": "ende",
+      "problem": "Die Lösung ist zu einfach und unbefriedigend. Es fehlt eine Konsequenz für Leas Handlungen und eine tiefere Auseinandersetzung mit den Folgen des Betrugs.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia erhält komische Nachrichten bezüglich eines Praktikums, stellt fest, dass sich jemand als sie beworben hat und wird von den Praktikumsanbietern abgewiesen.",
+     "wer_ist_verantwortlich": "Lea hat sich als Mia für das Praktikum beworben.",
+     "motiv": "Lea wollte verhindern, dass sie aufgrund ihrer Noten abgelehnt wird und hoffte, so eine Chance auf das Praktikum zu bekommen.",
+     "wendung": "Lea gesteht, die Bewerbung gefälscht zu haben, nachdem sie eine Zusage erhalten hat.",
+     "offene_fragen": [
+      "Warum hat Lea gedacht, dass niemand den Betrug bemerken würde?",
+      "Wie hat Lea Mias Nummer bekommen, und warum haben 'fast alle' Mias Nummer?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt, dass sich jemand als sie für ein Praktikum beworben hat und Ablehnungen erhält. Lea gesteht, dies getan zu haben, um selbst eine Chance zu bekommen. Die Freundinnen lösen die Situation, indem Mia sich entschuldigt und Lea verspricht, ehrlich zu sein.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Digga, check mal mein Handy.\" durch eine natürlichere Formulierung, die zum Charakter von Mia passt. Vermeide übertriebenen Slang.",
+     "Zeile 5: Entferne die Zeile \"Vielleicht war's ein Versehen? So'n Forum ist doch voll unübersichtlich.\" Sie fügt nichts zur Handlung hinzu.",
+     "Zeile 9: Baue die Spannung langsam auf. Lass Nex subtile Hinweise auf Leas Schuld geben, bevor er sie direkt konfrontiert.",
+     "Zeile 12: Überarbeite Leas Rechtfertigung. Gib ihr einen glaubwürdigeren Grund, warum sie es Mia nicht früher gesagt hat, der ihre Persönlichkeit widerspiegelt.",
+     "Zeile 15: Reduziere Mias Reaktion. Lass sie besorgter sein, aber vermeide die Übertreibung des Hasses.",
+     "Zeile 21: Entwickle ein realistischeres und konsequenteres Ende. Lass Lea für ihre Taten Verantwortung übernehmen und Mia eine Möglichkeit geben, ihre Reputation wiederherzustellen. Zeige die langfristigen Folgen des Vorfalls."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 566.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.95",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.8"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Ich hab deine Nummer genommen, Mia.",
+    "kriterium": "konflikt",
+    "problem": "Leas Geständnis kommt zu spät und könnte die Spannung besser aufbauen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Und was, wenn sie mich jetzt alle hassen? Ich kriege keine Nachrichten mehr!",
+    "kriterium": "dialog",
+    "problem": "Mias Dialog wirkt übertrieben und passt nicht zu ihrer sonstigen Charakterisierung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Okay, Leute. Mia, entschuldige dich bei denen, die sauer sind. Lea, versprich, ehrlich zu sein. Und nächstes Mal einfach fragen, Leute!",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu einfach und löscht den Konflikt nicht ausreichend auf.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, check mal mein Handy.",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich. Es klingt, als hätte jemand versucht, 'cool' zu klingen, anstatt einen authentischen Teenager zu schreiben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "So'n Forum ist doch voll unübersichtlich.",
+    "Kriterium": "logik",
+    "problem": "Diese Aussage ist irrelevant und lenkt von der eigentlichen Problematik ab. Sie erklärt nicht, warum Lea dachte, sie könnte unentdeckt bleiben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Hast du was damit zu tun?",
+    "Kriterium": "konflikt",
+    "problem": "Nex' Frage wirkt abrupt und wenig überzeugend. Es fehlt eine Steigerung der Spannung und eine subtilere Andeutung von Leas Schuld.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ich wollte es dir sagen, echt.",
+    "Kriterium": "figuren",
+    "problem": "Diese Aussage ist unglaubwürdig. Lea hat die Situation absichtlich verschlimmert und hätte die Möglichkeit gehabt, es Mia früher zu sagen. Die Rechtfertigung wirkt schwach.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Und was, wenn sie mich jetzt alle hassen?",
+    "Kriterium": "dialog",
+    "problem": "Mias Reaktion wirkt übertrieben. Es ist unwahrscheinlich, dass sie von allen gehasst wird, nur weil jemand sich fälschlicherweise als sie beworben hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Okay, Leute. Mia, entschuldige dich bei denen...",
+    "Kriterium": "ende",
+    "problem": "Die Lösung ist zu einfach und unbefriedigend. Es fehlt eine Konsequenz für Leas Handlungen und eine tiefere Auseinandersetzung mit den Folgen des Betrugs.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia erhält komische Nachrichten bezüglich eines Praktikums, stellt fest, dass sich jemand als sie beworben hat und wird von den Praktikumsanbietern abgewiesen.",
+   "wer_ist_verantwortlich": "Lea hat sich als Mia für das Praktikum beworben.",
+   "motiv": "Lea wollte verhindern, dass sie aufgrund ihrer Noten abgelehnt wird und hoffte, so eine Chance auf das Praktikum zu bekommen.",
+   "wendung": "Lea gesteht, die Bewerbung gefälscht zu haben, nachdem sie eine Zusage erhalten hat.",
+   "offene_fragen": [
+    "Warum hat Lea gedacht, dass niemand den Betrug bemerken würde?",
+    "Wie hat Lea Mias Nummer bekommen, und warum haben 'fast alle' Mias Nummer?"
+   ]
+  },
+  "zusammenfassung": "Mia entdeckt, dass sich jemand als sie für ein Praktikum beworben hat und Ablehnungen erhält. Lea gesteht, dies getan zu haben, um selbst eine Chance zu bekommen. Die Freundinnen lösen die Situation, indem Mia sich entschuldigt und Lea verspricht, ehrlich zu sein.",
+  "anweisungen": [
+   "Verstärken Sie den Konflikt zwischen Mia und Lea, indem Sie Mias Reaktionen detaillierter beschreiben.",
+   "Zeigen Sie, wie Lea mit ihrem schlechten Gewissen kämpft, bevor sie gesteht.",
+   "Entwickeln Sie das Ende, um sicherzustellen, dass der Konflikt vollständig gelöst wird und die Charaktere Wachstum zeigen.",
+   "Zeile 2: Ersetze \"Digga, check mal mein Handy.\" durch eine natürlichere Formulierung, die zum Charakter von Mia passt. Vermeide übertriebenen Slang.",
+   "Zeile 5: Entferne die Zeile \"Vielleicht war's ein Versehen? So'n Forum ist doch voll unübersichtlich.\" Sie fügt nichts zur Handlung hinzu.",
+   "Zeile 9: Baue die Spannung langsam auf. Lass Nex subtile Hinweise auf Leas Schuld geben, bevor er sie direkt konfrontiert.",
+   "Zeile 12: Überarbeite Leas Rechtfertigung. Gib ihr einen glaubwürdigeren Grund, warum sie es Mia nicht früher gesagt hat, der ihre Persönlichkeit widerspiegelt.",
+   "Zeile 15: Reduziere Mias Reaktion. Lass sie besorgter sein, aber vermeide die Übertreibung des Hasses.",
+   "Zeile 21: Entwickle ein realistischeres und konsequenteres Ende. Lass Lea für ihre Taten Verantwortung übernehmen und Mia eine Möglichkeit geben, ihre Reputation wiederherzustellen. Zeige die langfristigen Folgen des Vorfalls."
+  ]
+ },
+ "werkstatt_lauf": "22"
+}
