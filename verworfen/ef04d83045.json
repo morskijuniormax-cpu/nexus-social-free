@@ -1,0 +1,706 @@
+{
+ "saetze": [
+  "Yo, Nex, hast du meinen USB-Stick geklaut?",
+  "Digga, der war in deinem Spind! Was hast du da zu suchen?",
+  "Bruder, ich war das nicht! Warum sollte ich den klauen?",
+  "Ich hab den Stick heute Morgen in der Klasse gefunden, nicht in deinem Spind.",
+  "Der Stick war in einem durchsichtigen Gehäuse, so was hat doch kein Schüler.",
+  "Chill mal, Leute. Wir müssen zusammenhalten.",
+  "Zusammenhalten? Du hast doch was zu verbergen!",
+  "Ich? Nein, ich... ich weiß nichts von einem Stick.",
+  "Die Stimmung ist zum Zerreißen gespannt.",
+  "Jeder von uns hat was zu verlieren. Lass uns erstmal nachdenken.",
+  "Nachdenken? Nex hat den Stick! Er muss was dagegen in der Hand haben!",
+  "Das ist doch Quatsch! Ich war das nicht!",
+  "Alter, wir haben uns wegen eines Lehrer-USB-Sticks fast zerlegt.",
+  "Digga, ich schwöre, ich war das nicht. Wir müssen den Stick finden.",
+  "Safe. Lass uns zusammen nachsehen.",
+  "Warum sollten wir Nex trauen? Er hat doch was zu verbergen.",
+  "Ich? Nein, Bruder! Ich hab keine Ahnung, was auf dem Stick ist.",
+  "Wir müssen alle Beweise sammeln, bevor wir Schlussfolgerungen ziehen.",
+  "Beweise? Nex hat den Stick! Das ist Beweis genug!",
+  "Ich hab den Stick nicht! Warum glaubst du mir nicht?",
+  "Chill. Wir müssen logisch vorgehen.",
+  "Logisch? Nex lügt doch! Er will uns alle erpressen!",
+  "Das ist doch Quatsch! Ich will niemanden erpressen!",
+  "Jonas, beruhige dich. Nex, hast du wirklich keine Ahnung, was auf dem Stick ist?",
+  "Nein, ich schwöre. Ich will nur die Wahrheit herausfinden.",
+  "Die Wahrheit? Nex lügt doch! Er hat den Stick!",
+  "Und wer hat den Stick wirklich geklaut?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "erzaehler",
+  "can",
+  "jonas",
+  "nex",
+  "nex",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "nex",
+  "jonas",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "nervös",
+  "wütend",
+  "nervös",
+  "neutral",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "überrascht",
+  "nervös",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "nervös",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "nervös",
+  "wütend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "USB-Stick",
+  "Clique",
+  "Schulhof",
+  "Klassenzimmer",
+  "Verdacht",
+  "Missverständnis",
+  "Lehrer",
+  "Chaos"
+ ],
+ "hashtags": [
+  "#Nexus",
+  "#USBStick",
+  "#Clique",
+  "#Missverständnis",
+  "#Schulhof",
+  "#Klassenzimmer",
+  "#Chaos",
+  "#TikTok"
+ ],
+ "titel": "USB-Stick Chaos in der Clique",
+ "stimmung": "lustig",
+ "beschreibung": "Nex, Can und Jonas geraten in einen heftigen Streit um einen USB-Stick. Doch am Ende stellt sich alles anders heraus als gedacht.",
+ "pruef_fehler": [],
+ "woerter": 263,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "jonas"
+ ],
+ "idee": "Can findet einen USB-Stick mit geheimen Dateien, die alle in der Clique belasten, und jeder denkt, der andere hat ihn geklaut, bis sich herausstellt, dass ihr Lehrer ihn verloren hat.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Herr Bergmann hat den USB-Stick in der Schule verloren, weil er damit heimlich persönliche Daten verwaltete und sie nicht mit seinem privaten Laptop synchronisieren wollte.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und die Clique retten, verbirgt aber seine Angst, dass jemand etwas gegen ihn in der Hand hat.\n- Can: Will den USB-Stick sicher verwahren, bis der Besitzer gefunden ist, verbirgt aber, dass er weiß, was auf dem Stick ist.\n- Jonas: Will den Stick für sich behalten, um die anderen zu erpressen, verbirgt aber, dass er gar nicht weiß, was darauf ist.\n\nHOOK: \"Yo, Nex, hast du meinen USB-Stick geklaut?\"\n\nKONFLIKT: Nex will beweisen, dass er unschuldig ist und die Clique wieder vereinen. Persönlich steht seine Reputation und das Vertrauen der Freunde auf dem Spiel.\n\nHINWEISE:\n1. Can sagt: \"Ich hab den Stick heute Morgen in der Klasse gefunden, nicht in deinem Spind.\"\n2. Jonas meint: \"Der Stick war in einem durchsichtigen Gehäuse, so was hat doch kein Schüler.\"\n\nFALSCHE_FAEHRTE: Jonas wird zuerst verdächtigt, weil er immer wieder abwesend wirkt und den Stick verstecken will.\n\nESKALATION: Die Freunde beschuldigen sich gegenseitig, der Stick wird versteckt, die Stimmung kippt.\n\nWENDUNG: Herr Bergmann betritt den Raum und fragt nach seinem verlorenen USB-Stick.\n\nAUFLOESUNG: Herr Bergmann erklärt: \"Ich habe den Stick heute Morgen in der Klasse verloren. Ich wollte ihn nicht mit meinem privaten Laptop synchronisieren.\"\n\nENDE: Nex lacht und sagt: \"Alter, wir haben uns wegen eines Lehrer-USB-Sticks fast zerlegt.\"\n\nSTIMMUNG: lustig\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 996.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 79.9,
+  "plan_s": 226.6,
+  "dialog_s": 293.9,
+  "lektorat_s": 253.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ef04d83045",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.95,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Nex hat den Stick! Er muss was dagegen in der Hand haben!",
+     "kriterium": "logik",
+     "problem": "Jonas' Schlussfolgerung ist unbegründet und basiert nur auf seinem Misstrauen gegenüber Nex.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Beweise? Nex hat den Stick! Das ist Beweis genug!",
+     "kriterium": "logik",
+     "problem": "Jonas' Argumentation ist unlogisch, da der Besitz des Sticks nicht automatisch ein Beweis für eine Schuld ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Die Wahrheit? Nex lügt doch! Er hat den Stick!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Dialoge wiederholen sich und bringen die Handlung nicht weiter.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein USB-Stick wurde geklaut und Nex wird verdächtigt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat den Stick wirklich geklaut?",
+     "Was ist auf dem Stick?",
+     "Was hat Jonas zu verbergen?"
+    ]
+   },
+   "zusammenfassung": "Ein USB-Stick wird vermisst, Nex wird verdächtigt, Jonas ist wütend und misstrauisch, Can versucht zu vermitteln, Nex will die Wahrheit herausfinden.",
+   "anweisungen": [
+    "Entscheide, wer den Stick wirklich geklaut hat und füge Hinweise ein, die die Zuschauer finden können.",
+    "Entwickle Jonas' Motiv für sein Misstrauen gegenüber Nex, um seine Handlungen glaubwürdiger zu machen.",
+    "Variiere Jonas' Dialoge, um sie interessanter und weniger wiederholend zu gestalten.",
+    "Füge mehr Interaktionen zwischen den Figuren ein, um den Konflikt zu vertiefen.",
+    "Entscheide, was auf dem Stick ist und wie es zur Geschichte beiträgt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 206.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 3
+   },
+   "gesamt": 3.68,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, der war in deinem Spind!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und repetitiv. Die Verwendung von 'Digga' ist übertrieben und wirkt erzwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Der Stick war in einem durchsichtigen Gehäuse,",
+     "kriterium": "logik",
+     "problem": "Die Information über das durchsichtige Gehäuse ist irrelevant und lenkt von der eigentlichen Handlung ab. Sie wirkt wie eine unnötige Detailbeschreibung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Chill mal, Leute. Wir müssen zusammenhalten.",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage wirkt unpassend angesichts der Vorwürfe. Es widerspricht seinem Charakter, der als impulsiv und mutig beschrieben wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Nex hat den Stick! Er muss was dagegen in der Hand haben!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage ist übertrieben und unlogisch. Es ist eine unbegründete Unterstellung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Warum sollten wir Nex trauen?",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt ist repetitiv und es fehlt an Tiefe. Die wiederholten Vorwürfe und Verteidigungsreden machen die Geschichte langweilig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Beweise? Nex hat den Stick! Das ist Beweis genug!",
+     "kriterium": "logik",
+     "problem": "Jonas' Schlussfolgerung ist unlogisch. Der Besitz des Sticks ist kein Beweis für den Diebstahl.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Nex lügt doch! Er will uns alle erpressen!",
+     "kriterium": "figuren",
+     "problem": "Jonas' Unterstellung der Erpressung kommt ohne Vorwarnung und ist unplausibel. Es ist eine unnötige Eskalation des Konflikts.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Die Wahrheit? Nex lügt doch! Er hat den Stick!",
+     "kriterium": "straffheit",
+     "problem": "Die wiederholte Behauptung, Nex würde lügen, ist redundant und verlangsamt die Handlung.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein USB-Stick ist verschwunden.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat den Stick wirklich gestohlen?",
+     "Was befindet sich auf dem Stick?",
+     "Warum wird Nex verdächtigt?"
+    ]
+   },
+   "zusammenfassung": "Ein USB-Stick ist verschwunden, und Nex wird fälschlicherweise beschuldigt, ihn gestohlen zu haben. Während die Gruppe nach dem Stick sucht, verdächtigt Jonas Nex immer wieder, was zu Spannungen führt. Die Geschichte endet mit der Frage, wer den Stick wirklich gestohlen hat.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger stereotyp zu gestalten. Vermeide übermäßige Slang-Ausdrücke.",
+    "Zeile 5: Entferne die Information über das durchsichtige Gehäuse, da sie keinen Mehrwert für die Geschichte bietet.",
+    "Zeile 6: Passe Nex' Aussage an, um sie mit seinem impulsiven Charakter in Einklang zu bringen. Zum Beispiel: 'Was soll der Quatsch? Wir müssen klären, was hier los ist!'",
+    "Zeile 19: Ersetze Jonas' unlogische Schlussfolgerung durch eine plausiblere Begründung für seinen Verdacht.",
+    "Zeile 22: Entferne die unbegründete Unterstellung der Erpressung, da sie die Geschichte unnötig kompliziert.",
+    "Füge eine Wendung hinzu, indem du einen anderen Charakter als den tatsächlichen Dieb enthüllst. Dies würde die Geschichte überraschender und interessanter machen.",
+    "Überarbeite das Ende, um eine klare Auflösung des Konflikts zu bieten und die Motivation des Diebes zu enthüllen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 380.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 2.5,
+   "ende": 4.0,
+   "straffheit": 4.0
+  },
+  "gesamt": 4.32,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.95,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Nex hat den Stick! Er muss was dagegen in der Hand haben!",
+      "kriterium": "logik",
+      "problem": "Jonas' Schlussfolgerung ist unbegründet und basiert nur auf seinem Misstrauen gegenüber Nex.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Beweise? Nex hat den Stick! Das ist Beweis genug!",
+      "kriterium": "logik",
+      "problem": "Jonas' Argumentation ist unlogisch, da der Besitz des Sticks nicht automatisch ein Beweis für eine Schuld ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Die Wahrheit? Nex lügt doch! Er hat den Stick!",
+      "kriterium": "dialog",
+      "problem": "Jonas' Dialoge wiederholen sich und bringen die Handlung nicht weiter.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein USB-Stick wurde geklaut und Nex wird verdächtigt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat den Stick wirklich geklaut?",
+      "Was ist auf dem Stick?",
+      "Was hat Jonas zu verbergen?"
+     ]
+    },
+    "zusammenfassung": "Ein USB-Stick wird vermisst, Nex wird verdächtigt, Jonas ist wütend und misstrauisch, Can versucht zu vermitteln, Nex will die Wahrheit herausfinden.",
+    "anweisungen": [
+     "Entscheide, wer den Stick wirklich geklaut hat und füge Hinweise ein, die die Zuschauer finden können.",
+     "Entwickle Jonas' Motiv für sein Misstrauen gegenüber Nex, um seine Handlungen glaubwürdiger zu machen.",
+     "Variiere Jonas' Dialoge, um sie interessanter und weniger wiederholend zu gestalten.",
+     "Füge mehr Interaktionen zwischen den Figuren ein, um den Konflikt zu vertiefen.",
+     "Entscheide, was auf dem Stick ist und wie es zur Geschichte beiträgt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 206.9
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 3
+    },
+    "gesamt": 3.68,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, der war in deinem Spind!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und repetitiv. Die Verwendung von 'Digga' ist übertrieben und wirkt erzwungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Der Stick war in einem durchsichtigen Gehäuse,",
+      "kriterium": "logik",
+      "problem": "Die Information über das durchsichtige Gehäuse ist irrelevant und lenkt von der eigentlichen Handlung ab. Sie wirkt wie eine unnötige Detailbeschreibung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Chill mal, Leute. Wir müssen zusammenhalten.",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage wirkt unpassend angesichts der Vorwürfe. Es widerspricht seinem Charakter, der als impulsiv und mutig beschrieben wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Nex hat den Stick! Er muss was dagegen in der Hand haben!",
+      "kriterium": "dialog",
+      "problem": "Jonas' Aussage ist übertrieben und unlogisch. Es ist eine unbegründete Unterstellung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Warum sollten wir Nex trauen?",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt ist repetitiv und es fehlt an Tiefe. Die wiederholten Vorwürfe und Verteidigungsreden machen die Geschichte langweilig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Beweise? Nex hat den Stick! Das ist Beweis genug!",
+      "kriterium": "logik",
+      "problem": "Jonas' Schlussfolgerung ist unlogisch. Der Besitz des Sticks ist kein Beweis für den Diebstahl.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Nex lügt doch! Er will uns alle erpressen!",
+      "kriterium": "figuren",
+      "problem": "Jonas' Unterstellung der Erpressung kommt ohne Vorwarnung und ist unplausibel. Es ist eine unnötige Eskalation des Konflikts.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Die Wahrheit? Nex lügt doch! Er hat den Stick!",
+      "kriterium": "straffheit",
+      "problem": "Die wiederholte Behauptung, Nex würde lügen, ist redundant und verlangsamt die Handlung.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein USB-Stick ist verschwunden.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat den Stick wirklich gestohlen?",
+      "Was befindet sich auf dem Stick?",
+      "Warum wird Nex verdächtigt?"
+     ]
+    },
+    "zusammenfassung": "Ein USB-Stick ist verschwunden, und Nex wird fälschlicherweise beschuldigt, ihn gestohlen zu haben. Während die Gruppe nach dem Stick sucht, verdächtigt Jonas Nex immer wieder, was zu Spannungen führt. Die Geschichte endet mit der Frage, wer den Stick wirklich gestohlen hat.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger stereotyp zu gestalten. Vermeide übermäßige Slang-Ausdrücke.",
+     "Zeile 5: Entferne die Information über das durchsichtige Gehäuse, da sie keinen Mehrwert für die Geschichte bietet.",
+     "Zeile 6: Passe Nex' Aussage an, um sie mit seinem impulsiven Charakter in Einklang zu bringen. Zum Beispiel: 'Was soll der Quatsch? Wir müssen klären, was hier los ist!'",
+     "Zeile 19: Ersetze Jonas' unlogische Schlussfolgerung durch eine plausiblere Begründung für seinen Verdacht.",
+     "Zeile 22: Entferne die unbegründete Unterstellung der Erpressung, da sie die Geschichte unnötig kompliziert.",
+     "Füge eine Wendung hinzu, indem du einen anderen Charakter als den tatsächlichen Dieb enthüllst. Dies würde die Geschichte überraschender und interessanter machen.",
+     "Überarbeite das Ende, um eine klare Auflösung des Konflikts zu bieten und die Motivation des Diebes zu enthüllen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 380.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.95",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.68",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich war das“, „war das nicht“, „hat den stick“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Nex hat den Stick! Er muss was dagegen in der Hand haben!",
+    "kriterium": "logik",
+    "problem": "Jonas' Schlussfolgerung ist unbegründet und basiert nur auf seinem Misstrauen gegenüber Nex.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Beweise? Nex hat den Stick! Das ist Beweis genug!",
+    "kriterium": "logik",
+    "problem": "Jonas' Argumentation ist unlogisch, da der Besitz des Sticks nicht automatisch ein Beweis für eine Schuld ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Die Wahrheit? Nex lügt doch! Er hat den Stick!",
+    "kriterium": "dialog",
+    "problem": "Jonas' Dialoge wiederholen sich und bringen die Handlung nicht weiter.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, der war in deinem Spind!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und repetitiv. Die Verwendung von 'Digga' ist übertrieben und wirkt erzwungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Der Stick war in einem durchsichtigen Gehäuse,",
+    "kriterium": "logik",
+    "problem": "Die Information über das durchsichtige Gehäuse ist irrelevant und lenkt von der eigentlichen Handlung ab. Sie wirkt wie eine unnötige Detailbeschreibung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Chill mal, Leute. Wir müssen zusammenhalten.",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage wirkt unpassend angesichts der Vorwürfe. Es widerspricht seinem Charakter, der als impulsiv und mutig beschrieben wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Nex hat den Stick! Er muss was dagegen in der Hand haben!",
+    "kriterium": "dialog",
+    "problem": "Jonas' Aussage ist übertrieben und unlogisch. Es ist eine unbegründete Unterstellung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Warum sollten wir Nex trauen?",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt ist repetitiv und es fehlt an Tiefe. Die wiederholten Vorwürfe und Verteidigungsreden machen die Geschichte langweilig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Beweise? Nex hat den Stick! Das ist Beweis genug!",
+    "kriterium": "logik",
+    "problem": "Jonas' Schlussfolgerung ist unlogisch. Der Besitz des Sticks ist kein Beweis für den Diebstahl.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Nex lügt doch! Er will uns alle erpressen!",
+    "kriterium": "figuren",
+    "problem": "Jonas' Unterstellung der Erpressung kommt ohne Vorwarnung und ist unplausibel. Es ist eine unnötige Eskalation des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Die Wahrheit? Nex lügt doch! Er hat den Stick!",
+    "kriterium": "straffheit",
+    "problem": "Die wiederholte Behauptung, Nex würde lügen, ist redundant und verlangsamt die Handlung.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein USB-Stick ist verschwunden.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat den Stick wirklich gestohlen?",
+    "Was befindet sich auf dem Stick?",
+    "Warum wird Nex verdächtigt?"
+   ]
+  },
+  "zusammenfassung": "Ein USB-Stick ist verschwunden, und Nex wird fälschlicherweise beschuldigt, ihn gestohlen zu haben. Während die Gruppe nach dem Stick sucht, verdächtigt Jonas Nex immer wieder, was zu Spannungen führt. Die Geschichte endet mit der Frage, wer den Stick wirklich gestohlen hat.",
+  "anweisungen": [
+   "Entscheide, wer den Stick wirklich geklaut hat und füge Hinweise ein, die die Zuschauer finden können.",
+   "Entwickle Jonas' Motiv für sein Misstrauen gegenüber Nex, um seine Handlungen glaubwürdiger zu machen.",
+   "Variiere Jonas' Dialoge, um sie interessanter und weniger wiederholend zu gestalten.",
+   "Füge mehr Interaktionen zwischen den Figuren ein, um den Konflikt zu vertiefen.",
+   "Entscheide, was auf dem Stick ist und wie es zur Geschichte beiträgt.",
+   "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger stereotyp zu gestalten. Vermeide übermäßige Slang-Ausdrücke.",
+   "Zeile 5: Entferne die Information über das durchsichtige Gehäuse, da sie keinen Mehrwert für die Geschichte bietet.",
+   "Zeile 6: Passe Nex' Aussage an, um sie mit seinem impulsiven Charakter in Einklang zu bringen. Zum Beispiel: 'Was soll der Quatsch? Wir müssen klären, was hier los ist!'",
+   "Zeile 19: Ersetze Jonas' unlogische Schlussfolgerung durch eine plausiblere Begründung für seinen Verdacht.",
+   "Zeile 22: Entferne die unbegründete Unterstellung der Erpressung, da sie die Geschichte unnötig kompliziert.",
+   "Füge eine Wendung hinzu, indem du einen anderen Charakter als den tatsächlichen Dieb enthüllst. Dies würde die Geschichte überraschender und interessanter machen.",
+   "Überarbeite das Ende, um eine klare Auflösung des Konflikts zu bieten und die Motivation des Diebes zu enthüllen."
+  ]
+ },
+ "werkstatt_lauf": "23"
+}

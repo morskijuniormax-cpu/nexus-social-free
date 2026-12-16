@@ -1,0 +1,706 @@
+{
+ "saetze": [
+  "Mein TikTok-Account wurde gehackt – oder etwa nicht?",
+  "Digga, check das! Meine Videos sind weg!",
+  "Alle? Jedes einzelne?",
+  "Jo! Und ratet mal, wer sie jetzt postet?",
+  "Chill. Wer könnte das sein?",
+  "Ich wette, das ist Tim! Der hat schon mal so einen Scheiß abgezogen.",
+  "Ehrlich jetzt? Tim? Bist du sicher?",
+  "Safe. Aber lass uns erst Beweise finden.",
+  "Warte, Nex. Die Videos kommen immer online, wenn du nicht da bist.",
+  "Was? Das ist ja krank!",
+  "Bruder, hör zu. Die Spenden gehen an eine unbekannte Organisation.",
+  "Oh mein Gott, Nex! Ich hab was auf Lenas Schwestern Handy gesehen!",
+  "Was? Was steht da?",
+  "Die Spenden sind für Mamas Behandlung. Sie darf es nicht wissen.",
+  "Wallah, das gibt's doch nicht...",
+  "Lena, deine Schwester hat die Videos geklaut, um Geld für eine Überraschungsparty für eure Mutter zu sammeln. Sie ist krank und braucht die Spenden für ihre Behandlung.",
+  "Ich... ich wusste nicht, dass Mama krank ist.",
+  "Ich geh jetzt zu Tim und mach ihm die Hölle heiß!",
+  "Bruder, warte. Das könnte ein Fehler sein.",
+  "Nex, bitte! Lass uns erst mit deiner Schwester reden.",
+  "Nein, Mia! Der muss bezahlen für das, was er getan hat!",
+  "Chill, Nex. Denk mal nach. Was, wenn es doch nicht Tim ist?",
+  "Genau! Wir müssen sicher sein, bevor wir jemanden beschuldigen.",
+  "Und wenn nicht? Wenn es doch Tim ist?",
+  "Dann werden wir das klären. Aber jetzt lass uns erst mal mit deiner Schwester sprechen.",
+  "Bitte, Nex. Für deine Mutter.",
+  "Wer hätte gedacht, dass die Wahrheit so schmerzt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "nex",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "sanft",
+  "traurig",
+  "sanft",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "sanft",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "TikTok",
+  "gehackt",
+  "Schwester",
+  "Spenden",
+  "Überraschungsparty",
+  "krank",
+  "Mama",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#TikTok",
+  "#Familie",
+  "#Wahrheit",
+  "#Überraschung",
+  "#Zusammenhalt",
+  "#NEXUS"
+ ],
+ "titel": "Wer klaut Lenas Videos?",
+ "stimmung": "emotional",
+ "beschreibung": "Nex entdeckt, dass ihre TikTok-Videos gestohlen wurden. Die Suche nach dem Dieb führt zu einer überraschenden Enthüllung über ihre Familie. Eine emotionale Geschichte über Wahrheit und Zusammenhalt.",
+ "pruef_fehler": [],
+ "woerter": 251,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Lena entdeckt, dass jemand ihre selbstgemachten Videos klaut und sie als eigene unter einem neuen Account hochlädt, doch dann stellt sich heraus, dass es ihre Schwester war, die damit Spenden für ein geheimes Projekt sammelte.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: <Lenas Schwester klaut die Videos, um Spenden für eine Überraschungsparty für ihre kranke Mutter zu sammeln, von der Lena nichts wusste.>\n\nMOTIVE: <Nex will den Dieb stoppen und Rache üben. Mia will herausfinden, warum jemand das tut. Can will die Gruppe zusammenhalten und eine friedliche Lösung finden. Lenas Schwester will ihre Mutter überraschen und braucht dafür Geld.>\n\nHOOK: <\"Mein TikTok-Account wurde gehackt – oder etwa nicht?\">>\n\nKONFLIKT: <Nex will den Dieb zur Rede stellen und ihre Videos zurückfordern. Mia will verstehen, warum jemand das tut. Can will verhindern, dass Nex etwas Unüberlegtes tut.>\n\nHINWEISE: <1. Mia bemerkt, dass die Videos immer dann hochgeladen werden, wenn Lena nicht online ist. 2. Can fällt auf, dass die Spenden an eine unbekannte Organisation gehen.>\n\nFALSCHE_FAEHRTE: <Nex verdächtigt zuerst einen Mitschüler, der schon einmal Videos geklaut hat, weil er bekannt dafür ist, Aufmerksamkeit zu suchen.>\n\nESKALATION: <Nex konfrontiert den Mitschüler öffentlich, aber er streitet alles ab. Die Situation eskaliert, als Nex droht, die Polizei zu rufen.>\n\nWENDUNG: <Mia entdeckt zufällig eine Nachricht auf Lenas Schwestern Handy, in der es um die Spenden und die Überraschungsparty geht.>\n\nAUFLOESUNG: <Mia sagt: \"Lena, deine Schwester hat die Videos geklaut, um Geld für eine Überraschungsparty für eure Mutter zu sammeln. Sie ist krank und braucht die Spenden für ihre Behandlung.\">\n\nENDE: <Nex ist sprachlos und entschuldigt sich bei ihrer Schwester. Lena ist gerührt und beschließt, die Party zu organisieren.>\n\nSTIMMUNG: <emotional>\n\nORTE: <wohnzimmer, jugendzimmer>",
+ "versuch": 1,
+ "dauer_s": 1631.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 146.3,
+  "plan_s": 349.3,
+  "dialog_s": 540.1,
+  "lektorat_s": 416.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "97d6a3830f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.54,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „lass uns erst“",
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „lass uns erst“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mein TikTok-Account wurde gehackt – oder etwa nicht?",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Warte, Nex. Die Videos kommen immer online, wenn du nicht da bist.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Mia darauf kommt, dass die Videos immer hochgeladen werden, wenn Nex nicht da ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Und wenn nicht? Wenn es doch Tim ist?",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Nex und Tim wird nicht weiter vertieft und bleibt unklar.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex' TikTok-Account wurde gehackt und seine Videos werden ohne sein Wissen hochgeladen.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat den Account gehackt?",
+     "Was ist das Motiv hinter dem Hacken des Accounts?"
+    ]
+   },
+   "zusammenfassung": "Nex' TikTok-Account wurde gehackt und seine Videos werden ohne sein Wissen hochgeladen. Er verdächtigt seinen Freund Tim, aber es stellt sich heraus, dass seine Schwester die Videos geklaut hat, um Geld für ihre kranke Mutter zu sammeln.",
+   "anweisungen": [
+    "In der Einleitung sollte eine Spannung oder Neugierde geweckt werden.",
+    "Die Logik dahinter, wie Mia darauf kommt, dass die Videos immer hochgeladen werden, wenn Nex nicht da ist, sollte klarer gemacht werden.",
+    "Der Konflikt zwischen Nex und Tim sollte weiter vertieft werden.",
+    "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+    "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 343.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 4
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „lass uns erst“",
+    "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „lass uns erst“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, check das! Meine Videos",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' ist überstrapaziert.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich wette, das ist Tim!",
+     "Kriterium": "logik",
+     "Problem": "Nex springt zu schnell zu einer Beschuldigung, ohne Beweise. Das wirkt unlogisch für einen Charakter, der 'mutig' und 'witzig' sein soll.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Warte, Nex. Die Videos kommen",
+     "Kriterium": "logik",
+     "Problem": "Mias Beobachtung ist zwar wichtig, aber die Formulierung ist unklar. Warum kommen die Videos nur, wenn Nex nicht da ist? Das sollte expliziter sein.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich hab was auf Lenas Schwestern",
+     "Kriterium": "straffheit",
+     "Problem": "Die Formulierung ist holprig und unnötig kompliziert. 'auf Lenas Schwestern Handy' ist unidiomatisch.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Ich geh jetzt zu Tim und mach",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Reaktion nach der Enthüllung ist übertrieben. Er springt sofort zurück zu Wut, obwohl er gerade erfahren hat, dass es um eine kranke Mutter geht. Das widerspricht seinem 'großen Herzen'.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Nein, Mia! Der muss bezahlen",
+     "Kriterium": "konflikt",
+     "Problem": "Nex' Reaktion ist unpassend und eskaliert die Situation unnötig. Es fehlt eine angemessene Reaktion auf die sensible Situation.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und wenn nicht? Wenn es doch",
+     "Kriterium": "straffheit",
+     "Problem": "Die Frage ist unnötig und wiederholt die vorherige Diskussion. Sie trägt nicht zur Handlung bei.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex' TikTok-Videos werden gestohlen und durch andere ersetzt.",
+    "wer_ist_verantwortlich": "Lena's Schwester",
+    "motiv": "Geld für die medizinische Behandlung der Mutter zu sammeln.",
+    "wendung": "Die Videos wurden nicht von Tim, sondern von Lenas Schwester gestohlen, um Geld für die Mutter zu sammeln.",
+    "offene_fragen": [
+     "Warum hat Lena's Schwester die Videos Nex's benutzt und nicht eigene?",
+     "Wie genau ist Lena's Schwester vorgegangen, um die Videos zu stehlen und zu posten?",
+     "Wie geht es jetzt mit der Mutter weiter und wie wird die Situation mit Tim gelöst?"
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass seine TikTok-Videos verschwunden sind und jemand sie anstelle von ihm postet. Zuerst verdächtigt er seinen Rivalen Tim, doch Mia bringt die Wahrheit ans Licht: Lenas Schwester hat die Videos gestohlen, um Geld für die medizinische Behandlung ihrer kranken Mutter zu sammeln. Nex muss seine Wut überwinden und stattdessen mit seiner Schwester sprechen, um die Situation zu klären.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, check das!' durch eine natürlichere Formulierung, z.B. 'Boah, schau mal was passiert ist!'",
+    "Zeile 6: Lass Nex zunächst vorsichtiger sein. Er könnte sagen: 'Ich hab ein ungutes Gefühl, könnte Tim sein, aber wir brauchen Beweise.'",
+    "Zeile 9: Formuliere Mias Beobachtung klarer: 'Warte, Nex. Die Videos kommen immer dann online, wenn du nicht da bist. Das ist komisch.'",
+    "Zeile 12: Vereinfache die Formulierung: 'Ich hab etwas auf Lenas Schwestern Handy gefunden.'",
+    "Zeile 18: Lass Nex zunächst überrascht und besorgt reagieren, bevor er wütend wird. Zum Beispiel: 'Was? Das ist ja schrecklich! Wie soll das jetzt weitergehen?'",
+    "Zeile 21: Lass Mia Nex' Wut eindämmen und ihn an die Situation erinnern: 'Nex, denk doch mal nach! Das ist für ihre Mutter! Wir müssen jetzt ruhig bleiben.'",
+    "Zeile 24: Streiche diese Zeile, da sie die Handlung nicht voranbringt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 541.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.5,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 4.0,
+   "wendung": 5.0,
+   "ende": 6.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.85,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 4.54,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „lass uns erst“",
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „lass uns erst“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mein TikTok-Account wurde gehackt – oder etwa nicht?",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Neugierde.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Warte, Nex. Die Videos kommen immer online, wenn du nicht da bist.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Mia darauf kommt, dass die Videos immer hochgeladen werden, wenn Nex nicht da ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Und wenn nicht? Wenn es doch Tim ist?",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Nex und Tim wird nicht weiter vertieft und bleibt unklar.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex' TikTok-Account wurde gehackt und seine Videos werden ohne sein Wissen hochgeladen.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat den Account gehackt?",
+      "Was ist das Motiv hinter dem Hacken des Accounts?"
+     ]
+    },
+    "zusammenfassung": "Nex' TikTok-Account wurde gehackt und seine Videos werden ohne sein Wissen hochgeladen. Er verdächtigt seinen Freund Tim, aber es stellt sich heraus, dass seine Schwester die Videos geklaut hat, um Geld für ihre kranke Mutter zu sammeln.",
+    "anweisungen": [
+     "In der Einleitung sollte eine Spannung oder Neugierde geweckt werden.",
+     "Die Logik dahinter, wie Mia darauf kommt, dass die Videos immer hochgeladen werden, wenn Nex nicht da ist, sollte klarer gemacht werden.",
+     "Der Konflikt zwischen Nex und Tim sollte weiter vertieft werden.",
+     "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+     "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 343.3
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 4
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „lass uns erst“",
+     "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „lass uns erst“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, check das! Meine Videos",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' ist überstrapaziert.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ich wette, das ist Tim!",
+      "Kriterium": "logik",
+      "Problem": "Nex springt zu schnell zu einer Beschuldigung, ohne Beweise. Das wirkt unlogisch für einen Charakter, der 'mutig' und 'witzig' sein soll.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Warte, Nex. Die Videos kommen",
+      "Kriterium": "logik",
+      "Problem": "Mias Beobachtung ist zwar wichtig, aber die Formulierung ist unklar. Warum kommen die Videos nur, wenn Nex nicht da ist? Das sollte expliziter sein.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ich hab was auf Lenas Schwestern",
+      "Kriterium": "straffheit",
+      "Problem": "Die Formulierung ist holprig und unnötig kompliziert. 'auf Lenas Schwestern Handy' ist unidiomatisch.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Ich geh jetzt zu Tim und mach",
+      "Kriterium": "figuren",
+      "Problem": "Nex' Reaktion nach der Enthüllung ist übertrieben. Er springt sofort zurück zu Wut, obwohl er gerade erfahren hat, dass es um eine kranke Mutter geht. Das widerspricht seinem 'großen Herzen'.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Nein, Mia! Der muss bezahlen",
+      "Kriterium": "konflikt",
+      "Problem": "Nex' Reaktion ist unpassend und eskaliert die Situation unnötig. Es fehlt eine angemessene Reaktion auf die sensible Situation.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Und wenn nicht? Wenn es doch",
+      "Kriterium": "straffheit",
+      "Problem": "Die Frage ist unnötig und wiederholt die vorherige Diskussion. Sie trägt nicht zur Handlung bei.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex' TikTok-Videos werden gestohlen und durch andere ersetzt.",
+     "wer_ist_verantwortlich": "Lena's Schwester",
+     "motiv": "Geld für die medizinische Behandlung der Mutter zu sammeln.",
+     "wendung": "Die Videos wurden nicht von Tim, sondern von Lenas Schwester gestohlen, um Geld für die Mutter zu sammeln.",
+     "offene_fragen": [
+      "Warum hat Lena's Schwester die Videos Nex's benutzt und nicht eigene?",
+      "Wie genau ist Lena's Schwester vorgegangen, um die Videos zu stehlen und zu posten?",
+      "Wie geht es jetzt mit der Mutter weiter und wie wird die Situation mit Tim gelöst?"
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass seine TikTok-Videos verschwunden sind und jemand sie anstelle von ihm postet. Zuerst verdächtigt er seinen Rivalen Tim, doch Mia bringt die Wahrheit ans Licht: Lenas Schwester hat die Videos gestohlen, um Geld für die medizinische Behandlung ihrer kranken Mutter zu sammeln. Nex muss seine Wut überwinden und stattdessen mit seiner Schwester sprechen, um die Situation zu klären.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, check das!' durch eine natürlichere Formulierung, z.B. 'Boah, schau mal was passiert ist!'",
+     "Zeile 6: Lass Nex zunächst vorsichtiger sein. Er könnte sagen: 'Ich hab ein ungutes Gefühl, könnte Tim sein, aber wir brauchen Beweise.'",
+     "Zeile 9: Formuliere Mias Beobachtung klarer: 'Warte, Nex. Die Videos kommen immer dann online, wenn du nicht da bist. Das ist komisch.'",
+     "Zeile 12: Vereinfache die Formulierung: 'Ich hab etwas auf Lenas Schwestern Handy gefunden.'",
+     "Zeile 18: Lass Nex zunächst überrascht und besorgt reagieren, bevor er wütend wird. Zum Beispiel: 'Was? Das ist ja schrecklich! Wie soll das jetzt weitergehen?'",
+     "Zeile 21: Lass Mia Nex' Wut eindämmen und ihn an die Situation erinnern: 'Nex, denk doch mal nach! Das ist für ihre Mutter! Wir müssen jetzt ruhig bleiben.'",
+     "Zeile 24: Streiche diese Zeile, da sie die Handlung nicht voranbringt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 541.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.54",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.17",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „lass uns erst“",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „lass uns erst“",
+   "dialog −1 (Code-Prüfung): „krank“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „lass uns erst“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„krank“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mein TikTok-Account wurde gehackt – oder etwa nicht?",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Neugierde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Warte, Nex. Die Videos kommen immer online, wenn du nicht da bist.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Mia darauf kommt, dass die Videos immer hochgeladen werden, wenn Nex nicht da ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Und wenn nicht? Wenn es doch Tim ist?",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Nex und Tim wird nicht weiter vertieft und bleibt unklar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, check das! Meine Videos",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' ist überstrapaziert.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ich wette, das ist Tim!",
+    "Kriterium": "logik",
+    "Problem": "Nex springt zu schnell zu einer Beschuldigung, ohne Beweise. Das wirkt unlogisch für einen Charakter, der 'mutig' und 'witzig' sein soll.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Warte, Nex. Die Videos kommen",
+    "Kriterium": "logik",
+    "Problem": "Mias Beobachtung ist zwar wichtig, aber die Formulierung ist unklar. Warum kommen die Videos nur, wenn Nex nicht da ist? Das sollte expliziter sein.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ich hab was auf Lenas Schwestern",
+    "Kriterium": "straffheit",
+    "Problem": "Die Formulierung ist holprig und unnötig kompliziert. 'auf Lenas Schwestern Handy' ist unidiomatisch.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Ich geh jetzt zu Tim und mach",
+    "Kriterium": "figuren",
+    "Problem": "Nex' Reaktion nach der Enthüllung ist übertrieben. Er springt sofort zurück zu Wut, obwohl er gerade erfahren hat, dass es um eine kranke Mutter geht. Das widerspricht seinem 'großen Herzen'.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Nein, Mia! Der muss bezahlen",
+    "Kriterium": "konflikt",
+    "Problem": "Nex' Reaktion ist unpassend und eskaliert die Situation unnötig. Es fehlt eine angemessene Reaktion auf die sensible Situation.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Und wenn nicht? Wenn es doch",
+    "Kriterium": "straffheit",
+    "Problem": "Die Frage ist unnötig und wiederholt die vorherige Diskussion. Sie trägt nicht zur Handlung bei.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex' TikTok-Videos werden gestohlen und durch andere ersetzt.",
+   "wer_ist_verantwortlich": "Lena's Schwester",
+   "motiv": "Geld für die medizinische Behandlung der Mutter zu sammeln.",
+   "wendung": "Die Videos wurden nicht von Tim, sondern von Lenas Schwester gestohlen, um Geld für die Mutter zu sammeln.",
+   "offene_fragen": [
+    "Warum hat Lena's Schwester die Videos Nex's benutzt und nicht eigene?",
+    "Wie genau ist Lena's Schwester vorgegangen, um die Videos zu stehlen und zu posten?",
+    "Wie geht es jetzt mit der Mutter weiter und wie wird die Situation mit Tim gelöst?"
+   ]
+  },
+  "zusammenfassung": "Nex entdeckt, dass seine TikTok-Videos verschwunden sind und jemand sie anstelle von ihm postet. Zuerst verdächtigt er seinen Rivalen Tim, doch Mia bringt die Wahrheit ans Licht: Lenas Schwester hat die Videos gestohlen, um Geld für die medizinische Behandlung ihrer kranken Mutter zu sammeln. Nex muss seine Wut überwinden und stattdessen mit seiner Schwester sprechen, um die Situation zu klären.",
+  "anweisungen": [
+   "In der Einleitung sollte eine Spannung oder Neugierde geweckt werden.",
+   "Die Logik dahinter, wie Mia darauf kommt, dass die Videos immer hochgeladen werden, wenn Nex nicht da ist, sollte klarer gemacht werden.",
+   "Der Konflikt zwischen Nex und Tim sollte weiter vertieft werden.",
+   "Eine überraschende Wendung sollte hinzugefügt werden, um die Geschichte interessanter zu gestalten.",
+   "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt.",
+   "Zeile 2: Ersetze 'Digga, check das!' durch eine natürlichere Formulierung, z.B. 'Boah, schau mal was passiert ist!'",
+   "Zeile 6: Lass Nex zunächst vorsichtiger sein. Er könnte sagen: 'Ich hab ein ungutes Gefühl, könnte Tim sein, aber wir brauchen Beweise.'",
+   "Zeile 9: Formuliere Mias Beobachtung klarer: 'Warte, Nex. Die Videos kommen immer dann online, wenn du nicht da bist. Das ist komisch.'",
+   "Zeile 12: Vereinfache die Formulierung: 'Ich hab etwas auf Lenas Schwestern Handy gefunden.'",
+   "Zeile 18: Lass Nex zunächst überrascht und besorgt reagieren, bevor er wütend wird. Zum Beispiel: 'Was? Das ist ja schrecklich! Wie soll das jetzt weitergehen?'",
+   "Zeile 21: Lass Mia Nex' Wut eindämmen und ihn an die Situation erinnern: 'Nex, denk doch mal nach! Das ist für ihre Mutter! Wir müssen jetzt ruhig bleiben.'",
+   "Zeile 24: Streiche diese Zeile, da sie die Handlung nicht voranbringt."
+  ]
+ },
+ "werkstatt_lauf": "23"
+}

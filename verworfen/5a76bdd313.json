@@ -1,0 +1,717 @@
+{
+ "saetze": [
+  "Sophie hat gelogen – und ich weiß warum!",
+  "Sophie, du hast letzte Woche gesagt, du warst beim Zahnarzt.",
+  "Klar, beim Zahnarzt. Mit High Heels und Make-up.",
+  "Ich habe gesehen, wie Sophie Flyer für ein Modelcasting mitgenommen hat.",
+  "Sophie, was ist los?",
+  "Sophie, ich weiß, dass du gelogen hast. Warum?",
+  "Na klar, als ob das stimmt.",
+  "Warum hast du nichts gesagt?",
+  "Ich helfe dir. Jonas, du sagst kein Wort.",
+  "Und wenn nicht?",
+  "Dann bist du dran.",
+  "Ich helfe auch. Versprochen.",
+  "Digga, Nex, du lässt dich doch nicht von so ner kleinen Lüge ausnutzen, oder?",
+  "Halt die Klappe, Jonas. Du verstehst das nicht.",
+  "Wild, dass du das für deine Mum machst. Respekt!",
+  "Ja, klar. Total heldenhaft.",
+  "Jonas, wenn du das ausplauderst, dann...",
+  "Nein, Sophie. Du bist nicht alleine. Wir sind ein Team.",
+  "Ich schwöre, ich sag nichts! Aber was können wir tun?",
+  "Ja, was? Soll ich ne Spendendose rumgehen lassen?",
+  "Das ist nicht lustig, Jonas.",
+  "Es sind keine Almosen. Es ist Hilfe unter Freunden.",
+  "Freundinnen, meinst du. Ich weiß nicht, Nex.",
+  "Ich denke, das ist eine coole Idee. Wir können alle helfen.",
+  "Peinlich? Sophie, du bist die Stärkste von uns. Und wir stehen hinter dir.",
+  "Würdest du auch so handeln? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "lea",
+  "nex",
+  "nex",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "lea",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "frech",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "frech",
+  "traurig",
+  "entschlossen",
+  "frech",
+  "entschlossen",
+  "aufgeregt",
+  "frech",
+  "wütend",
+  "aufgeregt",
+  "frech",
+  "wütend",
+  "entschlossen",
+  "aufgeregt",
+  "frech",
+  "wütend",
+  "entschlossen",
+  "frech",
+  "aufgeregt",
+  "entschlossen",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Modelcasting",
+  "Mutter",
+  "Behandlung",
+  "Loyalität",
+  "Freundschaft",
+  "Schulhof",
+  "Wohnzimmer"
+ ],
+ "hashtags": [
+  "#freundschaft",
+  "#geheimnis",
+  "#loyalität",
+  "#emotional",
+  "#jugend",
+  "#storytime",
+  "#nexus"
+ ],
+ "titel": "Sophie's geheimes Casting",
+ "stimmung": "emotional",
+ "beschreibung": "Nex findet heraus, dass Sophie für ein Modelcasting vorgesprochen hat, um Geld für ihre kranke Mutter zu verdienen. Eine emotionale Geschichte über Freundschaft und Loyalität.",
+ "pruef_fehler": [
+  "zu kurz: 203 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 203,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "lea"
+ ],
+ "idee": "Lena findet heraus, dass ihre beste Freundin Sophie heimlich für ein Modelcasting vorsprach, obwohl sie immer behauptet hat, daran kein Interesse zu haben – doch die Wahrheit ist überraschend harmlos.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Sophie hat heimlich für ein Modelcasting vorgesprochen, um genug Geld zu verdienen, um ihrer kranken Mutter eine teure Behandlung zu ermöglichen.\n\nMOTIVE:\n- Nex: Will Sophie unterstützen, ohne dass sie sich schämt. Verbirgt ihre Wut auf Jonas, der die Wahrheit ausplaudern könnte.\n- Jonas: Will Sophie bloßstellen, um Nex zu beeindrucken. Verbirgt seine Eifersucht auf Nex' Loyalität.\n- Lea: Will das Drama genießen und es weiter verbreiten. Verbirgt, dass sie Sophie eigentlich bewundert.\n\nHOOK: \"Sophie hat gelogen – und ich weiß warum!\"\n\nKONFLIKT: Nex will Sophies Geheimnis schützen, während Jonas es verbreiten will. Persönlich steht Nex' Loyalität und Jonas' Ehre auf dem Spiel.\n\nHINWEISE:\n- Nex: \"Sophie, du hast letzte Woche gesagt, du warst beim Zahnarzt.\"\n- Lea: \"Ich habe gesehen, wie Sophie Flyer für ein Modelcasting mitgenommen hat.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt Sophie, dass sie Nex' Vertrauen missbraucht hat, indem sie ihre wahren Ambitionen versteckt.\n\nESKALATION: Jonas droht, Sophies Geheimnis auf dem Schulhof auszuposaunen. Nex konfrontiert Sophie und verrät, dass sie es weiß.\n\nWENDUNG: Sophie gesteht, dass sie das Geld für ihre kranke Mutter braucht.\n\nAUFLOESUNG: \"Ich wollte nicht, dass ihr denkt, ich wäre egoistisch. Meine Mum braucht die Behandlung dringend.\" – Sophie\n\nENDE: Nex überredet Jonas, das Geheimnis zu bewahren, und organisiert eine Spendenaktion für Sophies Mum. Lea versprecht, das Gerücht nicht weiter zu verbreiten.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1484.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 130.7,
+  "plan_s": 303.7,
+  "dialog_s": 413.9,
+  "lektorat_s": 351.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "5a76bdd313",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 1,
+    "logik": 1,
+    "figuren": 1,
+    "konflikt": 1,
+    "dialog": 1,
+    "wendung": 1,
+    "ende": 1,
+    "straffheit": 1
+   },
+   "gesamt": 1.0,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": null,
+    "logik": null,
+    "figuren": null,
+    "konflikt": null,
+    "dialog": null,
+    "wendung": null,
+    "ende": null,
+    "straffheit": null
+   },
+   "modell_urteil": null,
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 203 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat gelogen und Nex hat es herausgefunden.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Sophie gelogen?"
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Sophie, was ist los?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist zu allgemein und gibt keine Hinweise darauf, dass Nex bereits weiß, dass Sophie gelogen hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich helfe dir. Jonas, du sagst kein Wort.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Jonas nicht über Sophies Lüge sprechen sollte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Das ist nicht lustig, Jonas.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Nex und Jonas wird nicht ausreichend entwickelt und es ist unklar, warum Jonas so frech ist.",
+      "schwere": "mittel"
+     }
+    ],
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "urteil": "ueberarbeiten",
+    "anweisungen": [
+     "Klarstellen, warum Sophie gelogen hat und was sie damit bezweckt.",
+     "Entwickeln des Konflikts zwischen Nex und Jonas und warum Jonas so frech ist.",
+     "Nex' Frage an Sophie in Zeile 5 spezifizieren, um ihre Lüge direkt anzusprechen.",
+     "Erklären, warum Jonas nicht über Sophies Lüge sprechen sollte.",
+     "Entwickeln der Charaktere und ihrer Motivationen, um die Entscheidungen der Figuren nachvollziehbarer zu machen."
+    ]
+   },
+   "zusammenfassung": "Sophie hat gelogen und Nex findet heraus, dass sie beim Modelcasting war. Nex beschließt, Sophie zu helfen und Jonas und Lea einzubeziehen.",
+   "anweisungen": [],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 476.2
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 3.39,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 203 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Sophie, du hast letzte Woche gesagt",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist zu direkt und unnatürlich. Es wirkt wie eine Anklage, nicht wie ein Gespräch.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Klar, beim Zahnarzt. Mit High Heels",
+     "Kriterium": "dialog",
+     "Problem": "Jonas' Kommentar ist überflüssig und lenkt vom eigentlichen Problem ab. Er wirkt aufgesetzt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Na klar, als ob das stimmt.",
+     "Kriterium": "dialog",
+     "Problem": "Wieder ein unnötiger, spöttischer Kommentar von Jonas, der die Spannung unterbricht.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Und wenn nicht?",
+     "Kriterium": "konflikt",
+     "Problem": "Die Drohung von Nex wirkt übertrieben und unpassend für die Situation. Es ist kein glaubwürdiger Konflikt.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Nex, du lässt dich doch nicht von",
+     "Kriterium": "figuren",
+     "Problem": "Jonas' Kommentar ist ein Klischee und trägt nicht zur Charakterentwicklung bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Wild, dass du das für deine Mum",
+     "Kriterium": "dialog",
+     "Problem": "Der Kommentar von Lea ist unpassend und wirkt aufgesetzt. Es ist unklar, warum Sophie ihre Mutter unterstützt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Jonas, wenn du das ausplauderst, dann...",
+     "Kriterium": "konflikt",
+     "Problem": "Die Drohung ist wieder zu heftig und unrealistisch. Es eskaliert die Situation unnötig.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Soll ich ne Spendendose rumgehen",
+     "Kriterium": "dialog",
+     "Problem": "Jonas' Kommentar ist sarkastisch und unpassend. Es untergräbt die Ernsthaftigkeit der Situation.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Freundinnen, meinst du.",
+     "Kriterium": "figuren",
+     "Problem": "Dieser Kommentar ist unnötig und lenkt von der Handlung ab. Es ist ein billiger Versuch, Humor einzubauen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Sophie, du bist die Stärkste von uns.",
+     "Kriterium": "ende",
+     "Problem": "Die Aussage ist kitschig und wenig aussagekräftig. Es gibt keine echte Auflösung oder Pointe.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat gelogen, dass sie beim Zahnarzt war, obwohl sie sich für ein Modelcasting beworben hat.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Sophie gelogen?",
+     "Was ist der Grund für Sophies Modelcasting-Ambitionen?",
+     "Was wird Sophie jetzt tun?"
+    ]
+   },
+   "zusammenfassung": "Sophie hat ihren Freunden Nex, Jonas und Lea eine Lüge aufgestanden, die Nex aufdeckt. Nex beschließt, Sophie zu helfen, obwohl Jonas skeptisch ist und Lea sofort mitmacht. Am Ende versichern Nex und ihre Freunde Sophie ihre Unterstützung.",
+   "anweisungen": [
+    "Zeile 2: Formuliere Nex' Anklage um, um den Dialog natürlicher und weniger konfrontativ zu gestalten. Zum Beispiel: 'Sophie, ich bin ein bisschen verwirrt. Du hast letzte Woche gesagt...'",
+    "Zeile 3 & 7: Streiche Jonas' spöttische Kommentare. Sie lenken ab und tragen nicht zur Geschichte bei.",
+    "Zeile 10 & 17: Entferne die Drohungen von Nex. Sie sind übertrieben und unrealistisch. Konzentriere dich stattdessen auf die Unterstützung und Solidarität der Freunde.",
+    "Zeile 15: Ersetze Leas Kommentar durch etwas, das Sophies Motivation besser erklärt oder die Situation aufwertet.",
+    "Zeile 20: Lass Jonas' Kommentar weg oder formuliere ihn um, um Sarkasmus zu vermeiden. Er sollte die Ernsthaftigkeit der Situation nicht untergraben.",
+    "Zeile 25: Gib Sophie eine konkrete Stärke, die ihre Freunde bewundern. Zum Beispiel: 'Sophie, du bist so mutig, wenn es darauf ankommt.'",
+    "Füge eine Wendung hinzu, die Sophies Motivation für die Lüge enthüllt und die Geschichte interessanter macht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 516.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 2.5,
+   "logik": 2.5,
+   "figuren": 2.5,
+   "konflikt": 2.0,
+   "dialog": 2.0,
+   "wendung": 1.5,
+   "ende": 2.0,
+   "straffheit": 2.5
+  },
+  "gesamt": 2.2,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 1,
+     "logik": 1,
+     "figuren": 1,
+     "konflikt": 1,
+     "dialog": 1,
+     "wendung": 1,
+     "ende": 1,
+     "straffheit": 1
+    },
+    "gesamt": 1.0,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": null,
+     "logik": null,
+     "figuren": null,
+     "konflikt": null,
+     "dialog": null,
+     "wendung": null,
+     "ende": null,
+     "straffheit": null
+    },
+    "modell_urteil": null,
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 203 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat gelogen und Nex hat es herausgefunden.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Sophie gelogen?"
+     ],
+     "maengel": [
+      {
+       "zeile": 5,
+       "zitat": "Sophie, was ist los?",
+       "kriterium": "dialog",
+       "problem": "Die Frage ist zu allgemein und gibt keine Hinweise darauf, dass Nex bereits weiß, dass Sophie gelogen hat.",
+       "schwere": "mittel"
+      },
+      {
+       "zeile": 10,
+       "zitat": "Ich helfe dir. Jonas, du sagst kein Wort.",
+       "kriterium": "logik",
+       "problem": "Es ist unklar, warum Jonas nicht über Sophies Lüge sprechen sollte.",
+       "schwere": "leicht"
+      },
+      {
+       "zeile": 17,
+       "zitat": "Das ist nicht lustig, Jonas.",
+       "kriterium": "konflikt",
+       "problem": "Der Konflikt zwischen Nex und Jonas wird nicht ausreichend entwickelt und es ist unklar, warum Jonas so frech ist.",
+       "schwere": "mittel"
+      }
+     ],
+     "noten": {
+      "hook": 6,
+      "logik": 5,
+      "figuren": 6,
+      "konflikt": 5,
+      "dialog": 6,
+      "wendung": 3,
+      "ende": 6,
+      "straffheit": 7
+     },
+     "urteil": "ueberarbeiten",
+     "anweisungen": [
+      "Klarstellen, warum Sophie gelogen hat und was sie damit bezweckt.",
+      "Entwickeln des Konflikts zwischen Nex und Jonas und warum Jonas so frech ist.",
+      "Nex' Frage an Sophie in Zeile 5 spezifizieren, um ihre Lüge direkt anzusprechen.",
+      "Erklären, warum Jonas nicht über Sophies Lüge sprechen sollte.",
+      "Entwickeln der Charaktere und ihrer Motivationen, um die Entscheidungen der Figuren nachvollziehbarer zu machen."
+     ]
+    },
+    "zusammenfassung": "Sophie hat gelogen und Nex findet heraus, dass sie beim Modelcasting war. Nex beschließt, Sophie zu helfen und Jonas und Lea einzubeziehen.",
+    "anweisungen": [],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 476.2
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 3.39,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 203 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Sophie, du hast letzte Woche gesagt",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist zu direkt und unnatürlich. Es wirkt wie eine Anklage, nicht wie ein Gespräch.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Klar, beim Zahnarzt. Mit High Heels",
+      "Kriterium": "dialog",
+      "Problem": "Jonas' Kommentar ist überflüssig und lenkt vom eigentlichen Problem ab. Er wirkt aufgesetzt.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Na klar, als ob das stimmt.",
+      "Kriterium": "dialog",
+      "Problem": "Wieder ein unnötiger, spöttischer Kommentar von Jonas, der die Spannung unterbricht.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Und wenn nicht?",
+      "Kriterium": "konflikt",
+      "Problem": "Die Drohung von Nex wirkt übertrieben und unpassend für die Situation. Es ist kein glaubwürdiger Konflikt.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Nex, du lässt dich doch nicht von",
+      "Kriterium": "figuren",
+      "Problem": "Jonas' Kommentar ist ein Klischee und trägt nicht zur Charakterentwicklung bei.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Wild, dass du das für deine Mum",
+      "Kriterium": "dialog",
+      "Problem": "Der Kommentar von Lea ist unpassend und wirkt aufgesetzt. Es ist unklar, warum Sophie ihre Mutter unterstützt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Jonas, wenn du das ausplauderst, dann...",
+      "Kriterium": "konflikt",
+      "Problem": "Die Drohung ist wieder zu heftig und unrealistisch. Es eskaliert die Situation unnötig.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Soll ich ne Spendendose rumgehen",
+      "Kriterium": "dialog",
+      "Problem": "Jonas' Kommentar ist sarkastisch und unpassend. Es untergräbt die Ernsthaftigkeit der Situation.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Freundinnen, meinst du.",
+      "Kriterium": "figuren",
+      "Problem": "Dieser Kommentar ist unnötig und lenkt von der Handlung ab. Es ist ein billiger Versuch, Humor einzubauen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Sophie, du bist die Stärkste von uns.",
+      "Kriterium": "ende",
+      "Problem": "Die Aussage ist kitschig und wenig aussagekräftig. Es gibt keine echte Auflösung oder Pointe.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat gelogen, dass sie beim Zahnarzt war, obwohl sie sich für ein Modelcasting beworben hat.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Sophie gelogen?",
+      "Was ist der Grund für Sophies Modelcasting-Ambitionen?",
+      "Was wird Sophie jetzt tun?"
+     ]
+    },
+    "zusammenfassung": "Sophie hat ihren Freunden Nex, Jonas und Lea eine Lüge aufgestanden, die Nex aufdeckt. Nex beschließt, Sophie zu helfen, obwohl Jonas skeptisch ist und Lea sofort mitmacht. Am Ende versichern Nex und ihre Freunde Sophie ihre Unterstützung.",
+    "anweisungen": [
+     "Zeile 2: Formuliere Nex' Anklage um, um den Dialog natürlicher und weniger konfrontativ zu gestalten. Zum Beispiel: 'Sophie, ich bin ein bisschen verwirrt. Du hast letzte Woche gesagt...'",
+     "Zeile 3 & 7: Streiche Jonas' spöttische Kommentare. Sie lenken ab und tragen nicht zur Geschichte bei.",
+     "Zeile 10 & 17: Entferne die Drohungen von Nex. Sie sind übertrieben und unrealistisch. Konzentriere dich stattdessen auf die Unterstützung und Solidarität der Freunde.",
+     "Zeile 15: Ersetze Leas Kommentar durch etwas, das Sophies Motivation besser erklärt oder die Situation aufwertet.",
+     "Zeile 20: Lass Jonas' Kommentar weg oder formuliere ihn um, um Sarkasmus zu vermeiden. Er sollte die Ernsthaftigkeit der Situation nicht untergraben.",
+     "Zeile 25: Gib Sophie eine konkrete Stärke, die ihre Freunde bewundern. Zum Beispiel: 'Sophie, du bist so mutig, wenn es darauf ankommt.'",
+     "Füge eine Wendung hinzu, die Sophies Motivation für die Lüge enthüllt und die Geschichte interessanter macht."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 516.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 1.0",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.39",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 203 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 2,
+    "Zitat": "Sophie, du hast letzte Woche gesagt",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist zu direkt und unnatürlich. Es wirkt wie eine Anklage, nicht wie ein Gespräch.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Klar, beim Zahnarzt. Mit High Heels",
+    "Kriterium": "dialog",
+    "Problem": "Jonas' Kommentar ist überflüssig und lenkt vom eigentlichen Problem ab. Er wirkt aufgesetzt.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Na klar, als ob das stimmt.",
+    "Kriterium": "dialog",
+    "Problem": "Wieder ein unnötiger, spöttischer Kommentar von Jonas, der die Spannung unterbricht.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Und wenn nicht?",
+    "Kriterium": "konflikt",
+    "Problem": "Die Drohung von Nex wirkt übertrieben und unpassend für die Situation. Es ist kein glaubwürdiger Konflikt.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Nex, du lässt dich doch nicht von",
+    "Kriterium": "figuren",
+    "Problem": "Jonas' Kommentar ist ein Klischee und trägt nicht zur Charakterentwicklung bei.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Wild, dass du das für deine Mum",
+    "Kriterium": "dialog",
+    "Problem": "Der Kommentar von Lea ist unpassend und wirkt aufgesetzt. Es ist unklar, warum Sophie ihre Mutter unterstützt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Jonas, wenn du das ausplauderst, dann...",
+    "Kriterium": "konflikt",
+    "Problem": "Die Drohung ist wieder zu heftig und unrealistisch. Es eskaliert die Situation unnötig.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Soll ich ne Spendendose rumgehen",
+    "Kriterium": "dialog",
+    "Problem": "Jonas' Kommentar ist sarkastisch und unpassend. Es untergräbt die Ernsthaftigkeit der Situation.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Freundinnen, meinst du.",
+    "Kriterium": "figuren",
+    "Problem": "Dieser Kommentar ist unnötig und lenkt von der Handlung ab. Es ist ein billiger Versuch, Humor einzubauen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Sophie, du bist die Stärkste von uns.",
+    "Kriterium": "ende",
+    "Problem": "Die Aussage ist kitschig und wenig aussagekräftig. Es gibt keine echte Auflösung oder Pointe.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sophie hat gelogen, dass sie beim Zahnarzt war, obwohl sie sich für ein Modelcasting beworben hat.",
+   "wer_ist_verantwortlich": "Sophie",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Sophie gelogen?",
+    "Was ist der Grund für Sophies Modelcasting-Ambitionen?",
+    "Was wird Sophie jetzt tun?"
+   ]
+  },
+  "zusammenfassung": "Sophie hat ihren Freunden Nex, Jonas und Lea eine Lüge aufgestanden, die Nex aufdeckt. Nex beschließt, Sophie zu helfen, obwohl Jonas skeptisch ist und Lea sofort mitmacht. Am Ende versichern Nex und ihre Freunde Sophie ihre Unterstützung.",
+  "anweisungen": [
+   "Zeile 2: Formuliere Nex' Anklage um, um den Dialog natürlicher und weniger konfrontativ zu gestalten. Zum Beispiel: 'Sophie, ich bin ein bisschen verwirrt. Du hast letzte Woche gesagt...'",
+   "Zeile 3 & 7: Streiche Jonas' spöttische Kommentare. Sie lenken ab und tragen nicht zur Geschichte bei.",
+   "Zeile 10 & 17: Entferne die Drohungen von Nex. Sie sind übertrieben und unrealistisch. Konzentriere dich stattdessen auf die Unterstützung und Solidarität der Freunde.",
+   "Zeile 15: Ersetze Leas Kommentar durch etwas, das Sophies Motivation besser erklärt oder die Situation aufwertet.",
+   "Zeile 20: Lass Jonas' Kommentar weg oder formuliere ihn um, um Sarkasmus zu vermeiden. Er sollte die Ernsthaftigkeit der Situation nicht untergraben.",
+   "Zeile 25: Gib Sophie eine konkrete Stärke, die ihre Freunde bewundern. Zum Beispiel: 'Sophie, du bist so mutig, wenn es darauf ankommt.'",
+   "Füge eine Wendung hinzu, die Sophies Motivation für die Lüge enthüllt und die Geschichte interessanter macht."
+  ]
+ },
+ "werkstatt_lauf": "23"
+}

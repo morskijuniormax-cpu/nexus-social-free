@@ -1,0 +1,656 @@
+{
+ "saetze": [
+  "Sophie hat mein Tagebuch gehackt – oder doch nicht?",
+  "Sophie, was zum Teufel geht hier ab?",
+  "Dein Gesicht ist ein einziges Fragezeichen.",
+  "Erklär schnell, bevor ich ausraste.",
+  "Dann warum postest du meine Tagebucheinträge?",
+  "Bruder, hör zu. Atme erstmal tief durch.",
+  "Nein, Can! Sie hat mein Vertrauen missbraucht.",
+  "Und du stehst hier und regst dich auf.",
+  "Was? Das ist ja krass!",
+  "Wir helfen dir.",
+  "Also, wer ist der Idiot?",
+  "Hey, wir sind ein Team. Wir finden das Arschloch.",
+  "Chill. Erstmal einen Plan machen.",
+  "Und ich will wissen, wer das ist.",
+  "Warum hast du nicht einfach mit mir geredet?",
+  "Cringe. Du hast echt gedacht, Nex lässt dich im Stich?",
+  "Kiki, nicht jetzt. Das ist ernst.",
+  "Nex, sie braucht unsere Hilfe, nicht deine Vorwürfe.",
+  "Aber sie hat mein Tagebuch verraten!",
+  "Wild. Und du hast echt gedacht, das bleibt unentdeckt?",
+  "Bruder, wir müssen zusammenhalten.",
+  "Okay, okay. Aber wie finden wir den Erpresser?",
+  "Vielleicht hat der Typ noch mehr Opfer.",
+  "Wir sollten die anderen warnen.",
+  "Und was machen wir jetzt?",
+  "Erstmal die Nachrichten checken.",
+  "Safe. Wir schaffen das.",
+  "Werdet ihr den Erpresser stoppen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "kiki",
+  "nex",
+  "nex",
+  "can",
+  "nex",
+  "kiki",
+  "nex",
+  "can",
+  "kiki",
+  "nex",
+  "can",
+  "kiki",
+  "nex",
+  "kiki",
+  "nex",
+  "can",
+  "nex",
+  "kiki",
+  "can",
+  "nex",
+  "kiki",
+  "can",
+  "nex",
+  "kiki",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Erpressung",
+  "Geheimnis",
+  "Vertrauen",
+  "Team",
+  "Plan"
+ ],
+ "hashtags": [
+  "#TikTokStory",
+  "#NEXUS",
+  "#Geheimnis",
+  "#Erpressung",
+  "#Freundschaft",
+  "#Dram"
+ ],
+ "titel": "Sophies geheimes Doppelleben",
+ "stimmung": "spannung",
+ "beschreibung": "Nex entdeckt, dass Sophie heimlich ihre Tagebucheinträge postet. Doch die Wahrheit ist überraschend. Wer wird den Erpresser stoppen?",
+ "pruef_fehler": [
+  "zu kurz: 183 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 183,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "kiki"
+ ],
+ "idee": "Lena entdeckt, dass ihre Freundin Sophie heimlich Fotos aus ihrem Tagebuch postet, um online beliebt zu werden, doch als Lena sie zur Rede stellt, stellt sich heraus, dass Sophie eigentlich versucht, einen Erpresser zu stoppen.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Sophie wurde von einem Unbekannten erpresst, der ihr drohte, private Fotos von ihr zu veröffentlichen, wenn sie nicht Lenas Tagebucheinträge postet.\n\nMOTIVE:\n- Nex: Will Sophie konfrontieren, weil sie Lenas Privatsphäre verletzt.\n- Can: Will den Konflikt lösen, ohne dass jemand verletzt wird.\n- Kiki: Will wissen, was wirklich passiert und wer hinter allem steckt.\n- Sophie: Will den Erpresser stoppen und Lena beschützen, ohne ihre eigene Situation preiszugeben.\n\nHOOK: \"Sophie hat mein Tagebuch gehackt – oder doch nicht?\"\n\nKONFLIKT: Nex will Sophie zur Rede stellen, Sophie will den Erpresser stoppen.\n\nHINWEISE:\n- Sophie sagt: \"Ich wollte dich nie verletzen, Nex.\"\n- Sophie wirft ihr Handy nervös hin und her.\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex Sophie, die Fotos aus Eifersucht oder Neid zu posten.\n\nESKALATION: Nex droht, die Posts öffentlich zu machen, was Sophie in Panik versetzt.\n\nWENDUNG: Sophie zeigt Nex eine Erpresser-Nachricht auf ihrem Handy.\n\nAUFLOESUNG: Sophie erklärt: \"Jemand hat mir gedroht, meine privaten Fotos zu veröffentlichen, wenn ich nicht deine Einträge poste.\"\n\nENDE: Nex entschuldigt sich und bietet an, gemeinsam den Erpresser zu stoppen. Kiki schlägt vor, Can einzubeziehen, um einen Plan zu schmieden.\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1552.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 136.2,
+  "plan_s": 273.1,
+  "dialog_s": 455.3,
+  "lektorat_s": 425.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "c9eb9a1cab",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 183 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": " Dann warum postest du meine Tagebucheinträge?",
+     "kriterium": "dialog",
+     "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": " Warum hast du nicht einfach mit mir geredet?",
+     "kriterium": "dialog",
+     "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "zitat": " Aber sie hat mein Tagebuch verraten!",
+     "kriterium": "logik",
+     "problem": "Die Aussage von Nex ist unlogisch, da er zuvor gesagt hat, dass er Sophie helfen will.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat Nex' Tagebuch gehackt und seine Einträge veröffentlicht.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Sophie hat Nex' Tagebuch gehackt und seine Einträge veröffentlicht. Nex ist wütend und will den Verantwortlichen finden, während Can und Kiki ihm dabei helfen.",
+   "anweisungen": [
+    "In Zeile 5 und 15 sollte das Motiv von Sophie klarer formuliert werden.",
+    "In Zeile 20 sollte die Aussage von Nex angepasst werden, um logischer zu sein.",
+    "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 289.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 3.66,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 183 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Sophie, was zum Teufel geht hier ab?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt übertrieben und wenig natürlich für eine Konfrontation. Der Ausdruck 'was zum Teufel' passt nicht zum sonstigen Ton.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Erklär schnell, bevor ich ausraste.",
+     "kriterium": "figuren",
+     "problem": "Nex' Verhalten wirkt überstürzt und unlogisch. Eine sofortige Ausraste-Drohung ist für eine 17-Jährige wenig glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Bruder, hör zu. Atme erstmal tief durch.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell. 'Bruder' wirkt unpassend, wenn Can und Nex Freunde sind.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Und du stehst hier und regst dich auf.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar von Kiki ist unklar und wenig hilfreich. Er trägt nicht zur Handlung bei und wirkt passiv-aggressiv.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Cringe. Du hast echt gedacht, Nex lässt dich im Stich?",
+     "kriterium": "dialog",
+     "problem": "Der Ausdruck 'Cringe' wirkt aufgesetzt und wenig authentisch. Der Kommentar ist unnötig und lenkt von der eigentlichen Problematik ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Okay, okay. Aber wie finden wir den Erpresser?",
+     "kriterium": "straffheit",
+     "problem": "Die Frage ist redundant, da bereits in Zeile 11 die Frage nach dem Täter gestellt wurde.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Werdet ihr den Erpresser stoppen? Folg NEXUS …",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und lässt die Geschichte unvollendet. Es bietet keine Auflösung oder Spannung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex' Tagebuch wurde gehackt und Einträge online gepostet.",
+    "wer_ist_verantwortlich": "Unklar. Es wird nur ein 'Erpresser' oder 'Idiot' erwähnt.",
+    "motiv": "Unklar. Warum das Tagebuch gehackt wurde, wird nicht erklärt.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Tagebuch gehackt?",
+     "Warum wurde das Tagebuch gehackt?",
+     "Wer sind die 'anderen', die gewarnt werden sollen?",
+     "Was genau sind die Einträge, die gepostet wurden?"
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass ihr Tagebuch gehackt wurde und Einträge online gepostet werden. Mit Hilfe ihrer Freunde Can und Kiki versucht Nex, den Verantwortlichen zu finden und herauszufinden, warum ihr Tagebuch verraten wurde. Die Gruppe beschließt, andere zu warnen und die Nachrichten zu überprüfen, um Hinweise zu finden.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Sophie, was zum Teufel geht hier ab?' durch einen natürlicheren, weniger aggressiven Einstieg.",
+    "Zeile 4: Reduziere Nex' Reaktion. Lass sie zunächst verwirrt und besorgt wirken, bevor sie sich aufregt.",
+    "Zeile 6: Vermeide Klischees wie 'Bruder'. Formuliere den Rat von Can um, um ihn authentischer wirken zu lassen.",
+    "Zeile 8: Streiche den Kommentar von Kiki oder ersetze ihn durch einen, der zur Handlung beiträgt.",
+    "Zeile 16: Ersetze 'Cringe' durch einen passenderen Ausdruck, der Kikis sarkastischen Charakter widerspiegelt, ohne den Dialog zu stören.",
+    "Zeile 22: Streiche die Frage, da sie redundant ist.",
+    "Zeile 28: Schreibe ein echtes Ende, das die Geschichte auflöst oder zumindest einen spannenden Cliffhanger bietet, der zum Weitersehen animiert."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 505.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 2.5,
+   "ende": 4.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.41,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 183 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": " Dann warum postest du meine Tagebucheinträge?",
+      "kriterium": "dialog",
+      "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": " Warum hast du nicht einfach mit mir geredet?",
+      "kriterium": "dialog",
+      "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "zitat": " Aber sie hat mein Tagebuch verraten!",
+      "kriterium": "logik",
+      "problem": "Die Aussage von Nex ist unlogisch, da er zuvor gesagt hat, dass er Sophie helfen will.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat Nex' Tagebuch gehackt und seine Einträge veröffentlicht.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Sophie hat Nex' Tagebuch gehackt und seine Einträge veröffentlicht. Nex ist wütend und will den Verantwortlichen finden, während Can und Kiki ihm dabei helfen.",
+    "anweisungen": [
+     "In Zeile 5 und 15 sollte das Motiv von Sophie klarer formuliert werden.",
+     "In Zeile 20 sollte die Aussage von Nex angepasst werden, um logischer zu sein.",
+     "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 289.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 3.66,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 183 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Sophie, was zum Teufel geht hier ab?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt übertrieben und wenig natürlich für eine Konfrontation. Der Ausdruck 'was zum Teufel' passt nicht zum sonstigen Ton.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Erklär schnell, bevor ich ausraste.",
+      "kriterium": "figuren",
+      "problem": "Nex' Verhalten wirkt überstürzt und unlogisch. Eine sofortige Ausraste-Drohung ist für eine 17-Jährige wenig glaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Bruder, hör zu. Atme erstmal tief durch.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig originell. 'Bruder' wirkt unpassend, wenn Can und Nex Freunde sind.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Und du stehst hier und regst dich auf.",
+      "kriterium": "dialog",
+      "problem": "Der Kommentar von Kiki ist unklar und wenig hilfreich. Er trägt nicht zur Handlung bei und wirkt passiv-aggressiv.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Cringe. Du hast echt gedacht, Nex lässt dich im Stich?",
+      "kriterium": "dialog",
+      "problem": "Der Ausdruck 'Cringe' wirkt aufgesetzt und wenig authentisch. Der Kommentar ist unnötig und lenkt von der eigentlichen Problematik ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Okay, okay. Aber wie finden wir den Erpresser?",
+      "kriterium": "straffheit",
+      "problem": "Die Frage ist redundant, da bereits in Zeile 11 die Frage nach dem Täter gestellt wurde.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Werdet ihr den Erpresser stoppen? Folg NEXUS …",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und lässt die Geschichte unvollendet. Es bietet keine Auflösung oder Spannung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex' Tagebuch wurde gehackt und Einträge online gepostet.",
+     "wer_ist_verantwortlich": "Unklar. Es wird nur ein 'Erpresser' oder 'Idiot' erwähnt.",
+     "motiv": "Unklar. Warum das Tagebuch gehackt wurde, wird nicht erklärt.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat das Tagebuch gehackt?",
+      "Warum wurde das Tagebuch gehackt?",
+      "Wer sind die 'anderen', die gewarnt werden sollen?",
+      "Was genau sind die Einträge, die gepostet wurden?"
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass ihr Tagebuch gehackt wurde und Einträge online gepostet werden. Mit Hilfe ihrer Freunde Can und Kiki versucht Nex, den Verantwortlichen zu finden und herauszufinden, warum ihr Tagebuch verraten wurde. Die Gruppe beschließt, andere zu warnen und die Nachrichten zu überprüfen, um Hinweise zu finden.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Sophie, was zum Teufel geht hier ab?' durch einen natürlicheren, weniger aggressiven Einstieg.",
+     "Zeile 4: Reduziere Nex' Reaktion. Lass sie zunächst verwirrt und besorgt wirken, bevor sie sich aufregt.",
+     "Zeile 6: Vermeide Klischees wie 'Bruder'. Formuliere den Rat von Can um, um ihn authentischer wirken zu lassen.",
+     "Zeile 8: Streiche den Kommentar von Kiki oder ersetze ihn durch einen, der zur Handlung beiträgt.",
+     "Zeile 16: Ersetze 'Cringe' durch einen passenderen Ausdruck, der Kikis sarkastischen Charakter widerspiegelt, ohne den Dialog zu stören.",
+     "Zeile 22: Streiche die Frage, da sie redundant ist.",
+     "Zeile 28: Schreibe ein echtes Ende, das die Geschichte auflöst oder zumindest einen spannenden Cliffhanger bietet, der zum Weitersehen animiert."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 505.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.66",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 183 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": " Dann warum postest du meine Tagebucheinträge?",
+    "kriterium": "dialog",
+    "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": " Warum hast du nicht einfach mit mir geredet?",
+    "kriterium": "dialog",
+    "problem": "Die Frage von Nex an Sophie ist unklar, da das Motiv von Sophie nicht bekannt ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "zitat": " Aber sie hat mein Tagebuch verraten!",
+    "kriterium": "logik",
+    "problem": "Die Aussage von Nex ist unlogisch, da er zuvor gesagt hat, dass er Sophie helfen will.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Sophie, was zum Teufel geht hier ab?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt übertrieben und wenig natürlich für eine Konfrontation. Der Ausdruck 'was zum Teufel' passt nicht zum sonstigen Ton.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Erklär schnell, bevor ich ausraste.",
+    "kriterium": "figuren",
+    "problem": "Nex' Verhalten wirkt überstürzt und unlogisch. Eine sofortige Ausraste-Drohung ist für eine 17-Jährige wenig glaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Bruder, hör zu. Atme erstmal tief durch.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig originell. 'Bruder' wirkt unpassend, wenn Can und Nex Freunde sind.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Und du stehst hier und regst dich auf.",
+    "kriterium": "dialog",
+    "problem": "Der Kommentar von Kiki ist unklar und wenig hilfreich. Er trägt nicht zur Handlung bei und wirkt passiv-aggressiv.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Cringe. Du hast echt gedacht, Nex lässt dich im Stich?",
+    "kriterium": "dialog",
+    "problem": "Der Ausdruck 'Cringe' wirkt aufgesetzt und wenig authentisch. Der Kommentar ist unnötig und lenkt von der eigentlichen Problematik ab.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Okay, okay. Aber wie finden wir den Erpresser?",
+    "kriterium": "straffheit",
+    "problem": "Die Frage ist redundant, da bereits in Zeile 11 die Frage nach dem Täter gestellt wurde.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Werdet ihr den Erpresser stoppen? Folg NEXUS …",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und lässt die Geschichte unvollendet. Es bietet keine Auflösung oder Spannung.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex' Tagebuch wurde gehackt und Einträge online gepostet.",
+   "wer_ist_verantwortlich": "Unklar. Es wird nur ein 'Erpresser' oder 'Idiot' erwähnt.",
+   "motiv": "Unklar. Warum das Tagebuch gehackt wurde, wird nicht erklärt.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat das Tagebuch gehackt?",
+    "Warum wurde das Tagebuch gehackt?",
+    "Wer sind die 'anderen', die gewarnt werden sollen?",
+    "Was genau sind die Einträge, die gepostet wurden?"
+   ]
+  },
+  "zusammenfassung": "Nex entdeckt, dass ihr Tagebuch gehackt wurde und Einträge online gepostet werden. Mit Hilfe ihrer Freunde Can und Kiki versucht Nex, den Verantwortlichen zu finden und herauszufinden, warum ihr Tagebuch verraten wurde. Die Gruppe beschließt, andere zu warnen und die Nachrichten zu überprüfen, um Hinweise zu finden.",
+  "anweisungen": [
+   "In Zeile 5 und 15 sollte das Motiv von Sophie klarer formuliert werden.",
+   "In Zeile 20 sollte die Aussage von Nex angepasst werden, um logischer zu sein.",
+   "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Ersetze 'Sophie, was zum Teufel geht hier ab?' durch einen natürlicheren, weniger aggressiven Einstieg.",
+   "Zeile 4: Reduziere Nex' Reaktion. Lass sie zunächst verwirrt und besorgt wirken, bevor sie sich aufregt.",
+   "Zeile 6: Vermeide Klischees wie 'Bruder'. Formuliere den Rat von Can um, um ihn authentischer wirken zu lassen.",
+   "Zeile 8: Streiche den Kommentar von Kiki oder ersetze ihn durch einen, der zur Handlung beiträgt.",
+   "Zeile 16: Ersetze 'Cringe' durch einen passenderen Ausdruck, der Kikis sarkastischen Charakter widerspiegelt, ohne den Dialog zu stören.",
+   "Zeile 22: Streiche die Frage, da sie redundant ist.",
+   "Zeile 28: Schreibe ein echtes Ende, das die Geschichte auflöst oder zumindest einen spannenden Cliffhanger bietet, der zum Weitersehen animiert."
+  ]
+ },
+ "werkstatt_lauf": "23"
+}

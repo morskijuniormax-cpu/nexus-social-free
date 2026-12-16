@@ -1,0 +1,753 @@
+{
+ "saetze": [
+  "Jeden Morgen dieselben Zahlen an Mias Spind.",
+  "Digga, was soll das? 52.3451, 13.2345...",
+  "Bruder, das sind doch Koordinaten! Lass uns nachschauen.",
+  "Ohne Spaß jetzt? Das klingt gefährlich.",
+  "Ehrlich jetzt? Wir müssen das klären.",
+  "Robin, kennst du die Stelle?",
+  "Ich kenne diese Stelle im Wald.",
+  "Das erinnert mich an die Sache mit Herrn Berg.",
+  "Hier ist es! Da liegt was.",
+  "Ein Tagebuch? Wer hat das hier versteckt?",
+  "Das ist ja krass! Was steht drin?",
+  "Es geht um Herrn Berg und einen Schüler...",
+  "Moment mal, jemand folgt uns!",
+  "Das ist Herr Berg! Er will das Tagebuch!",
+  "Bruder, der will die Wahrheit vertuschen!",
+  "Ich habe damals einen Fehler gemacht und will nicht, dass das bekannt wird.",
+  "Das ist nicht fair, aber wir werden die Wahrheit sagen.",
+  "Bruder, der will uns das einfach so wegnehmen?",
+  "Wir können nicht zulassen, dass er das verbrennt.",
+  "Aber was, wenn er uns erwischt?",
+  "Dann müssen wir schnell sein! Mia, nimm das Tagebuch.",
+  "Was, wenn er uns folgt?",
+  "Da! Ein Ast, wir können ihn damit aufhalten.",
+  "Los, jetzt!",
+  "Er kommt näher! Wir müssen rennen!",
+  "Ich kann nicht mehr... ich bin zu langsam.",
+  "Komm schon, Robin, du schaffst das!",
+  "Da vorne ist der Schulhof. Wir sind fast da.",
+  "Ohne Spaß, das war knapp!",
+  "Ja, aber wir haben es geschafft!",
+  "Was würdet ihr tun, wenn die Wahrheit unangenehm ist?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Zahlen",
+  "Koordinaten",
+  "Tagebuch",
+  "Herr Berg",
+  "Wahrheit",
+  "Wald",
+  "Spind",
+  "Geheimnis"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#geheimnis",
+  "#truth",
+  "#adventure",
+  "#friends",
+  "#school",
+  "#secret",
+  "#nexus"
+ ],
+ "titel": "Rätselhafte Zahlen im Wald",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet rätselhafte Zahlen an ihrem Spind, die zu einem geheimnisvollen Tagebuch im Wald führen. Gemeinsam mit Nex und Robin deckt sie ein dunkles Geheimnis auf.",
+ "pruef_fehler": [],
+ "woerter": 227,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Mia findet jeden Morgen rätselhafte Zahlenkombinationen an ihrer Spindtür, die sich als Koordinaten zu einem geheimnisvollen Ort im Wald entpuppen, wo sie auf ein verstecktes Tagebuch stößt, das ein dunkles Geheimnis ihrer Schule enthüllt.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Der Schulleiter hat vor Jahren einen Schüler unfair behandelt, der daraufhin die Schule verließ und ein Tagebuch mit Beweisen hinterließ.\nMOTIVE: Nex will das Rätsel lösen und Mia helfen; Mia will die Wahrheit ans Licht bringen, auch wenn sie unangenehm ist; Robin will helfen, hat aber Angst vor Konflikten.\nHOOK: Mia, jeden Morgen stehen Zahlen an deinem Spind.\nKONFLIKT: Mia will die Wahrheit kennen, der Schulleiter will sie vertuschen; Nex will Mia verteidigen, Robin will nicht gegen Autoritäten gehen.\nHINWEISE: \"Ich kenne diese Stelle im Wald\" (Robin); \"Das erinnert mich an die Sache mit Herrn Berg\" (Mia).\nFALSCHE_FAEHRTE: Zuerst verdächtigen sie einen Mitschüler, der oft nachts in der Schule ist.\nESKALATION: Sie finden das Tagebuch, aber jemand versucht, es ihnen wegzunehmen.\nWENDUNG: Der Schulleiter ist derjenige, der das Tagebuch zurückholen will.\nAUFLOESUNG: \"Ich habe damals einen Fehler gemacht und will nicht, dass das bekannt wird\" (Schulleiter).\nENDE: \"Das ist nicht fair, aber wir werden die Wahrheit sagen\" (Mia).\nSTIMMUNG: Spannung\nORTE: Schulhof, Wald",
+ "versuch": 1,
+ "dauer_s": 1299.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 141.6,
+  "plan_s": 228.0,
+  "dialog_s": 399.6,
+  "lektorat_s": 377.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "c3b23f4fa3",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.54,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jeden Morgen dieselben Zahlen an Mias Spind.",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Es geht um Herrn Berg und einen Schüler...",
+     "kriterium": "wendung",
+     "problem": "Die Enthüllung des Geheimnisses ist zu vage und unklar.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Ich kann nicht mehr... ich bin zu langsam.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen den Freunden und Herrn Berg ist zu schwach und nicht ausreichend entwickelt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde haben ein Tagebuch gefunden, das sie zu einem Geheimnis über Herrn Berg führt, und werden von ihm verfolgt.",
+    "wer_ist_verantwortlich": "Herr Berg",
+    "motiv": "Unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Freunde Nex, Mia und Robin finden ein Tagebuch im Wald, das sie zu einem Geheimnis über einen Lehrer führt. Sie werden von ihm verfolgt und müssen das Tagebuch retten.",
+   "anweisungen": [
+    "Beginnen Sie mit einem interessanteren Einstieg, um die Aufmerksamkeit des Zuschauers zu gewinnen.",
+    "Klären Sie das Geheimnis im Tagebuch klarer und früher im Drehbuch, um die Spannung aufrechtzuerhalten.",
+    "Entwickeln Sie den Konflikt zwischen den Freunden und Herrn Berg, um ihn packender und persönlicher zu machen.",
+    "Fügen Sie mehr Dialoge hinzu, um die Charaktere und ihre Motivationen besser zu entwickeln.",
+    "Streichen Sie überflüssige oder wiederholende Sätze, um die Geschichte straffer zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 300.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 3.88,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was soll das?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier deplatziert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ohne Spaß jetzt?",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist oft holprig und wenig authentisch. 'Ohne Spaß jetzt?' ist eine unnötige Phrase.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ich kenne diese Stelle",
+     "Kriterium": "logik",
+     "problem": "Robin kennt die Stelle im Wald, aber es wird nicht erklärt, wie. Das ist eine fehlende Information.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Hier ist es!",
+     "Kriterium": "straffheit",
+     "problem": "Die Enthüllung des Fundortes ist abrupt und wenig spannend. Es fehlt eine Beschreibung der Umgebung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich habe damals einen Fehler gemacht",
+     "Kriterium": "figuren",
+     "problem": "Mias Motivation, die Wahrheit zu verbergen, ist zu vage. Der 'Fehler' wird nicht erklärt und wirkt daher unbedeutend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Bruder, der will uns das",
+     "Kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von 'Bruder' wirkt repetitiv und wenig natürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Aber was, wenn er uns erwischt?",
+     "Kriterium": "konflikt",
+     "problem": "Die Gefahr ist offensichtlich, aber die Reaktion ist passiv. Es fehlt eine proaktive Planung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Da! Ein Ast, wir können",
+     "Kriterium": "logik",
+     "problem": "Die Lösung mit dem Ast ist unrealistisch und wirkt wie eine billige Fluchtmöglichkeit.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Ich kann nicht mehr...",
+     "Kriterium": "figuren",
+     "problem": "Robins plötzliche Erschöpfung ist unmotiviert und wirkt wie eine billige Möglichkeit, Spannung zu erzeugen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Was würdet ihr tun, wenn",
+     "Kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist generisch und wenig befriedigend. Es fehlt eine klare Pointe oder ein Nachwirken der Ereignisse.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde finden ein Tagebuch, das eine Wahrheit über Herrn Berg enthüllt, und müssen es vor ihm schützen.",
+    "wer_ist_verantwortlich": "Herr Berg hat das Tagebuch versteckt und versucht, die darin enthaltene Wahrheit zu vertuschen. Mia hat in der Vergangenheit einen Fehler gemacht, der nun ans Licht kommen könnte.",
+    "motiv": "Herr Berg will die Wahrheit vertuschen, um seine Reputation zu schützen. Mia will den Fehler aus der Vergangenheit nicht öffentlich gemacht haben.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was genau steht im Tagebuch über Herrn Berg und den Schüler?",
+     "Was ist der 'Fehler', den Mia gemacht hat?",
+     "Warum folgt Herr Berg den Freunden?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Mia und Robin finden ein Tagebuch mit Koordinaten, das sie zu einem versteckten Tagebuch von Herrn Berg führt. Als Herr Berg versucht, das Tagebuch zu beschlagnahmen, fliehen die Freunde und retten die Wahrheit vor ihm. Die Geschichte endet mit einer Frage an die Zuschauer, was sie tun würden, wenn die Wahrheit unangenehm wäre.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, was soll das?' durch eine natürlichere Formulierung, die zum Charakter von Mia passt.",
+    "Zeile 7: Füge eine kurze Erklärung hinzu, wie Robin die Stelle im Wald kennt (z.B. 'Ich war mal mit meinem Vater hier wandern').",
+    "Zeile 16: Gib einen konkreten Hinweis auf den 'Fehler', den Mia gemacht hat, um ihre Motivation glaubwürdiger zu machen.",
+    "Zeile 23: Ersetze die unrealistische Lösung mit dem Ast durch eine glaubwürdigere Ablenkung oder Verteidigungsstrategie.",
+    "Zeile 31: Formuliere die Frage an die Zuschauer spezifischer, um eine stärkere Verbindung zur Geschichte herzustellen (z.B. 'Was hättet ihr getan, um Herrn Berg aufzuhalten?')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 501.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 3.5,
+   "wendung": 2.5,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.21,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.54,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jeden Morgen dieselben Zahlen an Mias Spind.",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist langweilig und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Es geht um Herrn Berg und einen Schüler...",
+      "kriterium": "wendung",
+      "problem": "Die Enthüllung des Geheimnisses ist zu vage und unklar.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Ich kann nicht mehr... ich bin zu langsam.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen den Freunden und Herrn Berg ist zu schwach und nicht ausreichend entwickelt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde haben ein Tagebuch gefunden, das sie zu einem Geheimnis über Herrn Berg führt, und werden von ihm verfolgt.",
+     "wer_ist_verantwortlich": "Herr Berg",
+     "motiv": "Unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Die Freunde Nex, Mia und Robin finden ein Tagebuch im Wald, das sie zu einem Geheimnis über einen Lehrer führt. Sie werden von ihm verfolgt und müssen das Tagebuch retten.",
+    "anweisungen": [
+     "Beginnen Sie mit einem interessanteren Einstieg, um die Aufmerksamkeit des Zuschauers zu gewinnen.",
+     "Klären Sie das Geheimnis im Tagebuch klarer und früher im Drehbuch, um die Spannung aufrechtzuerhalten.",
+     "Entwickeln Sie den Konflikt zwischen den Freunden und Herrn Berg, um ihn packender und persönlicher zu machen.",
+     "Fügen Sie mehr Dialoge hinzu, um die Charaktere und ihre Motivationen besser zu entwickeln.",
+     "Streichen Sie überflüssige oder wiederholende Sätze, um die Geschichte straffer zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 300.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 2,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 3.88,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, was soll das?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier deplatziert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ohne Spaß jetzt?",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist oft holprig und wenig authentisch. 'Ohne Spaß jetzt?' ist eine unnötige Phrase.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Ich kenne diese Stelle",
+      "Kriterium": "logik",
+      "problem": "Robin kennt die Stelle im Wald, aber es wird nicht erklärt, wie. Das ist eine fehlende Information.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Hier ist es!",
+      "Kriterium": "straffheit",
+      "problem": "Die Enthüllung des Fundortes ist abrupt und wenig spannend. Es fehlt eine Beschreibung der Umgebung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich habe damals einen Fehler gemacht",
+      "Kriterium": "figuren",
+      "problem": "Mias Motivation, die Wahrheit zu verbergen, ist zu vage. Der 'Fehler' wird nicht erklärt und wirkt daher unbedeutend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Bruder, der will uns das",
+      "Kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von 'Bruder' wirkt repetitiv und wenig natürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Aber was, wenn er uns erwischt?",
+      "Kriterium": "konflikt",
+      "problem": "Die Gefahr ist offensichtlich, aber die Reaktion ist passiv. Es fehlt eine proaktive Planung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Da! Ein Ast, wir können",
+      "Kriterium": "logik",
+      "problem": "Die Lösung mit dem Ast ist unrealistisch und wirkt wie eine billige Fluchtmöglichkeit.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Ich kann nicht mehr...",
+      "Kriterium": "figuren",
+      "problem": "Robins plötzliche Erschöpfung ist unmotiviert und wirkt wie eine billige Möglichkeit, Spannung zu erzeugen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Was würdet ihr tun, wenn",
+      "Kriterium": "ende",
+      "problem": "Die Frage an die Zuschauer ist generisch und wenig befriedigend. Es fehlt eine klare Pointe oder ein Nachwirken der Ereignisse.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde finden ein Tagebuch, das eine Wahrheit über Herrn Berg enthüllt, und müssen es vor ihm schützen.",
+     "wer_ist_verantwortlich": "Herr Berg hat das Tagebuch versteckt und versucht, die darin enthaltene Wahrheit zu vertuschen. Mia hat in der Vergangenheit einen Fehler gemacht, der nun ans Licht kommen könnte.",
+     "motiv": "Herr Berg will die Wahrheit vertuschen, um seine Reputation zu schützen. Mia will den Fehler aus der Vergangenheit nicht öffentlich gemacht haben.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was genau steht im Tagebuch über Herrn Berg und den Schüler?",
+      "Was ist der 'Fehler', den Mia gemacht hat?",
+      "Warum folgt Herr Berg den Freunden?"
+     ]
+    },
+    "zusammenfassung": "Die Freunde Nex, Mia und Robin finden ein Tagebuch mit Koordinaten, das sie zu einem versteckten Tagebuch von Herrn Berg führt. Als Herr Berg versucht, das Tagebuch zu beschlagnahmen, fliehen die Freunde und retten die Wahrheit vor ihm. Die Geschichte endet mit einer Frage an die Zuschauer, was sie tun würden, wenn die Wahrheit unangenehm wäre.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, was soll das?' durch eine natürlichere Formulierung, die zum Charakter von Mia passt.",
+     "Zeile 7: Füge eine kurze Erklärung hinzu, wie Robin die Stelle im Wald kennt (z.B. 'Ich war mal mit meinem Vater hier wandern').",
+     "Zeile 16: Gib einen konkreten Hinweis auf den 'Fehler', den Mia gemacht hat, um ihre Motivation glaubwürdiger zu machen.",
+     "Zeile 23: Ersetze die unrealistische Lösung mit dem Ast durch eine glaubwürdigere Ablenkung oder Verteidigungsstrategie.",
+     "Zeile 31: Formuliere die Frage an die Zuschauer spezifischer, um eine stärkere Verbindung zur Geschichte herzustellen (z.B. 'Was hättet ihr getan, um Herrn Berg aufzuhalten?')."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 501.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.54",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.88",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jeden Morgen dieselben Zahlen an Mias Spind.",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist langweilig und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Es geht um Herrn Berg und einen Schüler...",
+    "kriterium": "wendung",
+    "problem": "Die Enthüllung des Geheimnisses ist zu vage und unklar.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Ich kann nicht mehr... ich bin zu langsam.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen den Freunden und Herrn Berg ist zu schwach und nicht ausreichend entwickelt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, was soll das?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier deplatziert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ohne Spaß jetzt?",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist oft holprig und wenig authentisch. 'Ohne Spaß jetzt?' ist eine unnötige Phrase.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Ich kenne diese Stelle",
+    "Kriterium": "logik",
+    "problem": "Robin kennt die Stelle im Wald, aber es wird nicht erklärt, wie. Das ist eine fehlende Information.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Hier ist es!",
+    "Kriterium": "straffheit",
+    "problem": "Die Enthüllung des Fundortes ist abrupt und wenig spannend. Es fehlt eine Beschreibung der Umgebung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ich habe damals einen Fehler gemacht",
+    "Kriterium": "figuren",
+    "problem": "Mias Motivation, die Wahrheit zu verbergen, ist zu vage. Der 'Fehler' wird nicht erklärt und wirkt daher unbedeutend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Bruder, der will uns das",
+    "Kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von 'Bruder' wirkt repetitiv und wenig natürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Aber was, wenn er uns erwischt?",
+    "Kriterium": "konflikt",
+    "problem": "Die Gefahr ist offensichtlich, aber die Reaktion ist passiv. Es fehlt eine proaktive Planung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Da! Ein Ast, wir können",
+    "Kriterium": "logik",
+    "problem": "Die Lösung mit dem Ast ist unrealistisch und wirkt wie eine billige Fluchtmöglichkeit.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Ich kann nicht mehr...",
+    "Kriterium": "figuren",
+    "problem": "Robins plötzliche Erschöpfung ist unmotiviert und wirkt wie eine billige Möglichkeit, Spannung zu erzeugen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Was würdet ihr tun, wenn",
+    "Kriterium": "ende",
+    "problem": "Die Frage an die Zuschauer ist generisch und wenig befriedigend. Es fehlt eine klare Pointe oder ein Nachwirken der Ereignisse.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Die Freunde finden ein Tagebuch, das eine Wahrheit über Herrn Berg enthüllt, und müssen es vor ihm schützen.",
+   "wer_ist_verantwortlich": "Herr Berg hat das Tagebuch versteckt und versucht, die darin enthaltene Wahrheit zu vertuschen. Mia hat in der Vergangenheit einen Fehler gemacht, der nun ans Licht kommen könnte.",
+   "motiv": "Herr Berg will die Wahrheit vertuschen, um seine Reputation zu schützen. Mia will den Fehler aus der Vergangenheit nicht öffentlich gemacht haben.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was genau steht im Tagebuch über Herrn Berg und den Schüler?",
+    "Was ist der 'Fehler', den Mia gemacht hat?",
+    "Warum folgt Herr Berg den Freunden?"
+   ]
+  },
+  "zusammenfassung": "Die Freunde Nex, Mia und Robin finden ein Tagebuch mit Koordinaten, das sie zu einem versteckten Tagebuch von Herrn Berg führt. Als Herr Berg versucht, das Tagebuch zu beschlagnahmen, fliehen die Freunde und retten die Wahrheit vor ihm. Die Geschichte endet mit einer Frage an die Zuschauer, was sie tun würden, wenn die Wahrheit unangenehm wäre.",
+  "anweisungen": [
+   "Beginnen Sie mit einem interessanteren Einstieg, um die Aufmerksamkeit des Zuschauers zu gewinnen.",
+   "Klären Sie das Geheimnis im Tagebuch klarer und früher im Drehbuch, um die Spannung aufrechtzuerhalten.",
+   "Entwickeln Sie den Konflikt zwischen den Freunden und Herrn Berg, um ihn packender und persönlicher zu machen.",
+   "Fügen Sie mehr Dialoge hinzu, um die Charaktere und ihre Motivationen besser zu entwickeln.",
+   "Streichen Sie überflüssige oder wiederholende Sätze, um die Geschichte straffer zu gestalten.",
+   "Zeile 2: Ersetze 'Digga, was soll das?' durch eine natürlichere Formulierung, die zum Charakter von Mia passt.",
+   "Zeile 7: Füge eine kurze Erklärung hinzu, wie Robin die Stelle im Wald kennt (z.B. 'Ich war mal mit meinem Vater hier wandern').",
+   "Zeile 16: Gib einen konkreten Hinweis auf den 'Fehler', den Mia gemacht hat, um ihre Motivation glaubwürdiger zu machen.",
+   "Zeile 23: Ersetze die unrealistische Lösung mit dem Ast durch eine glaubwürdigere Ablenkung oder Verteidigungsstrategie.",
+   "Zeile 31: Formuliere die Frage an die Zuschauer spezifischer, um eine stärkere Verbindung zur Geschichte herzustellen (z.B. 'Was hättet ihr getan, um Herrn Berg aufzuhalten?')."
+  ]
+ },
+ "werkstatt_lauf": "23"
+}
