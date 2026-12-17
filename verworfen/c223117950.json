@@ -1,0 +1,788 @@
+{
+ "saetze": [
+  "Jonas, was ist los? Du siehst sauer aus!",
+  "Robin, wie konntest du meine Idee für die Schulzeitung einfach so übernehmen?",
+  "Ich habe sie nicht einfach übernommen! Ich wollte nur helfen.",
+  "Bruder, was ist hier los? Warum streitet ihr?",
+  "Robin hat meine Idee für die Schulzeitung gestohlen und tut so, als wäre es seine.",
+  "Das stimmt nicht! Ich wollte sie nur verbessern.",
+  "Warum hast du nichts gesagt? Jonas hätte dir doch geholfen.",
+  "Ich wollte es dir später erklären. Es sollte eine Überraschung sein.",
+  "Eine Überraschung? Du hast mich vor der ganzen Klasse bloßgestellt!",
+  "Robin, zeig Jonas deine Notizen. Vielleicht versteht er dann, was du vorhattest.",
+  "Hier, schaut euch das an.",
+  "Das ist doch meine Idee. Aber... warum sind da so viele Änderungen?",
+  "Die Zeitung fand sie zu... gewagt. Ich habe sie verbessert, damit sie sie annehmen.",
+  "Und du wolltest sie wirklich mir geben?",
+  "Natürlich! Ich würde dich nie betrügen.",
+  "Ich... ich bin mir nicht sicher, ob das noch meine Idee ist.",
+  "Jonas, schau dir doch an, was Robin alles gemacht hat. Er wollte dir helfen.",
+  "Aber warum hast du nicht einfach mit mir geredet?",
+  "Ich hatte Angst, dass du sauer wirst. Ich wollte nur das Beste für uns.",
+  "Und jetzt? Was machen wir jetzt?",
+  "Ich weiß nicht. Vielleicht... vielleicht können wir es zusammen machen.",
+  "Das wäre toll. Ich wollte nie, dass du denkst, ich hätte dich betrogen.",
+  "Ich weiß. Es tut mir leid, dass ich so sauer war.",
+  "Mir auch. Ich hätte es dir früher sagen sollen.",
+  "Gut, dann ist das ja geklärt. Und jetzt lasst uns die Idee zusammen fertig machen.",
+  "Schau mal, Jonas. Die Zeitung hat deine Idee veröffentlicht.",
+  "Wirklich? Das ist toll!",
+  "Ja, und sie haben sogar deine Änderungen übernommen.",
+  "Danke, Robin. Das bedeutet mir viel.",
+  "Und ich dachte schon, wir hätten einen echten Streit in unserer Gruppe.",
+  "Manchmal sind die besten Freunde die größten Retter. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "nex",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "nervös",
+  "nervös",
+  "traurig",
+  "wütend",
+  "nervös",
+  "nervös",
+  "neutral",
+  "traurig",
+  "wütend",
+  "traurig",
+  "neutral",
+  "nervös",
+  "wütend",
+  "traurig",
+  "nervös",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Idee",
+  "Schulzeitung",
+  "Überraschung",
+  "Notizen",
+  "Rettung",
+  "Freundschaft",
+  "Missverständnis",
+  "Zusammenarbeit"
+ ],
+ "hashtags": [
+  "#Verrat",
+  "#Freundschaft",
+  "#Schulzeitung",
+  "#Missverständnis",
+  "#Überraschung",
+  "#NEXUS",
+  "#Zusammenarbeit",
+  "#Retter"
+ ],
+ "titel": "Die gestohlene Idee",
+ "stimmung": "spannung",
+ "beschreibung": "Jonas denkt, sein bester Freund Robin hat seine Idee für die Schulzeitung gestohlen. Doch dann stellt sich heraus, dass Robin nur versuchte, Jonas' Projekt zu retten. Gemeinsam arbeiten sie daran, die Idee zu veröffentlichen.",
+ "pruef_fehler": [],
+ "woerter": 313,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "jonas"
+ ],
+ "idee": "Jonas entdeckt, dass sein bester Freund Robin heimlich an einem geheimen Projekt für die Schulzeitung arbeitet, das eigentlich Jonas' Idee war, und stellt ihn öffentlich bloß – doch dann stellt sich heraus, dass Robin Jonas' Projekt retten wollte.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Robin hat Jonas' Idee heimlich weiterentwickelt, weil die Schulzeitung sie ablehnen wollte. Er plante, sie als seine eigene einzureichen, um sie später Jonas zu geben, als Überraschung.\nMOTIVE: Nex will Jonas helfen, Robin versteht nicht, warum Jonas sauer ist, Jonas will sich rächen, weil er sich betrogen fühlt.\nHOOK: \"Robin, du Verräter! Das war meine Idee!\"\nKONFLIKT: Jonas will Robin bloßstellen, weil er denkt, Robin hätte seine Idee gestohlen. Nex will verhindern, dass Jonas alles kaputt macht.\nHINWEISE: Robin sagt: \"Ich wollte nur helfen.\" und \"Es sollte eine Überraschung sein.\"\nFALSCHE_FAEHRTE: Nex denkt zuerst, Robin hätte die Idee wirklich gestohlen, weil er so nervös wirkt.\nESKALATION: Jonas stellt Robin vor der ganzen Klasse bloß, Nex versucht zu vermitteln, aber beide streiten sich.\nWENDUNG: Robin zeigt Jonas seine Notizen – die Idee war immer noch Jonas', aber mit vielen Verbesserungen.\nAUFLOESUNG: Robin erklärt: \"Die Zeitung wollte deine Idee nicht. Ich hab sie verbessert, um sie später als deine zu veröffentlichen.\"\nENDE: Jonas ist sprachlos, Nex lacht und sagt: \"Und ich dachte schon, wir hätten einen echten Verräter in unserer Gruppe.\"\nSTIMMUNG: drama|spannung\nORTE: schulhof|klassenzimmer",
+ "id": "c223117950",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.76,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Robin, du Verräter!",
+     "kriterium": "dialog",
+     "problem": "Die Ansprache als 'Verräter' ist zu hart und passt nicht zum restlichen Dialog.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Robin, zeig ihnen deine Notizen.",
+     "kriterium": "logik",
+     "problem": "Nex wechselt plötzlich von wütend auf neutral und fordert Robin auf, seine Notizen zu zeigen, ohne dass ein Grund dafür genannt wird.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Jonas, schau dir doch an, was er alles gemacht hat.",
+     "kriterium": "konflikt",
+     "problem": "Nex' Satz klingt zu versöhnlich, obwohl Jonas immer noch wütend ist und der Konflikt nicht gelöst wurde.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas ist sauer auf Robin wegen der Idee für die Schulzeitung.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte Jonas helfen und seine Idee verbessern.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas ist wütend auf Robin, weil er Jonas' Idee für die Schulzeitung 'gestohlen' hat. Robin erklärt, dass er die Idee nur verbessern wollte, um sie später als Jonas' zu veröffentlichen. Nex versucht, die Situation zu klären.",
+   "anweisungen": [
+    "Entferne oder mildere den Ausdruck 'Verräter' in Zeile 1.",
+    "Füge in Zeile 10 einen Grund hinzu, warum Nex plötzlich neutral ist und Robin um seine Notizen bittet.",
+    "Verstärke den Konflikt in Zeile 23, indem Jonas' Wut weiterhin deutlich gemacht wird oder Nex eine bessere Argumentation verwendet, um Jonas zu beruhigen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 296.0
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 4,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.22,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 4,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Ich habe nichts geklaut!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist zu einfach und wenig nuanciert. Robin könnte defensiver oder erklärender reagieren.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Und warum hast du nichts gesagt?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist zu direkt und wiederholt Jonas' Vorwurf. Es fehlt eine subtilere Andeutung von Jonas' Gefühl der Täuschung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Die Zeitung wollte deine Idee nicht.",
+     "kriterium": "logik",
+     "problem": "Warum hat die Zeitung die Idee abgelehnt? Das ist ein wichtiger Kontext, der fehlt und die Motivation von Robin nicht vollständig erklärt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Und ich dachte schon, wir hätten einen echten Verräter in unserer Gruppe.",
+     "kriterium": "figuren",
+     "problem": "Nex' Kommentar wirkt deplatziert und wenig passend zum Ton der Geschichte. Es ist eine unnötige, dramatische Übertreibung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Das ist doch nicht mehr meine Idee.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Reaktion wirkt nach der Erklärung von Robin etwas unlogisch und wenig überzeugend. Er sollte eher nachdenklicher sein.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Wer hätte gedacht, dass Robin Jonas' Idee retten wollte?",
+     "kriterium": "ende",
+     "problem": "Die Erzählerzeile ist zu platt und wenig überraschend. Sie fasst das Offensichtliche zusammen, anstatt einen nachdenklichen Abschluss zu bieten.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Wie konntest du meine Idee klauen?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und konfrontativ für den Anfang. Es wirkt übertrieben dramatisch.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas beschuldigt Robin, seine Idee für die Schulzeitung gestohlen zu haben.",
+    "wer_ist_verantwortlich": "Robin hat Jonas' Idee verändert und wollte sie als seine eigene veröffentlichen, um Jonas zu helfen.",
+    "motiv": "Robin wollte Jonas' Idee verbessern und ihm helfen, sie in der Schulzeitung zu veröffentlichen, da sie anscheinend nicht direkt akzeptiert wurde.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat die Zeitung Jonas' ursprüngliche Idee abgelehnt?",
+     "Warum hat Robin Jonas nicht direkt von seinen Änderungen und seinem Plan erzählt?"
+    ]
+   },
+   "zusammenfassung": "Robin wird von Jonas beschuldigt, dessen Idee für die Schulzeitung gestohlen zu haben. Robin erklärt, er habe die Idee verbessert, um sie später als Jonas' zu veröffentlichen. Nach anfänglichem Zorn erkennt Jonas, dass Robin versucht hat, ihm zu helfen, und die beiden versöhnen sich.",
+   "anweisungen": [
+    "Zeile 2: Ändere den Dialog zu etwas weniger konfrontativ. Zum Beispiel: 'Was ist los, Jonas? Du siehst sauer aus.'",
+    "Zeile 7: Formuliere die Frage um, um subtiler zu sein. Zum Beispiel: 'Warum hast du es mir nicht gesagt?'",
+    "Zeile 13: Füge eine kurze Erklärung hinzu, warum die Zeitung Jonas' Idee abgelehnt hat. Zum Beispiel: 'Die Zeitung fand sie zu... gewagt.'",
+    "Zeile 16: Entferne Nex' Kommentar. Er lenkt vom Konflikt ab.",
+    "Zeile 23: Lass Jonas nachdenklicher reagieren. Zum Beispiel: 'Ich... ich bin mir nicht sicher, ob das noch meine Idee ist.'",
+    "Zeile 28: Überarbeite die Erzählerzeile zu etwas weniger offensichtlich. Zum Beispiel: 'Manchmal sind die besten Freunde die größten Retter.'",
+    "Füge eine Szene hinzu, in der Robin Jonas' Idee in der Zeitung sieht und sich darüber freut, dass sie veröffentlicht wurde, auch wenn sie verändert ist."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 548.9
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Das ist doch meine Idee. Aber... warum sind da so viele Änderungen?",
+     "kriterium": "dialog",
+     "problem": "Jonas' Frage klingt nicht authentisch, da er doch die Änderungen sehen kann",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Aber warum hast du nicht einfach mit mir geredet?",
+     "kriterium": "dialog",
+     "problem": "Jonas' Frage ist berechtigt, aber Robin hat seine Gründe bereits erklärt",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Schau mal, Jonas. Die Zeitung hat deine Idee veröffentlicht.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie die Zeitung von der Idee erfahren hat, da Robin sie angeblich verbessert hat",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas ist sauer auf Robin wegen der Schulzeitungsidee",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte Jonas' Idee verbessern",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas ist sauer auf Robin, weil er seine Idee für die Schulzeitung 'gestohlen' hat. Nex versucht zu vermitteln und Robin erklärt, dass er Jonas' Idee nur verbessern wollte. Jonas ist zunächst skeptisch, aber Nex kann ihn überzeugen, dass Robin es gut gemeint hat. Am Ende einigen sie sich darauf, die Idee gemeinsam umzusetzen.",
+   "anweisungen": [
+    "In Zeile 12 Jonas' Frage anpassen, um authentischer zu klingen",
+    "In Zeile 18 Jonas' Frage streichen oder durch eine andere Frage ersetzen, die Robins Gründe nicht wiederholt",
+    "In Zeile 26 klären, wie die Zeitung von der Idee erfahren hat"
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 296.2
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.95,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Robin, wie konntest du meine Idee",
+     "Kriterium": "konflikt",
+     "problem": "Der Konflikt beginnt sehr abrupt und ohne Vorbereitung. Jonas' Reaktion wirkt übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Warum hast du nichts gesagt?",
+     "Kriterium": "figuren",
+     "problem": "Nex' Frage ist unpassend und wirkt aufgesetzt. Er greift ohne erkennbaren Grund in den Streit ein.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Robin, zeig Jonas deine Notizen.",
+     "Kriterium": "straffheit",
+     "problem": "Die Lösung des Konflikts ist zu schnell und einfach. Die Notizen lösen das Problem ohne echte Auseinandersetzung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich weiß nicht.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und unbefriedigend. Die Versöhnung wirkt gezwungen und ohne tiefergehende Reflexion.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Und jetzt? Was machen wir jetzt?",
+     "Kriterium": "dialog",
+     "problem": "Die Frage von Nex ist unnötig und unterbricht den Fluss des Gesprächs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Schau mal, Jonas.",
+     "Kriterium": "straffheit",
+     "problem": "Die Information, dass die Zeitung die Idee veröffentlicht hat, kommt ohne Spannung und wirkt wie eine reine Plot-Device.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin hat eine Idee von Jonas für die Schulzeitung verändert und veröffentlicht, ohne Jonas vorher zu informieren.",
+    "wer_ist_verantwortlich": "Robin hat die Idee verändert und veröffentlicht. Jonas hat sich zunächst wütend gezeigt.",
+    "motiv": "Robin wollte die Idee verbessern, damit sie von der Zeitung angenommen wird und Jonas nicht bloßstellen wollte. Jonas wollte seine Idee für die Schulzeitung präsentieren.",
+    "wendung": "Die Zeitung hat Jonas' ursprüngliche Idee veröffentlicht, nachdem Robin sie verändert hatte.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas ist wütend, weil Robin eine Idee für die Schulzeitung übernommen hat. Nach einem Streit zeigen sich jedoch, dass Robin die Idee nur verbessern und Jonas nicht vor der Klasse bloßstellen wollte. Am Ende arbeiten sie zusammen und die Zeitung veröffentlicht Jonas' Idee, was zu einer Versöhnung führt.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite Jonas' erste Reaktion. Lass ihn zunächst besorgt wirken, bevor er wütend wird. Das macht seine Reaktion glaubwürdiger.",
+    "Zeile 7: Entferne Nex' Frage. Lass Jonas und Robin den Konflikt selbstständig lösen.",
+    "Zeile 10: Ersetze die Notizen durch eine Diskussion über die Änderungen. Lass Jonas und Robin gemeinsam über die Verbesserungen sprechen und ihre Perspektiven austauschen.",
+    "Zeile 16: Lass Jonas länger zögern und seine Unsicherheit ausdrücken. Zeige, dass er mit der Situation ringt.",
+    "Zeile 26: Baue Spannung vor der Enthüllung auf. Lass Jonas und Robin nervös auf die Reaktion der Zeitung warten.",
+    "Zeile 31: Ersetze das Outro durch einen Cliffhanger, der auf eine zukünftige Herausforderung oder ein neues Problem hinweist, das die Gruppe gemeinsam bewältigen muss."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 442.2
+  }
+ ],
+ "dauer_s": 1404.2,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 128.5,
+  "plan_s": 259.4,
+  "dialog_s": 413.9,
+  "lektorat_s": 395.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 863.5,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.26,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.56,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 12,
+      "zitat": "Das ist doch meine Idee. Aber... warum sind da so viele Änderungen?",
+      "kriterium": "dialog",
+      "problem": "Jonas' Frage klingt nicht authentisch, da er doch die Änderungen sehen kann",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Aber warum hast du nicht einfach mit mir geredet?",
+      "kriterium": "dialog",
+      "problem": "Jonas' Frage ist berechtigt, aber Robin hat seine Gründe bereits erklärt",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Schau mal, Jonas. Die Zeitung hat deine Idee veröffentlicht.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie die Zeitung von der Idee erfahren hat, da Robin sie angeblich verbessert hat",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas ist sauer auf Robin wegen der Schulzeitungsidee",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte Jonas' Idee verbessern",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jonas ist sauer auf Robin, weil er seine Idee für die Schulzeitung 'gestohlen' hat. Nex versucht zu vermitteln und Robin erklärt, dass er Jonas' Idee nur verbessern wollte. Jonas ist zunächst skeptisch, aber Nex kann ihn überzeugen, dass Robin es gut gemeint hat. Am Ende einigen sie sich darauf, die Idee gemeinsam umzusetzen.",
+    "anweisungen": [
+     "In Zeile 12 Jonas' Frage anpassen, um authentischer zu klingen",
+     "In Zeile 18 Jonas' Frage streichen oder durch eine andere Frage ersetzen, die Robins Gründe nicht wiederholt",
+     "In Zeile 26 klären, wie die Zeitung von der Idee erfahren hat"
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 296.2
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.95,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Robin, wie konntest du meine Idee",
+      "Kriterium": "konflikt",
+      "problem": "Der Konflikt beginnt sehr abrupt und ohne Vorbereitung. Jonas' Reaktion wirkt übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Warum hast du nichts gesagt?",
+      "Kriterium": "figuren",
+      "problem": "Nex' Frage ist unpassend und wirkt aufgesetzt. Er greift ohne erkennbaren Grund in den Streit ein.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Robin, zeig Jonas deine Notizen.",
+      "Kriterium": "straffheit",
+      "problem": "Die Lösung des Konflikts ist zu schnell und einfach. Die Notizen lösen das Problem ohne echte Auseinandersetzung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich weiß nicht.",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und unbefriedigend. Die Versöhnung wirkt gezwungen und ohne tiefergehende Reflexion.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Und jetzt? Was machen wir jetzt?",
+      "Kriterium": "dialog",
+      "problem": "Die Frage von Nex ist unnötig und unterbricht den Fluss des Gesprächs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Schau mal, Jonas.",
+      "Kriterium": "straffheit",
+      "problem": "Die Information, dass die Zeitung die Idee veröffentlicht hat, kommt ohne Spannung und wirkt wie eine reine Plot-Device.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin hat eine Idee von Jonas für die Schulzeitung verändert und veröffentlicht, ohne Jonas vorher zu informieren.",
+     "wer_ist_verantwortlich": "Robin hat die Idee verändert und veröffentlicht. Jonas hat sich zunächst wütend gezeigt.",
+     "motiv": "Robin wollte die Idee verbessern, damit sie von der Zeitung angenommen wird und Jonas nicht bloßstellen wollte. Jonas wollte seine Idee für die Schulzeitung präsentieren.",
+     "wendung": "Die Zeitung hat Jonas' ursprüngliche Idee veröffentlicht, nachdem Robin sie verändert hatte.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jonas ist wütend, weil Robin eine Idee für die Schulzeitung übernommen hat. Nach einem Streit zeigen sich jedoch, dass Robin die Idee nur verbessern und Jonas nicht vor der Klasse bloßstellen wollte. Am Ende arbeiten sie zusammen und die Zeitung veröffentlicht Jonas' Idee, was zu einer Versöhnung führt.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite Jonas' erste Reaktion. Lass ihn zunächst besorgt wirken, bevor er wütend wird. Das macht seine Reaktion glaubwürdiger.",
+     "Zeile 7: Entferne Nex' Frage. Lass Jonas und Robin den Konflikt selbstständig lösen.",
+     "Zeile 10: Ersetze die Notizen durch eine Diskussion über die Änderungen. Lass Jonas und Robin gemeinsam über die Verbesserungen sprechen und ihre Perspektiven austauschen.",
+     "Zeile 16: Lass Jonas länger zögern und seine Unsicherheit ausdrücken. Zeige, dass er mit der Situation ringt.",
+     "Zeile 26: Baue Spannung vor der Enthüllung auf. Lass Jonas und Robin nervös auf die Reaktion der Zeitung warten.",
+     "Zeile 31: Ersetze das Outro durch einen Cliffhanger, der auf eine zukünftige Herausforderung oder ein neues Problem hinweist, das die Gruppe gemeinsam bewältigen muss."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 442.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.95"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 12,
+    "zitat": "Das ist doch meine Idee. Aber... warum sind da so viele Änderungen?",
+    "kriterium": "dialog",
+    "problem": "Jonas' Frage klingt nicht authentisch, da er doch die Änderungen sehen kann",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Aber warum hast du nicht einfach mit mir geredet?",
+    "kriterium": "dialog",
+    "problem": "Jonas' Frage ist berechtigt, aber Robin hat seine Gründe bereits erklärt",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Schau mal, Jonas. Die Zeitung hat deine Idee veröffentlicht.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie die Zeitung von der Idee erfahren hat, da Robin sie angeblich verbessert hat",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Robin, wie konntest du meine Idee",
+    "Kriterium": "konflikt",
+    "problem": "Der Konflikt beginnt sehr abrupt und ohne Vorbereitung. Jonas' Reaktion wirkt übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Warum hast du nichts gesagt?",
+    "Kriterium": "figuren",
+    "problem": "Nex' Frage ist unpassend und wirkt aufgesetzt. Er greift ohne erkennbaren Grund in den Streit ein.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Robin, zeig Jonas deine Notizen.",
+    "Kriterium": "straffheit",
+    "problem": "Die Lösung des Konflikts ist zu schnell und einfach. Die Notizen lösen das Problem ohne echte Auseinandersetzung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ich weiß nicht.",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und unbefriedigend. Die Versöhnung wirkt gezwungen und ohne tiefergehende Reflexion.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Und jetzt? Was machen wir jetzt?",
+    "Kriterium": "dialog",
+    "problem": "Die Frage von Nex ist unnötig und unterbricht den Fluss des Gesprächs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Schau mal, Jonas.",
+    "Kriterium": "straffheit",
+    "problem": "Die Information, dass die Zeitung die Idee veröffentlicht hat, kommt ohne Spannung und wirkt wie eine reine Plot-Device.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robin hat eine Idee von Jonas für die Schulzeitung verändert und veröffentlicht, ohne Jonas vorher zu informieren.",
+   "wer_ist_verantwortlich": "Robin hat die Idee verändert und veröffentlicht. Jonas hat sich zunächst wütend gezeigt.",
+   "motiv": "Robin wollte die Idee verbessern, damit sie von der Zeitung angenommen wird und Jonas nicht bloßstellen wollte. Jonas wollte seine Idee für die Schulzeitung präsentieren.",
+   "wendung": "Die Zeitung hat Jonas' ursprüngliche Idee veröffentlicht, nachdem Robin sie verändert hatte.",
+   "offene_fragen": []
+  },
+  "zusammenfassung": "Jonas ist wütend, weil Robin eine Idee für die Schulzeitung übernommen hat. Nach einem Streit zeigen sich jedoch, dass Robin die Idee nur verbessern und Jonas nicht vor der Klasse bloßstellen wollte. Am Ende arbeiten sie zusammen und die Zeitung veröffentlicht Jonas' Idee, was zu einer Versöhnung führt.",
+  "anweisungen": [
+   "In Zeile 12 Jonas' Frage anpassen, um authentischer zu klingen",
+   "In Zeile 18 Jonas' Frage streichen oder durch eine andere Frage ersetzen, die Robins Gründe nicht wiederholt",
+   "In Zeile 26 klären, wie die Zeitung von der Idee erfahren hat",
+   "Zeile 2: Überarbeite Jonas' erste Reaktion. Lass ihn zunächst besorgt wirken, bevor er wütend wird. Das macht seine Reaktion glaubwürdiger.",
+   "Zeile 7: Entferne Nex' Frage. Lass Jonas und Robin den Konflikt selbstständig lösen.",
+   "Zeile 10: Ersetze die Notizen durch eine Diskussion über die Änderungen. Lass Jonas und Robin gemeinsam über die Verbesserungen sprechen und ihre Perspektiven austauschen.",
+   "Zeile 16: Lass Jonas länger zögern und seine Unsicherheit ausdrücken. Zeige, dass er mit der Situation ringt.",
+   "Zeile 26: Baue Spannung vor der Enthüllung auf. Lass Jonas und Robin nervös auf die Reaktion der Zeitung warten.",
+   "Zeile 31: Ersetze das Outro durch einen Cliffhanger, der auf eine zukünftige Herausforderung oder ein neues Problem hinweist, das die Gruppe gemeinsam bewältigen muss."
+  ]
+ },
+ "werkstatt_lauf": "24"
+}

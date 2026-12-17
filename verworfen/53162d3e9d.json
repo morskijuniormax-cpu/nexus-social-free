@@ -1,0 +1,618 @@
+{
+ "saetze": [
+  "Ben, was zum Teufel hast du getan?",
+  "Digga, du verkaufst Hausaufgaben? Das ist ja krass!",
+  "Ich hab dich gesehen, Ben. Mit dem Zettel von Lena.",
+  "Ich? Wallah, Bruder, ich doch nicht!",
+  "Ben hat deine Hausaufgaben verkauft, weil er dachte, du bekommst zu viel Anerkennung. Er wollte nur gesehen werden.",
+  "Und ich dachte, ich wäre der King der Geheimnisse!",
+  "Bruder, wenn du nicht der Dealermaster bist, wer dann?",
+  "Ich hab gesehen, wie du die Notizen an Max und Lisa verkauft hast.",
+  "Digga, du bist ja ein richtiger Unterweltboss!",
+  "Dann was, Ben? Dann bist du endlich wichtig?",
+  "Ich schwöre, ich hätte nie gedacht, dass du so tief sinkst, Ben!",
+  "Und du, Lena, hast du nie gemerkt, wie Ben sich fühlt?",
+  "Wallah, das ist ja mal richtig epic gescheitert!",
+  "Lena, vielleicht solltest du mal hören, was Ben wirklich sagt.",
+  "Ich mein, ich versteh schon, warum du das gemacht hast, Ben. Aber Lena hat Recht – das war nicht cool.",
+  "Und Jonas? Der war einfach nur neidisch. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "frech",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "frech",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "frech",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Hausaufgaben",
+  "Deal",
+  "Anerkennung",
+  "Freundschaft",
+  "Geheimnis",
+  "Neid>"
+ ],
+ "hashtags": [
+  "#Freundschaft,",
+  "#Geheimnis,",
+  "#TikTokStory,",
+  "#NEXUS>"
+ ],
+ "titel": "<Ben, der Hausaufgaben-Dealer>",
+ "stimmung": "drama",
+ "beschreibung": "Lena findet heraus, dass ihr bester Freund Ben ihre Hausaufgaben verkauft hat. Doch die Wahrheit ist komplexer als sie denkt.",
+ "pruef_fehler": [
+  "zu kurz: 168 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 168,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "mia"
+ ],
+ "idee": "Lena findet heraus, dass ihr bester Freund Ben heimlich ihre Hausaufgaben verkauft, um Geld für ein teures Gaming-Headset zu verdienen, und plant eine List, um ihn mit derselben Münze zu bezahlen.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: <Ben verkauft Lenas Hausaufgaben, um ein teures Headset zu kaufen, weil er denkt, sie bekommt zu viel Aufmerksamkeit von ihren Lehrern. Lena will sich mit gleicher Münze rächen, indem sie seine Geheimnisse veröffentlicht.>\n\nMOTIVE: <Lena: will Ben eine Lektion erteilen, verbirgt ihren Plan. Ben: will Anerkennung, verbirgt seinen Nebenverdienst. Jonas: will sich wichtig machen, verbirgt seine Angst vor Ben. Mia: will die Wahrheit sagen, verbirgt ihre Beobachtungen.>\n\nHOOK: <\"Ben, was zum Teufel hast du getan?\">>\n\nKONFLIKT: <Lena will Ben bestrafen, Ben will sein Geheimnis bewahren. Lena riskiert ihre Freundschaft, Ben riskiert seinen Ruf.>\n\nHINWEISE: <1. Lena: \"Du hast immer gesagt, wir teilen alles.\" 2. Ben: \"Ich wollte nur... besonders sein.\">\n\nFALSCHE_FAEHRTE: <Jonas wird zuerst verdächtigt, weil er oft Prahlereien von sich gibt und Lena und Ben gegenübergestellt werden.>\n\nESKALATION: <Lena beginnt, Bens Geheimnisse online zu teilen, Ben droht damit, ihre wahren Noten zu verraten.>\n\nWENDUNG: <Mia enthüllt, dass sie alles beobachtet hat und dass Ben eigentlich nur mehr Aufmerksamkeit von den Lehrern wollte, weil er sich unsichtbar fühlte.>\n\nAUFLOESUNG: <Mia: \"Ben hat deine Hausaufgaben verkauft, weil er dachte, du bekommst zu viel Anerkennung. Er wollte nur gesehen werden.\">\n\nENDE: <Lena und Ben versöhnen sich, Jonas ist beleidigt, dass er nicht der Böse sein darf.>\n\nSTIMMUNG: <lustig|emotional|spannung|drama>\n\nORTE: <Jugendzimmer|Schulhof>",
+ "versuch": 1,
+ "dauer_s": 2240.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 332.7,
+  "plan_s": 433.2,
+  "dialog_s": 655.5,
+  "lektorat_s": 422.2,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "53162d3e9d",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 168 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Ben, was zum Teufel hast du getan?",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist schwach und gibt keine Vorstellung davon, was passiert ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Ich hab gesehen, wie du die Notizen an Max und Lisa verkauft hast.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Mia das gesehen hat, da sie nicht dabei war.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Dann was, Ben? Dann bist du endlich wichtig?",
+     "kriterium": "dialog",
+     "problem": "Die Frage klingt nicht natürlich und passt nicht zu Mias Charakter.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ben hat Jonas' Hausaufgaben verkauft, um mehr Aufmerksamkeit zu bekommen.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "Ben wollte mehr Aufmerksamkeit und Anerkennung.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Ben verkauft Jonas' Hausaufgaben, um Aufmerksamkeit zu erregen. Mia deckt Bens Tat auf und Jonas ist schockiert. Mia rät Lena, auf Bens wahre Gefühle zu hören.",
+   "anweisungen": [
+    "Bearbeite die Einleitung, um die Geschichte interessanter zu machen.",
+    "Kläre auf, wie Mia Bens Tat gesehen hat.",
+    "Passe Mias Dialog an, um natürlicher zu klingen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+    "Entwickle die Konflikte zwischen den Figuren weiter, um sie packender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 354.3
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 168 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, du verkaufst Hausaufgaben?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder zweiten Zeile ist übertrieben.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich? Wallah, Bruder, ich doch nicht!",
+     "Kriterium": "dialog",
+     "Problem": "Wieder zu viel Slang, wirkt unauthentisch.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ben hat deine Hausaufgaben verkauft,",
+     "Kriterium": "logik",
+     "Problem": "Mia sagt, Ben hat Jonas' Hausaufgaben verkauft, aber der Grund ist, dass Ben dachte, Jonas bekomme zu viel Anerkennung. Das ist widersprüchlich.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Lena, vielleicht solltest du mal hören,",
+     "Kriterium": "figuren",
+     "Problem": "Lena ist bisher nur eine Beobachterin. Warum sollte sie jetzt plötzlich eine wichtige Rolle spielen?",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Und Jonas? Der war einfach nur neidisch.",
+     "Kriterium": "ende",
+     "Problem": "Die Auflösung ist abrupt und unbefriedigend. Jonas' Neid wird einfach festgestellt, ohne dass er sich dafür entschuldigt oder die Situation reflektiert.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Folg NEXUS für mehr Storys.",
+     "Kriterium": "straffheit",
+     "Problem": "Das Outro ist ein Fremdkörper und unterbricht den Fluss der Geschichte.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ben wird beschuldigt, Hausaufgaben verkauft zu haben.",
+    "wer_ist_verantwortlich": "Ben hat die Hausaufgaben verkauft.",
+    "motiv": "Ben wollte gesehen werden und dachte, er würde Anerkennung bekommen.",
+    "wendung": "Jonas' Neid wird als der eigentliche Grund für seine Reaktion enthüllt.",
+    "offene_fragen": [
+     "Warum hat Ben gedacht, er würde Anerkennung bekommen, indem er Hausaufgaben verkauft?",
+     "Was genau hat Ben verkauft und an wen?",
+     "Wie hat Ben die Hausaufgaben von Lena bekommen?"
+    ]
+   },
+   "zusammenfassung": "Ben wird beschuldigt, Hausaufgaben verkauft zu haben, was zu einem Streit zwischen ihm, Jonas und Mia führt. Jonas versucht, Ben zu verteidigen, während Mia die Wahrheit aufdeckt: Ben hat die Hausaufgaben verkauft, weil er sich nach Anerkennung sehnte. Letztendlich stellt sich heraus, dass Jonas neidisch auf Ben war.",
+   "anweisungen": [
+    "Zeile 2 & 4: Reduziere den Slang drastisch. Lass ihn natürlicher wirken, wenn überhaupt.",
+    "Zeile 5: Überarbeite die Logik. Warum sollte Ben Jonas' Hausaufgaben verkaufen, um ihn zu bestrafen? Das macht keinen Sinn. Erkläre den Zusammenhang klarer.",
+    "Zeile 12: Gib Lena eine aktivere Rolle. Lass sie vielleicht Ben verteidigen oder Jonas' Verhalten hinterfragen.",
+    "Zeile 16: Entwickle Jonas' Neid weiter. Lass ihn seine Reaktion bereuen oder sich für sein Verhalten entschuldigen. Gib ihm eine Entwicklung.",
+    "Zeile 16: Entferne das Outro und lass die Geschichte mit einem stärkeren, subtileren Abschluss enden, der die Charaktere und ihre Beziehungen widerspiegelt.",
+    "Gesamt: Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßige Slang-Ausdrücke. Versuche, die Motivationen der Charaktere klarer darzustellen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 533.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 3.0,
+   "wendung": 4.5,
+   "ende": 5.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.83,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.02,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 168 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Ben, was zum Teufel hast du getan?",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist schwach und gibt keine Vorstellung davon, was passiert ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Ich hab gesehen, wie du die Notizen an Max und Lisa verkauft hast.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Mia das gesehen hat, da sie nicht dabei war.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Dann was, Ben? Dann bist du endlich wichtig?",
+      "kriterium": "dialog",
+      "problem": "Die Frage klingt nicht natürlich und passt nicht zu Mias Charakter.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ben hat Jonas' Hausaufgaben verkauft, um mehr Aufmerksamkeit zu bekommen.",
+     "wer_ist_verantwortlich": "Ben",
+     "motiv": "Ben wollte mehr Aufmerksamkeit und Anerkennung.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Ben verkauft Jonas' Hausaufgaben, um Aufmerksamkeit zu erregen. Mia deckt Bens Tat auf und Jonas ist schockiert. Mia rät Lena, auf Bens wahre Gefühle zu hören.",
+    "anweisungen": [
+     "Bearbeite die Einleitung, um die Geschichte interessanter zu machen.",
+     "Kläre auf, wie Mia Bens Tat gesehen hat.",
+     "Passe Mias Dialog an, um natürlicher zu klingen.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+     "Entwickle die Konflikte zwischen den Figuren weiter, um sie packender zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 354.3
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 2,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 168 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, du verkaufst Hausaufgaben?",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder zweiten Zeile ist übertrieben.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ich? Wallah, Bruder, ich doch nicht!",
+      "Kriterium": "dialog",
+      "Problem": "Wieder zu viel Slang, wirkt unauthentisch.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Ben hat deine Hausaufgaben verkauft,",
+      "Kriterium": "logik",
+      "Problem": "Mia sagt, Ben hat Jonas' Hausaufgaben verkauft, aber der Grund ist, dass Ben dachte, Jonas bekomme zu viel Anerkennung. Das ist widersprüchlich.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Lena, vielleicht solltest du mal hören,",
+      "Kriterium": "figuren",
+      "Problem": "Lena ist bisher nur eine Beobachterin. Warum sollte sie jetzt plötzlich eine wichtige Rolle spielen?",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Und Jonas? Der war einfach nur neidisch.",
+      "Kriterium": "ende",
+      "Problem": "Die Auflösung ist abrupt und unbefriedigend. Jonas' Neid wird einfach festgestellt, ohne dass er sich dafür entschuldigt oder die Situation reflektiert.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Folg NEXUS für mehr Storys.",
+      "Kriterium": "straffheit",
+      "Problem": "Das Outro ist ein Fremdkörper und unterbricht den Fluss der Geschichte.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ben wird beschuldigt, Hausaufgaben verkauft zu haben.",
+     "wer_ist_verantwortlich": "Ben hat die Hausaufgaben verkauft.",
+     "motiv": "Ben wollte gesehen werden und dachte, er würde Anerkennung bekommen.",
+     "wendung": "Jonas' Neid wird als der eigentliche Grund für seine Reaktion enthüllt.",
+     "offene_fragen": [
+      "Warum hat Ben gedacht, er würde Anerkennung bekommen, indem er Hausaufgaben verkauft?",
+      "Was genau hat Ben verkauft und an wen?",
+      "Wie hat Ben die Hausaufgaben von Lena bekommen?"
+     ]
+    },
+    "zusammenfassung": "Ben wird beschuldigt, Hausaufgaben verkauft zu haben, was zu einem Streit zwischen ihm, Jonas und Mia führt. Jonas versucht, Ben zu verteidigen, während Mia die Wahrheit aufdeckt: Ben hat die Hausaufgaben verkauft, weil er sich nach Anerkennung sehnte. Letztendlich stellt sich heraus, dass Jonas neidisch auf Ben war.",
+    "anweisungen": [
+     "Zeile 2 & 4: Reduziere den Slang drastisch. Lass ihn natürlicher wirken, wenn überhaupt.",
+     "Zeile 5: Überarbeite die Logik. Warum sollte Ben Jonas' Hausaufgaben verkaufen, um ihn zu bestrafen? Das macht keinen Sinn. Erkläre den Zusammenhang klarer.",
+     "Zeile 12: Gib Lena eine aktivere Rolle. Lass sie vielleicht Ben verteidigen oder Jonas' Verhalten hinterfragen.",
+     "Zeile 16: Entwickle Jonas' Neid weiter. Lass ihn seine Reaktion bereuen oder sich für sein Verhalten entschuldigen. Gib ihm eine Entwicklung.",
+     "Zeile 16: Entferne das Outro und lass die Geschichte mit einem stärkeren, subtileren Abschluss enden, der die Charaktere und ihre Beziehungen widerspiegelt.",
+     "Gesamt: Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßige Slang-Ausdrücke. Versuche, die Motivationen der Charaktere klarer darzustellen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 533.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.02",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.63",
+   "dialog −1 (Code-Prüfung): Slang in 6 von 14 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+  ],
+  "code_fehler": [
+   "zu kurz: 168 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 6 von 14 Zeilen – wirkt aufgesetzt"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Ben, was zum Teufel hast du getan?",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist schwach und gibt keine Vorstellung davon, was passiert ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Ich hab gesehen, wie du die Notizen an Max und Lisa verkauft hast.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Mia das gesehen hat, da sie nicht dabei war.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Dann was, Ben? Dann bist du endlich wichtig?",
+    "kriterium": "dialog",
+    "problem": "Die Frage klingt nicht natürlich und passt nicht zu Mias Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, du verkaufst Hausaufgaben?",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder zweiten Zeile ist übertrieben.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ich? Wallah, Bruder, ich doch nicht!",
+    "Kriterium": "dialog",
+    "Problem": "Wieder zu viel Slang, wirkt unauthentisch.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Ben hat deine Hausaufgaben verkauft,",
+    "Kriterium": "logik",
+    "Problem": "Mia sagt, Ben hat Jonas' Hausaufgaben verkauft, aber der Grund ist, dass Ben dachte, Jonas bekomme zu viel Anerkennung. Das ist widersprüchlich.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Lena, vielleicht solltest du mal hören,",
+    "Kriterium": "figuren",
+    "Problem": "Lena ist bisher nur eine Beobachterin. Warum sollte sie jetzt plötzlich eine wichtige Rolle spielen?",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Und Jonas? Der war einfach nur neidisch.",
+    "Kriterium": "ende",
+    "Problem": "Die Auflösung ist abrupt und unbefriedigend. Jonas' Neid wird einfach festgestellt, ohne dass er sich dafür entschuldigt oder die Situation reflektiert.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Folg NEXUS für mehr Storys.",
+    "Kriterium": "straffheit",
+    "Problem": "Das Outro ist ein Fremdkörper und unterbricht den Fluss der Geschichte.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ben wird beschuldigt, Hausaufgaben verkauft zu haben.",
+   "wer_ist_verantwortlich": "Ben hat die Hausaufgaben verkauft.",
+   "motiv": "Ben wollte gesehen werden und dachte, er würde Anerkennung bekommen.",
+   "wendung": "Jonas' Neid wird als der eigentliche Grund für seine Reaktion enthüllt.",
+   "offene_fragen": [
+    "Warum hat Ben gedacht, er würde Anerkennung bekommen, indem er Hausaufgaben verkauft?",
+    "Was genau hat Ben verkauft und an wen?",
+    "Wie hat Ben die Hausaufgaben von Lena bekommen?"
+   ]
+  },
+  "zusammenfassung": "Ben wird beschuldigt, Hausaufgaben verkauft zu haben, was zu einem Streit zwischen ihm, Jonas und Mia führt. Jonas versucht, Ben zu verteidigen, während Mia die Wahrheit aufdeckt: Ben hat die Hausaufgaben verkauft, weil er sich nach Anerkennung sehnte. Letztendlich stellt sich heraus, dass Jonas neidisch auf Ben war.",
+  "anweisungen": [
+   "Bearbeite die Einleitung, um die Geschichte interessanter zu machen.",
+   "Kläre auf, wie Mia Bens Tat gesehen hat.",
+   "Passe Mias Dialog an, um natürlicher zu klingen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+   "Entwickle die Konflikte zwischen den Figuren weiter, um sie packender zu gestalten.",
+   "Zeile 2 & 4: Reduziere den Slang drastisch. Lass ihn natürlicher wirken, wenn überhaupt.",
+   "Zeile 5: Überarbeite die Logik. Warum sollte Ben Jonas' Hausaufgaben verkaufen, um ihn zu bestrafen? Das macht keinen Sinn. Erkläre den Zusammenhang klarer.",
+   "Zeile 12: Gib Lena eine aktivere Rolle. Lass sie vielleicht Ben verteidigen oder Jonas' Verhalten hinterfragen.",
+   "Zeile 16: Entwickle Jonas' Neid weiter. Lass ihn seine Reaktion bereuen oder sich für sein Verhalten entschuldigen. Gib ihm eine Entwicklung.",
+   "Zeile 16: Entferne das Outro und lass die Geschichte mit einem stärkeren, subtileren Abschluss enden, der die Charaktere und ihre Beziehungen widerspiegelt.",
+   "Gesamt: Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßige Slang-Ausdrücke. Versuche, die Motivationen der Charaktere klarer darzustellen."
+  ]
+ },
+ "werkstatt_lauf": "24"
+}

@@ -1,0 +1,650 @@
+{
+ "saetze": [
+  "Lina, dein Bruder chattet mit deinem Erzfeind!",
+  "Cringe. Das sieht nicht gut aus, Bruder.",
+  "Warte, was? Max ist doch dein Erzfeind!",
+  "Wild. Und jetzt?",
+  "Ohne Spaß jetzt? Das ist ja krass!",
+  "Und wie genau? Indem du dich mit dem Feind einlässt?",
+  "Und was, wenn er dich durchschaut hat?",
+  "Vielleicht mit den Beweisen?",
+  "Und wenn er uns erwischt?",
+  "Oder ihr lasst es einfach.",
+  "Ohne Spaß jetzt, das ist krass.",
+  "Endlich mal was Spannendes.",
+  "Und dann?",
+  "Und gewinnen den Wettbewerb.",
+  "Und was hättest du an Linas Stelle gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "kiki",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Bruder",
+  "Erzfeind",
+  "Sabotage",
+  "Beweise",
+  "Vertrauen",
+  "Wettbewerb",
+  "Chat",
+  "Warnung"
+ ],
+ "hashtags": [
+  "#Drama",
+  "#Freundschaft",
+  "#Vertrauen",
+  "#Geheimnis",
+  "#Schulhof",
+  "#Jugendzimmer",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Bruder gegen Erzfeind",
+ "stimmung": "spannung",
+ "beschreibung": "Lina entdeckt, dass ihr Bruder heimlich mit ihrem Erzfeind chattet und denkt, er verrät sie. Doch die Wahrheit ist überraschend. Wer hat recht? Wer vertraut wem?",
+ "pruef_fehler": [
+  "zu kurz: 91 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 91,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "robin"
+ ],
+ "idee": "Lina findet heraus, dass ihr Bruder heimlich mit ihrem Erzfeind aus der Schule chattet und plant, sie bei einem wichtigen Wettbewerb zu sabotieren, doch als sie ihn zur Rede stellt, stellt sich heraus, dass er eigentlich ihre Identität schützen wollte.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "**WAHRHEIT:** Linas Bruder Ben hat heimlich mit ihrem Erzfeind Max gechattet, um herauszufinden, dass Max Lina beim Wettbewerb sabotieren wollte. Er hat die Chats übernommen, um Lina zu schützen und Beweise zu sammeln.\n\n**MOTIVE:**\n- **Lina:** Will den Wettbewerb gewinnen, fühlt sich verraten, als sie den Chat sieht.\n- **Ben:** Will Lina beschützen, versteckt seine Aktion, um sie nicht zu beunruhigen.\n- **Max:** Will Lina sabotieren, weil er denkt, sie hat ihn beim letzten Wettbewerb unfair behandelt.\n\n**HOOK:** \"Lina, dein Bruder chattt mit deinem Erzfeind!\"\n\n**KONFLIKT:** Lina will den Wettbewerb gewinnen, Ben will sie beschützen, Max will sie sabotieren.\n\n**HINWEISE:**\n- Ben: \"Ich hab nur versucht, dich zu warnen.\"\n- Max: \"Du hast doch keine Ahnung, was wirklich los ist.\"\n\n**FALSCHE_FAEHRTE:** Lina verdächtigt Ben, mit Max gemeinsame Sache zu machen.\n\n**ESKALATION:** Lina konfrontiert Ben, Ben gesteht, Max droht mit Konsequenzen.\n\n**WENDUNG:** Ben zeigt Lina die Beweise, die er gesammelt hat.\n\n**AUFLOESUNG:** Ben: \"Ich wollte dich nur beschützen, Lina. Max wollte dich sabotieren.\"\n\n**ENDE:** Lina entschuldigt sich bei Ben und nutzt die Beweise, um Max zu stoppen. Ben: \"Nächstes Mal sagst du mir einfach Bescheid, okay?\"\n\n**STIMMUNG:** spannung\n\n**ORTE:** jugendzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 2108.6,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 174.5,
+  "plan_s": 355.4,
+  "dialog_s": 585.2,
+  "lektorat_s": 525.3,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "8c1ced9bc0",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.15,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+   ],
+   "code_fehler": [
+    "zu kurz: 91 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lina, dein Bruder chattet mit deinem Erzfeind!",
+     "kriterium": "hook",
+     "problem": "Die Geschichte fängt mit einer Information an, die für den Zuschauer nicht verständlich ist, da keine Hintergrundinfos bekannt sind.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Cringe. Das sieht nicht gut aus, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind teilweise gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Und gewinnen den Wettbewerb.",
+     "kriterium": "konflikt",
+     "problem": "Es gibt keinen Konflikt in der Geschichte, da nicht klar ist, was der Wettbewerb ist und was auf dem Spiel steht.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina hat herausgefunden, dass ihr Bruder mit ihrem Erzfeind chatet.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist Linas Bruder?",
+     "Wer ist ihr Erzfeind?",
+     "Was ist der Wettbewerb, von dem Robin spricht?"
+    ]
+   },
+   "zusammenfassung": "Lina findet heraus, dass ihr Bruder mit ihrem Erzfeind chatet. Kiki und Robin diskutieren, was sie tun sollen, und Robin schlägt vor, den Wettbewerb zu gewinnen.",
+   "anweisungen": [
+    "Kläre in der ersten Zeile, wer Lina und ihr Bruder sind und wer ihr Erzfeind ist.",
+    "Entwickle den Konflikt weiter, indem du mehr über den Wettbewerb und das Ziel erzählst.",
+    "Arbeite an den Dialogen, damit sie natürlicher klingen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Entscheide, ob die Geschichte mit einer Pointe oder einer offenen Frage enden soll."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 345.2
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 3.68,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+   ],
+   "code_fehler": [
+    "zu kurz: 91 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Lina, dein Bruder chattet mit deinem Erzfeind!",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu abrupt und erklärt zu viel auf einmal. Es fehlt eine visuelle oder emotionale Einleitung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Cringe. Das sieht nicht gut aus, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und wirkt erzwungen. 'Cringe' passt nicht zu einer 17-jährigen Katze mit Fliegerbrille.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Warte, was? Max ist doch dein Erzfeind!",
+     "kriterium": "dialog",
+     "problem": "Die Wiederholung von 'Erzfeind' wirkt redundant und platt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Und wie genau? Indem du dich mit dem Feind einlässt?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unnötig und der Dialog insgesamt zu explizit. Zeig, statt erzähl.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ohne Spaß jetzt, das ist krass.",
+     "kriterium": "straffheit",
+     "problem": "Die Wiederholung der Zeile 03 macht den Dialog langweilig und repetitiv.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Und gewinnen den Wettbewerb.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Auflösung des Konflikts und eine klare Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 12,
+     "zitat": "Und dann?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist isoliert und ohne Kontext. Sie trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina's Bruder chattet mit ihrem Erzfeind Max.",
+    "wer_ist_verantwortlich": "Lina's Bruder",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum chattet Lina's Bruder mit Max?",
+     "Um welchen Wettbewerb geht es?",
+     "Was ist der Hintergrund der Feindschaft zwischen Lina und Max?"
+    ]
+   },
+   "zusammenfassung": "Lina, die Hauptfigur, entdeckt, dass ihr Bruder mit ihrem Erzfeind Max chattet. Robin ist alarmiert und befürchtet, dass Max Lina ausnutzen könnte. Kiki, die Katze, findet die Situation amüsant und schlägt vor, es einfach laufen zu lassen, um einen Wettbewerb zu gewinnen.",
+   "anweisungen": [
+    "Zeile 0: Ersetze die Erzählerzeile durch eine visuelle Szene, die das Chatten zeigt, und lass die Figuren selbst reagieren.",
+    "Zeile 2: Überarbeite den Dialog von Kiki. Vermeide Slang und gestalte ihre Kommentare subtiler und witziger.",
+    "Zeile 5: Lass den Dialog indirekter sein. Zeige, wie Robin und Kiki auf das Chatten reagieren, anstatt es direkt zu kommentieren.",
+    "Zeile 11: Entferne die Wiederholung der Zeile 03.",
+    "Zeile 12: Entferne diese Zeile. Sie ist überflüssig.",
+    "Zeile 14: Füge eine Pointe hinzu, die den Wettbewerb und die Beziehung zwischen Lina und Max aufgreift. Lass Nex (die Hauptfigur) eine entscheidende Aktion durchführen, die die Situation entschärft oder zum Sieg führt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 474.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 3.0,
+   "dialog": 4.5,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 4.5
+  },
+  "gesamt": 3.91,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.15,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+    ],
+    "code_fehler": [
+     "zu kurz: 91 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lina, dein Bruder chattet mit deinem Erzfeind!",
+      "kriterium": "hook",
+      "problem": "Die Geschichte fängt mit einer Information an, die für den Zuschauer nicht verständlich ist, da keine Hintergrundinfos bekannt sind.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Cringe. Das sieht nicht gut aus, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Die Dialoge sind teilweise gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Und gewinnen den Wettbewerb.",
+      "kriterium": "konflikt",
+      "problem": "Es gibt keinen Konflikt in der Geschichte, da nicht klar ist, was der Wettbewerb ist und was auf dem Spiel steht.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina hat herausgefunden, dass ihr Bruder mit ihrem Erzfeind chatet.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist Linas Bruder?",
+      "Wer ist ihr Erzfeind?",
+      "Was ist der Wettbewerb, von dem Robin spricht?"
+     ]
+    },
+    "zusammenfassung": "Lina findet heraus, dass ihr Bruder mit ihrem Erzfeind chatet. Kiki und Robin diskutieren, was sie tun sollen, und Robin schlägt vor, den Wettbewerb zu gewinnen.",
+    "anweisungen": [
+     "Kläre in der ersten Zeile, wer Lina und ihr Bruder sind und wer ihr Erzfeind ist.",
+     "Entwickle den Konflikt weiter, indem du mehr über den Wettbewerb und das Ziel erzählst.",
+     "Arbeite an den Dialogen, damit sie natürlicher klingen.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+     "Entscheide, ob die Geschichte mit einer Pointe oder einer offenen Frage enden soll."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 345.2
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 3.68,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+    ],
+    "code_fehler": [
+     "zu kurz: 91 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Lina, dein Bruder chattet mit deinem Erzfeind!",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu abrupt und erklärt zu viel auf einmal. Es fehlt eine visuelle oder emotionale Einleitung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Cringe. Das sieht nicht gut aus, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und wirkt erzwungen. 'Cringe' passt nicht zu einer 17-jährigen Katze mit Fliegerbrille.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Warte, was? Max ist doch dein Erzfeind!",
+      "kriterium": "dialog",
+      "problem": "Die Wiederholung von 'Erzfeind' wirkt redundant und platt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Und wie genau? Indem du dich mit dem Feind einlässt?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist unnötig und der Dialog insgesamt zu explizit. Zeig, statt erzähl.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ohne Spaß jetzt, das ist krass.",
+      "kriterium": "straffheit",
+      "problem": "Die Wiederholung der Zeile 03 macht den Dialog langweilig und repetitiv.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Und gewinnen den Wettbewerb.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Auflösung des Konflikts und eine klare Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 12,
+      "zitat": "Und dann?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist isoliert und ohne Kontext. Sie trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina's Bruder chattet mit ihrem Erzfeind Max.",
+     "wer_ist_verantwortlich": "Lina's Bruder",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum chattet Lina's Bruder mit Max?",
+      "Um welchen Wettbewerb geht es?",
+      "Was ist der Hintergrund der Feindschaft zwischen Lina und Max?"
+     ]
+    },
+    "zusammenfassung": "Lina, die Hauptfigur, entdeckt, dass ihr Bruder mit ihrem Erzfeind Max chattet. Robin ist alarmiert und befürchtet, dass Max Lina ausnutzen könnte. Kiki, die Katze, findet die Situation amüsant und schlägt vor, es einfach laufen zu lassen, um einen Wettbewerb zu gewinnen.",
+    "anweisungen": [
+     "Zeile 0: Ersetze die Erzählerzeile durch eine visuelle Szene, die das Chatten zeigt, und lass die Figuren selbst reagieren.",
+     "Zeile 2: Überarbeite den Dialog von Kiki. Vermeide Slang und gestalte ihre Kommentare subtiler und witziger.",
+     "Zeile 5: Lass den Dialog indirekter sein. Zeige, wie Robin und Kiki auf das Chatten reagieren, anstatt es direkt zu kommentieren.",
+     "Zeile 11: Entferne die Wiederholung der Zeile 03.",
+     "Zeile 12: Entferne diese Zeile. Sie ist überflüssig.",
+     "Zeile 14: Füge eine Pointe hinzu, die den Wettbewerb und die Beziehung zwischen Lina und Max aufgreift. Lass Nex (die Hauptfigur) eine entscheidende Aktion durchführen, die die Situation entschärft oder zum Sieg führt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 474.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.15",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.68",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+  ],
+  "code_fehler": [
+   "zu kurz: 91 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Ohne Spaß jetzt? Das ist ja krass!“ / „Ohne Spaß jetzt, das ist krass.“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lina, dein Bruder chattet mit deinem Erzfeind!",
+    "kriterium": "hook",
+    "problem": "Die Geschichte fängt mit einer Information an, die für den Zuschauer nicht verständlich ist, da keine Hintergrundinfos bekannt sind.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Cringe. Das sieht nicht gut aus, Bruder.",
+    "kriterium": "dialog",
+    "problem": "Die Dialoge sind teilweise gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Und gewinnen den Wettbewerb.",
+    "kriterium": "konflikt",
+    "problem": "Es gibt keinen Konflikt in der Geschichte, da nicht klar ist, was der Wettbewerb ist und was auf dem Spiel steht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Lina, dein Bruder chattet mit deinem Erzfeind!",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu abrupt und erklärt zu viel auf einmal. Es fehlt eine visuelle oder emotionale Einleitung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Cringe. Das sieht nicht gut aus, Bruder.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist unnatürlich und wirkt erzwungen. 'Cringe' passt nicht zu einer 17-jährigen Katze mit Fliegerbrille.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Warte, was? Max ist doch dein Erzfeind!",
+    "kriterium": "dialog",
+    "problem": "Die Wiederholung von 'Erzfeind' wirkt redundant und platt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Und wie genau? Indem du dich mit dem Feind einlässt?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist unnötig und der Dialog insgesamt zu explizit. Zeig, statt erzähl.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ohne Spaß jetzt, das ist krass.",
+    "kriterium": "straffheit",
+    "problem": "Die Wiederholung der Zeile 03 macht den Dialog langweilig und repetitiv.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Und gewinnen den Wettbewerb.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Auflösung des Konflikts und eine klare Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lina's Bruder chattet mit ihrem Erzfeind Max.",
+   "wer_ist_verantwortlich": "Lina's Bruder",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum chattet Lina's Bruder mit Max?",
+    "Um welchen Wettbewerb geht es?",
+    "Was ist der Hintergrund der Feindschaft zwischen Lina und Max?"
+   ]
+  },
+  "zusammenfassung": "Lina, die Hauptfigur, entdeckt, dass ihr Bruder mit ihrem Erzfeind Max chattet. Robin ist alarmiert und befürchtet, dass Max Lina ausnutzen könnte. Kiki, die Katze, findet die Situation amüsant und schlägt vor, es einfach laufen zu lassen, um einen Wettbewerb zu gewinnen.",
+  "anweisungen": [
+   "Kläre in der ersten Zeile, wer Lina und ihr Bruder sind und wer ihr Erzfeind ist.",
+   "Entwickle den Konflikt weiter, indem du mehr über den Wettbewerb und das Ziel erzählst.",
+   "Arbeite an den Dialogen, damit sie natürlicher klingen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+   "Entscheide, ob die Geschichte mit einer Pointe oder einer offenen Frage enden soll.",
+   "Zeile 0: Ersetze die Erzählerzeile durch eine visuelle Szene, die das Chatten zeigt, und lass die Figuren selbst reagieren.",
+   "Zeile 2: Überarbeite den Dialog von Kiki. Vermeide Slang und gestalte ihre Kommentare subtiler und witziger.",
+   "Zeile 5: Lass den Dialog indirekter sein. Zeige, wie Robin und Kiki auf das Chatten reagieren, anstatt es direkt zu kommentieren.",
+   "Zeile 11: Entferne die Wiederholung der Zeile 03.",
+   "Zeile 12: Entferne diese Zeile. Sie ist überflüssig.",
+   "Zeile 14: Füge eine Pointe hinzu, die den Wettbewerb und die Beziehung zwischen Lina und Max aufgreift. Lass Nex (die Hauptfigur) eine entscheidende Aktion durchführen, die die Situation entschärft oder zum Sieg führt."
+  ]
+ },
+ "werkstatt_lauf": "24"
+}

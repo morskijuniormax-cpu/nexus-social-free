@@ -1,0 +1,627 @@
+{
+ "saetze": [
+  "Lena, jemand speichert deine Stories – und es ist nicht dein Crush!",
+  "Vielleicht dein Crush? Der will dich beeindrucken, Bruder.",
+  "Oder will jemand dich outen?",
+  "Drama.",
+  "Hey, Anna, du trägst immer die coolsten Klamotten – woher nimmst du die Ideen?",
+  "Jetzt versteh ich’s.",
+  "Wild.",
+  "Alles cool, Mädels. Jetzt plant ihr die Outfits zusammen.",
+  "Endlich mal ein Happy End – wer hätte das gedacht?",
+  "Lena, chill mal. Anna hat doch nichts Böses vor.",
+  "Ja, Lena, überleg mal. Anna wollte dich nicht verletzen.",
+  "Lena, komm schon. Anna ist deine Schwester. Gib ihr ne Chance.",
+  "Ja, Lena. Anna braucht deine Hilfe.",
+  "Cringe.",
+  "Siehst du, Anna? Alles gut.",
+  "Jetzt könnt ihr zusammen die Outfits planen.",
+  "Wer hätte gedacht, dass Outfits für so viel Drama sorgen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Outfits",
+  "Schulmode-Woche",
+  "Schüchternheit",
+  "Drama",
+  "Missverständnis"
+ ],
+ "hashtags": [
+  "#missverständnis",
+  "#schulmodewoche",
+  "#outfits",
+  "#drama",
+  "#familie",
+  "#truth",
+  "#emotional",
+  "#nexus"
+ ],
+ "titel": "Wer speichert Lenas Outfits?",
+ "stimmung": "emotional",
+ "beschreibung": "Lena findet heraus, dass ihre Schwester heimlich ihre Outfits speichert, aber es stellt sich heraus, dass sie sie für die Schulmode-Woche braucht. Eine emotionale Geschichte über Missverständnisse und Schüchternheit.",
+ "pruef_fehler": [
+  "zu kurz: 126 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 126,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "kiki"
+ ],
+ "idee": "Lena findet heraus, dass jemand heimlich ihre Instagram-Stories speichert, aber es stellt sich heraus, dass es ihre Schwester war, die eigentlich nur ihre Outfits bewundert.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Lena's Schwester Anna speichert heimlich ihre Outfits, um sich für die Schulmode-Woche inspirieren zu lassen, weil sie selbst schüchtern ist und keine eigenen Ideen hat.\n\nMOTIVE:\n- Lena: Will wissen, wer ihre Stories speichert und fühlt sich beobachtet.\n- Anna: Will tolle Outfits für die Schulmode-Woche haben, ist aber zu schüchtern, um Lena direkt zu fragen.\n- Mia: Will die Wahrheit herausfinden und Lena helfen, versteht aber Annas Motivation nicht.\n- Nex: Will Lena helfen und die Sache aufklären, aber auf seine chaotische Art.\n- Kiki: Will nur die Drama und hat Spaß dabei, die anderen zu beobachten.\n\nHOOK: \"Lena, jemand speichert deine Stories – und es ist nicht dein Crush!\"\n\nKONFLIKT: Lena will wissen, wer ihre Stories speichert, und fühlt sich verraten. Anna will ihre Outfits nicht verlieren, aber nicht zugeben, warum sie sie speichert.\n\nHINWEISE:\n1. Anna: \"Ich... ich brauche sie für ein Projekt.\"\n2. Nex: \"Hey, Anna, du trägst immer die coolsten Klamotten – woher nimmst du die Ideen?\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Lena ihren Crush, weil sie denkt, er macht sich über sie lustig.\n\nESKALATION: Lena konfrontiert Anna öffentlich im Klassenzimmer, was zu einem großen Streit führt.\n\nWENDUNG: Anna gesteht, dass sie Lenas Outfits für die Schulmode-Woche braucht, weil sie selbst keine Ideen hat.\n\nAUFLOESUNG: Anna: \"Es tut mir leid, Lena. Ich wollte dich nicht verletzen. Ich bin einfach so schüchtern und habe keine eigenen Ideen.\"\n\nENDE: Lena und Anna entschuldigen sich und planen gemeinsam die Outfits für die Schulmode-Woche. Kiki kommentiert trocken: \"Endlich mal ein Happy End – wer hätte das gedacht?\"\n\nSTIMMUNG: lustig|emotional\n\nORTE: klassenzimmer|wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1662.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 118.1,
+  "plan_s": 342.2,
+  "dialog_s": 460.8,
+  "lektorat_s": 441.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1ed9d6c38f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 126 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lena, jemand speichert deine Stories – und es ist nicht dein Crush!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keine klaren Hinweise auf den Konflikt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Oder will jemand dich outen?",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wer Lenas Stories speichert und warum.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Lena, chill mal. Anna hat doch nichts Böses vor.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht authentisch für 16- bis 18-Jährige.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena findet heraus, dass jemand ihre Stories speichert.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Lenas Stories gespeichert?",
+     "Was waren die Gründe dafür?"
+    ]
+   },
+   "zusammenfassung": "Lena entdeckt, dass jemand ihre Stories speichert, und vermutet, dass es ihr Crush ist. Mia und Kiki helfen ihr, die Wahrheit herauszufinden, und es stellt sich heraus, dass Annas Schwester Lena nicht verletzen wollte. Am Ende versöhnen sich Lena und Anna und planen gemeinsam ihre Outfits.",
+   "anweisungen": [
+    "In Zeile 1: Die Einleitung sollte klarer auf den Konflikt hinweisen.",
+    "In Zeile 3: Klären Sie, wer Lenas Stories speichert und warum.",
+    "Im gesamten Drehbuch: Achten Sie darauf, dass der Dialog authentischer klingt.",
+    "Fügen Sie mehr Informationen hinzu, um die Logik der Geschichte zu verbessern.",
+    "Entwickeln Sie die Figuren weiter, um sie glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 278.2
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 2,
+    "dialog": 3,
+    "wendung": 1,
+    "ende": 2,
+    "straffheit": 3
+   },
+   "gesamt": 2.78,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 2,
+    "dialog": 3,
+    "wendung": 1,
+    "ende": 2,
+    "straffheit": 3
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "2 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [
+    "zu kurz: 126 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lena, jemand speichert deine Stories",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist generisch und wenig ansprechend. Es wird kein Interesse geweckt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Vielleicht dein Crush? Der will dich beeindrucken",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und erzwungen. Die Figuren sprechen nicht wie Teenager.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Oder will jemand dich outen?",
+     "kriterium": "konflikt",
+     "problem": "Die Andeutung eines Outings ist unnötig und könnte als unangemessen empfunden werden, ohne dass der Konflikt wirklich aufgebaut wird.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Hey, Anna, du trägst immer die coolsten Klamotten",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist steif und unnatürlich. Nex' Frage wirkt konstruiert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "zitat": "Endlich mal ein Happy End – wer hätte das gedacht?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine echte Auflösung des Konflikts.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Wer hätte gedacht, dass Outfits für so viel Drama sorgen?",
+     "kriterium": "straffheit",
+     "problem": "Die Erzählerzeile ist eine unnötige Wiederholung und schwächt die Geschichte.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 4,
+     "zitat": "Drama.",
+     "kriterium": "figuren",
+     "problem": "Kikis Kommentar ist überflüssig und trägt nicht zur Geschichte bei. Es wirkt wie ein billiger Versuch, Humor einzubauen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Cringe.",
+     "kriterium": "figuren",
+     "problem": "Kikis Kommentar ist unnötig und trägt nicht zur Geschichte bei. Es wirkt wie ein billiger Versuch, Humor einzubauen.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena misstraut Anna, weil Anna ihr Outfits vorschlägt.",
+    "wer_ist_verantwortlich": "Anna schlägt Lena Outfits vor, was Lena misstrauisch macht.",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum misstraut Lena Anna?",
+     "Was hat Anna vor?",
+     "Warum schlägt Anna Lena Outfits vor?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Freunden beobachtet, wie eine Frau namens Lena misstrauisch gegenüber ihrer Schwester Anna reagiert, die ihr neue Outfits vorschlägt. Nex und Mia versuchen, Lena zu beruhigen und Anna zu helfen, während Kiki sarkastische Kommentare abgibt. Am Ende planen die Schwestern zusammen Outfits, und die Situation scheint gelöst.",
+   "anweisungen": [
+    "Zeile 1: Schreibe einen packenderen Einstieg, der sofort Neugier weckt und den Zuschauer in die Geschichte zieht. Vermeide generische Formulierungen.",
+    "Zeile 2-3: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Lass die Figuren wie Teenager sprechen.",
+    "Zeile 3: Entferne die Andeutung des Outings, da sie unnötig und potenziell beleidigend ist.",
+    "Zeile 5: Gib Nex einen überzeugenderen Grund, Anna zu fragen. Lass die Frage aus der Situation entstehen.",
+    "Zeile 9: Entwickle das Ende weiter. Zeige, wie Lena und Anna ihre Differenzen überwinden und eine Lösung finden. Vermeide einen abrupten Abschluss.",
+    "Zeile 14: Entferne Kiki's Kommentar. Er trägt nichts zur Geschichte bei.",
+    "Zeile 17: Entferne die Erzählerzeile. Sie ist unnötig und wiederholt bereits Gesagtes."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 499.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 3.5,
+   "dialog": 4.0,
+   "wendung": 2.0,
+   "ende": 4.0,
+   "straffheit": 4.5
+  },
+  "gesamt": 3.8,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 4.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 126 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lena, jemand speichert deine Stories – und es ist nicht dein Crush!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist neutral und gibt keine klaren Hinweise auf den Konflikt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Oder will jemand dich outen?",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wer Lenas Stories speichert und warum.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Lena, chill mal. Anna hat doch nichts Böses vor.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht authentisch für 16- bis 18-Jährige.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena findet heraus, dass jemand ihre Stories speichert.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Lenas Stories gespeichert?",
+      "Was waren die Gründe dafür?"
+     ]
+    },
+    "zusammenfassung": "Lena entdeckt, dass jemand ihre Stories speichert, und vermutet, dass es ihr Crush ist. Mia und Kiki helfen ihr, die Wahrheit herauszufinden, und es stellt sich heraus, dass Annas Schwester Lena nicht verletzen wollte. Am Ende versöhnen sich Lena und Anna und planen gemeinsam ihre Outfits.",
+    "anweisungen": [
+     "In Zeile 1: Die Einleitung sollte klarer auf den Konflikt hinweisen.",
+     "In Zeile 3: Klären Sie, wer Lenas Stories speichert und warum.",
+     "Im gesamten Drehbuch: Achten Sie darauf, dass der Dialog authentischer klingt.",
+     "Fügen Sie mehr Informationen hinzu, um die Logik der Geschichte zu verbessern.",
+     "Entwickeln Sie die Figuren weiter, um sie glaubwürdiger zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 278.2
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 2,
+     "dialog": 3,
+     "wendung": 1,
+     "ende": 2,
+     "straffheit": 3
+    },
+    "gesamt": 2.78,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 2,
+     "dialog": 3,
+     "wendung": 1,
+     "ende": 2,
+     "straffheit": 3
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "2 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [
+     "zu kurz: 126 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lena, jemand speichert deine Stories",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist generisch und wenig ansprechend. Es wird kein Interesse geweckt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Vielleicht dein Crush? Der will dich beeindrucken",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und erzwungen. Die Figuren sprechen nicht wie Teenager.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Oder will jemand dich outen?",
+      "kriterium": "konflikt",
+      "problem": "Die Andeutung eines Outings ist unnötig und könnte als unangemessen empfunden werden, ohne dass der Konflikt wirklich aufgebaut wird.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Hey, Anna, du trägst immer die coolsten Klamotten",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist steif und unnatürlich. Nex' Frage wirkt konstruiert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "zitat": "Endlich mal ein Happy End – wer hätte das gedacht?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine echte Auflösung des Konflikts.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Wer hätte gedacht, dass Outfits für so viel Drama sorgen?",
+      "kriterium": "straffheit",
+      "problem": "Die Erzählerzeile ist eine unnötige Wiederholung und schwächt die Geschichte.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 4,
+      "zitat": "Drama.",
+      "kriterium": "figuren",
+      "problem": "Kikis Kommentar ist überflüssig und trägt nicht zur Geschichte bei. Es wirkt wie ein billiger Versuch, Humor einzubauen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Cringe.",
+      "kriterium": "figuren",
+      "problem": "Kikis Kommentar ist unnötig und trägt nicht zur Geschichte bei. Es wirkt wie ein billiger Versuch, Humor einzubauen.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena misstraut Anna, weil Anna ihr Outfits vorschlägt.",
+     "wer_ist_verantwortlich": "Anna schlägt Lena Outfits vor, was Lena misstrauisch macht.",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum misstraut Lena Anna?",
+      "Was hat Anna vor?",
+      "Warum schlägt Anna Lena Outfits vor?"
+     ]
+    },
+    "zusammenfassung": "Eine Gruppe von Freunden beobachtet, wie eine Frau namens Lena misstrauisch gegenüber ihrer Schwester Anna reagiert, die ihr neue Outfits vorschlägt. Nex und Mia versuchen, Lena zu beruhigen und Anna zu helfen, während Kiki sarkastische Kommentare abgibt. Am Ende planen die Schwestern zusammen Outfits, und die Situation scheint gelöst.",
+    "anweisungen": [
+     "Zeile 1: Schreibe einen packenderen Einstieg, der sofort Neugier weckt und den Zuschauer in die Geschichte zieht. Vermeide generische Formulierungen.",
+     "Zeile 2-3: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Lass die Figuren wie Teenager sprechen.",
+     "Zeile 3: Entferne die Andeutung des Outings, da sie unnötig und potenziell beleidigend ist.",
+     "Zeile 5: Gib Nex einen überzeugenderen Grund, Anna zu fragen. Lass die Frage aus der Situation entstehen.",
+     "Zeile 9: Entwickle das Ende weiter. Zeige, wie Lena und Anna ihre Differenzen überwinden und eine Lösung finden. Vermeide einen abrupten Abschluss.",
+     "Zeile 14: Entferne Kiki's Kommentar. Er trägt nichts zur Geschichte bei.",
+     "Zeile 17: Entferne die Erzählerzeile. Sie ist unnötig und wiederholt bereits Gesagtes."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 499.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.83",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 2.78",
+   "2 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [
+   "zu kurz: 126 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lena, jemand speichert deine Stories – und es ist nicht dein Crush!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und gibt keine klaren Hinweise auf den Konflikt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Oder will jemand dich outen?",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wer Lenas Stories speichert und warum.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Lena, chill mal. Anna hat doch nichts Böses vor.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht authentisch für 16- bis 18-Jährige.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 1,
+    "zitat": "Lena, jemand speichert deine Stories",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist generisch und wenig ansprechend. Es wird kein Interesse geweckt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Vielleicht dein Crush? Der will dich beeindrucken",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und erzwungen. Die Figuren sprechen nicht wie Teenager.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Oder will jemand dich outen?",
+    "kriterium": "konflikt",
+    "problem": "Die Andeutung eines Outings ist unnötig und könnte als unangemessen empfunden werden, ohne dass der Konflikt wirklich aufgebaut wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Hey, Anna, du trägst immer die coolsten Klamotten",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist steif und unnatürlich. Nex' Frage wirkt konstruiert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "zitat": "Endlich mal ein Happy End – wer hätte das gedacht?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine echte Auflösung des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Wer hätte gedacht, dass Outfits für so viel Drama sorgen?",
+    "kriterium": "straffheit",
+    "problem": "Die Erzählerzeile ist eine unnötige Wiederholung und schwächt die Geschichte.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lena misstraut Anna, weil Anna ihr Outfits vorschlägt.",
+   "wer_ist_verantwortlich": "Anna schlägt Lena Outfits vor, was Lena misstrauisch macht.",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum misstraut Lena Anna?",
+    "Was hat Anna vor?",
+    "Warum schlägt Anna Lena Outfits vor?"
+   ]
+  },
+  "zusammenfassung": "Eine Gruppe von Freunden beobachtet, wie eine Frau namens Lena misstrauisch gegenüber ihrer Schwester Anna reagiert, die ihr neue Outfits vorschlägt. Nex und Mia versuchen, Lena zu beruhigen und Anna zu helfen, während Kiki sarkastische Kommentare abgibt. Am Ende planen die Schwestern zusammen Outfits, und die Situation scheint gelöst.",
+  "anweisungen": [
+   "In Zeile 1: Die Einleitung sollte klarer auf den Konflikt hinweisen.",
+   "In Zeile 3: Klären Sie, wer Lenas Stories speichert und warum.",
+   "Im gesamten Drehbuch: Achten Sie darauf, dass der Dialog authentischer klingt.",
+   "Fügen Sie mehr Informationen hinzu, um die Logik der Geschichte zu verbessern.",
+   "Entwickeln Sie die Figuren weiter, um sie glaubwürdiger zu machen.",
+   "Zeile 1: Schreibe einen packenderen Einstieg, der sofort Neugier weckt und den Zuschauer in die Geschichte zieht. Vermeide generische Formulierungen.",
+   "Zeile 2-3: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Lass die Figuren wie Teenager sprechen.",
+   "Zeile 3: Entferne die Andeutung des Outings, da sie unnötig und potenziell beleidigend ist.",
+   "Zeile 5: Gib Nex einen überzeugenderen Grund, Anna zu fragen. Lass die Frage aus der Situation entstehen.",
+   "Zeile 9: Entwickle das Ende weiter. Zeige, wie Lena und Anna ihre Differenzen überwinden und eine Lösung finden. Vermeide einen abrupten Abschluss.",
+   "Zeile 14: Entferne Kiki's Kommentar. Er trägt nichts zur Geschichte bei.",
+   "Zeile 17: Entferne die Erzählerzeile. Sie ist unnötig und wiederholt bereits Gesagtes."
+  ]
+ },
+ "werkstatt_lauf": "24"
+}

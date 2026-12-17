@@ -1,0 +1,814 @@
+{
+ "saetze": [
+  "Robin, warum verkaufst du heimlich Kikis Kunst?",
+  "Kiki, dein Bild ist online! Und es ist verkauft worden.",
+  "Wer hat meine Zeichnung verkauft? Meine Signatur ist doch eindeutig.",
+  "Kiki, ich kann das erklären. Bitte, lass es mich erklären.",
+  "Robin, du hast meine Kunst verkauft? Ohne zu fragen?",
+  "Ich wollte dir etwas Besonderes zum Geburtstag schenken. Du sagst immer, du wünschst dir nichts.",
+  "Also klauerst du meine Kunst und verkaufst sie?",
+  "Kiki, hör doch erstmal zu.",
+  "Robin, wenn du nicht sofort redest, schwöre ich, ich...",
+  "Ich hab das Geld für dich gespart. Schau, hier ist das Sparschwein.",
+  "Für mich? Warum?",
+  "Weil ich weiß, dass du dir immer etwas wünschst, auch wenn du es nicht sagst.",
+  "...",
+  "Kiki? Bitte, sag was.",
+  "Das ist... das ist mal eine dämliche Idee.",
+  "Aber du bist nicht sauer?",
+  "Nein, du Penner. Komm her.",
+  "...",
+  "Huzz, das ist mal eine Überraschung.",
+  "Also, was hast du dir für mich ausgedacht?",
+  "Ich wollte dir ein neues Skizzenbuch kaufen. Das teure, das du immer anhimmelst.",
+  "Das ist... süß. Auf eine wirklich komische Art und Weise.",
+  "Sieht so aus, als hättest du Glück gehabt, Robin.",
+  "Kiki, du musst doch zugeben, dass das irgendwie cool ist.",
+  "Cool? Cool ist, wenn man mich vorher fragt, Nex.",
+  "Es tut mir leid, Kiki. Ich dachte wirklich, es wäre eine nette Überraschung.",
+  "Nette Überraschung? Das ist Diebstahl, Robin. Pure und einfache.",
+  "Kiki, entspann dich. Robin hat es doch nur gut gemeint.",
+  "Gut gemeint? Gut gemeint ist, wenn man fragt, bevor man die Sachen von anderen verkauft.",
+  "Ich wollte dich nicht verletzen, Kiki. Ich wollte nur, dass du etwas Besonderes bekommst.",
+  "...Okay, das war jetzt mal eine dämliche Idee.",
+  "...",
+  "Was würdet ihr tun, wenn jemand heimlich etwas für euch plant? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "nex",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "kiki",
+  "kiki",
+  "robin",
+  "kiki",
+  "nex",
+  "nex",
+  "kiki",
+  "robin",
+  "kiki",
+  "nex",
+  "kiki",
+  "robin",
+  "kiki",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Kunst",
+  "Verkauf",
+  "Geburtstagsüberraschung",
+  "Geheimnis",
+  "Freundschaft",
+  "Geld",
+  "Sparschwein",
+  "Jugendraum"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Überraschung",
+  "#Kunst",
+  "#Jugendzimmer",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Kikis Kunst im Versteigerungskrieg",
+ "stimmung": "lustig",
+ "beschreibung": "Kiki ist sauer, als sie herausfindet, dass ihre Kunstwerke verkauft werden. Wer ist der Täter? Und warum?",
+ "pruef_fehler": [],
+ "woerter": 288,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "kiki"
+ ],
+ "idee": "Kiki findet heraus, dass Robin heimlich ihre Kunstwerke in einem anonymen Online-Shop verkauft, aber als sie ihn konfrontiert, stellt sich heraus, dass er das Geld für eine Überraschung zu ihrem Geburtstag spart.",
+ "kategorie": "Freundschaft",
+ "plan": "**WAHRHEIT:** Robin verkauft Kikis Kunstwerke anonym online, um Geld für ihre Geburtstagsüberraschung zu sparen, weil sie immer sagt, sie wünscht sich nichts.\n\n**MOTIVE:**\n- **Nex:** Will Kiki helfen, Robin zur Rede stellen.\n- **Robin:** Will Kiki überraschen, verheimlicht aber die Verkäufe.\n- **Kiki:** Ist sauer, weil ihre Werke verkauft wurden, ohne zu fragen.\n\n**HOOK:** \"Robin, warum verkaufst du heimlich Kikis Kunst?\"\n\n**KONFLIKT:** Kiki will wissen, wer ihre Werke verkauft; Robin will die Überraschung nicht verraten.\n\n**HINWEISE:**\n1. Robin: \"Ich hab nur versucht, etwas Besonderes zu machen.\"\n2. Kiki: \"Meine Signatur ist unverkennbar, wer sonst könnte das sein?\"\n\n**FALSCHE_FAEHRTE:** Zuerst verdächtigt Kiki Nex, weil sie oft Kikis Zimmer betritt.\n\n**ESKALATION:** Kiki droht, die Polizei zu rufen, wenn Robin nicht redet.\n\n**WENDUNG:** Robin zeigt Kiki das Sparschwein mit dem Geld und die Geburtstagspläne.\n\n**AUFLOESUNG:** \"Ich wollte dir etwas Besonderes schenken, weil du immer sagst, du wünschst dir nichts.\" – Robin\n\n**ENDE:** Kiki lacht und sagt: \"Okay, das war jetzt mal eine dämliche Idee.\" – aber sie umarmt Robin.\n\n**STIMMUNG:** lustig\n\n**ORTE:** jugendzimmer, wohnzimmer",
+ "id": "ed6f1cda1d",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.76,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Okay, das war jetzt mal eine dämliche Idee.",
+     "kriterium": "dialog",
+     "problem": "Kiki's Antwort ist zu hart und passt nicht zu ihrer vorherigen Emotion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Besonderes? Indem du mich betrügst?",
+     "kriterium": "dialog",
+     "problem": "Kiki's Antwort ist zu hart und passt nicht zu ihrer vorherigen Emotion.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 10,
+     "zitat": "Was?",
+     "kriterium": "dialog",
+     "problem": "Kiki's Antwort auf Robins Erklärung ist unangemessen kurz und wenig emotional.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin hat Kikis Kunst ohne ihre Erlaubnis verkauft.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte Kiki eine Geburtstagsüberraschung bereiten.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin verkauft heimlich Kikis Kunst, um ihr eine Geburtstagsüberraschung zu bereiten. Kiki ist initially wütend, aber Robin erklärt seine Absichten und Kiki ist schließlich gerührt.",
+   "anweisungen": [
+    "Verfeinern Sie Kikis Dialog, um ihre Emotionen besser widerzuspiegeln.",
+    "Klarstellen Sie, warum Robin Kikis Kunst verkauft hat, bevor Kiki wütend wird.",
+    "Erklären Sie, warum Kiki am Ende gerührt ist, anstatt einfach zu sagen, dass sie es ist."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 397.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Kikis Bilder sind online!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in fast jedem Satz ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich... ich wollte etwas Besonderes machen.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist oft holprig und unnatürlich. Die Ausdrücke wirken nicht authentisch für Teenager.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "wenn du nicht redest, ruf ich die Polizei!",
+     "kriterium": "konflikt",
+     "problem": "Die Drohung mit der Polizei wirkt übertrieben und unrealistisch für eine Situation zwischen Freunden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "das war jetzt mal eine dämliche Idee.",
+     "kriterium": "figuren",
+     "problem": "Kikis Reaktion wirkt nach der Enthüllung von Robins Absichten etwas unpassend. Sie sollte eher überrascht oder amüsiert sein, nicht abweisend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Robin, digga, du musst Kiki alles sagen...",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang. Nex's Kommentar ist unnötig und stört den Fluss.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Nex, ich hab gesagt, halt dich raus!",
+     "kriterium": "konflikt",
+     "problem": "Die wiederholte Ablehnung von Nex durch Kiki wirkt repetitiv und wenig zielführend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "Zitat": "Was würdet ihr tun, wenn jemand...",
+     "kriterium": "ende",
+     "problem": "Das Outro ist generisch und wenig einprägsam. Es fügt der Geschichte nichts hinzu.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin verkauft heimlich Kunstwerke von Kiki.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte Kiki eine Überraschung schenken, weil sie immer sagt, sie wünsche sich nichts.",
+    "wendung": "Kiki ist zunächst wütend, erkennt aber, dass Robin es gut meint und das Geld für sie gespart hat.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin verkauft heimlich Kunstwerke von Kiki, um ihr eine Überraschung zu schenken. Kiki ist zunächst wütend, aber als sie erfährt, dass Robin das Geld für sie gespart hat, wird sie milder. Die Geschichte endet mit einer versöhnlichen Geste, nachdem Robin seine Tat erklärt hat.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Formulierung. Vermeide übermäßigen Slang.",
+    "Zeile 4: Überarbeite den Dialog, um ihn authentischer und weniger gestelzt klingen zu lassen.",
+    "Zeile 8: Reduziere die Drohung mit der Polizei oder ersetze sie durch eine realistischere Reaktion.",
+    "Zeile 12: Passe Kikis Reaktion an, um sie nachvollziehbarer zu machen. Eine Überraschung oder ein amüsiertes Schulterzucken wären passender.",
+    "Zeile 17: Entferne Nex's Kommentar, um den Fokus auf das Gespräch zwischen Robin und Kiki zu lenken.",
+    "Zeile 32: Ersetze das generische Outro durch einen kreativeren Abschluss, der die Geschichte aufgreift."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 578.2
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "gesamt": 5.39,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Robin, warum verkaufst du heimlich Kikis Kunst?",
+     "kriterium": "hook",
+     "problem": "Die Frage des Erzählers ist nicht sehr einladend und gibt die Handlung bereits vorweg.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Cool? Cool ist, wenn man mich vorher fragt, Nex.",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile klingt nicht sehr natürlich und passt nicht zum Charakter von Kiki.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "zitat": "Okay, das war jetzt mal eine dämliche Idee.",
+     "kriterium": "ende",
+     "problem": "Diese Zeile ist nicht sehr befriedigend als Abschluss der Geschichte.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin hat heimlich Kikis Kunst verkauft, um ihr ein Skizzenbuch zu schenken.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte Kiki zum Geburtstag ein Skizzenbuch schenken.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin verkauft heimlich Kikis Kunst, um ihr zum Geburtstag ein Skizzenbuch zu schenken. Kiki ist initially wütend, aber als sie erfährt, dass Robin es gut gemeint hat, verzeiht sie ihm. Am Ende beschließen sie, dass Robin in Zukunft vorher fragen sollte.",
+   "anweisungen": [
+    "Entferne die Frage des Erzählers in Zeile 1, um die Geschichte interessanter zu gestalten.",
+    "Passe den Dialog in Zeile 25 an, um ihn natürlicher klingen zu lassen.",
+    "Finde eine befriedigendere Abschlusszeile, um die Geschichte besser abzuschließen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 412.9
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 27,
+     "Zitat": "Das ist Diebstahl, Robin. Pure und einfache.",
+     "kriterium": "konflikt",
+     "problem": "Kikis Reaktion wirkt übertrieben und unpassend, nachdem Robin erklärt hat, warum er es getan hat. Der Konflikt wird unnötig aufgebauscht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Kiki, entspann dich. Robin hat es doch nur gut gemeint.",
+     "kriterium": "figuren",
+     "problem": "Nex' Intervention wirkt aufgesetzt und dient nur dazu, den Konflikt zu entschärfen, ohne eine organische Entwicklung der Charaktere zu zeigen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Das ist... das ist mal eine dämliche Idee.",
+     "kriterium": "dialog",
+     "problem": "Die wiederholte Verwendung von 'das ist mal eine dämliche Idee' wirkt repetitiv und wenig originell. Der Dialog ist insgesamt wenig lebendig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Aber du bist nicht sauer?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unnatürlich und unnötig. Kikis Reaktion ist bereits klar.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 33,
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung. Die Frage an die Zuschauer ist zwar Standard, aber die Geschichte selbst fühlt sich unvollständig an.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Robin verkauft heimlich ein Kunstwerk von Kiki.",
+    "wer_ist_verantwortlich": "Robin",
+    "motiv": "Robin wollte Kiki einen besonderen Geburtstag schenken und dachte, der Verkauf ihres Kunstwerks sei eine Möglichkeit, Geld dafür zu sparen.",
+    "wendung": "Kiki ist zunächst wütend, akzeptiert dann aber Robins Geste, als sie erfährt, dass er das Geld für sie gespart hat.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Robin verkauft heimlich ein Kunstwerk von Kiki, um ihr einen besonderen Geburtstag zu schenken. Kiki ist zunächst wütend, aber als sie erfährt, dass Robin das Geld für ein neues Skizzenbuch gespart hat, lässt sie die Sache laufen. Die Geschichte endet mit einem holprigen, aber letztendlich versöhnlichen Moment zwischen den beiden Freunden.",
+   "anweisungen": [
+    "Zeile 27: Kikis Aussage über 'Diebstahl' entfernen oder abschwächen. Lass sie stattdessen ihren Ärger auf eine weniger dramatische Weise ausdrücken.",
+    "Zeile 28: Nex' Intervention komplett streichen. Lass Kiki und Robin den Konflikt selbst lösen.",
+    "Zeile 31: Ersetze 'das ist mal eine dämliche Idee' durch eine spezifischere und witzigere Reaktion von Kiki.",
+    "Zeile 16: Lösche die Frage 'Aber du bist nicht sauer?'. Kikis Reaktion sollte für sich sprechen.",
+    "Zeile 33: Ersetze die Frage an die Zuschauer durch eine kurze, prägnante Zusammenfassung der Moral der Geschichte oder einen Ausblick auf eine mögliche Fortsetzung.",
+    "Überprüfe den gesamten Dialog auf Authentizität und vermeide Klischees. Versuche, die Sprache der Zielgruppe besser widerzuspiegeln."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 547.1
+  }
+ ],
+ "dauer_s": 2260.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 332.5,
+  "plan_s": 392.2,
+  "dialog_s": 699.9,
+  "lektorat_s": 463.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1558.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 6.5,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 3.5,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.22,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "gesamt": 5.39,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Robin, warum verkaufst du heimlich Kikis Kunst?",
+      "kriterium": "hook",
+      "problem": "Die Frage des Erzählers ist nicht sehr einladend und gibt die Handlung bereits vorweg.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Cool? Cool ist, wenn man mich vorher fragt, Nex.",
+      "kriterium": "dialog",
+      "problem": "Diese Zeile klingt nicht sehr natürlich und passt nicht zum Charakter von Kiki.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "zitat": "Okay, das war jetzt mal eine dämliche Idee.",
+      "kriterium": "ende",
+      "problem": "Diese Zeile ist nicht sehr befriedigend als Abschluss der Geschichte.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin hat heimlich Kikis Kunst verkauft, um ihr ein Skizzenbuch zu schenken.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte Kiki zum Geburtstag ein Skizzenbuch schenken.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin verkauft heimlich Kikis Kunst, um ihr zum Geburtstag ein Skizzenbuch zu schenken. Kiki ist initially wütend, aber als sie erfährt, dass Robin es gut gemeint hat, verzeiht sie ihm. Am Ende beschließen sie, dass Robin in Zukunft vorher fragen sollte.",
+    "anweisungen": [
+     "Entferne die Frage des Erzählers in Zeile 1, um die Geschichte interessanter zu gestalten.",
+     "Passe den Dialog in Zeile 25 an, um ihn natürlicher klingen zu lassen.",
+     "Finde eine befriedigendere Abschlusszeile, um die Geschichte besser abzuschließen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 412.9
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.05,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 27,
+      "Zitat": "Das ist Diebstahl, Robin. Pure und einfache.",
+      "kriterium": "konflikt",
+      "problem": "Kikis Reaktion wirkt übertrieben und unpassend, nachdem Robin erklärt hat, warum er es getan hat. Der Konflikt wird unnötig aufgebauscht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Kiki, entspann dich. Robin hat es doch nur gut gemeint.",
+      "kriterium": "figuren",
+      "problem": "Nex' Intervention wirkt aufgesetzt und dient nur dazu, den Konflikt zu entschärfen, ohne eine organische Entwicklung der Charaktere zu zeigen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Das ist... das ist mal eine dämliche Idee.",
+      "kriterium": "dialog",
+      "problem": "Die wiederholte Verwendung von 'das ist mal eine dämliche Idee' wirkt repetitiv und wenig originell. Der Dialog ist insgesamt wenig lebendig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Aber du bist nicht sauer?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist unnatürlich und unnötig. Kikis Reaktion ist bereits klar.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 33,
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung. Die Frage an die Zuschauer ist zwar Standard, aber die Geschichte selbst fühlt sich unvollständig an.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Robin verkauft heimlich ein Kunstwerk von Kiki.",
+     "wer_ist_verantwortlich": "Robin",
+     "motiv": "Robin wollte Kiki einen besonderen Geburtstag schenken und dachte, der Verkauf ihres Kunstwerks sei eine Möglichkeit, Geld dafür zu sparen.",
+     "wendung": "Kiki ist zunächst wütend, akzeptiert dann aber Robins Geste, als sie erfährt, dass er das Geld für sie gespart hat.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Robin verkauft heimlich ein Kunstwerk von Kiki, um ihr einen besonderen Geburtstag zu schenken. Kiki ist zunächst wütend, aber als sie erfährt, dass Robin das Geld für ein neues Skizzenbuch gespart hat, lässt sie die Sache laufen. Die Geschichte endet mit einem holprigen, aber letztendlich versöhnlichen Moment zwischen den beiden Freunden.",
+    "anweisungen": [
+     "Zeile 27: Kikis Aussage über 'Diebstahl' entfernen oder abschwächen. Lass sie stattdessen ihren Ärger auf eine weniger dramatische Weise ausdrücken.",
+     "Zeile 28: Nex' Intervention komplett streichen. Lass Kiki und Robin den Konflikt selbst lösen.",
+     "Zeile 31: Ersetze 'das ist mal eine dämliche Idee' durch eine spezifischere und witzigere Reaktion von Kiki.",
+     "Zeile 16: Lösche die Frage 'Aber du bist nicht sauer?'. Kikis Reaktion sollte für sich sprechen.",
+     "Zeile 33: Ersetze die Frage an die Zuschauer durch eine kurze, prägnante Zusammenfassung der Moral der Geschichte oder einen Ausblick auf eine mögliche Fortsetzung.",
+     "Überprüfe den gesamten Dialog auf Authentizität und vermeide Klischees. Versuche, die Sprache der Zielgruppe besser widerzuspiegeln."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 547.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.39",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.05",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Robin, warum verkaufst du heimlich Kikis Kunst?",
+    "kriterium": "hook",
+    "problem": "Die Frage des Erzählers ist nicht sehr einladend und gibt die Handlung bereits vorweg.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Cool? Cool ist, wenn man mich vorher fragt, Nex.",
+    "kriterium": "dialog",
+    "problem": "Diese Zeile klingt nicht sehr natürlich und passt nicht zum Charakter von Kiki.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "zitat": "Okay, das war jetzt mal eine dämliche Idee.",
+    "kriterium": "ende",
+    "problem": "Diese Zeile ist nicht sehr befriedigend als Abschluss der Geschichte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Das ist Diebstahl, Robin. Pure und einfache.",
+    "kriterium": "konflikt",
+    "problem": "Kikis Reaktion wirkt übertrieben und unpassend, nachdem Robin erklärt hat, warum er es getan hat. Der Konflikt wird unnötig aufgebauscht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Kiki, entspann dich. Robin hat es doch nur gut gemeint.",
+    "kriterium": "figuren",
+    "problem": "Nex' Intervention wirkt aufgesetzt und dient nur dazu, den Konflikt zu entschärfen, ohne eine organische Entwicklung der Charaktere zu zeigen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Das ist... das ist mal eine dämliche Idee.",
+    "kriterium": "dialog",
+    "problem": "Die wiederholte Verwendung von 'das ist mal eine dämliche Idee' wirkt repetitiv und wenig originell. Der Dialog ist insgesamt wenig lebendig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Aber du bist nicht sauer?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist unnatürlich und unnötig. Kikis Reaktion ist bereits klar.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robin verkauft heimlich ein Kunstwerk von Kiki.",
+   "wer_ist_verantwortlich": "Robin",
+   "motiv": "Robin wollte Kiki einen besonderen Geburtstag schenken und dachte, der Verkauf ihres Kunstwerks sei eine Möglichkeit, Geld dafür zu sparen.",
+   "wendung": "Kiki ist zunächst wütend, akzeptiert dann aber Robins Geste, als sie erfährt, dass er das Geld für sie gespart hat.",
+   "offene_fragen": []
+  },
+  "zusammenfassung": "Robin verkauft heimlich ein Kunstwerk von Kiki, um ihr einen besonderen Geburtstag zu schenken. Kiki ist zunächst wütend, aber als sie erfährt, dass Robin das Geld für ein neues Skizzenbuch gespart hat, lässt sie die Sache laufen. Die Geschichte endet mit einem holprigen, aber letztendlich versöhnlichen Moment zwischen den beiden Freunden.",
+  "anweisungen": [
+   "Entferne die Frage des Erzählers in Zeile 1, um die Geschichte interessanter zu gestalten.",
+   "Passe den Dialog in Zeile 25 an, um ihn natürlicher klingen zu lassen.",
+   "Finde eine befriedigendere Abschlusszeile, um die Geschichte besser abzuschließen.",
+   "Zeile 27: Kikis Aussage über 'Diebstahl' entfernen oder abschwächen. Lass sie stattdessen ihren Ärger auf eine weniger dramatische Weise ausdrücken.",
+   "Zeile 28: Nex' Intervention komplett streichen. Lass Kiki und Robin den Konflikt selbst lösen.",
+   "Zeile 31: Ersetze 'das ist mal eine dämliche Idee' durch eine spezifischere und witzigere Reaktion von Kiki.",
+   "Zeile 16: Lösche die Frage 'Aber du bist nicht sauer?'. Kikis Reaktion sollte für sich sprechen.",
+   "Zeile 33: Ersetze die Frage an die Zuschauer durch eine kurze, prägnante Zusammenfassung der Moral der Geschichte oder einen Ausblick auf eine mögliche Fortsetzung.",
+   "Überprüfe den gesamten Dialog auf Authentizität und vermeide Klischees. Versuche, die Sprache der Zielgruppe besser widerzuspiegeln."
+  ]
+ },
+ "werkstatt_lauf": "24"
+}
