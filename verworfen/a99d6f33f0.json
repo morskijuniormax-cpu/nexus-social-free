@@ -1,0 +1,812 @@
+{
+ "saetze": [
+  "Mia entdeckt wieder diese rätselhaften Zahlen – doch diesmal könnte es gefährlich werden.",
+  "Guckt mal, die Zahlen sind wieder da! Und sie führen direkt hierher.",
+  "Das sind Koordinaten, kein Zweifel. Lass uns nachsehen, was hier versteckt ist.",
+  "Ich schwöre, das klingt nach richtig viel Ärger. Aber ich bin dabei.",
+  "Da ist ein Symbol im Baum! Genau wie auf dem Foto von meinem Vater.",
+  "Dein Vater hat das hier versteckt, oder? Aber warum?",
+  "Ich weiß es nicht. Aber ich will es herausfinden.",
+  "Wallah, das ist echt creepy. Aber das Juwel ist weg. Wer hat es genommen?",
+  "Plötzlich taucht ein Fremder auf.",
+  "Wer sind Sie? Und was wollen Sie?",
+  "Bruder, das Juwel ist weg. Und ich glaub, ich weiß, wer es hat.",
+  "Hey, warum schaut ihr mich so an? Ich war das nicht.",
+  "Jonas, bitte. Wir wissen, dass du es warst. Sag die Wahrheit.",
+  "Okay, okay. Ich hab es genommen. Aber ich hatte keine Wahl.",
+  "Warum? Warum hast du das getan?",
+  "Mein Onkel hat Schulden. Er hat mich unter Druck gesetzt. Ich musste das Juwel verkaufen, um die Schulden zu begleichen.",
+  "Das ist keine Entschuldigung. Du hättest mit uns reden können.",
+  "Ich wusste nicht, wie. Und jetzt? Wie kriegen wir das Juwel zurück?",
+  "Wir müssen den Fremden finden. Aber zuerst müssen wir herausfinden, warum mein Vater das Juwel versteckt hat.",
+  "Wer ist der Fremde? Und was weiß Mia wirklich? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "erzaehler",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park",
+  "park"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Zahlenrätsel",
+  "Koordinaten",
+  "Symbol",
+  "Juwel",
+  "Fremder",
+  "Jonas",
+  "Wahrheit",
+  "Geheimnis>"
+ ],
+ "hashtags": [
+  "#Abenteuer",
+  "#Geheimnis",
+  "#Familie",
+  "#Jugendliche",
+  "#Spannung",
+  "#TikTok",
+  "#Storytime>"
+ ],
+ "titel": "<Mias Zahlenrätsel und das gestohlene Juwel>",
+ "stimmung": "spannung",
+ "beschreibung": "\"Mia findet mysteriöse Zahlenfolgen auf ihrem Schulheft, die zu einem versteckten Ort führen. Doch das Juwel ist weg und Jonas steckt dahinter. Wer ist der Fremde?\"",
+ "pruef_fehler": [],
+ "woerter": 232,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia findet jeden Morgen mysteriöse, rätselhafte Zahlenfolgen auf ihrem Schulheft, die sich als Koordinaten zu einem versteckten Ort in der Stadt entpuppen, wo sie ein Geheimnis über ihre Familie entdeckt.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: <Mias Vater hat vor Jahren ein wertvolles Familienjuwel versteckt, um es vor Schuldengeiern zu schützen. Die Zahlenfolgen sind Hinweise von ihm, die er auf Mias Hefte schrieb, als sie klein war – er wusste nicht, dass sie sie erst jetzt versteht.>\n\nMOTIVE: <Nex will helfen und Abenteuer erleben. Mia will die Wahrheit über ihre Familie erfahren und ist bereit, Risiken einzugehen. Jonas will das Juwel für sich behalten und hat die Hefte manipuliert, um die Koordinaten für sich zu nutzen.>\n\nHOOK: <\"Mia, dein Heft ist wieder voller Zahlen – aber diesmal sind sie kein Zufall.\">\n\nKONFLIKT: <Mia will das Geheimnis ihrer Familie lüften, Jonas will das Juwel für sich, Nex will Mia unterstützen, aber alle geraten in Gefahr, als sie die falsche Person verdächtigen.>\n\nHINWEISE: <1. Jonas erwähnt beiläufig, dass sein Onkel früher mal Juweliere hatte. 2. Mia findet ein altes Foto von ihrem Vater mit einem merkwürdigen Symbol, das auch an dem versteckten Ort zu sehen ist.>\n\nFALSCHE_FAEHRTE: <Zuerst verdächtigen sie Mias Bruder, weil er immer Geld braucht und die Hefte in ihrem Zimmer finden konnte.>\n\nESKALATION: <Als sie den Ort finden, ist das Juwel weg. Plötzlich taucht ein Fremder auf, der behauptet, dass sie das Juwel zurückgeben müssen, weil es gestohlen wurde.>\n\nWENDUNG: <Jonas hat das Juwel genommen und den Fremden engagiert, um die anderen abzulenken.>\n\nAUFLOESUNG: <\"Jonas, das warst du! Du hast die Hefte manipuliert und das Juwel gestohlen!\" – Mia konfrontiert Jonas mit den Beweisen.>\n\nENDE: <Nex überredet Jonas, das Juwel zurückzugeben, und Mia verspricht, ihrem Vater von dem Abenteuer zu erzählen. Jonas geht mit leeren Händen, aber mit einer neuen Einsicht über Ehrlichkeit.>\n\nSTIMMUNG: <spannung|drama>\n\nORTE: <park|stadt>",
+ "id": "a99d6f33f0",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Ich schwöre, ich weiß nicht, wovon du redest.",
+     "kriterium": "dialog",
+     "problem": "Jonas leugnet, obwohl er das Juwel gestohlen hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ehrlich jetzt? Ich brauchte das Geld. Mein Onkel hat Schulden, verstehst du?",
+     "kriterium": "motiv",
+     "problem": "Jonas' Motiv ist nicht klar genug.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Und wie? Soll ich den Fremden suchen und das Juwel zurückholen?",
+     "kriterium": "logik",
+     "problem": "Die Frage, wie Jonas das Juwel zurückholen soll, bleibt unbeantwortet.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia, Nex und Jonas haben herausgefunden, dass Mias Vater ein Geheimnis hatte, das in einem Juwel besteht. Jonas hat das Juwel gestohlen, um Schulden seines Onkels zu begleichen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Schulden seines Onkels begleichen",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was ist das Juwel?",
+     "Warum hat Mias Vater das Juwel versteckt?"
+    ]
+   },
+   "zusammenfassung": "Mia findet heraus, dass ihr Vater ein Geheimnis hatte, das in einem Juwel besteht. Sie und ihre Freunde Nex und Jonas suchen nach dem Juwel, das Jonas gestohlen hat, um Schulden seines Onkels zu begleichen. Am Ende müssen sie herausfinden, warum Mias Vater das Juwel versteckt hat.",
+   "anweisungen": [
+    "In Zeile 12 sollte Jonas nicht leugnen, sondern seine Tat eingestehen.",
+    "In Zeile 18 sollte Jonas' Motiv klarer formuliert werden.",
+    "In Zeile 24 sollte eine Lösung für das Problem, wie Jonas das Juwel zurückholen soll, angedeutet werden.",
+    "Es sollte eine klare Wendung geben, die die Geschichte überraschend und im Rückblick logisch angedeutet macht.",
+    "Es sollte eine Pointe oder Entscheidung geben, die nachwirkt und das Ende der Geschichte stärkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 435.3
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.1,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Mia, dein Heft ist wieder voller Zahlen",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu trocken und wenig einladend. Es fehlt ein Element der Neugier.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 0,
+     "Zitat": "aber diesmal sind sie kein Zufall.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist zu direkt und erklärt zu viel. Es wirkt unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Digga, das sind Koordinaten!",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Digga' wirkt gezwungen und passt nicht zu Nex' Charakter. Es ist zu klischeehaft.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich schwöre, ich weiß nicht, wovon du redest.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Reaktion wirkt unauthentisch. Er gesteht sofort, obwohl er sich noch rechtfertigen will.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Aber sagt meinem Onkel nichts.",
+     "kriterium": "logik",
+     "problem": "Warum sollte Jonas das erwähnen? Es wirkt wie ein unnötiger Zusatz, der die Glaubwürdigkeit mindert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Jonas, wie konntest du nur? Das war mein Vaters Geheimnis!",
+     "kriterium": "konflikt",
+     "problem": "Mias Reaktion ist übertrieben. Der Konflikt wirkt nicht organisch und wenig emotional.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Ich schwöre, ich wollte das nicht. Aber ich hatte keine Wahl.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Rechtfertigung ist schwach und unüberzeugend. Es fehlt eine tiefere Auseinandersetzung mit seiner Schuld.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Wer hat die Hefte manipuliert? Folg NEXUS",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und lässt zu viele Fragen offen. Es ist kein befriedigender Abschluss.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas stiehlt ein Juwel, das Mias Vater versteckt hatte.",
+    "wer_ist_verantwortlich": "Jonas hat das Juwel gestohlen und die Hefte manipuliert.",
+    "motiv": "Jonas brauchte Geld, um die Schulden seines Onkels zu begleichen.",
+    "wendung": "Die Enthüllung, dass Jonas das Juwel gestohlen hat, ist die Überraschung.",
+    "offene_fragen": [
+     "Warum hat Mias Vater das Juwel versteckt?",
+     "Wer ist der Fremde, der auftaucht?",
+     "Welche Rolle spielt Mias Vater bei den manipulierten Heftern?"
+    ]
+   },
+   "zusammenfassung": "Mia findet verschlüsselte Nachrichten, die zu einem versteckten Juwel führen. Ihr Freund Jonas gesteht, das Juwel gestohlen zu haben, um Schulden seines Onkels zu begleichen. Am Ende wollen Mia und Nex herausfinden, warum Mias Vater das Juwel versteckt hat.",
+   "anweisungen": [
+    "Zeile 0: Ersetze die Eröffnung durch eine spannendere Szene, die direkt die Neugier weckt (z.B. Mia entdeckt die Zahlen und ist sofort alarmiert).",
+    "Zeile 3: Überarbeite Nex' Dialog, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übermäßige Slang-Ausdrücke.",
+    "Zeile 12: Gib Jonas mehr Zeit, sich zu rechtfertigen und seine Schuld zu verbergen. Er sollte nicht sofort gestehen.",
+    "Zeile 15: Entferne die Erwähnung des Onkels, um die Handlung zu straffen.",
+    "Zeile 17: Reduziere Mias Reaktion, um den Konflikt glaubwürdiger zu gestalten. Zeige ihre Trauer und Enttäuschung, aber vermeide Übertreibungen.",
+    "Zeile 20: Gib Jonas eine komplexere Motivation. Warum fühlt er sich gezwungen, die Schulden seines Onkels zu begleichen?",
+    "Zeile 26: Ersetze das Outro durch eine Cliffhanger-Szene, die die Zuschauer dazu anregt, die Geschichte weiterzuentwickeln (z.B. Mia findet einen Hinweis auf die Identität des Fremden)."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 658.4
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 6.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia entdeckt wieder diese rätselhaften Zahlen – doch diesmal könnte es gefährlich werden.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Grund, warum die Zahlen gefährlich sein könnten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Wer sind Sie? Und was wollen Sie?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist zu direkt und passt nicht zum Charakter von Mia.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Wir müssen den Fremden finden. Aber zuerst müssen wir herausfinden, warum mein Vater das Juwel versteckt hat.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia glaubt, dass das Juwel von ihrem Vater versteckt wurde.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia und ihre Freunde haben ein Juwel gefunden, das Jonas gestohlen hat, und ein Fremder ist aufgetaucht.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Schulden seines Onkels",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist der Fremde?",
+     "Was weiß Mia wirklich?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt rätselhafte Zahlen, die zu einem Symbol im Baum führen. Jonas hat ein Juwel gestohlen, das dort versteckt war, und ein Fremder taucht auf. Mia will herausfinden, warum ihr Vater das Juwel versteckt hat.",
+   "anweisungen": [
+    "In der Einleitung sollte klarer gemacht werden, warum die Zahlen gefährlich sein könnten.",
+    "Mias Frage in Zeile 10 sollte angepasst werden, um besser zu ihrem Charakter zu passen.",
+    "In Zeile 19 sollte klarer gemacht werden, warum Mia glaubt, dass das Juwel von ihrem Vater versteckt wurde."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 387.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.15,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Guckt mal, die Zahlen sind wieder da!",
+     "Kriterium": "dialog",
+     "problem": "Klingt unnatürlich und übertrieben für einen Teenager.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich schwöre, das klingt nach richtig viel Ärger.",
+     "Kriterium": "dialog",
+     "problem": "Jonas' Dialog ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Wallah, das ist echt creepy.",
+     "Kriterium": "dialog",
+     "problem": "Slang wirkt aufgesetzt und passt nicht zu Jonas' Charakter.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Bruder, das Juwel ist weg.",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. Nex's Charakter wirkt dadurch flach.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich musste das Juwel verkaufen, um die Schulden zu begleichen.",
+     "Kriterium": "logik",
+     "problem": "Die Erklärung wirkt zu einfach und unglaubwürdig. Warum verkauft er es nicht einfach an jemand anderen, ohne den Onkel einzubeziehen?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Das ist keine Entschuldigung.",
+     "Kriterium": "figuren",
+     "problem": "Nex's Reaktion ist zu harsch und wenig einfühlsam, angesichts von Jonas' Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Wer ist der Fremde? Und was weiß Mia wirklich?",
+     "Kriterium": "ende",
+     "problem": "Die Fragen sind generisch und bieten keine echte Pointe oder Auflösung. Das Ende ist abrupt und unbefriedigend.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Juwel wurde gestohlen und von Jonas an seinen Onkel verkauft, um dessen Schulden zu begleichen.",
+    "wer_ist_verantwortlich": "Jonas hat das Juwel gestohlen, aber sein Onkel hat ihn unter Druck gesetzt.",
+    "motiv": "Jonas wollte die Schulden seines Onkels begleichen, um ihn zu schützen.",
+    "wendung": "Jonas gesteht den Diebstahl und gibt an, von seinem Onkel unter Druck gesetzt worden zu sein.",
+    "offene_fragen": [
+     "Wer ist der Fremde?",
+     "Warum hat Mias Vater das Juwel versteckt?",
+     "Was will der Fremde?",
+     "Wie ist der Onkel in die Schulden verwickelt?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt mysteriöse Zahlen, die zu einem versteckten Juwel führen. Jonas gesteht, es gestohlen zu haben, um die Schulden seines Onkels zu begleichen. Die Gruppe muss nun einen Fremden finden, der möglicherweise mit dem Juwel und Mias Vater in Verbindung steht.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Guckt mal, die Zahlen sind wieder da!' durch eine subtilere Reaktion, die Mias Aufregung zeigt, ohne künstlich zu wirken.",
+    "Zeile 4 & 8: Überarbeite Jonas' Dialog, um ihn glaubwürdiger und weniger klischeehaft zu gestalten. Vermeide Slang oder nutze ihn sparsamer und authentischer.",
+    "Zeile 11: Ändere 'Bruder, das Juwel ist weg.' zu einer direkteren und weniger Slang-lastigen Aussage.",
+    "Zeile 16: Entwickle die Motivation des Onkels weiter. Warum ist er so verschuldet? Was passiert, wenn Jonas nicht zahlt?",
+    "Zeile 17: Lass Nex's Reaktion nuancierter sein. Er könnte Jonas' Notlage verstehen, aber trotzdem seine Tat verurteilen.",
+    "Zeile 20: Ersetze das generische Outro durch eine konkretere Frage oder einen Cliffhanger, der die Zuschauer wirklich neugierig macht. Zum Beispiel: 'Mia entdeckt eine versteckte Nachricht auf dem Foto ihres Vaters...'",
+    "Überprüfe die gesamte Geschichte auf Logiklücken und überarbeite sie, um die Motivationen der Charaktere und die Handlung glaubwürdiger zu gestalten."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 573.0
+  }
+ ],
+ "dauer_s": 2364.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 336.8,
+  "plan_s": 489.8,
+  "dialog_s": 792.5,
+  "lektorat_s": 544.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1242.2,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 5.5,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 6.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.6,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 6.05,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mia entdeckt wieder diese rätselhaften Zahlen – doch diesmal könnte es gefährlich werden.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Grund, warum die Zahlen gefährlich sein könnten.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Wer sind Sie? Und was wollen Sie?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist zu direkt und passt nicht zum Charakter von Mia.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Wir müssen den Fremden finden. Aber zuerst müssen wir herausfinden, warum mein Vater das Juwel versteckt hat.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Mia glaubt, dass das Juwel von ihrem Vater versteckt wurde.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia und ihre Freunde haben ein Juwel gefunden, das Jonas gestohlen hat, und ein Fremder ist aufgetaucht.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Schulden seines Onkels",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist der Fremde?",
+      "Was weiß Mia wirklich?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt rätselhafte Zahlen, die zu einem Symbol im Baum führen. Jonas hat ein Juwel gestohlen, das dort versteckt war, und ein Fremder taucht auf. Mia will herausfinden, warum ihr Vater das Juwel versteckt hat.",
+    "anweisungen": [
+     "In der Einleitung sollte klarer gemacht werden, warum die Zahlen gefährlich sein könnten.",
+     "Mias Frage in Zeile 10 sollte angepasst werden, um besser zu ihrem Charakter zu passen.",
+     "In Zeile 19 sollte klarer gemacht werden, warum Mia glaubt, dass das Juwel von ihrem Vater versteckt wurde."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 387.2
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.15,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Guckt mal, die Zahlen sind wieder da!",
+      "Kriterium": "dialog",
+      "problem": "Klingt unnatürlich und übertrieben für einen Teenager.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ich schwöre, das klingt nach richtig viel Ärger.",
+      "Kriterium": "dialog",
+      "problem": "Jonas' Dialog ist klischeehaft und wenig originell.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Wallah, das ist echt creepy.",
+      "Kriterium": "dialog",
+      "problem": "Slang wirkt aufgesetzt und passt nicht zu Jonas' Charakter.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Bruder, das Juwel ist weg.",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben. Nex's Charakter wirkt dadurch flach.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich musste das Juwel verkaufen, um die Schulden zu begleichen.",
+      "Kriterium": "logik",
+      "problem": "Die Erklärung wirkt zu einfach und unglaubwürdig. Warum verkauft er es nicht einfach an jemand anderen, ohne den Onkel einzubeziehen?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Das ist keine Entschuldigung.",
+      "Kriterium": "figuren",
+      "problem": "Nex's Reaktion ist zu harsch und wenig einfühlsam, angesichts von Jonas' Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Wer ist der Fremde? Und was weiß Mia wirklich?",
+      "Kriterium": "ende",
+      "problem": "Die Fragen sind generisch und bieten keine echte Pointe oder Auflösung. Das Ende ist abrupt und unbefriedigend.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Juwel wurde gestohlen und von Jonas an seinen Onkel verkauft, um dessen Schulden zu begleichen.",
+     "wer_ist_verantwortlich": "Jonas hat das Juwel gestohlen, aber sein Onkel hat ihn unter Druck gesetzt.",
+     "motiv": "Jonas wollte die Schulden seines Onkels begleichen, um ihn zu schützen.",
+     "wendung": "Jonas gesteht den Diebstahl und gibt an, von seinem Onkel unter Druck gesetzt worden zu sein.",
+     "offene_fragen": [
+      "Wer ist der Fremde?",
+      "Warum hat Mias Vater das Juwel versteckt?",
+      "Was will der Fremde?",
+      "Wie ist der Onkel in die Schulden verwickelt?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt mysteriöse Zahlen, die zu einem versteckten Juwel führen. Jonas gesteht, es gestohlen zu haben, um die Schulden seines Onkels zu begleichen. Die Gruppe muss nun einen Fremden finden, der möglicherweise mit dem Juwel und Mias Vater in Verbindung steht.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Guckt mal, die Zahlen sind wieder da!' durch eine subtilere Reaktion, die Mias Aufregung zeigt, ohne künstlich zu wirken.",
+     "Zeile 4 & 8: Überarbeite Jonas' Dialog, um ihn glaubwürdiger und weniger klischeehaft zu gestalten. Vermeide Slang oder nutze ihn sparsamer und authentischer.",
+     "Zeile 11: Ändere 'Bruder, das Juwel ist weg.' zu einer direkteren und weniger Slang-lastigen Aussage.",
+     "Zeile 16: Entwickle die Motivation des Onkels weiter. Warum ist er so verschuldet? Was passiert, wenn Jonas nicht zahlt?",
+     "Zeile 17: Lass Nex's Reaktion nuancierter sein. Er könnte Jonas' Notlage verstehen, aber trotzdem seine Tat verurteilen.",
+     "Zeile 20: Ersetze das generische Outro durch eine konkretere Frage oder einen Cliffhanger, der die Zuschauer wirklich neugierig macht. Zum Beispiel: 'Mia entdeckt eine versteckte Nachricht auf dem Foto ihres Vaters...'",
+     "Überprüfe die gesamte Geschichte auf Logiklücken und überarbeite sie, um die Motivationen der Charaktere und die Handlung glaubwürdiger zu gestalten."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 573.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.05",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.15"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mia entdeckt wieder diese rätselhaften Zahlen – doch diesmal könnte es gefährlich werden.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Grund, warum die Zahlen gefährlich sein könnten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Wer sind Sie? Und was wollen Sie?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist zu direkt und passt nicht zum Charakter von Mia.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Wir müssen den Fremden finden. Aber zuerst müssen wir herausfinden, warum mein Vater das Juwel versteckt hat.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Mia glaubt, dass das Juwel von ihrem Vater versteckt wurde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Guckt mal, die Zahlen sind wieder da!",
+    "Kriterium": "dialog",
+    "problem": "Klingt unnatürlich und übertrieben für einen Teenager.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ich schwöre, das klingt nach richtig viel Ärger.",
+    "Kriterium": "dialog",
+    "problem": "Jonas' Dialog ist klischeehaft und wenig originell.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Wallah, das ist echt creepy.",
+    "Kriterium": "dialog",
+    "problem": "Slang wirkt aufgesetzt und passt nicht zu Jonas' Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Bruder, das Juwel ist weg.",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und übertrieben. Nex's Charakter wirkt dadurch flach.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ich musste das Juwel verkaufen, um die Schulden zu begleichen.",
+    "Kriterium": "logik",
+    "problem": "Die Erklärung wirkt zu einfach und unglaubwürdig. Warum verkauft er es nicht einfach an jemand anderen, ohne den Onkel einzubeziehen?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Das ist keine Entschuldigung.",
+    "Kriterium": "figuren",
+    "problem": "Nex's Reaktion ist zu harsch und wenig einfühlsam, angesichts von Jonas' Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Wer ist der Fremde? Und was weiß Mia wirklich?",
+    "Kriterium": "ende",
+    "problem": "Die Fragen sind generisch und bieten keine echte Pointe oder Auflösung. Das Ende ist abrupt und unbefriedigend.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Juwel wurde gestohlen und von Jonas an seinen Onkel verkauft, um dessen Schulden zu begleichen.",
+   "wer_ist_verantwortlich": "Jonas hat das Juwel gestohlen, aber sein Onkel hat ihn unter Druck gesetzt.",
+   "motiv": "Jonas wollte die Schulden seines Onkels begleichen, um ihn zu schützen.",
+   "wendung": "Jonas gesteht den Diebstahl und gibt an, von seinem Onkel unter Druck gesetzt worden zu sein.",
+   "offene_fragen": [
+    "Wer ist der Fremde?",
+    "Warum hat Mias Vater das Juwel versteckt?",
+    "Was will der Fremde?",
+    "Wie ist der Onkel in die Schulden verwickelt?"
+   ]
+  },
+  "zusammenfassung": "Mia entdeckt mysteriöse Zahlen, die zu einem versteckten Juwel führen. Jonas gesteht, es gestohlen zu haben, um die Schulden seines Onkels zu begleichen. Die Gruppe muss nun einen Fremden finden, der möglicherweise mit dem Juwel und Mias Vater in Verbindung steht.",
+  "anweisungen": [
+   "In der Einleitung sollte klarer gemacht werden, warum die Zahlen gefährlich sein könnten.",
+   "Mias Frage in Zeile 10 sollte angepasst werden, um besser zu ihrem Charakter zu passen.",
+   "In Zeile 19 sollte klarer gemacht werden, warum Mia glaubt, dass das Juwel von ihrem Vater versteckt wurde.",
+   "Zeile 2: Ersetze 'Guckt mal, die Zahlen sind wieder da!' durch eine subtilere Reaktion, die Mias Aufregung zeigt, ohne künstlich zu wirken.",
+   "Zeile 4 & 8: Überarbeite Jonas' Dialog, um ihn glaubwürdiger und weniger klischeehaft zu gestalten. Vermeide Slang oder nutze ihn sparsamer und authentischer.",
+   "Zeile 11: Ändere 'Bruder, das Juwel ist weg.' zu einer direkteren und weniger Slang-lastigen Aussage.",
+   "Zeile 16: Entwickle die Motivation des Onkels weiter. Warum ist er so verschuldet? Was passiert, wenn Jonas nicht zahlt?",
+   "Zeile 17: Lass Nex's Reaktion nuancierter sein. Er könnte Jonas' Notlage verstehen, aber trotzdem seine Tat verurteilen.",
+   "Zeile 20: Ersetze das generische Outro durch eine konkretere Frage oder einen Cliffhanger, der die Zuschauer wirklich neugierig macht. Zum Beispiel: 'Mia entdeckt eine versteckte Nachricht auf dem Foto ihres Vaters...'",
+   "Überprüfe die gesamte Geschichte auf Logiklücken und überarbeite sie, um die Motivationen der Charaktere und die Handlung glaubwürdiger zu gestalten."
+  ]
+ },
+ "werkstatt_lauf": "25"
+}

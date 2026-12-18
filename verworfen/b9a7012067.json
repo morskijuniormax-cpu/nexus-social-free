@@ -1,0 +1,611 @@
+{
+ "saetze": [
+  "Kikis Account postet plötzlich hässliche Dinge – aber sie war es nicht!",
+  "Digga, wer postet diesen Cringe-Kram?",
+  "Bruder, das ist nicht lustig! Deine Freunde glauben den Mist.",
+  "Vielleicht waren es diese Mädchen, die dich immer ärgern.",
+  "Wild. Die haben doch eh was gegen mich.",
+  "Warum hast du ihr Passwort, Jonas?",
+  "Äh, ich... ich wollte nur helfen.",
+  "Jonas, was soll das? Du hast meine Accounts gehackt?",
+  "Ich dachte, jemand mobbt dich, also habe ich die Accounts übernommen, um dich zu beschützen.",
+  "Das war nicht okay, Bruder. Aber wenigstens hast du es zugegeben.",
+  "Wer hat dir erlaubt, in meinen Sachen zu wühlen?",
+  "Ich wollte nur sichergehen, dass du sicher bist.",
+  "Das ist nicht deine Entscheidung, Jonas! Du kannst nicht einfach ihre Accounts übernehmen!",
+  "Und du, Nex, du hast keine Ahnung, was hier wirklich abläuft!",
+  "Genau! Ihr beide streitet euch, aber keiner versteht, was ich durchmache!",
+  "Kiki, ich will dir helfen. Aber Jonas' Methode ist falsch.",
+  "Ich habe nur versucht, dich zu beschützen, Kiki.",
+  "Indem du meine Freunde gegen mich aufbringst? Das ist das Gegenteil von Schutz!",
+  "Jonas, was dachtest du, würde passieren, wenn du ihre Accounts hackst?",
+  "Ich dachte, ich könnte die Lügen stoppen, bevor sie Schaden anrichten.",
+  "Und stattdessen hast du alles schlimmer gemacht!",
+  "Okay, okay. Beruhigt euch erstmal. Wir finden eine Lösung.",
+  "Es tut mir leid, Kiki. Ich wollte nicht, dass du leiden musst.",
+  "Ich weiß. Aber das nächste Mal sprichst du mit mir, bevor du etwas tust.",
+  "Deal. Und jetzt ändern wir diese Passwörter.",
+  "Und ich werde mich bei deinen Freunden entschuldigen.",
+  "Danke, Jungs. Das bedeutet mir viel.",
+  "Na gut, ich verzeih dir. Aber änder deine Passwörter – und Jonas' Privilegien.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "kiki",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "nervoes",
+  "wütend",
+  "aufgeregt",
+  "nervoes",
+  "wütend",
+  "traurig",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "neutral",
+  "nervoes",
+  "wütend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "gehackt",
+  "Passwort",
+  "beschützen",
+  "Freundschaft",
+  "Loyalität",
+  "Cybermobbing"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Freundschaft",
+  "#Cybermobbing",
+  "#Verrat",
+  "#Überraschung",
+  "#Jugendliche",
+  "#SocialMedia",
+  "#Storytime"
+ ],
+ "titel": "Kikis Account hacked – wer lügt hier?",
+ "stimmung": "spannung",
+ "beschreibung": "Kiki entdeckt, dass ihr Bruder ihre Social-Media-Accounts nutzt, um sie zu beschützen. Doch die Wahrheit über seine Motive überrascht alle.",
+ "pruef_fehler": [],
+ "woerter": 281,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "jonas"
+ ],
+ "idee": "Kiki entdeckt, dass ihr Bruder heimlich ihre Social-Media-Accounts nutzt, um ihre Freunde zu verletzen, doch die Wahrheit über seine Motive überrascht alle.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Jonas hat Kikis Accounts gehackt, weil er dachte, er schützt sie vor Cybermobbing.\n\nMOTIVE:\n- Kiki: Will ihren guten Ruf zurück, fühlt sich verraten.\n- Nex: Will Kiki helfen und Jonas stoppen, weil er Freundschaft und Loyalität schätzt.\n- Jonas: Will Kiki beschützen, aber seine Methode ist falsch.\n\nHOOK: \"Kikis Account postet plötzlich hässliche Dinge – aber sie war es nicht!\"\n\nKONFLIKT: Kiki will ihren Ruf wiederherstellen, Jonas will Kiki beschützen, Nex will beide zusammenbringen.\n\nHINWEISE:\n- Jonas: \"Ich habe nur versucht, dich zu beschützen, Kiki.\"\n- Nex: \"Warum hast du ihr Passwort, Jonas?\"\n\nFALSCHE_FAEHRTE: Kikis Freundinnen werden verdächtigt, weil sie mit Kiki rivalisieren.\n\nESKALATION: Kikis Freunde glauben die Lügen, Jonas wird immer paranoider, Nex findet Beweise.\n\nWENDUNG: Jonas gesteht, dass er die Accounts gehackt hat, um Kiki vor Mobbing zu schützen.\n\nAUFLOESUNG: Jonas: \"Ich dachte, jemand mobbt dich, also habe ich die Accounts übernommen, um dich zu beschützen.\"\n\nENDE: Kiki und Nex verzeihen Jonas, aber Kiki ändert ihre Passwörter – und Jonas' Privilegien.\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1960.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 323.2,
+  "plan_s": 372.3,
+  "dialog_s": 587.4,
+  "lektorat_s": 367.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "b9a7012067",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Kikis Account postet plötzlich hässliche Dinge",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und langweilig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Das ist nicht deine Entscheidung, Jonas!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Nex und Jonas klingt nicht wie echter Slang.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Na gut, ich verzeih dir. Aber änder deine Passwörter – und Jonas' Privilegien.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und gibt keine Pointe oder Entscheidung, die nachwirkt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kikis Account postet hässliche Dinge, die ihre Freunde gegen sie aufbringen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte Kiki 'beschützen'",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kikis Account postet plötzlich hässliche Dinge, was ihre Freunde gegen sie aufbringt. Nex und Kiki finden heraus, dass Jonas ihre Accounts gehackt hat, um sie zu 'beschützen'. Kiki ist wütend, Jonas entschuldigt sich und ändert die Passwörter.",
+   "anweisungen": [
+    "Zeile 1: Füge ein interessantes Element hinzu, um den Hook zu verbessern.",
+    "Zeile 14: Überarbeite den Dialog, um ihn natürlicher und passender für die Zielgruppe zu gestalten.",
+    "Zeile 28: Füge eine Pointe oder Entscheidung hinzu, die das Ende der Geschichte stärkt und nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 411.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.44,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Kikis Account postet plötzlich hässliche Dinge",
+     "Kriterium": "hook",
+     "Problem": "Der Einstieg ist zu passiv und wenig aufregend. 'Plötzlich' ist schwach.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich dachte, jemand mobbt dich",
+     "Kriterium": "logik",
+     "Problem": "Jonas' Motivation ist schwach und unplausibel. Warum geht er nicht einfach zu Kiki und spricht mit ihr?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Und du, Nex, du hast keine Ahnung",
+     "Kriterium": "konflikt",
+     "Problem": "Der Streit zwischen Jonas und Nex ist abrupt und wenig überzeugend. Es fehlt an Tiefe und persönlichem Einsatz.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich habe nur versucht, dich zu beschützen",
+     "Kriterium": "figuren",
+     "Problem": "Jonas wiederholt seine Rechtfertigung, ohne dass sich sein Verhalten ändert. Es fehlt an Charakterentwicklung.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Okay, okay. Beruhigt euch erstmal",
+     "Kriterium": "dialog",
+     "Problem": "Nex' Intervention wirkt aufgesetzt und dient nur dazu, den Konflikt schnell zu beenden.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Na gut, ich verzeih dir.",
+     "Kriterium": "ende",
+     "Problem": "Die Versöhnung ist zu schnell und ohne echte Konsequenzen. Jonas' Verhalten wird nicht ausreichend hinterfragt.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kikis Social-Media-Account wurde gehackt und es wurden hässliche Posts veröffentlicht.",
+    "wer_ist_verantwortlich": "Jonas hat Kikis Accounts gehackt.",
+    "motiv": "Jonas wollte Kiki beschützen, indem er glaubte, sie werde gemobbt.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum glaubte Jonas, Kiki werde gemobbt?",
+     "Wer hat die hässlichen Posts gepostet, bevor Jonas die Kontrolle übernahm?"
+    ]
+   },
+   "zusammenfassung": "Kikis Social-Media-Account wird gehackt und hässliche Posts veröffentlicht. Jonas gesteht, er habe es getan, um Kiki zu beschützen, was zu einem Streit führt. Am Ende entschuldigen sich alle und lösen das Problem gemeinsam.",
+   "anweisungen": [
+    "Zeile 01: Ersetze 'Kikis Account postet plötzlich hässliche Dinge' durch etwas Dynamischeres, z.B. 'Kiki findet ihren Account voller Hass-Kommentare vor.'",
+    "Zeile 09: Gib Jonas' Motivation mehr Tiefe. Zeige, dass er beobachtet hat, wie Kiki gemobbt wird, und dass er aus Angst gehandelt hat.",
+    "Zeile 14: Lass den Streit zwischen Jonas und Nex persönlicher werden. Lass Jonas seine Unsicherheit zeigen und Nex seine Frustration über Jonas' impulsives Verhalten.",
+    "Zeile 28: Lass Kiki ihre Zweifel und Bedenken bezüglich Jonas' Verhalten ausdrücken, bevor sie ihm verzeiht. Zeige, dass sie die Situation ernst nimmt.",
+    "Zeile 29: Füge eine kurze Andeutung hinzu, dass die Person, die die hässlichen Posts gepostet hat, noch nicht identifiziert ist, um Spannung für zukünftige Folgen zu erzeugen.",
+    "Zeile 10: Ersetze 'Aber wenigstens hast du es zugegeben' durch 'Aber das ist ein Anfang. Wir müssen jetzt eine Lösung finden.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 559.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 5.5,
+   "wendung": 3.0,
+   "ende": 5.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.78,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Kikis Account postet plötzlich hässliche Dinge",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist neutral und langweilig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Das ist nicht deine Entscheidung, Jonas!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Nex und Jonas klingt nicht wie echter Slang.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "zitat": "Na gut, ich verzeih dir. Aber änder deine Passwörter – und Jonas' Privilegien.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und gibt keine Pointe oder Entscheidung, die nachwirkt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kikis Account postet hässliche Dinge, die ihre Freunde gegen sie aufbringen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Er wollte Kiki 'beschützen'",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Kikis Account postet plötzlich hässliche Dinge, was ihre Freunde gegen sie aufbringt. Nex und Kiki finden heraus, dass Jonas ihre Accounts gehackt hat, um sie zu 'beschützen'. Kiki ist wütend, Jonas entschuldigt sich und ändert die Passwörter.",
+    "anweisungen": [
+     "Zeile 1: Füge ein interessantes Element hinzu, um den Hook zu verbessern.",
+     "Zeile 14: Überarbeite den Dialog, um ihn natürlicher und passender für die Zielgruppe zu gestalten.",
+     "Zeile 28: Füge eine Pointe oder Entscheidung hinzu, die das Ende der Geschichte stärkt und nachwirkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 411.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.44,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Kikis Account postet plötzlich hässliche Dinge",
+      "Kriterium": "hook",
+      "Problem": "Der Einstieg ist zu passiv und wenig aufregend. 'Plötzlich' ist schwach.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Ich dachte, jemand mobbt dich",
+      "Kriterium": "logik",
+      "Problem": "Jonas' Motivation ist schwach und unplausibel. Warum geht er nicht einfach zu Kiki und spricht mit ihr?",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Und du, Nex, du hast keine Ahnung",
+      "Kriterium": "konflikt",
+      "Problem": "Der Streit zwischen Jonas und Nex ist abrupt und wenig überzeugend. Es fehlt an Tiefe und persönlichem Einsatz.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich habe nur versucht, dich zu beschützen",
+      "Kriterium": "figuren",
+      "Problem": "Jonas wiederholt seine Rechtfertigung, ohne dass sich sein Verhalten ändert. Es fehlt an Charakterentwicklung.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Okay, okay. Beruhigt euch erstmal",
+      "Kriterium": "dialog",
+      "Problem": "Nex' Intervention wirkt aufgesetzt und dient nur dazu, den Konflikt schnell zu beenden.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Na gut, ich verzeih dir.",
+      "Kriterium": "ende",
+      "Problem": "Die Versöhnung ist zu schnell und ohne echte Konsequenzen. Jonas' Verhalten wird nicht ausreichend hinterfragt.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kikis Social-Media-Account wurde gehackt und es wurden hässliche Posts veröffentlicht.",
+     "wer_ist_verantwortlich": "Jonas hat Kikis Accounts gehackt.",
+     "motiv": "Jonas wollte Kiki beschützen, indem er glaubte, sie werde gemobbt.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum glaubte Jonas, Kiki werde gemobbt?",
+      "Wer hat die hässlichen Posts gepostet, bevor Jonas die Kontrolle übernahm?"
+     ]
+    },
+    "zusammenfassung": "Kikis Social-Media-Account wird gehackt und hässliche Posts veröffentlicht. Jonas gesteht, er habe es getan, um Kiki zu beschützen, was zu einem Streit führt. Am Ende entschuldigen sich alle und lösen das Problem gemeinsam.",
+    "anweisungen": [
+     "Zeile 01: Ersetze 'Kikis Account postet plötzlich hässliche Dinge' durch etwas Dynamischeres, z.B. 'Kiki findet ihren Account voller Hass-Kommentare vor.'",
+     "Zeile 09: Gib Jonas' Motivation mehr Tiefe. Zeige, dass er beobachtet hat, wie Kiki gemobbt wird, und dass er aus Angst gehandelt hat.",
+     "Zeile 14: Lass den Streit zwischen Jonas und Nex persönlicher werden. Lass Jonas seine Unsicherheit zeigen und Nex seine Frustration über Jonas' impulsives Verhalten.",
+     "Zeile 28: Lass Kiki ihre Zweifel und Bedenken bezüglich Jonas' Verhalten ausdrücken, bevor sie ihm verzeiht. Zeige, dass sie die Situation ernst nimmt.",
+     "Zeile 29: Füge eine kurze Andeutung hinzu, dass die Person, die die hässlichen Posts gepostet hat, noch nicht identifiziert ist, um Spannung für zukünftige Folgen zu erzeugen.",
+     "Zeile 10: Ersetze 'Aber wenigstens hast du es zugegeben' durch 'Aber das ist ein Anfang. Wir müssen jetzt eine Lösung finden.'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 559.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.44"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Kikis Account postet plötzlich hässliche Dinge",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und langweilig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Das ist nicht deine Entscheidung, Jonas!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Nex und Jonas klingt nicht wie echter Slang.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "zitat": "Na gut, ich verzeih dir. Aber änder deine Passwörter – und Jonas' Privilegien.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und gibt keine Pointe oder Entscheidung, die nachwirkt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Kikis Account postet plötzlich hässliche Dinge",
+    "Kriterium": "hook",
+    "Problem": "Der Einstieg ist zu passiv und wenig aufregend. 'Plötzlich' ist schwach.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Ich dachte, jemand mobbt dich",
+    "Kriterium": "logik",
+    "Problem": "Jonas' Motivation ist schwach und unplausibel. Warum geht er nicht einfach zu Kiki und spricht mit ihr?",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Und du, Nex, du hast keine Ahnung",
+    "Kriterium": "konflikt",
+    "Problem": "Der Streit zwischen Jonas und Nex ist abrupt und wenig überzeugend. Es fehlt an Tiefe und persönlichem Einsatz.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich habe nur versucht, dich zu beschützen",
+    "Kriterium": "figuren",
+    "Problem": "Jonas wiederholt seine Rechtfertigung, ohne dass sich sein Verhalten ändert. Es fehlt an Charakterentwicklung.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Okay, okay. Beruhigt euch erstmal",
+    "Kriterium": "dialog",
+    "Problem": "Nex' Intervention wirkt aufgesetzt und dient nur dazu, den Konflikt schnell zu beenden.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Na gut, ich verzeih dir.",
+    "Kriterium": "ende",
+    "Problem": "Die Versöhnung ist zu schnell und ohne echte Konsequenzen. Jonas' Verhalten wird nicht ausreichend hinterfragt.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Kikis Social-Media-Account wurde gehackt und es wurden hässliche Posts veröffentlicht.",
+   "wer_ist_verantwortlich": "Jonas hat Kikis Accounts gehackt.",
+   "motiv": "Jonas wollte Kiki beschützen, indem er glaubte, sie werde gemobbt.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum glaubte Jonas, Kiki werde gemobbt?",
+    "Wer hat die hässlichen Posts gepostet, bevor Jonas die Kontrolle übernahm?"
+   ]
+  },
+  "zusammenfassung": "Kikis Social-Media-Account wird gehackt und hässliche Posts veröffentlicht. Jonas gesteht, er habe es getan, um Kiki zu beschützen, was zu einem Streit führt. Am Ende entschuldigen sich alle und lösen das Problem gemeinsam.",
+  "anweisungen": [
+   "Zeile 1: Füge ein interessantes Element hinzu, um den Hook zu verbessern.",
+   "Zeile 14: Überarbeite den Dialog, um ihn natürlicher und passender für die Zielgruppe zu gestalten.",
+   "Zeile 28: Füge eine Pointe oder Entscheidung hinzu, die das Ende der Geschichte stärkt und nachwirkt.",
+   "Zeile 01: Ersetze 'Kikis Account postet plötzlich hässliche Dinge' durch etwas Dynamischeres, z.B. 'Kiki findet ihren Account voller Hass-Kommentare vor.'",
+   "Zeile 09: Gib Jonas' Motivation mehr Tiefe. Zeige, dass er beobachtet hat, wie Kiki gemobbt wird, und dass er aus Angst gehandelt hat.",
+   "Zeile 14: Lass den Streit zwischen Jonas und Nex persönlicher werden. Lass Jonas seine Unsicherheit zeigen und Nex seine Frustration über Jonas' impulsives Verhalten.",
+   "Zeile 28: Lass Kiki ihre Zweifel und Bedenken bezüglich Jonas' Verhalten ausdrücken, bevor sie ihm verzeiht. Zeige, dass sie die Situation ernst nimmt.",
+   "Zeile 29: Füge eine kurze Andeutung hinzu, dass die Person, die die hässlichen Posts gepostet hat, noch nicht identifiziert ist, um Spannung für zukünftige Folgen zu erzeugen.",
+   "Zeile 10: Ersetze 'Aber wenigstens hast du es zugegeben' durch 'Aber das ist ein Anfang. Wir müssen jetzt eine Lösung finden.'"
+  ]
+ },
+ "werkstatt_lauf": "25"
+}

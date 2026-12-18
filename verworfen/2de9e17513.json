@@ -1,0 +1,817 @@
+{
+ "saetze": [
+  "Boah, Leute, ich hab gerade die teuerste Uhr der Schule gefunden!",
+  "Digga, schaut mal! Eine Rolex! Die muss jemand verloren haben.",
+  "Wow, die ist ja cool! Aber die gehört bestimmt jemandem.",
+  "Die Uhr ist doch gestern erst gestohlen worden, oder?",
+  "Max? Woher hast du die Uhr?",
+  "Max, das ist nicht okay. Die Uhr ist gestohlen.",
+  "Max, du musst die Uhr zurückgeben. Das ist Diebstahl!",
+  "Nex, chill mal. Max braucht das Geld. Seine Mom ist krank und die Behandlung kostet ein Vermögen.",
+  "Es geht nicht darum, was Max braucht. Es geht darum, was richtig ist.",
+  "Digga, Max, du hättest das nicht machen dürfen. Das ist komplett falsch.",
+  "Nex, du verstehst das nicht. Max hat keine andere Wahl.",
+  "Es gibt immer eine Wahl, Max. Du hättest um Hilfe bitten können.",
+  "Und was ist mit dem Typen, der die Uhr wirklich gestohlen hat? Der ist jetzt einfach weg?",
+  "Nex hat recht, Max. Wir müssen das richtig machen.",
+  "Aber Max wird suspendiert, wenn er die Uhr zurückgibt. Das kann er sich nicht leisten.",
+  "Es ist besser, suspendiert zu werden, als ein Dieb zu sein.",
+  "Max, du musst dich entschuldigen und die Uhr zurückgeben.",
+  "Das ist so unfair!",
+  "Es ist unfair, dass Max in dieser Situation ist, aber das macht es nicht richtig, die Uhr zu behalten.",
+  "Max, sag uns die Wahrheit. Wer hat die Uhr gestohlen?",
+  "Max, bitte.",
+  "Das ist ja krank! Wer ist dieser Typ?",
+  "Das ist schlimm, Max. Aber jetzt wissen wir die Wahrheit.",
+  "Was machen wir jetzt?",
+  "Wir geben die Uhr der Schulleitung und sagen, dass Max sie gekauft hat, aber nicht gestohlen. Und dann finden wir diesen Erpresser.",
+  "Das ist ein guter Plan.",
+  "Und was ist mit Max' Mom?",
+  "Wir helfen Max, Geld für die Behandlung zu sammeln. Die ganze Schule wird helfen.",
+  "Das ist das Richtige.",
+  "Nex beschloss, mit Max zu sprechen und ihm zu helfen, eine Lösung zu finden. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Uhr",
+  "Diebstahl",
+  "Erpressung",
+  "Familie",
+  "Entscheidung",
+  "Hilfe"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Geschichte",
+  "#MoralischeEntscheidung",
+  "#Schule",
+  "#Freunde"
+ ],
+ "titel": "Die gestohlene Uhr",
+ "stimmung": "spannung",
+ "beschreibung": "Nex, Mia, Lea und Max stehen vor einer schwierigen Entscheidung. Wer hat die Uhr wirklich gestohlen? Und was ist das Richtige zu tun?",
+ "pruef_fehler": [
+  "zu lang: 316 Wörter"
+ ],
+ "woerter": 316,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Lena findet auf ihrem Schulhof eine teure Uhr und möchte sie an den Besitzer zurückgeben, doch als sie herausfindet, dass die Uhr gestohlen wurde, steht sie vor der Wahl: Die Uhr abgeben oder den Dieb decken?",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Max hat die Uhr gestohlen, um Geld für ein teures Fußballcamp zu bekommen, aber er hat sie nicht selbst gestohlen, sondern sie von jemandem gekauft, der sie gestohlen hatte.\n\nMOTIVE:\n- Nex: Will die Uhr zurückgeben, aber nicht Max verraten, weil sie ihn mag.\n- Mia: Will die Wahrheit sagen, aber sie hat Angst, dass Max in Schwierigkeiten gerät.\n- Lea: Will die Uhr behalten, weil sie denkt, dass sie cool ist und sie gerne haben möchte.\n- Max: Will die Uhr behalten, weil er das Geld für das Fußballcamp braucht, aber er will nicht, dass jemand herausfindet, dass er sie gestohlen hat.\n\nHOOK: \"Boah, Leute, ich hab gerade die teuerste Uhr der Schule gefunden!\"\n\nKONFLIKT: Nex will die Uhr zurückgeben, aber Max will nicht, dass jemand herausfindet, dass er sie gestohlen hat. Lea will die Uhr behalten, weil sie sie cool findet. Mia will die Wahrheit sagen, aber sie hat Angst, dass Max in Schwierigkeiten gerät.\n\nHINWEISE:\n- Nex sagt: \"Die Uhr ist doch gestern erst gestohlen worden, oder?\"\n- Max sagt: \"Ich hab die Uhr nicht gestohlen, ich hab sie gekauft.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt Max, die Uhr gestohlen zu haben, weil er sie hat und nicht sagen will, woher er sie hat.\n\nESKALATION: Die Schulleitung findet heraus, dass die Uhr gestohlen wurde, und beginnt, nach dem Dieb zu suchen. Nex und Mia geraten in Streit, weil Nex Max decken will und Mia die Wahrheit sagen will.\n\nWENDUNG: Max gesteht, dass er die Uhr gekauft hat, aber er hat sie nicht selbst gestohlen.\n\nAUFLOESUNG: Max sagt: \"Ich hab die Uhr nicht gestohlen, ich hab sie von jemandem gekauft, der sie gestohlen hatte. Ich wollte das Geld für das Fußballcamp.\"\n\nENDE: Nex entscheidet sich, die Uhr der Schulleitung zu geben, aber sie sagt auch, dass Max die Uhr nicht selbst gestohlen hat. Die Schulleitung ist nicht glücklich, aber sie versteht, dass Max einen Fehler gemacht hat.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, klassenzimmer",
+ "id": "2de9e17513",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.66,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die uhr ist“"
+   ],
+   "code_fehler": [
+    "zu kurz: 214 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „die uhr ist“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 14,
+     "zitat": "Nex hat recht, Max. Wir müssen das richtig machen.",
+     "kriterium": "dialog",
+     "problem": "Mia sagt hier etwas, das Nex bereits gesagt hat. Es ist unnötig und wiederholt nur das, was bereits gesagt wurde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Und wenn Max dann suspendiert wird?",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Max suspendiert werden würde, wenn er die Uhr zurückgibt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ihr seid so unfair!",
+     "kriterium": "figuren",
+     "problem": "Lea verhält sich hier unlogisch, da sie Max weiterhin unterstützt, obwohl er die Uhr gestohlen hat.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet eine gestohlene Uhr und Max hat sie gestohlen.",
+    "wer_ist_verantwortlich": "Max",
+    "motiv": "Max braucht das Geld für sein Fußballcamp.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex findet eine gestohlene Uhr und muss herausfinden, wer sie gestohlen hat. Max, ein Freund von Nex, hat die Uhr und will sie nicht zurückgeben. Nex und Mia versuchen, Max dazu zu bringen, die Uhr zurückzugeben, während Lea ihn unterstützt.",
+   "anweisungen": [
+    "Entferne die Zeile 14, da sie nur wiederholt, was bereits gesagt wurde.",
+    "Kläre in Zeile 18 auf, warum Max suspendiert werden würde, wenn er die Uhr zurückgibt.",
+    "Passe Leas Verhalten in Zeile 21 an, um ihre Unterstützung für Max zu erklären oder ihre Figur zu entwickeln."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 1139.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.41,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „die uhr ist“"
+   ],
+   "code_fehler": [
+    "zu kurz: 214 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „die uhr ist“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, schaut mal! Eine Rolex!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich für den Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Die behalte ich einfach.",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion ist unrealistisch und überzeichnet. Sie scheint nicht über die Konsequenzen nachzudenken.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Max braucht das Geld für sein Fußballcamp.",
+     "kriterium": "logik",
+     "problem": "Die Begründung für den Diebstahl ist schwach und wenig überzeugend. Ein Fußballcamp ist kein Grund für Diebstahl.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Nex, du übertreibst!",
+     "kriterium": "dialog",
+     "problem": "Leas Reaktion ist wieder einmal übertrieben und wenig konstruktiv.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Vielleicht können wir einen Deal mit der Schulleitung machen.",
+     "kriterium": "straffheit",
+     "problem": "Die Idee ist abrupt und unlogisch. Es gibt keinen Hinweis darauf, dass Nex überhaupt eine solche Idee haben könnte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Was wird Nex jetzt tun?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist zu allgemein und lässt die Geschichte unbefriedigend abbrechen. Es fehlt eine konkrete Handlung oder Entscheidung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Schüler findet eine teure Rolex-Uhr.",
+    "wer_ist_verantwortlich": "Max hat die Uhr genommen.",
+    "motiv": "Max benötigt das Geld für sein Fußballcamp.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Uhr ursprünglich gestohlen?",
+     "Was wird Nex tun?",
+     "Wird Max suspendiert?"
+    ]
+   },
+   "zusammenfassung": "Ein Schüler findet eine teure Rolex-Uhr und vermutet, dass sie gestohlen wurde. Es stellt sich heraus, dass ein anderer Schüler, Max, die Uhr genommen hat, weil er Geld für ein Fußballcamp benötigt. Nex, Mia und Lea diskutieren darüber, ob Max die Uhr zurückgeben sollte, wobei Mia die moralische Seite betont und Lea Max verteidigt.",
+   "anweisungen": [
+    "Zeile 8: Ändere Max' Motiv. Statt eines Fußballcamps könnte er z.B. dringend medizinische Hilfe für seine Familie benötigen, was die Situation emotional komplexer macht.",
+    "Zeile 16: Entferne die Idee mit der Schulleitung. Konzentriere dich stattdessen darauf, dass Nex Max dazu bringt, die Uhr zurückzugeben und sich zu entschuldigen.",
+    "Zeile 22: Ersetze die offene Frage durch eine konkrete Handlung von Nex. Zum Beispiel: 'Nex beschloss, mit Max zu sprechen und ihm zu helfen, eine Lösung zu finden.'",
+    "Zeile 4: Reduziere Leas Reaktion. Statt 'Die behalte ich einfach' könnte sie sagen: 'Wow, die ist ja cool! Aber die gehört bestimmt jemandem.'",
+    "Überprüfe den gesamten Dialog auf übertriebenen Slang und mache ihn natürlicher.",
+    "Füge eine kleine Wendung hinzu, z.B. dass der ursprüngliche Dieb die Uhr gestohlen hat, um Max zu erpressen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 508.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.95,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu lang: 316 Wörter"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Boah, Leute, ich hab gerade die teuerste Uhr der Schule gefunden!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist nicht sehr einladend und gibt keine Vorstellung davon, was in der Geschichte passieren wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Nex hat recht, Max. Wir müssen das richtig machen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Mia und Nex herausgefunden haben, dass Max die Uhr gekauft hat und nicht gestohlen hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "zitat": "Und was ist mit Max' Mom?",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Max' Bedürfnis, Geld für seine Mutter zu sammeln, und dem Bedürfnis, das Richtige zu tun, wird nicht ausreichend ausgearbeitet.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet eine gestohlene Uhr und muss herausfinden, wer sie gestohlen hat.",
+    "wer_ist_verantwortlich": "Max wird verdächtigt, die Uhr gestohlen zu haben, aber es stellt sich heraus, dass er sie gekauft hat.",
+    "motiv": "Max wollte Geld für die Behandlung seiner kranken Mutter sammeln.",
+    "wendung": "Nex und seine Freunde helfen Max, das Geld für die Behandlung zu sammeln.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex findet eine gestohlene Uhr und muss herausfinden, wer sie gestohlen hat. Max, ein Schüler, wird verdächtigt, die Uhr gestohlen zu haben, aber es stellt sich heraus, dass er sie gekauft hat, um Geld für die Behandlung seiner kranken Mutter zu sammeln. Nex und seine Freunde helfen Max, das Geld für die Behandlung zu sammeln.",
+   "anweisungen": [
+    "Die Einleitung sollte überarbeitet werden, um den Zuschauer neugierig zu machen und eine Vorstellung davon zu geben, was in der Geschichte passieren wird.",
+    "Es sollte klarer gemacht werden, wie Mia und Nex herausgefunden haben, dass Max die Uhr gekauft hat und nicht gestohlen hat.",
+    "Der Konflikt zwischen Max' Bedürfnis, Geld für seine Mutter zu sammeln, und dem Bedürfnis, das Richtige zu tun, sollte weiter ausgearbeitet werden.",
+    "Es sollte mehr Interaktion zwischen den Figuren geben, um die Beziehungen zwischen ihnen zu stärken.",
+    "Es sollte eine überraschendere Wendung geben, um die Geschichte interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 436.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu lang: 316 Wörter"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, schaut mal! Eine Rolex!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Die Uhr ist doch gestern erst gestohlen worden, oder?",
+     "kriterium": "logik",
+     "problem": "Die Information, dass die Uhr gestohlen wurde, kommt ohne Vorwarnung. Wie wusste Mia das?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Nex, chill mal. Max braucht das Geld.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Lea wirkt unpassend und abweisend. Sie sollte eher besorgt oder verständnisvoll sein.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Aber Max wird suspendiert, wenn er die Uhr zurückgibt.",
+     "kriterium": "logik",
+     "problem": "Das ist eine sehr drastische Strafe für das Zurückgeben einer gestohlenen Uhr. Es wirkt unglaubwürdig.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Wir geben die Uhr der Schulleitung und sagen, dass Max sie gekauft hat,",
+     "kriterium": "logik",
+     "problem": "Das ist eine Lüge und könnte Max in noch größere Schwierigkeiten bringen. Es ist eine riskante und unkluge Lösung.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro unterbricht den Fluss der Geschichte und ist kein befriedigendes Ende.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Schüler findet eine teure Rolex-Uhr.",
+    "wer_ist_verantwortlich": "Max hat die Uhr gestohlen, aber ein unbekannter Dritter hat sie ursprünglich gestohlen und Max erpresst.",
+    "motiv": "Max hat die Uhr gestohlen, um Geld für die Behandlung seiner kranken Mutter zu bekommen.",
+    "wendung": "Die Uhr wurde nicht von Max gestohlen, sondern von jemand anderem, der ihn erpresst.",
+    "offene_fragen": [
+     "Wer hat die Uhr ursprünglich gestohlen?",
+     "Wie genau wollen sie Geld für die Mutter sammeln?",
+     "Was passiert mit Max, nachdem sie die Uhr zurückgegeben haben?"
+    ]
+   },
+   "zusammenfassung": "Ein Schüler findet eine teure Uhr und stellt fest, dass sie gestohlen wurde. Es stellt sich heraus, dass ein anderer Schüler die Uhr gestohlen hat, um seine kranke Mutter zu bezahlen. Nex und seine Freunde beschließen, der Schulleitung die Wahrheit zu sagen und gleichzeitig zu helfen, Geld für die Behandlung der Mutter zu sammeln.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch natürlichere Sprache. Vermeide übermäßigen Slang.",
+    "Zeile 4: Füge eine Zeile hinzu, die erklärt, wie Mia wusste, dass die Uhr gestohlen wurde (z.B. ein Polizeibericht oder ein Gespräch).",
+    "Zeile 8: Ändere Leas Reaktion, um sie verständnisvoller und weniger abweisend zu gestalten.",
+    "Zeile 15: Überdenke die Strafe für Max. Eine Suspendierung für das Zurückgeben einer gestohlenen Uhr ist unrealistisch.",
+    "Zeile 25: Ersetze die Lüge durch eine ehrlichere Lösung, z.B. Max gesteht den Diebstahl und bittet um eine Chance.",
+    "Zeile 30: Entferne das Outro und lass die Geschichte mit einem befriedigenden Abschluss enden, der die Konsequenzen der Entscheidung zeigt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 582.9
+  }
+ ],
+ "dauer_s": 1661.0,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 148.2,
+  "plan_s": 419.3,
+  "dialog_s": 448.0,
+  "lektorat_s": 362.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 967.9,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.0,
+   "figuren": 6.5,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 6.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.5,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.95,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu lang: 316 Wörter"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Boah, Leute, ich hab gerade die teuerste Uhr der Schule gefunden!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist nicht sehr einladend und gibt keine Vorstellung davon, was in der Geschichte passieren wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Nex hat recht, Max. Wir müssen das richtig machen.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Mia und Nex herausgefunden haben, dass Max die Uhr gekauft hat und nicht gestohlen hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "zitat": "Und was ist mit Max' Mom?",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Max' Bedürfnis, Geld für seine Mutter zu sammeln, und dem Bedürfnis, das Richtige zu tun, wird nicht ausreichend ausgearbeitet.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex findet eine gestohlene Uhr und muss herausfinden, wer sie gestohlen hat.",
+     "wer_ist_verantwortlich": "Max wird verdächtigt, die Uhr gestohlen zu haben, aber es stellt sich heraus, dass er sie gekauft hat.",
+     "motiv": "Max wollte Geld für die Behandlung seiner kranken Mutter sammeln.",
+     "wendung": "Nex und seine Freunde helfen Max, das Geld für die Behandlung zu sammeln.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex findet eine gestohlene Uhr und muss herausfinden, wer sie gestohlen hat. Max, ein Schüler, wird verdächtigt, die Uhr gestohlen zu haben, aber es stellt sich heraus, dass er sie gekauft hat, um Geld für die Behandlung seiner kranken Mutter zu sammeln. Nex und seine Freunde helfen Max, das Geld für die Behandlung zu sammeln.",
+    "anweisungen": [
+     "Die Einleitung sollte überarbeitet werden, um den Zuschauer neugierig zu machen und eine Vorstellung davon zu geben, was in der Geschichte passieren wird.",
+     "Es sollte klarer gemacht werden, wie Mia und Nex herausgefunden haben, dass Max die Uhr gekauft hat und nicht gestohlen hat.",
+     "Der Konflikt zwischen Max' Bedürfnis, Geld für seine Mutter zu sammeln, und dem Bedürfnis, das Richtige zu tun, sollte weiter ausgearbeitet werden.",
+     "Es sollte mehr Interaktion zwischen den Figuren geben, um die Beziehungen zwischen ihnen zu stärken.",
+     "Es sollte eine überraschendere Wendung geben, um die Geschichte interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 436.1
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.05,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu lang: 316 Wörter"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, schaut mal! Eine Rolex!",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Die Uhr ist doch gestern erst gestohlen worden, oder?",
+      "kriterium": "logik",
+      "problem": "Die Information, dass die Uhr gestohlen wurde, kommt ohne Vorwarnung. Wie wusste Mia das?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Nex, chill mal. Max braucht das Geld.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion von Lea wirkt unpassend und abweisend. Sie sollte eher besorgt oder verständnisvoll sein.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Aber Max wird suspendiert, wenn er die Uhr zurückgibt.",
+      "kriterium": "logik",
+      "problem": "Das ist eine sehr drastische Strafe für das Zurückgeben einer gestohlenen Uhr. Es wirkt unglaubwürdig.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Wir geben die Uhr der Schulleitung und sagen, dass Max sie gekauft hat,",
+      "kriterium": "logik",
+      "problem": "Das ist eine Lüge und könnte Max in noch größere Schwierigkeiten bringen. Es ist eine riskante und unkluge Lösung.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Outro unterbricht den Fluss der Geschichte und ist kein befriedigendes Ende.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Schüler findet eine teure Rolex-Uhr.",
+     "wer_ist_verantwortlich": "Max hat die Uhr gestohlen, aber ein unbekannter Dritter hat sie ursprünglich gestohlen und Max erpresst.",
+     "motiv": "Max hat die Uhr gestohlen, um Geld für die Behandlung seiner kranken Mutter zu bekommen.",
+     "wendung": "Die Uhr wurde nicht von Max gestohlen, sondern von jemand anderem, der ihn erpresst.",
+     "offene_fragen": [
+      "Wer hat die Uhr ursprünglich gestohlen?",
+      "Wie genau wollen sie Geld für die Mutter sammeln?",
+      "Was passiert mit Max, nachdem sie die Uhr zurückgegeben haben?"
+     ]
+    },
+    "zusammenfassung": "Ein Schüler findet eine teure Uhr und stellt fest, dass sie gestohlen wurde. Es stellt sich heraus, dass ein anderer Schüler die Uhr gestohlen hat, um seine kranke Mutter zu bezahlen. Nex und seine Freunde beschließen, der Schulleitung die Wahrheit zu sagen und gleichzeitig zu helfen, Geld für die Behandlung der Mutter zu sammeln.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga' durch natürlichere Sprache. Vermeide übermäßigen Slang.",
+     "Zeile 4: Füge eine Zeile hinzu, die erklärt, wie Mia wusste, dass die Uhr gestohlen wurde (z.B. ein Polizeibericht oder ein Gespräch).",
+     "Zeile 8: Ändere Leas Reaktion, um sie verständnisvoller und weniger abweisend zu gestalten.",
+     "Zeile 15: Überdenke die Strafe für Max. Eine Suspendierung für das Zurückgeben einer gestohlenen Uhr ist unrealistisch.",
+     "Zeile 25: Ersetze die Lüge durch eine ehrlichere Lösung, z.B. Max gesteht den Diebstahl und bittet um eine Chance.",
+     "Zeile 30: Entferne das Outro und lass die Geschichte mit einem befriedigenden Abschluss enden, der die Konsequenzen der Entscheidung zeigt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 582.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.95",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.05"
+  ],
+  "code_fehler": [
+   "zu lang: 316 Wörter"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Boah, Leute, ich hab gerade die teuerste Uhr der Schule gefunden!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist nicht sehr einladend und gibt keine Vorstellung davon, was in der Geschichte passieren wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Nex hat recht, Max. Wir müssen das richtig machen.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Mia und Nex herausgefunden haben, dass Max die Uhr gekauft hat und nicht gestohlen hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "zitat": "Und was ist mit Max' Mom?",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Max' Bedürfnis, Geld für seine Mutter zu sammeln, und dem Bedürfnis, das Richtige zu tun, wird nicht ausreichend ausgearbeitet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, schaut mal! Eine Rolex!",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' in jeder Zeile ist übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Die Uhr ist doch gestern erst gestohlen worden, oder?",
+    "kriterium": "logik",
+    "problem": "Die Information, dass die Uhr gestohlen wurde, kommt ohne Vorwarnung. Wie wusste Mia das?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Nex, chill mal. Max braucht das Geld.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion von Lea wirkt unpassend und abweisend. Sie sollte eher besorgt oder verständnisvoll sein.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Aber Max wird suspendiert, wenn er die Uhr zurückgibt.",
+    "kriterium": "logik",
+    "problem": "Das ist eine sehr drastische Strafe für das Zurückgeben einer gestohlenen Uhr. Es wirkt unglaubwürdig.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Wir geben die Uhr der Schulleitung und sagen, dass Max sie gekauft hat,",
+    "kriterium": "logik",
+    "problem": "Das ist eine Lüge und könnte Max in noch größere Schwierigkeiten bringen. Es ist eine riskante und unkluge Lösung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Outro unterbricht den Fluss der Geschichte und ist kein befriedigendes Ende.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Schüler findet eine teure Rolex-Uhr.",
+   "wer_ist_verantwortlich": "Max hat die Uhr gestohlen, aber ein unbekannter Dritter hat sie ursprünglich gestohlen und Max erpresst.",
+   "motiv": "Max hat die Uhr gestohlen, um Geld für die Behandlung seiner kranken Mutter zu bekommen.",
+   "wendung": "Die Uhr wurde nicht von Max gestohlen, sondern von jemand anderem, der ihn erpresst.",
+   "offene_fragen": [
+    "Wer hat die Uhr ursprünglich gestohlen?",
+    "Wie genau wollen sie Geld für die Mutter sammeln?",
+    "Was passiert mit Max, nachdem sie die Uhr zurückgegeben haben?"
+   ]
+  },
+  "zusammenfassung": "Ein Schüler findet eine teure Uhr und stellt fest, dass sie gestohlen wurde. Es stellt sich heraus, dass ein anderer Schüler die Uhr gestohlen hat, um seine kranke Mutter zu bezahlen. Nex und seine Freunde beschließen, der Schulleitung die Wahrheit zu sagen und gleichzeitig zu helfen, Geld für die Behandlung der Mutter zu sammeln.",
+  "anweisungen": [
+   "Die Einleitung sollte überarbeitet werden, um den Zuschauer neugierig zu machen und eine Vorstellung davon zu geben, was in der Geschichte passieren wird.",
+   "Es sollte klarer gemacht werden, wie Mia und Nex herausgefunden haben, dass Max die Uhr gekauft hat und nicht gestohlen hat.",
+   "Der Konflikt zwischen Max' Bedürfnis, Geld für seine Mutter zu sammeln, und dem Bedürfnis, das Richtige zu tun, sollte weiter ausgearbeitet werden.",
+   "Es sollte mehr Interaktion zwischen den Figuren geben, um die Beziehungen zwischen ihnen zu stärken.",
+   "Es sollte eine überraschendere Wendung geben, um die Geschichte interessanter zu machen.",
+   "Zeile 2: Ersetze 'Digga' durch natürlichere Sprache. Vermeide übermäßigen Slang.",
+   "Zeile 4: Füge eine Zeile hinzu, die erklärt, wie Mia wusste, dass die Uhr gestohlen wurde (z.B. ein Polizeibericht oder ein Gespräch).",
+   "Zeile 8: Ändere Leas Reaktion, um sie verständnisvoller und weniger abweisend zu gestalten.",
+   "Zeile 15: Überdenke die Strafe für Max. Eine Suspendierung für das Zurückgeben einer gestohlenen Uhr ist unrealistisch.",
+   "Zeile 25: Ersetze die Lüge durch eine ehrlichere Lösung, z.B. Max gesteht den Diebstahl und bittet um eine Chance.",
+   "Zeile 30: Entferne das Outro und lass die Geschichte mit einem befriedigenden Abschluss enden, der die Konsequenzen der Entscheidung zeigt."
+  ]
+ },
+ "werkstatt_lauf": "25"
+}

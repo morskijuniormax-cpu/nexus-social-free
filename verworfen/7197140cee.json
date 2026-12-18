@@ -1,0 +1,842 @@
+{
+ "saetze": [
+  "Mia findet einen Zettel in ihrem Spind – doch diesmal ist es keine Einladung zum Spiel, sondern eine Warnung.",
+  "Du hast keine Zeit mehr. Ich sehe dich.\" Wer schreibt so was?",
+  "Digga, das klingt nicht gut. Das ist kein Rätsel mehr, das ist 'ne Drohung.",
+  "Na, Mia, wieder in Rätseln gefangen? Brauchst du Hilfe?",
+  "Du weißt was darüber, oder? Gib's zu.",
+  "Vielleicht. Vielleicht auch nicht. Du wirst es nie sicher wissen.",
+  "Alter, was soll der Scheiß? Lass Mia in Ruhe!",
+  "Nex, ich versteh das nicht. Warum macht Jonas das? Was will er erreichen?",
+  "Bruder, der will Macht. Er will, dass alle Angst vor ihm haben.",
+  "Aber warum gerade ich?",
+  "Weil du clever bist. Und er will dich kontrollieren.",
+  "Das ist krank. Wir müssen das stoppen.",
+  "Wallah, ich bin dabei. Lass uns Beweise finden.",
+  "Okay, aber vorsichtig. Wir wissen nicht, wie weit er geht.",
+  "In Jonas' Spind! Da muss was sein.",
+  "Da ist was! Ein Notizbuch mit Plänen und Anweisungen.",
+  "Digga, das ist er! Er hat die ganze Zeit die Zettel geschrieben.",
+  "Jonas, wir wissen alles. Warum hast du das getan?",
+  "Weil ich beweisen wollte, dass ich der Beste bin. Dass ich die Schule kontrollieren kann.",
+  "Das ist nicht stark, Jonas. Das ist feige. Du hast Angst, nicht gut genug zu sein.",
+  "Vielleicht. Aber jetzt weiß jeder, dass sie sich vor mir fürchten müssen.",
+  "Bruder, das ist krank. Du hast uns alle manipuliert.",
+  "Jonas, du musst das in Ordnung bringen. Entschuldige dich bei allen.",
+  "Okay. Ich mach's.",
+  "Und ich dachte schon, wir hätten einen echten Spion in der Schule.",
+  "Manchmal ist die Wahrheit einfacher als das größte Rätsel. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "lustig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Rätsel",
+  "Spind",
+  "Jonas",
+  "Mia",
+  "Nex",
+  "Wahrheit",
+  "Spiel",
+  "Angst"
+ ],
+ "hashtags": [
+  "#rätsel",
+  "#geheimnis",
+  "#schule",
+  "#wahrheit",
+  "#nexus",
+  "#mystery",
+  "#teenlife",
+  "#storytime"
+ ],
+ "titel": "Das Spiel mit der Angst",
+ "stimmung": "spannung",
+ "beschreibung": "Mia und Nex entdecken, dass Jonas hinter den rätselhaften Zetteln steckt, die Angst und Unsicherheit verbreiten. Sie stellen ihn zur Rede und bringen ihn dazu, sein Verhalten zu ändern.",
+ "pruef_fehler": [
+  "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+ ],
+ "woerter": 272,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Jeden Morgen findet Mia einen Zettel mit einem Rätsel in ihrem Spind, der sie zu geheimnisvollen Orten in der Schule führt, doch am letzten Tag steht dort nur: \"Find mich, bevor die Zeit abläuft.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Jonas hat die Zettel geschrieben, um Mia zu manipulieren und Nex zu demütigen. Er wollte beweisen, dass er der Beste ist und die Schule kontrollieren kann.\nMOTIVE: Nex will Mia helfen und das Rätsel lösen. Mia will die Wahrheit herausfinden und Jonas' Spiel beenden. Jonas will Macht demonstrieren und seine Klassenkameraden beeindrucken.\nHOOK: \"Mia, dein Spind hat wieder Post – aber diesmal ist es kein Rätsel.\"\nKONFLIKT: Mia und Nex wollen die Wahrheit herausfinden, Jonas will seine Kontrolle behalten. Mia riskiert, von Jonas bloßgestellt zu werden, Nex könnte seinen Ruf verlieren.\nHINWEISE: Jonas sagt: \"Ich wusste, du würdest das nicht allein schaffen, Mia.\" Er erwähnt, dass er \"immer einen Schritt voraus\" ist.\nFALSCHE_FAEHRTE: Man verdächtigt zuerst Mia's Freund, weil er oft allein in der Schule ist und technische Fähigkeiten hat.\nESKALATION: Die Zettel werden aggressiver, drohen Mia und fordern sie auf, sich zu ergeben.\nWENDUNG: Mia findet einen Zettel in Jonas' Spind mit Anweisungen, wie er die Rätsel platziert hat.\nAUFLOESUNG: In der letzten Zeile sagt Mia: \"Jonas, das war nie ein Spiel. Du hast nur deine Angst gezeigt, nicht stark zu sein.\"\nENDE: Nex lacht und sagt: \"Und ich dachte schon, wir hätten einen echten Spion in der Schule.\" Die Kamera zoomt auf Jonas' beschämtem Gesicht.\nSTIMMUNG: spannung\nORTE: schulhof, klassenzimmer",
+ "id": "7197140cee",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.41,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia, dein Spind hat wieder Post - aber diesmal ist es kein Rätsel.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ergib dich oder bereue es.",
+     "kriterium": "logik",
+     "problem": "Der Spruch auf dem Zettel passt nicht zum restlichen Handlungsverlauf.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Das war nur ein Spiel. Ihr nehmt das zu ernst.",
+     "kriterium": "konflikt",
+     "problem": "Diese Aussage schwächt den Konflikt ab und macht Jonas' Handeln weniger bedrohlich.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet heraus, dass Jonas die Zettel geschrieben hat, um Macht zu zeigen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Macht",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia erhält eine mysteriöse Botschaft, die sie und ihre Freunde auf eine Spurensuche nach Jonas' Verantwortung für die Zettel führt. Jonas gibt zu, die Zettel geschrieben zu haben, um Macht zu zeigen. Mia und Nex entscheiden, ihn nicht zu verpfeifen.",
+   "anweisungen": [
+    "Verändere die Einleitung, um mehr Spannung aufzubauen.",
+    "Kläre den Zusammenhang zwischen dem Spruch auf dem Zettel und der restlichen Handlung.",
+    "Stärke den Konflikt, indem Jonas seine Handlungen auch nach seiner Enthüllung rechtfertigt oder verteidigt.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Vermeide Wiederholungen im Dialog, um die Straffheit der Geschichte zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 322.7
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Digga, das klingt nicht gut.",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und wenig authentisch für die Figuren.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ergib dich oder bereue es.",
+     "Kriterium": "konflikt",
+     "Problem": "Die Drohung ist zu abrupt und unrealistisch für eine Schulgeschichte. Es eskaliert zu schnell.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Du hast nur deine Angst gezeigt.",
+     "Kriterium": "figuren",
+     "Problem": "Mias Analyse von Jonas wirkt aufgesetzt und kommt zu schnell. Es fehlt die Vorbereitung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Und ich dachte schon, wir hätten einen echten Spion.",
+     "Kriterium": "straffheit",
+     "Problem": "Die Zeile ist unnötig und lenkt von der eigentlichen Handlung ab.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Das war nur ein Spiel.",
+     "Kriterium": "logik",
+     "Problem": "Jonas' Aussage widerspricht seinen vorherigen Drohungen und der Ernsthaftigkeit der Situation. Es ist unlogisch, dass er das als Spiel abtut.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 29,
+     "Zitat": "Aber wir werden das klären – ohne dich blozustellen.",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist zu abrupt und unbefriedigend. Es löst den Konflikt, ohne eine echte Konsequenz für Jonas zu zeigen.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia erhält anonyme Zettel, die sie herausfordern, und es stellt sich heraus, dass Jonas diese geschrieben hat.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte zeigen, dass er der Beste ist und Macht ausüben kann.",
+    "wendung": "Die Zettel sind von Jonas und nicht Teil eines echten Spiels oder einer Spionageaktion.",
+    "offene_fragen": [
+     "Warum hat Jonas Mia gerade Mia ausgewählt, um sie zu ärgern?",
+     "Was genau plant Jonas, nachdem die Situation geklärt ist?"
+    ]
+   },
+   "zusammenfassung": "Mia erhält einen anonymen Zettel, der sie herausfordert. Nex vermutet einen Scherz von Jonas, und tatsächlich stellt sich heraus, dass Jonas die Zettel geschrieben hat, um Macht zu demonstrieren und Mia zu ärgern, weil er sie für besonders intelligent hält. Am Ende entschließen sich Mia und Nex, die Situation zu klären, ohne Jonas bloßzustellen.",
+   "anweisungen": [
+    "Zeile 9: Die Drohung \"Ergib dich oder bereue es\" entfernen oder entschärfen. Eine subtilere Form der Manipulation wäre glaubwürdiger.",
+    "Zeile 14: Mias Analyse von Jonas sollte durch vorherige Dialoge oder Beobachtungen vorbereitet werden, um sie glaubwürdiger zu machen.",
+    "Zeile 25: Jonas' Aussage \"Das war nur ein Spiel\" überarbeiten. Er könnte sich entschuldigen oder seine Motive erklären, anstatt die Situation herunterzuspielen.",
+    "Zeile 29: Das Ende sollte eine Konsequenz für Jonas beinhalten, z.B. eine Entschuldigung oder eine Aufgabe, die er für die Schule erledigen muss.",
+    "Zeile 3: Den Slang in Zeile 3 reduzieren oder ganz entfernen, um den Dialog authentischer zu gestalten.",
+    "Zeile 15: Die Zeile streichen, da sie keinen Mehrwert für die Geschichte bietet."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 533.8
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "gesamt": 6.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "hook −1 (Code-Prüfung): Hook zu lang (18 Wörter)"
+   ],
+   "code_fehler": [
+    "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "hook",
+     "problem": "Hook zu lang (18 Wörter)"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Du hast keine Zeit mehr. Ich sehe dich.",
+     "kriterium": "hook",
+     "problem": "Die Drohung ist nicht ausreichend einführend und interessant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Weil du clever bist. Und er will dich kontrollieren.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Jonas ausgerechnet Mia kontrollieren will.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Weil ich beweisen wollte, dass ich der Beste bin. Dass ich die Schule kontrollieren kann.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Motiv klingt zu einfach und wenig überzeugend.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet eine Drohung und Jonas wird als Urheber enttarnt.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Macht und Kontrolle",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet eine Drohung in ihrem Spind, die von Jonas stammt. Nex und Mia entdecken Jonas' Pläne und konfrontieren ihn. Jonas gibt zu, dass er die Schule kontrollieren wollte und entschuldigt sich.",
+   "anweisungen": [
+    "Die Drohung in Zeile 2 sollte klarer und interessanter formuliert werden, um den 'hook' zu verbessern.",
+    "In Zeile 11 sollte Jonas' Motiv klarer und überzeugender dargelegt werden.",
+    "In Zeile 19 sollte Jonas' Motiv glaubhafter und weniger einfach formuliert werden.",
+    "Die Charaktere sollten mehr Tiefe und Entwicklung erfahren, um die 'figuren'-Note zu verbessern.",
+    "Der Konflikt zwischen den Charakteren sollte weiterentwickelt werden, um die 'konflikt'-Note zu verbessern."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 316.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.85,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "hook −1 (Code-Prüfung): Hook zu lang (18 Wörter)"
+   ],
+   "code_fehler": [
+    "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "hook",
+     "problem": "Hook zu lang (18 Wörter)"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Du hast keine Zeit mehr. Ich sehe dich.",
+     "kriterium": "logik",
+     "problem": "Die Drohung ist generisch und wenig bedrohlich. Sie gibt keinen Hinweis auf den Täter oder das Motiv.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Das ist kein Rätsel mehr, das ist 'ne Drohung.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist redundant und unnötig. Nex erklärt etwas, das offensichtlich ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Du weißt was darüber, oder?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist zu direkt und unnatürlich. Jonas' Reaktion wirkt unplausibel.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "der will Macht. Er will, dass alle Angst vor ihm haben.",
+     "kriterium": "figuren",
+     "problem": "Nex' Schlussfolgerung ist zu schnell und simpel. Jonas' Motiv wird zu pauschal dargestellt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "In Jonas' Spind! Da muss was sein.",
+     "kriterium": "logik",
+     "problem": "Die Idee, im Spind des Verdächtigen nach Beweisen zu suchen, ist klischeehaft und wenig subtil.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Aber jetzt weiß jeder, dass sie sich vor mir fürchten müssen.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage ist übertrieben und unrealistisch. Es ist unwahrscheinlich, dass alle Schüler von seiner Tat wissen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Und ich dachte schon, wir hätten einen echten Spion in der Schule.",
+     "kriterium": "ende",
+     "problem": "Der humorvolle Kommentar von Nex wirkt deplatziert und trivialisiert die Schwere der Situation.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet eine Drohung in ihrem Spind, die sie und Nex in einen Konflikt mit Jonas verwickelt.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte beweisen, dass er der Beste ist und die Schule kontrollieren kann.",
+    "wendung": "Die Entdeckung des Notizbuchs, das Jonas als Urheber der Drohungen entlarvt.",
+    "offene_fragen": [
+     "Warum hat Jonas Mia und Nex ausgewählt, um sie einzuschüchtern?",
+     "Wie hat Jonas die Zettel in Mias Spind gebracht, ohne entdeckt zu werden?"
+    ]
+   },
+   "zusammenfassung": "Mia findet eine Drohung in ihrem Spind, die sie und Nex in den Verdacht bringt, Jonas etwas zugemutet zu haben. Sie finden ein Notizbuch, das Jonas als Urheber entlarvt, der die Schüler einschüchtern wollte. Jonas gesteht und entschuldigt sich, woraufhin Nex die Situation mit Humor kommentiert.",
+   "anweisungen": [
+    "Zeile 2: Ersetze die generische Drohung durch eine spezifischere, die auf Mia und Nex zugeschnitten ist (z.B. eine Anspielung auf ein gemeinsames Erlebnis).",
+    "Zeile 5: Formuliere Jonas' Antwort subtiler und weniger direkt. Lass ihn ausweichen oder eine plausible Lüge erzählen.",
+    "Zeile 9: Gib Nex' Schlussfolgerung mehr Gewicht, indem du Jonas' Verhalten in früheren Szenen daraufhin anspielst.",
+    "Zeile 15: Mache die Entdeckung des Notizbuchs spannender, indem du einen Hindernis oder eine Falle einbaust.",
+    "Zeile 21: Reduziere Jonas' Aussage, um sie glaubwürdiger zu machen. Lass ihn stattdessen zeigen, dass er sich schuldig fühlt.",
+    "Zeile 25: Ersetze Nex' humorvollen Kommentar durch eine reflektierende Bemerkung über die Bedeutung von Ehrlichkeit und Vertrauen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 589.3
+  }
+ ],
+ "dauer_s": 1630.6,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 150.0,
+  "plan_s": 318.2,
+  "dialog_s": 469.6,
+  "lektorat_s": 446.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 809.2,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 5.5,
+   "figuren": 6.0,
+   "konflikt": 6.5,
+   "dialog": 4.5,
+   "wendung": 6.0,
+   "ende": 5.0,
+   "straffheit": 7.0
+  },
+  "gesamt": 5.49,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 7,
+     "straffheit": 8
+    },
+    "gesamt": 6.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 7,
+     "straffheit": 8
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "hook −1 (Code-Prüfung): Hook zu lang (18 Wörter)"
+    ],
+    "code_fehler": [
+     "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "hook",
+      "problem": "Hook zu lang (18 Wörter)"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "zitat": "Du hast keine Zeit mehr. Ich sehe dich.",
+      "kriterium": "hook",
+      "problem": "Die Drohung ist nicht ausreichend einführend und interessant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Weil du clever bist. Und er will dich kontrollieren.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Jonas ausgerechnet Mia kontrollieren will.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Weil ich beweisen wollte, dass ich der Beste bin. Dass ich die Schule kontrollieren kann.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Motiv klingt zu einfach und wenig überzeugend.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet eine Drohung und Jonas wird als Urheber enttarnt.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Macht und Kontrolle",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet eine Drohung in ihrem Spind, die von Jonas stammt. Nex und Mia entdecken Jonas' Pläne und konfrontieren ihn. Jonas gibt zu, dass er die Schule kontrollieren wollte und entschuldigt sich.",
+    "anweisungen": [
+     "Die Drohung in Zeile 2 sollte klarer und interessanter formuliert werden, um den 'hook' zu verbessern.",
+     "In Zeile 11 sollte Jonas' Motiv klarer und überzeugender dargelegt werden.",
+     "In Zeile 19 sollte Jonas' Motiv glaubhafter und weniger einfach formuliert werden.",
+     "Die Charaktere sollten mehr Tiefe und Entwicklung erfahren, um die 'figuren'-Note zu verbessern.",
+     "Der Konflikt zwischen den Charakteren sollte weiterentwickelt werden, um die 'konflikt'-Note zu verbessern."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 316.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.85,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "hook −1 (Code-Prüfung): Hook zu lang (18 Wörter)"
+    ],
+    "code_fehler": [
+     "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "hook",
+      "problem": "Hook zu lang (18 Wörter)"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Du hast keine Zeit mehr. Ich sehe dich.",
+      "kriterium": "logik",
+      "problem": "Die Drohung ist generisch und wenig bedrohlich. Sie gibt keinen Hinweis auf den Täter oder das Motiv.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Das ist kein Rätsel mehr, das ist 'ne Drohung.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist redundant und unnötig. Nex erklärt etwas, das offensichtlich ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Du weißt was darüber, oder?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist zu direkt und unnatürlich. Jonas' Reaktion wirkt unplausibel.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "der will Macht. Er will, dass alle Angst vor ihm haben.",
+      "kriterium": "figuren",
+      "problem": "Nex' Schlussfolgerung ist zu schnell und simpel. Jonas' Motiv wird zu pauschal dargestellt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "In Jonas' Spind! Da muss was sein.",
+      "kriterium": "logik",
+      "problem": "Die Idee, im Spind des Verdächtigen nach Beweisen zu suchen, ist klischeehaft und wenig subtil.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Aber jetzt weiß jeder, dass sie sich vor mir fürchten müssen.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Aussage ist übertrieben und unrealistisch. Es ist unwahrscheinlich, dass alle Schüler von seiner Tat wissen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Und ich dachte schon, wir hätten einen echten Spion in der Schule.",
+      "kriterium": "ende",
+      "problem": "Der humorvolle Kommentar von Nex wirkt deplatziert und trivialisiert die Schwere der Situation.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet eine Drohung in ihrem Spind, die sie und Nex in einen Konflikt mit Jonas verwickelt.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Jonas wollte beweisen, dass er der Beste ist und die Schule kontrollieren kann.",
+     "wendung": "Die Entdeckung des Notizbuchs, das Jonas als Urheber der Drohungen entlarvt.",
+     "offene_fragen": [
+      "Warum hat Jonas Mia und Nex ausgewählt, um sie einzuschüchtern?",
+      "Wie hat Jonas die Zettel in Mias Spind gebracht, ohne entdeckt zu werden?"
+     ]
+    },
+    "zusammenfassung": "Mia findet eine Drohung in ihrem Spind, die sie und Nex in den Verdacht bringt, Jonas etwas zugemutet zu haben. Sie finden ein Notizbuch, das Jonas als Urheber entlarvt, der die Schüler einschüchtern wollte. Jonas gesteht und entschuldigt sich, woraufhin Nex die Situation mit Humor kommentiert.",
+    "anweisungen": [
+     "Zeile 2: Ersetze die generische Drohung durch eine spezifischere, die auf Mia und Nex zugeschnitten ist (z.B. eine Anspielung auf ein gemeinsames Erlebnis).",
+     "Zeile 5: Formuliere Jonas' Antwort subtiler und weniger direkt. Lass ihn ausweichen oder eine plausible Lüge erzählen.",
+     "Zeile 9: Gib Nex' Schlussfolgerung mehr Gewicht, indem du Jonas' Verhalten in früheren Szenen daraufhin anspielst.",
+     "Zeile 15: Mache die Entdeckung des Notizbuchs spannender, indem du einen Hindernis oder eine Falle einbaust.",
+     "Zeile 21: Reduziere Jonas' Aussage, um sie glaubwürdiger zu machen. Lass ihn stattdessen zeigen, dass er sich schuldig fühlt.",
+     "Zeile 25: Ersetze Nex' humorvollen Kommentar durch eine reflektierende Bemerkung über die Bedeutung von Ehrlichkeit und Vertrauen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 589.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.85",
+   "hook −1 (Code-Prüfung): Hook zu lang (18 Wörter)",
+   "hook −1 (Code-Prüfung): Hook zu lang (18 Wörter)"
+  ],
+  "code_fehler": [
+   "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "hook",
+    "problem": "Hook zu lang (18 Wörter)"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 2,
+    "zitat": "Du hast keine Zeit mehr. Ich sehe dich.",
+    "kriterium": "hook",
+    "problem": "Die Drohung ist nicht ausreichend einführend und interessant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Weil du clever bist. Und er will dich kontrollieren.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Jonas ausgerechnet Mia kontrollieren will.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Weil ich beweisen wollte, dass ich der Beste bin. Dass ich die Schule kontrollieren kann.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Motiv klingt zu einfach und wenig überzeugend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Du hast keine Zeit mehr. Ich sehe dich.",
+    "kriterium": "logik",
+    "problem": "Die Drohung ist generisch und wenig bedrohlich. Sie gibt keinen Hinweis auf den Täter oder das Motiv.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Das ist kein Rätsel mehr, das ist 'ne Drohung.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist redundant und unnötig. Nex erklärt etwas, das offensichtlich ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Du weißt was darüber, oder?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist zu direkt und unnatürlich. Jonas' Reaktion wirkt unplausibel.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "der will Macht. Er will, dass alle Angst vor ihm haben.",
+    "kriterium": "figuren",
+    "problem": "Nex' Schlussfolgerung ist zu schnell und simpel. Jonas' Motiv wird zu pauschal dargestellt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "In Jonas' Spind! Da muss was sein.",
+    "kriterium": "logik",
+    "problem": "Die Idee, im Spind des Verdächtigen nach Beweisen zu suchen, ist klischeehaft und wenig subtil.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Aber jetzt weiß jeder, dass sie sich vor mir fürchten müssen.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Aussage ist übertrieben und unrealistisch. Es ist unwahrscheinlich, dass alle Schüler von seiner Tat wissen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Und ich dachte schon, wir hätten einen echten Spion in der Schule.",
+    "kriterium": "ende",
+    "problem": "Der humorvolle Kommentar von Nex wirkt deplatziert und trivialisiert die Schwere der Situation.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet eine Drohung in ihrem Spind, die sie und Nex in einen Konflikt mit Jonas verwickelt.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Jonas wollte beweisen, dass er der Beste ist und die Schule kontrollieren kann.",
+   "wendung": "Die Entdeckung des Notizbuchs, das Jonas als Urheber der Drohungen entlarvt.",
+   "offene_fragen": [
+    "Warum hat Jonas Mia und Nex ausgewählt, um sie einzuschüchtern?",
+    "Wie hat Jonas die Zettel in Mias Spind gebracht, ohne entdeckt zu werden?"
+   ]
+  },
+  "zusammenfassung": "Mia findet eine Drohung in ihrem Spind, die sie und Nex in den Verdacht bringt, Jonas etwas zugemutet zu haben. Sie finden ein Notizbuch, das Jonas als Urheber entlarvt, der die Schüler einschüchtern wollte. Jonas gesteht und entschuldigt sich, woraufhin Nex die Situation mit Humor kommentiert.",
+  "anweisungen": [
+   "Die Drohung in Zeile 2 sollte klarer und interessanter formuliert werden, um den 'hook' zu verbessern.",
+   "In Zeile 11 sollte Jonas' Motiv klarer und überzeugender dargelegt werden.",
+   "In Zeile 19 sollte Jonas' Motiv glaubhafter und weniger einfach formuliert werden.",
+   "Die Charaktere sollten mehr Tiefe und Entwicklung erfahren, um die 'figuren'-Note zu verbessern.",
+   "Der Konflikt zwischen den Charakteren sollte weiterentwickelt werden, um die 'konflikt'-Note zu verbessern.",
+   "Zeile 2: Ersetze die generische Drohung durch eine spezifischere, die auf Mia und Nex zugeschnitten ist (z.B. eine Anspielung auf ein gemeinsames Erlebnis).",
+   "Zeile 5: Formuliere Jonas' Antwort subtiler und weniger direkt. Lass ihn ausweichen oder eine plausible Lüge erzählen.",
+   "Zeile 9: Gib Nex' Schlussfolgerung mehr Gewicht, indem du Jonas' Verhalten in früheren Szenen daraufhin anspielst.",
+   "Zeile 15: Mache die Entdeckung des Notizbuchs spannender, indem du einen Hindernis oder eine Falle einbaust.",
+   "Zeile 21: Reduziere Jonas' Aussage, um sie glaubwürdiger zu machen. Lass ihn stattdessen zeigen, dass er sich schuldig fühlt.",
+   "Zeile 25: Ersetze Nex' humorvollen Kommentar durch eine reflektierende Bemerkung über die Bedeutung von Ehrlichkeit und Vertrauen."
+  ]
+ },
+ "werkstatt_lauf": "25"
+}

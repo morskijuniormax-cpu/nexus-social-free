@@ -1,0 +1,788 @@
+{
+ "saetze": [
+  "Kiki, dein Handy hat was Gruseliges gefilmt.",
+  "Digga, was ist das denn?",
+  "Bruder, wer ist das im Hintergrund?",
+  "Keine Ahnung. Mein Handy hat das heimlich gemacht.",
+  "Das ist... das ist krass.",
+  "Wir müssen rausfinden, wer das ist!",
+  "Nein, Nex. Das ist nicht unser Problem.",
+  "Ich wünschte, ich könnte mit jemandem reden.",
+  "Der Typ kommt mir irgendwie bekannt vor.",
+  "Wir müssen ihn finden! Vielleicht braucht er Hilfe.",
+  "Vielleicht... vielleicht sollten wir das lieber der Polizei sagen.",
+  "Oder wir kriegen das selbst hin. Zusammen sind wir unschlagbar.",
+  "Das ist mein Bruder. Er wollte mit mir reden, aber er hat sich nicht getraut.",
+  "Wild.",
+  "Okay, aber warum wollte er mit dir reden, Kiki?",
+  "Ich kenne den Typ doch nicht! Warum sollte er mit mir reden?",
+  "Vielleicht... vielleicht kennt er dich aus der Schule.",
+  "Oder er hat dich irgendwo gesehen und brauchte Hilfe.",
+  "Das ist doch alles nur Spekulation. Wir haben keine Beweise.",
+  "Wir müssen ihm helfen. Er könnte in Gefahr sein.",
+  "Ja, genau! Wir können ihn nicht einfach im Stich lassen.",
+  "Und wie willst du ihn finden? Wir haben keine Ahnung, wo er ist.",
+  "Vielleicht... vielleicht können wir die Nachricht verfolgen.",
+  "Welche Nachricht? Du hast eine Nachricht bekommen?",
+  "Ja, aber ich dachte, es wäre ein Spam.",
+  "Zeig mal her.",
+  "Lass die Sache auf sich beruhen.",
+  "Okay, das ist creepy.",
+  "Und gefährlich. Wir sollten wirklich die Polizei rufen.",
+  "Aber... aber wenn sie ihn finden, bevor er mit mir reden kann...",
+  "Dann wird er nie die Chance bekommen, uns zu sagen, was los ist.",
+  "Oder er ist gefährlich und wir stecken unsere Nasen in Dinge, die uns nichts angehen.",
+  "Ich kann nicht zulassen, dass meinem Bruder etwas passiert.",
+  "Und ich kann nicht zulassen, dass wir einfach wegschauen.",
+  "Also, was jetzt?",
+  "Was würdet ihr tun? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "mia",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "vermisst",
+  "geheimnisvoll",
+  "Bruder",
+  "Hilfe",
+  "Zusammenhalt"
+ ],
+ "hashtags": [
+  "#nexus",
+  "#kurzgeschichte",
+  "#animiert",
+  "#spannung",
+  "#freundschaft",
+  "#geheimnis",
+  "#vermisst",
+  "#zusammenhalt"
+ ],
+ "titel": "Kikis Handy filmt einen Geist",
+ "stimmung": "spannung",
+ "beschreibung": "Kiki entdeckt auf ihrem Handy ein Foto eines Fremden im Hintergrund. Als dieser als vermisst gemeldet wird, beginnt eine spannende Suche nach der Wahrheit. Wer ist der Fremde und warum wollte er mit Kiki Kontakt aufnehmen?",
+ "pruef_fehler": [],
+ "woerter": 294,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Kiki entdeckt, dass ihr Handy heimlich Fotos macht und sie jemanden im Hintergrund fotografiert hat, den sie nicht kennt, der später als vermisst gemeldet wird.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Der Fremde im Hintergrund ist Mias älterer Bruder, der untergetaucht ist, weil er Zeuge eines Verbrechens wurde. Er wollte mit Kiki Kontakt aufnehmen, aber sie hat ihn nicht erkannt.\n\nMOTIVE:\n- Nex: Will helfen, weil sie neugierig ist und Abenteuer liebt. Verbirgt, dass sie Angst hat, die Situation zu verschlimmern.\n- Kiki: Will herausfinden, was los ist, weil sie Geheimnisse hasst. Verbirgt, dass sie den Fremden aus einem Zeitungsfoto kennt.\n- Mia: Will ihren Bruder beschützen und die Wahrheit sagen, aber sie hat Angst, dass ihre Freundinnen sie verachten, wenn sie die Wahrheit erfahren.\n\nHOOK: \"Kiki, dein Handy hat was Gruseliges gefilmt.\"\n\nKONFLIKT: Kiki will keine Verantwortung übernehmen, Nex will den Fremden finden, und Mia will ihren Bruder beschützen. Jede von ihnen hat etwas zu verlieren: Kiki ihren Ruf, Nex das Vertrauen ihrer Freundinnen, und Mia die Sicherheit ihres Bruders.\n\nHINWEISE:\n- Mia: \"Ich wünschte, ich könnte mit jemandem reden.\"\n- Kiki: \"Der Typ kommt mir irgendwie bekannt vor.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigen sie einen Mitschüler, der in letzter Zeit seltsam gehandelt hat.\n\nESKALATION:\n- Sie finden heraus, dass der Fremde als vermisst gemeldet wurde.\n- Sie erhalten eine anonyme Nachricht, die sie warnt, die Sache auf sich beruhen zu lassen.\n\nWENDUNG: Der Fremde ist Mias älterer Bruder, der untergetaucht ist, weil er Zeuge eines Verbrechens wurde.\n\nAUFLOESUNG: \"Das ist mein Bruder. Er wollte mit mir reden, aber er hat sich nicht getraut.\" - Mia\n\nENDE: Die drei beschließen, Mias Bruder zu helfen, indem sie die Polizei kontaktieren. Nex sagt: \"Wir kriegen das schon hin, zusammen sind wir unschlagbar.\"\n\nSTIMMUNG: spannung\n\nORTE: stadt, nacht",
+ "versuch": 1,
+ "dauer_s": 2324.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 325.5,
+  "plan_s": 465.3,
+  "dialog_s": 672.9,
+  "lektorat_s": 474.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "f5474f1878",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.46,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit mir reden“",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „mit mir reden“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "vielleicht sollten wir das lieber der Polizei sagen.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen den Figuren ist nicht deutlich genug ausgearbeitet.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Das ist doch alles nur Spekulation. Wir haben keine Beweise.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen den Figuren klingt nicht authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "zitat": "Lass die Sache auf sich beruhen.",
+     "kriterium": "logik",
+     "problem": "Die Handlung entwickelt sich unlogisch, da Mia plötzlich nicht mehr helfen will.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki hat ein mysteriöses Video auf ihrem Handy gefunden, das Nex und Mia neugierig macht.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist der Mann auf dem Video?",
+     "Was will er von Kiki?",
+     "Welche Gefahr schwebt über Mias Bruder?"
+    ]
+   },
+   "zusammenfassung": "Kiki findet heraus, dass ihr Handy ein mysteriöses Video aufgenommen hat, das Nex und Mia neugierig macht. Sie versuchen herauszufinden, wer auf dem Video zu sehen ist und warum er mit Kiki reden will. Mia erkennt schließlich, dass es ihr Bruder ist, der in Gefahr sein könnte.",
+   "anweisungen": [
+    "Entwickle den Konflikt zwischen den Figuren weiter, um die Spannung zu erhöhen.",
+    "Arbeite an den Dialogen, um sie authentischer zu gestalten.",
+    "Kläre die Handlung auf, um Logikfehler zu vermeiden.",
+    "Füge überraschende Wendungen ein, um die Geschichte interessanter zu machen.",
+    "Entscheide, wer der Mann auf dem Video ist und was er von Kiki will, um die offenen Fragen zu beantworten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 428.3
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 4.41,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert, wer_ist_verantwortlich",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit mir reden“",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „mit mir reden“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Kiki, dein Handy hat was Gruseliges gefilmt.",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu generisch und wenig fesselnd. 'Gruselig' ist vage.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Nein, Nex. Das ist nicht unser Problem.",
+     "kriterium": "konflikt",
+     "problem": "Kikis Reaktion ist zu abrupt und wenig motiviert. Es fehlt eine Erklärung für ihre Skepsis.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Vielleicht... vielleicht sollten wir das lieber der Polizei sagen.",
+     "kriterium": "dialog",
+     "problem": "Mias wiederholte 'Vielleicht...' macht den Dialog unnatürlich und schwach.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Ich kenne den Typ doch nicht! Warum sollte er mit mir reden?",
+     "kriterium": "figuren",
+     "problem": "Kikis Reaktion ist unlogisch, da sie später sagt, der Typ kommt ihr bekannt vor. Das ist widersprüchlich.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Das ist doch alles nur Spekulation. Wir haben keine Beweise.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist redundant, da sie bereits in Zeile 7 geäußert wurde.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Vielleicht... vielleicht können wir die Nachricht verfolgen.",
+     "kriterium": "dialog",
+     "problem": "Wiederholung von 'Vielleicht...' und die Idee, eine Nachricht zu verfolgen, ist ohne weitere Erklärung unklar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Ja, aber ich dachte, es wäre ein Spam.",
+     "kriterium": "logik",
+     "problem": "Die Enthüllung, dass Mia eine Nachricht erhalten hat, ist abrupt und ohne Vorbereitung. Es ist unklar, welche Nachricht gemeint ist.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 32,
+     "zitat": "Oder er ist gefährlich und wir stecken unsere Nasen in Dinge, die uns nichts angehen.",
+     "kriterium": "konflikt",
+     "problem": "Diese Aussage kommt ohne Vorwarnung und erhöht den Konflikt abrupt. Es fehlt eine Grundlage für diese Vermutung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 36,
+     "zitat": "Was würdet ihr tun? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und lässt die Geschichte unvollendet. Es ist eine Frage an die Zuschauer, aber es fehlt eine eigene Auflösung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine Gruppe von Teenagern findet ein heimlich aufgenommenes Video von einem unbekannten Mann.",
+    "wer_ist_verantwortlich": "Das Handy hat das Video heimlich aufgenommen. Es ist unklar, wer der Mann im Hintergrund ist.",
+    "motiv": "Nex möchte helfen, Mia möchte ihren Bruder schützen, Kiki ist skeptisch und möchte sich nicht einmischen.",
+    "wendung": "Mia enthüllt, dass der Mann ihr Bruder ist, der mit ihr reden wollte, aber sich nicht getraut hat.",
+    "offene_fragen": [
+     "Warum wollte der Bruder mit Mia reden?",
+     "Warum hat er sich nicht getraut, sie anzusprechen?",
+     "Was ist der Grund für das Video und warum wurde es heimlich aufgenommen?",
+     "Was ist der Hintergrund der Beziehung zwischen Mia und ihrem Bruder?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Teenagern entdeckt ein mysteriöses Video, das möglicherweise einen unbekannten Mann zeigt. Sie geraten in Streit darüber, ob sie eingreifen sollen, da Mia vermutet, dass der Mann ihr Bruder ist. Schließlich beschließen sie, die Sache selbst zu untersuchen, anstatt die Polizei zu rufen, um ihm zu helfen.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die Eröffnung durch etwas Spezifischeres und Spannenderes, das sofort Neugier weckt (z.B. 'Kiki, das Video zeigt etwas, das du nie sehen solltest.').",
+    "Zeile 7: Gib Kiki einen konkreten Grund für ihre Skepsis (z.B. 'Wir haben schon genug Probleme, Nex. Lass uns das ignorieren.').",
+    "Zeile 16: Entferne die widersprüchliche Aussage und lasse Kiki einfach skeptisch und zurückhaltend.",
+    "Zeile 23: Erkläre, welche Art von Nachricht Mia erhalten hat und warum sie sie zunächst für Spam hielt.",
+    "Zeile 25: Erkläre, warum Mia die Nachricht als Spam abgetan hat. Gib einen kurzen Hinweis darauf, was in der Nachricht stand.",
+    "Zeile 32: Baue die Möglichkeit, dass der Mann gefährlich sein könnte, subtiler ein. Lasse Mia oder Nex eine vage Vermutung äußern, anstatt eine direkte Warnung.",
+    "Zeile 36: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Geschichte weiterzuentwickeln (z.B. 'Als Mia die Nachricht öffnete, erschien eine einzelne Zahl: 47.')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 689.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 4.5,
+   "dialog": 3.5,
+   "wendung": 5.0,
+   "ende": 4.0,
+   "straffheit": 4.5
+  },
+  "gesamt": 4.44,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.46,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit mir reden“",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „mit mir reden“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "vielleicht sollten wir das lieber der Polizei sagen.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen den Figuren ist nicht deutlich genug ausgearbeitet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Das ist doch alles nur Spekulation. Wir haben keine Beweise.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen den Figuren klingt nicht authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "zitat": "Lass die Sache auf sich beruhen.",
+      "kriterium": "logik",
+      "problem": "Die Handlung entwickelt sich unlogisch, da Mia plötzlich nicht mehr helfen will.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki hat ein mysteriöses Video auf ihrem Handy gefunden, das Nex und Mia neugierig macht.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist der Mann auf dem Video?",
+      "Was will er von Kiki?",
+      "Welche Gefahr schwebt über Mias Bruder?"
+     ]
+    },
+    "zusammenfassung": "Kiki findet heraus, dass ihr Handy ein mysteriöses Video aufgenommen hat, das Nex und Mia neugierig macht. Sie versuchen herauszufinden, wer auf dem Video zu sehen ist und warum er mit Kiki reden will. Mia erkennt schließlich, dass es ihr Bruder ist, der in Gefahr sein könnte.",
+    "anweisungen": [
+     "Entwickle den Konflikt zwischen den Figuren weiter, um die Spannung zu erhöhen.",
+     "Arbeite an den Dialogen, um sie authentischer zu gestalten.",
+     "Kläre die Handlung auf, um Logikfehler zu vermeiden.",
+     "Füge überraschende Wendungen ein, um die Geschichte interessanter zu machen.",
+     "Entscheide, wer der Mann auf dem Video ist und was er von Kiki will, um die offenen Fragen zu beantworten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 428.3
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 4.41,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert, wer_ist_verantwortlich",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit mir reden“",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „mit mir reden“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Kiki, dein Handy hat was Gruseliges gefilmt.",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu generisch und wenig fesselnd. 'Gruselig' ist vage.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Nein, Nex. Das ist nicht unser Problem.",
+      "kriterium": "konflikt",
+      "problem": "Kikis Reaktion ist zu abrupt und wenig motiviert. Es fehlt eine Erklärung für ihre Skepsis.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Vielleicht... vielleicht sollten wir das lieber der Polizei sagen.",
+      "kriterium": "dialog",
+      "problem": "Mias wiederholte 'Vielleicht...' macht den Dialog unnatürlich und schwach.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Ich kenne den Typ doch nicht! Warum sollte er mit mir reden?",
+      "kriterium": "figuren",
+      "problem": "Kikis Reaktion ist unlogisch, da sie später sagt, der Typ kommt ihr bekannt vor. Das ist widersprüchlich.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Das ist doch alles nur Spekulation. Wir haben keine Beweise.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist redundant, da sie bereits in Zeile 7 geäußert wurde.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Vielleicht... vielleicht können wir die Nachricht verfolgen.",
+      "kriterium": "dialog",
+      "problem": "Wiederholung von 'Vielleicht...' und die Idee, eine Nachricht zu verfolgen, ist ohne weitere Erklärung unklar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Ja, aber ich dachte, es wäre ein Spam.",
+      "kriterium": "logik",
+      "problem": "Die Enthüllung, dass Mia eine Nachricht erhalten hat, ist abrupt und ohne Vorbereitung. Es ist unklar, welche Nachricht gemeint ist.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 32,
+      "zitat": "Oder er ist gefährlich und wir stecken unsere Nasen in Dinge, die uns nichts angehen.",
+      "kriterium": "konflikt",
+      "problem": "Diese Aussage kommt ohne Vorwarnung und erhöht den Konflikt abrupt. Es fehlt eine Grundlage für diese Vermutung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 36,
+      "zitat": "Was würdet ihr tun? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und lässt die Geschichte unvollendet. Es ist eine Frage an die Zuschauer, aber es fehlt eine eigene Auflösung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Eine Gruppe von Teenagern findet ein heimlich aufgenommenes Video von einem unbekannten Mann.",
+     "wer_ist_verantwortlich": "Das Handy hat das Video heimlich aufgenommen. Es ist unklar, wer der Mann im Hintergrund ist.",
+     "motiv": "Nex möchte helfen, Mia möchte ihren Bruder schützen, Kiki ist skeptisch und möchte sich nicht einmischen.",
+     "wendung": "Mia enthüllt, dass der Mann ihr Bruder ist, der mit ihr reden wollte, aber sich nicht getraut hat.",
+     "offene_fragen": [
+      "Warum wollte der Bruder mit Mia reden?",
+      "Warum hat er sich nicht getraut, sie anzusprechen?",
+      "Was ist der Grund für das Video und warum wurde es heimlich aufgenommen?",
+      "Was ist der Hintergrund der Beziehung zwischen Mia und ihrem Bruder?"
+     ]
+    },
+    "zusammenfassung": "Eine Gruppe von Teenagern entdeckt ein mysteriöses Video, das möglicherweise einen unbekannten Mann zeigt. Sie geraten in Streit darüber, ob sie eingreifen sollen, da Mia vermutet, dass der Mann ihr Bruder ist. Schließlich beschließen sie, die Sache selbst zu untersuchen, anstatt die Polizei zu rufen, um ihm zu helfen.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die Eröffnung durch etwas Spezifischeres und Spannenderes, das sofort Neugier weckt (z.B. 'Kiki, das Video zeigt etwas, das du nie sehen solltest.').",
+     "Zeile 7: Gib Kiki einen konkreten Grund für ihre Skepsis (z.B. 'Wir haben schon genug Probleme, Nex. Lass uns das ignorieren.').",
+     "Zeile 16: Entferne die widersprüchliche Aussage und lasse Kiki einfach skeptisch und zurückhaltend.",
+     "Zeile 23: Erkläre, welche Art von Nachricht Mia erhalten hat und warum sie sie zunächst für Spam hielt.",
+     "Zeile 25: Erkläre, warum Mia die Nachricht als Spam abgetan hat. Gib einen kurzen Hinweis darauf, was in der Nachricht stand.",
+     "Zeile 32: Baue die Möglichkeit, dass der Mann gefährlich sein könnte, subtiler ein. Lasse Mia oder Nex eine vage Vermutung äußern, anstatt eine direkte Warnung.",
+     "Zeile 36: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Geschichte weiterzuentwickeln (z.B. 'Als Mia die Nachricht öffnete, erschien eine einzelne Zahl: 47.')."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 689.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.46",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.41",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit mir reden“",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert, wer_ist_verantwortlich",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mit mir reden“",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „mit mir reden“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "vielleicht sollten wir das lieber der Polizei sagen.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen den Figuren ist nicht deutlich genug ausgearbeitet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Das ist doch alles nur Spekulation. Wir haben keine Beweise.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen den Figuren klingt nicht authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "zitat": "Lass die Sache auf sich beruhen.",
+    "kriterium": "logik",
+    "problem": "Die Handlung entwickelt sich unlogisch, da Mia plötzlich nicht mehr helfen will.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 1,
+    "zitat": "Kiki, dein Handy hat was Gruseliges gefilmt.",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu generisch und wenig fesselnd. 'Gruselig' ist vage.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Nein, Nex. Das ist nicht unser Problem.",
+    "kriterium": "konflikt",
+    "problem": "Kikis Reaktion ist zu abrupt und wenig motiviert. Es fehlt eine Erklärung für ihre Skepsis.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Vielleicht... vielleicht sollten wir das lieber der Polizei sagen.",
+    "kriterium": "dialog",
+    "problem": "Mias wiederholte 'Vielleicht...' macht den Dialog unnatürlich und schwach.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Ich kenne den Typ doch nicht! Warum sollte er mit mir reden?",
+    "kriterium": "figuren",
+    "problem": "Kikis Reaktion ist unlogisch, da sie später sagt, der Typ kommt ihr bekannt vor. Das ist widersprüchlich.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Das ist doch alles nur Spekulation. Wir haben keine Beweise.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist redundant, da sie bereits in Zeile 7 geäußert wurde.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Vielleicht... vielleicht können wir die Nachricht verfolgen.",
+    "kriterium": "dialog",
+    "problem": "Wiederholung von 'Vielleicht...' und die Idee, eine Nachricht zu verfolgen, ist ohne weitere Erklärung unklar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Ja, aber ich dachte, es wäre ein Spam.",
+    "kriterium": "logik",
+    "problem": "Die Enthüllung, dass Mia eine Nachricht erhalten hat, ist abrupt und ohne Vorbereitung. Es ist unklar, welche Nachricht gemeint ist.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 32,
+    "zitat": "Oder er ist gefährlich und wir stecken unsere Nasen in Dinge, die uns nichts angehen.",
+    "kriterium": "konflikt",
+    "problem": "Diese Aussage kommt ohne Vorwarnung und erhöht den Konflikt abrupt. Es fehlt eine Grundlage für diese Vermutung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 36,
+    "zitat": "Was würdet ihr tun? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und lässt die Geschichte unvollendet. Es ist eine Frage an die Zuschauer, aber es fehlt eine eigene Auflösung.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Eine Gruppe von Teenagern findet ein heimlich aufgenommenes Video von einem unbekannten Mann.",
+   "wer_ist_verantwortlich": "Das Handy hat das Video heimlich aufgenommen. Es ist unklar, wer der Mann im Hintergrund ist.",
+   "motiv": "Nex möchte helfen, Mia möchte ihren Bruder schützen, Kiki ist skeptisch und möchte sich nicht einmischen.",
+   "wendung": "Mia enthüllt, dass der Mann ihr Bruder ist, der mit ihr reden wollte, aber sich nicht getraut hat.",
+   "offene_fragen": [
+    "Warum wollte der Bruder mit Mia reden?",
+    "Warum hat er sich nicht getraut, sie anzusprechen?",
+    "Was ist der Grund für das Video und warum wurde es heimlich aufgenommen?",
+    "Was ist der Hintergrund der Beziehung zwischen Mia und ihrem Bruder?"
+   ]
+  },
+  "zusammenfassung": "Eine Gruppe von Teenagern entdeckt ein mysteriöses Video, das möglicherweise einen unbekannten Mann zeigt. Sie geraten in Streit darüber, ob sie eingreifen sollen, da Mia vermutet, dass der Mann ihr Bruder ist. Schließlich beschließen sie, die Sache selbst zu untersuchen, anstatt die Polizei zu rufen, um ihm zu helfen.",
+  "anweisungen": [
+   "Entwickle den Konflikt zwischen den Figuren weiter, um die Spannung zu erhöhen.",
+   "Arbeite an den Dialogen, um sie authentischer zu gestalten.",
+   "Kläre die Handlung auf, um Logikfehler zu vermeiden.",
+   "Füge überraschende Wendungen ein, um die Geschichte interessanter zu machen.",
+   "Entscheide, wer der Mann auf dem Video ist und was er von Kiki will, um die offenen Fragen zu beantworten.",
+   "Zeile 1: Ersetze die Eröffnung durch etwas Spezifischeres und Spannenderes, das sofort Neugier weckt (z.B. 'Kiki, das Video zeigt etwas, das du nie sehen solltest.').",
+   "Zeile 7: Gib Kiki einen konkreten Grund für ihre Skepsis (z.B. 'Wir haben schon genug Probleme, Nex. Lass uns das ignorieren.').",
+   "Zeile 16: Entferne die widersprüchliche Aussage und lasse Kiki einfach skeptisch und zurückhaltend.",
+   "Zeile 23: Erkläre, welche Art von Nachricht Mia erhalten hat und warum sie sie zunächst für Spam hielt.",
+   "Zeile 25: Erkläre, warum Mia die Nachricht als Spam abgetan hat. Gib einen kurzen Hinweis darauf, was in der Nachricht stand.",
+   "Zeile 32: Baue die Möglichkeit, dass der Mann gefährlich sein könnte, subtiler ein. Lasse Mia oder Nex eine vage Vermutung äußern, anstatt eine direkte Warnung.",
+   "Zeile 36: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Geschichte weiterzuentwickeln (z.B. 'Als Mia die Nachricht öffnete, erschien eine einzelne Zahl: 47.')."
+  ]
+ },
+ "werkstatt_lauf": "25"
+}
