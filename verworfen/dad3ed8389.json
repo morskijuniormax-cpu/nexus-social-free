@@ -1,0 +1,824 @@
+{
+ "saetze": [
+  "Lena, dein bester Freund lügt dich an!",
+  "Tom, was soll der Mist mit den anonymen Nachrichten?",
+  "Ehrlich jetzt? Warum tust du das?",
+  "Ich hab gestern Abend gesehen, wie du heimlich an deinem Handy getippt hast, Tom. Und heute Morgen lag diese Nachricht in Lenas Spind.",
+  "Nichts? Du bewerbst dich heimlich für 'Sing Star' und sagst, das war nichts?",
+  "Warum würdest du dich für eine Casting-Show bewerben, wenn du Höhenangst hast?",
+  "Aber die Nachrichten waren doch klar!",
+  "Lass uns zu dir gehen, Bruder.",
+  "Also, Tom, was ist hier wirklich ab?",
+  "Dann sag uns, wer es war.",
+  "Was? Warum?",
+  "Das ist nicht fair, Tom.",
+  "Ich fass es nicht, dass du uns so hintergehst.",
+  "Ohne Spaß jetzt? Du hast uns alle belogen?",
+  "Digga, das ist ja mal richtig daneben, Bruder.",
+  "Ich kann nicht glauben, dass du uns alle so verarscht hast.",
+  "Aber... aber warum? Wir sind doch deine Freunde!",
+  "Angst? Wovor?",
+  "Das hätten wir nie getan, Tom.",
+  "Klar, wir sind doch ein Team!",
+  "Aber du hast uns alle in den Dreck gezogen mit deinen Lügen.",
+  "Ich will wissen, warum du das getan hast.",
+  "Ja, wir reden. Aber erst mal musst du uns die Wahrheit sagen.",
+  "Und wir finden einen Weg, das wieder hinzubiegen.",
+  "Aber versprich mir, dass so etwas nie wieder passiert.",
+  "Gut. Dann lass uns mal überlegen, wie wir das wieder geraderücken.",
+  "Das war ein Test? Das hättest du auch einfach fragen können.",
+  "Ja, und jetzt haben wir alle Zeit und Energie verschwendet.",
+  "Aber jetzt wissen wir wenigstens, dass wir zusammenhalten.",
+  "Versprich mir, dass du so etwas nie wieder machst, Tom.",
+  "Gut, dann lassen wir das Thema erstmal ruhen.",
+  "Hättet ihr in so einer Situation genauso gehandelt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "traurig",
+  "aufgeregt",
+  "wütend",
+  "traurig",
+  "aufgeregt",
+  "wütend",
+  "wütend",
+  "traurig",
+  "wütend",
+  "traurig",
+  "traurig",
+  "nervoes",
+  "wütend",
+  "traurig",
+  "aufgeregt",
+  "wütend",
+  "traurig",
+  "aufgeregt",
+  "wütend",
+  "traurig",
+  "wütend",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "traurig",
+  "wütend",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Test",
+  "Lüge",
+  "Casting-Show",
+  "Höhenangst",
+  "Geheimnis",
+  "Vertrauen",
+  "Enthüllung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Vertrauen",
+  "#Geheimnis",
+  "#Test",
+  "#Lüge",
+  "#NEXUS",
+  "#Storytime",
+  "#Dramatisch"
+ ],
+ "titel": "Tom, wer lügt denn hier?",
+ "stimmung": "drama",
+ "beschreibung": "Lena ist geschockt, als sie anonyme Nachrichten über ihren besten Freund Tom erhält. Wer lügt hier wirklich? Eine Geschichte über Freundschaft und Vertrauen.",
+ "pruef_fehler": [],
+ "woerter": 280,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Lena bekommt anonyme Nachrichten, die behaupten, dass ihr bester Freund Tom heimlich für eine Casting-Show vorspricht – dabei ist er eigentlich extrem schüchtern und hat sogar Höhenangst. Als sie ihm schließlich konfrontiert, stellt sich heraus, dass er die Nachrichten selbst geschrieben hat, um sic",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Tom hat die Nachrichten selbst geschrieben, um Lena zu testen und ihre Loyalität zu überprüfen, nachdem er Gerüchte gehört hatte, dass sie über ihn lacht.\n\nMOTIVE:\n- Nex: Will Tom helfen und die Wahrheit herausfinden, um ihren besten Freund zu beschützen.\n- Mia: Will die Situation klären, ohne dass Tom verletzt wird, und die Wahrheit sagen, auch wenn es unangenehm ist.\n- Robin: Will helfen, ist aber zu naiv und macht alles nur noch schlimmer.\n\nHOOK: \"Lena, dein bester Freund lügt dich an!\"\n\nKONFLIKT: Nex will Tom beschützen, aber Mia und Robin verkomplizieren die Situation, indem sie Tom mit ihren Fragen und Vermutungen unter Druck setzen.\n\nHINWEISE:\n- Robin: \"Ich hab doch gesehen, wie du gestern Abend an deinem Handy rumgetippt hast, Tom.\"\n- Mia: \"Warum würdest du dich für eine Casting-Show bewerben, wenn du Höhenangst hast?\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigen sie einen Mitschüler, der Tom schon immer nicht leiden konnte und der auch schon mal anonym Nachrichten verschickt hat.\n\nESKALATION: Nex konfrontiert Tom in der Schule, vor allen Mitschülern, und fordert ihn auf, die Wahrheit zu sagen. Tom wird immer nervöser und weiß nicht, wie er reagieren soll.\n\nWENDUNG: Als Tom endlich spricht, gesteht er, dass er die Nachrichten selbst geschrieben hat, um Lena zu testen.\n\nAUFLOESUNG: Tom: \"Ich wollte wissen, ob du wirklich meine Freundin bist, nach allem, was passiert ist.\"\n\nENDE: Lena ist verletzt, aber Nex und Mia versprechen, Tom zu helfen, ihre Beziehung wieder aufzubauen. Robin steht daneben und versteht die Welt nicht mehr.\n\nSTIMMUNG: drama|spannung\n\nORTE: schulhof|jugendzimmer",
+ "id": "dad3ed8389",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 210 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 6,
+     "zitat": "warum würdest du dich für eine Casting-Show bewerben, wenn du Höhenangst hast?",
+     "kriterium": "motiv",
+     "problem": "Das Motiv von Tom bleibt unklar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Aber versprich mir, dass so etwas nie wieder passiert.",
+     "kriterium": "ende",
+     "problem": "Diese Zeile gibt keine Pointe oder Entscheidung, die nachwirkt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 18,
+     "zitat": "Angst? Wovor?",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile klingt nicht wie eine echte Frage, die ein Teenager stellen würde.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Tom hat sich heimlich für eine Casting-Show beworben und seine Freunde angelogen.",
+    "wer_ist_verantwortlich": "Tom",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und seine Freunde Mia und Robin entdecken, dass ihr Freund Tom sie angelogen hat. Tom hat sich heimlich für eine Casting-Show beworben, obwohl er Höhenangst hat. Die Freunde sind enttäuscht und wütend, aber sie beschließen, Tom zu helfen, die Situation zu klären.",
+   "anweisungen": [
+    "In Zeile 6: Toms Motiv sollte klarer gemacht werden.",
+    "In Zeile 18: Die Frage sollte natürlicher klingen.",
+    "In Zeile 25: Eine stärkere Pointe oder Entscheidung sollte hinzugefügt werden.",
+    "Das Ende sollte überarbeitet werden, um eine stärkere Wirkung zu erzielen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 578.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.15,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 210 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Tom, was ist los mit dir?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder Zeile wirkt repetitiv.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ehrlich jetzt? Warum tust du das?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist zu direkt und wenig subtil. Es fehlt die Spannung.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich hab doch gesehen, wie du gestern Abend",
+     "Kriterium": "logik",
+     "Problem": "Robin hat Tom beim Tippen gesehen, aber nicht, was er getippt hat. Das ist ein logischer Sprung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Nichts? Du bewerbst dich heimlich",
+     "Kriterium": "dialog",
+     "Problem": "Die Konfrontation wirkt abrupt und wenig nuanciert.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Warum würdest du dich für eine Casting-Show",
+     "Kriterium": "logik",
+     "Problem": "Die Frage ist redundant, da sie die bereits erwähnte Höhenangst wiederholt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Wallah, das ist echt krass.",
+     "Kriterium": "dialog",
+     "Problem": "Der Ausdruck wirkt unpassend und erzwungen. Es ist ein Klischee.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Aber... aber warum? Wir sind doch deine Freunde!",
+     "Kriterium": "dialog",
+     "Problem": "Die Wiederholung 'aber' und die naive Frage wirken unglaubwürdig.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Aber du hast uns alle in den Dreck gezogen",
+     "Kriterium": "dialog",
+     "Problem": "Die Formulierung ist zu theatralisch und passt nicht zum Ton der Geschichte.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Ja, wir reden. Aber erst mal chillst du, okay?",
+     "Kriterium": "dialog",
+     "Problem": "Die Aussage wirkt unpassend und widerspricht der Ernsthaftigkeit der Situation.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Tom hat sich heimlich für eine Casting-Show beworben.",
+    "wer_ist_verantwortlich": "Tom",
+    "motiv": "unklar",
+    "wendung": "Die Enthüllung, dass Tom sich trotz seiner Höhenangst für eine Casting-Show beworben hat.",
+    "offene_fragen": [
+     "Warum hat Tom sich heimlich beworben?",
+     "Warum hat Tom seine Freunde belogen?",
+     "Was ist der genaue Inhalt der Nachrichten, die Robin gesehen hat?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Freunden konfrontiert ihren Freund Tom damit, dass er sich heimlich für eine Casting-Show beworben hat, obwohl er Höhenangst hat. Die Freunde sind verärgert und fühlen sich betrogen, als sie die Wahrheit erfahren. Sie versuchen, die Situation zu klären und versprechen, dass so etwas nie wieder passieren wird.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg. Überdenke den gesamten Dialog, um ihn authentischer klingen zu lassen.",
+    "Zeile 4: Füge eine Szene hinzu, in der Robin genauer beschreibt, was er gesehen hat, um die Logik zu verbessern.",
+    "Zeile 6: Formuliere die Frage um, um sie weniger redundant und mehr auf die Motivation von Tom bezogen zu machen.",
+    "Zeile 13: Ersetze 'Wallah' durch einen passenderen Ausdruck, der zum Charakter passt.",
+    "Zeile 23: Überarbeite diese Zeile komplett. Eine Aufforderung zum 'Chillen' wirkt in dieser Situation unangemessen. Formuliere eine Reaktion, die die Enttäuschung und den Wunsch nach einer ehrlichen Erklärung widerspiegelt.",
+    "Füge eine Szene hinzu, die Toms Motivation für die heimliche Bewerbung und die Lüge enthüllt. Das Motiv sollte klarer werden.",
+    "Überdenke das Ende. Es wirkt abrupt und unbefriedigend. Lass die Charaktere eine konkretere Vereinbarung treffen oder eine Geste der Versöhnung zeigen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 597.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 7,
+     "zitat": "Aber die Nachrichten waren doch klar!",
+     "kriterium": "dialog",
+     "problem": "Die Aussagen der Figuren sind oft wiederholend und wenig nuanciert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Ich fass es nicht, dass du uns so hintergehst.",
+     "kriterium": "figuren",
+     "problem": "Die Figuren handeln und reagieren oft emotional, ohne dass ihre Motivation klar wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "zitat": "Ja, und jetzt haben wir alle Zeit und Energie verschwendet.",
+     "kriterium": "wendung",
+     "problem": "Die Auflösung des Konflikts ist enttäuschend und unlogisch.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Tom hat seine Freunde angelogen und sie getestet.",
+    "wer_ist_verantwortlich": "Tom",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und seine Freunde Mia und Robin entdecken, dass ihr Freund Tom sie angelogen hat. Sie konfrontieren ihn und fordern die Wahrheit. Tom gibt zu, dass er sie getestet hat, und verspricht, es nicht wieder zu tun.",
+   "anweisungen": [
+    "Entwickle Toms Motiv für das Lügen und den Test clearer.",
+    "Erkläre, warum die Freunde so emotional reagieren und wie sie ihre Emotionen verarbeiten.",
+    "Biete eine überraschendere und logischere Auflösung des Konflikts."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 337.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 4.0,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Tom, was soll der Mist",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und aggressiv für den Anfang.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Warum würdest du dich",
+     "Kriterium": "logik",
+     "problem": "Die Kombination aus Höhenangst und Casting-Show ist unlogisch und wird nicht erklärt.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Digga, das ist ja mal",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unpassend für die Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Das war ein Test?",
+     "Kriterium": "wendung",
+     "problem": "Die Enthüllung des Tests ist schwach und unplausibel. Es ist eine billige Ausrede.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Ja, und jetzt haben wir",
+     "Kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und wiederholt das bereits Gesagte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Gut, dann lassen wir",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Tom hat sich heimlich für eine Casting-Show beworben und hat seine Freunde belogen.",
+    "wer_ist_verantwortlich": "Tom",
+    "motiv": "Tom wollte einen Test machen, um zu sehen, wie seine Freunde reagieren würden.",
+    "wendung": "Die Enthüllung, dass Tom die Freunde belogen hat, um einen Test zu machen.",
+    "offene_fragen": [
+     "Warum hat Tom Höhenangst, wenn er sich für eine Casting-Show bewirbt, die wahrscheinlich Gesang beinhaltet?",
+     "Warum hat Tom nicht einfach direkt gefragt, wie seine Freunde reagieren würden?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Mia und Robin entdecken, dass ihr Freund Tom sie belogen hat. Er hat sich heimlich für eine Casting-Show beworben, obwohl er Höhenangst hat. Nach anfänglichem Zorn und Misstrauen stellt sich heraus, dass Tom einen Test machen wollte, um zu sehen, wie seine Freunde reagieren würden, woraufhin die Freunde ihm verzeihen.",
+   "anweisungen": [
+    "Zeile 6: Erkläre kurz, warum Tom sich trotz Höhenangst für eine Gesangsshow beworben hat (z.B. ein Wette, ein Traum, etc.).",
+    "Zeile 27: Schreibe die Enthüllung des Tests um. Lass Mia die Wahrheit herausfinden, anstatt dass Tom sie einfach sagt. Das würde die Spannung erhöhen.",
+    "Zeile 28: Streiche diese Zeile. Sie ist unnötig.",
+    "Zeile 31: Gib dem Ende mehr Gewicht. Lass die Freunde eine Konsequenz für Toms Verhalten festlegen (z.B. er muss ihnen etwas zurückgeben, er muss sich bei Lena entschuldigen).",
+    "Dialog: Überarbeite den Dialog, um ihn natürlicher und weniger aufgesetzt klingen zu lassen. Vermeide übermäßigen Slang.",
+    "Zeile 2: Ersetze die Zeile 2 durch einen Dialog, der die Situation besser erklärt und die Spannung aufbaut."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 511.6
+  }
+ ],
+ "dauer_s": 1714.5,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 157.3,
+  "plan_s": 355.7,
+  "dialog_s": 510.1,
+  "lektorat_s": 439.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 912.4,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 3.0,
+   "ende": 3.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.35,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 4.71,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 7,
+      "zitat": "Aber die Nachrichten waren doch klar!",
+      "kriterium": "dialog",
+      "problem": "Die Aussagen der Figuren sind oft wiederholend und wenig nuanciert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Ich fass es nicht, dass du uns so hintergehst.",
+      "kriterium": "figuren",
+      "problem": "Die Figuren handeln und reagieren oft emotional, ohne dass ihre Motivation klar wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "zitat": "Ja, und jetzt haben wir alle Zeit und Energie verschwendet.",
+      "kriterium": "wendung",
+      "problem": "Die Auflösung des Konflikts ist enttäuschend und unlogisch.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Tom hat seine Freunde angelogen und sie getestet.",
+     "wer_ist_verantwortlich": "Tom",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex und seine Freunde Mia und Robin entdecken, dass ihr Freund Tom sie angelogen hat. Sie konfrontieren ihn und fordern die Wahrheit. Tom gibt zu, dass er sie getestet hat, und verspricht, es nicht wieder zu tun.",
+    "anweisungen": [
+     "Entwickle Toms Motiv für das Lügen und den Test clearer.",
+     "Erkläre, warum die Freunde so emotional reagieren und wie sie ihre Emotionen verarbeiten.",
+     "Biete eine überraschendere und logischere Auflösung des Konflikts."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 337.9
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 4.0,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Tom, was soll der Mist",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und aggressiv für den Anfang.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Warum würdest du dich",
+      "Kriterium": "logik",
+      "problem": "Die Kombination aus Höhenangst und Casting-Show ist unlogisch und wird nicht erklärt.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Digga, das ist ja mal",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unpassend für die Situation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Das war ein Test?",
+      "Kriterium": "wendung",
+      "problem": "Die Enthüllung des Tests ist schwach und unplausibel. Es ist eine billige Ausrede.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Ja, und jetzt haben wir",
+      "Kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und wiederholt das bereits Gesagte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Gut, dann lassen wir",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Tom hat sich heimlich für eine Casting-Show beworben und hat seine Freunde belogen.",
+     "wer_ist_verantwortlich": "Tom",
+     "motiv": "Tom wollte einen Test machen, um zu sehen, wie seine Freunde reagieren würden.",
+     "wendung": "Die Enthüllung, dass Tom die Freunde belogen hat, um einen Test zu machen.",
+     "offene_fragen": [
+      "Warum hat Tom Höhenangst, wenn er sich für eine Casting-Show bewirbt, die wahrscheinlich Gesang beinhaltet?",
+      "Warum hat Tom nicht einfach direkt gefragt, wie seine Freunde reagieren würden?"
+     ]
+    },
+    "zusammenfassung": "Die Freunde Nex, Mia und Robin entdecken, dass ihr Freund Tom sie belogen hat. Er hat sich heimlich für eine Casting-Show beworben, obwohl er Höhenangst hat. Nach anfänglichem Zorn und Misstrauen stellt sich heraus, dass Tom einen Test machen wollte, um zu sehen, wie seine Freunde reagieren würden, woraufhin die Freunde ihm verzeihen.",
+    "anweisungen": [
+     "Zeile 6: Erkläre kurz, warum Tom sich trotz Höhenangst für eine Gesangsshow beworben hat (z.B. ein Wette, ein Traum, etc.).",
+     "Zeile 27: Schreibe die Enthüllung des Tests um. Lass Mia die Wahrheit herausfinden, anstatt dass Tom sie einfach sagt. Das würde die Spannung erhöhen.",
+     "Zeile 28: Streiche diese Zeile. Sie ist unnötig.",
+     "Zeile 31: Gib dem Ende mehr Gewicht. Lass die Freunde eine Konsequenz für Toms Verhalten festlegen (z.B. er muss ihnen etwas zurückgeben, er muss sich bei Lena entschuldigen).",
+     "Dialog: Überarbeite den Dialog, um ihn natürlicher und weniger aufgesetzt klingen zu lassen. Vermeide übermäßigen Slang.",
+     "Zeile 2: Ersetze die Zeile 2 durch einen Dialog, der die Situation besser erklärt und die Spannung aufbaut."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 511.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.71",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.0"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 7,
+    "zitat": "Aber die Nachrichten waren doch klar!",
+    "kriterium": "dialog",
+    "problem": "Die Aussagen der Figuren sind oft wiederholend und wenig nuanciert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Ich fass es nicht, dass du uns so hintergehst.",
+    "kriterium": "figuren",
+    "problem": "Die Figuren handeln und reagieren oft emotional, ohne dass ihre Motivation klar wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "zitat": "Ja, und jetzt haben wir alle Zeit und Energie verschwendet.",
+    "kriterium": "wendung",
+    "problem": "Die Auflösung des Konflikts ist enttäuschend und unlogisch.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Tom, was soll der Mist",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und aggressiv für den Anfang.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Warum würdest du dich",
+    "Kriterium": "logik",
+    "problem": "Die Kombination aus Höhenangst und Casting-Show ist unlogisch und wird nicht erklärt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Digga, das ist ja mal",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unpassend für die Situation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Das war ein Test?",
+    "Kriterium": "wendung",
+    "problem": "Die Enthüllung des Tests ist schwach und unplausibel. Es ist eine billige Ausrede.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Ja, und jetzt haben wir",
+    "Kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und wiederholt das bereits Gesagte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Gut, dann lassen wir",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Auflösung oder Konsequenz.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Tom hat sich heimlich für eine Casting-Show beworben und hat seine Freunde belogen.",
+   "wer_ist_verantwortlich": "Tom",
+   "motiv": "Tom wollte einen Test machen, um zu sehen, wie seine Freunde reagieren würden.",
+   "wendung": "Die Enthüllung, dass Tom die Freunde belogen hat, um einen Test zu machen.",
+   "offene_fragen": [
+    "Warum hat Tom Höhenangst, wenn er sich für eine Casting-Show bewirbt, die wahrscheinlich Gesang beinhaltet?",
+    "Warum hat Tom nicht einfach direkt gefragt, wie seine Freunde reagieren würden?"
+   ]
+  },
+  "zusammenfassung": "Die Freunde Nex, Mia und Robin entdecken, dass ihr Freund Tom sie belogen hat. Er hat sich heimlich für eine Casting-Show beworben, obwohl er Höhenangst hat. Nach anfänglichem Zorn und Misstrauen stellt sich heraus, dass Tom einen Test machen wollte, um zu sehen, wie seine Freunde reagieren würden, woraufhin die Freunde ihm verzeihen.",
+  "anweisungen": [
+   "Entwickle Toms Motiv für das Lügen und den Test clearer.",
+   "Erkläre, warum die Freunde so emotional reagieren und wie sie ihre Emotionen verarbeiten.",
+   "Biete eine überraschendere und logischere Auflösung des Konflikts.",
+   "Zeile 6: Erkläre kurz, warum Tom sich trotz Höhenangst für eine Gesangsshow beworben hat (z.B. ein Wette, ein Traum, etc.).",
+   "Zeile 27: Schreibe die Enthüllung des Tests um. Lass Mia die Wahrheit herausfinden, anstatt dass Tom sie einfach sagt. Das würde die Spannung erhöhen.",
+   "Zeile 28: Streiche diese Zeile. Sie ist unnötig.",
+   "Zeile 31: Gib dem Ende mehr Gewicht. Lass die Freunde eine Konsequenz für Toms Verhalten festlegen (z.B. er muss ihnen etwas zurückgeben, er muss sich bei Lena entschuldigen).",
+   "Dialog: Überarbeite den Dialog, um ihn natürlicher und weniger aufgesetzt klingen zu lassen. Vermeide übermäßigen Slang.",
+   "Zeile 2: Ersetze die Zeile 2 durch einen Dialog, der die Situation besser erklärt und die Spannung aufbaut."
+  ]
+ },
+ "werkstatt_lauf": "26"
+}

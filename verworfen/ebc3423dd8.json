@@ -1,0 +1,723 @@
+{
+ "saetze": [
+  "Alle halten mich für einen Superhelden – und ich hab keine Ahnung warum!",
+  "Digga, was geht hier ab? Warum klatschen die alle?",
+  "Nex, du bist der neue Schulheld! Krank!",
+  "Warte, was? Seit wann bist du ein Held?",
+  "Keine Ahnung, Bruder. Ich hab doch nur... hey, was ist das?",
+  "Zeig mal deinen Ausweis, Nex! Wild!",
+  "Superhelden-Status: aktiviert? Was zum...?",
+  "Ohne Spaß jetzt, Nex. Das ist nicht normal.",
+  "Egal, du bist jetzt berühmt! Huzz!",
+  "Ich kann doch gar nicht fliegen oder so.",
+  "Aber du hast die alte Frau gerettet! Komplett lost!",
+  "Ich hab den Clown heute Morgen gesehen, wie er schnell um die Ecke gerannt ist.",
+  "Der Ausweis sieht komisch aus, nicht wie ein normaler Schulausweis.",
+  "Egal, du bist jetzt unser Held!",
+  "Aber ich kann doch nichts!",
+  "Vielleicht sollten wir den Clown fragen.",
+  "Der Schulleiter kommt! Mach dich bereit, Nex!",
+  "Ähm, danke...",
+  "Was? Der Clown ist der echte Held?",
+  "Oh nein, die Kaffeemaschine!",
+  "Das ist die beste Story ever! Komplett wild!",
+  "Ich muss das irgendwie klarstellen, bevor es noch schlimmer wird.",
+  "Aber Nex, du kannst nicht einfach unsere Hoffnungen zerstören!",
+  "Vielleicht sollten wir erst mal herausfinden, was auf dem Ausweis steht.",
+  "Da steht nur \"Superhelden-Status: aktiviert\". Keine weiteren Infos.",
+  "Vielleicht musst du eine Mission erfüllen, um deine Kräfte zu aktivieren!",
+  "Oder es ist ein Code, den wir knacken müssen.",
+  "Oder es ist einfach nur ein blöder Witz!",
+  "Aber warum sollte jemand so einen Witz machen?",
+  "Vielleicht ist es eine Art Geheimgesellschaft oder so.",
+  "Haha, das war knapp.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "lea",
+  "robin",
+  "lea",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Superheld",
+  "Schulausweis",
+  "Clown",
+  "Missverständnis",
+  "Chaos"
+ ],
+ "hashtags": [
+  "#superheld",
+  "#chaos",
+  "#missverstaendnis",
+  "#schulhof",
+  "#lustig"
+ ],
+ "titel": "Superhelden-Chaos auf dem Schulhof",
+ "stimmung": "lustig",
+ "beschreibung": "Nex findet einen mysteriösen Schulausweis und wird plötzlich als Superheld gefeiert. Doch die Wahrheit kommt ans Licht – und Robin sorgt für noch mehr Chaos.",
+ "pruef_fehler": [],
+ "woerter": 254,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "robin"
+ ],
+ "idee": "Max verliert seinen Schulausweis und findet einen, auf dem \"Superhelden-Status: aktiviert\" steht – plötzlich halten alle ihn für einen Rettungshelden, bis sich herausstellt, dass der Ausweis einem Schulclown gehört.",
+ "kategorie": "Lustig und absurd",
+ "plan": "WAHRHEIT: Der Schulausweis gehört dem Schulclown, der ihn versehentlich fallen ließ, als er sich schnell umzog, um zu einer Probe zu gehen. Nex hat den Ausweis aufgenommen, ohne es zu merken.\n\nMOTIVE:\n- Nex: Will helfen, wird aber von der Situation überfordert.\n- Lea: Will die \"Rettung\" dramatisieren und berühmt machen.\n- Robin: Will Nex unterstützen, aber verursacht durch seine Tollpatschigkeit Chaos.\n\nHOOK: \"Alle halten mich für einen Superhelden – und ich hab keine Ahnung warum!\"\n\nKONFLIKT: Nex will herausfinden, warum alle ihn für einen Helden halten, aber das Gerücht wächst immer mehr und er gerät in Schwierigkeiten, weil er nicht weiß, wie er damit umgehen soll.\n\nHINWEISE:\n1. Robin: \"Ich hab den Clown heute Morgen gesehen, wie er schnell um die Ecke gerannt ist.\"\n2. Lea: \"Der Ausweis sieht komisch aus, nicht wie ein normaler Schulausweis.\"\n\nFALSCHE_FAEHRTE: Zuerst denkt Nex, dass jemand ihn verwechselt hat, weil er letzte Woche eine ältere Dame beim Überqueren der Straße geholfen hat.\n\nESKALATION: Immer mehr Leute gratulieren Nex zu seinen \"Taten\", er wird sogar vom Schulleiter gelobt. Gleichzeitig werden die Erwartungen immer höher und Nex weiß nicht, wie er damit umgehen soll.\n\nWENDUNG: Der echte Schulclown kommt und erklärt, dass der Ausweis ihm gehört und dass er ihn verloren hat.\n\nAUFLOESUNG: Clown: \"Das ist mein Ausweis! Ich habe ihn verloren, als ich mich schnell umziehen musste für die Probe.\"\n\nENDE: Nex gibt den Ausweis zurück und alle lachen über das Missverständnis. Lea nutzt die Situation, um eine dramatische Geschichte zu erzählen, während Robin versehentlich die Kaffeemaschine im Lehrerzimmer umwirft.\n\nSTIMMUNG: lustig\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 2092.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 168.1,
+  "plan_s": 438.1,
+  "dialog_s": 679.3,
+  "lektorat_s": 624.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ebc3423dd8",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Alle halten mich für einen Superhelden – und ich hab keine Ahnung warum!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich kann doch gar nicht fliegen oder so.",
+     "kriterium": "logik",
+     "problem": "Es wird nicht erklärt, warum Nex plötzlich als Superheld gilt, obwohl er keine Superkräfte zu haben scheint.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Aber Nex, du kannst nicht einfach unsere Hoffnungen zerstören!",
+     "kriterium": "figuren",
+     "problem": "Leas Verhalten ist unlogisch, da sie Nex' Bedenken ignoriert und ihre eigenen Hoffnungen über seine Wahrheit stellt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex wird zum Schulhelden ernannt, ohne dass er weiß, warum.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Nex zum Schulhelden ernannt?",
+     "Warum wurde er dazu ernannt?"
+    ]
+   },
+   "zusammenfassung": "Nex wird unerwartet zum Schulhelden erklärt, ohne zu wissen warum. Er versucht herauszufinden, was hinter seinem neuen Status steckt, während Lea und Robin ihm helfen und eigene Theorien entwickeln.",
+   "anweisungen": [
+    "In der Einleitung sollte ein Konflikt oder ein interessantes Element eingefügt werden, um das Interesse der Zuschauer zu wecken.",
+    "Die Logik der Superhelden-Geschichte sollte klarer erklärt werden, um Verwirrung zu vermeiden.",
+    "Leas Verhalten sollte angepasst werden, um ihre Motivation und Handlungen besser zu erklären und sie als glaubwürdige Figur zu präsentieren."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 365.2
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Alle halten mich für einen Superhelden",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist generisch und wenig fesselnd. Es fehlt ein starker Aufhänger.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Digga, was geht hier ab?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Nex, du bist der neue Schulheld! Krank!",
+     "kriterium": "dialog",
+     "problem": "Lea's Dialog ist übertrieben und unrealistisch. 'Krank!' wirkt deplatziert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "hey, was ist das?",
+     "kriterium": "straffheit",
+     "problem": "Die Frage ist abrupt und ohne Vorbereitung. Es fehlt eine natürliche Überleitung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich kann doch gar nicht fliegen oder so.",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage ist offensichtlich und dient nur dazu, die Situation zu erklären, anstatt seinen Charakter zu vertiefen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Ich hab den Clown heute Morgen gesehen",
+     "kriterium": "logik",
+     "problem": "Die Aussage von Robin ist unklar und irrelevant für die Handlung. Warum hat er den Clown gesehen?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Der Schulleiter kommt!",
+     "kriterium": "straffheit",
+     "problem": "Die Ankündigung des Schulleiters wirkt erzwungen und dient nur dazu, die Handlung voranzutreiben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Das ist die beste Story ever! Komplett wild!",
+     "kriterium": "dialog",
+     "problem": "Leas Kommentar ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Oder es ist einfach nur ein blöder Witz!",
+     "kriterium": "logik",
+     "problem": "Nex' Schlussfolgerung ist zu schnell und unbegründet. Es gibt keine Hinweise darauf, dass es sich um einen Witz handelt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 32,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS …",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und bietet keine echte Auflösung. Die Frage an die Zuschauer ist ein Standard-Outro, aber die Geschichte selbst bleibt unbefriedigend.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex wird fälschlicherweise als Schulheld gefeiert und erhält einen Ausweis, der diesen Status bestätigt.",
+    "wer_ist_verantwortlich": "Unklar. Jemand hat den Ausweis erstellt und Nex ihn gegeben.",
+    "motiv": "Unklar. Der Motiv des Ausweis-Erstellers ist unbekannt.",
+    "wendung": "Die Enthüllung, dass der Clown möglicherweise der eigentliche Held ist, ist eine Überraschung.",
+    "offene_fragen": [
+     "Wer hat den Ausweis erstellt und warum?",
+     "Was genau steht auf dem Ausweis außer 'Superhelden-Status: aktiviert'?",
+     "Warum wird Nex plötzlich als Held gefeiert, bevor er den Ausweis erhält?",
+     "Was ist die Rolle des Clowns?"
+    ]
+   },
+   "zusammenfassung": "Nex wird plötzlich als Schulheld gefeiert, obwohl er keine Ahnung hat, warum. Ein mysteriöser Ausweis bestätigt seinen 'Superhelden-Status', und er versucht herauszufinden, was das bedeutet, während der Schulleiter auftaucht und ein Clown verdächtig agiert. Am Ende stellt sich heraus, dass der Ausweis wahrscheinlich ein Witz ist, und Nex versucht, die Situation zu klären.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die generische Eröffnung durch einen konkreten, spannenden Moment, der Nex in die Situation katapultiert.",
+    "Zeile 3: Überarbeite Leas Dialog, um ihn authentischer und witziger zu gestalten. Vermeide Klischees und übertriebenen Slang.",
+    "Zeile 5: Baue eine natürliche Überleitung ein, bevor Nex den Ausweis entdeckt.",
+    "Zeile 12: Gib Robins Aussage über den Clown einen Kontext und eine Bedeutung für die Handlung.",
+    "Zeile 28: Entwickle Nex' Schlussfolgerung weiter und gib ihm einen Grund, warum er denkt, dass es ein Witz sein könnte.",
+    "Zeile 32: Ersetze das Standard-Outro durch ein überraschendes oder nachdenkliches Ende, das die Zuschauer zum Nachdenken anregt.",
+    "Gesamt: Überdenke die Motivation des Ausweis-Erstellers und die Rolle des Clowns, um der Geschichte mehr Tiefe und Bedeutung zu verleihen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 710.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 5.5,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.49,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 7,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 7,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Alle halten mich für einen Superhelden – und ich hab keine Ahnung warum!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich kann doch gar nicht fliegen oder so.",
+      "kriterium": "logik",
+      "problem": "Es wird nicht erklärt, warum Nex plötzlich als Superheld gilt, obwohl er keine Superkräfte zu haben scheint.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Aber Nex, du kannst nicht einfach unsere Hoffnungen zerstören!",
+      "kriterium": "figuren",
+      "problem": "Leas Verhalten ist unlogisch, da sie Nex' Bedenken ignoriert und ihre eigenen Hoffnungen über seine Wahrheit stellt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex wird zum Schulhelden ernannt, ohne dass er weiß, warum.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Nex zum Schulhelden ernannt?",
+      "Warum wurde er dazu ernannt?"
+     ]
+    },
+    "zusammenfassung": "Nex wird unerwartet zum Schulhelden erklärt, ohne zu wissen warum. Er versucht herauszufinden, was hinter seinem neuen Status steckt, während Lea und Robin ihm helfen und eigene Theorien entwickeln.",
+    "anweisungen": [
+     "In der Einleitung sollte ein Konflikt oder ein interessantes Element eingefügt werden, um das Interesse der Zuschauer zu wecken.",
+     "Die Logik der Superhelden-Geschichte sollte klarer erklärt werden, um Verwirrung zu vermeiden.",
+     "Leas Verhalten sollte angepasst werden, um ihre Motivation und Handlungen besser zu erklären und sie als glaubwürdige Figur zu präsentieren."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 365.2
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Alle halten mich für einen Superhelden",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist generisch und wenig fesselnd. Es fehlt ein starker Aufhänger.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Digga, was geht hier ab?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Nex, du bist der neue Schulheld! Krank!",
+      "kriterium": "dialog",
+      "problem": "Lea's Dialog ist übertrieben und unrealistisch. 'Krank!' wirkt deplatziert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "hey, was ist das?",
+      "kriterium": "straffheit",
+      "problem": "Die Frage ist abrupt und ohne Vorbereitung. Es fehlt eine natürliche Überleitung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich kann doch gar nicht fliegen oder so.",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage ist offensichtlich und dient nur dazu, die Situation zu erklären, anstatt seinen Charakter zu vertiefen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Ich hab den Clown heute Morgen gesehen",
+      "kriterium": "logik",
+      "problem": "Die Aussage von Robin ist unklar und irrelevant für die Handlung. Warum hat er den Clown gesehen?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Der Schulleiter kommt!",
+      "kriterium": "straffheit",
+      "problem": "Die Ankündigung des Schulleiters wirkt erzwungen und dient nur dazu, die Handlung voranzutreiben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Das ist die beste Story ever! Komplett wild!",
+      "kriterium": "dialog",
+      "problem": "Leas Kommentar ist klischeehaft und wenig originell.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "zitat": "Oder es ist einfach nur ein blöder Witz!",
+      "kriterium": "logik",
+      "problem": "Nex' Schlussfolgerung ist zu schnell und unbegründet. Es gibt keine Hinweise darauf, dass es sich um einen Witz handelt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 32,
+      "zitat": "Was hättet ihr gemacht? Folg NEXUS …",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und bietet keine echte Auflösung. Die Frage an die Zuschauer ist ein Standard-Outro, aber die Geschichte selbst bleibt unbefriedigend.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex wird fälschlicherweise als Schulheld gefeiert und erhält einen Ausweis, der diesen Status bestätigt.",
+     "wer_ist_verantwortlich": "Unklar. Jemand hat den Ausweis erstellt und Nex ihn gegeben.",
+     "motiv": "Unklar. Der Motiv des Ausweis-Erstellers ist unbekannt.",
+     "wendung": "Die Enthüllung, dass der Clown möglicherweise der eigentliche Held ist, ist eine Überraschung.",
+     "offene_fragen": [
+      "Wer hat den Ausweis erstellt und warum?",
+      "Was genau steht auf dem Ausweis außer 'Superhelden-Status: aktiviert'?",
+      "Warum wird Nex plötzlich als Held gefeiert, bevor er den Ausweis erhält?",
+      "Was ist die Rolle des Clowns?"
+     ]
+    },
+    "zusammenfassung": "Nex wird plötzlich als Schulheld gefeiert, obwohl er keine Ahnung hat, warum. Ein mysteriöser Ausweis bestätigt seinen 'Superhelden-Status', und er versucht herauszufinden, was das bedeutet, während der Schulleiter auftaucht und ein Clown verdächtig agiert. Am Ende stellt sich heraus, dass der Ausweis wahrscheinlich ein Witz ist, und Nex versucht, die Situation zu klären.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die generische Eröffnung durch einen konkreten, spannenden Moment, der Nex in die Situation katapultiert.",
+     "Zeile 3: Überarbeite Leas Dialog, um ihn authentischer und witziger zu gestalten. Vermeide Klischees und übertriebenen Slang.",
+     "Zeile 5: Baue eine natürliche Überleitung ein, bevor Nex den Ausweis entdeckt.",
+     "Zeile 12: Gib Robins Aussage über den Clown einen Kontext und eine Bedeutung für die Handlung.",
+     "Zeile 28: Entwickle Nex' Schlussfolgerung weiter und gib ihm einen Grund, warum er denkt, dass es ein Witz sein könnte.",
+     "Zeile 32: Ersetze das Standard-Outro durch ein überraschendes oder nachdenkliches Ende, das die Zuschauer zum Nachdenken anregt.",
+     "Gesamt: Überdenke die Motivation des Ausweis-Erstellers und die Rolle des Clowns, um der Geschichte mehr Tiefe und Bedeutung zu verleihen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 710.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.61",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Alle halten mich für einen Superhelden – und ich hab keine Ahnung warum!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich kann doch gar nicht fliegen oder so.",
+    "kriterium": "logik",
+    "problem": "Es wird nicht erklärt, warum Nex plötzlich als Superheld gilt, obwohl er keine Superkräfte zu haben scheint.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Aber Nex, du kannst nicht einfach unsere Hoffnungen zerstören!",
+    "kriterium": "figuren",
+    "problem": "Leas Verhalten ist unlogisch, da sie Nex' Bedenken ignoriert und ihre eigenen Hoffnungen über seine Wahrheit stellt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "zitat": "Alle halten mich für einen Superhelden",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist generisch und wenig fesselnd. Es fehlt ein starker Aufhänger.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Digga, was geht hier ab?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Nex, du bist der neue Schulheld! Krank!",
+    "kriterium": "dialog",
+    "problem": "Lea's Dialog ist übertrieben und unrealistisch. 'Krank!' wirkt deplatziert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "hey, was ist das?",
+    "kriterium": "straffheit",
+    "problem": "Die Frage ist abrupt und ohne Vorbereitung. Es fehlt eine natürliche Überleitung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich kann doch gar nicht fliegen oder so.",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage ist offensichtlich und dient nur dazu, die Situation zu erklären, anstatt seinen Charakter zu vertiefen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Ich hab den Clown heute Morgen gesehen",
+    "kriterium": "logik",
+    "problem": "Die Aussage von Robin ist unklar und irrelevant für die Handlung. Warum hat er den Clown gesehen?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Der Schulleiter kommt!",
+    "kriterium": "straffheit",
+    "problem": "Die Ankündigung des Schulleiters wirkt erzwungen und dient nur dazu, die Handlung voranzutreiben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Das ist die beste Story ever! Komplett wild!",
+    "kriterium": "dialog",
+    "problem": "Leas Kommentar ist klischeehaft und wenig originell.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "zitat": "Oder es ist einfach nur ein blöder Witz!",
+    "kriterium": "logik",
+    "problem": "Nex' Schlussfolgerung ist zu schnell und unbegründet. Es gibt keine Hinweise darauf, dass es sich um einen Witz handelt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 32,
+    "zitat": "Was hättet ihr gemacht? Folg NEXUS …",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und bietet keine echte Auflösung. Die Frage an die Zuschauer ist ein Standard-Outro, aber die Geschichte selbst bleibt unbefriedigend.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex wird fälschlicherweise als Schulheld gefeiert und erhält einen Ausweis, der diesen Status bestätigt.",
+   "wer_ist_verantwortlich": "Unklar. Jemand hat den Ausweis erstellt und Nex ihn gegeben.",
+   "motiv": "Unklar. Der Motiv des Ausweis-Erstellers ist unbekannt.",
+   "wendung": "Die Enthüllung, dass der Clown möglicherweise der eigentliche Held ist, ist eine Überraschung.",
+   "offene_fragen": [
+    "Wer hat den Ausweis erstellt und warum?",
+    "Was genau steht auf dem Ausweis außer 'Superhelden-Status: aktiviert'?",
+    "Warum wird Nex plötzlich als Held gefeiert, bevor er den Ausweis erhält?",
+    "Was ist die Rolle des Clowns?"
+   ]
+  },
+  "zusammenfassung": "Nex wird plötzlich als Schulheld gefeiert, obwohl er keine Ahnung hat, warum. Ein mysteriöser Ausweis bestätigt seinen 'Superhelden-Status', und er versucht herauszufinden, was das bedeutet, während der Schulleiter auftaucht und ein Clown verdächtig agiert. Am Ende stellt sich heraus, dass der Ausweis wahrscheinlich ein Witz ist, und Nex versucht, die Situation zu klären.",
+  "anweisungen": [
+   "In der Einleitung sollte ein Konflikt oder ein interessantes Element eingefügt werden, um das Interesse der Zuschauer zu wecken.",
+   "Die Logik der Superhelden-Geschichte sollte klarer erklärt werden, um Verwirrung zu vermeiden.",
+   "Leas Verhalten sollte angepasst werden, um ihre Motivation und Handlungen besser zu erklären und sie als glaubwürdige Figur zu präsentieren.",
+   "Zeile 1: Ersetze die generische Eröffnung durch einen konkreten, spannenden Moment, der Nex in die Situation katapultiert.",
+   "Zeile 3: Überarbeite Leas Dialog, um ihn authentischer und witziger zu gestalten. Vermeide Klischees und übertriebenen Slang.",
+   "Zeile 5: Baue eine natürliche Überleitung ein, bevor Nex den Ausweis entdeckt.",
+   "Zeile 12: Gib Robins Aussage über den Clown einen Kontext und eine Bedeutung für die Handlung.",
+   "Zeile 28: Entwickle Nex' Schlussfolgerung weiter und gib ihm einen Grund, warum er denkt, dass es ein Witz sein könnte.",
+   "Zeile 32: Ersetze das Standard-Outro durch ein überraschendes oder nachdenkliches Ende, das die Zuschauer zum Nachdenken anregt.",
+   "Gesamt: Überdenke die Motivation des Ausweis-Erstellers und die Rolle des Clowns, um der Geschichte mehr Tiefe und Bedeutung zu verleihen."
+  ]
+ },
+ "werkstatt_lauf": "26"
+}

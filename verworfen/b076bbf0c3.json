@@ -1,0 +1,696 @@
+{
+ "saetze": [
+  "Nex, dein Bruder hat ein Geheimnis – und es ist nicht gut!",
+  "Jonas, was hast du in seinem Schließfach gemacht?",
+  "Ich? Nichts, Bruder. Warum fragst du?",
+  "Digga, lüg mich nicht an! Ich hab die Hefte gesehen.",
+  "Keine Ahnung, was du meinst.",
+  "Nex, Jonas war der Letzte am Schließfach.",
+  "Can, du bist so ruhig. Weißt du was?",
+  "Ich? Nein. Aber Jonas, du bist komisch.",
+  "Huzz, jetzt reicht’s! Nex, lass mich in Ruhe!",
+  "Nein, Jonas! Was hast du mit den Heften gemacht?",
+  "Nex, ich hab was in Jonas’ Rucksack gesehen.",
+  "Verdammt, Can, halt die Klappe!",
+  "Die Tagebücher. Jonas hat sie gestohlen.",
+  "Jonas, warum? Was hast du getan?",
+  "Jonas, gib sie zurück! Das sind die Gedanken meines Bruders!",
+  "Warum? Dein Bruder ist ein Loser, Nex. Er hat’s nicht besser verdient.",
+  "Du bist so ein Arsch, Jonas! Wie kannst du nur?",
+  "Jonas, das ist nicht cool. Gib die Hefte zurück.",
+  "Huzz, Can, misch dich nicht ein! Das geht dich nichts an!",
+  "Es geht uns alle etwas an, wenn jemand erpresst wird.",
+  "Jonas, bitte. Mein Bruder braucht diese Hefte.",
+  "Und ich brauche meine Noten. Das ist ein fairer Deal.",
+  "Nex, wir müssen das melden. Das ist Erpressung.",
+  "Nein! Das könnt ihr nicht machen!",
+  "Jonas, du hast keine Wahl. Gib die Hefte zurück!",
+  "Okay, okay. Aber nur, weil du es bist, Nex.",
+  "Das war die richtige Entscheidung, Jonas.",
+  "Danke, Jonas. Aber das bleibt unter uns, okay?",
+  "Klar, Nex. Kein Wort zu niemandem.",
+  "Nex, wir müssen trotzdem mit deinem Bruder reden.",
+  "Ich weiß, Can. Aber erst müssen wir Jonas vertrauen.",
+  "Ich schwöre, Nex. Ich werde nichts sagen.",
+  "Wird Jonas sich ändern oder weiter erpressen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "can",
+  "nex",
+  "nex",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Erpressung",
+  "Vertrauen",
+  "Schulhof",
+  "Tagebuch"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Erpressung",
+  "#Vertrauen",
+  "#Schulhof",
+  "#Tagebuch",
+  "#Drama",
+  "#Freundschaft",
+  "#NEXUS"
+ ],
+ "titel": "Tagebuchgeheimnis – Wer lügt hier?",
+ "stimmung": "spannung",
+ "beschreibung": "Nex entdeckt ein schockierendes Geheimnis über ihren Bruder und konfrontiert Jonas. Wer lügt und wer sagt die Wahrheit? Die Spannung steigt!",
+ "pruef_fehler": [],
+ "woerter": 272,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "can"
+ ],
+ "idee": "Linas Handy zeigt eine Nachricht von einem unbekannten Absender: \"Weißt du, was dein Bruder in seinem Schließfach versteckt?\" Sie entdeckt versteckte Schulhefte, doch als sie ihn damit konfrontiert, stellt sich heraus, dass es sein geheimes Tagebuch ist, in dem er über seinen Druck durch die Erwartu",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Jonas hat Nex' Bruder erpresst, weil er seine schlechten Noten vertuschen wollte, und hat die Tagebücher gestohlen, um weitere Beweise zu vernichten.\n\nMOTIVE:\n- Nex: Sie will die Wahrheit herausfinden und ihren Bruder beschützen, verbirgt aber ihre Angst, dass ihr Bruder in Schwierigkeiten steckt.\n- Jonas: Er will seine Erpressung vertuschen und seine Fassade als selbstbewusster Typ aufrechterhalten, verbirgt aber seine Angst vor Entdeckung.\n- Can: Er will Frieden in der Gruppe bewahren und Nex helfen, verbirgt aber seine Abneigung gegen Jonas' Verhalten.\n\nHOOK: \"Nex, dein Bruder hat ein Geheimnis – und es ist nicht gut!\"\n\nKONFLIKT: Nex will herausfinden, was ihr Bruder versteckt, während Jonas versucht, die Wahrheit zu vertuschen. Persönlich steht Nex' Vertrauen zu ihrem Bruder und Jonas' Ruf auf dem Spiel.\n\nHINWEISE:\n- Jonas: \"Ich weiß nicht, wovon du redest, Nex.\" (er weicht aus)\n- Can: \"Jonas, du warst der Letzte, der das Schließfach gesehen hat.\" (er hat ein Alibi)\n\nFALSCHE_FAEHRTE: Nex verdächtigt zuerst Can, weil er immer so ruhig ist und alles zu wissen scheint.\n\nESKALATION: Nex konfrontiert Jonas öffentlich, und Jonas wird wütend und droht, die Tagebücher zu zerstören.\n\nWENDUNG: Can findet die Tagebücher in Jonas' Rucksack und enthüllt, dass Jonas Nex' Bruder erpresst hat.\n\nAUFLOESUNG: Can: \"Jonas hat die Tagebücher gestohlen, um seine Erpressung zu vertuschen.\"\n\nENDE: Nex entscheidet sich, ihren Bruder zu unterstützen und Jonas zu konfrontieren, aber sie lässt ihn eine Chance geben, sich zu ändern. (Cliffhanger: Wird Jonas sich ändern oder weiter erpressen?)\n\nSTIMMUNG: spannung\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1805.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 205.6,
+  "plan_s": 405.1,
+  "dialog_s": 477.1,
+  "lektorat_s": 392.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "b076bbf0c3",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „was hast du“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 16,
+     "zitat": "Dein Bruder ist ein Loser, Nex. Er hat’s nicht besser verdient.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Motiv ist unklar und seine Begründung ist unfair.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Und ich brauche meine Noten. Das ist ein fairer Deal.",
+     "kriterium": "logik",
+     "problem": "Jonas' Argumentation ist schwach und unglaubwürdig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "zitat": "Ich schwöre, Nex. Ich werde nichts sagen.",
+     "kriterium": "konflikt",
+     "problem": "Die Geschichte endet mit einer ungelösten Konfliktsituation.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat die Tagebücher von Nex' Bruder gestohlen und erpresst ihn damit.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt, dass Jonas die Tagebücher seines Bruders gestohlen hat. Jonas erpresst damit Nexs Bruder. Nex und Can zwingen Jonas, die Hefte zurückzugeben.",
+   "anweisungen": [
+    "In Zeile 16: Jonas' Motiv sollte klarer herausgearbeitet werden.",
+    "In Zeile 22: Jonas' Argumentation sollte überzeugender gestaltet werden.",
+    "In Zeile 32: Die Geschichte sollte mit einer klaren Lösung oder einer weiteren Wendung enden.",
+    "Die Geschichte könnte mehr Konflikte und Spannungen aufbauen, um das Interesse der Zuschauer zu halten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 296.2
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 4,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.24,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 4,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „was hast du“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Nex, dein Bruder hat ein Geheimnis",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu generisch und wenig aufregend. 'Geheimnis' ist ein Klischee.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Dein Bruder ist ein Loser",
+     "kriterium": "figuren",
+     "problem": "Jonas' Aussage ist unnötig gemein und ohne Kontext. Es wirkt wie ein billiger Versuch, ihn als Bösewicht darzustellen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Und ich brauche meine Noten",
+     "kriterium": "logik",
+     "problem": "Die Begründung für die Erpressung ist schwach. Warum sollte Nex' Bruder Jonas bessere Noten geben, nur weil er die Tagebücher hat?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Das war die richtige Entscheidung, Jonas.",
+     "kriterium": "dialog",
+     "problem": "Can's Kommentar ist unnatürlich und wirkt wie eine moralische Belehrung. Es bricht den Fluss des Gesprächs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Aber erst müssen wir Jonas vertrauen.",
+     "kriterium": "logik",
+     "problem": "Nachdem Jonas gerade erpresst hat, ist es unlogisch, ihm zu vertrauen. Das ist ein Widerspruch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 33,
+     "Zitat": "Wird Jonas sich ändern",
+     "kriterium": "ende",
+     "problem": "Die Frage im Outro ist zu allgemein und bietet keine echte Spannung oder Auflösung. Es ist eine Standard-TikTok-Formel.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat die Tagebücher von Nex' Bruder gestohlen und erpresst ihn damit.",
+    "wer_ist_verantwortlich": "Jonas hat die Tagebücher gestohlen und die Erpressung ausgelöst.",
+    "motiv": "Jonas will seine Noten verbessern, indem er die Hefte seines Bruders gegen bessere Noten eintauscht.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Jonas die Hefte seines Bruders gestohlen?",
+     "Was genau steht in den Tagebüchern, das Jonas für Erpressung nutzen kann?",
+     "Warum ist Nex' Bruder ein 'Loser', wie Jonas ihn nennt?"
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass sein Bruder von Jonas erpresst wird, nachdem Jonas dessen Tagebücher gestohlen hat. Can deckt die Wahrheit auf und Nex konfrontiert Jonas, der schließlich die Hefte zurückgibt, um Nex einen Gefallen zu tun. Die Gruppe diskutiert, ob sie den Vorfall melden sollen, und beschließt, Jonas zunächst zu vertrauen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze die generische Eröffnung durch eine konkretere und spannendere Situation. Zum Beispiel: 'Nex' Bruder verschwand plötzlich – und Nex hat den Verdacht, dass Jonas etwas damit zu tun hat.'",
+    "Zeile 16: Entferne die Beleidigung 'Dein Bruder ist ein Loser'. Konzentriere dich stattdessen auf Jonas' Motive und seine manipulative Persönlichkeit.",
+    "Zeile 22: Überarbeite die Begründung für die Erpressung. Vielleicht will Jonas die Hefte, um Nex' Bruder zu demütigen oder um Informationen über ihn zu erhalten.",
+    "Zeile 27: Entferne Can's Kommentar. Lass die Szene ohne diese unnötige Erklärung enden.",
+    "Zeile 31: Überdenke die Entscheidung, Jonas zu vertrauen. Vielleicht ist Nex naiv oder wird von Can manipuliert.",
+    "Zeile 33: Formuliere das Outro um, um eine konkretere Frage zu stellen, die auf den Inhalt der Geschichte Bezug nimmt. Zum Beispiel: 'Wird Nex' Bruder die Erpressung überleben?'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 548.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 4.5,
+   "wendung": 3.5,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.65,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 5.05,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“",
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „was hast du“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 16,
+      "zitat": "Dein Bruder ist ein Loser, Nex. Er hat’s nicht besser verdient.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Motiv ist unklar und seine Begründung ist unfair.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Und ich brauche meine Noten. Das ist ein fairer Deal.",
+      "kriterium": "logik",
+      "problem": "Jonas' Argumentation ist schwach und unglaubwürdig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 32,
+      "zitat": "Ich schwöre, Nex. Ich werde nichts sagen.",
+      "kriterium": "konflikt",
+      "problem": "Die Geschichte endet mit einer ungelösten Konfliktsituation.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat die Tagebücher von Nex' Bruder gestohlen und erpresst ihn damit.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex entdeckt, dass Jonas die Tagebücher seines Bruders gestohlen hat. Jonas erpresst damit Nexs Bruder. Nex und Can zwingen Jonas, die Hefte zurückzugeben.",
+    "anweisungen": [
+     "In Zeile 16: Jonas' Motiv sollte klarer herausgearbeitet werden.",
+     "In Zeile 22: Jonas' Argumentation sollte überzeugender gestaltet werden.",
+     "In Zeile 32: Die Geschichte sollte mit einer klaren Lösung oder einer weiteren Wendung enden.",
+     "Die Geschichte könnte mehr Konflikte und Spannungen aufbauen, um das Interesse der Zuschauer zu halten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 296.2
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 4,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.24,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 4,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“",
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „was hast du“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Nex, dein Bruder hat ein Geheimnis",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu generisch und wenig aufregend. 'Geheimnis' ist ein Klischee.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Dein Bruder ist ein Loser",
+      "kriterium": "figuren",
+      "problem": "Jonas' Aussage ist unnötig gemein und ohne Kontext. Es wirkt wie ein billiger Versuch, ihn als Bösewicht darzustellen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Und ich brauche meine Noten",
+      "kriterium": "logik",
+      "problem": "Die Begründung für die Erpressung ist schwach. Warum sollte Nex' Bruder Jonas bessere Noten geben, nur weil er die Tagebücher hat?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Das war die richtige Entscheidung, Jonas.",
+      "kriterium": "dialog",
+      "problem": "Can's Kommentar ist unnatürlich und wirkt wie eine moralische Belehrung. Es bricht den Fluss des Gesprächs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Aber erst müssen wir Jonas vertrauen.",
+      "kriterium": "logik",
+      "problem": "Nachdem Jonas gerade erpresst hat, ist es unlogisch, ihm zu vertrauen. Das ist ein Widerspruch.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 33,
+      "Zitat": "Wird Jonas sich ändern",
+      "kriterium": "ende",
+      "problem": "Die Frage im Outro ist zu allgemein und bietet keine echte Spannung oder Auflösung. Es ist eine Standard-TikTok-Formel.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat die Tagebücher von Nex' Bruder gestohlen und erpresst ihn damit.",
+     "wer_ist_verantwortlich": "Jonas hat die Tagebücher gestohlen und die Erpressung ausgelöst.",
+     "motiv": "Jonas will seine Noten verbessern, indem er die Hefte seines Bruders gegen bessere Noten eintauscht.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Jonas die Hefte seines Bruders gestohlen?",
+      "Was genau steht in den Tagebüchern, das Jonas für Erpressung nutzen kann?",
+      "Warum ist Nex' Bruder ein 'Loser', wie Jonas ihn nennt?"
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass sein Bruder von Jonas erpresst wird, nachdem Jonas dessen Tagebücher gestohlen hat. Can deckt die Wahrheit auf und Nex konfrontiert Jonas, der schließlich die Hefte zurückgibt, um Nex einen Gefallen zu tun. Die Gruppe diskutiert, ob sie den Vorfall melden sollen, und beschließt, Jonas zunächst zu vertrauen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze die generische Eröffnung durch eine konkretere und spannendere Situation. Zum Beispiel: 'Nex' Bruder verschwand plötzlich – und Nex hat den Verdacht, dass Jonas etwas damit zu tun hat.'",
+     "Zeile 16: Entferne die Beleidigung 'Dein Bruder ist ein Loser'. Konzentriere dich stattdessen auf Jonas' Motive und seine manipulative Persönlichkeit.",
+     "Zeile 22: Überarbeite die Begründung für die Erpressung. Vielleicht will Jonas die Hefte, um Nex' Bruder zu demütigen oder um Informationen über ihn zu erhalten.",
+     "Zeile 27: Entferne Can's Kommentar. Lass die Szene ohne diese unnötige Erklärung enden.",
+     "Zeile 31: Überdenke die Entscheidung, Jonas zu vertrauen. Vielleicht ist Nex naiv oder wird von Can manipuliert.",
+     "Zeile 33: Formuliere das Outro um, um eine konkretere Frage zu stellen, die auf den Inhalt der Geschichte Bezug nimmt. Zum Beispiel: 'Wird Nex' Bruder die Erpressung überleben?'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 548.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.05",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.24",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „was hast du“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 16,
+    "zitat": "Dein Bruder ist ein Loser, Nex. Er hat’s nicht besser verdient.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Motiv ist unklar und seine Begründung ist unfair.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Und ich brauche meine Noten. Das ist ein fairer Deal.",
+    "kriterium": "logik",
+    "problem": "Jonas' Argumentation ist schwach und unglaubwürdig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 32,
+    "zitat": "Ich schwöre, Nex. Ich werde nichts sagen.",
+    "kriterium": "konflikt",
+    "problem": "Die Geschichte endet mit einer ungelösten Konfliktsituation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Nex, dein Bruder hat ein Geheimnis",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu generisch und wenig aufregend. 'Geheimnis' ist ein Klischee.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Dein Bruder ist ein Loser",
+    "kriterium": "figuren",
+    "problem": "Jonas' Aussage ist unnötig gemein und ohne Kontext. Es wirkt wie ein billiger Versuch, ihn als Bösewicht darzustellen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Und ich brauche meine Noten",
+    "kriterium": "logik",
+    "problem": "Die Begründung für die Erpressung ist schwach. Warum sollte Nex' Bruder Jonas bessere Noten geben, nur weil er die Tagebücher hat?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Das war die richtige Entscheidung, Jonas.",
+    "kriterium": "dialog",
+    "problem": "Can's Kommentar ist unnatürlich und wirkt wie eine moralische Belehrung. Es bricht den Fluss des Gesprächs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Aber erst müssen wir Jonas vertrauen.",
+    "kriterium": "logik",
+    "problem": "Nachdem Jonas gerade erpresst hat, ist es unlogisch, ihm zu vertrauen. Das ist ein Widerspruch.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 33,
+    "Zitat": "Wird Jonas sich ändern",
+    "kriterium": "ende",
+    "problem": "Die Frage im Outro ist zu allgemein und bietet keine echte Spannung oder Auflösung. Es ist eine Standard-TikTok-Formel.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat die Tagebücher von Nex' Bruder gestohlen und erpresst ihn damit.",
+   "wer_ist_verantwortlich": "Jonas hat die Tagebücher gestohlen und die Erpressung ausgelöst.",
+   "motiv": "Jonas will seine Noten verbessern, indem er die Hefte seines Bruders gegen bessere Noten eintauscht.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Jonas die Hefte seines Bruders gestohlen?",
+    "Was genau steht in den Tagebüchern, das Jonas für Erpressung nutzen kann?",
+    "Warum ist Nex' Bruder ein 'Loser', wie Jonas ihn nennt?"
+   ]
+  },
+  "zusammenfassung": "Nex entdeckt, dass sein Bruder von Jonas erpresst wird, nachdem Jonas dessen Tagebücher gestohlen hat. Can deckt die Wahrheit auf und Nex konfrontiert Jonas, der schließlich die Hefte zurückgibt, um Nex einen Gefallen zu tun. Die Gruppe diskutiert, ob sie den Vorfall melden sollen, und beschließt, Jonas zunächst zu vertrauen.",
+  "anweisungen": [
+   "In Zeile 16: Jonas' Motiv sollte klarer herausgearbeitet werden.",
+   "In Zeile 22: Jonas' Argumentation sollte überzeugender gestaltet werden.",
+   "In Zeile 32: Die Geschichte sollte mit einer klaren Lösung oder einer weiteren Wendung enden.",
+   "Die Geschichte könnte mehr Konflikte und Spannungen aufbauen, um das Interesse der Zuschauer zu halten.",
+   "Zeile 2: Ersetze die generische Eröffnung durch eine konkretere und spannendere Situation. Zum Beispiel: 'Nex' Bruder verschwand plötzlich – und Nex hat den Verdacht, dass Jonas etwas damit zu tun hat.'",
+   "Zeile 16: Entferne die Beleidigung 'Dein Bruder ist ein Loser'. Konzentriere dich stattdessen auf Jonas' Motive und seine manipulative Persönlichkeit.",
+   "Zeile 22: Überarbeite die Begründung für die Erpressung. Vielleicht will Jonas die Hefte, um Nex' Bruder zu demütigen oder um Informationen über ihn zu erhalten.",
+   "Zeile 27: Entferne Can's Kommentar. Lass die Szene ohne diese unnötige Erklärung enden.",
+   "Zeile 31: Überdenke die Entscheidung, Jonas zu vertrauen. Vielleicht ist Nex naiv oder wird von Can manipuliert.",
+   "Zeile 33: Formuliere das Outro um, um eine konkretere Frage zu stellen, die auf den Inhalt der Geschichte Bezug nimmt. Zum Beispiel: 'Wird Nex' Bruder die Erpressung überleben?'"
+  ]
+ },
+ "werkstatt_lauf": "26"
+}

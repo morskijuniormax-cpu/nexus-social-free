@@ -1,0 +1,827 @@
+{
+ "saetze": [
+  "Mias Noten fallen, doch ihre Hausaufgaben sind immer perfekt – nur weiß sie nicht, warum.",
+  "Mia, was ist los? Du siehst total gestresst aus.",
+  "Ich verstehe das nicht. Meine Hausaufgaben sind plötzlich immer perfekt, aber ich erinnere mich nicht, sie gemacht zu haben.",
+  "Das ist... kompliziert.",
+  "Finn, was machst du da? Dein Laptop ist an, obwohl du eigentlich schlafen solltest.",
+  "Finn? Was hast du getan?",
+  "Aber Finn, das ist nicht in Ordnung. Ich muss das selbst schaffen.",
+  "Aber Mia, Finn hat es doch nur gut gemeint.",
+  "Mia, du musst mit deiner Lehrerin sprechen. Sie muss wissen, was passiert ist.",
+  "Frau Meier, können wir reden? Es gibt ein Problem mit meinen Hausaufgaben.",
+  "Jemand hat meine Hausaufgaben ohne mein Wissen hochgeladen. Ich will nicht, dass man denkt, ich betrüge.",
+  "Und was ist mit deinen Noten?",
+  "Ich werde härter arbeiten müssen. Aber ich schaffe das.",
+  "Mia, du bist stark. Du packst das.",
+  "Danke, Nex. Und Finn... danke, dass du dir Sorgen gemacht hast. Aber ich muss das selbst tun.",
+  "Finn, du bist so ein Held! Mia, du solltest ihm wirklich dankbar sein!",
+  "Lea, das ist nicht lustig! Finn hat meine Arbeit gestohlen und als seine eigene ausgegeben.",
+  "Mia, chill mal. Finn wollte doch nur helfen.",
+  "Nex, das geht zu weit. Ich kann nicht so tun, als wäre nichts passiert.",
+  "Mia, du übertreibst. Finn hat doch nur versucht, ein guter Bruder zu sein.",
+  "Ein guter Bruder? Er hat mein Vertrauen missbraucht!",
+  "Mia, du musst verstehen, dass Finn es aus Sorge getan hat.",
+  "Wer hat schon mal Hilfe bekommen, ohne es zu wissen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "traurig",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Hausaufgaben",
+  "Geheimnis",
+  "Bruder",
+  "Hilfe",
+  "Schule",
+  "Wahrheit",
+  "Noten",
+  "Familie"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Familie",
+  "#Freundschaft",
+  "#Schule",
+  "#Wahrheit",
+  "#Hausaufgaben",
+  "#Emotionen",
+  "#NEXUS"
+ ],
+ "titel": "Wer macht Mias Hausaufgaben?",
+ "stimmung": "emotional",
+ "beschreibung": "Mia ist verwirrt, als ihre Hausaufgaben plötzlich perfekt sind, obwohl sie sich nicht daran erinnern kann, sie gemacht zu haben. Als sie herausfindet, dass ihr kleiner Bruder Finn heimlich hilft, steht sie vor einer schwierigen Entscheidung.",
+ "pruef_fehler": [],
+ "woerter": 263,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Mia findet heraus, dass jemand heimlich alle ihre Hausaufgaben hochlädt und für sie abgibt, während sie denkt, sie würde sie selbst erledigen – doch der Täter ist ihr kleiner Bruder.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Mias kleiner Bruder, Finn (12), lädt ihre Hausaufgaben heimlich hoch, weil er sich Sorgen macht, dass sie überarbeitet ist und ihre Noten fallen. Er will ihr helfen, ohne dass sie es merkt.\n\nMOTIVE:\n- Nex: Will Mia helfen, das Geheimnis zu lücken, weil sie seine beste Freundin ist.\n- Mia: Will wissen, wer ihre Hausaufgaben abgibt, weil sie Angst hat, sie könnte betrügen.\n- Lea: Will das Geheimnis lösen, um die neueste Story für den Schulklatsch zu haben.\n\nHOOK: \"Mia denkt, sie schafft alles allein – doch jemand lügt sie an.\"\n\nKONFLIKT: Mia will den Täter finden, der ihre Hausaufgaben abgibt. Nex und Lea wollen ihr helfen. Mia riskiert ihren guten Ruf, wenn herauskommt, dass sie betrogen hat.\n\nHINWEISE:\n- Mia: \"Ich habe meine Hausaufgaben doch gestern Abend gemacht.\"\n- Nex: \"Dein Laptop war gestern Abend aber aus.\"\n\nFALSCHE_FAEHRTE: Lea verdächtigt Mias Mitschülerin Lisa, weil Lisa immer die besten Noten hat und Mia vielleicht unter Druck setzt.\n\nESKALATION: Mia bekommt eine Abmahnung von der Schule, weil ihre Hausaufgaben plötzlich in zwei verschiedenen Stilen abgegeben werden.\n\nWENDUNG: Nex entdeckt Finns Laptop mit den hochgeladenen Hausaufgaben und findet eine Notiz: \"Mia, ich will dir helfen.\"\n\nAUFLOESUNG: Finn (off-screen): \"Ich habe gesehen, wie du dich abmühst, und wollte nicht, dass du untergehst.\"\n\nENDE: Mia entscheidet, mit Finn zu reden und ihm zu sagen, dass sie seine Hilfe schätzt, aber dass sie ihre Hausaufgaben selbst machen möchte.\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, wohnzimmer",
+ "id": "a74bedca4f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia denkt, sie schafft alles allein",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Interesse.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Finns Laptop ist an. Und schaut mal, was da offen ist...",
+     "kriterium": "logik",
+     "problem": "Es ist unwahrscheinlich, dass Finns Laptop offen ist und seine Hausaufgaben für Mia gemacht wurden.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Sag einfach, dass jemand deine Hausaufgaben ohne dein Wissen hochgeladen hat.",
+     "kriterium": "dialog",
+     "problem": "Dieser Vorschlag klingt nicht realistisch oder glaubwürdig.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet heraus, dass jemand heimlich ihre Hausaufgaben macht.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "Finn macht sich Sorgen um Mia und will ihr helfen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia denkt, sie schafft alles allein, bis sie herausfindet, dass jemand heimlich ihre Hausaufgaben macht. Sie ist wütend und traurig, als sie herausfindet, dass es ihr Freund Finn ist, der sich Sorgen um sie macht. Mia muss nun mit Finn und ihrer Lehrerin sprechen, um das Missverständnis aufzuklären.",
+   "anweisungen": [
+    "Zeile 1: Füge eine überraschende oder Spannung aufbauende Information hinzu, um das Interesse der Zuschauer zu wecken.",
+    "Zeile 11: Kläre auf, warum Finns Laptop offen ist und wie er Mias Hausaufgaben gemacht hat.",
+    "Zeile 24: Überarbeite den Vorschlag, um ihn realistisch und glaubwürdig zu machen.",
+    "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+    "Stelle sicher, dass das Ende der Geschichte eine Pointe oder Entscheidung enthält, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 464.2
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.34,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich habe meine Hausaufgaben doch gestern Abend gemacht.",
+     "kriterium": "logik",
+     "problem": "Die Aussage ist unnötig und lenkt von der eigentlichen Problematik ab. Warum betont Mia, dass sie sie gemacht hat?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Komplett lost! Jemand gibt sie für dich ab!",
+     "kriterium": "dialog",
+     "problem": "Leas Reaktion ist übertrieben und unrealistisch. Der Satz ist klischeehaft und wenig originell.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Krank! Ich liebe Geheimnisse!",
+     "kriterium": "figuren",
+     "problem": "Leas Kommentar ist unpassend und trägt nicht zur Handlung bei. Es wirkt aufgesetzt und dient nur der Komik.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Ich kann es nicht fassen! Finn ist der geheime Helfer!",
+     "kriterium": "dialog",
+     "problem": "Der Ausruf ist unnötig und wiederholt die Information, die bereits klar ist. Es wirkt wie eine billige Überraschung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Huzz, das ist so krass! Finn, der heimliche Retter!",
+     "kriterium": "dialog",
+     "problem": "Leas Kommentar ist übertrieben und unrealistisch. Es wirkt aufgesetzt und dient nur der Komik.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und was ist mit meiner Schule? Ich bekomme eine Abmahnung!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt mit der Schule wird nur kurz erwähnt und nicht ausreichend ausgebaut. Es fehlt die Spannung und die Konsequenzen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Chaotisch, aber wild! Ich liebe solche Dramen!",
+     "kriterium": "dialog",
+     "problem": "Leas Kommentar ist unpassend und lenkt von der eigentlichen Problematik ab. Es wirkt aufgesetzt und dient nur der Komik.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Hausaufgaben wurden heimlich hochgeladen, was zu dem Verdacht des Betrugs führt.",
+    "wer_ist_verantwortlich": "Finn hat Mias Hausaufgaben heimlich hochgeladen.",
+    "motiv": "Finn wollte Mia helfen, weil er sich Sorgen um sie macht und denkt, sie arbeitet zu viel.",
+    "wendung": "Die Überraschung ist, dass Finn, nicht jemand anderes, für das Hochladen der Hausaufgaben verantwortlich ist.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia entdeckt, dass ihre Hausaufgaben heimlich hochgeladen wurden, was den Verdacht auf Betrug erweckt. Ihre Freunde Nex und Lea helfen ihr, den Täter zu finden, der sich als Finn herausstellt, der Mia heimlich helfen wollte, weil er sich Sorgen um sie macht. Mia muss sich nun mit Finn auseinandersetzen und die Situation mit ihrer Schule klären.",
+   "anweisungen": [
+    "Zeile 2: Entferne die Zeile 'Ich habe meine Hausaufgaben doch gestern Abend gemacht.' Sie ist unnötig.",
+    "Zeile 4: Ändere Leas Aussage in etwas subtileres und weniger übertrieben. Zum Beispiel: 'Das ist... kompliziert.'",
+    "Zeile 10 & 22: Entferne Leas Kommentare 'Krank! Ich liebe Geheimnisse!' und 'Huzz, das ist so krass! Finn, der heimliche Retter!'. Sie lenken ab und wirken unpassend.",
+    "Zeile 18: Entferne den Ausruf 'Ich kann es nicht fassen! Finn ist der geheime Helfer!'.",
+    "Zeile 24: Erweitere den Konflikt mit der Schule. Zeige, wie Mia mit der Lehrerin spricht und welche Konsequenzen drohen.",
+    "Zeile 31: Entferne Leas Kommentar 'Chaotisch, aber wild! Ich liebe solche Dramen!'.",
+    "Überprüfe den Dialog insgesamt: Sorge dafür, dass die Figuren authentischer klingen und die Dialoge nicht zu klischeehaft sind."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 671.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Jemand hat meine Hausaufgaben ohne mein Wissen hochgeladen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Mia herausgefunden hat, dass jemand ihre Hausaufgaben hochgeladen hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Nex, das geht zu weit. Ich kann nicht so tun, als wäre nichts passiert.",
+     "kriterium": "dialog",
+     "problem": "Mias Antwort auf Nex' Versuch, Finn zu verteidigen, klingt zu aggressiv und passt nicht zu ihrem Charakter.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ein guter Bruder? Er hat mein Vertrauen missbraucht!",
+     "kriterium": "figuren",
+     "problem": "Mias Antwort auf Leas Verteidigung von Finn klingt zu extrem und passt nicht zu ihrem Charakter.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Bruder Finn hat heimlich ihre Hausaufgaben gemacht und als seine eigenen ausgegeben.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "Sorge um Mia",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mias Noten fallen, obwohl ihre Hausaufgaben perfekt sind. Sie entdeckt, dass ihr Bruder Finn heimlich ihre Hausaufgaben macht und als seine eigenen ausgibt. Mia muss sich entscheiden, ob sie Finns Hilfe annimmt oder ihren eigenen Weg geht.",
+   "anweisungen": [
+    "In Zeile 12 sollte klarer gemacht werden, wie Mia herausgefunden hat, dass jemand ihre Hausaufgaben hochgeladen hat.",
+    "In Zeile 18 sollte Mia eine weniger aggressive Antwort auf Nex' Verteidigung von Finn finden.",
+    "In Zeile 21 sollte Mia eine weniger extreme Antwort auf Leas Verteidigung von Finn finden, die besser zu ihrem Charakter passt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 407.4
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.56,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Mias Noten fallen, doch ihre Hausaufgaben",
+     "kriterium": "logik",
+     "problem": "Der erste Satz ist verwirrend und unnötig. Warum fallen ihre Noten, wenn ihre Hausaufgaben perfekt sind?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Das ist... kompliziert.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist klischeehaft und lieblos. Lea könnte etwas Konkreteres sagen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Finn, was machst du da?",
+     "kriterium": "straffheit",
+     "problem": "Die Frage ist abrupt und ohne Vorbereitung. Nex sollte eine Beobachtung machen, die zu der Frage führt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Finn, das ist nicht in Ordnung.",
+     "kriterium": "figuren",
+     "problem": "Mias Reaktion wirkt übertrieben und unlogisch. Sie ist wütend, obwohl Finn ihr helfen wollte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Aber Mia, Finn hat es doch nur gut gemeint.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist banal und wiederholt das Motiv von Finn. Lea könnte etwas Neues hinzufügen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Finn, du bist so ein Held!",
+     "kriterium": "dialog",
+     "problem": "Leas Aussage ist übertrieben und unpassend. Sie trivialisiert die Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Mia, chill mal.",
+     "kriterium": "dialog",
+     "problem": "Nex' Reaktion ist unpassend und abweisend. Er sollte Mia unterstützen, nicht herunterspielen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Mia, du übertreibst.",
+     "kriterium": "dialog",
+     "problem": "Leas Aussage ist abwertend und wenig hilfreich. Sie verstärkt den Konflikt unnötig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Mia, du musst verstehen, dass Finn es aus Sorge getan hat.",
+     "kriterium": "dialog",
+     "problem": "Nex wiederholt das Motiv von Finn. Das ist nicht hilfreich für die Lösung des Konflikts.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Hausaufgaben sind plötzlich perfekt, obwohl sie sich nicht erinnert, sie gemacht zu haben.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "Finn wollte Mia helfen und sich um sie sorgen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum sind Mias Hausaufgaben plötzlich perfekt, wenn Finn sie heimlich macht?",
+     "Wie hat Finn die Hausaufgaben gemacht, ohne dass Mia es bemerkt hat?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt, dass ihre Hausaufgaben plötzlich perfekt sind, ohne dass sie sich daran erinnert, sie gemacht zu haben. Sie findet heraus, dass ihr Bruder Finn ihr heimlich geholfen hat, was zu einem Streit führt, da Mia ihr Vertrauen missbraucht sieht. Am Ende versöhnen sie sich, aber Mia muss die Situation selbst lösen.",
+   "anweisungen": [
+    "Zeile 1: Entferne den ersten Satz. Er ist verwirrend und lenkt ab.",
+    "Zeile 5: Ändere die Frage von Nex so um, dass sie aus einer Beobachtung entsteht (z.B. 'Finn, warum ist dein Laptop an?').",
+    "Zeile 7: Ändere Mias Reaktion. Sie sollte zunächst überrascht sein, dann besorgt, aber nicht sofort wütend.",
+    "Zeile 16: Entferne Leas Kommentar. Er ist unnötig und trivialisiert die Situation.",
+    "Zeile 18: Ändere Nex' Reaktion. Er sollte Mia unterstützen und ihr helfen, eine Lösung zu finden (z.B. 'Mia, das ist echt blöd. Was willst du jetzt machen?').",
+    "Zeile 20: Entferne Leas Kommentar. Er ist abwertend und wenig hilfreich.",
+    "Zeile 22: Lass Nex eine Lösung vorschlagen, anstatt nur das Motiv von Finn zu wiederholen (z.B. 'Mia, vielleicht solltest du Finn bitten, dir zu erklären, was passiert ist.')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 609.5
+  }
+ ],
+ "dauer_s": 2446.0,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 333.8,
+  "plan_s": 442.5,
+  "dialog_s": 707.8,
+  "lektorat_s": 572.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1503.3,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 5.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.06,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.56,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 12,
+      "zitat": "Jemand hat meine Hausaufgaben ohne mein Wissen hochgeladen.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Mia herausgefunden hat, dass jemand ihre Hausaufgaben hochgeladen hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Nex, das geht zu weit. Ich kann nicht so tun, als wäre nichts passiert.",
+      "kriterium": "dialog",
+      "problem": "Mias Antwort auf Nex' Versuch, Finn zu verteidigen, klingt zu aggressiv und passt nicht zu ihrem Charakter.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Ein guter Bruder? Er hat mein Vertrauen missbraucht!",
+      "kriterium": "figuren",
+      "problem": "Mias Antwort auf Leas Verteidigung von Finn klingt zu extrem und passt nicht zu ihrem Charakter.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias Bruder Finn hat heimlich ihre Hausaufgaben gemacht und als seine eigenen ausgegeben.",
+     "wer_ist_verantwortlich": "Finn",
+     "motiv": "Sorge um Mia",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mias Noten fallen, obwohl ihre Hausaufgaben perfekt sind. Sie entdeckt, dass ihr Bruder Finn heimlich ihre Hausaufgaben macht und als seine eigenen ausgibt. Mia muss sich entscheiden, ob sie Finns Hilfe annimmt oder ihren eigenen Weg geht.",
+    "anweisungen": [
+     "In Zeile 12 sollte klarer gemacht werden, wie Mia herausgefunden hat, dass jemand ihre Hausaufgaben hochgeladen hat.",
+     "In Zeile 18 sollte Mia eine weniger aggressive Antwort auf Nex' Verteidigung von Finn finden.",
+     "In Zeile 21 sollte Mia eine weniger extreme Antwort auf Leas Verteidigung von Finn finden, die besser zu ihrem Charakter passt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 407.4
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.56,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Mias Noten fallen, doch ihre Hausaufgaben",
+      "kriterium": "logik",
+      "problem": "Der erste Satz ist verwirrend und unnötig. Warum fallen ihre Noten, wenn ihre Hausaufgaben perfekt sind?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Das ist... kompliziert.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist klischeehaft und lieblos. Lea könnte etwas Konkreteres sagen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Finn, was machst du da?",
+      "kriterium": "straffheit",
+      "problem": "Die Frage ist abrupt und ohne Vorbereitung. Nex sollte eine Beobachtung machen, die zu der Frage führt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Finn, das ist nicht in Ordnung.",
+      "kriterium": "figuren",
+      "problem": "Mias Reaktion wirkt übertrieben und unlogisch. Sie ist wütend, obwohl Finn ihr helfen wollte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Aber Mia, Finn hat es doch nur gut gemeint.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist banal und wiederholt das Motiv von Finn. Lea könnte etwas Neues hinzufügen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Finn, du bist so ein Held!",
+      "kriterium": "dialog",
+      "problem": "Leas Aussage ist übertrieben und unpassend. Sie trivialisiert die Situation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Mia, chill mal.",
+      "kriterium": "dialog",
+      "problem": "Nex' Reaktion ist unpassend und abweisend. Er sollte Mia unterstützen, nicht herunterspielen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Mia, du übertreibst.",
+      "kriterium": "dialog",
+      "problem": "Leas Aussage ist abwertend und wenig hilfreich. Sie verstärkt den Konflikt unnötig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Mia, du musst verstehen, dass Finn es aus Sorge getan hat.",
+      "kriterium": "dialog",
+      "problem": "Nex wiederholt das Motiv von Finn. Das ist nicht hilfreich für die Lösung des Konflikts.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias Hausaufgaben sind plötzlich perfekt, obwohl sie sich nicht erinnert, sie gemacht zu haben.",
+     "wer_ist_verantwortlich": "Finn",
+     "motiv": "Finn wollte Mia helfen und sich um sie sorgen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum sind Mias Hausaufgaben plötzlich perfekt, wenn Finn sie heimlich macht?",
+      "Wie hat Finn die Hausaufgaben gemacht, ohne dass Mia es bemerkt hat?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt, dass ihre Hausaufgaben plötzlich perfekt sind, ohne dass sie sich daran erinnert, sie gemacht zu haben. Sie findet heraus, dass ihr Bruder Finn ihr heimlich geholfen hat, was zu einem Streit führt, da Mia ihr Vertrauen missbraucht sieht. Am Ende versöhnen sie sich, aber Mia muss die Situation selbst lösen.",
+    "anweisungen": [
+     "Zeile 1: Entferne den ersten Satz. Er ist verwirrend und lenkt ab.",
+     "Zeile 5: Ändere die Frage von Nex so um, dass sie aus einer Beobachtung entsteht (z.B. 'Finn, warum ist dein Laptop an?').",
+     "Zeile 7: Ändere Mias Reaktion. Sie sollte zunächst überrascht sein, dann besorgt, aber nicht sofort wütend.",
+     "Zeile 16: Entferne Leas Kommentar. Er ist unnötig und trivialisiert die Situation.",
+     "Zeile 18: Ändere Nex' Reaktion. Er sollte Mia unterstützen und ihr helfen, eine Lösung zu finden (z.B. 'Mia, das ist echt blöd. Was willst du jetzt machen?').",
+     "Zeile 20: Entferne Leas Kommentar. Er ist abwertend und wenig hilfreich.",
+     "Zeile 22: Lass Nex eine Lösung vorschlagen, anstatt nur das Motiv von Finn zu wiederholen (z.B. 'Mia, vielleicht solltest du Finn bitten, dir zu erklären, was passiert ist.')."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 609.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.56"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 12,
+    "zitat": "Jemand hat meine Hausaufgaben ohne mein Wissen hochgeladen.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Mia herausgefunden hat, dass jemand ihre Hausaufgaben hochgeladen hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Nex, das geht zu weit. Ich kann nicht so tun, als wäre nichts passiert.",
+    "kriterium": "dialog",
+    "problem": "Mias Antwort auf Nex' Versuch, Finn zu verteidigen, klingt zu aggressiv und passt nicht zu ihrem Charakter.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Ein guter Bruder? Er hat mein Vertrauen missbraucht!",
+    "kriterium": "figuren",
+    "problem": "Mias Antwort auf Leas Verteidigung von Finn klingt zu extrem und passt nicht zu ihrem Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Mias Noten fallen, doch ihre Hausaufgaben",
+    "kriterium": "logik",
+    "problem": "Der erste Satz ist verwirrend und unnötig. Warum fallen ihre Noten, wenn ihre Hausaufgaben perfekt sind?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Das ist... kompliziert.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist klischeehaft und lieblos. Lea könnte etwas Konkreteres sagen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Finn, was machst du da?",
+    "kriterium": "straffheit",
+    "problem": "Die Frage ist abrupt und ohne Vorbereitung. Nex sollte eine Beobachtung machen, die zu der Frage führt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Finn, das ist nicht in Ordnung.",
+    "kriterium": "figuren",
+    "problem": "Mias Reaktion wirkt übertrieben und unlogisch. Sie ist wütend, obwohl Finn ihr helfen wollte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Aber Mia, Finn hat es doch nur gut gemeint.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist banal und wiederholt das Motiv von Finn. Lea könnte etwas Neues hinzufügen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Finn, du bist so ein Held!",
+    "kriterium": "dialog",
+    "problem": "Leas Aussage ist übertrieben und unpassend. Sie trivialisiert die Situation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Mia, chill mal.",
+    "kriterium": "dialog",
+    "problem": "Nex' Reaktion ist unpassend und abweisend. Er sollte Mia unterstützen, nicht herunterspielen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Mia, du übertreibst.",
+    "kriterium": "dialog",
+    "problem": "Leas Aussage ist abwertend und wenig hilfreich. Sie verstärkt den Konflikt unnötig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Mia, du musst verstehen, dass Finn es aus Sorge getan hat.",
+    "kriterium": "dialog",
+    "problem": "Nex wiederholt das Motiv von Finn. Das ist nicht hilfreich für die Lösung des Konflikts.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mias Hausaufgaben sind plötzlich perfekt, obwohl sie sich nicht erinnert, sie gemacht zu haben.",
+   "wer_ist_verantwortlich": "Finn",
+   "motiv": "Finn wollte Mia helfen und sich um sie sorgen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum sind Mias Hausaufgaben plötzlich perfekt, wenn Finn sie heimlich macht?",
+    "Wie hat Finn die Hausaufgaben gemacht, ohne dass Mia es bemerkt hat?"
+   ]
+  },
+  "zusammenfassung": "Mia entdeckt, dass ihre Hausaufgaben plötzlich perfekt sind, ohne dass sie sich daran erinnert, sie gemacht zu haben. Sie findet heraus, dass ihr Bruder Finn ihr heimlich geholfen hat, was zu einem Streit führt, da Mia ihr Vertrauen missbraucht sieht. Am Ende versöhnen sie sich, aber Mia muss die Situation selbst lösen.",
+  "anweisungen": [
+   "In Zeile 12 sollte klarer gemacht werden, wie Mia herausgefunden hat, dass jemand ihre Hausaufgaben hochgeladen hat.",
+   "In Zeile 18 sollte Mia eine weniger aggressive Antwort auf Nex' Verteidigung von Finn finden.",
+   "In Zeile 21 sollte Mia eine weniger extreme Antwort auf Leas Verteidigung von Finn finden, die besser zu ihrem Charakter passt.",
+   "Zeile 1: Entferne den ersten Satz. Er ist verwirrend und lenkt ab.",
+   "Zeile 5: Ändere die Frage von Nex so um, dass sie aus einer Beobachtung entsteht (z.B. 'Finn, warum ist dein Laptop an?').",
+   "Zeile 7: Ändere Mias Reaktion. Sie sollte zunächst überrascht sein, dann besorgt, aber nicht sofort wütend.",
+   "Zeile 16: Entferne Leas Kommentar. Er ist unnötig und trivialisiert die Situation.",
+   "Zeile 18: Ändere Nex' Reaktion. Er sollte Mia unterstützen und ihr helfen, eine Lösung zu finden (z.B. 'Mia, das ist echt blöd. Was willst du jetzt machen?').",
+   "Zeile 20: Entferne Leas Kommentar. Er ist abwertend und wenig hilfreich.",
+   "Zeile 22: Lass Nex eine Lösung vorschlagen, anstatt nur das Motiv von Finn zu wiederholen (z.B. 'Mia, vielleicht solltest du Finn bitten, dir zu erklären, was passiert ist.')."
+  ]
+ },
+ "werkstatt_lauf": "26"
+}

@@ -1,0 +1,660 @@
+{
+ "saetze": [
+  "Hannah verbringt plötzlich jede freie Minute mit Ben.",
+  "Digga, was läuft da zwischen dir und Ben, Hannah?",
+  "Klar, was auch sonst? Sie ist doch verknallt.",
+  "Cringe.",
+  "Ich schwöre, wenn er dir was vorgespielt hat...",
+  "Kiki, ich check das nicht. Was will Ben von Hannah?",
+  "Vielleicht geht's um was anderes.",
+  "Oder du bist einfach nur eifersüchtig.",
+  "Halt die Fresse, Jonas!",
+  "Was macht ihr hier? Trainiert ihr etwa Tanzen?",
+  "Warum hast du mir das nicht gesagt?",
+  "Das würde ich nie tun.",
+  "Und ich dachte, ich krieg mal was zu lachen.",
+  "Wild.",
+  "Aber warum hast du mir nicht einfach vertraut?",
+  "Oder Nex hat mal wieder alles falsch verstanden.",
+  "Jonas, echt jetzt? Musst du immer alles schlimmer machen?",
+  "Digga, bitte. Jonas ist einfach nur neidisch.",
+  "Neidisch? Auf wen? Auf diese Tanz-Sache?",
+  "Hannah, ich will ja verstehen, aber ich fühl mich so... ausgeschlossen.",
+  "Ich weiß, aber es tut trotzdem weh.",
+  "Ach komm, Nex. Du bist doch sonst nicht so empfindlich.",
+  "Jonas, du bist so ein Arsch.",
+  "Hannah, wenn du beim Wettbewerb bist, dann bin ich auch dabei. Als deine Unterstützung. Deal?",
+  "Klar, Bruder. Was sind beste Freundinnen dafür da?",
+  "Wer hätte gedacht, dass Freundschaft und Tanz so gut zusammenpassen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "nex",
+  "kiki",
+  "jonas",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "nex",
+  "kiki",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "frech",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "frech",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "frech",
+  "neutral",
+  "traurig",
+  "frech",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "traurig",
+  "frech",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Freundschaft",
+  "Tanzwettbewerb",
+  "Geheimnis",
+  "Unterstützung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Tanzwettbewerb",
+  "#Geheimnis",
+  "#Unterstützung",
+  "#Eifersucht",
+  "#NEXUS",
+  "#Storytime",
+  "#Drama"
+ ],
+ "titel": "Hannahs geheimes Tanz-Training",
+ "stimmung": "emotional",
+ "beschreibung": "Nex ist sauer, weil ihre beste Freundin Hannah plötzlich viel Zeit mit Ben verbringt. Doch als Nex die Wahrheit über Hannahs geheimes Tanztraining herausfindet, entschlossen sich die Freundinnen, gemeinsam am Wettbewerb teilzunehmen.",
+ "pruef_fehler": [
+  "zu kurz: 199 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 199,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "kiki"
+ ],
+ "idee": "Lena ist eifersüchtig, weil ihre beste Freundin Hannah plötzlich viel Zeit mit ihrem neuen Kumpel Ben verbringt, doch sie findet heraus, dass Ben Hannah hilft, heimlich an einem Tanzwettbewerb teilzunehmen.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Ben hilft Hannah heimlich für einen Tanzwettbewerb zu trainieren, weil sie zu schüchtern ist, es allein zu versuchen.\n\nMOTIVE: <Nex will ihre Freundschaft mit Hannah retten und versteht nicht, warum Hannah Zeit mit Ben verbringt. Hannah will am Tanzwettbewerb teilnehmen, hat aber Angst, sich zu blamieren. Ben will Hannah unterstützen, weil er ihr Talent erkannt hat. Jonas will nur Chaos stiften und Nex verunsichern. Kiki will die Wahrheit herausfinden, ohne sich einzumischen.>\n\nHOOK: \"Hannah verbringt plötzlich jede freie Minute mit Ben.\"\n\nKONFLIKT: <Nex will ihre Freundschaft mit Hannah zurück, Hannah will ihren Traum verfolgen, Jonas will Nex ärgern.>\n\nHINWEISE: <Hannah sagt: \"Ich kann das nicht allein, Nex.\" Ben erwähnt: \"Sie hat wirklich Talent, weißt du?\">\n\nFALSCHE_FAEHRTE: <Nex denkt, Ben will Hannah ihr wegnehmen, weil sie oft zusammen lachen.>\n\nESKALATION: <Nex konfrontiert Hannah, die sich immer mehr zurückzieht. Jonas verbreitet Gerüchte, dass Ben und Hannah ein Geheimnis haben.>\n\nWENDUNG: <Nex entdeckt Hannah und Ben beim Tanztraining und versteht die Situation.>\n\nAUFLOESUNG: <Hannah erklärt: \"Ich wollte am Tanzwettbewerb teilnehmen, aber ich hatte Angst, allein zu gehen. Ben hat mir geholfen, Mut zu fassen.\">\n\nENDE: <Nex entschuldigt sich bei beiden und bietet an, Hannah beim Wettbewerb zu unterstützen. Jonas ist genervt, weil sein Plan nicht funktioniert hat. Kiki grinst zufrieden, weil sie die Wahrheit als Erste wusste.>\n\nSTIMMUNG: <emotional>\n\nORTE: <schulhof, wohnzimmer>",
+ "versuch": 1,
+ "dauer_s": 1135.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 79.3,
+  "plan_s": 214.5,
+  "dialog_s": 343.1,
+  "lektorat_s": 302.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "37bcf2aa24",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "figuren auf 5 gedeckelt (schwerer Mangel)",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 199 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Hannah verbringt plötzlich jede freie Minute mit Ben.",
+     "kriterium": "hook",
+     "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die keine Spannung aufbaut.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "zitat": "Oder Nex hat mal wieder alles falsch verstanden.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Jonas und Nex wirkt gezwungen und nicht natürlicherweise.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Ach komm, Nex. Du bist doch sonst nicht so empfindlich.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Verhalten erscheint unlogisch und nicht im Einklang mit seinem Charakter.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex entdeckt, dass Hannah viel Zeit mit Ben verbringt und tanzt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was ist zwischen Hannah und Ben?",
+     "Warum hat Hannah Nex nicht von ihrem Interesse an Tanzen erzählt?"
+    ]
+   },
+   "zusammenfassung": "Nex ist eifersüchtig auf Hannahs neues Interesse an Tanzen und vermutet, dass Ben sie manipuliert. Jonas neckt Nex und Kiki bleibt neutral. Nex beschließt, Hannah beim Tanzwettbewerb zu unterstützen.",
+   "anweisungen": [
+    "In Zeile 1: Füge eine emotionale Komponente hinzu, um die Geschichte interessanter zu gestalten.",
+    "In Zeile 8: Überarbeite den Dialog, um ihn natürlicher klingen zu lassen.",
+    "Entwickle Jonas' Charakter weiter, um sein Verhalten in Zeile 22 zu rechtfertigen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte spannender zu gestalten.",
+    "Kläre die offenen Fragen, um die Geschichte schlüssiger zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 188.2
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.24,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 199 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was läuft da zwischen dir und Ben, Hannah?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier überflüssig und wirkt nicht authentisch.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Klar, was auch sonst?",
+     "Kriterium": "dialog",
+     "Problem": "Die Antwort ist zu direkt und wenigssagend. Jonas' Kommentar ist zu offensichtlich und wenig subtil.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Oder du bist einfach nur eifersüchtig.",
+     "Kriterium": "konflikt",
+     "Problem": "Jonas' Vorwurf ist zu direkt und wenigssagend. Es fehlt die subtile Andeutung oder der provokante Kommentar, der einen echten Konflikt auslösen würde.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Oder Nex hat mal wieder alles falsch verstanden.",
+     "Kriterium": "figuren",
+     "Problem": "Jonas' Kommentar ist ein billiger Strohmann-Argument. Es ist eine einfache Abwertung von Nex, ohne dass Jonas eine stichhaltige Begründung liefert.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Ach komm, Nex. Du bist doch sonst nicht so empfindlich.",
+     "Kriterium": "figuren",
+     "Problem": "Dieser Kommentar widerspricht Nex' Charakterisierung als impulsiv und emotional. Es ist eine unpassende Bemerkung, die Nex' Charakter untergräbt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Hannah, wenn du beim Wettbewerb bist, dann bin ich auch dabei.",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich auf, sondern bietet nur eine oberflächliche Lösung.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 4,
+     "Zitat": "Cringe.",
+     "Kriterium": "figuren",
+     "Problem": "Kikis Kommentar ist unmotiviert und trägt nicht zur Handlung bei. Es wirkt wie ein billiger Versuch, Coolness zu demonstrieren.",
+     "Schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Hannah verbringt viel Zeit mit Ben, was Nex misstrauisch macht.",
+    "wer_ist_verantwortlich": "Hannah und Ben, aber Nex' Misstrauen und Jonas' Kommentare verschärfen die Situation.",
+    "motiv": "Hannahs Motiv ist unklar; Ben scheint Interesse an Hannah zu haben. Nex' Motiv ist Eifersucht und der Wunsch, ihre Freundschaft zu Hannah zu schützen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum verbringt Hannah so viel Zeit mit Ben?",
+     "Was will Ben von Hannah?",
+     "Warum ist Nex so besorgt?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil ihre beste Freundin Hannah plötzlich viel Zeit mit Ben verbringt. Nex vermutet etwas und streitet sich mit Jonas, der sie der Eifersucht beschuldigt. Am Ende bietet Nex Hannah ihre Unterstützung bei einem Tanzwettbewerb an, um ihre Freundschaft zu beweisen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, was läuft da zwischen dir und Ben, Hannah?' durch eine subtilere Frage, die Nex' Besorgnis besser ausdrückt, z.B. 'Hannah, alles okay zwischen dir und Ben?'.",
+    "Zeile 4: Entferne 'Cringe.' komplett. Es fügt nichts zur Geschichte hinzu und wirkt aufgesetzt.",
+    "Zeile 8: Formuliere Jonas' Vorwurf um, um ihn subtiler und provokanter zu gestalten, z.B. 'Du bist ja sonst immer so cool, Nex. Was ist denn los?'.",
+    "Zeile 16: Ersetze 'Oder Nex hat mal wieder alles falsch verstanden.' durch eine konstruktivere Bemerkung, die Jonas' Perspektive zeigt, z.B. 'Vielleicht überreagierst du ein bisschen, Nex.'.",
+    "Zeile 22: Entferne 'Du bist doch sonst nicht so empfindlich.' Dieser Kommentar ist unnötig und schadet Nex' Charakter.",
+    "Zeile 24-26: Überarbeite das Ende, um den Konflikt besser aufzulösen und eine stärkere emotionale Wirkung zu erzielen. Zeige, wie Nex und Hannah ihre Freundschaft stärken, anstatt nur eine oberflächliche Zusage zu machen.",
+    "Gesamt: Überlege dir, was Hannahs Motiv ist, und baue dies in die Geschichte ein. Warum verbringt sie Zeit mit Ben?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 356.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 5.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.44,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 4.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "figuren auf 5 gedeckelt (schwerer Mangel)",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 199 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Hannah verbringt plötzlich jede freie Minute mit Ben.",
+      "kriterium": "hook",
+      "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die keine Spannung aufbaut.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "zitat": "Oder Nex hat mal wieder alles falsch verstanden.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Jonas und Nex wirkt gezwungen und nicht natürlicherweise.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Ach komm, Nex. Du bist doch sonst nicht so empfindlich.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Verhalten erscheint unlogisch und nicht im Einklang mit seinem Charakter.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex entdeckt, dass Hannah viel Zeit mit Ben verbringt und tanzt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was ist zwischen Hannah und Ben?",
+      "Warum hat Hannah Nex nicht von ihrem Interesse an Tanzen erzählt?"
+     ]
+    },
+    "zusammenfassung": "Nex ist eifersüchtig auf Hannahs neues Interesse an Tanzen und vermutet, dass Ben sie manipuliert. Jonas neckt Nex und Kiki bleibt neutral. Nex beschließt, Hannah beim Tanzwettbewerb zu unterstützen.",
+    "anweisungen": [
+     "In Zeile 1: Füge eine emotionale Komponente hinzu, um die Geschichte interessanter zu gestalten.",
+     "In Zeile 8: Überarbeite den Dialog, um ihn natürlicher klingen zu lassen.",
+     "Entwickle Jonas' Charakter weiter, um sein Verhalten in Zeile 22 zu rechtfertigen.",
+     "Füge eine überraschende Wendung ein, um die Geschichte spannender zu gestalten.",
+     "Kläre die offenen Fragen, um die Geschichte schlüssiger zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 188.2
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.24,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 199 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, was läuft da zwischen dir und Ben, Hannah?",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier überflüssig und wirkt nicht authentisch.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Klar, was auch sonst?",
+      "Kriterium": "dialog",
+      "Problem": "Die Antwort ist zu direkt und wenigssagend. Jonas' Kommentar ist zu offensichtlich und wenig subtil.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Oder du bist einfach nur eifersüchtig.",
+      "Kriterium": "konflikt",
+      "Problem": "Jonas' Vorwurf ist zu direkt und wenigssagend. Es fehlt die subtile Andeutung oder der provokante Kommentar, der einen echten Konflikt auslösen würde.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Oder Nex hat mal wieder alles falsch verstanden.",
+      "Kriterium": "figuren",
+      "Problem": "Jonas' Kommentar ist ein billiger Strohmann-Argument. Es ist eine einfache Abwertung von Nex, ohne dass Jonas eine stichhaltige Begründung liefert.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Ach komm, Nex. Du bist doch sonst nicht so empfindlich.",
+      "Kriterium": "figuren",
+      "Problem": "Dieser Kommentar widerspricht Nex' Charakterisierung als impulsiv und emotional. Es ist eine unpassende Bemerkung, die Nex' Charakter untergräbt.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Hannah, wenn du beim Wettbewerb bist, dann bin ich auch dabei.",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich auf, sondern bietet nur eine oberflächliche Lösung.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 4,
+      "Zitat": "Cringe.",
+      "Kriterium": "figuren",
+      "Problem": "Kikis Kommentar ist unmotiviert und trägt nicht zur Handlung bei. Es wirkt wie ein billiger Versuch, Coolness zu demonstrieren.",
+      "Schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Hannah verbringt viel Zeit mit Ben, was Nex misstrauisch macht.",
+     "wer_ist_verantwortlich": "Hannah und Ben, aber Nex' Misstrauen und Jonas' Kommentare verschärfen die Situation.",
+     "motiv": "Hannahs Motiv ist unklar; Ben scheint Interesse an Hannah zu haben. Nex' Motiv ist Eifersucht und der Wunsch, ihre Freundschaft zu Hannah zu schützen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum verbringt Hannah so viel Zeit mit Ben?",
+      "Was will Ben von Hannah?",
+      "Warum ist Nex so besorgt?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil ihre beste Freundin Hannah plötzlich viel Zeit mit Ben verbringt. Nex vermutet etwas und streitet sich mit Jonas, der sie der Eifersucht beschuldigt. Am Ende bietet Nex Hannah ihre Unterstützung bei einem Tanzwettbewerb an, um ihre Freundschaft zu beweisen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, was läuft da zwischen dir und Ben, Hannah?' durch eine subtilere Frage, die Nex' Besorgnis besser ausdrückt, z.B. 'Hannah, alles okay zwischen dir und Ben?'.",
+     "Zeile 4: Entferne 'Cringe.' komplett. Es fügt nichts zur Geschichte hinzu und wirkt aufgesetzt.",
+     "Zeile 8: Formuliere Jonas' Vorwurf um, um ihn subtiler und provokanter zu gestalten, z.B. 'Du bist ja sonst immer so cool, Nex. Was ist denn los?'.",
+     "Zeile 16: Ersetze 'Oder Nex hat mal wieder alles falsch verstanden.' durch eine konstruktivere Bemerkung, die Jonas' Perspektive zeigt, z.B. 'Vielleicht überreagierst du ein bisschen, Nex.'.",
+     "Zeile 22: Entferne 'Du bist doch sonst nicht so empfindlich.' Dieser Kommentar ist unnötig und schadet Nex' Charakter.",
+     "Zeile 24-26: Überarbeite das Ende, um den Konflikt besser aufzulösen und eine stärkere emotionale Wirkung zu erzielen. Zeige, wie Nex und Hannah ihre Freundschaft stärken, anstatt nur eine oberflächliche Zusage zu machen.",
+     "Gesamt: Überlege dir, was Hannahs Motiv ist, und baue dies in die Geschichte ein. Warum verbringt sie Zeit mit Ben?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 356.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.63",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.24",
+   "figuren auf 5 gedeckelt (schwerer Mangel)",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 199 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Hannah verbringt plötzlich jede freie Minute mit Ben.",
+    "kriterium": "hook",
+    "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die keine Spannung aufbaut.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "zitat": "Oder Nex hat mal wieder alles falsch verstanden.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Jonas und Nex wirkt gezwungen und nicht natürlicherweise.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Ach komm, Nex. Du bist doch sonst nicht so empfindlich.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Verhalten erscheint unlogisch und nicht im Einklang mit seinem Charakter.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, was läuft da zwischen dir und Ben, Hannah?",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist hier überflüssig und wirkt nicht authentisch.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Klar, was auch sonst?",
+    "Kriterium": "dialog",
+    "Problem": "Die Antwort ist zu direkt und wenigssagend. Jonas' Kommentar ist zu offensichtlich und wenig subtil.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Oder du bist einfach nur eifersüchtig.",
+    "Kriterium": "konflikt",
+    "Problem": "Jonas' Vorwurf ist zu direkt und wenigssagend. Es fehlt die subtile Andeutung oder der provokante Kommentar, der einen echten Konflikt auslösen würde.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Oder Nex hat mal wieder alles falsch verstanden.",
+    "Kriterium": "figuren",
+    "Problem": "Jonas' Kommentar ist ein billiger Strohmann-Argument. Es ist eine einfache Abwertung von Nex, ohne dass Jonas eine stichhaltige Begründung liefert.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Ach komm, Nex. Du bist doch sonst nicht so empfindlich.",
+    "Kriterium": "figuren",
+    "Problem": "Dieser Kommentar widerspricht Nex' Charakterisierung als impulsiv und emotional. Es ist eine unpassende Bemerkung, die Nex' Charakter untergräbt.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Hannah, wenn du beim Wettbewerb bist, dann bin ich auch dabei.",
+    "Kriterium": "ende",
+    "Problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich auf, sondern bietet nur eine oberflächliche Lösung.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Hannah verbringt viel Zeit mit Ben, was Nex misstrauisch macht.",
+   "wer_ist_verantwortlich": "Hannah und Ben, aber Nex' Misstrauen und Jonas' Kommentare verschärfen die Situation.",
+   "motiv": "Hannahs Motiv ist unklar; Ben scheint Interesse an Hannah zu haben. Nex' Motiv ist Eifersucht und der Wunsch, ihre Freundschaft zu Hannah zu schützen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum verbringt Hannah so viel Zeit mit Ben?",
+    "Was will Ben von Hannah?",
+    "Warum ist Nex so besorgt?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil ihre beste Freundin Hannah plötzlich viel Zeit mit Ben verbringt. Nex vermutet etwas und streitet sich mit Jonas, der sie der Eifersucht beschuldigt. Am Ende bietet Nex Hannah ihre Unterstützung bei einem Tanzwettbewerb an, um ihre Freundschaft zu beweisen.",
+  "anweisungen": [
+   "In Zeile 1: Füge eine emotionale Komponente hinzu, um die Geschichte interessanter zu gestalten.",
+   "In Zeile 8: Überarbeite den Dialog, um ihn natürlicher klingen zu lassen.",
+   "Entwickle Jonas' Charakter weiter, um sein Verhalten in Zeile 22 zu rechtfertigen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte spannender zu gestalten.",
+   "Kläre die offenen Fragen, um die Geschichte schlüssiger zu machen.",
+   "Zeile 2: Ersetze 'Digga, was läuft da zwischen dir und Ben, Hannah?' durch eine subtilere Frage, die Nex' Besorgnis besser ausdrückt, z.B. 'Hannah, alles okay zwischen dir und Ben?'.",
+   "Zeile 4: Entferne 'Cringe.' komplett. Es fügt nichts zur Geschichte hinzu und wirkt aufgesetzt.",
+   "Zeile 8: Formuliere Jonas' Vorwurf um, um ihn subtiler und provokanter zu gestalten, z.B. 'Du bist ja sonst immer so cool, Nex. Was ist denn los?'.",
+   "Zeile 16: Ersetze 'Oder Nex hat mal wieder alles falsch verstanden.' durch eine konstruktivere Bemerkung, die Jonas' Perspektive zeigt, z.B. 'Vielleicht überreagierst du ein bisschen, Nex.'.",
+   "Zeile 22: Entferne 'Du bist doch sonst nicht so empfindlich.' Dieser Kommentar ist unnötig und schadet Nex' Charakter.",
+   "Zeile 24-26: Überarbeite das Ende, um den Konflikt besser aufzulösen und eine stärkere emotionale Wirkung zu erzielen. Zeige, wie Nex und Hannah ihre Freundschaft stärken, anstatt nur eine oberflächliche Zusage zu machen.",
+   "Gesamt: Überlege dir, was Hannahs Motiv ist, und baue dies in die Geschichte ein. Warum verbringt sie Zeit mit Ben?"
+  ]
+ },
+ "werkstatt_lauf": "26"
+}

@@ -1,0 +1,703 @@
+{
+ "saetze": [
+  "Lina, du bist die Nächste.",
+  "Digga, die hat's echt drauf! Stimmt das etwa?",
+  "Das ist kein Witz, Lina! Woher hast du die?",
+  "Bruder, bleib cool. Das ist ernst.",
+  "Okay, das ist creepy. Jonas, du checkst Apps, oder?",
+  "Ich? Warum ich?",
+  "Safe. Jonas, sag die Wahrheit.",
+  "Okay, okay! Ich war's. Ich hab die App gemacht, um dich zu erpressen, Lina.",
+  "Bruder, das ist nicht cool. Erpressung ist kein Witz!",
+  "Es tut mir leid. Ich wollte nicht, dass es so weit kommt.",
+  "Ich lösche sie. Ich verspreche es.",
+  "Und wir reden ab jetzt offen miteinander.",
+  "Also, Lina, was weißt du über Jonas?",
+  "Das stimmt nicht! Ich war's nicht!",
+  "Bruder, hör auf zu lügen.",
+  "Okay, okay! Ich war's. Aber ich wollte nicht, dass es rauskommt.",
+  "Das ist kein Grund, Lina zu erpressen!",
+  "Ich weiß. Es tut mir leid.",
+  "Frag doch deinen besten Freund! Der weiß doch alles.",
+  "Chill, Jonas. Das bringt nichts.",
+  "Digga, Jonas, reiß dich zusammen! Du bist hier der Problemfall, nicht Can.",
+  "Ach, und Lina? Die ist unschuldig, oder was?",
+  "Bruder, Jonas, es ist vorbei. Gib auf.",
+  "Okay, okay. Ich gebe auf. Aber was jetzt?",
+  "Jetzt löschst du die App und entschuldigst dich bei Lina.",
+  "Ich entschuldige mich. Es tut mir leid, Lina.",
+  "Ich verspreche es. Ich werde es nie wieder tun.",
+  "Was hättest du an NEX' Stelle getan? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "App",
+  "Vorhersagen",
+  "Erpressung",
+  "Geheimnis",
+  "Wahrheit",
+  "Freundschaft",
+  "Entschuldigung",
+  "Versöhnung"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Lina, du bist die Nächste!",
+ "stimmung": "spannung",
+ "beschreibung": "Lina entdeckt eine mysteriöse App, die ihre Geheimnisse enthüllt. Als Jonas als Erpresser entlarvt wird, droht die Freundschaft der Gruppe zu zerbrechen. Kann NEX die Lage retten?",
+ "pruef_fehler": [],
+ "woerter": 223,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "can"
+ ],
+ "idee": "Lina findet nachts eine mysteriöse App auf ihrem Handy, die Vorhersagen über ihre Mitschüler trifft, die sich alle bewahrheiten – bis eine Vorhersage ihr eigenes Geheimnis enthüllt.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Jonas hat die App programmiert, um LINAs Geheimnis zu erpressen und sie zum Schweigen zu bringen, weil sie sein Betrug bei einer Prüfung gesehen hat.\n\nMOTIVE: Nex will Lina helfen und die Wahrheit herausfinden. Jonas will sein Geheimnis schützen und Lina kontrollieren. Can will den Frieden in der Gruppe bewahren und die Situation klären.\n\nHOOK: \"Lina, du bist die Nächste.\"\n\nKONFLIKT: Jonas will Lina zum Schweigen bringen, Lina will ihr Geheimnis schützen, Nex will die Wahrheit herausfinden.\n\nHINWEISE: Jonas reagiert übertrieben auf LINAs Geheimnis. Jonas kennt sich mit Apps aus.\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Can, weil er immer ruhig bleibt und alles zu wissen scheint.\n\nESKALATION: Die Vorhersagen werden immer persönlicher und gefährlicher. Lina wird erpresst. Die Gruppe droht auseinanderzubrechen.\n\nWENDUNG: Jonas gesteht, die App programmiert zu haben, um Lina zu erpressen.\n\nAUFLOESUNG: \"Ich habe die App gemacht, um dich zum Schweigen zu bringen. Du weißt zu viel, Lina.\" – Jonas\n\nENDE: Nex entscheidet, Jonas zu verzeihen, aber klarzustellen, dass Erpressung keine Lösung ist. Lina verspricht, Jonas' Geheimnis zu bewahren, wenn er die App löscht. Can schlägt vor, dass die Gruppe zusammenhält und solche Probleme in Zukunft offen bespricht.\n\nSTIMMUNG: spannung\n\nORTE: Jugendzimmer, Schulhof",
+ "versuch": 1,
+ "dauer_s": 1577.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 131.1,
+  "plan_s": 266.3,
+  "dialog_s": 492.4,
+  "lektorat_s": 458.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "9d79906630",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 8,
+     "zitat": "Ich war's. Ich hab die App gemacht, um dich zu erpressen, Lina.",
+     "kriterium": "motiv",
+     "problem": "Das Motiv von Jonas ist unklar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Das stimmt nicht! Ich war's nicht!",
+     "kriterium": "logik",
+     "problem": "Jonas leugnet, obwohl er zuvor gestanden hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Ach, und Lina? Die ist unschuldig, oder was?",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat eine App erstellt, um Lina zu erpressen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was ist der Grund für Jonas' Erpressung?",
+     "Wer ist Lina und was weiß sie über Jonas?"
+    ]
+   },
+   "zusammenfassung": "Nex und seine Freunde Jonas und Can entdecken, dass Jonas eine App erstellt hat, um Lina zu erpressen. Nex muss Jonas dazu bringen, die App zu löschen und sich bei Lina zu entschuldigen.",
+   "anweisungen": [
+    "Klarstellen, warum Jonas Lina erpressen wollte.",
+    "Entscheiden, ob Jonas' Leugnen notwendig ist oder entfernt werden sollte.",
+    "Den Dialog an dieser Stelle anpassen, um echter zu klingen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 283.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.02,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, die hat's echt drauf!",
+     "kriterium": "dialog",
+     "problem": "Ungewöhnlicher Slang für eine ernste Situation. Wirkt unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich? Warum ich?",
+     "kriterium": "dialog",
+     "problem": "Reagiert zu passiv auf die Anschuldigung. Jonas sollte sich wehren.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Ich hab die App gemacht",
+     "kriterium": "logik",
+     "problem": "Jonas gesteht sofort. Es fehlt eine plausible Verweigerung oder ein Ablenkungsmanöver.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Das stimmt nicht! Ich war's nicht!",
+     "kriterium": "figuren",
+     "problem": "Direkt nach dem Geständnis leugnet Jonas erneut. Inkonsistent.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Aber ich wollte nicht, dass es rauskommt.",
+     "kriterium": "motiv",
+     "problem": "Schwaches Motiv für Erpressung. Warum sollte Jonas das tun, wenn er nicht wollte, dass es rauskommt?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Du bist hier der Problemfall, nicht Can.",
+     "kriterium": "dialog",
+     "problem": "Unnatürliche Formulierung. Klingt aufgesetzt und nicht wie jugendliche Sprache.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Aber was jetzt?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist zu einfach und unbefriedigend. Das Ende ist abrupt und ohne echte Konsequenzen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat eine App erstellt, um Lina zu erpressen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Jonas Lina erpresst?",
+     "Was genau hat Lina über Jonas herausgefunden?",
+     "Was ist der Inhalt der Erpressung?"
+    ]
+   },
+   "zusammenfassung": "Lina beschuldigt Jonas, sie mit einer App erpresst zu haben. Jonas gesteht schließlich, dass er die App tatsächlich erstellt hat, um Lina zu erpressen, entschuldigt sich und verspricht, die App zu löschen. Die Gruppe versucht, die Situation zu entschärfen und Jonas zur Rechenschaft zu ziehen.",
+   "anweisungen": [
+    "Zeile 8: Lass Jonas zunächst vehement abstreiten und versuchen, die Anschuldigung abzuweisen. Baue eine kurze Verfolgungsjagd oder einen Streit ein, bevor er gesteht.",
+    "Zeile 16: Gib ein stärkeres Motiv für Jonas' Erpressung. Vielleicht Schulden, Gruppenzwang oder ein persönlicher Racheakt.",
+    "Zeile 18: Lass Jonas' Entschuldigung glaubwürdiger wirken. Zeige Reue und die Konsequenzen seines Handelns.",
+    "Zeile 24: Ersetze die Frage durch eine konkretere Handlung. Zum Beispiel: Jonas löscht die App, Lina konfrontiert ihn mit den Folgen seines Handelns.",
+    "Zeile 26-27: Lass Jonas eine konkrete Strafe akzeptieren, um seine Reue zu beweisen (z.B. eine Aufgabe für Lina erledigen).",
+    "Zeile 28: Überarbeite das Outro, um es an die Handlung anzupassen. Statt einer allgemeinen Frage, gib einen kurzen Ausblick auf die Folgen der Ereignisse."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 427.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 3.5,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.55,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“",
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 8,
+      "zitat": "Ich war's. Ich hab die App gemacht, um dich zu erpressen, Lina.",
+      "kriterium": "motiv",
+      "problem": "Das Motiv von Jonas ist unklar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Das stimmt nicht! Ich war's nicht!",
+      "kriterium": "logik",
+      "problem": "Jonas leugnet, obwohl er zuvor gestanden hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Ach, und Lina? Die ist unschuldig, oder was?",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat eine App erstellt, um Lina zu erpressen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was ist der Grund für Jonas' Erpressung?",
+      "Wer ist Lina und was weiß sie über Jonas?"
+     ]
+    },
+    "zusammenfassung": "Nex und seine Freunde Jonas und Can entdecken, dass Jonas eine App erstellt hat, um Lina zu erpressen. Nex muss Jonas dazu bringen, die App zu löschen und sich bei Lina zu entschuldigen.",
+    "anweisungen": [
+     "Klarstellen, warum Jonas Lina erpressen wollte.",
+     "Entscheiden, ob Jonas' Leugnen notwendig ist oder entfernt werden sollte.",
+     "Den Dialog an dieser Stelle anpassen, um echter zu klingen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 283.9
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.02,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“",
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, die hat's echt drauf!",
+      "kriterium": "dialog",
+      "problem": "Ungewöhnlicher Slang für eine ernste Situation. Wirkt unnatürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ich? Warum ich?",
+      "kriterium": "dialog",
+      "problem": "Reagiert zu passiv auf die Anschuldigung. Jonas sollte sich wehren.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Ich hab die App gemacht",
+      "kriterium": "logik",
+      "problem": "Jonas gesteht sofort. Es fehlt eine plausible Verweigerung oder ein Ablenkungsmanöver.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Das stimmt nicht! Ich war's nicht!",
+      "kriterium": "figuren",
+      "problem": "Direkt nach dem Geständnis leugnet Jonas erneut. Inkonsistent.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Aber ich wollte nicht, dass es rauskommt.",
+      "kriterium": "motiv",
+      "problem": "Schwaches Motiv für Erpressung. Warum sollte Jonas das tun, wenn er nicht wollte, dass es rauskommt?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Du bist hier der Problemfall, nicht Can.",
+      "kriterium": "dialog",
+      "problem": "Unnatürliche Formulierung. Klingt aufgesetzt und nicht wie jugendliche Sprache.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Aber was jetzt?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist zu einfach und unbefriedigend. Das Ende ist abrupt und ohne echte Konsequenzen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat eine App erstellt, um Lina zu erpressen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Jonas Lina erpresst?",
+      "Was genau hat Lina über Jonas herausgefunden?",
+      "Was ist der Inhalt der Erpressung?"
+     ]
+    },
+    "zusammenfassung": "Lina beschuldigt Jonas, sie mit einer App erpresst zu haben. Jonas gesteht schließlich, dass er die App tatsächlich erstellt hat, um Lina zu erpressen, entschuldigt sich und verspricht, die App zu löschen. Die Gruppe versucht, die Situation zu entschärfen und Jonas zur Rechenschaft zu ziehen.",
+    "anweisungen": [
+     "Zeile 8: Lass Jonas zunächst vehement abstreiten und versuchen, die Anschuldigung abzuweisen. Baue eine kurze Verfolgungsjagd oder einen Streit ein, bevor er gesteht.",
+     "Zeile 16: Gib ein stärkeres Motiv für Jonas' Erpressung. Vielleicht Schulden, Gruppenzwang oder ein persönlicher Racheakt.",
+     "Zeile 18: Lass Jonas' Entschuldigung glaubwürdiger wirken. Zeige Reue und die Konsequenzen seines Handelns.",
+     "Zeile 24: Ersetze die Frage durch eine konkretere Handlung. Zum Beispiel: Jonas löscht die App, Lina konfrontiert ihn mit den Folgen seines Handelns.",
+     "Zeile 26-27: Lass Jonas eine konkrete Strafe akzeptieren, um seine Reue zu beweisen (z.B. eine Aufgabe für Lina erledigen).",
+     "Zeile 28: Überarbeite das Outro, um es an die Handlung anzupassen. Statt einer allgemeinen Frage, gib einen kurzen Ausblick auf die Folgen der Ereignisse."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 427.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.02",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 8,
+    "zitat": "Ich war's. Ich hab die App gemacht, um dich zu erpressen, Lina.",
+    "kriterium": "motiv",
+    "problem": "Das Motiv von Jonas ist unklar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Das stimmt nicht! Ich war's nicht!",
+    "kriterium": "logik",
+    "problem": "Jonas leugnet, obwohl er zuvor gestanden hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Ach, und Lina? Die ist unschuldig, oder was?",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, die hat's echt drauf!",
+    "kriterium": "dialog",
+    "problem": "Ungewöhnlicher Slang für eine ernste Situation. Wirkt unnatürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ich? Warum ich?",
+    "kriterium": "dialog",
+    "problem": "Reagiert zu passiv auf die Anschuldigung. Jonas sollte sich wehren.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Ich hab die App gemacht",
+    "kriterium": "logik",
+    "problem": "Jonas gesteht sofort. Es fehlt eine plausible Verweigerung oder ein Ablenkungsmanöver.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Das stimmt nicht! Ich war's nicht!",
+    "kriterium": "figuren",
+    "problem": "Direkt nach dem Geständnis leugnet Jonas erneut. Inkonsistent.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Aber ich wollte nicht, dass es rauskommt.",
+    "kriterium": "motiv",
+    "problem": "Schwaches Motiv für Erpressung. Warum sollte Jonas das tun, wenn er nicht wollte, dass es rauskommt?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Du bist hier der Problemfall, nicht Can.",
+    "kriterium": "dialog",
+    "problem": "Unnatürliche Formulierung. Klingt aufgesetzt und nicht wie jugendliche Sprache.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Aber was jetzt?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist zu einfach und unbefriedigend. Das Ende ist abrupt und ohne echte Konsequenzen.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat eine App erstellt, um Lina zu erpressen.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Jonas Lina erpresst?",
+    "Was genau hat Lina über Jonas herausgefunden?",
+    "Was ist der Inhalt der Erpressung?"
+   ]
+  },
+  "zusammenfassung": "Lina beschuldigt Jonas, sie mit einer App erpresst zu haben. Jonas gesteht schließlich, dass er die App tatsächlich erstellt hat, um Lina zu erpressen, entschuldigt sich und verspricht, die App zu löschen. Die Gruppe versucht, die Situation zu entschärfen und Jonas zur Rechenschaft zu ziehen.",
+  "anweisungen": [
+   "Klarstellen, warum Jonas Lina erpressen wollte.",
+   "Entscheiden, ob Jonas' Leugnen notwendig ist oder entfernt werden sollte.",
+   "Den Dialog an dieser Stelle anpassen, um echter zu klingen.",
+   "Zeile 8: Lass Jonas zunächst vehement abstreiten und versuchen, die Anschuldigung abzuweisen. Baue eine kurze Verfolgungsjagd oder einen Streit ein, bevor er gesteht.",
+   "Zeile 16: Gib ein stärkeres Motiv für Jonas' Erpressung. Vielleicht Schulden, Gruppenzwang oder ein persönlicher Racheakt.",
+   "Zeile 18: Lass Jonas' Entschuldigung glaubwürdiger wirken. Zeige Reue und die Konsequenzen seines Handelns.",
+   "Zeile 24: Ersetze die Frage durch eine konkretere Handlung. Zum Beispiel: Jonas löscht die App, Lina konfrontiert ihn mit den Folgen seines Handelns.",
+   "Zeile 26-27: Lass Jonas eine konkrete Strafe akzeptieren, um seine Reue zu beweisen (z.B. eine Aufgabe für Lina erledigen).",
+   "Zeile 28: Überarbeite das Outro, um es an die Handlung anzupassen. Statt einer allgemeinen Frage, gib einen kurzen Ausblick auf die Folgen der Ereignisse."
+  ]
+ },
+ "werkstatt_lauf": "26"
+}

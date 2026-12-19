@@ -1,0 +1,643 @@
+{
+ "saetze": [
+  "Anna hat Lenas peinlichste Momente veröffentlicht – und Nex weiß warum.",
+  "Digga, Anna! Was zum Teufel ist das? Das ist so krass falsch!",
+  "Bruder, hör zu. Lass uns erst mal reden.",
+  "Anna schreibt doch immer über andere, nie über sich selbst.",
+  "Und? Das gibt ihr kein Recht, Lena so bloßzustellen!",
+  "Anna hat letztens gesagt, sie fühlt sich unsichtbar.",
+  "Wild. Und jetzt macht sie sich sichtbar, indem sie andere runterzieht.",
+  "Und dafür verletzt du Lena? Das ist so krass egoistisch!",
+  "Safe. Aber ihr seht, dass das nicht funktioniert hat.",
+  "Jetzt seid ihr beide unglücklich. Great job, Anna.",
+  "Okay, hör zu, Anna. Du kriegst eine zweite Chance. Aber du musst ehrlich sein.",
+  "Anna, du hast Lena's Vertrauen missbraucht! Das ist nicht okay!",
+  "Digga, bitte. Lena, du hast doch auch schon über Anna gelacht.",
+  "Bruder, Lena hat recht. Das hier ist öffentlich.",
+  "Genau! Das ist ein Unterschied, Anna! Das ist gemein!",
+  "Lena, du bist doch sonst auch nicht so sensibel.",
+  "Chill mal, Leute. Wir sollten uns beruhigen.",
+  "Was würdet ihr tun, wenn euer bester Freund euch so verraten würde?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "can",
+  "kiki",
+  "nex",
+  "can",
+  "kiki",
+  "nex",
+  "can",
+  "kiki",
+  "nex",
+  "nex",
+  "kiki",
+  "can",
+  "nex",
+  "kiki",
+  "can",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "neutral",
+  "neutral",
+  "wütend",
+  "neutral",
+  "ironisch",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "ironisch",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Verrat",
+  "Freundschaft",
+  "Schulzeitung",
+  "peinliche Momente",
+  "Anerkennung",
+  "Ehrlichkeit"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Verrat",
+  "#Schulzeitung",
+  "#Ehrlichkeit",
+  "#NEXUS"
+ ],
+ "titel": "Anna's heimliche Artikel",
+ "stimmung": "emotional",
+ "beschreibung": "Nex entdeckt, dass ihre beste Freundin Anna heimlich über Lenas peinliche Momente schreibt. Doch die Wahrheit ist komplexer als erwartet.",
+ "pruef_fehler": [
+  "zu kurz: 185 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 185,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "kiki"
+ ],
+ "idee": "Lena entdeckt, dass ihre beste Freundin Anna heimlich für die Schulzeitung schreibt, die Lenas peinliche Momente ausstellt, und plant eine Enthüllungsstory über Lena selbst.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Anna schreibt heimlich über Lenas peinliche Momente, weil sie selbst unsicher ist und Aufmerksamkeit braucht. Sie hofft, dass ihre Popularität als Autorin ihr Selbstvertrauen gibt.\n\nMOTIVE:\n- Nex: Will Lena helfen und Anna zur Rede stellen, aber handele zuerst und denke später.\n- Can: Will den Konflikt lösen und alle Seiten verstehen, ohne dass es eskaliert.\n- Kiki: Will die Wahrheit herausfinden und Anna bloßstellen, aber hat insgeheim Mitgefühl.\n- Anna: Will Anerkennung und Selbstvertrauen durch ihre Artikel gewinnen, aber tut das auf Kosten von Lena.\n- Lena: Will ihre Freundschaft mit Anna retten, aber fühlt sich verraten.\n\nHOOK: \"Anna hat Lenas peinlichste Momente veröffentlicht – und Nex weiß warum.\"\n\nKONFLIKT: Nex will Anna zur Rede stellen, weil sie Lenas Gefühle verletzt hat. Lena will ihre Freundschaft retten, aber fühlt sich verraten. Anna will Anerkennung, aber auf Kosten von Lenas Gefühlen.\n\nHINWEISE:\n- Kiki: \"Anna schreibt doch immer über andere, nie über sich selbst.\"\n- Can: \"Anna hat letztens gesagt, sie fühlt sich unsichtbar.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt zuerst, dass Anna Lena aus Eifersucht bloßstellt, weil Lena beliebter ist.\n\nESKALATION: Nex will Anna öffentlich zur Rede stellen, was die Situation verschlimmert. Lena fühlt sich noch mehr verraten, und Anna fühlt sich in die Ecke gedrängt.\n\nWENDUNG: Anna gesteht, dass sie die Artikel schreibt, um Aufmerksamkeit zu bekommen, weil sie sich unsicher fühlt.\n\nAUFLOESUNG: Anna: \"Ich wollte nur, dass jemand mich bemerkt. Ich dachte, wenn ich über andere schreibe, würde ich selbst wichtiger werden.\"\n\nENDE: Nex entscheidet, dass sie Anna eine zweite Chance gibt, aber mit der Bedingung, dass sie ehrlich ist. Lena und Anna versprechen, offener miteinander zu kommunizieren.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 2268.6,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 324.4,
+  "plan_s": 461.0,
+  "dialog_s": 724.7,
+  "lektorat_s": 485.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "96a490f8a6",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 185 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Anna hat Lenas peinlichste Momente veröffentlicht",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird erst spät eingeführt und nicht ausreichend entwickelt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Digga, bitte. Lena, du hast doch auch schon über Anna gelacht.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige und ist zu gestelzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Was hättet ihr gemacht?",
+     "kriterium": "ende",
+     "problem": "Diese Frage stellt das Ende der Geschichte infrage und gibt keine abschließende Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Anna hat Lenas peinliche Momente veröffentlicht.",
+    "wer_ist_verantwortlich": "Anna",
+    "motiv": "Anna fühlt sich unsichtbar und möchte sich sichtbar machen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Anna veröffentlicht Lenas peinliche Momente, was Nex wütend macht. Can und Kiki analysieren die Situation, während Nex Anna zur Rede stellt. Am Ende gibt Nex Anna eine zweite Chance, wenn sie ehrlich ist.",
+   "anweisungen": [
+    "Entwickle den Konflikt zwischen Anna und Lena frühzeitig und intensiver.",
+    "Pass auf, dass der Dialog natürlicher klingt und mehr wie echte Jugendliche spricht.",
+    "Finde eine abschließende Pointe oder Entscheidung, die das Ende der Geschichte stärkt.",
+    "Klarere Motivationen für die Figuren könnten helfen, ihre Entscheidungen nachvollziehbarer zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 375.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 3.68,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 185 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "Zitat": "Und? Das gibt ihr kein Recht",
+     "kriterium": "logik",
+     "problem": "Die Argumentation ist schwach. Anna's Unsichtbarkeit rechtfertigt nicht das Bloßstellen einer anderen Person.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Anna hat letztens gesagt",
+     "kriterium": "straffheit",
+     "problem": "Diese Information ist irrelevant für die Handlung und wirkt wie eine nachträgliche Rechtfertigung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Lena, du hast doch auch schon",
+     "kriterium": "logik",
+     "problem": "Diese Aussage ist unklar und widersprüchlich. Es wird nicht erklärt, was Lena getan hat und warum das die Situation entschuldigen sollte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Das ist ein Unterschied, Anna!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt bleibt oberflächlich. Es wird nicht deutlich, warum Annas Verhalten so schlimm ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Chill mal, Leute.",
+     "kriterium": "figuren",
+     "problem": "Cans Rolle als Vermittler wirkt platt und uninspiriert. Seine Aussage ist klischeehaft.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Was würdet ihr tun?",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist ein billiger Versuch, Engagement zu erzeugen, ohne eine befriedigende Auflösung der Geschichte.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was zum Teufel ist das?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Anna hat peinliche Momente von Lena online gestellt.",
+    "wer_ist_verantwortlich": "Anna",
+    "motiv": "Anna fühlt sich unsichtbar und versucht, sich sichtbar zu machen, indem sie andere runterzieht (unklar, ob das ihr einziges Motiv ist).",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Anna genau diese Videos von Lena veröffentlicht?",
+     "Was genau hat Lena über Anna gesagt, dass Kiki es rechtfertigt?",
+     "Warum hat Lena die Videos nicht selbst gelöscht?"
+    ]
+   },
+   "zusammenfassung": "Anna hat peinliche Videos von Lena online gestellt, was Nex wütend macht. Nex versucht, Anna zur Rede zu stellen und sie zur Ehrlichkeit zu bewegen, während Can und Kiki versuchen, die Situation zu entschärfen. Die Geschichte endet mit der Frage, was man tun würde, wenn ein Freund einen verraten würde.",
+   "anweisungen": [
+    "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Zum Beispiel: 'Anna, was soll das denn bitte?!'",
+    "Zeile 5: Entwickle die Argumentation weiter. Zeige, warum Annas Verhalten inakzeptabel ist, auch wenn sie sich unsichtbar fühlt.",
+    "Zeile 6: Entferne diese Zeile, da sie keinen Mehrwert für die Geschichte bietet.",
+    "Zeile 13: Lösche diese Zeile komplett. Sie lenkt von der Hauptgeschichte ab und ist unlogisch.",
+    "Zeile 15: Erkläre deutlicher, warum Annas Verhalten so schlimm ist. Zeige die Konsequenzen für Lena.",
+    "Zeile 18: Ersetze die Frage an die Zuschauer durch eine kurze, prägnante Zusammenfassung der Moral der Geschichte. Zum Beispiel: 'Manchmal ist Ehrlichkeit der beste Weg, um Konflikte zu lösen.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 535.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 4.0,
+   "dialog": 3.5,
+   "wendung": 2.5,
+   "ende": 3.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.24,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 185 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Anna hat Lenas peinlichste Momente veröffentlicht",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt wird erst spät eingeführt und nicht ausreichend entwickelt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Digga, bitte. Lena, du hast doch auch schon über Anna gelacht.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige und ist zu gestelzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Was hättet ihr gemacht?",
+      "kriterium": "ende",
+      "problem": "Diese Frage stellt das Ende der Geschichte infrage und gibt keine abschließende Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Anna hat Lenas peinliche Momente veröffentlicht.",
+     "wer_ist_verantwortlich": "Anna",
+     "motiv": "Anna fühlt sich unsichtbar und möchte sich sichtbar machen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Anna veröffentlicht Lenas peinliche Momente, was Nex wütend macht. Can und Kiki analysieren die Situation, während Nex Anna zur Rede stellt. Am Ende gibt Nex Anna eine zweite Chance, wenn sie ehrlich ist.",
+    "anweisungen": [
+     "Entwickle den Konflikt zwischen Anna und Lena frühzeitig und intensiver.",
+     "Pass auf, dass der Dialog natürlicher klingt und mehr wie echte Jugendliche spricht.",
+     "Finde eine abschließende Pointe oder Entscheidung, die das Ende der Geschichte stärkt.",
+     "Klarere Motivationen für die Figuren könnten helfen, ihre Entscheidungen nachvollziehbarer zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 375.9
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 3.68,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 185 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "Zitat": "Und? Das gibt ihr kein Recht",
+      "kriterium": "logik",
+      "problem": "Die Argumentation ist schwach. Anna's Unsichtbarkeit rechtfertigt nicht das Bloßstellen einer anderen Person.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Anna hat letztens gesagt",
+      "kriterium": "straffheit",
+      "problem": "Diese Information ist irrelevant für die Handlung und wirkt wie eine nachträgliche Rechtfertigung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Lena, du hast doch auch schon",
+      "kriterium": "logik",
+      "problem": "Diese Aussage ist unklar und widersprüchlich. Es wird nicht erklärt, was Lena getan hat und warum das die Situation entschuldigen sollte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Das ist ein Unterschied, Anna!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt bleibt oberflächlich. Es wird nicht deutlich, warum Annas Verhalten so schlimm ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Chill mal, Leute.",
+      "kriterium": "figuren",
+      "problem": "Cans Rolle als Vermittler wirkt platt und uninspiriert. Seine Aussage ist klischeehaft.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Was würdet ihr tun?",
+      "kriterium": "ende",
+      "problem": "Die Frage an die Zuschauer ist ein billiger Versuch, Engagement zu erzeugen, ohne eine befriedigende Auflösung der Geschichte.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, was zum Teufel ist das?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Anna hat peinliche Momente von Lena online gestellt.",
+     "wer_ist_verantwortlich": "Anna",
+     "motiv": "Anna fühlt sich unsichtbar und versucht, sich sichtbar zu machen, indem sie andere runterzieht (unklar, ob das ihr einziges Motiv ist).",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Anna genau diese Videos von Lena veröffentlicht?",
+      "Was genau hat Lena über Anna gesagt, dass Kiki es rechtfertigt?",
+      "Warum hat Lena die Videos nicht selbst gelöscht?"
+     ]
+    },
+    "zusammenfassung": "Anna hat peinliche Videos von Lena online gestellt, was Nex wütend macht. Nex versucht, Anna zur Rede zu stellen und sie zur Ehrlichkeit zu bewegen, während Can und Kiki versuchen, die Situation zu entschärfen. Die Geschichte endet mit der Frage, was man tun würde, wenn ein Freund einen verraten würde.",
+    "anweisungen": [
+     "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Zum Beispiel: 'Anna, was soll das denn bitte?!'",
+     "Zeile 5: Entwickle die Argumentation weiter. Zeige, warum Annas Verhalten inakzeptabel ist, auch wenn sie sich unsichtbar fühlt.",
+     "Zeile 6: Entferne diese Zeile, da sie keinen Mehrwert für die Geschichte bietet.",
+     "Zeile 13: Lösche diese Zeile komplett. Sie lenkt von der Hauptgeschichte ab und ist unlogisch.",
+     "Zeile 15: Erkläre deutlicher, warum Annas Verhalten so schlimm ist. Zeige die Konsequenzen für Lena.",
+     "Zeile 18: Ersetze die Frage an die Zuschauer durch eine kurze, prägnante Zusammenfassung der Moral der Geschichte. Zum Beispiel: 'Manchmal ist Ehrlichkeit der beste Weg, um Konflikte zu lösen.'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 535.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.68",
+   "dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+  ],
+  "code_fehler": [
+   "zu kurz: 185 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 8 von 16 Zeilen – wirkt aufgesetzt"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Anna hat Lenas peinlichste Momente veröffentlicht",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird erst spät eingeführt und nicht ausreichend entwickelt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Digga, bitte. Lena, du hast doch auch schon über Anna gelacht.",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige und ist zu gestelzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Was hättet ihr gemacht?",
+    "kriterium": "ende",
+    "problem": "Diese Frage stellt das Ende der Geschichte infrage und gibt keine abschließende Pointe.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Und? Das gibt ihr kein Recht",
+    "kriterium": "logik",
+    "problem": "Die Argumentation ist schwach. Anna's Unsichtbarkeit rechtfertigt nicht das Bloßstellen einer anderen Person.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Anna hat letztens gesagt",
+    "kriterium": "straffheit",
+    "problem": "Diese Information ist irrelevant für die Handlung und wirkt wie eine nachträgliche Rechtfertigung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Lena, du hast doch auch schon",
+    "kriterium": "logik",
+    "problem": "Diese Aussage ist unklar und widersprüchlich. Es wird nicht erklärt, was Lena getan hat und warum das die Situation entschuldigen sollte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Das ist ein Unterschied, Anna!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt bleibt oberflächlich. Es wird nicht deutlich, warum Annas Verhalten so schlimm ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Chill mal, Leute.",
+    "kriterium": "figuren",
+    "problem": "Cans Rolle als Vermittler wirkt platt und uninspiriert. Seine Aussage ist klischeehaft.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Was würdet ihr tun?",
+    "kriterium": "ende",
+    "problem": "Die Frage an die Zuschauer ist ein billiger Versuch, Engagement zu erzeugen, ohne eine befriedigende Auflösung der Geschichte.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Anna hat peinliche Momente von Lena online gestellt.",
+   "wer_ist_verantwortlich": "Anna",
+   "motiv": "Anna fühlt sich unsichtbar und versucht, sich sichtbar zu machen, indem sie andere runterzieht (unklar, ob das ihr einziges Motiv ist).",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Anna genau diese Videos von Lena veröffentlicht?",
+    "Was genau hat Lena über Anna gesagt, dass Kiki es rechtfertigt?",
+    "Warum hat Lena die Videos nicht selbst gelöscht?"
+   ]
+  },
+  "zusammenfassung": "Anna hat peinliche Videos von Lena online gestellt, was Nex wütend macht. Nex versucht, Anna zur Rede zu stellen und sie zur Ehrlichkeit zu bewegen, während Can und Kiki versuchen, die Situation zu entschärfen. Die Geschichte endet mit der Frage, was man tun würde, wenn ein Freund einen verraten würde.",
+  "anweisungen": [
+   "Entwickle den Konflikt zwischen Anna und Lena frühzeitig und intensiver.",
+   "Pass auf, dass der Dialog natürlicher klingt und mehr wie echte Jugendliche spricht.",
+   "Finde eine abschließende Pointe oder Entscheidung, die das Ende der Geschichte stärkt.",
+   "Klarere Motivationen für die Figuren könnten helfen, ihre Entscheidungen nachvollziehbarer zu machen.",
+   "Zeile 2: Ersetze den Slang durch natürlichere Sprache. Zum Beispiel: 'Anna, was soll das denn bitte?!'",
+   "Zeile 5: Entwickle die Argumentation weiter. Zeige, warum Annas Verhalten inakzeptabel ist, auch wenn sie sich unsichtbar fühlt.",
+   "Zeile 6: Entferne diese Zeile, da sie keinen Mehrwert für die Geschichte bietet.",
+   "Zeile 13: Lösche diese Zeile komplett. Sie lenkt von der Hauptgeschichte ab und ist unlogisch.",
+   "Zeile 15: Erkläre deutlicher, warum Annas Verhalten so schlimm ist. Zeige die Konsequenzen für Lena.",
+   "Zeile 18: Ersetze die Frage an die Zuschauer durch eine kurze, prägnante Zusammenfassung der Moral der Geschichte. Zum Beispiel: 'Manchmal ist Ehrlichkeit der beste Weg, um Konflikte zu lösen.'"
+  ]
+ },
+ "werkstatt_lauf": "26"
+}
