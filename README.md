@@ -5,407 +5,381 @@ Noten gemittelt; Mängel zählen nur mit wörtlichem Zitat aus dem Drehbuch) + C
 Freigabe nur bei Gesamtnote ≥ 7,5, keiner Einzelnote unter 6, Logik ≥ 7 und ohne schweren Mangel. Die Produktion
 nimmt das beste freigegebene Drehbuch. Zum Aussortieren: Datei aus warteschlange/ löschen. Nichts wird veröffentlicht.
 
-**Letzter Lauf 26:** 0 freigegeben, 8 verworfen · **bereit für die Produktion:** 0
+**Letzter Lauf 27:** 0 freigegeben, 8 verworfen · **bereit für die Produktion:** 0
 
 ## Freigegeben – bereit für die Produktion
 
 ## Verworfen im letzten Lauf (mit Begründung)
 
-`96a490f8a6`
-## Anna's heimliche Artikel
+`981526b693`
+## Linas Notizbuch-Geheimnis
 
-*Idee:* Lena entdeckt, dass ihre beste Freundin Anna heimlich für die Schulzeitung schreibt, die Lenas peinliche Momente ausstellt, und plant eine Enthüllungsstory über Lena selbst.  
-*Genre:* Verrat · *Stimmung:* emotional · *185 Wörter* · *Prüfung:* zu kurz: 185 Wörter, nötig mindestens 215 · *Fassung:* 1
+*Idee:* Linas Notizbuch, das sie immer bei sich trägt, verschwindet nach dem Sportunterricht und taucht später mit fremden Eintragungen über die zukünftigen Pläne ihrer Freunde auf, die sich dann alle genau so ereignen.  
+*Genre:* Geheimnis · *Stimmung:* lustig · *245 Wörter* · *Prüfung:* ok · *Fassung:* 2
 
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.24** / 10 → **verworfen**  
-Spannender Einstieg 5.0 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 4.0 · Natürliche jugendliche Dialoge 3.5 · Passende, überraschende Wendung 2.5 · Überzeugender Abschluss 3.0 · Keine Wiederholungen oder Füllsätze 5.5  
-*Code-Prüfung:* zu kurz: 185 Wörter, nötig mindestens 215  
-- Z. 1 (mittel, konflikt): Der Konflikt wird erst spät eingeführt und nicht ausreichend entwickelt.
-- Z. 13 (leicht, dialog): Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige und ist zu gestelzt.
-- Z. 18 (schwer, ende): Diese Frage stellt das Ende der Geschichte infrage und gibt keine abschließende Pointe.
-- Z. 5 (mittel, logik): Die Argumentation ist schwach. Anna's Unsichtbarkeit rechtfertigt nicht das Bloßstellen einer anderen Person.
-- Z. 6 (leicht, straffheit): Diese Information ist irrelevant für die Handlung und wirkt wie eine nachträgliche Rechtfertigung.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.68
-- Abzug: dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt
-- Abzug: 1 Mangel/Mängel ohne wörtliches Zitat gestrichen
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.34** / 10 → **verworfen**  
+Spannender Einstieg 3.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 6.0 · Interessanter Konflikt 4.5 · Natürliche jugendliche Dialoge 4.5 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 5.0 · Keine Wiederholungen oder Füllsätze 5.5  
+- Z. 1 (mittel, hook): Die Einleitung ist langweilig und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.
+- Z. 11 (leicht, dialog): Der Dialog klingt nicht authentisch für Teenager.
+- Z. 25 (mittel, konflikt): Der Konflikt wird nicht ausreichend entwickelt und bleibt unklar.
+- Z. 2 (leicht, hook): Die Enthüllung ist zu abrupt und wenig spannend. Es fehlt ein Hauch von Geheimnis.
+- Z. 4 (leicht, dialog): Die Reaktion von Kiki ist zu abweisend und wenig hilfreich. Es fehlt eine subtile Andeutung von Interesse oder Besorgnis.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.44
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.24
+- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv
 - Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
-- Abzug: dialog −1 (Code-Prüfung): Slang in 8 von 16 Zeilen – wirkt aufgesetzt
 
 *— schulhof —*
-**Erzähler** (neutral): Anna hat Lenas peinlichste Momente veröffentlicht – und Nex weiß warum.  
-**Nex** (wütend): Digga, Anna! Was zum Teufel ist das? Das ist so krass falsch!  
-**Can** (neutral): Bruder, hör zu. Lass uns erst mal reden.  
-**Kiki** (neutral): Anna schreibt doch immer über andere, nie über sich selbst.  
-**Nex** (wütend): Und? Das gibt ihr kein Recht, Lena so bloßzustellen!  
-**Can** (neutral): Anna hat letztens gesagt, sie fühlt sich unsichtbar.  
-**Kiki** (ironisch): Wild. Und jetzt macht sie sich sichtbar, indem sie andere runterzieht.  
+**Erzähler** (neutral): Ich schwöre, das ist nicht mein Notizbuch!  
+**Nex** (aufgeregt): Bruder, was ist das denn? Das sind ja Zukunfts-Vorhersagen!  
+**Robin** (aufgeregt): Warte, was? Das ist wild! Wie kann das sein?  
+**Kiki** (sarkastisch): Das ist ja mal ein schlechter Scherz.  
+**Nex** (wütend): Das ist nicht lustig! Wer macht so was?  
+**Robin** (nervoes): Ich hab gesehen, wie Lina ein kleines, blaues Notizbuch in deinen Spind geschmissen hat.  
+**Kiki** (neutral): Wer hätte schon Zugang zu deinem Spind?  
 *— klassenzimmer —*
-**Nex** (aufgeregt): Und dafür verletzt du Lena? Das ist so krass egoistisch!  
-**Can** (neutral): Safe. Aber ihr seht, dass das nicht funktioniert hat.  
-**Kiki** (neutral): Jetzt seid ihr beide unglücklich. Great job, Anna.  
-**Nex** (aufgeregt): Okay, hör zu, Anna. Du kriegst eine zweite Chance. Aber du musst ehrlich sein.  
-**Nex** (wütend): Anna, du hast Lena's Vertrauen missbraucht! Das ist nicht okay!  
-**Kiki** (ironisch): Digga, bitte. Lena, du hast doch auch schon über Anna gelacht.  
-**Can** (neutral): Bruder, Lena hat recht. Das hier ist öffentlich.  
-**Nex** (aufgeregt): Genau! Das ist ein Unterschied, Anna! Das ist gemein!  
-**Kiki** (neutral): Lena, du bist doch sonst auch nicht so sensibel.  
-**Can** (neutral): Chill mal, Leute. Wir sollten uns beruhigen.  
-**Erzähler** (neutral): Was würdet ihr tun, wenn euer bester Freund euch so verraten würde?  
+**Nex** (aufgeregt): Lina, was geht ab? Hast du was mit meinem Notizbuch gemacht?  
+**Robin** (nervoes): Zukunfts-Zeug, total genau!  
+**Kiki** (sarkastisch): Typisch, jemand muss immer wieder unnötigen Ärger machen.  
+**Nex** (wütend): Lina, sag die Wahrheit! Es geht um unsere Freundschaft!  
+**Nex** (wütend): Und du denkst, das ist okay? Wir hätten verletzt werden können!  
+**Robin** (aufgeregt): Ja, stell dir vor, wenn jemand verletzt worden wäre!  
+**Kiki** (neutral): Klar, und ich bin die Queen of England.  
+**Nex** (aufgeregt): Okay, okay. Lass uns tief durchatmen.  
+**Robin** (nervoes): Und was machen wir jetzt? Die Vorhersagen stimmen doch!  
+**Kiki** (neutral): Wir müssen die Vorhersagen überprüfen, bevor wir irgendwas unternehmen. Sonst riskieren wir noch mehr Chaos.  
+**Nex** (neutral): Du hast recht. Lina, du erklärst das den anderen, und wir checken die Vorhersagen.  
+**Kiki** (sarkastisch): Und ich dachte, ich hätte die dramatischste Katze im Block.  
+**Erzähler** (neutral): Und? Wärt ihr loyal genug gewesen?  
+**Nex** (wütend): Und warum hast du nicht einfach mit uns geredet?  
+**Robin** (aufgeregt): Aber wir sind doch ein Team! Wir hätten das zusammen durchstehen können.  
+**Kiki** (sarkastisch): Typisch, immer muss erst was Schlimmes passieren, bevor die Leute reden.  
+**Nex** (nervoes): Okay, Leute, beruhigt euch. Wir müssen jetzt zusammenhalten und das Problem lösen.  
+**Robin** (nervoes): Aber was, wenn die Vorhersagen echt sind? Was, wenn noch mehr passiert?  
 **Erzähler** (neutral): Was hättet ihr gemacht? Folg NEXUS für mehr Storys.  
 
-`9d79906630`
-## Lina, du bist die Nächste!
+`cdcd405700`
+## Kikis Handy-Horror
 
-*Idee:* Lina findet nachts eine mysteriöse App auf ihrem Handy, die Vorhersagen über ihre Mitschüler trifft, die sich alle bewahrheiten – bis eine Vorhersage ihr eigenes Geheimnis enthüllt.  
-*Genre:* Mystery · *Stimmung:* spannung · *223 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Kiki findet ein altes Handy in ihrem Rucksack mit Nachrichten, die beweisen, dass ihr Bruder mit ihrer Erzfeindin zusammen ist, doch es stellt sich heraus, dass das Handy ihrem Cousin gehört, der nur einen Witz machen wollte.  
+*Genre:* Missverständnis · *Stimmung:* lustig · *230 Wörter* · *Prüfung:* ok · *Fassung:* 2
 
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.55** / 10 → **verworfen**  
-Spannender Einstieg 5.0 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.5 · Natürliche jugendliche Dialoge 3.5 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 5.5  
-- Z. 8 (mittel, motiv): Das Motiv von Jonas ist unklar.
-- Z. 14 (leicht, logik): Jonas leugnet, obwohl er zuvor gestanden hat.
-- Z. 22 (leicht, dialog): Dieser Satz klingt nicht wie echter Slang von 16- bis 18-Jährigen.
-- Z. 2 (leicht, dialog): Ungewöhnlicher Slang für eine ernste Situation. Wirkt unnatürlich.
-- Z. 6 (leicht, dialog): Reagiert zu passiv auf die Anschuldigung. Jonas sollte sich wehren.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.02
-- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
-- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay ich“, „ich war s“, „es tut mir“
-- Abzug: dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort
-- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
-
-*— jugendzimmer —*
-**Erzähler** (neutral): Lina, du bist die Nächste.  
-**Nex** (aufgeregt): Digga, die hat's echt drauf! Stimmt das etwa?  
-**Jonas** (wuetend): Das ist kein Witz, Lina! Woher hast du die?  
-**Can** (neutral): Bruder, bleib cool. Das ist ernst.  
-**Nex** (aufgeregt): Okay, das ist creepy. Jonas, du checkst Apps, oder?  
-**Jonas** (nervoes): Ich? Warum ich?  
-**Can** (neutral): Safe. Jonas, sag die Wahrheit.  
-**Jonas** (traurig): Okay, okay! Ich war's. Ich hab die App gemacht, um dich zu erpressen, Lina.  
-**Nex** (wuetend): Bruder, das ist nicht cool. Erpressung ist kein Witz!  
-**Jonas** (traurig): Es tut mir leid. Ich wollte nicht, dass es so weit kommt.  
-**Jonas** (traurig): Ich lösche sie. Ich verspreche es.  
-**Can** (neutral): Und wir reden ab jetzt offen miteinander.  
-*— schulhof —*
-**Nex** (aufgeregt): Also, Lina, was weißt du über Jonas?  
-**Jonas** (wuetend): Das stimmt nicht! Ich war's nicht!  
-**Can** (neutral): Bruder, hör auf zu lügen.  
-**Jonas** (traurig): Okay, okay! Ich war's. Aber ich wollte nicht, dass es rauskommt.  
-**Nex** (wuetend): Das ist kein Grund, Lina zu erpressen!  
-**Jonas** (traurig): Ich weiß. Es tut mir leid.  
-**Jonas** (wuetend): Frag doch deinen besten Freund! Der weiß doch alles.  
-**Can** (neutral): Chill, Jonas. Das bringt nichts.  
-**Nex** (aufgeregt): Digga, Jonas, reiß dich zusammen! Du bist hier der Problemfall, nicht Can.  
-**Jonas** (wuetend): Ach, und Lina? Die ist unschuldig, oder was?  
-**Can** (neutral): Bruder, Jonas, es ist vorbei. Gib auf.  
-**Jonas** (traurig): Okay, okay. Ich gebe auf. Aber was jetzt?  
-**Nex** (aufgeregt): Jetzt löschst du die App und entschuldigst dich bei Lina.  
-**Jonas** (traurig): Ich entschuldige mich. Es tut mir leid, Lina.  
-**Jonas** (traurig): Ich verspreche es. Ich werde es nie wieder tun.  
-**Erzähler** (neutral): Was hättest du an NEX' Stelle getan? Folg NEXUS für mehr Storys.  
-
-`37bcf2aa24`
-## Hannahs geheimes Tanz-Training
-
-*Idee:* Lena ist eifersüchtig, weil ihre beste Freundin Hannah plötzlich viel Zeit mit ihrem neuen Kumpel Ben verbringt, doch sie findet heraus, dass Ben Hannah hilft, heimlich an einem Tanzwettbewerb teilzunehmen.  
-*Genre:* Eifersucht · *Stimmung:* emotional · *199 Wörter* · *Prüfung:* zu kurz: 199 Wörter, nötig mindestens 215 · *Fassung:* 1
-
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.44** / 10 → **verworfen**  
-Spannender Einstieg 3.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.0 · Interessanter Konflikt 5.5 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 5.0 · Keine Wiederholungen oder Füllsätze 6.0  
-*Code-Prüfung:* zu kurz: 199 Wörter, nötig mindestens 215  
-- Z. 1 (leicht, hook): Die Geschichte startet mit einer neutralen Beschreibung, die keine Spannung aufbaut.
-- Z. 8 (mittel, dialog): Der Dialog zwischen Jonas und Nex wirkt gezwungen und nicht natürlicherweise.
-- Z. 22 (schwer, figuren): Jonas' Verhalten erscheint unlogisch und nicht im Einklang mit seinem Charakter.
-- Z. 2 (None, None): None
-- Z. 3 (None, None): None
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.63
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.24
-- Abzug: figuren auf 5 gedeckelt (schwerer Mangel)
-- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv
-- Abzug: 1 Mangel/Mängel ohne wörtliches Zitat gestrichen
-- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
-
-*— schulhof —*
-**Erzähler** (neutral): Hannah verbringt plötzlich jede freie Minute mit Ben.  
-**Nex** (wuetend): Digga, was läuft da zwischen dir und Ben, Hannah?  
-**Jonas** (frech): Klar, was auch sonst? Sie ist doch verknallt.  
-**Kiki** (neutral): Cringe.  
-**Nex** (wuetend): Ich schwöre, wenn er dir was vorgespielt hat...  
-*— wohnzimmer —*
-**Nex** (traurig): Kiki, ich check das nicht. Was will Ben von Hannah?  
-**Kiki** (neutral): Vielleicht geht's um was anderes.  
-**Jonas** (frech): Oder du bist einfach nur eifersüchtig.  
-**Nex** (wuetend): Halt die Fresse, Jonas!  
-**Nex** (wuetend): Was macht ihr hier? Trainiert ihr etwa Tanzen?  
-**Nex** (traurig): Warum hast du mir das nicht gesagt?  
-**Nex** (neutral): Das würde ich nie tun.  
-**Jonas** (frech): Und ich dachte, ich krieg mal was zu lachen.  
-**Kiki** (neutral): Wild.  
-**Nex** (traurig): Aber warum hast du mir nicht einfach vertraut?  
-**Jonas** (frech): Oder Nex hat mal wieder alles falsch verstanden.  
-**Nex** (wuetend): Jonas, echt jetzt? Musst du immer alles schlimmer machen?  
-**Kiki** (neutral): Digga, bitte. Jonas ist einfach nur neidisch.  
-**Jonas** (wuetend): Neidisch? Auf wen? Auf diese Tanz-Sache?  
-**Nex** (nervoes): Hannah, ich will ja verstehen, aber ich fühl mich so... ausgeschlossen.  
-**Nex** (traurig): Ich weiß, aber es tut trotzdem weh.  
-**Jonas** (frech): Ach komm, Nex. Du bist doch sonst nicht so empfindlich.  
-**Kiki** (neutral): Jonas, du bist so ein Arsch.  
-**Nex** (aufgeregt): Hannah, wenn du beim Wettbewerb bist, dann bin ich auch dabei. Als deine Unterstützung. Deal?  
-**Nex** (neutral): Klar, Bruder. Was sind beste Freundinnen dafür da?  
-**Erzähler** (neutral): Wer hätte gedacht, dass Freundschaft und Tanz so gut zusammenpassen? Folg NEXUS für mehr Storys.  
-
-`dad3ed8389`
-## Tom, wer lügt denn hier?
-
-*Idee:* Lena bekommt anonyme Nachrichten, die behaupten, dass ihr bester Freund Tom heimlich für eine Casting-Show vorspricht – dabei ist er eigentlich extrem schüchtern und hat sogar Höhenangst. Als sie ihm schließlich konfrontiert, stellt sich heraus, dass er die Nachrichten selbst geschrieben hat, um sic  
-*Genre:* Missverständnis · *Stimmung:* drama · *280 Wörter* · *Prüfung:* ok · *Fassung:* 2
-
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.35** / 10 → **verworfen**  
-Spannender Einstieg 4.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.0 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 4.5 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 3.5 · Keine Wiederholungen oder Füllsätze 5.5  
-- Z. 7 (mittel, dialog): Die Aussagen der Figuren sind oft wiederholend und wenig nuanciert.
-- Z. 13 (mittel, figuren): Die Figuren handeln und reagieren oft emotional, ohne dass ihre Motivation klar wird.
-- Z. 27 (schwer, wendung): Die Auflösung des Konflikts ist enttäuschend und unlogisch.
-- Z. 2 (mittel, None): Der Dialog wirkt unnatürlich und aggressiv für den Anfang.
-- Z. 6 (schwer, None): Die Kombination aus Höhenangst und Casting-Show ist unlogisch und wird nicht erklärt.
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.41** / 10 → **verworfen**  
+Spannender Einstieg 4.5 · Logischer Handlungsablauf 4.5 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.5 · Natürliche jugendliche Dialoge 3.5 · Passende, überraschende Wendung 4.5 · Überzeugender Abschluss 3.0 · Keine Wiederholungen oder Füllsätze 3.5  
+- Z. 14 (mittel, dialog): Kiki fragt, warum sie über die Nachrichten lacht, obwohl sie wütend auf Jonas ist.
+- Z. 23 (mittel, dialog): Kiki fragt, warum Jonas ihr Handy nicht genommen hat, obwohl sie weiß, dass er es nicht getan hat.
+- Z. 24 (schwer, ende): Die Geschichte endet damit, dass Jonas von der ganzen Schule als Trottel wahrgenommen wird, ohne dass eine Lösung oder Wendung präsentiert wird.
+- Z. 2 (leicht, hook): Der Einstieg ist zu unspektakulär. 'Was ich gefunden habe!' ist kein starker Aufhänger.
+- Z. 4 (mittel, logik): Warum liegt ein Handy mit Nachrichten von Jonas und Lena in Kiki's Rucksack? Das ist unplausibel.
 - Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.71
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.0
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.12
+- Abzug: straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“
+- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „die ganze schule“
+- Abzug: dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen
+- Abzug: straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“
 
 *— schulhof —*
-**Erzähler** (neutral): Lena, dein bester Freund lügt dich an!  
-**Nex** (wütend): Tom, was soll der Mist mit den anonymen Nachrichten?  
-**Mia** (traurig): Ehrlich jetzt? Warum tust du das?  
-**Robin** (aufgeregt): Ich hab gestern Abend gesehen, wie du heimlich an deinem Handy getippt hast, Tom. Und heute Morgen lag diese Nachricht in Lenas Spind.  
-**Nex** (wütend): Nichts? Du bewerbst dich heimlich für 'Sing Star' und sagst, das war nichts?  
-**Mia** (traurig): Warum würdest du dich für eine Casting-Show bewerben, wenn du Höhenangst hast?  
-**Robin** (aufgeregt): Aber die Nachrichten waren doch klar!  
-**Nex** (wütend): Lass uns zu dir gehen, Bruder.  
+**Erzähler** (neutral): Kiki findet Nachrichten, die alles verändern.  
+**Kiki** (aufgeregt): Hey, schaut mal, was ich gefunden habe!  
+**Nex** (neutral): Was ist das, Kiki?  
+**Kiki** (wuetend): Ein Handy mit Nachrichten von Jonas und Lena. Die lachen über mich!  
+**Jonas** (wuetend): Was? Das ist doch gelogen!  
+**Kiki** (wuetend): Warum schreibt Lena dann "Jonas ist so ein Trottel"?  
+**Jonas** (neutral): Das ist nicht von mir. Max hat das Handy.  
+**Kiki** (aufgeregt): Max? Der ist doch nur ein Spinner.  
 *— jugendzimmer —*
-**Nex** (wütend): Also, Tom, was ist hier wirklich ab?  
-**Mia** (traurig): Dann sag uns, wer es war.  
-**Nex** (wütend): Was? Warum?  
-**Mia** (traurig): Das ist nicht fair, Tom.  
-**Nex** (traurig): Ich fass es nicht, dass du uns so hintergehst.  
-**Robin** (nervoes): Ohne Spaß jetzt? Du hast uns alle belogen?  
-**Nex** (wütend): Digga, das ist ja mal richtig daneben, Bruder.  
-**Mia** (traurig): Ich kann nicht glauben, dass du uns alle so verarscht hast.  
-**Robin** (aufgeregt): Aber... aber warum? Wir sind doch deine Freunde!  
-**Nex** (wütend): Angst? Wovor?  
-**Mia** (traurig): Das hätten wir nie getan, Tom.  
-**Robin** (aufgeregt): Klar, wir sind doch ein Team!  
-**Nex** (wütend): Aber du hast uns alle in den Dreck gezogen mit deinen Lügen.  
-**Mia** (traurig): Ich will wissen, warum du das getan hast.  
-**Nex** (wütend): Ja, wir reden. Aber erst mal musst du uns die Wahrheit sagen.  
-**Robin** (aufgeregt): Und wir finden einen Weg, das wieder hinzubiegen.  
-**Mia** (traurig): Aber versprich mir, dass so etwas nie wieder passiert.  
-**Nex** (wütend): Gut. Dann lass uns mal überlegen, wie wir das wieder geraderücken.  
-**Mia** (traurig): Das war ein Test? Das hättest du auch einfach fragen können.  
-**Nex** (wütend): Ja, und jetzt haben wir alle Zeit und Energie verschwendet.  
-**Robin** (aufgeregt): Aber jetzt wissen wir wenigstens, dass wir zusammenhalten.  
-**Mia** (traurig): Versprich mir, dass du so etwas nie wieder machst, Tom.  
-**Nex** (wütend): Gut, dann lassen wir das Thema erstmal ruhen.  
-**Erzähler** (neutral): Hättet ihr in so einer Situation genauso gehandelt? Folg NEXUS für mehr Storys.  
+**Kiki** (wuetend): Jonas, was soll das? Denkst du, ich merke das nicht?  
+**Jonas** (wuetend): Kiki, das ist nicht von mir. Max hat das Handy in deinen Rucksack gelegt.  
+**Kiki** (wuetend): Warum sollte er das tun?  
+**Jonas** (neutral): Weil er mich ärgern will. Immer wenn ich ihn aufziehe, macht er so einen Scheiß.  
+**Kiki** (neutral): Und warum lache ich dann drüber?  
+**Jonas** (neutral): Weißt du nicht mehr? Letzte Woche hast du ihm seinen Energy-Drink geklaut.  
+**Kiki** (neutral): Ach ja. Stimmt.  
+**Nex** (neutral): Leute, das ist doch nur ein Missverständnis.  
+**Kiki** (neutral): Ja, mach das. Und lass meinen Rucksack in Ruhe.  
+**Kiki** (neutral): Und warum steht da dann, dass Lena über mich lacht?  
+**Kiki** (neutral): Das ist nicht witzig, Max. Ich hab die Nachrichten schon gepostet.  
+**Jonas** (neutral): Und jetzt denkt die ganze Schule, ich bin ein Trottel.  
+**Nex** (neutral): Ja, die denken, du hast die Nachrichten geschrieben.  
+**Jonas** (neutral): Super. Danke, Max.  
+**Kiki** (wuetend): Und warum hast du dann mein Handy nicht einfach genommen?  
+**Jonas** (wuetend): Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!  
+**Kiki** (neutral): Vielleicht lernst du ja was daraus.  
+**Kiki** (neutral): Nächstes Mal lass meinen Rucksack aus deinen Streichen raus, Max.  
+**Erzähler** (neutral): Und die ganze Schule lacht über Jonas. Folg NEXUS für mehr Storys.  
 
-`a74bedca4f`
-## Wer macht Mias Hausaufgaben?
+`90d32e5e3e`
+## Wer hat Nex erpresst?
 
-*Idee:* Mia findet heraus, dass jemand heimlich alle ihre Hausaufgaben hochlädt und für sie abgibt, während sie denkt, sie würde sie selbst erledigen – doch der Täter ist ihr kleiner Bruder.  
-*Genre:* Geheimnis · *Stimmung:* emotional · *263 Wörter* · *Prüfung:* ok · *Fassung:* 2
+*Idee:* Lena findet einen USB-Stick mit einem geheimnisvollen Video von sich, das sie angeblich bei einem Diebstahl zeigt, und muss entscheiden, ob sie den Erpresser bezahlt oder sich der Sache stellt.  
+*Genre:* Moralische Entscheidung · *Stimmung:* spannung · *299 Wörter* · *Prüfung:* ok · *Fassung:* 1
 
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.06** / 10 → **ueberarbeiten**  
-Spannender Einstieg 5.0 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.5 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 5.5 · Keine Wiederholungen oder Füllsätze 6.0  
-- Z. 12 (mittel, logik): Es ist unklar, wie Mia herausgefunden hat, dass jemand ihre Hausaufgaben hochgeladen hat.
-- Z. 18 (leicht, dialog): Mias Antwort auf Nex' Versuch, Finn zu verteidigen, klingt zu aggressiv und passt nicht zu ihrem Charakter.
-- Z. 21 (mittel, figuren): Mias Antwort auf Leas Verteidigung von Finn klingt zu extrem und passt nicht zu ihrem Charakter.
-- Z. 1 (mittel, logik): Der erste Satz ist verwirrend und unnötig. Warum fallen ihre Noten, wenn ihre Hausaufgaben perfekt sind?
-- Z. 4 (leicht, dialog): Die Aussage ist klischeehaft und lieblos. Lea könnte etwas Konkreteres sagen.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.56
-
-*— jugendzimmer —*
-**Erzähler** (neutral): Mias Noten fallen, doch ihre Hausaufgaben sind immer perfekt – nur weiß sie nicht, warum.  
-**Nex** (nervoes): Mia, was ist los? Du siehst total gestresst aus.  
-**Mia** (traurig): Ich verstehe das nicht. Meine Hausaufgaben sind plötzlich immer perfekt, aber ich erinnere mich nicht, sie gemacht zu haben.  
-**Lea** (nervoes): Das ist... kompliziert.  
-*— wohnzimmer —*
-**Nex** (neutral): Finn, was machst du da? Dein Laptop ist an, obwohl du eigentlich schlafen solltest.  
-**Mia** (wuetend): Finn? Was hast du getan?  
-**Mia** (traurig): Aber Finn, das ist nicht in Ordnung. Ich muss das selbst schaffen.  
-**Lea** (neutral): Aber Mia, Finn hat es doch nur gut gemeint.  
-**Nex** (neutral): Mia, du musst mit deiner Lehrerin sprechen. Sie muss wissen, was passiert ist.  
-*— schulhof —*
-**Mia** (nervoes): Frau Meier, können wir reden? Es gibt ein Problem mit meinen Hausaufgaben.  
-**Mia** (traurig): Jemand hat meine Hausaufgaben ohne mein Wissen hochgeladen. Ich will nicht, dass man denkt, ich betrüge.  
-**Lea** (neutral): Und was ist mit deinen Noten?  
-**Mia** (traurig): Ich werde härter arbeiten müssen. Aber ich schaffe das.  
-**Nex** (neutral): Mia, du bist stark. Du packst das.  
-**Mia** (traurig): Danke, Nex. Und Finn... danke, dass du dir Sorgen gemacht hast. Aber ich muss das selbst tun.  
-**Lea** (aufgeregt): Finn, du bist so ein Held! Mia, du solltest ihm wirklich dankbar sein!  
-**Mia** (wuetend): Lea, das ist nicht lustig! Finn hat meine Arbeit gestohlen und als seine eigene ausgegeben.  
-**Nex** (nervoes): Mia, chill mal. Finn wollte doch nur helfen.  
-**Mia** (wuetend): Nex, das geht zu weit. Ich kann nicht so tun, als wäre nichts passiert.  
-**Lea** (neutral): Mia, du übertreibst. Finn hat doch nur versucht, ein guter Bruder zu sein.  
-**Mia** (wuetend): Ein guter Bruder? Er hat mein Vertrauen missbraucht!  
-**Nex** (neutral): Mia, du musst verstehen, dass Finn es aus Sorge getan hat.  
-**Erzähler** (neutral): Wer hat schon mal Hilfe bekommen, ohne es zu wissen? Folg NEXUS für mehr Storys.  
-
-`ebc3423dd8`
-## Superhelden-Chaos auf dem Schulhof
-
-*Idee:* Max verliert seinen Schulausweis und findet einen, auf dem "Superhelden-Status: aktiviert" steht – plötzlich halten alle ihn für einen Rettungshelden, bis sich herausstellt, dass der Ausweis einem Schulclown gehört.  
-*Genre:* Lustig und absurd · *Stimmung:* lustig · *254 Wörter* · *Prüfung:* ok · *Fassung:* 1
-
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.49** / 10 → **verworfen**  
-Spannender Einstieg 3.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.0 · Interessanter Konflikt 5.0 · Natürliche jugendliche Dialoge 5.5 · Passende, überraschende Wendung 4.5 · Überzeugender Abschluss 4.0 · Keine Wiederholungen oder Füllsätze 5.5  
-- Z. 1 (mittel, hook): Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.
-- Z. 10 (schwer, logik): Es wird nicht erklärt, warum Nex plötzlich als Superheld gilt, obwohl er keine Superkräfte zu haben scheint.
-- Z. 23 (mittel, figuren): Leas Verhalten ist unlogisch, da sie Nex' Bedenken ignoriert und ihre eigenen Hoffnungen über seine Wahrheit stellt.
-- Z. 1 (mittel, hook): Die Eröffnung ist generisch und wenig fesselnd. Es fehlt ein starker Aufhänger.
-- Z. 2 (leicht, dialog): Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.61
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37
-- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.94** / 10 → **verworfen**  
+Spannender Einstieg 4.5 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 5.0 · Natürliche jugendliche Dialoge 4.5 · Passende, überraschende Wendung 4.5 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 6.5  
+- Z. 15 (leicht, dialog): Nex' Reaktion auf Mias Geständnis erscheint übertrieben und passt nicht zu seinem Charakter.
+- Z. 23 (mittel, konflikt): Der Konflikt zwischen Nex und Mia wird zu schnell beigelegt und es fehlt eine richtige Auseinandersetzung.
+- Z. 1 (mittel, hook): Der Erzähler-Einstieg ist unpassend und wirkt aufgesetzt. Es ist ein billiger Versuch, einen 'coolen' Vibe zu erzeugen.
+- Z. 15 (mittel, dialog): Der Dialog ist unnatürlich und übertrieben. Nex' Reaktion wirkt unpassend und wenig glaubwürdig.
+- Z. 22 (leicht, konflikt): Der Konflikt ist zu schnell und oberflächlich. Die Vorwürfe werden ohne tiefergehende Auseinandersetzung ausgetauscht.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61
+- Abzug: 1 Mangel/Mängel ohne wörtliches Zitat gestrichen
 
 *— schulhof —*
-**Erzähler** (neutral): Alle halten mich für einen Superhelden – und ich hab keine Ahnung warum!  
-**Nex** (aufgeregt): Digga, was geht hier ab? Warum klatschen die alle?  
-**Lea** (aufgeregt): Nex, du bist der neue Schulheld! Krank!  
-**Robin** (nervoes): Warte, was? Seit wann bist du ein Held?  
-**Nex** (nervoes): Keine Ahnung, Bruder. Ich hab doch nur... hey, was ist das?  
-**Lea** (aufgeregt): Zeig mal deinen Ausweis, Nex! Wild!  
-**Nex** (neutral): Superhelden-Status: aktiviert? Was zum...?  
-**Robin** (nervoes): Ohne Spaß jetzt, Nex. Das ist nicht normal.  
-**Lea** (aufgeregt): Egal, du bist jetzt berühmt! Huzz!  
+**Erzähler** (neutral): Yo, wer hat mich bei einem Diebstahl gefilmt?  
+**Nex** (aufgeregt): Digga, das kann nicht sein! Wer hat das gedreht?  
+**Mia** (nervoes): Ich hab gesehen, wie Lea den USB-Stick in deinem Spind versteckt hat.  
+**Lea** (wütend): Ich? Never. Aber die Nachricht kam von jemandem, der dich kennt.  
+**Nex** (wütend): Was soll der Mist, Lea? Willst du mich erpressen?  
+**Mia** (nervoes): Nex, die fordern jetzt 500 Euro. Was machst du?  
+**Nex** (nervoes): Keine Ahnung, Bruder. Ich kann doch nicht einfach bezahlen!  
 *— klassenzimmer —*
-**Nex** (nervoes): Ich kann doch gar nicht fliegen oder so.  
-**Lea** (aufgeregt): Aber du hast die alte Frau gerettet! Komplett lost!  
-**Robin** (nervoes): Ich hab den Clown heute Morgen gesehen, wie er schnell um die Ecke gerannt ist.  
-**Nex** (aufgeregt): Der Ausweis sieht komisch aus, nicht wie ein normaler Schulausweis.  
-**Lea** (aufgeregt): Egal, du bist jetzt unser Held!  
-**Nex** (wuetend): Aber ich kann doch nichts!  
-**Robin** (nervoes): Vielleicht sollten wir den Clown fragen.  
-**Lea** (aufgeregt): Der Schulleiter kommt! Mach dich bereit, Nex!  
-**Nex** (nervoes): Ähm, danke...  
-*— schulhof —*
-**Lea** (aufgeregt): Was? Der Clown ist der echte Held?  
-**Robin** (nervoes): Oh nein, die Kaffeemaschine!  
-**Lea** (aufgeregt): Das ist die beste Story ever! Komplett wild!  
-**Nex** (nervoes): Ich muss das irgendwie klarstellen, bevor es noch schlimmer wird.  
-**Lea** (wuetend): Aber Nex, du kannst nicht einfach unsere Hoffnungen zerstören!  
-**Robin** (nervoes): Vielleicht sollten wir erst mal herausfinden, was auf dem Ausweis steht.  
-**Nex** (aufgeregt): Da steht nur "Superhelden-Status: aktiviert". Keine weiteren Infos.  
-**Lea** (aufgeregt): Vielleicht musst du eine Mission erfüllen, um deine Kräfte zu aktivieren!  
-**Robin** (nervoes): Oder es ist ein Code, den wir knacken müssen.  
-**Nex** (wuetend): Oder es ist einfach nur ein blöder Witz!  
-**Lea** (aufgeregt): Aber warum sollte jemand so einen Witz machen?  
-**Robin** (nervoes): Vielleicht ist es eine Art Geheimgesellschaft oder so.  
-**Nex** (neutral): Haha, das war knapp.  
-**Erzähler** (neutral): Was hättet ihr gemacht? Folg NEXUS für mehr Storys.  
+**Mia** (traurig): Nex, ich... ich muss dir was sagen. Ich habe das Video manipuliert.  
+**Nex** (aufgeregt): Was? Warum?  
+**Mia** (ruhig): Ich hab gesehen, wie Lea das Original aufgenommen hat. Sie wollte dich erpressen.  
+**Lea** (wütend): Mia, du bist so was von durchschaut!  
+**Nex** (mutig): Lea, das ist krank! Aber ich werd dich nicht erpressen, wie du's bei mir versucht hast.  
+**Lea** (wütend): Ach, und alle werden denken, du bist die Diebin!  
+**Nex** (mutig): Dann sag ich einfach die Wahrheit. Dass du versucht hast, mich zu erpressen.  
+**Nex** (aufgeregt): Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!  
+**Mia** (traurig): Ich wollte dich beschützen, Nex. Du weißt doch, wie Lea ist.  
+**Lea** (wütend): Ja, klar, Mia, du kleine Spionin! Wer hat dich überhaupt gebeten?  
+**Mia** (wütend): Niemand. Ich hab das einfach gemacht, weil es richtig war.  
+**Nex** (nervoes): Okay, okay, Leute. Lasst uns mal kurz chillen. Wir müssen das klären.  
+**Lea** (wütend): Chillen? Nex, du bist komplett am Rad! Ich zeig dich an!  
+**Mia** (aufgeregt): Lea, du hast angefangen! Du hast das Video gefälscht!  
+**Nex** (wütend): Und du, Mia, hast es noch schlimmer gemacht! Jetzt denken alle, ich bin eine Diebin!  
+**Mia** (traurig): Es tut mir leid, Nex. Ich wollte nur helfen.  
+**Lea** (wütend): Helfen? Du hast alles ruiniert, Mia!  
+**Nex** (mutig): Stopp! Lea, du hast versucht, mich zu erpressen. Mia, du hast gelogen.  
+**Mia** (traurig): Ich weiß. Aber ich konnte nicht zulassen, dass Lea dich erpresst.  
+**Lea** (wütend): Das ist doch alles nur deine Schuld, Mia!  
+**Nex** (nervoes): Okay, Leute, wir müssen das jetzt klären. Aber nicht so.  
+**Erzähler** (neutral): Wer würde in dieser Situation so handeln? Folg NEXUS für mehr Storys.  
 
-`b076bbf0c3`
-## Tagebuchgeheimnis – Wer lügt hier?
+`3d34fe3765`
+## Linas Geheimnisse – Wer lacht zuletzt?
 
-*Idee:* Linas Handy zeigt eine Nachricht von einem unbekannten Absender: "Weißt du, was dein Bruder in seinem Schließfach versteckt?" Sie entdeckt versteckte Schulhefte, doch als sie ihn damit konfrontiert, stellt sich heraus, dass es sein geheimes Tagebuch ist, in dem er über seinen Druck durch die Erwartu  
-*Genre:* Moralische Entscheidung · *Stimmung:* spannung · *272 Wörter* · *Prüfung:* ok · *Fassung:* 1
+*Idee:* Linas bester Freund Ben redet plötzlich nur noch mit der neuen Mitschülerin Emma, und Linas Tagebucheinträge über ihre Geheimnisse landen plötzlich auf Emmas Instagram - doch die Wahrheit ist, dass Ben die Einträge nur retuschiert hat, um Linas Aufmerksamkeit zu bekommen.  
+*Genre:* Eifersucht · *Stimmung:* drama · *216 Wörter* · *Prüfung:* ok · *Fassung:* 1
 
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.65** / 10 → **verworfen**  
-Spannender Einstieg 4.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.5 · Natürliche jugendliche Dialoge 4.5 · Passende, überraschende Wendung 3.5 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 5.5  
-- Z. 16 (mittel, figuren): Jonas' Motiv ist unklar und seine Begründung ist unfair.
-- Z. 22 (leicht, logik): Jonas' Argumentation ist schwach und unglaubwürdig.
-- Z. 32 (mittel, konflikt): Die Geschichte endet mit einer ungelösten Konfliktsituation.
-- Z. 2 (mittel, hook): Die Eröffnung ist zu generisch und wenig aufregend. 'Geheimnis' ist ein Klischee.
-- Z. 16 (mittel, figuren): Jonas' Aussage ist unnötig gemein und ohne Kontext. Es wirkt wie ein billiger Versuch, ihn als Bösewicht darzustellen.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.05
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.24
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.66** / 10 → **verworfen**  
+Spannender Einstieg 5.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.5 · Natürliche jugendliche Dialoge 4.5 · Passende, überraschende Wendung 3.5 · Überzeugender Abschluss 3.0 · Keine Wiederholungen oder Füllsätze 6.0  
+- Z. 5 (mittel, dialog): Nex beschuldigt Robin, ohne Beweise zu haben.
+- Z. 11 (leicht, dialog): Nex' Dialoge sind oft sehr ähnlich und wiederholen sich.
+- Z. 19 (schwer, ende): Die Geschichte endet mit einer offenen Frage, was für eine unzufriedenstellende Auflösung ist.
+- Z. 2 (leicht, dialog): Der Slang wirkt unnatürlich und übertrieben. "Digga" passt nicht zum Ton der Geschichte.
+- Z. 4 (mittel, dialog): Der Dialog ist abrupt und unlogisch. Nex beschuldigt Robin ohne Beweise.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.51
 - Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
-- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“
-- Abzug: dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort
-- Abzug: straffheit −1 (Code-Prüfung): Floskel wiederholt: „was hast du“
+- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
 
 *— schulhof —*
-**Erzähler** (neutral): Nex, dein Bruder hat ein Geheimnis – und es ist nicht gut!  
-**Nex** (aufgeregt): Jonas, was hast du in seinem Schließfach gemacht?  
-**Jonas** (neutral): Ich? Nichts, Bruder. Warum fragst du?  
-**Nex** (wuetend): Digga, lüg mich nicht an! Ich hab die Hefte gesehen.  
-**Jonas** (neutral): Keine Ahnung, was du meinst.  
-**Can** (neutral): Nex, Jonas war der Letzte am Schließfach.  
-*— klassenzimmer —*
-**Nex** (nervoes): Can, du bist so ruhig. Weißt du was?  
-**Can** (neutral): Ich? Nein. Aber Jonas, du bist komisch.  
-**Jonas** (wuetend): Huzz, jetzt reicht’s! Nex, lass mich in Ruhe!  
-**Nex** (aufgeregt): Nein, Jonas! Was hast du mit den Heften gemacht?  
-**Can** (neutral): Nex, ich hab was in Jonas’ Rucksack gesehen.  
-**Jonas** (wuetend): Verdammt, Can, halt die Klappe!  
-**Can** (neutral): Die Tagebücher. Jonas hat sie gestohlen.  
-**Nex** (traurig): Jonas, warum? Was hast du getan?  
-**Nex** (aufgeregt): Jonas, gib sie zurück! Das sind die Gedanken meines Bruders!  
-**Jonas** (neutral): Warum? Dein Bruder ist ein Loser, Nex. Er hat’s nicht besser verdient.  
-**Nex** (wuetend): Du bist so ein Arsch, Jonas! Wie kannst du nur?  
-**Can** (neutral): Jonas, das ist nicht cool. Gib die Hefte zurück.  
-**Jonas** (wuetend): Huzz, Can, misch dich nicht ein! Das geht dich nichts an!  
-**Can** (neutral): Es geht uns alle etwas an, wenn jemand erpresst wird.  
-**Nex** (nervoes): Jonas, bitte. Mein Bruder braucht diese Hefte.  
-**Jonas** (neutral): Und ich brauche meine Noten. Das ist ein fairer Deal.  
-**Can** (neutral): Nex, wir müssen das melden. Das ist Erpressung.  
-**Jonas** (wuetend): Nein! Das könnt ihr nicht machen!  
-**Nex** (aufgeregt): Jonas, du hast keine Wahl. Gib die Hefte zurück!  
-**Jonas** (neutral): Okay, okay. Aber nur, weil du es bist, Nex.  
-**Can** (neutral): Das war die richtige Entscheidung, Jonas.  
-**Nex** (traurig): Danke, Jonas. Aber das bleibt unter uns, okay?  
-**Jonas** (neutral): Klar, Nex. Kein Wort zu niemandem.  
-**Can** (neutral): Nex, wir müssen trotzdem mit deinem Bruder reden.  
-**Nex** (nervoes): Ich weiß, Can. Aber erst müssen wir Jonas vertrauen.  
-**Jonas** (neutral): Ich schwöre, Nex. Ich werde nichts sagen.  
-**Erzähler** (neutral): Wird Jonas sich ändern oder weiter erpressen? Folg NEXUS für mehr Storys.  
-
-`8fc13bbba5`
-## TikTok-Terror: Wer hackt Lena?
-
-*Idee:* Lena entdeckt, dass ihr Bruder heimlich Videos von ihren peinlichen Momenten auf TikTok postet, doch als sie ihn konfrontiert, stellt sich heraus, dass jemand sein Passwort geknackt hat – und die Videos kommen alle von ihrem besten Freund.  
-*Genre:* Freundschaft · *Stimmung:* lustig · *208 Wörter* · *Prüfung:* zu kurz: 208 Wörter, nötig mindestens 215 · *Fassung:* 1
-
-*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.72** / 10 → **verworfen**  
-Spannender Einstieg 6.0 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 3.5 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 3.5 · Keine Wiederholungen oder Füllsätze 5.5  
-*Code-Prüfung:* zu kurz: 208 Wörter, nötig mindestens 215  
-- Z. 12 (mittel, dialog): Die Aussage von Nex an Paul ist unlogisch, da sie bereits zuvor Pauls Schuld angenommen hat.
-- Z. 18 (leicht, logik): Es ist unklar, warum Nex Paul befiehlt, die Videos zu löschen, anstatt es selbst zu tun.
-- Z. 21 (schwer, ende): Die Geschichte endet abrupt und es gibt keine Auflösung oder Pointe.
-- Z. 2 (mittel, figuren): Die Reaktion wirkt übertrieben und wenig glaubwürdig für eine TikTok-Story.
-- Z. 7 (leicht, dialog): Leas Kommentar ist irrelevant und lenkt von der eigentlichen Handlung ab. Es wirkt wie eine Füllung.
-- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.9
-- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.54
-- Abzug: dialog −1 (Code-Prüfung): Slang in 10 von 21 Zeilen – wirkt aufgesetzt
-- Abzug: 2 Mangel/Mängel ohne wörtliches Zitat gestrichen
-- Abzug: dialog −1 (Code-Prüfung): Slang in 10 von 21 Zeilen – wirkt aufgesetzt
-
-*— stadt —*
-**Erzähler** (neutral): Lena ist am Ende – ihr Bruder ist ein TikTok-Monster!  
-**Nex** (aufgeregt): Bruder, ich war das nicht! Mein Account ist gehackt!  
-**Kiki** (neutral): Cringe.  
-**Lea** (aufgeregt): Krank! Die Videos sind überall, Lena. Komplett lost!  
-**Nex** (wuetend): Ich schwöre, ich war's nicht! Jemand hat mein Passwort geknackt.  
-**Kiki** (neutral): Digga, nur Paul kennt dein Passwort.  
-**Lea** (aufgeregt): Wild! Ich hatte mal ähnliches Problem. Fast verloren meine Playlists!  
+**Erzähler** (neutral): Linas Tagebucheinträge sind plötzlich auf Emmas Instagram – und alle lachen!  
+**Nex** (wütend): Digga, wer hat meine Tagebücher geklaut?  
+**Robin** (aufgeregt): Die sind überall! Jeder lacht über dich.  
+**Nex** (wütend): Klar, und wer soll's sonst sein? Du hast sie ja gepostet!  
+**Nex** (wütend): Ruhe? Alle lachen über mich!  
 *— jugendzimmer —*
-**Nex** (nervoes): Paul? Warum sollte er das tun?  
-**Kiki** (neutral): Eifersucht. Er wollte deine Aufmerksamkeit.  
-**Lea** (aufgeregt): Nex, check deine Upload-Locations! Paul war zu den Zeiten am Park und am Schulhof.  
-**Nex** (wuetend): Paul, was hast du getan?  
-**Nex** (neutral): Paul löscht die Videos und entschuldigt sich öffentlich. Deal?  
-**Kiki** (neutral): Digga, bitte. Ihr macht das Drama größer als nötig.  
-**Lea** (aufgeregt): Nex, was hast du vor? Willst du Paul wirklich verzeihen?  
-**Nex** (wuetend): Paul, du hast mein Vertrauen missbraucht! Wie konnte ich nur so blind sein?  
-**Kiki** (neutral): Wild. Und jetzt? Wird das ein Happy End oder ein Drama?  
-**Lea** (aufgeregt): Nex, du musst etwas tun! Die Videos sind noch online!  
-**Nex** (nervoes): Paul, du löschst sofort alle Videos und sagst allen, dass es ein Missverständnis war.  
-**Nex** (neutral): Paul, du wirst beweisen müssen, dass du es ernst meinst. Keine zweite Chance.  
-**Kiki** (neutral): Cringe. Aber irgendwie sweet.  
-**Lea** (aufgeregt): Leute, das ist so krass! Ich kann es kaum glauben!  
-**Nex** (neutral): Klar, Lena. Das sind wir als Geschwister schuldig.  
-**Erzähler** (neutral): Wer hat schon mal so ein Drama erlebt? Folg NEXUS für mehr Storys.  
+**Nex** (nervös): Okay, wer war's? Wer hat meine Tagebücher gefälscht?  
+**Kiki** (neutral): Also, Ben, du hast doch immer gesagt, du kannst super gut Photoshop.  
+**Nex** (wütend): Ach nein? Dann erklär mal, warum die Einträge auf Emmas Instagram sind!  
+**Robin** (aufgeregt): Warte, du meinst, Ben hat das gemacht?  
+**Kiki** (neutral): Wild.  
+**Nex** (traurig): Ben, das war echt das Letzte. Ich will, dass du dich bei Emma und mir entschuldigst – und zwar richtig!  
+**Nex** (wütend): Wie konntest du nur? Das sind meine intimsten Gedanken!  
+**Robin** (nervös): Leute, bitte streitet euch nicht. Das bringt doch nichts.  
+**Kiki** (neutral): Typisch Ben. Immer der Klügste, aber nie der Hellste.  
+**Nex** (wütend): Du hast nicht nur mich verletzt, sondern auch Emma reingezogen!  
+**Robin** (aufgeregt): Das ist ja noch schlimmer! Du hast zwei Leute reingeritten!  
+**Nex** (traurig): Das sind wir nicht mehr, Ben. Nicht nach dem, was du gemacht hast.  
+**Kiki** (neutral): Viel Glück dabei. Du hast echt Mist gebaut.  
+**Robin** (nervös): Was sollen wir denn jetzt machen? Die ganze Schule hat die Posts gesehen.  
+**Nex** (entschlossen): Zuerst entschuldigt sich Ben bei Emma. Dann löscht er die Posts.  
+**Nex** (wütend): Und ich will, dass du dich bei allen entschuldigst, die über mich gelacht haben.  
+**Erzähler** (neutral): Und was macht Ben jetzt? Folg NEXUS für mehr Storys.  
+
+`c3cb690aa2`
+## Emmas geheimes Ich
+
+*Idee:* Lena findet heraus, dass ihre beste Freundin Emma heimlich Gedichte schreibt und diese unter einem Pseudonym auf Social Media postet, nachdem sie ein vertrauliches Gespräch belauscht.  
+*Genre:* Freundschaft · *Stimmung:* emotional · *256 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.59** / 10 → **verworfen**  
+Spannender Einstieg 5.5 · Logischer Handlungsablauf 4.0 · Nachvollziehbare Charakterentscheidungen 5.5 · Interessanter Konflikt 5.5 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 3.0 · Überzeugender Abschluss 3.0 · Keine Wiederholungen oder Füllsätze 6.5  
+- Z. 4 (mittel, konflikt): Jonas' Motiv für das Verraten von Emmas Geheimnis ist unklar.
+- Z. 14 (leicht, logik): Jonas' Argumentation ist schwach und unsinnig.
+- Z. 22 (schwer, ende): Das Ende ist zu abrupt und Jonas' Stimmungwechsel ist unglaubwürdig.
+- Z. 2 (mittel, dialog): Der Slang wirkt erzwungen und unnatürlich. "Digga" passt hier nicht.
+- Z. 4 (mittel, logik): Wie wusste Jonas, wer Lyrica ist? Das wird nicht erklärt.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37
+- Abzug: logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv
+
+*— schulhof —*
+**Erzähler** (neutral): Nex hat Emmas größtes Geheimnis entdeckt – und es ist nicht das, was sie dachte.  
+**Nex** (aufgeregt): Digga, Emma, du schreibst Gedichte, die Leute lieben.  
+**Nex** (nervoes): Ich hab zufällig dein Gespräch mitbelauscht. Warum erzählst du mir das nicht?  
+**Jonas** (wütend): Ich weiß, wer "Lyrica" ist, und ich werde es allen sagen.  
+**Nex** (wütend): Bruder, lass sie in Ruhe! Das ist ihr Geheimnis.  
+**Jonas** (frech): Ach, Nex, immer die Heldin. Aber mal sehen, wie lange du sie beschützen kannst.  
+*— jugendzimmer —*
+**Lea** (aufgeregt): Was geht ab, Leute? Habt ihr schon gehört? Jemand hat Andeutungen über "Lyrica" gemacht!  
+**Nex** (nervoes): Jonas fängt an, Gerüchte zu streuen. Wir müssen etwas tun.  
+**Nex** (mutig): Dann lass uns die Wahrheit sagen. Bevor Jonas es tut.  
+**Nex** (mutig): Ich werde Jonas' Plan durchkreuzen, indem ich die Wahrheit vor der ganzen Schule enthülle.  
+**Lea** (aufgeregt): Krank, Emma! "Lyrica" ist also du? Das ist ja wild!  
+**Jonas** (frech): Ja, und ich dachte schon, Nex würde ihr Geheimnis für immer hüten.  
+**Nex** (wütend): Hättest du nicht deine Klappe halten können, Jonas?  
+**Jonas** (frech): Warum sollte ich? Sie hat es doch verdient, bekannt zu sein.  
+**Lea** (aufgeregt): Aber Emma, die Leute lieben deine Gedichte! Das ist doch ein Kompliment!  
+**Nex** (nervoes): Lea, halt dich da raus. Das ist nicht nur ein Klatschthema.  
+**Jonas** (frech): Oh, Nex, immer so dramatisch. Es ist doch nur die Wahrheit.  
+**Nex** (mutig): Emma, du musst dich nicht verstecken. Deine Gedichte sind toll.  
+**Jonas** (frech): Ja, toll genug, dass ich sie allen zeigen wollte.  
+**Lea** (aufgeregt): Leute, das ist ja wie ein Drama! Wer hätte gedacht, dass "Lyrica" Emma ist?  
+**Nex** (mutig): Und wir sind stolz auf dich, Emma. Lass dich von Jonas nicht unterkriegen.  
+**Jonas** (frech): Na gut, Nex, du hast gewonnen. Aber ich dachte, es wäre ein Spaß.  
+**Erzähler** (neutral): Folg NEXUS für mehr Storys.  
+
+`eee5fa8c25`
+## Leon, der heimliche Händler?
+
+*Idee:* Lukas entdeckt, dass sein bester Freund Leon heimlich seine Notizen für den Mathetest verkauft, um sich ein neues Handy zu finanzieren, doch die Wahrheit ist anders als erwartet.  
+*Genre:* Verrat · *Stimmung:* drama · *281 Wörter* · *Prüfung:* ok · *Fassung:* 1
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.94** / 10 → **verworfen**  
+Spannender Einstieg 5.0 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 5.0 · Interessanter Konflikt 5.0 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 4.0 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 6.5  
+- Z. 11 (leicht, dialog): Die Frage ist unlogisch, da Nex bereits weiß, warum Leon die Notizen verkauft hat.
+- Z. 16 (mittel, konflikt): Der Konflikt zwischen Jonas und Lea wird nicht weiter vertieft und bleibt ungelöst.
+- Z. 22 (schwer, logik): Jonas' Motiv für sein Verhalten bleibt unklar und unlogisch.
+- Z. 2 (leicht, logik): Es ist unklar, warum Nex glaubt, Leon hätte ihm versprochen, Mathe sein Ding zu sein. Das ist eine unbegründete Annahme.
+- Z. 4 (mittel, figuren): Leas Reaktion ist übertrieben und unrealistisch für eine Situation, in der es um Notizen geht. Sie wirkt wie eine Karikatur.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.51
+
+*— schulhof —*
+**Erzähler** (neutral): Alter, Leon hat meine Mathe-Notizen verkauft – für ein neues Handy!  
+**Nex** (wuetend): Leon, du hast doch immer gesagt, Mathe sei dein Ding.  
+**Jonas** (aufgeregt): Bruder, ich hab's gesehen! Leon hat die Notizen an Max verkauft.  
+**Lea** (aufgeregt): Wild! Das muss die ganze Schule wissen.  
+**Nex** (wuetend): Leon, wie konntest du nur? Das ist Verrat!  
+**Jonas** (frech): Klar, Leon. Erzähl uns was von einer guten Tat.  
+*— klassenzimmer —*
+**Nex** (nervoes): Leon, du musst mir die Wahrheit sagen. Jetzt.  
+**Nex** (wuetend): Nein, Leon. Du hast mich vor der ganzen Klasse bloßgestellt. Jetzt rede!  
+**Jonas** (aufgeregt): Tim? Der Typ, der die Nachprüfung verpasst hat?  
+**Nex** (nervoes): Und was für einen Gefallen?  
+**Nex** (traurig): Leon, warum hast du mir das nicht einfach gesagt?  
+**Nex** (neutral): Leon, du bist ein Idiot. Aber ich verzeihe dir.  
+**Jonas** (frech): Und ich dachte, wir kriegen hier ein richtiges Drama.  
+**Lea** (aufgeregt): Krank! Und ich dachte, ich kriege endlich mal was richtig Wildes zu erzählen.  
+**Nex** (wuetend): Und was ist mit Jonas? Der hat die ganze Schule gegen dich aufgebracht!  
+**Jonas** (frech): Klar, Leon. Und ich bin der Weihnachtsmann.  
+**Lea** (aufgeregt): Leute, das ist ja noch krasser, als ich dachte! Erst verkauft er Notizen, und dann stellt sich raus, er ist ein heimlicher Samariter.  
+**Nex** (wuetend): Leon, du hättest wenigstens mit mir reden sollen. Ich bin dein bester Freund, verdammt!  
+**Jonas** (frech): Oder für einen kompletten Loser.  
+**Lea** (aufgeregt): Jonas, halt die Klappe! Das ist doch alles nicht so wild, wie du tust.  
+**Nex** (nervoes): Leon, ich verstehe, warum du das gemacht hast. Aber du hättest es mir sagen müssen.  
+**Jonas** (frech): Und ich wollte einfach nur sehen, wie du dich blamierst, Leon.  
+**Lea** (aufgeregt): Jonas, du bist so ein Arschloch! Immer musst du alles dramatischer machen, als es ist.  
+**Nex** (neutral): Leon, ich verzeihe dir. Aber versprich mir, dass du so etwas nie wieder ohne mich entscheidest.  
+**Erzähler** (neutral): Was würdest du tun, wenn dein bester Freund dich belügt, um dich zu schützen? Folg NEXUS für mehr Storys.  
+
+`72f6dcc3b6`
+## Rache oder Wahrheit?
+
+*Idee:* Lukas plant Rache an Ben, weil dieser sein Geheimnis über die geplatzte Bewerbung fürs Austauschprogramm an die ganze Klasse verriet – doch als Lukas Bens Notizen durchstöbert, findet er heraus, dass Ben selbst kurz davor steht, sein eigenes Geheimnis zu verlieren.  
+*Genre:* Rache · *Stimmung:* drama · *239 Wörter* · *Prüfung:* ok · *Fassung:* 2
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **4.77** / 10 → **verworfen**  
+Spannender Einstieg 3.0 · Logischer Handlungsablauf 5.0 · Nachvollziehbare Charakterentscheidungen 6.0 · Interessanter Konflikt 5.5 · Natürliche jugendliche Dialoge 4.0 · Passende, überraschende Wendung 4.5 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 6.5  
+- Z. 1 (mittel, hook): Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde
+- Z. 11 (leicht, logik): Dieser Satz ist zu allgemein und passt nicht zur Situation
+- Z. 14 (mittel, dialog): Dieser Satz klingt nicht wie eine echte 17-jährige Person
+- Z. 1 (mittel, hook): Die Eröffnung ist zu passiv und erklärt zu viel. Es fehlt ein visuell ansprechender Einstieg.
+- Z. 2 (leicht, figuren): Nex' Reaktion ist übertrieben und wirkt unnatürlich für den Kontext.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.22
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.32
+- Abzug: dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen
+- Abzug: dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen
+
+*— klassenzimmer —*
+**Erzähler** (neutral): Ben hat Lukas' Geheimnis ausgeplaudert – und jetzt bricht das Chaos aus!  
+**Nex** (aufgeregt): Wir finden das raus! Ich wette, da steckt mehr dahinter.  
+**Mia** (nervoes): Vielleicht hat Ben selbst Probleme. Er sah heute Morgen total gestresst aus.  
+**Can** (ruhig): Lukas, lass uns erst mit ihm reden. Vielleicht war es ein Fehler.  
+*— stadt —*
+**Nex** (aufgeregt): Warte, schau mal! Ben hat sein Handy fallen lassen. Da sind Nachrichten von seinem Vater.  
+**Mia** (traurig): Deine Noten sind eine Schande. Wenn du das Austauschprogramm nicht retten kannst, fliegst du raus!  
+**Can** (ruhig): Jetzt wissen wir, warum er dein Geheimnis verraten hat. Er stand unter Druck.  
+**Mia** (traurig): Er hatte Angst, Lukas. Sein Vater hat ihn bedroht.  
+**Nex** (aufgeregt): Okay, Leute, so lösen wir das. Lukas, du hilfst Ben mit den Noten, und Ben entschuldigt sich bei dir.  
+**Can** (ruhig): Das ist fair. Ihr helft euch gegenseitig.  
+**Mia** (traurig): Manchmal tun wir Dinge, die wir bereuen, weil wir keine andere Wahl sehen.  
+**Nex** (aufgeregt): Komm schon, Lukas! Zeig ihm, was in dir steckt. Ihr könnt das zusammen durchstehen.  
+**Mia** (traurig): Es geht doch um Freundschaft. Und die ist es wert, dafür zu kämpfen.  
+**Nex** (aufgeregt): Ich verstehe das, Lukas, aber Ben hat auch Mist gebaut. Vielleicht könnt ihr das klären.  
+**Mia** (traurig): Lukas, wenn du ihm hilfst, zeigst du, dass du größer bist als er. Das ist echt stark.  
+**Can** (ruhig): Du musst ihm nicht vertrauen. Aber gib ihm eine Chance, es wieder gutzumachen.  
+**Mia** (traurig): Denk daran, wie du dich gefühlt hast, als dein Geheimnis rauskam. Willst du, dass Ben das durchmacht?  
+**Erzähler** (neutral): Manchmal ist die Wahrheit komplizierter, als wir denken. Folg NEXUS für mehr Storys.  
+
+`a5d2e8d8cb`
+## Mia, wer bist du wirklich?
+
+*Idee:* Mia findet mysteriöse, alte Fotos von sich in Orten, die sie nie besucht hat, und entdeckt, dass sie eine verlorene Zwillingsschwester hat, die ihre Identität übernommen hat.  
+*Genre:* Mystery · *Stimmung:* spannung · *285 Wörter* · *Prüfung:* ok · *Fassung:* 2
+
+*Bewertung (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf):* **5.67** / 10 → **ueberarbeiten**  
+Spannender Einstieg 6.0 · Logischer Handlungsablauf 6.5 · Nachvollziehbare Charakterentscheidungen 6.0 · Interessanter Konflikt 6.0 · Natürliche jugendliche Dialoge 5.0 · Passende, überraschende Wendung 5.0 · Überzeugender Abschluss 4.5 · Keine Wiederholungen oder Füllsätze 6.0  
+- Z. 14 (mittel, dialog): Die Emotion wird nicht authentisch vermittelt.
+- Z. 25 (mittel, motiv): Das Motiv wird erst spät und plump offenbart.
+- Z. 33 (leicht, ende): Die letzte Zeile fühlt sich aufgesetzt an und passt nicht zur Geschichte.
+- Z. 2 (leicht, logik): Die Aufregung wirkt übertrieben, da es sich um alte Fotos handelt. Warum ist Mia so aufgeregt, sie zu zeigen?
+- Z. 4 (leicht, dialog): Die Aussage wirkt abrupt und wenig natürlich. Ein wenig mehr Aufbau wäre besser.
+- Abzug: Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.54
+- Abzug: Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.8
+
+*— jugendzimmer —*
+**Erzähler** (neutral): Mia, du warst in Paris – und ich nicht?  
+**Mia** (aufgeregt): Nex, schau mal! Hier sind Fotos von mir in Paris.  
+**Nex** (neutral): Alter, die sind ja echt alt. Warst du da nicht mit deiner Familie?  
+**Mia** (nervoes): Nein, ich war noch nie in Paris. Die sind von mir – aber nicht von mir.  
+**Jonas** (neutral): Wo hast du die her?  
+**Mia** (nervoes): Sie lagen in meinem Schrank. Aber ich hab sie nicht hingelegt.  
+**Jonas** (neutral): Vielleicht hat sie jemand reingelegt.  
+**Mia** (wuetend): Wer sollte so was machen?  
+**Nex** (neutral): Bruder, lass uns das rausfinden.  
+*— hochhaus —*
+**Mia** (neutral): Schaut mal, hier ist noch eins. In Barcelona.  
+**Jonas** (nervoes): Wow, krass.  
+**Nex** (neutral): Jonas, du bist plötzlich so still.  
+**Jonas** (neutral): Ich? Ich find das nur seltsam.  
+**Mia** (traurig): Ich fühle mich, als würde ich mich nicht mehr kennen.  
+**Nex** (wuetend): Das ist doch Quatsch! Mia, du bist du.  
+**Jonas** (nervoes): Vielleicht... vielleicht hast du die Fotos selbst gemacht und vergessen.  
+**Mia** (wuetend): Das wäre doch gelogen!  
+**Nex** (neutral): Digga, Jonas, was ist los? Du benimmst dich komisch.  
+**Jonas** (nervoes): Ich... ich weiß nicht, was du meinst.  
+**Mia** (traurig): Ich will die Wahrheit wissen.  
+**Jonas** (nervoes): Okay, okay. Ich... ich war das.  
+**Nex** (wuetend): Was?!  
+**Jonas** (traurig): Ich hab die Fotos manipuliert. Ich wollte, dass du auf mich hörst, Mia.  
+**Mia** (traurig): Warum?  
+**Jonas** (traurig): Ich bin eifersüchtig. Immer seid ihr beide zusammen, und ich steh daneben. Ich dachte, wenn du denkst, dass etwas nicht stimmt, würdest du dich mehr auf mich verlassen.  
+**Mia** (traurig): Das hätte nicht nötig gewesen.  
+**Jonas** (traurig): Ich weiß. Es tut mir leid. Ich wollte dich nicht verletzen.  
+**Nex** (neutral): Digga, das war nicht cool. Aber wir können darüber reden.  
+**Mia** (neutral): Ich bin verletzt, Jonas. Aber ich verstehe, warum du das gemacht hast.  
+**Jonas** (traurig): Es tut mir wirklich leid. Ich werde das wieder gutmachen.  
+**Nex** (neutral): Nächstes Mal kommst du einfach zu uns und redest.  
+**Mia** (neutral): Ja, das wäre besser gewesen.  
+**Erzähler** (neutral): Manchmal braucht es Mut, die Wahrheit zu sagen – und die Kraft, sie zu verzeihen. Folg NEXUS für mehr Storys.  
 
 ## Ältere, ungeprüfte Drehbücher (werden nicht produziert)
 
+- `fdb4025aee` Die leere Kiste
 - `4cc89de2ce` Wer hat Lea betrogen?
 - `b6f0cf953f` Wer schreibt mir zu?
-- `fdb4025aee` Die leere Kiste

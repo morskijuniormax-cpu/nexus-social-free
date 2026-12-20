@@ -1,0 +1,912 @@
+{
+ "saetze": [
+  "Kiki findet Nachrichten, die alles verändern.",
+  "Hey, schaut mal, was ich gefunden habe!",
+  "Was ist das, Kiki?",
+  "Ein Handy mit Nachrichten von Jonas und Lena. Die lachen über mich!",
+  "Was? Das ist doch gelogen!",
+  "Warum schreibt Lena dann \"Jonas ist so ein Trottel\"?",
+  "Das ist nicht von mir. Max hat das Handy.",
+  "Max? Der ist doch nur ein Spinner.",
+  "Jonas, was soll das? Denkst du, ich merke das nicht?",
+  "Kiki, das ist nicht von mir. Max hat das Handy in deinen Rucksack gelegt.",
+  "Warum sollte er das tun?",
+  "Weil er mich ärgern will. Immer wenn ich ihn aufziehe, macht er so einen Scheiß.",
+  "Und warum lache ich dann drüber?",
+  "Weißt du nicht mehr? Letzte Woche hast du ihm seinen Energy-Drink geklaut.",
+  "Ach ja. Stimmt.",
+  "Leute, das ist doch nur ein Missverständnis.",
+  "Ja, mach das. Und lass meinen Rucksack in Ruhe.",
+  "Und warum steht da dann, dass Lena über mich lacht?",
+  "Das ist nicht witzig, Max. Ich hab die Nachrichten schon gepostet.",
+  "Und jetzt denkt die ganze Schule, ich bin ein Trottel.",
+  "Ja, die denken, du hast die Nachrichten geschrieben.",
+  "Super. Danke, Max.",
+  "Und warum hast du dann mein Handy nicht einfach genommen?",
+  "Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!",
+  "Vielleicht lernst du ja was daraus.",
+  "Nächstes Mal lass meinen Rucksack aus deinen Streichen raus, Max.",
+  "Und die ganze Schule lacht über Jonas. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "kiki",
+  "jonas",
+  "kiki",
+  "jonas",
+  "kiki",
+  "kiki",
+  "jonas",
+  "kiki",
+  "jonas",
+  "kiki",
+  "jonas",
+  "kiki",
+  "nex",
+  "kiki",
+  "kiki",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "kiki",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Handy",
+  "Nachrichten",
+  "Witz",
+  "Jonas",
+  "Lena",
+  "Kiki",
+  "Max"
+ ],
+ "hashtags": [
+  "#missverstaendnis",
+  "#witz",
+  "#handy",
+  "#jonglaern",
+  "#lena",
+  "#kiki",
+  "#max"
+ ],
+ "titel": "Kikis Handy-Horror",
+ "stimmung": "lustig",
+ "beschreibung": "Kiki findet ein Handy mit Nachrichten, die beweisen, dass Jonas mit ihrer Erzfeindin Lena lacht. Doch dann stellt sich heraus, dass das Handy ihrem Cousin Max gehört, der nur einen Witz machen wollte.",
+ "pruef_fehler": [],
+ "woerter": 230,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "jonas"
+ ],
+ "idee": "Kiki findet ein altes Handy in ihrem Rucksack mit Nachrichten, die beweisen, dass ihr Bruder mit ihrer Erzfeindin zusammen ist, doch es stellt sich heraus, dass das Handy ihrem Cousin gehört, der nur einen Witz machen wollte.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Kikis Cousin Max hat das Handy absichtlich in ihren Rucksack gelegt, um einen Witz zu machen und Jonas zu ärgern.\n\nMOTIVE:\n- Kiki: Will beweisen, dass Jonas und ihre Erzfeindin Lena hinter ihrem Rücken lachen. Verbirgt ihre Verletzlichkeit.\n- Jonas: Will Kiki ärgern und seine Überlegenheit zeigen. Verbirgt seine Angst vor Max' Streichen.\n- Max: Will einen Witz machen und Jonas ärgern. Verbirgt seinen Plan nicht, weil alle denken, er sei nur ein Spinner.\n\nHOOK: \"Kiki findet Nachrichten, die alles verändern.\"\n\nKONFLIKT: Kiki will Jonas' Verrat beweisen, Jonas will Kiki demütigen, Max will Spaß haben.\n\nHINWEISE:\n- Kiki: \"Wer benutzt denn noch blaue Holo-Deko?\" (Max hat das Handy)\n- Jonas: \"Das ist doch nur ein Witz, Kiki.\" (Es ist wirklich ein Witz)\n\nFALSCHE_FAEHRTE: Kiki verdächtigt zuerst Jonas, weil sie denkt, er würde mit ihrer Erzfeindin Lena lachen.\n\nESKALATION: Kiki stellt Jonas zur Rede, postet die Nachrichten online, die ganze Schule lacht über Jonas.\n\nWENDUNG: Max kommt lachend dazu und gesteht, dass er das Handy in Kikis Rucksack gelegt hat.\n\nAUFLOESUNG: \"Max: 'Das war nur ein Witz, Kiki. Ich wollte Jonas ärgern, nicht dich.'\"\n\nENDE: Kiki rollt mit den Augen und sagt: \"Nächstes Mal lass meinen Rucksack aus deinen Streichen raus, Max.\" Jonas atmet erleichtert auf, aber die ganze Schule denkt jetzt, er sei ein Trottel.\n\nSTIMMUNG: lustig\n\nORTE: schulhof, jugendzimmer",
+ "id": "cdcd405700",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Max, wer benutzt denn noch blaue Holo-Deko?",
+     "kriterium": "dialog",
+     "problem": "Die Frage nach Max ist unklar, da Max vorher nicht erwähnt wurde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "NEX, halt dich da raus. Das geht dich nichts an.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Aussage ist ungerechtfertigt, da Nex versucht, den Konflikt zu lösen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Max, du bist so ein Idiot. Jetzt denken alle, ich bin ein Trottel.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Jonas Max beschuldigt, da Max vorher nicht erwähnt wurde.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki findet Nachrichten, die Jonas und Lena belasten.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki findet Nachrichten, die Jonas und Lena belasten. Kiki ist wütend und denkt, Jonas und Lena lachen über sie. Jonas und Kiki streiten sich, bis Nex eingreift und das Missverständnis aufklärt.",
+   "anweisungen": [
+    "Kläre die Identität von Max und seine Verbindung zu den anderen Figuren auf.",
+    "Begründe Jonas' Verhalten und seine Anschuldigungen gegen Max.",
+    "Entwickle den Konflikt zwischen Jonas und Kiki weiter, um ihn packender zu gestalten.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+    "Streiche überflüssige Dialogzeilen, um die Straffheit der Geschichte zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 293.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 4
+   },
+   "gesamt": 5.22,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist doch“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, schaut mal, was ich gefunden hab!",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' ist hier überflüssig und wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Das ist doch nur ein Witz, Kiki.",
+     "Kriterium": "dialog",
+     "problem": "Jonas' Reaktion wirkt unpassend. Nach so einer Anschuldigung sollte er sich eher verteidigen oder verärgert reagieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Und warum liegt das dann in meinem Rucksack?",
+     "Kriterium": "logik",
+     "problem": "Die Frage ist zwar berechtigt, aber die Erklärung (Max' Streich) kommt zu abrupt und ohne Vorbereitung. Es fehlt eine plausible Motivation für Max, das Handy dort zu platzieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Leute, beruhigt euch. Das ist doch nur ein Missverständnis.",
+     "Kriterium": "figuren",
+     "problem": "Nex' Intervention wirkt aufgesetzt und unpassend. Er wird ohne erkennbaren Grund zum Friedensstifter ernannt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Max, du bist so ein Idiot. Jetzt denken alle, ich bin ein Trottel.",
+     "Kriterium": "dialog",
+     "problem": "Jonas' Reaktion auf Max' Streich ist überzogen und wenig glaubwürdig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Seht ihr, das ist doch schon besser.",
+     "Kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und dient nur dazu, die Handlung zu kommentieren, anstatt sie voranzutreiben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Und die ganze Schule denkt, Jonas sei ein Trottel.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und lässt den Zuschauer mit einer unbeantworteten Frage zurück. Warum denkt die Schule, Jonas sei ein Trottel? Es fehlt eine Auflösung dieses Konflikts.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki findet ein Handy mit Nachrichten, die sie beleidigen sollen, und beschuldigt Jonas.",
+    "wer_ist_verantwortlich": "Max hat die Nachrichten geschrieben und sie in Kiki's Rucksack versteckt.",
+    "motiv": "Max wollte Kiki einen Streich spielen.",
+    "wendung": "Es stellt sich heraus, dass Max der Urheber der Nachrichten ist, nicht Jonas.",
+    "offene_fragen": [
+     "Warum hat Max das Handy in Kiki's Rucksack versteckt?",
+     "Warum denkt die Schule, Jonas sei ein Trottel?"
+    ]
+   },
+   "zusammenfassung": "Kiki findet Nachrichten auf einem Handy, die darauf hindeuten, dass Jonas und Lena sie verhöhnen. Es stellt sich heraus, dass Max die Nachrichten geschrieben hat, um Kiki einen Streich zu spielen, und das Handy in Kiki's Rucksack versteckt hat. Nach anfänglichem Zorn und Missverständnissen klären die Freunde die Situation, wobei Jonas' Ruf in der Schule beschädigt wird.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Formulierung, die zum Charakter von Kiki passt. Zum Beispiel: 'Hey, schaut mal, was ich gefunden habe!'",
+    "Zeile 5: Überarbeite Jonas' Reaktion. Er sollte sich verteidigen oder verärgert reagieren, anstatt sofort einen Witz zu machen.",
+    "Zeile 14: Füge eine Szene hinzu, die Max' Motivation für das Verstecken des Handys im Rucksack erklärt. Zum Beispiel, dass er Kiki ärgern wollte, weil sie ihm etwas weggenommen hat.",
+    "Zeile 17: Lass Nex' Intervention subtiler sein. Er könnte einfach nur beobachten und die Situation kommentieren, ohne aktiv zu vermitteln.",
+    "Zeile 21: Reduziere Jonas' Reaktion auf Max' Streich. Ein kurzes, genervtes Kommentar wäre angemessener.",
+    "Zeile 26: Entferne diese Zeile. Die Handlung sollte sich selbst erklären.",
+    "Zeile 28: Füge eine kurze Szene hinzu, die erklärt, warum die Schule denkt, Jonas sei ein Trottel. Das könnte ein kurzer Rückblitz oder ein Kommentar von Nex sein."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 541.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „die ganze schule“",
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“, „die ganze schule“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 14,
+     "zitat": "Und warum lache ich dann drüber?",
+     "kriterium": "dialog",
+     "problem": "Kiki fragt, warum sie über die Nachrichten lacht, obwohl sie wütend auf Jonas ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Und warum hast du dann mein Handy nicht einfach genommen?",
+     "kriterium": "dialog",
+     "problem": "Kiki fragt, warum Jonas ihr Handy nicht genommen hat, obwohl sie weiß, dass er es nicht getan hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet damit, dass Jonas von der ganzen Schule als Trottel wahrgenommen wird, ohne dass eine Lösung oder Wendung präsentiert wird.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki findet Nachrichten, die Jonas und Lena über sie lachen lassen.",
+    "wer_ist_verantwortlich": "Max",
+    "motiv": "Rache an Jonas",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki findet Nachrichten auf einem Handy, die Jonas und Lena über sie lachen lassen. Jonas streitet ab, dass er die Nachrichten geschrieben hat, und Max wird als Schuldiger identifiziert. Kiki postet die Nachrichten und Jonas wird von der ganzen Schule als Trottel wahrgenommen.",
+   "anweisungen": [
+    "Entscheide, wer wirklich für die Nachrichten verantwortlich ist und bringe das im Drehbuch klar zum Ausdruck.",
+    "Entwickle eine überraschende Wendung, um die Geschichte interessanter zu gestalten.",
+    "Stelle sicher, dass die Dialoge und Handlungen der Figuren logisch und nachvollziehbar sind.",
+    "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, die nachwirkt und die Geschichte abschließt.",
+    "Entscheide, ob die Geschichte mit dem Kanal-Outro endet oder ob es eine andere Möglichkeit gibt, die Geschichte zu beenden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 310.1
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 3
+   },
+   "gesamt": 4.12,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „die ganze schule“",
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“, „die ganze schule“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Hey, schaut mal, was ich gefunden habe!",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist zu unspektakulär. 'Was ich gefunden habe!' ist kein starker Aufhänger.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ein Handy mit Nachrichten von Jonas und Lena.",
+     "kriterium": "logik",
+     "problem": "Warum liegt ein Handy mit Nachrichten von Jonas und Lena in Kiki's Rucksack? Das ist unplausibel.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Warum schreibt Lena dann \"Jonas ist so ein Trottel\"?",
+     "kriterium": "figuren",
+     "problem": "Lena taucht ohne Vorwarnung auf und ihre Aussage ist ohne Kontext unlogisch. Warum sollte sie das schreiben?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Und warum lache ich dann drüber?",
+     "kriterium": "dialog",
+     "problem": "Dieser Dialog ist unnatürlich und wirkt erzwungen. Kiki stellt eine Frage, die sie selbst beantwortet.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Leute, das ist doch nur ein Missverständnis.",
+     "kriterium": "straffheit",
+     "problem": "Nex taucht ohne Vorwarnung auf und unterbricht den Dialog. Seine Aussage ist unnötig und trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Ich hab die Nachrichten schon gepostet.",
+     "kriterium": "logik",
+     "problem": "Warum postet Kiki Nachrichten, von denen sie weiß, dass sie nicht echt sind? Das ist unlogisch und widerspricht ihrem Charakter.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Jetzt denkt die ganze Schule, ich bin ein Trottel!",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unbefriedigend. Es gibt keine Auflösung des Konflikts und die Geschichte endet abrupt mit einem negativen Ergebnis für Jonas.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki findet ein Handy mit Nachrichten, die sie in Verlegenheit bringen, und die Nachrichten werden in den sozialen Medien geteilt.",
+    "wer_ist_verantwortlich": "Max hat das Handy in Kiki's Rucksack gelegt und die Nachrichten manipuliert, um Jonas zu ärgern.",
+    "motiv": "Max will Jonas ärgern, indem er ihn in Verlegenheit bringt.",
+    "wendung": "Die Wendung ist, dass Max die Nachrichten manipuliert hat, um Jonas zu ärgern, und nicht Jonas selbst die Nachrichten geschrieben hat.",
+    "offene_fragen": [
+     "Warum hat Lena über Kiki gelacht?",
+     "Was genau hat Kiki Lena geschrieben, dass Lena darüber lachen sollte?",
+     "Warum hat Kiki die Nachrichten gepostet, wenn sie wusste, dass sie von Max stammen?"
+    ]
+   },
+   "zusammenfassung": "Kiki findet Nachrichten auf einem Handy, die darauf hindeuten, dass Jonas und Lena über sie spotten. Jonas behauptet, Max habe das Handy manipuliert und in Kiki's Rucksack gelegt, um ihn zu ärgern. Die Situation eskaliert, als sich herausstellt, dass auch Lena über Kiki gelacht hat, und die ganze Schule nun über Jonas spotten, nachdem er die Nachrichten gepostet hat.",
+   "anweisungen": [
+    "Zeile 4: Überdenken Sie, warum sich das Handy in Kiki's Rucksack befindet. Eine plausiblere Erklärung ist erforderlich.",
+    "Zeile 6: Entfernen Sie Lenas Aussage oder geben Sie einen Kontext, warum sie das geschrieben haben könnte.",
+    "Zeile 13: Überarbeiten Sie den Dialog, um ihn natürlicher und weniger erzwungen klingen zu lassen. Vermeiden Sie, dass Kiki ihre eigenen Fragen beantwortet.",
+    "Zeile 16: Entfernen Sie Nex's unerwarteten Auftritt. Lassen Sie die Charaktere den Konflikt selbst lösen.",
+    "Zeile 19: Löschen Sie diese Zeile. Kiki sollte die Nachrichten nicht posten, wenn sie weiß, dass sie gefälscht sind.",
+    "Zeile 24: Überarbeiten Sie das Ende, um eine positive oder zumindest weniger negative Auflösung für Jonas zu schaffen. Zeigen Sie, wie er mit der Situation umgeht oder wie der Konflikt gelöst wird.",
+    "Zeile 2: Ersetzen Sie den unspektakulären Einstieg durch einen spannenderen Aufhänger, der die Aufmerksamkeit des Zuschauers sofort fesselt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 544.3
+  }
+ ],
+ "dauer_s": 1540.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 140.8,
+  "plan_s": 318.3,
+  "dialog_s": 415.7,
+  "lektorat_s": 382.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 890.0,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 3.5,
+   "wendung": 4.5,
+   "ende": 3.0,
+   "straffheit": 3.5
+  },
+  "gesamt": 4.41,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 4.71,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „die ganze schule“",
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist nicht“, „die ganze schule“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 14,
+      "zitat": "Und warum lache ich dann drüber?",
+      "kriterium": "dialog",
+      "problem": "Kiki fragt, warum sie über die Nachrichten lacht, obwohl sie wütend auf Jonas ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Und warum hast du dann mein Handy nicht einfach genommen?",
+      "kriterium": "dialog",
+      "problem": "Kiki fragt, warum Jonas ihr Handy nicht genommen hat, obwohl sie weiß, dass er es nicht getan hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet damit, dass Jonas von der ganzen Schule als Trottel wahrgenommen wird, ohne dass eine Lösung oder Wendung präsentiert wird.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki findet Nachrichten, die Jonas und Lena über sie lachen lassen.",
+     "wer_ist_verantwortlich": "Max",
+     "motiv": "Rache an Jonas",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Kiki findet Nachrichten auf einem Handy, die Jonas und Lena über sie lachen lassen. Jonas streitet ab, dass er die Nachrichten geschrieben hat, und Max wird als Schuldiger identifiziert. Kiki postet die Nachrichten und Jonas wird von der ganzen Schule als Trottel wahrgenommen.",
+    "anweisungen": [
+     "Entscheide, wer wirklich für die Nachrichten verantwortlich ist und bringe das im Drehbuch klar zum Ausdruck.",
+     "Entwickle eine überraschende Wendung, um die Geschichte interessanter zu gestalten.",
+     "Stelle sicher, dass die Dialoge und Handlungen der Figuren logisch und nachvollziehbar sind.",
+     "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, die nachwirkt und die Geschichte abschließt.",
+     "Entscheide, ob die Geschichte mit dem Kanal-Outro endet oder ob es eine andere Möglichkeit gibt, die Geschichte zu beenden."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 310.1
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 3
+    },
+    "gesamt": 4.12,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „die ganze schule“",
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist nicht“, „die ganze schule“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Hey, schaut mal, was ich gefunden habe!",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist zu unspektakulär. 'Was ich gefunden habe!' ist kein starker Aufhänger.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ein Handy mit Nachrichten von Jonas und Lena.",
+      "kriterium": "logik",
+      "problem": "Warum liegt ein Handy mit Nachrichten von Jonas und Lena in Kiki's Rucksack? Das ist unplausibel.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Warum schreibt Lena dann \"Jonas ist so ein Trottel\"?",
+      "kriterium": "figuren",
+      "problem": "Lena taucht ohne Vorwarnung auf und ihre Aussage ist ohne Kontext unlogisch. Warum sollte sie das schreiben?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Und warum lache ich dann drüber?",
+      "kriterium": "dialog",
+      "problem": "Dieser Dialog ist unnatürlich und wirkt erzwungen. Kiki stellt eine Frage, die sie selbst beantwortet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Leute, das ist doch nur ein Missverständnis.",
+      "kriterium": "straffheit",
+      "problem": "Nex taucht ohne Vorwarnung auf und unterbricht den Dialog. Seine Aussage ist unnötig und trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Ich hab die Nachrichten schon gepostet.",
+      "kriterium": "logik",
+      "problem": "Warum postet Kiki Nachrichten, von denen sie weiß, dass sie nicht echt sind? Das ist unlogisch und widerspricht ihrem Charakter.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Jetzt denkt die ganze Schule, ich bin ein Trottel!",
+      "kriterium": "ende",
+      "problem": "Das Ende ist unbefriedigend. Es gibt keine Auflösung des Konflikts und die Geschichte endet abrupt mit einem negativen Ergebnis für Jonas.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki findet ein Handy mit Nachrichten, die sie in Verlegenheit bringen, und die Nachrichten werden in den sozialen Medien geteilt.",
+     "wer_ist_verantwortlich": "Max hat das Handy in Kiki's Rucksack gelegt und die Nachrichten manipuliert, um Jonas zu ärgern.",
+     "motiv": "Max will Jonas ärgern, indem er ihn in Verlegenheit bringt.",
+     "wendung": "Die Wendung ist, dass Max die Nachrichten manipuliert hat, um Jonas zu ärgern, und nicht Jonas selbst die Nachrichten geschrieben hat.",
+     "offene_fragen": [
+      "Warum hat Lena über Kiki gelacht?",
+      "Was genau hat Kiki Lena geschrieben, dass Lena darüber lachen sollte?",
+      "Warum hat Kiki die Nachrichten gepostet, wenn sie wusste, dass sie von Max stammen?"
+     ]
+    },
+    "zusammenfassung": "Kiki findet Nachrichten auf einem Handy, die darauf hindeuten, dass Jonas und Lena über sie spotten. Jonas behauptet, Max habe das Handy manipuliert und in Kiki's Rucksack gelegt, um ihn zu ärgern. Die Situation eskaliert, als sich herausstellt, dass auch Lena über Kiki gelacht hat, und die ganze Schule nun über Jonas spotten, nachdem er die Nachrichten gepostet hat.",
+    "anweisungen": [
+     "Zeile 4: Überdenken Sie, warum sich das Handy in Kiki's Rucksack befindet. Eine plausiblere Erklärung ist erforderlich.",
+     "Zeile 6: Entfernen Sie Lenas Aussage oder geben Sie einen Kontext, warum sie das geschrieben haben könnte.",
+     "Zeile 13: Überarbeiten Sie den Dialog, um ihn natürlicher und weniger erzwungen klingen zu lassen. Vermeiden Sie, dass Kiki ihre eigenen Fragen beantwortet.",
+     "Zeile 16: Entfernen Sie Nex's unerwarteten Auftritt. Lassen Sie die Charaktere den Konflikt selbst lösen.",
+     "Zeile 19: Löschen Sie diese Zeile. Kiki sollte die Nachrichten nicht posten, wenn sie weiß, dass sie gefälscht sind.",
+     "Zeile 24: Überarbeiten Sie das Ende, um eine positive oder zumindest weniger negative Auflösung für Jonas zu schaffen. Zeigen Sie, wie er mit der Situation umgeht oder wie der Konflikt gelöst wird.",
+     "Zeile 2: Ersetzen Sie den unspektakulären Einstieg durch einen spannenderen Aufhänger, der die Aufmerksamkeit des Zuschauers sofort fesselt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 544.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.71",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.12",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „die ganze schule“",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „die ganze schule“",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Und jetzt denkt die ganze Schule, ich bin ein Trottel.“ / „Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist nicht“, „die ganze schule“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 14,
+    "zitat": "Und warum lache ich dann drüber?",
+    "kriterium": "dialog",
+    "problem": "Kiki fragt, warum sie über die Nachrichten lacht, obwohl sie wütend auf Jonas ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Und warum hast du dann mein Handy nicht einfach genommen?",
+    "kriterium": "dialog",
+    "problem": "Kiki fragt, warum Jonas ihr Handy nicht genommen hat, obwohl sie weiß, dass er es nicht getan hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Lustig? Jetzt denkt die ganze Schule, ich bin ein Trottel!",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet damit, dass Jonas von der ganzen Schule als Trottel wahrgenommen wird, ohne dass eine Lösung oder Wendung präsentiert wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Hey, schaut mal, was ich gefunden habe!",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist zu unspektakulär. 'Was ich gefunden habe!' ist kein starker Aufhänger.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ein Handy mit Nachrichten von Jonas und Lena.",
+    "kriterium": "logik",
+    "problem": "Warum liegt ein Handy mit Nachrichten von Jonas und Lena in Kiki's Rucksack? Das ist unplausibel.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Warum schreibt Lena dann \"Jonas ist so ein Trottel\"?",
+    "kriterium": "figuren",
+    "problem": "Lena taucht ohne Vorwarnung auf und ihre Aussage ist ohne Kontext unlogisch. Warum sollte sie das schreiben?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Und warum lache ich dann drüber?",
+    "kriterium": "dialog",
+    "problem": "Dieser Dialog ist unnatürlich und wirkt erzwungen. Kiki stellt eine Frage, die sie selbst beantwortet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Leute, das ist doch nur ein Missverständnis.",
+    "kriterium": "straffheit",
+    "problem": "Nex taucht ohne Vorwarnung auf und unterbricht den Dialog. Seine Aussage ist unnötig und trägt nicht zur Handlung bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Ich hab die Nachrichten schon gepostet.",
+    "kriterium": "logik",
+    "problem": "Warum postet Kiki Nachrichten, von denen sie weiß, dass sie nicht echt sind? Das ist unlogisch und widerspricht ihrem Charakter.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Jetzt denkt die ganze Schule, ich bin ein Trottel!",
+    "kriterium": "ende",
+    "problem": "Das Ende ist unbefriedigend. Es gibt keine Auflösung des Konflikts und die Geschichte endet abrupt mit einem negativen Ergebnis für Jonas.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Kiki findet ein Handy mit Nachrichten, die sie in Verlegenheit bringen, und die Nachrichten werden in den sozialen Medien geteilt.",
+   "wer_ist_verantwortlich": "Max hat das Handy in Kiki's Rucksack gelegt und die Nachrichten manipuliert, um Jonas zu ärgern.",
+   "motiv": "Max will Jonas ärgern, indem er ihn in Verlegenheit bringt.",
+   "wendung": "Die Wendung ist, dass Max die Nachrichten manipuliert hat, um Jonas zu ärgern, und nicht Jonas selbst die Nachrichten geschrieben hat.",
+   "offene_fragen": [
+    "Warum hat Lena über Kiki gelacht?",
+    "Was genau hat Kiki Lena geschrieben, dass Lena darüber lachen sollte?",
+    "Warum hat Kiki die Nachrichten gepostet, wenn sie wusste, dass sie von Max stammen?"
+   ]
+  },
+  "zusammenfassung": "Kiki findet Nachrichten auf einem Handy, die darauf hindeuten, dass Jonas und Lena über sie spotten. Jonas behauptet, Max habe das Handy manipuliert und in Kiki's Rucksack gelegt, um ihn zu ärgern. Die Situation eskaliert, als sich herausstellt, dass auch Lena über Kiki gelacht hat, und die ganze Schule nun über Jonas spotten, nachdem er die Nachrichten gepostet hat.",
+  "anweisungen": [
+   "Entscheide, wer wirklich für die Nachrichten verantwortlich ist und bringe das im Drehbuch klar zum Ausdruck.",
+   "Entwickle eine überraschende Wendung, um die Geschichte interessanter zu gestalten.",
+   "Stelle sicher, dass die Dialoge und Handlungen der Figuren logisch und nachvollziehbar sind.",
+   "Füge eine Pointe oder Entscheidung am Ende der Geschichte hinzu, die nachwirkt und die Geschichte abschließt.",
+   "Entscheide, ob die Geschichte mit dem Kanal-Outro endet oder ob es eine andere Möglichkeit gibt, die Geschichte zu beenden.",
+   "Zeile 4: Überdenken Sie, warum sich das Handy in Kiki's Rucksack befindet. Eine plausiblere Erklärung ist erforderlich.",
+   "Zeile 6: Entfernen Sie Lenas Aussage oder geben Sie einen Kontext, warum sie das geschrieben haben könnte.",
+   "Zeile 13: Überarbeiten Sie den Dialog, um ihn natürlicher und weniger erzwungen klingen zu lassen. Vermeiden Sie, dass Kiki ihre eigenen Fragen beantwortet.",
+   "Zeile 16: Entfernen Sie Nex's unerwarteten Auftritt. Lassen Sie die Charaktere den Konflikt selbst lösen.",
+   "Zeile 19: Löschen Sie diese Zeile. Kiki sollte die Nachrichten nicht posten, wenn sie weiß, dass sie gefälscht sind.",
+   "Zeile 24: Überarbeiten Sie das Ende, um eine positive oder zumindest weniger negative Auflösung für Jonas zu schaffen. Zeigen Sie, wie er mit der Situation umgeht oder wie der Konflikt gelöst wird.",
+   "Zeile 2: Ersetzen Sie den unspektakulären Einstieg durch einen spannenderen Aufhänger, der die Aufmerksamkeit des Zuschauers sofort fesselt."
+  ]
+ },
+ "werkstatt_lauf": "27"
+}

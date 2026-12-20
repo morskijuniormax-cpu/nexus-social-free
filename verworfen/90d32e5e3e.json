@@ -1,0 +1,591 @@
+{
+ "saetze": [
+  "Yo, wer hat mich bei einem Diebstahl gefilmt?",
+  "Digga, das kann nicht sein! Wer hat das gedreht?",
+  "Ich hab gesehen, wie Lea den USB-Stick in deinem Spind versteckt hat.",
+  "Ich? Never. Aber die Nachricht kam von jemandem, der dich kennt.",
+  "Was soll der Mist, Lea? Willst du mich erpressen?",
+  "Nex, die fordern jetzt 500 Euro. Was machst du?",
+  "Keine Ahnung, Bruder. Ich kann doch nicht einfach bezahlen!",
+  "Nex, ich... ich muss dir was sagen. Ich habe das Video manipuliert.",
+  "Was? Warum?",
+  "Ich hab gesehen, wie Lea das Original aufgenommen hat. Sie wollte dich erpressen.",
+  "Mia, du bist so was von durchschaut!",
+  "Lea, das ist krank! Aber ich werd dich nicht erpressen, wie du's bei mir versucht hast.",
+  "Ach, und alle werden denken, du bist die Diebin!",
+  "Dann sag ich einfach die Wahrheit. Dass du versucht hast, mich zu erpressen.",
+  "Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!",
+  "Ich wollte dich beschützen, Nex. Du weißt doch, wie Lea ist.",
+  "Ja, klar, Mia, du kleine Spionin! Wer hat dich überhaupt gebeten?",
+  "Niemand. Ich hab das einfach gemacht, weil es richtig war.",
+  "Okay, okay, Leute. Lasst uns mal kurz chillen. Wir müssen das klären.",
+  "Chillen? Nex, du bist komplett am Rad! Ich zeig dich an!",
+  "Lea, du hast angefangen! Du hast das Video gefälscht!",
+  "Und du, Mia, hast es noch schlimmer gemacht! Jetzt denken alle, ich bin eine Diebin!",
+  "Es tut mir leid, Nex. Ich wollte nur helfen.",
+  "Helfen? Du hast alles ruiniert, Mia!",
+  "Stopp! Lea, du hast versucht, mich zu erpressen. Mia, du hast gelogen.",
+  "Ich weiß. Aber ich konnte nicht zulassen, dass Lea dich erpresst.",
+  "Das ist doch alles nur deine Schuld, Mia!",
+  "Okay, Leute, wir müssen das jetzt klären. Aber nicht so.",
+  "Wer würde in dieser Situation so handeln? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "wütend",
+  "wütend",
+  "nervoes",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "ruhig",
+  "wütend",
+  "mutig",
+  "wütend",
+  "mutig",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "aufgeregt",
+  "wütend",
+  "traurig",
+  "wütend",
+  "mutig",
+  "traurig",
+  "wütend",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Erpressung",
+  "Video",
+  "USB-Stick",
+  "Wahrheit",
+  "Schulhof",
+  "Klassenzimmer"
+ ],
+ "hashtags": [
+  "#Erpressung",
+  "#Diebstahl",
+  "#Wahrheit",
+  "#Schule",
+  "#Freundschaft",
+  "#Geheimnis"
+ ],
+ "titel": "Wer hat Nex erpresst?",
+ "stimmung": "spannung",
+ "beschreibung": "Nex wird erpresst, weil sie angeblich einen Diebstahl begangen hat. Doch wer steckt wirklich dahinter? Und wird Mia ihr Geheimnis verraten?",
+ "pruef_fehler": [],
+ "woerter": 299,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Lena findet einen USB-Stick mit einem geheimnisvollen Video von sich, das sie angeblich bei einem Diebstahl zeigt, und muss entscheiden, ob sie den Erpresser bezahlt oder sich der Sache stellt.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Mia hat den USB-Stick manipuliert, um Nex zu helfen, nachdem sie sah, dass Lea sie bei einem Unrecht erpressen wollte.\n\nMOTIVE:\n- Nex: Will den Erpresser stoppen, ohne bezahlen zu müssen, und schützt ihren Ruf.\n- Mia: Will Nex helfen, hat aber Angst, ihre Beobachtungsgabe zu verraten.\n- Lea: Will Nex erpressen, um ihre Popularität zu steigern und Macht über sie zu haben.\n\nHOOK: \"Yo, wer hat mich bei einem Diebstahl gefilmt?\"\n\nKONFLIKT: Nex will nicht erpresst werden, aber sie muss herausfinden, wer das Video gemacht hat und warum.\n\nHINWEISE:\n- Mia: \"Ich habe gesehen, wie jemand den USB-Stick in deinem Spind hinterlegt hat.\"\n- Lea: \"Ich wusste gar nicht, dass du so talentiert im Einbrechen bist, Nex.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt zuerst Lea, weil sie die Erpressernachricht geschickt hat und bekannt für ihre dramatischen Aktionen ist.\n\nESKALATION: Die Erpresser fordern immer mehr Geld, und Gerüchte über Nex' Diebstahl verbreiten sich schnell in der Schule.\n\nWENDUNG: Mia gesteht, dass sie das Video manipuliert hat, um Nex zu schützen.\n\nAUFLOESUNG: Mia: \"Ich habe das Video bearbeitet, um Lea zu stoppen, bevor sie dich erpresst.\"\n\nENDE: Nex entscheidet sich, Lea öffentlich zu konfrontieren und die Wahrheit über die Erpressung zu enthüllen, wodurch die Gerüchte gestoppt werden.\n\nSTIMMUNG: Spannung\n\nORTE: Schulhof, Klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 967.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 75.1,
+  "plan_s": 194.3,
+  "dialog_s": 268.1,
+  "lektorat_s": 241.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "90d32e5e3e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 15,
+     "zitat": "Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!",
+     "kriterium": "dialog",
+     "problem": "Nex' Reaktion auf Mias Geständnis erscheint übertrieben und passt nicht zu seinem Charakter.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Und du, Mia, hast es noch schlimmer gemacht! Jetzt denken alle, ich bin eine Diebin!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Nex und Mia wird zu schnell beigelegt und es fehlt eine richtige Auseinandersetzung.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 10,
+     "zitat": "Ich hab das Video manipuliert.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia das Video manipuliert hat, ohne es Nex vorher zu sagen.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex wurde erpresst und Mia hat das Video manipuliert.",
+    "wer_ist_verantwortlich": "Lea hat den Diebstahl begangen und Mia hat das Video manipuliert.",
+    "motiv": "Lea wollte Nex erpressen und Mia wollte Nex beschützen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex wird erpresst, als ein Video von ihm beim Diebstahl auftaucht. Mia gibt zu, das Video manipuliert zu haben, um Nex zu schützen. Lea, die den Diebstahl begangen hat, ist wütend und will Nex anzeigen. Nex muss die Situation klären.",
+   "anweisungen": [
+    "In Zeile 10 sollte Mias Motiv für die Manipulation des Videos klarer herausgearbeitet werden.",
+    "In Zeile 15 sollte Nex' Reaktion auf Mias Geständnis angepasst werden, um besser zu seinem Charakter zu passen.",
+    "In Zeile 23 sollte der Konflikt zwischen Nex und Mia weiter ausgearbeitet werden, um eine bessere Auseinandersetzung zu ermöglichen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 207.3
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Yo, wer hat mich bei einem Diebstahl gefilmt?",
+     "kriterium": "hook",
+     "problem": "Der Erzähler-Einstieg ist unpassend und wirkt aufgesetzt. Es ist ein billiger Versuch, einen 'coolen' Vibe zu erzeugen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und übertrieben. Nex' Reaktion wirkt unpassend und wenig glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Und du, Mia, hast es noch schlimmer gemacht!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt ist zu schnell und oberflächlich. Die Vorwürfe werden ohne tiefergehende Auseinandersetzung ausgetauscht.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Okay, Leute, wir müssen das jetzt klären. Aber nicht so.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Lösung oder Auflösung des Konflikts.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ich hab gesehen, wie Lea den USB-Stick in deinem Spind versteckt hat.",
+     "kriterium": "logik",
+     "problem": "Mia beobachtet Lea, wie sie den USB-Stick versteckt. Warum sagt sie das nicht sofort? Das ist ein logischer Fehler.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex wird gefilmt, wie er einen USB-Stick stiehlt, und wird erpresst. Mia manipuliert das Video, um ihn zu schützen, was die Situation noch komplizierter macht.",
+    "wer_ist_verantwortlich": "Lea hat das Originalvideo aufgenommen und versucht, Nex zu erpressen. Mia hat das Video manipuliert. Nex hat den USB-Stick gestohlen.",
+    "motiv": "Lea wollte Nex erpressen. Mia wollte Nex beschützen.",
+    "wendung": "Mia gesteht, das Video manipuliert zu haben.",
+    "offene_fragen": [
+     "Was ist auf dem USB-Stick?",
+     "Warum hat Lea Nex erpresst?",
+     "Was passiert mit Lea?",
+     "Was denken die anderen über Nex?"
+    ]
+   },
+   "zusammenfassung": "Nex wird gefilmt, wie er einen USB-Stick stiehlt. Mia gesteht, das Video manipuliert zu haben, um Nex vor Lea zu schützen, die ihn erpressen wollte. Am Ende versuchen alle, die Situation zu klären, aber es bleibt unklar, wie die Geschichte weitergeht.",
+   "anweisungen": [
+    "Zeile 1: Ersetze den Erzähler-Einstieg durch eine direkte Szene, die Nex in einer angespannten Situation zeigt. Zum Beispiel: Nex starrt nervös auf sein Handy, während eine Nachricht auf dem Bildschirm aufblitzt.",
+    "Zeile 3: Lass Mia sofort warnen, nachdem sie gesehen hat, wie Lea den USB-Stick versteckt. Das würde die Logik verbessern und den Konflikt früher anheften.",
+    "Zeile 15: Überarbeite Nex' Reaktion auf Mias Geständnis. Er sollte eher verwirrt oder enttäuscht sein, als wütend.",
+    "Zeile 28: Füge eine Szene hinzu, in der Nex, Mia und Lea versuchen, die Situation zu klären, und zeige, wie sie ihre jeweiligen Standpunkte darlegen. Das würde dem Ende mehr Gewicht verleihen.",
+    "Zeile 29: Ersetze das Outro durch eine Cliffhanger-Szene, die die Zuschauer neugierig auf die nächste Episode macht. Zum Beispiel: Nex erhält eine neue Nachricht auf seinem Handy, die ihn in noch größere Gefahr bringt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 322.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.94,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 15,
+      "zitat": "Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!",
+      "kriterium": "dialog",
+      "problem": "Nex' Reaktion auf Mias Geständnis erscheint übertrieben und passt nicht zu seinem Charakter.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Und du, Mia, hast es noch schlimmer gemacht! Jetzt denken alle, ich bin eine Diebin!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Nex und Mia wird zu schnell beigelegt und es fehlt eine richtige Auseinandersetzung.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 10,
+      "zitat": "Ich hab das Video manipuliert.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Mia das Video manipuliert hat, ohne es Nex vorher zu sagen.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex wurde erpresst und Mia hat das Video manipuliert.",
+     "wer_ist_verantwortlich": "Lea hat den Diebstahl begangen und Mia hat das Video manipuliert.",
+     "motiv": "Lea wollte Nex erpressen und Mia wollte Nex beschützen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex wird erpresst, als ein Video von ihm beim Diebstahl auftaucht. Mia gibt zu, das Video manipuliert zu haben, um Nex zu schützen. Lea, die den Diebstahl begangen hat, ist wütend und will Nex anzeigen. Nex muss die Situation klären.",
+    "anweisungen": [
+     "In Zeile 10 sollte Mias Motiv für die Manipulation des Videos klarer herausgearbeitet werden.",
+     "In Zeile 15 sollte Nex' Reaktion auf Mias Geständnis angepasst werden, um besser zu seinem Charakter zu passen.",
+     "In Zeile 23 sollte der Konflikt zwischen Nex und Mia weiter ausgearbeitet werden, um eine bessere Auseinandersetzung zu ermöglichen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 207.3
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Yo, wer hat mich bei einem Diebstahl gefilmt?",
+      "kriterium": "hook",
+      "problem": "Der Erzähler-Einstieg ist unpassend und wirkt aufgesetzt. Es ist ein billiger Versuch, einen 'coolen' Vibe zu erzeugen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und übertrieben. Nex' Reaktion wirkt unpassend und wenig glaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Und du, Mia, hast es noch schlimmer gemacht!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt ist zu schnell und oberflächlich. Die Vorwürfe werden ohne tiefergehende Auseinandersetzung ausgetauscht.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Okay, Leute, wir müssen das jetzt klären. Aber nicht so.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Lösung oder Auflösung des Konflikts.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Ich hab gesehen, wie Lea den USB-Stick in deinem Spind versteckt hat.",
+      "kriterium": "logik",
+      "problem": "Mia beobachtet Lea, wie sie den USB-Stick versteckt. Warum sagt sie das nicht sofort? Das ist ein logischer Fehler.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex wird gefilmt, wie er einen USB-Stick stiehlt, und wird erpresst. Mia manipuliert das Video, um ihn zu schützen, was die Situation noch komplizierter macht.",
+     "wer_ist_verantwortlich": "Lea hat das Originalvideo aufgenommen und versucht, Nex zu erpressen. Mia hat das Video manipuliert. Nex hat den USB-Stick gestohlen.",
+     "motiv": "Lea wollte Nex erpressen. Mia wollte Nex beschützen.",
+     "wendung": "Mia gesteht, das Video manipuliert zu haben.",
+     "offene_fragen": [
+      "Was ist auf dem USB-Stick?",
+      "Warum hat Lea Nex erpresst?",
+      "Was passiert mit Lea?",
+      "Was denken die anderen über Nex?"
+     ]
+    },
+    "zusammenfassung": "Nex wird gefilmt, wie er einen USB-Stick stiehlt. Mia gesteht, das Video manipuliert zu haben, um Nex vor Lea zu schützen, die ihn erpressen wollte. Am Ende versuchen alle, die Situation zu klären, aber es bleibt unklar, wie die Geschichte weitergeht.",
+    "anweisungen": [
+     "Zeile 1: Ersetze den Erzähler-Einstieg durch eine direkte Szene, die Nex in einer angespannten Situation zeigt. Zum Beispiel: Nex starrt nervös auf sein Handy, während eine Nachricht auf dem Bildschirm aufblitzt.",
+     "Zeile 3: Lass Mia sofort warnen, nachdem sie gesehen hat, wie Lea den USB-Stick versteckt. Das würde die Logik verbessern und den Konflikt früher anheften.",
+     "Zeile 15: Überarbeite Nex' Reaktion auf Mias Geständnis. Er sollte eher verwirrt oder enttäuscht sein, als wütend.",
+     "Zeile 28: Füge eine Szene hinzu, in der Nex, Mia und Lea versuchen, die Situation zu klären, und zeige, wie sie ihre jeweiligen Standpunkte darlegen. Das würde dem Ende mehr Gewicht verleihen.",
+     "Zeile 29: Ersetze das Outro durch eine Cliffhanger-Szene, die die Zuschauer neugierig auf die nächste Episode macht. Zum Beispiel: Nex erhält eine neue Nachricht auf seinem Handy, die ihn in noch größere Gefahr bringt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 322.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 15,
+    "zitat": "Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!",
+    "kriterium": "dialog",
+    "problem": "Nex' Reaktion auf Mias Geständnis erscheint übertrieben und passt nicht zu seinem Charakter.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Und du, Mia, hast es noch schlimmer gemacht! Jetzt denken alle, ich bin eine Diebin!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Nex und Mia wird zu schnell beigelegt und es fehlt eine richtige Auseinandersetzung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Yo, wer hat mich bei einem Diebstahl gefilmt?",
+    "kriterium": "hook",
+    "problem": "Der Erzähler-Einstieg ist unpassend und wirkt aufgesetzt. Es ist ein billiger Versuch, einen 'coolen' Vibe zu erzeugen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Mia, wie konntest du nur? Das ist so krass in die Fresse gegangen!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist unnatürlich und übertrieben. Nex' Reaktion wirkt unpassend und wenig glaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Und du, Mia, hast es noch schlimmer gemacht!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt ist zu schnell und oberflächlich. Die Vorwürfe werden ohne tiefergehende Auseinandersetzung ausgetauscht.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Okay, Leute, wir müssen das jetzt klären. Aber nicht so.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Lösung oder Auflösung des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Ich hab gesehen, wie Lea den USB-Stick in deinem Spind versteckt hat.",
+    "kriterium": "logik",
+    "problem": "Mia beobachtet Lea, wie sie den USB-Stick versteckt. Warum sagt sie das nicht sofort? Das ist ein logischer Fehler.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex wird gefilmt, wie er einen USB-Stick stiehlt, und wird erpresst. Mia manipuliert das Video, um ihn zu schützen, was die Situation noch komplizierter macht.",
+   "wer_ist_verantwortlich": "Lea hat das Originalvideo aufgenommen und versucht, Nex zu erpressen. Mia hat das Video manipuliert. Nex hat den USB-Stick gestohlen.",
+   "motiv": "Lea wollte Nex erpressen. Mia wollte Nex beschützen.",
+   "wendung": "Mia gesteht, das Video manipuliert zu haben.",
+   "offene_fragen": [
+    "Was ist auf dem USB-Stick?",
+    "Warum hat Lea Nex erpresst?",
+    "Was passiert mit Lea?",
+    "Was denken die anderen über Nex?"
+   ]
+  },
+  "zusammenfassung": "Nex wird gefilmt, wie er einen USB-Stick stiehlt. Mia gesteht, das Video manipuliert zu haben, um Nex vor Lea zu schützen, die ihn erpressen wollte. Am Ende versuchen alle, die Situation zu klären, aber es bleibt unklar, wie die Geschichte weitergeht.",
+  "anweisungen": [
+   "In Zeile 10 sollte Mias Motiv für die Manipulation des Videos klarer herausgearbeitet werden.",
+   "In Zeile 15 sollte Nex' Reaktion auf Mias Geständnis angepasst werden, um besser zu seinem Charakter zu passen.",
+   "In Zeile 23 sollte der Konflikt zwischen Nex und Mia weiter ausgearbeitet werden, um eine bessere Auseinandersetzung zu ermöglichen.",
+   "Zeile 1: Ersetze den Erzähler-Einstieg durch eine direkte Szene, die Nex in einer angespannten Situation zeigt. Zum Beispiel: Nex starrt nervös auf sein Handy, während eine Nachricht auf dem Bildschirm aufblitzt.",
+   "Zeile 3: Lass Mia sofort warnen, nachdem sie gesehen hat, wie Lea den USB-Stick versteckt. Das würde die Logik verbessern und den Konflikt früher anheften.",
+   "Zeile 15: Überarbeite Nex' Reaktion auf Mias Geständnis. Er sollte eher verwirrt oder enttäuscht sein, als wütend.",
+   "Zeile 28: Füge eine Szene hinzu, in der Nex, Mia und Lea versuchen, die Situation zu klären, und zeige, wie sie ihre jeweiligen Standpunkte darlegen. Das würde dem Ende mehr Gewicht verleihen.",
+   "Zeile 29: Ersetze das Outro durch eine Cliffhanger-Szene, die die Zuschauer neugierig auf die nächste Episode macht. Zum Beispiel: Nex erhält eine neue Nachricht auf seinem Handy, die ihn in noch größere Gefahr bringt."
+  ]
+ },
+ "werkstatt_lauf": "27"
+}

@@ -1,0 +1,785 @@
+{
+ "saetze": [
+  "Mia, du warst in Paris – und ich nicht?",
+  "Nex, schau mal! Hier sind Fotos von mir in Paris.",
+  "Alter, die sind ja echt alt. Warst du da nicht mit deiner Familie?",
+  "Nein, ich war noch nie in Paris. Die sind von mir – aber nicht von mir.",
+  "Wo hast du die her?",
+  "Sie lagen in meinem Schrank. Aber ich hab sie nicht hingelegt.",
+  "Vielleicht hat sie jemand reingelegt.",
+  "Wer sollte so was machen?",
+  "Bruder, lass uns das rausfinden.",
+  "Schaut mal, hier ist noch eins. In Barcelona.",
+  "Wow, krass.",
+  "Jonas, du bist plötzlich so still.",
+  "Ich? Ich find das nur seltsam.",
+  "Ich fühle mich, als würde ich mich nicht mehr kennen.",
+  "Das ist doch Quatsch! Mia, du bist du.",
+  "Vielleicht... vielleicht hast du die Fotos selbst gemacht und vergessen.",
+  "Das wäre doch gelogen!",
+  "Digga, Jonas, was ist los? Du benimmst dich komisch.",
+  "Ich... ich weiß nicht, was du meinst.",
+  "Ich will die Wahrheit wissen.",
+  "Okay, okay. Ich... ich war das.",
+  "Was?!",
+  "Ich hab die Fotos manipuliert. Ich wollte, dass du auf mich hörst, Mia.",
+  "Warum?",
+  "Ich bin eifersüchtig. Immer seid ihr beide zusammen, und ich steh daneben. Ich dachte, wenn du denkst, dass etwas nicht stimmt, würdest du dich mehr auf mich verlassen.",
+  "Das hätte nicht nötig gewesen.",
+  "Ich weiß. Es tut mir leid. Ich wollte dich nicht verletzen.",
+  "Digga, das war nicht cool. Aber wir können darüber reden.",
+  "Ich bin verletzt, Jonas. Aber ich verstehe, warum du das gemacht hast.",
+  "Es tut mir wirklich leid. Ich werde das wieder gutmachen.",
+  "Nächstes Mal kommst du einfach zu uns und redest.",
+  "Ja, das wäre besser gewesen.",
+  "Manchmal braucht es Mut, die Wahrheit zu sagen – und die Kraft, sie zu verzeihen. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "nervoes",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Foto",
+  "Paris",
+  "Jonas",
+  "Wahrheit",
+  "verunsichern",
+  "manipulieren",
+  "verzeihen",
+  "Eifersucht"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Freundschaft",
+  "#Vertrauen",
+  "#Wahrheit",
+  "#NEXUS",
+  "#Storytime",
+  "#Drama",
+  "#TeenLife"
+ ],
+ "titel": "Mia, wer bist du wirklich?",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet mysteriöse Fotos von sich in Orten, die sie nie besucht hat. Wer hat sie manipuliert und warum? Eine Geschichte über Vertrauen, Eifersucht und die Suche nach der Wahrheit.",
+ "pruef_fehler": [],
+ "woerter": 285,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia findet mysteriöse, alte Fotos von sich in Orten, die sie nie besucht hat, und entdeckt, dass sie eine verlorene Zwillingsschwester hat, die ihre Identität übernommen hat.",
+ "kategorie": "Mystery",
+ "plan": "**WAHRHEIT:** Mia hat keine Zwillingsschwester. Jonas hat die Fotos manipuliert, um sie zu verunsichern und an sich zu binden, weil er sich von ihren Freunden ausgeschlossen fühlt.\n\n**MOTIVE:**\n- **Nex:** Will Mia helfen, findet die Situation aber chaotisch und will schnell handeln.\n- **Mia:** Will die Wahrheit herausfinden, ist aber emotional verletzlich und vertraut Jonas.\n- **Jonas:** Fühlt sich ausgeschlossen, will Aufmerksamkeit und Kontrolle über die Situation.\n\n**HOOK:** \"Mia, du warst in Paris – und ich nicht?\"\n\n**KONFLIKT:** Mia will wissen, wer die Fotos gemacht hat und warum. Jonas will vermeiden, dass sein Betrug auffliegt, und Nex will Mia beschützen.\n\n**HINWEISE:**\n- Jonas weiß ungewöhnlich viel über die Orte auf den Fotos.\n- Jonas reagiert nervös, als Mia die Fotos genauer untersucht.\n\n**FALSCHE_FAEHRTE:** Man verdächtigt zuerst Nex, weil sie oft in Chaos gerät und sich in die Sache einmischt.\n\n**ESKALATION:** Mia findet ein Foto von sich in einem Ort, an dem sie noch nie war – aber Nex war dort.\n\n**WENDUNG:** Jonas gesteht, die Fotos manipuliert zu haben, um Mia zu verunsichern.\n\n**AUFLOESUNG:** \"Ich wollte nur, dass du auf mich hörst, statt dich immer mit Nex und den anderen abzugeben.\" (Jonas)\n\n**ENDE:** Mia entscheidet sich, Jonas zu verzeihen, aber unter der Bedingung, dass er ehrlich zu ihr ist. Nex lacht und sagt: \"Nächstes Mal denkt ihr euch bessere Lügen aus!\"\n\n**STIMMUNG:** drama|spannung\n\n**ORTE:** jugendzimmer|hochhaus",
+ "id": "a5d2e8d8cb",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.29,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Mia, du bist du.",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile klingt nicht sehr überzeugend und passt nicht zum restlichen Dialog.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Ich fühle mich ausgeschlossen. Immer seid ihr zusammen, und ich steh daneben.",
+     "kriterium": "motiv",
+     "problem": "Dieses Motiv für Jonas' Handeln erscheint etwas schwach und unüberlegt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Nächstes Mal denkt ihr euch bessere Lügen aus!",
+     "kriterium": "ende",
+     "problem": "Diese Zeile bricht die Geschichte abrupt ab und bietet keine befriedigende Lösung oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Fotos in ihrem Schrank, die beweisen, dass sie angeblich in Paris und Barcelona war, obwohl sie nie dort war.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte Mia beeindrucken und mehr Aufmerksamkeit von ihr bekommen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet Fotos in ihrem Schrank, die beweisen, dass sie angeblich in Paris und Barcelona war, obwohl sie nie dort war. Sie gerät in Verwirrung und Jonas gibt schließlich zu, dass er die Fotos manipuliert hat, um Mia zu beeindrucken und mehr Aufmerksamkeit von ihr zu bekommen.",
+   "anweisungen": [
+    "In Zeile 10: Überarbeiten Sie Nex' Antwort, um sie überzeugender und passender zum restlichen Dialog zu gestalten.",
+    "In Zeile 25: Entwickeln Sie Jonas' Motiv weiter, um es glaubwürdiger und besser motiviert zu gestalten.",
+    "In Zeile 28: Finden Sie eine befriedigende Lösung oder Pointe, um die Geschichte besser abzuschließen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 300.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Wallah, die sind alt.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und passt nicht zum Rest des Dialogs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Vielleicht... vielleicht hast du eine Zwillingsschwester.",
+     "kriterium": "logik",
+     "problem": "Die Idee einer Zwillingsschwester ist absurd und kommt aus dem Nichts. Es ist eine billige Ablenkung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Ich hab die Fotos manipuliert.",
+     "kriterium": "logik",
+     "problem": "Die Erklärung für Jonas' Verhalten ist schwach und unbefriedigend. Es ist nicht nachvollziehbar, warum er so weit gehen würde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Ich dachte, es wäre ein Witz.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Aussage, dass es ein Witz war, ist unglaubwürdig und minimiert die Schwere seiner Tat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Nächstes Mal denkt ihr euch bessere Lügen aus!",
+     "kriterium": "dialog",
+     "problem": "Nex' Kommentar ist unpassend und trivialisiert die Situation. Es wirkt, als ob er Jonas' Verhalten billigt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Ich dachte, ich verliere den Verstand!",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist übertrieben und melodramatisch. Es wirkt nicht authentisch.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Fotos von sich in Städten, an die sie sich nicht erinnert, und fühlt sich dadurch verwirrt und desorientiert.",
+    "wer_ist_verantwortlich": "Jonas hat die Fotos manipuliert und Mia vor den Kopf gestoßen.",
+    "motiv": "Jonas fühlte sich ausgeschlossen und wollte Aufmerksamkeit von Mia und Nex erhalten.",
+    "wendung": "Jonas gesteht, die Fotos manipuliert zu haben.",
+    "offene_fragen": [
+     "Warum lagen die Fotos in Mias Schrank?",
+     "Wie hat Jonas die Fotos manipuliert?"
+    ]
+   },
+   "zusammenfassung": "Mia findet Fotos von sich in Paris und Barcelona, an die sie sich nicht erinnert. Jonas gesteht, die Fotos manipuliert zu haben, um Aufmerksamkeit zu erlangen und sich nicht ausgeschlossen zu fühlen. Am Ende entschuldigt sich Jonas, und Mia verzeiht ihm.",
+   "anweisungen": [
+    "Zeile 3: Ersetze \"Wallah, die sind alt.\" durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+    "Zeile 16: Entferne die Zwillingsschwester-Theorie komplett. Sie lenkt ab und ist unlogisch.",
+    "Zeile 23: Gib Jonas ein stärkeres, nachvollziehbareres Motiv für seine Manipulation. Er könnte z.B. eifersüchtig auf die Beziehung zwischen Mia und Nex sein.",
+    "Zeile 31: Lass Jonas eine aufrichtigere und detailliertere Entschuldigung abgeben, die seine Reue zeigt.",
+    "Zeile 28: Ändere Nex' Kommentar in etwas unterstützenderes und weniger trivialisierendes.",
+    "Zeile 30: Formuliere Mias Aussage um, um ihre Verwirrung und ihren Schmerz authentischer darzustellen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 440.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.54,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 14,
+     "zitat": "Ich fühle mich, als würde ich mich nicht mehr kennen.",
+     "kriterium": "dialog",
+     "problem": "Die Emotion wird nicht authentisch vermittelt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Ich bin eifersüchtig.",
+     "kriterium": "motiv",
+     "problem": "Das Motiv wird erst spät und plump offenbart.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 33,
+     "zitat": "Manchmal braucht es Mut, die Wahrheit zu sagen – und die Kraft, sie zu verzeihen.",
+     "kriterium": "ende",
+     "problem": "Die letzte Zeile fühlt sich aufgesetzt an und passt nicht zur Geschichte.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Fotos von Mia manipuliert, um ihre Aufmerksamkeit zu erregen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Eifersucht",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet alte Fotos von sich in ihrem Schrank, die sie nicht gemacht hat. Jonas gibt zu, sie manipuliert zu haben, um Mia auf sich aufmerksam zu machen. Nex und Mia sind enttäuscht, Jonas entschuldigt sich.",
+   "anweisungen": [
+    "In Zeile 14: Mia sollte ihre Verwirrung und Verletzlichkeit authentischer ausdrücken.",
+    "In Zeile 25: Jonas' Motiv sollte früher und subtiler eingearbeitet werden.",
+    "In Zeile 33: Die letzte Zeile sollte eine natürliche Folge der Geschichte sein, anstatt wie ein Moralstatement zu klingen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 274.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.8,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Hier sind Fotos von mir in Paris.",
+     "kriterium": "logik",
+     "problem": "Die Aufregung wirkt übertrieben, da es sich um alte Fotos handelt. Warum ist Mia so aufgeregt, sie zu zeigen?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Nein, ich war noch nie in Paris.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage wirkt abrupt und wenig natürlich. Ein wenig mehr Aufbau wäre besser.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Vielleicht... vielleicht hast du die Fotos selbst gemacht",
+     "kriterium": "figuren",
+     "problem": "Jonas' Vorschlag wirkt unpassend und wenig glaubwürdig, da Mia ihn sofort zurückweist. Es ist eine schwache Versuchs-Ablenkung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Ich hab die Fotos manipuliert. Ich wollte, dass du auf mich hörst, Mia.",
+     "kriterium": "dialog",
+     "problem": "Die Begründung wirkt klischeehaft und wenig überzeugend. Die Formulierung ist zu direkt und wenig subtil.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Digga, das war nicht cool. Aber wir können darüber reden.",
+     "kriterium": "dialog",
+     "problem": "Nex' Reaktion ist zu sanft und wenig konfrontativ angesichts von Jonas' Täuschung. Es fehlt eine angemessene Reaktion auf den Vertrauensbruch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 33,
+     "Zitat": "Manchmal braucht es Mut, die Wahrheit zu sagen",
+     "kriterium": "ende",
+     "problem": "Die Erzählerzeile ist eine Plattitüde und bietet keine echte Pointe oder Reflexion über die Geschichte. Sie ist generisch und wenig einprägsam.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet manipulierte Fotos, die sie in Städten zeigen, in denen sie nie war.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Eifersucht und der Wunsch nach Aufmerksamkeit von Mia.",
+    "wendung": "Jonas gesteht, die Fotos manipuliert zu haben.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet alte Fotos von sich in Paris und Barcelona, die sie nicht selbst gemacht haben könnte. Jonas gesteht, die Fotos manipuliert zu haben, um Mias Aufmerksamkeit zu gewinnen, da er sich von ihr und Nex ignoriert fühlt. Am Ende entschuldigen sich Jonas und Mia, und Nex ermutigt Jonas, in Zukunft offen zu kommunizieren.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite Mias Reaktion auf die Fotos. Lass sie zunächst skeptisch oder verwirrt wirken, bevor sie ihre Aufregung zeigt.",
+    "Zeile 16: Streiche Jonas' Vorschlag, dass Mia die Fotos selbst gemacht haben könnte. Er wirkt unlogisch und schwächt seinen Charakter.",
+    "Zeile 23: Überarbeite Jonas' Begründung. Lass ihn subtiler und verletzlicher wirken, anstatt direkt zu gestehen, dass er Aufmerksamkeit wollte.",
+    "Zeile 28: Lass Nex eine stärkere Reaktion zeigen. Er könnte Jonas zunächst schimpfen oder ihm Vorwürfe machen, bevor er ihm die Möglichkeit gibt, sich zu erklären.",
+    "Zeile 33: Ersetze die Erzählerzeile durch eine prägnantere und spezifischere Aussage, die auf die Geschichte Bezug nimmt. Zum Beispiel: 'Manchmal ist Ehrlichkeit schmerzhafter als jede Lüge.'",
+    "Überprüfe den gesamten Dialog auf Authentizität. Die Sprache wirkt stellenweise zu formell und wenig jugendlich."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 501.3
+  }
+ ],
+ "dauer_s": 1662.9,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 129.0,
+  "plan_s": 307.8,
+  "dialog_s": 562.3,
+  "lektorat_s": 511.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 824.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 6.5,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.67,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 5.54,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 14,
+      "zitat": "Ich fühle mich, als würde ich mich nicht mehr kennen.",
+      "kriterium": "dialog",
+      "problem": "Die Emotion wird nicht authentisch vermittelt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Ich bin eifersüchtig.",
+      "kriterium": "motiv",
+      "problem": "Das Motiv wird erst spät und plump offenbart.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 33,
+      "zitat": "Manchmal braucht es Mut, die Wahrheit zu sagen – und die Kraft, sie zu verzeihen.",
+      "kriterium": "ende",
+      "problem": "Die letzte Zeile fühlt sich aufgesetzt an und passt nicht zur Geschichte.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Fotos von Mia manipuliert, um ihre Aufmerksamkeit zu erregen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Eifersucht",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet alte Fotos von sich in ihrem Schrank, die sie nicht gemacht hat. Jonas gibt zu, sie manipuliert zu haben, um Mia auf sich aufmerksam zu machen. Nex und Mia sind enttäuscht, Jonas entschuldigt sich.",
+    "anweisungen": [
+     "In Zeile 14: Mia sollte ihre Verwirrung und Verletzlichkeit authentischer ausdrücken.",
+     "In Zeile 25: Jonas' Motiv sollte früher und subtiler eingearbeitet werden.",
+     "In Zeile 33: Die letzte Zeile sollte eine natürliche Folge der Geschichte sein, anstatt wie ein Moralstatement zu klingen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 274.2
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 5.8,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Hier sind Fotos von mir in Paris.",
+      "kriterium": "logik",
+      "problem": "Die Aufregung wirkt übertrieben, da es sich um alte Fotos handelt. Warum ist Mia so aufgeregt, sie zu zeigen?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Nein, ich war noch nie in Paris.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage wirkt abrupt und wenig natürlich. Ein wenig mehr Aufbau wäre besser.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Vielleicht... vielleicht hast du die Fotos selbst gemacht",
+      "kriterium": "figuren",
+      "problem": "Jonas' Vorschlag wirkt unpassend und wenig glaubwürdig, da Mia ihn sofort zurückweist. Es ist eine schwache Versuchs-Ablenkung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Ich hab die Fotos manipuliert. Ich wollte, dass du auf mich hörst, Mia.",
+      "kriterium": "dialog",
+      "problem": "Die Begründung wirkt klischeehaft und wenig überzeugend. Die Formulierung ist zu direkt und wenig subtil.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Digga, das war nicht cool. Aber wir können darüber reden.",
+      "kriterium": "dialog",
+      "problem": "Nex' Reaktion ist zu sanft und wenig konfrontativ angesichts von Jonas' Täuschung. Es fehlt eine angemessene Reaktion auf den Vertrauensbruch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 33,
+      "Zitat": "Manchmal braucht es Mut, die Wahrheit zu sagen",
+      "kriterium": "ende",
+      "problem": "Die Erzählerzeile ist eine Plattitüde und bietet keine echte Pointe oder Reflexion über die Geschichte. Sie ist generisch und wenig einprägsam.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet manipulierte Fotos, die sie in Städten zeigen, in denen sie nie war.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Eifersucht und der Wunsch nach Aufmerksamkeit von Mia.",
+     "wendung": "Jonas gesteht, die Fotos manipuliert zu haben.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet alte Fotos von sich in Paris und Barcelona, die sie nicht selbst gemacht haben könnte. Jonas gesteht, die Fotos manipuliert zu haben, um Mias Aufmerksamkeit zu gewinnen, da er sich von ihr und Nex ignoriert fühlt. Am Ende entschuldigen sich Jonas und Mia, und Nex ermutigt Jonas, in Zukunft offen zu kommunizieren.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite Mias Reaktion auf die Fotos. Lass sie zunächst skeptisch oder verwirrt wirken, bevor sie ihre Aufregung zeigt.",
+     "Zeile 16: Streiche Jonas' Vorschlag, dass Mia die Fotos selbst gemacht haben könnte. Er wirkt unlogisch und schwächt seinen Charakter.",
+     "Zeile 23: Überarbeite Jonas' Begründung. Lass ihn subtiler und verletzlicher wirken, anstatt direkt zu gestehen, dass er Aufmerksamkeit wollte.",
+     "Zeile 28: Lass Nex eine stärkere Reaktion zeigen. Er könnte Jonas zunächst schimpfen oder ihm Vorwürfe machen, bevor er ihm die Möglichkeit gibt, sich zu erklären.",
+     "Zeile 33: Ersetze die Erzählerzeile durch eine prägnantere und spezifischere Aussage, die auf die Geschichte Bezug nimmt. Zum Beispiel: 'Manchmal ist Ehrlichkeit schmerzhafter als jede Lüge.'",
+     "Überprüfe den gesamten Dialog auf Authentizität. Die Sprache wirkt stellenweise zu formell und wenig jugendlich."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 501.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.54",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.8"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 14,
+    "zitat": "Ich fühle mich, als würde ich mich nicht mehr kennen.",
+    "kriterium": "dialog",
+    "problem": "Die Emotion wird nicht authentisch vermittelt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Ich bin eifersüchtig.",
+    "kriterium": "motiv",
+    "problem": "Das Motiv wird erst spät und plump offenbart.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 33,
+    "zitat": "Manchmal braucht es Mut, die Wahrheit zu sagen – und die Kraft, sie zu verzeihen.",
+    "kriterium": "ende",
+    "problem": "Die letzte Zeile fühlt sich aufgesetzt an und passt nicht zur Geschichte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Hier sind Fotos von mir in Paris.",
+    "kriterium": "logik",
+    "problem": "Die Aufregung wirkt übertrieben, da es sich um alte Fotos handelt. Warum ist Mia so aufgeregt, sie zu zeigen?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Nein, ich war noch nie in Paris.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage wirkt abrupt und wenig natürlich. Ein wenig mehr Aufbau wäre besser.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Vielleicht... vielleicht hast du die Fotos selbst gemacht",
+    "kriterium": "figuren",
+    "problem": "Jonas' Vorschlag wirkt unpassend und wenig glaubwürdig, da Mia ihn sofort zurückweist. Es ist eine schwache Versuchs-Ablenkung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Ich hab die Fotos manipuliert. Ich wollte, dass du auf mich hörst, Mia.",
+    "kriterium": "dialog",
+    "problem": "Die Begründung wirkt klischeehaft und wenig überzeugend. Die Formulierung ist zu direkt und wenig subtil.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Digga, das war nicht cool. Aber wir können darüber reden.",
+    "kriterium": "dialog",
+    "problem": "Nex' Reaktion ist zu sanft und wenig konfrontativ angesichts von Jonas' Täuschung. Es fehlt eine angemessene Reaktion auf den Vertrauensbruch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 33,
+    "Zitat": "Manchmal braucht es Mut, die Wahrheit zu sagen",
+    "kriterium": "ende",
+    "problem": "Die Erzählerzeile ist eine Plattitüde und bietet keine echte Pointe oder Reflexion über die Geschichte. Sie ist generisch und wenig einprägsam.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet manipulierte Fotos, die sie in Städten zeigen, in denen sie nie war.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Eifersucht und der Wunsch nach Aufmerksamkeit von Mia.",
+   "wendung": "Jonas gesteht, die Fotos manipuliert zu haben.",
+   "offene_fragen": []
+  },
+  "zusammenfassung": "Mia findet alte Fotos von sich in Paris und Barcelona, die sie nicht selbst gemacht haben könnte. Jonas gesteht, die Fotos manipuliert zu haben, um Mias Aufmerksamkeit zu gewinnen, da er sich von ihr und Nex ignoriert fühlt. Am Ende entschuldigen sich Jonas und Mia, und Nex ermutigt Jonas, in Zukunft offen zu kommunizieren.",
+  "anweisungen": [
+   "In Zeile 14: Mia sollte ihre Verwirrung und Verletzlichkeit authentischer ausdrücken.",
+   "In Zeile 25: Jonas' Motiv sollte früher und subtiler eingearbeitet werden.",
+   "In Zeile 33: Die letzte Zeile sollte eine natürliche Folge der Geschichte sein, anstatt wie ein Moralstatement zu klingen.",
+   "Zeile 2: Überarbeite Mias Reaktion auf die Fotos. Lass sie zunächst skeptisch oder verwirrt wirken, bevor sie ihre Aufregung zeigt.",
+   "Zeile 16: Streiche Jonas' Vorschlag, dass Mia die Fotos selbst gemacht haben könnte. Er wirkt unlogisch und schwächt seinen Charakter.",
+   "Zeile 23: Überarbeite Jonas' Begründung. Lass ihn subtiler und verletzlicher wirken, anstatt direkt zu gestehen, dass er Aufmerksamkeit wollte.",
+   "Zeile 28: Lass Nex eine stärkere Reaktion zeigen. Er könnte Jonas zunächst schimpfen oder ihm Vorwürfe machen, bevor er ihm die Möglichkeit gibt, sich zu erklären.",
+   "Zeile 33: Ersetze die Erzählerzeile durch eine prägnantere und spezifischere Aussage, die auf die Geschichte Bezug nimmt. Zum Beispiel: 'Manchmal ist Ehrlichkeit schmerzhafter als jede Lüge.'",
+   "Überprüfe den gesamten Dialog auf Authentizität. Die Sprache wirkt stellenweise zu formell und wenig jugendlich."
+  ]
+ },
+ "werkstatt_lauf": "27"
+}
