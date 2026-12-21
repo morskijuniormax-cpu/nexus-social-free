@@ -1,0 +1,674 @@
+{
+ "saetze": [
+  "Kiki, ich weiß, was du tust – und ich werde es niemandem sagen.",
+  "Digga, was soll der Scheiß? Spuck's aus.",
+  "Alter, was geht hier ab? Wer droht dir?",
+  "Das klingt nicht gut. Was ist los?",
+  "Dieser Influencer weiß von meinem Bruder. Der arbeitet für den.",
+  "Was? Dein Bruder? Warum?",
+  "Keine Ahnung. Er sagt, es ist nicht so, wie ich denke.",
+  "Der Influencer stellt Kiki vor eine unmögliche Wahl.",
+  "Warum tust du das? Was willst du von mir?",
+  "Das ist ja krank! Wir können das nicht zulassen.",
+  "Kiki, du musst die Wahrheit sagen. Egal, was passiert.",
+  "Aber was ist mit meinem Bruder? Und mit Mama?",
+  "Wir finden einen Weg. Zusammen.",
+  "Warum hast du mir nicht gesagt, dass du das Geld für Mama brauchst?",
+  "Kiki steht vor einer schwierigen Entscheidung. Was wird sie tun?",
+  "Ich werde die Wahrheit sagen. Aber ich werde dich beschützen.",
+  "Und wie?",
+  "Vertrau mir.",
+  "Was wird die Schule dazu sagen?",
+  "Du hast mich in diese Scheiße reingeritten! Was soll ich denn jetzt machen?",
+  "Wir können nicht einfach zuschauen. Wir müssen was unternehmen.",
+  "Aber wie? Der Influencer hat alle Trümpfe in der Hand.",
+  "Vielleicht... vielleicht sollte ich mit meinem Bruder reden. Ihm alles erklären.",
+  "Und dann? Er wird trotzdem erpresst. Das ist keine Lösung.",
+  "Kiki hat recht. Wir müssen mit ihm reden. Zusammen.",
+  "Aber was, wenn er sauer wird? Wenn er denkt, ich verrate ihn?",
+  "Dann sagen wir ihm, dass wir für ihn da sind. Egal, was passiert.",
+  "Wir sind eine Familie. Das versteht er.",
+  "Okay. Lass uns zu ihm gehen. Jetzt.",
+  "Wer wird am Ende gewinnen – die Wahrheit oder die Loyalität?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "erzaehler",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "erzaehler",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "nervoes",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Wahrheit",
+  "Loyalität",
+  "Erpressung",
+  "Familie",
+  "Influencer",
+  "Entscheidung",
+  "Geheimnis",
+  "Schutz"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Kiki",
+  "#Geheimnis",
+  "#Erpressung",
+  "#Familie",
+  "#Wahrheit",
+  "#Loyalität",
+  "#Entscheidung"
+ ],
+ "titel": "Kikis schwerste Entscheidung",
+ "stimmung": "emotional",
+ "beschreibung": "Kiki entdeckt, dass ihr Bruder für einen unehrlichen Influencer arbeitet, um Schulden zu begleichen. Als der Influencer sie erpresst, steht Kiki vor einer schweren Entscheidung.",
+ "pruef_fehler": [],
+ "woerter": 273,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Kiki findet heraus, dass ihr Bruder heimlich für einen Influencer arbeitet, der Falschmeldungen verbreitet, und muss entscheiden, ob sie ihn verrät oder schweigt, als der Influencer sie erpresst.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Kikis Bruder arbeitet für den Influencer, um Schulden ihrer kranken Mutter zu bezahlen. Der Influencer erpresst Kiki, damit sie schweigt, indem er droht, ihre Mutter zu verraten.\n\nMOTIVE:\n- Nex: Will ihren Bruder beschützen, ohne die Wahrheit zu kennen.\n- Kiki: Will die Wahrheit ans Licht bringen, hat aber Mitleid mit ihrem Bruder.\n- Mia: Will, dass Kiki die Wahrheit sagt, auch wenn es schwierig ist.\n\nHOOK: \"Kiki, ich weiß, was du tust – und ich werde es niemandem sagen.\"\n\nKONFLIKT: Kiki muss entscheiden, ob sie ihren Bruder verrät oder den Erpresser deckt. Persönlich steht ihre Loyalität zur Familie und ihre Integrität auf dem Spiel.\n\nHINWEISE:\n- Kiki: \"Ich dachte, du bist klüger als das.\"\n- Bruder: \"Es ist nicht so, wie du denkst, Kiki.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt zuerst den Influencer, der Kiki erpresst, weil er offensichtlich unehrlich ist.\n\nESKALATION: Der Influencer droht, die Wahrheit über Kikis Bruder an die ganze Schule zu veröffentlichen, wenn sie nicht schweigt.\n\nWENDUNG: Kiki entdeckt, dass ihr Bruder das Geld für die Behandlung ihrer kranken Mutter braucht.\n\nAUFLOESUNG: Kiki: \"Warum hast du mir nicht gesagt, dass du das Geld für Mama brauchst?\"\n\nENDE: Kiki entscheidet sich, die Wahrheit zu sagen, aber findet einen Weg, ihren Bruder zu beschützen, indem sie den Influencer zur Rede stellt und ihn dazu bringt, die Erpressung zu beenden. Der Cliffhanger: \"Was wird die Schule dazu sagen?\"\n\nSTIMMUNG: emotional|spannung\n\nORTE: jugendzimmer|stadt",
+ "versuch": 1,
+ "dauer_s": 2423.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 331.1,
+  "plan_s": 431.9,
+  "dialog_s": 781.9,
+  "lektorat_s": 563.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "544f836ad9",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Dieser Influencer weiß von meinem Bruder.",
+     "kriterium": "motiv",
+     "problem": "Das Motiv des Influencers ist unklar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Das ist ja krank! Wir können das nicht zulassen.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unecht und klischeehaft.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Aber wie? Der Influencer hat alle Trümpfe in der Hand.",
+     "kriterium": "logik",
+     "problem": "Die Lösung des Problems erscheint unlogisch und vorhersehbar.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki wird von einem Influencer erpresst.",
+    "wer_ist_verantwortlich": "Der Influencer",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was will der Influencer von Kiki?",
+     "Was hat Kikis Bruder damit zu tun?"
+    ]
+   },
+   "zusammenfassung": "Kiki wird von einem Influencer erpresst, der von Kikis Bruder weiß. Nex und Mia versuchen Kiki zu helfen und eine Lösung zu finden, während Kiki mit der Entscheidung hadert, ob sie die Wahrheit sagen soll oder nicht.",
+   "anweisungen": [
+    "Erklären Sie das Motiv des Influencers klarer.",
+    "Arbeiten Sie an den Dialogen, um sie natürlicher und weniger klischeehaft zu gestalten.",
+    "Entwickeln Sie eine überraschendere Wendung, die den Handlungsverlauf verändert.",
+    "Klären Sie die offenen Fragen, die im Text auftauchen, um die Geschichte schlüssiger zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 398.6
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.41,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Kiki, ich weiß, was du tust",
+     "kriterium": "hook",
+     "problem": "Der Erzähler-Hook ist schwach und generisch. Es wird sofort eine Geheimnis enthüllt, ohne dass der Zuschauer eine Bindung aufgebaut hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Dieser Influencer weiß von meinem Bruder.",
+     "kriterium": "logik",
+     "problem": "Der plötzliche Auftauchen des Influencers und die Erpressung wirken unvorbereitet und unlogisch. Es fehlt eine Einleitung, wie der Influencer auf Kiki's Bruder gestoßen ist.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Warum hast du mir nicht gesagt, dass du das Geld für Mama brauchst?",
+     "kriterium": "figuren",
+     "problem": "Diese Zeile kommt ohne Vorwarnung und wirkt aufgesetzt. Es ist ein billiger Trick, um Drama zu erzeugen, ohne dass es organisch aus den Charakteren entsteht.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Du hast mich in diese Scheiße reingeritten!",
+     "kriterium": "dialog",
+     "problem": "Der Slang ist übertrieben und wirkt unnatürlich. Der Satz ist klischeehaft und wenig originell.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Vielleicht... vielleicht sollte ich mit meinem Bruder reden.",
+     "kriterium": "straffheit",
+     "problem": "Die wiederholte Verwendung von 'vielleicht' schwächt die Entscheidungskraft von Kiki und lässt die Handlung zögerlich wirken.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "zitat": "Wer wird am Ende gewinnen – die Wahrheit oder die Loyalität?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist zu allgemein und bietet keine echte Auflösung. Es ist eine billige Methode, um die Zuschauer zu fesseln, anstatt eine befriedigende Geschichte zu erzählen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Influencer erpresst Kiki, weil ihr Bruder in dessen Machenschaften verwickelt ist.",
+    "wer_ist_verantwortlich": "Ein unbekannter Influencer und Kikis Bruder.",
+    "motiv": "unklar",
+    "wendung": "Kiki wird von einem Influencer erpresst, der von ihrem Bruder weiß.",
+    "offene_fragen": [
+     "Warum arbeitet Kiki's Bruder für den Influencer?",
+     "Was genau macht der Influencer?",
+     "Was ist der Inhalt der Erpressung?",
+     "Warum weiß der Influencer von Kiki's Bruder?"
+    ]
+   },
+   "zusammenfassung": "Kiki wird von einem Influencer erpresst, weil ihr Bruder in dessen Machenschaften verwickelt ist. Nex und Mia unterstützen Kiki, die sich schließlich entscheidet, die Wahrheit zu sagen, um ihren Bruder zu schützen. Die Geschichte endet mit der Frage, ob Wahrheit oder Loyalität siegen werden.",
+   "anweisungen": [
+    "Zeile 1: Schreibe einen neuen, fesselnden Hook, der die Zuschauer sofort in die Geschichte zieht, ohne gleich alle Geheimnisse preiszugeben. Zeige Kiki in einer Situation, die ihre Persönlichkeit widerspiegelt.",
+    "Zeile 5: Füge eine Szene hinzu, die erklärt, wie der Influencer auf Kiki's Bruder gestoßen ist und warum er ihn für seine Zwecke einsetzt. Baue die Spannung langsam auf.",
+    "Zeile 14: Entferne diese Zeile komplett. Wenn das Geld für die Mutter wichtig ist, sollte es früher im Drehbuch etabliert werden.",
+    "Zeile 20: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide übermäßigen Slang.",
+    "Zeile 23: Gib Kiki einen stärkeren Grund, mit ihrem Bruder zu reden. Lass sie eine konkrete Strategie entwickeln, um ihn zu helfen.",
+    "Zeile 30: Ersetze die Frage durch eine prägnantere Aussage, die die Essenz der Geschichte zusammenfasst und einen Cliffhanger für die nächste Folge schafft."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 591.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 3.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.74,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Dieser Influencer weiß von meinem Bruder.",
+      "kriterium": "motiv",
+      "problem": "Das Motiv des Influencers ist unklar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Das ist ja krank! Wir können das nicht zulassen.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unecht und klischeehaft.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Aber wie? Der Influencer hat alle Trümpfe in der Hand.",
+      "kriterium": "logik",
+      "problem": "Die Lösung des Problems erscheint unlogisch und vorhersehbar.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki wird von einem Influencer erpresst.",
+     "wer_ist_verantwortlich": "Der Influencer",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was will der Influencer von Kiki?",
+      "Was hat Kikis Bruder damit zu tun?"
+     ]
+    },
+    "zusammenfassung": "Kiki wird von einem Influencer erpresst, der von Kikis Bruder weiß. Nex und Mia versuchen Kiki zu helfen und eine Lösung zu finden, während Kiki mit der Entscheidung hadert, ob sie die Wahrheit sagen soll oder nicht.",
+    "anweisungen": [
+     "Erklären Sie das Motiv des Influencers klarer.",
+     "Arbeiten Sie an den Dialogen, um sie natürlicher und weniger klischeehaft zu gestalten.",
+     "Entwickeln Sie eine überraschendere Wendung, die den Handlungsverlauf verändert.",
+     "Klären Sie die offenen Fragen, die im Text auftauchen, um die Geschichte schlüssiger zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 398.6
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.41,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Kiki, ich weiß, was du tust",
+      "kriterium": "hook",
+      "problem": "Der Erzähler-Hook ist schwach und generisch. Es wird sofort eine Geheimnis enthüllt, ohne dass der Zuschauer eine Bindung aufgebaut hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Dieser Influencer weiß von meinem Bruder.",
+      "kriterium": "logik",
+      "problem": "Der plötzliche Auftauchen des Influencers und die Erpressung wirken unvorbereitet und unlogisch. Es fehlt eine Einleitung, wie der Influencer auf Kiki's Bruder gestoßen ist.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Warum hast du mir nicht gesagt, dass du das Geld für Mama brauchst?",
+      "kriterium": "figuren",
+      "problem": "Diese Zeile kommt ohne Vorwarnung und wirkt aufgesetzt. Es ist ein billiger Trick, um Drama zu erzeugen, ohne dass es organisch aus den Charakteren entsteht.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Du hast mich in diese Scheiße reingeritten!",
+      "kriterium": "dialog",
+      "problem": "Der Slang ist übertrieben und wirkt unnatürlich. Der Satz ist klischeehaft und wenig originell.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Vielleicht... vielleicht sollte ich mit meinem Bruder reden.",
+      "kriterium": "straffheit",
+      "problem": "Die wiederholte Verwendung von 'vielleicht' schwächt die Entscheidungskraft von Kiki und lässt die Handlung zögerlich wirken.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 30,
+      "zitat": "Wer wird am Ende gewinnen – die Wahrheit oder die Loyalität?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist zu allgemein und bietet keine echte Auflösung. Es ist eine billige Methode, um die Zuschauer zu fesseln, anstatt eine befriedigende Geschichte zu erzählen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Influencer erpresst Kiki, weil ihr Bruder in dessen Machenschaften verwickelt ist.",
+     "wer_ist_verantwortlich": "Ein unbekannter Influencer und Kikis Bruder.",
+     "motiv": "unklar",
+     "wendung": "Kiki wird von einem Influencer erpresst, der von ihrem Bruder weiß.",
+     "offene_fragen": [
+      "Warum arbeitet Kiki's Bruder für den Influencer?",
+      "Was genau macht der Influencer?",
+      "Was ist der Inhalt der Erpressung?",
+      "Warum weiß der Influencer von Kiki's Bruder?"
+     ]
+    },
+    "zusammenfassung": "Kiki wird von einem Influencer erpresst, weil ihr Bruder in dessen Machenschaften verwickelt ist. Nex und Mia unterstützen Kiki, die sich schließlich entscheidet, die Wahrheit zu sagen, um ihren Bruder zu schützen. Die Geschichte endet mit der Frage, ob Wahrheit oder Loyalität siegen werden.",
+    "anweisungen": [
+     "Zeile 1: Schreibe einen neuen, fesselnden Hook, der die Zuschauer sofort in die Geschichte zieht, ohne gleich alle Geheimnisse preiszugeben. Zeige Kiki in einer Situation, die ihre Persönlichkeit widerspiegelt.",
+     "Zeile 5: Füge eine Szene hinzu, die erklärt, wie der Influencer auf Kiki's Bruder gestoßen ist und warum er ihn für seine Zwecke einsetzt. Baue die Spannung langsam auf.",
+     "Zeile 14: Entferne diese Zeile komplett. Wenn das Geld für die Mutter wichtig ist, sollte es früher im Drehbuch etabliert werden.",
+     "Zeile 20: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide übermäßigen Slang.",
+     "Zeile 23: Gib Kiki einen stärkeren Grund, mit ihrem Bruder zu reden. Lass sie eine konkrete Strategie entwickeln, um ihn zu helfen.",
+     "Zeile 30: Ersetze die Frage durch eine prägnantere Aussage, die die Essenz der Geschichte zusammenfasst und einen Cliffhanger für die nächste Folge schafft."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 591.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.41",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Dieser Influencer weiß von meinem Bruder.",
+    "kriterium": "motiv",
+    "problem": "Das Motiv des Influencers ist unklar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Das ist ja krank! Wir können das nicht zulassen.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unecht und klischeehaft.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Aber wie? Der Influencer hat alle Trümpfe in der Hand.",
+    "kriterium": "logik",
+    "problem": "Die Lösung des Problems erscheint unlogisch und vorhersehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "zitat": "Kiki, ich weiß, was du tust",
+    "kriterium": "hook",
+    "problem": "Der Erzähler-Hook ist schwach und generisch. Es wird sofort eine Geheimnis enthüllt, ohne dass der Zuschauer eine Bindung aufgebaut hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Dieser Influencer weiß von meinem Bruder.",
+    "kriterium": "logik",
+    "problem": "Der plötzliche Auftauchen des Influencers und die Erpressung wirken unvorbereitet und unlogisch. Es fehlt eine Einleitung, wie der Influencer auf Kiki's Bruder gestoßen ist.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Warum hast du mir nicht gesagt, dass du das Geld für Mama brauchst?",
+    "kriterium": "figuren",
+    "problem": "Diese Zeile kommt ohne Vorwarnung und wirkt aufgesetzt. Es ist ein billiger Trick, um Drama zu erzeugen, ohne dass es organisch aus den Charakteren entsteht.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Du hast mich in diese Scheiße reingeritten!",
+    "kriterium": "dialog",
+    "problem": "Der Slang ist übertrieben und wirkt unnatürlich. Der Satz ist klischeehaft und wenig originell.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Vielleicht... vielleicht sollte ich mit meinem Bruder reden.",
+    "kriterium": "straffheit",
+    "problem": "Die wiederholte Verwendung von 'vielleicht' schwächt die Entscheidungskraft von Kiki und lässt die Handlung zögerlich wirken.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 30,
+    "zitat": "Wer wird am Ende gewinnen – die Wahrheit oder die Loyalität?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist zu allgemein und bietet keine echte Auflösung. Es ist eine billige Methode, um die Zuschauer zu fesseln, anstatt eine befriedigende Geschichte zu erzählen.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Influencer erpresst Kiki, weil ihr Bruder in dessen Machenschaften verwickelt ist.",
+   "wer_ist_verantwortlich": "Ein unbekannter Influencer und Kikis Bruder.",
+   "motiv": "unklar",
+   "wendung": "Kiki wird von einem Influencer erpresst, der von ihrem Bruder weiß.",
+   "offene_fragen": [
+    "Warum arbeitet Kiki's Bruder für den Influencer?",
+    "Was genau macht der Influencer?",
+    "Was ist der Inhalt der Erpressung?",
+    "Warum weiß der Influencer von Kiki's Bruder?"
+   ]
+  },
+  "zusammenfassung": "Kiki wird von einem Influencer erpresst, weil ihr Bruder in dessen Machenschaften verwickelt ist. Nex und Mia unterstützen Kiki, die sich schließlich entscheidet, die Wahrheit zu sagen, um ihren Bruder zu schützen. Die Geschichte endet mit der Frage, ob Wahrheit oder Loyalität siegen werden.",
+  "anweisungen": [
+   "Erklären Sie das Motiv des Influencers klarer.",
+   "Arbeiten Sie an den Dialogen, um sie natürlicher und weniger klischeehaft zu gestalten.",
+   "Entwickeln Sie eine überraschendere Wendung, die den Handlungsverlauf verändert.",
+   "Klären Sie die offenen Fragen, die im Text auftauchen, um die Geschichte schlüssiger zu gestalten.",
+   "Zeile 1: Schreibe einen neuen, fesselnden Hook, der die Zuschauer sofort in die Geschichte zieht, ohne gleich alle Geheimnisse preiszugeben. Zeige Kiki in einer Situation, die ihre Persönlichkeit widerspiegelt.",
+   "Zeile 5: Füge eine Szene hinzu, die erklärt, wie der Influencer auf Kiki's Bruder gestoßen ist und warum er ihn für seine Zwecke einsetzt. Baue die Spannung langsam auf.",
+   "Zeile 14: Entferne diese Zeile komplett. Wenn das Geld für die Mutter wichtig ist, sollte es früher im Drehbuch etabliert werden.",
+   "Zeile 20: Überarbeite den Dialog, um ihn natürlicher und weniger klischeehaft zu gestalten. Vermeide übermäßigen Slang.",
+   "Zeile 23: Gib Kiki einen stärkeren Grund, mit ihrem Bruder zu reden. Lass sie eine konkrete Strategie entwickeln, um ihn zu helfen.",
+   "Zeile 30: Ersetze die Frage durch eine prägnantere Aussage, die die Essenz der Geschichte zusammenfasst und einen Cliffhanger für die nächste Folge schafft."
+  ]
+ },
+ "werkstatt_lauf": "28"
+}

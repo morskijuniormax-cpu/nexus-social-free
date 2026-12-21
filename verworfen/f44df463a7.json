@@ -1,0 +1,826 @@
+{
+ "saetze": [
+  "Ich weiß, was Emma versteckt – und es ist nicht das, was du denkst.",
+  "Emma, ich hab gesehen, wie du mit Lotta schreibst. Warum erzählst du mir nichts?",
+  "Was ist los, Leute? Warum so ernst?",
+  "Ich versteh das nicht. Wir sind doch beste Freundinnen.",
+  "Vielleicht hat Emma einen Grund, warum sie nichts sagt.",
+  "Nex, gib Emma eine Chance, sich zu erklären.",
+  "Okay, Emma, was ist los? Warum schreibst du mit Lotta?",
+  "Lina, du hast vergessen, dass Lotta zurückkommt, oder?",
+  "Oh... das wusste ich nicht. Es tut mir leid, Emma.",
+  "Ich war so beschäftigt, dass ich es vergessen habe.",
+  "Nein, es ist nicht okay. Ich hätte es nicht vergessen dürfen.",
+  "Ich verspreche, dass ich Lotta bald besuchen komme.",
+  "Vielleicht könnt ihr das klären und nach vorne schauen.",
+  "Ja, Leute, alles wird gut. Wir sind ein Team.",
+  "Und warum hast du mir das nicht einfach gesagt?",
+  "Leute, chill mal! Das ist doch kein Weltuntergang.",
+  "Nex, vielleicht solltest du dich erstmal beruhigen.",
+  "Nein, Mia, ich will jetzt eine echte Antwort!",
+  "Okay, aber jetzt ist die Stimmung komplett im Eimer.",
+  "Nex, du weißt, dass Emma immer das Beste für dich will.",
+  "Ich weiß, aber... ich fühle mich so ausgeschlossen.",
+  "Also, was machen wir jetzt? Die Stunde ist fast um.",
+  "Vielleicht sollten wir das Gespräch einfach fortsetzen.",
+  "Manchmal vergisst man die wichtigsten Dinge. Aber Freunde sind es, die einen daran erinnern.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Freundschaft",
+  "Überraschung",
+  "Vergessen",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Überraschung",
+  "#Wahrheit",
+  "#Vergessen",
+  "#Emotionen",
+  "#TikTokStory"
+ ],
+ "titel": "Emmas Überraschung",
+ "stimmung": "emotional",
+ "beschreibung": "Lina entdeckt, dass ihre beste Freundin Emma heimlich mit ihrer Schwester Lotta chattet. Doch die Wahrheit ist anders als erwartet. Eine emotionale Geschichte über Freundschaft und Vergessen.",
+ "pruef_fehler": [],
+ "woerter": 235,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "mia"
+ ],
+ "idee": "Lina entdeckt, dass ihre beste Freundin Emma heimlich mit ihrer Schwester chats, die Lina seit Jahren nicht mehr sieht, und vermutet, dass Emma ihr etwas verschweigt.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Lina vermutet, dass Emma mit ihrer Schwester Lotta chattet, aber in Wahrheit plant Emma Lotta zu überraschen, weil Lotta bald zurückzieht und Lina es vergisst.\n\nMOTIVE:\n- Lina: Will wissen, was Emma und Lotta besprechen und fühlt sich ausgeschlossen.\n- Emma: Will Lotta überraschen, ohne Lina zu verraten, die es vergessen hat.\n- Mia: Beobachtet die Situation und will die Wahrheit sagen, aber niemand hört ihr zu.\n\nHOOK: \"Ich weiß, was Emma versteckt – und es ist nicht das, was du denkst.\"\n\nKONFLIKT: Lina will wissen, was Emma und Lotta besprechen. Persönlich steht ihre Freundschaft und ihr Vertrauen auf dem Spiel.\n\nHINWEISE:\n- Lina: \"Emma, du schreibst schon seit Wochen mit Lotta!\"\n- Emma: \"Es ist nicht so, wie du denkst, Lina!\"\n\nFALSCHE_FAEHRTE: Lina verdächtigt Emma, dass sie etwas über sie mit Lotta bespricht, weil Emma immer heimlich auf ihr Handy schaut.\n\nESKALATION: Lina konfrontiert Emma vor der ganzen Klasse und verlangt Antworten. Die Spannung steigt, als Emma sich weigert, etwas zu sagen.\n\nWENDUNG: Mia enthüllt, dass Lotta bald zurückzieht und Emma sie überraschen wollte.\n\nAUFLOESUNG: Mia: \"Lina, Emma wollte Lotta überraschen, weil sie bald zurückzieht und du hast es vergessen.\"\n\nENDE: Lina entschuldigt sich bei Emma und verspricht, ihre Schwester bald zu besuchen.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, klassenzimmer",
+ "id": "f44df463a7",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.2,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Krank! Emma, raus mit der Sprache!“ / „Ja, Emma, raus mit der Sprache!“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Krank! Emma, raus mit der Sprache!“ / „Ja, Emma, raus mit der Sprache!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ehrlich jetzt? Lina, Emma wollte Lotta überraschen, weil sie bald zurückzieht und du hast es vergessen.",
+     "kriterium": "dialog",
+     "problem": "Die Art und Weise, wie Mia die Wahrheit sagt, klingt zu förmlich und nicht wie eine echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Leute, beruhigt euch! Es gibt sicher eine einfache Erklärung.",
+     "kriterium": "konflikt",
+     "problem": "Lea versucht, die Situation zu beruhigen, aber ihre Aussage trägt nicht dazu bei, den Konflikt zu lösen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ich fühle mich so dumm. Ich hätte es wissen müssen.",
+     "kriterium": "ende",
+     "problem": "Das Ende der Geschichte ist zu abrupt und es bleibt ein ungutes Gefühl zwischen Nex und Emma.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex entdeckt, dass Emma Lotta etwas verheimlicht und es kommt zu einem Streit.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "Emma wollte Lotta überraschen, weil sie bald umzieht.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex findet heraus, dass Emma Lotta hinter ihrem Rücken etwas verheimlicht. Es stellt sich heraus, dass Emma Lotta überraschen wollte, weil sie bald umzieht. Nex fühlt sich von Emma betrogen und es kommt zu einem Streit.",
+   "anweisungen": [
+    "Die Art und Weise, wie Mia die Wahrheit sagt, sollte überarbeitet werden, um natürlicher zu klingen.",
+    "Lea sollte eine konstruktivere Rolle in der Konfliktlösung spielen.",
+    "Das Ende der Geschichte sollte überarbeitet werden, um einen befriedigenderen Abschluss zu bieten.",
+    "Es wäre hilfreich, wenn die Motivationen der Figuren klarer herausgearbeitet würden.",
+    "Die Konfliktsituation sollte weiter ausgearbeitet werden, um sie glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 378.0
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Krank! Emma, raus mit der Sprache!“ / „Ja, Emma, raus mit der Sprache!“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Krank! Emma, raus mit der Sprache!“ / „Ja, Emma, raus mit der Sprache!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Emma, du schreibst",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Emma, du versteckst was",
+     "Kriterium": "konflikt",
+     "problem": "Nex' Anschuldigung kommt ohne Vorwarnung und wirkt übertrieben dramatisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Sag es mir! Ich will",
+     "Kriterium": "dialog",
+     "problem": "Die wiederholte Forderung nach der Wahrheit ist unnötig und repetitiv.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Krank! Emma, raus mit",
+     "Kriterium": "dialog",
+     "problem": "Leas Kommentar ist klischeehaft und trägt wenig zur Geschichte bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich dachte, wir sind",
+     "Kriterium": "figuren",
+     "problem": "Nex' Reaktion ist überzogen und inkonsistent mit dem Charakter einer loyalen besten Freundin.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Sag einfach die Wahrheit!",
+     "Kriterium": "dialog",
+     "problem": "Wiederholende Forderung nach der Wahrheit, die bereits klar ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Wild! Das ist ja",
+     "Kriterium": "dialog",
+     "problem": "Leas Kommentar ist unnötig dramatisch und trägt nichts zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Ich fühle mich so",
+     "Kriterium": "figuren",
+     "problem": "Nex' plötzliche Dummheit wirkt unmotiviert und wenig überzeugend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Wer hat schon mal",
+     "Kriterium": "ende",
+     "problem": "Das Outro ist generisch und lenkt von der eigentlichen Geschichte ab.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex beschuldigt Emma, etwas mit Lotta zu verbergen, was zu einem Streit führt. Es stellt sich heraus, dass Emma Lotta überraschen wollte, weil sie bald wegzieht, und Nex hat dies vergessen.",
+    "wer_ist_verantwortlich": "Nex hat den Fehler gemacht, Emma zu verdächtigen und die Situation zu eskalieren.",
+    "motiv": "Nex wollte die Wahrheit über die Kommunikation zwischen Emma und Lotta herausfinden, aus Angst, dass etwas zwischen ihnen vor sich geht.",
+    "wendung": "Die Wendung ist, dass Emma und Lotta gar nichts verheimlichen, sondern Emma Lotta überraschen wollte.",
+    "offene_fragen": [
+     "Warum hat Emma Lotta nicht direkt gesagt, dass sie sie überraschen will?",
+     "Warum hat Nex vergessen, dass Lotta bald wegzieht?"
+    ]
+   },
+   "zusammenfassung": "Nex, Lea und Mia streiten sich, weil Nex glaubt, Emma und Lotta hätten etwas vor. Es stellt sich heraus, dass Emma nur Lotta überraschen wollte, da diese bald wegzieht, und Nex hat es vergessen. Nex entschuldigt sich und verspricht, Lotta zu besuchen, bevor sie geht.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, Emma, du schreibst\" durch eine natürlichere Formulierung, die zum Charakter von Nex passt. Vermeide übertriebenen Slang.",
+    "Zeile 4: Reduziere die Dramatik von Nex' Anschuldigung. Lass sie subtiler beginnen, z.B. mit einer Frage statt einer direkten Beschuldigung.",
+    "Zeile 5 & 16: Entferne die wiederholten Forderungen nach der Wahrheit. Lass die Informationen auf natürlichere Weise ans Licht kommen.",
+    "Zeile 7 & 18: Streiche Leas übertriebene Kommentare. Sie lenken ab und tragen nichts zur Geschichte bei.",
+    "Zeile 13: Überarbeite Nex' Reaktion, um sie glaubwürdiger zu machen. Zeige, dass sie sich zuerst unsicher fühlt, bevor sie wütend wird.",
+    "Zeile 20: Zeige Nex' Erkenntnis subtiler. Lass sie z.B. nachdenklich sein, anstatt sich \"dumm\" zu fühlen.",
+    "Zeile 23: Ersetze das generische Outro durch einen Abschluss, der die Geschichte aufgreift und einen bleibenden Eindruck hinterlässt. Zum Beispiel: 'Manchmal vergisst man die wichtigsten Dinge. Aber Freunde sind es, die einen daran erinnern.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 623.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Vielleicht hat Emma einen Grund, warum sie nichts sagt.",
+     "kriterium": "dialog",
+     "problem": "Die Antwort auf Nex' Frage ist vage und gibt keine Klarheit über Emmas Motiv.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Und warum hast du mir das nicht einfach gesagt?",
+     "kriterium": "dialog",
+     "problem": "Nex' Frage an Emma ist unhöflich und drückt seine Wut aus, aber es gibt keine Antwort von Emma, um die Situation aufzulösen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Manchmal vergisst man die wichtigsten Dinge. Aber Freunde sind es, die einen daran erinnern.",
+     "kriterium": "ende",
+     "problem": "Das Ende der Geschichte ist zu vage und gibt keine befriedigende Lösung für den Konflikt.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex entdeckt, dass Emma mit Lotta schreibt und ist verärgert, weil sie es ihm nicht erzählt hat.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Emma Nex nicht erzählt, dass sie mit Lotta schreibt?"
+    ]
+   },
+   "zusammenfassung": "Nex findet heraus, dass Emma mit Lotta schreibt und ist aufgeregt, weil sie es ihm nicht erzählt hat. Mia und Lea versuchen, die Situation zu klären. Nex fühlt sich ausgeschlossen und ist wütend, als Emma ihm nicht erklärt, warum sie es ihm nicht gesagt hat.",
+   "anweisungen": [
+    "In Zeile 5: Mia sollte Emmas Motiv klarer ausdrücken, um Nex' Verärgerung zu beruhigen.",
+    "In Zeile 15: Füge Emmas Antwort ein, um den Konflikt aufzulösen und die Situation zu klären.",
+    "In Zeile 24: Füge eine klare Lösung für den Konflikt hinzu, um das Ende der Geschichte befriedigender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 373.4
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Ich weiß, was Emma versteckt",
+     "Kriterium": "hook",
+     "Problem": "Der Erzähler-Hook ist generisch und wenig einladend. Er verrät zu viel.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Was ist los, Leute?",
+     "Kriterium": "dialog",
+     "Problem": "Lea's Einwurf ist unnatürlich und dient nur dazu, die Situation zu kommentieren, ohne etwas zur Handlung beizutragen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich versteh das nicht.",
+     "Kriterium": "dialog",
+     "Problem": "Nex' Dialog ist klischeehaft und wenig originell. 'Ich verstehe das nicht' ist eine schwache Aussage.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Vielleicht hat Emma einen Grund",
+     "Kriterium": "dialog",
+     "Problem": "Mia's Aussage ist passiv und wenig hilfreich. Sie wiederholt nur eine offensichtliche Möglichkeit.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Das ist doch kein Weltuntergang.",
+     "Kriterium": "dialog",
+     "Problem": "Lea's Aussage ist unpassend und verharmlosend angesichts von Nex' Gefühlen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Die Stunde ist fast um.",
+     "Kriterium": "straffheit",
+     "Problem": "Der Zeitdruck ist irrelevant und dient nur dazu, die Handlung voranzutreiben, ohne einen sinnvollen Kontext.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Manchmal vergisst man die wichtigsten Dinge.",
+     "Kriterium": "ende",
+     "Problem": "Die Erzähler-Moral ist kitschig und uninspiriert. Sie fasst das Offensichtliche zusammen.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex ist wütend, weil Emma mit Lotta geschrieben hat, und es stellt sich heraus, dass Emma Nex' Geburtstag vergessen hatte.",
+    "wer_ist_verantwortlich": "Emma, weil sie Nex' Geburtstag vergessen hat und ihm das nicht gesagt hat.",
+    "motiv": "Emma hat Nex' Geburtstag vergessen, was zu dem Geheimnis geführt hat.",
+    "wendung": "Die Wendung ist, dass Emma nicht heimlich mit Lotta geschrieben hat, sondern Nex' Geburtstag vergessen hat.",
+    "offene_fragen": [
+     "Warum hat Emma mit Lotta geschrieben, wenn Lotta zurückkommt?",
+     "Warum hat Emma Nex' Geburtstag vergessen?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil Emma heimlich mit Lotta geschrieben hat, die bald zurückkehrt. Es stellt sich heraus, dass Emma Nex' Geburtstag vergessen hatte, was die Situation erklärt. Am Ende versöhnen sich die Freunde und erkennen, wie wichtig es ist, sich gegenseitig zu erinnern.",
+   "anweisungen": [
+    "Zeile 1: Schreibe den Hook komplett neu. Vermeide es, Informationen vorwegzunehmen. Beginne mit einer Frage oder einem spannenden Bild.",
+    "Zeile 3 & 16: Entferne Lea's dramatischen Einwürfe. Sie lenken ab und tragen nichts zur Handlung bei.",
+    "Zeile 4: Ersetze 'Ich verstehe das nicht' durch einen spezifischeren und emotionaleren Dialog.",
+    "Zeile 22: Entferne den Hinweis auf die Zeit. Er ist unnötig und wirkt aufgesetzt.",
+    "Zeile 24: Schreibe eine neue, weniger kitschige Moral. Lass die Zuschauer selbst über die Bedeutung der Geschichte nachdenken.",
+    "Zeile 1: Füge eine Andeutung hinzu, dass Emma Nex' Geburtstag vergessen hat, um die Wendung vorzubereiten."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 531.7
+  }
+ ],
+ "dauer_s": 1718.4,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 135.2,
+  "plan_s": 323.3,
+  "dialog_s": 508.0,
+  "lektorat_s": 464.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 890.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 5.0,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 3.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.8,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.71,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Vielleicht hat Emma einen Grund, warum sie nichts sagt.",
+      "kriterium": "dialog",
+      "problem": "Die Antwort auf Nex' Frage ist vage und gibt keine Klarheit über Emmas Motiv.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Und warum hast du mir das nicht einfach gesagt?",
+      "kriterium": "dialog",
+      "problem": "Nex' Frage an Emma ist unhöflich und drückt seine Wut aus, aber es gibt keine Antwort von Emma, um die Situation aufzulösen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Manchmal vergisst man die wichtigsten Dinge. Aber Freunde sind es, die einen daran erinnern.",
+      "kriterium": "ende",
+      "problem": "Das Ende der Geschichte ist zu vage und gibt keine befriedigende Lösung für den Konflikt.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex entdeckt, dass Emma mit Lotta schreibt und ist verärgert, weil sie es ihm nicht erzählt hat.",
+     "wer_ist_verantwortlich": "Emma",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Emma Nex nicht erzählt, dass sie mit Lotta schreibt?"
+     ]
+    },
+    "zusammenfassung": "Nex findet heraus, dass Emma mit Lotta schreibt und ist aufgeregt, weil sie es ihm nicht erzählt hat. Mia und Lea versuchen, die Situation zu klären. Nex fühlt sich ausgeschlossen und ist wütend, als Emma ihm nicht erklärt, warum sie es ihm nicht gesagt hat.",
+    "anweisungen": [
+     "In Zeile 5: Mia sollte Emmas Motiv klarer ausdrücken, um Nex' Verärgerung zu beruhigen.",
+     "In Zeile 15: Füge Emmas Antwort ein, um den Konflikt aufzulösen und die Situation zu klären.",
+     "In Zeile 24: Füge eine klare Lösung für den Konflikt hinzu, um das Ende der Geschichte befriedigender zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 373.4
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.9,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Ich weiß, was Emma versteckt",
+      "Kriterium": "hook",
+      "Problem": "Der Erzähler-Hook ist generisch und wenig einladend. Er verrät zu viel.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Was ist los, Leute?",
+      "Kriterium": "dialog",
+      "Problem": "Lea's Einwurf ist unnatürlich und dient nur dazu, die Situation zu kommentieren, ohne etwas zur Handlung beizutragen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ich versteh das nicht.",
+      "Kriterium": "dialog",
+      "Problem": "Nex' Dialog ist klischeehaft und wenig originell. 'Ich verstehe das nicht' ist eine schwache Aussage.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Vielleicht hat Emma einen Grund",
+      "Kriterium": "dialog",
+      "Problem": "Mia's Aussage ist passiv und wenig hilfreich. Sie wiederholt nur eine offensichtliche Möglichkeit.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Das ist doch kein Weltuntergang.",
+      "Kriterium": "dialog",
+      "Problem": "Lea's Aussage ist unpassend und verharmlosend angesichts von Nex' Gefühlen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Die Stunde ist fast um.",
+      "Kriterium": "straffheit",
+      "Problem": "Der Zeitdruck ist irrelevant und dient nur dazu, die Handlung voranzutreiben, ohne einen sinnvollen Kontext.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Manchmal vergisst man die wichtigsten Dinge.",
+      "Kriterium": "ende",
+      "Problem": "Die Erzähler-Moral ist kitschig und uninspiriert. Sie fasst das Offensichtliche zusammen.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex ist wütend, weil Emma mit Lotta geschrieben hat, und es stellt sich heraus, dass Emma Nex' Geburtstag vergessen hatte.",
+     "wer_ist_verantwortlich": "Emma, weil sie Nex' Geburtstag vergessen hat und ihm das nicht gesagt hat.",
+     "motiv": "Emma hat Nex' Geburtstag vergessen, was zu dem Geheimnis geführt hat.",
+     "wendung": "Die Wendung ist, dass Emma nicht heimlich mit Lotta geschrieben hat, sondern Nex' Geburtstag vergessen hat.",
+     "offene_fragen": [
+      "Warum hat Emma mit Lotta geschrieben, wenn Lotta zurückkommt?",
+      "Warum hat Emma Nex' Geburtstag vergessen?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil Emma heimlich mit Lotta geschrieben hat, die bald zurückkehrt. Es stellt sich heraus, dass Emma Nex' Geburtstag vergessen hatte, was die Situation erklärt. Am Ende versöhnen sich die Freunde und erkennen, wie wichtig es ist, sich gegenseitig zu erinnern.",
+    "anweisungen": [
+     "Zeile 1: Schreibe den Hook komplett neu. Vermeide es, Informationen vorwegzunehmen. Beginne mit einer Frage oder einem spannenden Bild.",
+     "Zeile 3 & 16: Entferne Lea's dramatischen Einwürfe. Sie lenken ab und tragen nichts zur Handlung bei.",
+     "Zeile 4: Ersetze 'Ich verstehe das nicht' durch einen spezifischeren und emotionaleren Dialog.",
+     "Zeile 22: Entferne den Hinweis auf die Zeit. Er ist unnötig und wirkt aufgesetzt.",
+     "Zeile 24: Schreibe eine neue, weniger kitschige Moral. Lass die Zuschauer selbst über die Bedeutung der Geschichte nachdenken.",
+     "Zeile 1: Füge eine Andeutung hinzu, dass Emma Nex' Geburtstag vergessen hat, um die Wendung vorzubereiten."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 531.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.71",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Vielleicht hat Emma einen Grund, warum sie nichts sagt.",
+    "kriterium": "dialog",
+    "problem": "Die Antwort auf Nex' Frage ist vage und gibt keine Klarheit über Emmas Motiv.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Und warum hast du mir das nicht einfach gesagt?",
+    "kriterium": "dialog",
+    "problem": "Nex' Frage an Emma ist unhöflich und drückt seine Wut aus, aber es gibt keine Antwort von Emma, um die Situation aufzulösen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Manchmal vergisst man die wichtigsten Dinge. Aber Freunde sind es, die einen daran erinnern.",
+    "kriterium": "ende",
+    "problem": "Das Ende der Geschichte ist zu vage und gibt keine befriedigende Lösung für den Konflikt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Ich weiß, was Emma versteckt",
+    "Kriterium": "hook",
+    "Problem": "Der Erzähler-Hook ist generisch und wenig einladend. Er verrät zu viel.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Was ist los, Leute?",
+    "Kriterium": "dialog",
+    "Problem": "Lea's Einwurf ist unnatürlich und dient nur dazu, die Situation zu kommentieren, ohne etwas zur Handlung beizutragen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ich versteh das nicht.",
+    "Kriterium": "dialog",
+    "Problem": "Nex' Dialog ist klischeehaft und wenig originell. 'Ich verstehe das nicht' ist eine schwache Aussage.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Vielleicht hat Emma einen Grund",
+    "Kriterium": "dialog",
+    "Problem": "Mia's Aussage ist passiv und wenig hilfreich. Sie wiederholt nur eine offensichtliche Möglichkeit.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Das ist doch kein Weltuntergang.",
+    "Kriterium": "dialog",
+    "Problem": "Lea's Aussage ist unpassend und verharmlosend angesichts von Nex' Gefühlen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Die Stunde ist fast um.",
+    "Kriterium": "straffheit",
+    "Problem": "Der Zeitdruck ist irrelevant und dient nur dazu, die Handlung voranzutreiben, ohne einen sinnvollen Kontext.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Manchmal vergisst man die wichtigsten Dinge.",
+    "Kriterium": "ende",
+    "Problem": "Die Erzähler-Moral ist kitschig und uninspiriert. Sie fasst das Offensichtliche zusammen.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex ist wütend, weil Emma mit Lotta geschrieben hat, und es stellt sich heraus, dass Emma Nex' Geburtstag vergessen hatte.",
+   "wer_ist_verantwortlich": "Emma, weil sie Nex' Geburtstag vergessen hat und ihm das nicht gesagt hat.",
+   "motiv": "Emma hat Nex' Geburtstag vergessen, was zu dem Geheimnis geführt hat.",
+   "wendung": "Die Wendung ist, dass Emma nicht heimlich mit Lotta geschrieben hat, sondern Nex' Geburtstag vergessen hat.",
+   "offene_fragen": [
+    "Warum hat Emma mit Lotta geschrieben, wenn Lotta zurückkommt?",
+    "Warum hat Emma Nex' Geburtstag vergessen?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil Emma heimlich mit Lotta geschrieben hat, die bald zurückkehrt. Es stellt sich heraus, dass Emma Nex' Geburtstag vergessen hatte, was die Situation erklärt. Am Ende versöhnen sich die Freunde und erkennen, wie wichtig es ist, sich gegenseitig zu erinnern.",
+  "anweisungen": [
+   "In Zeile 5: Mia sollte Emmas Motiv klarer ausdrücken, um Nex' Verärgerung zu beruhigen.",
+   "In Zeile 15: Füge Emmas Antwort ein, um den Konflikt aufzulösen und die Situation zu klären.",
+   "In Zeile 24: Füge eine klare Lösung für den Konflikt hinzu, um das Ende der Geschichte befriedigender zu gestalten.",
+   "Zeile 1: Schreibe den Hook komplett neu. Vermeide es, Informationen vorwegzunehmen. Beginne mit einer Frage oder einem spannenden Bild.",
+   "Zeile 3 & 16: Entferne Lea's dramatischen Einwürfe. Sie lenken ab und tragen nichts zur Handlung bei.",
+   "Zeile 4: Ersetze 'Ich verstehe das nicht' durch einen spezifischeren und emotionaleren Dialog.",
+   "Zeile 22: Entferne den Hinweis auf die Zeit. Er ist unnötig und wirkt aufgesetzt.",
+   "Zeile 24: Schreibe eine neue, weniger kitschige Moral. Lass die Zuschauer selbst über die Bedeutung der Geschichte nachdenken.",
+   "Zeile 1: Füge eine Andeutung hinzu, dass Emma Nex' Geburtstag vergessen hat, um die Wendung vorzubereiten."
+  ]
+ },
+ "werkstatt_lauf": "28"
+}

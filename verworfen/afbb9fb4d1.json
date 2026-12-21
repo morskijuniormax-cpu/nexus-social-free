@@ -1,0 +1,832 @@
+{
+ "saetze": [
+  "Ich schwöre, ich hab die Mathe-Hausaufgaben nicht gemacht!",
+  "Was soll das denn heißen? Du hast die Aufgaben nicht gemacht, aber die Noten sind top?",
+  "Also ich find’s ja krass, dass du plötzlich so gut bist in Mathe.",
+  "Lena, du musst uns sagen, was hier los ist. Das ist nicht normal.",
+  "Irgendjemand macht deine Hausaufgaben für dich. Und ich finde raus, wer.",
+  "Max war gestern Abend hier, aber er hat gesagt, er wäre beim Sport.",
+  "Ohne Spaß jetzt? Max lügt? Das macht keinen Sinn.",
+  "Vielleicht hat er einfach keine Lust auf Sport. Das ist doch nicht so wild.",
+  "Ich hab was in seinem Rucksack gesehen. Ein Notizbuch. Voll mit deinen Hausaufgaben, Lena.",
+  "Max, warum? Du hättest mit uns reden können.",
+  "Max, du hast uns alle angelogen! Das ist nicht cool, Bruder.",
+  "Und du hast einfach heimlich ihre Hausaufgaben gemacht? Warum?",
+  "Max, warum hast du nicht mit uns geredet? Wir hätten dir geholfen.",
+  "Max, du musst Lena die Wahrheit sagen. Sie hat ein Recht darauf, es zu wissen.",
+  "Ja, und wir stehen alle hinter dir, Lena. Egal, was passiert.",
+  "Wir helfen dir, deine Noten zu verbessern. Gemeinsam.",
+  "Okay, Lena, wir fangen mit Mathe an. Ich erklär’s dir Schritt für Schritt.",
+  "Und ich helfe dir mit Deutsch. Wir machen das zusammen.",
+  "Und ich sorge dafür, dass du nicht abgelenkt wirst. Kein Klatsch, kein Drama.",
+  "Max, es tut mir leid, dass ich dich verdächtigt habe. Ich wusste nicht, dass du Lena helfen willst.",
+  "Ja, wir alle wussten nicht, was du durchmachst. Aber jetzt wissen wir es.",
+  "Und wir sind hier, um dich zu unterstützen. Egal, was kommt.",
+  "Das wirst du nicht. Wir sind alle hier für dich.",
+  "Und jetzt wissen wir, was wirklich los ist. Und wir stehen das zusammen durch.",
+  "Ja, zusammen sind wir stark. Egal, was passiert.",
+  "Das ist doch Quatsch. Wir finden einen Weg, dass Lena ihre Noten verbessert. Gemeinsam.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "robin",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "lea",
+  "nex",
+  "nex",
+  "robin",
+  "lea",
+  "lea",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "neutral",
+  "aufgeregt",
+  "nervös",
+  "neutral",
+  "neutral",
+  "traurig",
+  "wütend",
+  "neutral",
+  "nervös",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Geheimnis",
+  "Mathe",
+  "Hausaufgaben",
+  "Angst",
+  "Lügen",
+  "Vertrauen",
+  "Plan"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Schule",
+  "#Vertrauen",
+  "#Hausaufgaben",
+  "#Geschichte",
+  "#Emotional",
+  "#NEXUS"
+ ],
+ "titel": "Max' geheimes Notizbuch",
+ "stimmung": "emotional",
+ "beschreibung": "Nex entdeckt, dass Max heimlich Lenas Hausaufgaben macht, um sie vor dem Schulabbruch zu bewahren. Eine emotionale Geschichte über Freundschaft und Vertrauen.",
+ "pruef_fehler": [
+  "zu lang: 318 Wörter"
+ ],
+ "woerter": 318,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "robin"
+ ],
+ "idee": "Lena findet heraus, dass ihr bester Freund Max heimlich jeden Tag ihre Hausaufgaben macht, weil er Angst hat, sie könnte die Schule wegen schlechter Noten verlassen.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Max macht Lenas Hausaufgaben, weil er Angst hat, sie würde die Schule verlassen, wenn sie durchfallen würde. Er wollte ihr helfen, ohne dass sie es merkt.\nMOTIVE: <Nex: will die Wahrheit herausfinden und Max helfen. Lea: will den Klatsch verbreiten. Robin: will Max decken, weil er ihn mag. Max: will Lena helfen, ohne dass sie es merkt.>\nHOOK: \"Ich schwöre, ich hab die Mathe-Hausaufgaben nicht gemacht!\"\nKONFLIKT: <Nex will herausfinden, wer Lenas Hausaufgaben macht, Max will verhindern, dass Lena die Wahrheit erfährt.>\nHINWEISE: <1. Max: \"Ich... ich kann nicht zulassen, dass Lena die Schule verlässt.\" 2. Robin: \"Max war gestern Abend auch in der Bibliothek, aber er hat gesagt, er wäre beim Sport.\">\nFALSCHE_FAEHRTE: <Zuerst verdächtigt man Lea, weil sie immer Klatsch verbreitet und Hausaufgaben klaut.>\nESKALATION: <Lena bekommt immer bessere Noten, Nex wird misstrauisch und beginnt, Nachforschungen anzustellen.>\nWENDUNG: <Nex entdeckt Max' geheimes Notizbuch mit allen Lenas Hausaufgaben.>\nAUFLOESUNG: <Max erklärt: \"Ich dachte, wenn du die Schule verlassen musst, dann... dann verlier ich meinen besten Freund.\">\nENDE: <Nex überredet Lena, Max die Wahrheit zu sagen und gemeinsam einen Plan zu machen, wie sie ihre Noten verbessern kann.>\nSTIMMUNG: <emotional>\nORTE: <klassenzimmer, bibliothek>",
+ "id": "afbb9fb4d1",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ohne Spaß jetzt? Max lügt?",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu gestelzt und klingt nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Krank! Das ist ja so emotional!",
+     "kriterium": "dialog",
+     "problem": "Die Ausdrucksweise ist zu übertrieben und passt nicht zur Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Oh mein Gott, das wird ein Desaster! Sie wird komplett lost sein!",
+     "kriterium": "logik",
+     "problem": "Die Reaktion ist übertrieben und passt nicht zur Situation.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena bekommt Hilfe bei den Hausaufgaben, ohne es zuzugeben.",
+    "wer_ist_verantwortlich": "Max",
+    "motiv": "Angst, dass Lena die Schule verliert",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und seine Freunde entdecken, dass Lena Hilfe bei den Hausaufgaben bekommt, ohne es zuzugeben. Sie finden heraus, dass Max heimlich ihre Hausaufgaben macht, weil er Angst hat, dass sie die Schule verliert. Sie müssen Lena die Wahrheit sagen.",
+   "anweisungen": [
+    "Beseitige unlogische Reaktionen und übertriebene Ausdrucksweisen im Dialog.",
+    "Passe die Sprache der Figuren an, damit sie natürlicher klingt.",
+    "Kläre die Motivationen der Figuren und ihre Entscheidungen.",
+    "Stelle sicher, dass die Konflikte echt und persönlich sind.",
+    "Entwickle eine überraschende Wendung, die im Rückblick logisch angedeutet wird."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 205.7
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Das ist ja krass!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion wirkt übertrieben und unpassend für die Situation. 'Krass' ist zu informell und wenig aussagekräftig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Vielleicht hat sie ein geheimes Genie",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unrealistisch und kindisch. Lea's Aussage ist übertrieben und lenkt von der eigentlichen Problematik ab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Krank! Das ist ja so emotional!",
+     "kriterium": "dialog",
+     "problem": "Wieder unrealistischer Slang und eine übertriebene Reaktion. Der Dialog wirkt gezwungen und wenig authentisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Oh mein Gott, das wird ein Desaster!",
+     "kriterium": "dialog",
+     "problem": "Überdramatisierung und Klischee. Der Dialog ist vorhersehbar und wenig originell.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Das ist doch Quatsch. Wir finden einen Weg",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es wird keine Lösung gezeigt, sondern nur eine vage Hoffnung geäußert.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 29,
+     "kriterium": "straffheit",
+     "problem": "Die Erzählerzeile am Ende ist unnötig und lenkt von der eigentlichen Geschichte ab. Sie ist ein Standard-Outro und fügt keinen Mehrwert hinzu.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Lenas Noten sind plötzlich sehr gut, und es wird vermutet, dass jemand ihre Hausaufgaben gemacht hat.",
+    "wer_ist_verantwortlich": "Max hat Lenas Hausaufgaben gemacht.",
+    "motiv": "Max wollte verhindern, dass Lena die Schule verliert.",
+    "wendung": "Max hat heimlich Lenas Hausaufgaben gemacht, was eine Überraschung ist.",
+    "offene_fragen": [
+     "Warum hat Max Lena nicht einfach gesagt, dass sie Hilfe braucht?",
+     "Wie genau wollen die Freunde Lena die Wahrheit sagen?",
+     "Was passiert, wenn Lena wütend reagiert?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Lea und Robin entdecken, dass Lenas Noten plötzlich außergewöhnlich gut sind. Nex vermutet Betrug und findet heraus, dass Max heimlich Lenas Hausaufgaben gemacht hat, weil er Angst hatte, sie könnte die Schule verlieren. Die Freunde beschließen, Lena die Wahrheit zu sagen, um ihr zu helfen, ihre Noten zu verbessern.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Das ist ja krass!' durch eine realistischere Reaktion, z.B. 'Was soll das denn heißen?'",
+    "Zeile 6: Streiche die Aussage 'Vielleicht hat sie ein geheimes Genie, das für sie arbeitet!' oder ersetze sie durch einen glaubwürdigeren Kommentar.",
+    "Zeile 15: Ersetze 'Krank! Das ist ja so emotional!' durch eine weniger übertriebene Reaktion, z.B. 'Das ist wirklich verrückt!'",
+    "Zeile 21: Vermeide die Klischee-Aussage 'Oh mein Gott, das wird ein Desaster!' und beschreibe stattdessen die möglichen Konsequenzen realistischer.",
+    "Zeile 28: Zeige, wie die Freunde Lena tatsächlich helfen, ihre Noten zu verbessern, anstatt nur eine vage Hoffnung zu äußern. Füge eine kurze Szene hinzu, in der sie Lena unterstützen.",
+    "Zeile 29: Entferne die Erzählerzeile und lasse die Geschichte mit einem Cliffhanger oder einer Andeutung auf die Zukunft enden."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 362.7
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.85,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu lang: 318 Wörter"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Was soll das denn heißen?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist etwas unhöflich formuliert und passt nicht zu Nex' sonstigem Verhalten.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Max, du hast uns alle angelogen! Das ist nicht cool, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist zu hart formuliert und passt nicht zum sonstigen Verhalten von Nex.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Ja, und wir stehen alle hinter dir, Lena. Egal, was passiert.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie die Freunde Lena unterstützen werden, da sie keine spezifischen Pläne nennen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena hat unerwartet gute Mathe-Noten, was ihre Freunde verdächtig finden.",
+    "wer_ist_verantwortlich": "Max",
+    "motiv": "Er wollte Lena helfen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lena hat plötzlich gute Mathe-Noten, ohne ihre Hausaufgaben gemacht zu haben. Nex und ihre Freunde verdächtigen Max, der heimlich Lenas Hausaufgaben macht. Sie konfrontieren ihn und finden heraus, dass er Lena helfen wollte. Sie entschließen sich, Lena gemeinsam bei ihren Noten zu unterstützen.",
+   "anweisungen": [
+    "In Zeile 2: Nex sollte ihre Frage höflicher formulieren.",
+    "In Zeile 10: Nex sollte ihre Aussage abmildern.",
+    "In Zeile 15: Die Freunde sollten spezifischere Pläne nennen, wie sie Lena unterstützen werden.",
+    "Eine Überraschung oder Wendung einbauen, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 202.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 4
+   },
+   "gesamt": 4.34,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu lang: 318 Wörter"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was soll das denn heißen?",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist holprig und unnatürlich. Nex' Reaktion wirkt übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Lena, du musst uns sagen",
+     "Kriterium": "dialog",
+     "problem": "Robin's Satz ist umständlich formuliert und klingt unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Vielleicht hat er einfach keine",
+     "Kriterium": "logik",
+     "problem": "Leas Aussage ist eine billige Ausrede und lenkt von der eigentlichen Problematik ab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Und du hast einfach heimlich",
+     "Kriterium": "konflikt",
+     "problem": "Der Konflikt wird zu schnell und ohne angemessene Konsequenzen gelöst. Max' Entschuldigung wirkt erzwungen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Ja, und wir stehen alle hinter",
+     "Kriterium": "figuren",
+     "problem": "Die plötzliche Unterstützung wirkt unglaubwürdig und unverdient. Die Figuren ändern ihre Meinung zu schnell.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und jetzt wissen wir, was",
+     "Kriterium": "straffheit",
+     "problem": "Wiederholung des vorherigen Satzes. Die Aussage bringt keine neue Information.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Ja, zusammen sind wir stark.",
+     "Kriterium": "straffheit",
+     "problem": "Klischeehafter, überflüssiger Satz. Wiederholung des vorherigen Gedankens.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena hat unerklärlich gute Noten in Mathe, obwohl sie die Hausaufgaben nicht gemacht hat, und Nex findet heraus, dass Max ihre Hausaufgaben heimlich gemacht hat.",
+    "wer_ist_verantwortlich": "Max ist verantwortlich für das heimliche Erledigen von Lenas Hausaufgaben.",
+    "motiv": "unklar",
+    "wendung": "Die Wendung ist, dass Max heimlich Lenas Hausaufgaben gemacht hat, um ihr zu helfen.",
+    "offene_fragen": [
+     "Warum hat Max Lenas Hausaufgaben gemacht? Was war sein Motiv?",
+     "Warum hat Max nicht einfach mit Lena oder seinen Freunden darüber gesprochen?"
+    ]
+   },
+   "zusammenfassung": "Ein Mädchen namens Lena hat unerklärlich gute Noten in Mathe, obwohl sie die Hausaufgaben nicht gemacht hat. Nex vermutet, dass jemand ihre Hausaufgaben macht und findet heraus, dass Max, ein Freund, heimlich Lena geholfen hat. Nachdem die Gruppe die Wahrheit herausgefunden hat, unterstützen sie Lena und Max dabei, ihre Noten zu verbessern und die Situation gemeinsam zu meistern.",
+   "anweisungen": [
+    "Zeile 2: Schreibe Nex' Reaktion um, um sie natürlicher und weniger dramatisch zu gestalten. Vermeide die Frage 'Was soll das denn heißen?'.",
+    "Zeile 4: Formuliere Robin's Satz um, um ihn natürlicher klingen zu lassen. Zum Beispiel: 'Lena, was ist hier los? Das ist echt komisch.'",
+    "Zeile 8: Entferne Leas Aussage oder ersetze sie durch eine realistischere Reaktion, die den Verdacht verstärkt.",
+    "Zeile 12-15: Entwickle den Konflikt weiter. Lass die Figuren auf Max' Verhalten reagieren und Konsequenzen ziehen, bevor sie ihm verzeihen.",
+    "Zeile 16-18: Zeige, wie die Freunde Lena konkret helfen, anstatt es nur zu versprechen.",
+    "Zeile 24 & 25: Entferne diese überflüssigen Wiederholungen. Konzentriere dich auf die Handlung.",
+    "Füge eine plausible Motivation für Max' Handlungen hinzu. Warum hat er Lenas Hausaufgaben gemacht? War er in sie verliebt? Hatte er Angst, dass sie scheitern würde?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 370.3
+  }
+ ],
+ "dauer_s": 1145.4,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 76.9,
+  "plan_s": 218.9,
+  "dialog_s": 331.3,
+  "lektorat_s": 296.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 577.3,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 5.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 5.1,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.85,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu lang: 318 Wörter"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "zitat": "Was soll das denn heißen?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist etwas unhöflich formuliert und passt nicht zu Nex' sonstigem Verhalten.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Max, du hast uns alle angelogen! Das ist nicht cool, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist zu hart formuliert und passt nicht zum sonstigen Verhalten von Nex.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Ja, und wir stehen alle hinter dir, Lena. Egal, was passiert.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie die Freunde Lena unterstützen werden, da sie keine spezifischen Pläne nennen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena hat unerwartet gute Mathe-Noten, was ihre Freunde verdächtig finden.",
+     "wer_ist_verantwortlich": "Max",
+     "motiv": "Er wollte Lena helfen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lena hat plötzlich gute Mathe-Noten, ohne ihre Hausaufgaben gemacht zu haben. Nex und ihre Freunde verdächtigen Max, der heimlich Lenas Hausaufgaben macht. Sie konfrontieren ihn und finden heraus, dass er Lena helfen wollte. Sie entschließen sich, Lena gemeinsam bei ihren Noten zu unterstützen.",
+    "anweisungen": [
+     "In Zeile 2: Nex sollte ihre Frage höflicher formulieren.",
+     "In Zeile 10: Nex sollte ihre Aussage abmildern.",
+     "In Zeile 15: Die Freunde sollten spezifischere Pläne nennen, wie sie Lena unterstützen werden.",
+     "Eine Überraschung oder Wendung einbauen, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 202.9
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 4
+    },
+    "gesamt": 4.34,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu lang: 318 Wörter"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Was soll das denn heißen?",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist holprig und unnatürlich. Nex' Reaktion wirkt übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Lena, du musst uns sagen",
+      "Kriterium": "dialog",
+      "problem": "Robin's Satz ist umständlich formuliert und klingt unnatürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Vielleicht hat er einfach keine",
+      "Kriterium": "logik",
+      "problem": "Leas Aussage ist eine billige Ausrede und lenkt von der eigentlichen Problematik ab.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Und du hast einfach heimlich",
+      "Kriterium": "konflikt",
+      "problem": "Der Konflikt wird zu schnell und ohne angemessene Konsequenzen gelöst. Max' Entschuldigung wirkt erzwungen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Ja, und wir stehen alle hinter",
+      "Kriterium": "figuren",
+      "problem": "Die plötzliche Unterstützung wirkt unglaubwürdig und unverdient. Die Figuren ändern ihre Meinung zu schnell.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Und jetzt wissen wir, was",
+      "Kriterium": "straffheit",
+      "problem": "Wiederholung des vorherigen Satzes. Die Aussage bringt keine neue Information.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Ja, zusammen sind wir stark.",
+      "Kriterium": "straffheit",
+      "problem": "Klischeehafter, überflüssiger Satz. Wiederholung des vorherigen Gedankens.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena hat unerklärlich gute Noten in Mathe, obwohl sie die Hausaufgaben nicht gemacht hat, und Nex findet heraus, dass Max ihre Hausaufgaben heimlich gemacht hat.",
+     "wer_ist_verantwortlich": "Max ist verantwortlich für das heimliche Erledigen von Lenas Hausaufgaben.",
+     "motiv": "unklar",
+     "wendung": "Die Wendung ist, dass Max heimlich Lenas Hausaufgaben gemacht hat, um ihr zu helfen.",
+     "offene_fragen": [
+      "Warum hat Max Lenas Hausaufgaben gemacht? Was war sein Motiv?",
+      "Warum hat Max nicht einfach mit Lena oder seinen Freunden darüber gesprochen?"
+     ]
+    },
+    "zusammenfassung": "Ein Mädchen namens Lena hat unerklärlich gute Noten in Mathe, obwohl sie die Hausaufgaben nicht gemacht hat. Nex vermutet, dass jemand ihre Hausaufgaben macht und findet heraus, dass Max, ein Freund, heimlich Lena geholfen hat. Nachdem die Gruppe die Wahrheit herausgefunden hat, unterstützen sie Lena und Max dabei, ihre Noten zu verbessern und die Situation gemeinsam zu meistern.",
+    "anweisungen": [
+     "Zeile 2: Schreibe Nex' Reaktion um, um sie natürlicher und weniger dramatisch zu gestalten. Vermeide die Frage 'Was soll das denn heißen?'.",
+     "Zeile 4: Formuliere Robin's Satz um, um ihn natürlicher klingen zu lassen. Zum Beispiel: 'Lena, was ist hier los? Das ist echt komisch.'",
+     "Zeile 8: Entferne Leas Aussage oder ersetze sie durch eine realistischere Reaktion, die den Verdacht verstärkt.",
+     "Zeile 12-15: Entwickle den Konflikt weiter. Lass die Figuren auf Max' Verhalten reagieren und Konsequenzen ziehen, bevor sie ihm verzeihen.",
+     "Zeile 16-18: Zeige, wie die Freunde Lena konkret helfen, anstatt es nur zu versprechen.",
+     "Zeile 24 & 25: Entferne diese überflüssigen Wiederholungen. Konzentriere dich auf die Handlung.",
+     "Füge eine plausible Motivation für Max' Handlungen hinzu. Warum hat er Lenas Hausaufgaben gemacht? War er in sie verliebt? Hatte er Angst, dass sie scheitern würde?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 370.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.85",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.34",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "zu lang: 318 Wörter"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 2,
+    "zitat": "Was soll das denn heißen?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist etwas unhöflich formuliert und passt nicht zu Nex' sonstigem Verhalten.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Max, du hast uns alle angelogen! Das ist nicht cool, Bruder.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist zu hart formuliert und passt nicht zum sonstigen Verhalten von Nex.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Ja, und wir stehen alle hinter dir, Lena. Egal, was passiert.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie die Freunde Lena unterstützen werden, da sie keine spezifischen Pläne nennen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Was soll das denn heißen?",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist holprig und unnatürlich. Nex' Reaktion wirkt übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Lena, du musst uns sagen",
+    "Kriterium": "dialog",
+    "problem": "Robin's Satz ist umständlich formuliert und klingt unnatürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Vielleicht hat er einfach keine",
+    "Kriterium": "logik",
+    "problem": "Leas Aussage ist eine billige Ausrede und lenkt von der eigentlichen Problematik ab.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Und du hast einfach heimlich",
+    "Kriterium": "konflikt",
+    "problem": "Der Konflikt wird zu schnell und ohne angemessene Konsequenzen gelöst. Max' Entschuldigung wirkt erzwungen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Ja, und wir stehen alle hinter",
+    "Kriterium": "figuren",
+    "problem": "Die plötzliche Unterstützung wirkt unglaubwürdig und unverdient. Die Figuren ändern ihre Meinung zu schnell.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Und jetzt wissen wir, was",
+    "Kriterium": "straffheit",
+    "problem": "Wiederholung des vorherigen Satzes. Die Aussage bringt keine neue Information.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Ja, zusammen sind wir stark.",
+    "Kriterium": "straffheit",
+    "problem": "Klischeehafter, überflüssiger Satz. Wiederholung des vorherigen Gedankens.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lena hat unerklärlich gute Noten in Mathe, obwohl sie die Hausaufgaben nicht gemacht hat, und Nex findet heraus, dass Max ihre Hausaufgaben heimlich gemacht hat.",
+   "wer_ist_verantwortlich": "Max ist verantwortlich für das heimliche Erledigen von Lenas Hausaufgaben.",
+   "motiv": "unklar",
+   "wendung": "Die Wendung ist, dass Max heimlich Lenas Hausaufgaben gemacht hat, um ihr zu helfen.",
+   "offene_fragen": [
+    "Warum hat Max Lenas Hausaufgaben gemacht? Was war sein Motiv?",
+    "Warum hat Max nicht einfach mit Lena oder seinen Freunden darüber gesprochen?"
+   ]
+  },
+  "zusammenfassung": "Ein Mädchen namens Lena hat unerklärlich gute Noten in Mathe, obwohl sie die Hausaufgaben nicht gemacht hat. Nex vermutet, dass jemand ihre Hausaufgaben macht und findet heraus, dass Max, ein Freund, heimlich Lena geholfen hat. Nachdem die Gruppe die Wahrheit herausgefunden hat, unterstützen sie Lena und Max dabei, ihre Noten zu verbessern und die Situation gemeinsam zu meistern.",
+  "anweisungen": [
+   "In Zeile 2: Nex sollte ihre Frage höflicher formulieren.",
+   "In Zeile 10: Nex sollte ihre Aussage abmildern.",
+   "In Zeile 15: Die Freunde sollten spezifischere Pläne nennen, wie sie Lena unterstützen werden.",
+   "Eine Überraschung oder Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Schreibe Nex' Reaktion um, um sie natürlicher und weniger dramatisch zu gestalten. Vermeide die Frage 'Was soll das denn heißen?'.",
+   "Zeile 4: Formuliere Robin's Satz um, um ihn natürlicher klingen zu lassen. Zum Beispiel: 'Lena, was ist hier los? Das ist echt komisch.'",
+   "Zeile 8: Entferne Leas Aussage oder ersetze sie durch eine realistischere Reaktion, die den Verdacht verstärkt.",
+   "Zeile 12-15: Entwickle den Konflikt weiter. Lass die Figuren auf Max' Verhalten reagieren und Konsequenzen ziehen, bevor sie ihm verzeihen.",
+   "Zeile 16-18: Zeige, wie die Freunde Lena konkret helfen, anstatt es nur zu versprechen.",
+   "Zeile 24 & 25: Entferne diese überflüssigen Wiederholungen. Konzentriere dich auf die Handlung.",
+   "Füge eine plausible Motivation für Max' Handlungen hinzu. Warum hat er Lenas Hausaufgaben gemacht? War er in sie verliebt? Hatte er Angst, dass sie scheitern würde?"
+  ]
+ },
+ "werkstatt_lauf": "28"
+}

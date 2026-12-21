@@ -1,0 +1,755 @@
+{
+ "saetze": [
+  "Emma, was machst du da mit unseren Geheimnissen?",
+  "Digga, Emma! Was soll das?",
+  "Was? Was geht hier ab?",
+  "Emma, du postest Fotos mit @CoolInfluencer. Und unsere Insider.",
+  "Wichtig? Du verrätst uns an einen Influencer!",
+  "Nichts da! Ich hab genug gesehen.",
+  "Und dann postest du das auch noch online?!",
+  "Nex, chill mal! Emma hat ihre Gründe.",
+  "Emma, was ist wirklich los?",
+  "Was? Das ist dein Ernst?",
+  "Ehrlich jetzt?",
+  "Ohne Spaß jetzt? Das ist krass.",
+  "Warum hast du nichts gesagt?",
+  "Und ich bin komplett ausgeflippt.",
+  "Wir alle.",
+  "Ich bin so erleichtert, Bruder!",
+  "Digga, Emma! Das ist so krass verraten!",
+  "Emma, du musst uns die Wahrheit sagen.",
+  "Aber du hast es getan! Unsere Geheimnisse sind jetzt überall!",
+  "Nex, das ist nicht fair. Emma hat das nicht böse gemeint.",
+  "Nex, denk mal nach. Emma würde uns nie absichtlich verletzen.",
+  "Aber sie hat es getan! Und jetzt ist alles online!",
+  "Was gibt es da zu erklären? Du hast uns verraten!",
+  "Nex, hör auf. Emma versucht, es wieder gutzumachen.",
+  "Ja, Nex. Gib Emma eine Chance.",
+  "Nein! Ich will nichts mehr hören. Ich geh.",
+  "Ich muss. Ich kann das jetzt nicht.",
+  "Nex, warte! Bitte!",
+  "Nex, denk daran, was Emma gesagt hat.",
+  "Ich kann nicht. Ich muss jetzt allein sein.",
+  "Nein. Ich brauche Zeit.",
+  "Ehrlich jetzt?",
+  "Wir alle.",
+  "Und ihr? Hättet ihr Emma verziehen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "nex",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "wütend",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "wütend",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Verrat",
+  "Geheimnisse",
+  "Influencer",
+  "Organisation",
+  "Fake-News",
+  "Vertrauen",
+  "Erklärung",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Verrat",
+  "#Geheimnisse",
+  "#Influencer",
+  "#FakeNews",
+  "#Vertrauen",
+  "#NEXUS",
+  "#Storytime",
+  "#Drama"
+ ],
+ "titel": "Emmas doppeltes Spiel",
+ "stimmung": "drama",
+ "beschreibung": "Nex entdeckt, dass ihre Freundin Emma heimlich ihre Insider an einen Influencer verrät. Doch die Wahrheit entpuppt sich anders als erwartet. Eine Geschichte über Verrat und Vertrauen.",
+ "pruef_fehler": [],
+ "woerter": 221,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Lena entdeckt, dass ihre Freundin Emma heimlich für einen Influencer arbeitet und dabei ihre gemeinsamen Insider weitergibt, doch die Wahrheit entpuppt sich anders.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Emma arbeitet nicht für den Influencer, sondern für eine Organisation, die Jugendliche über Fake-News aufklärt. Sie hat Lenas Insider als Test verwendet, um zu zeigen, wie leicht Privates im Netz verbreitet wird.\n\nMOTIVE:\n- Nex: Will Emma zur Rede stellen, weil sie sich verraten fühlt.\n- Mia: Will die Wahrheit herausfinden, weil sie die Spannung nicht ertragen kann.\n- Robin: Will Emma helfen, weil sie denkt, dass sie in Schwierigkeiten steckt.\n\nHOOK: \"Emma, was machst du da mit unseren Geheimnissen?\"\n\nKONFLIKT: Nex will Emma zur Rede stellen, weil sie denkt, dass Emma sie verraten hat. Emma will ihre Arbeit geheim halten, weil sie einen Vertrauensvertrag unterschrieben hat. Robin will Emma helfen, weil sie denkt, dass Emma in Schwierigkeiten steckt.\n\nHINWEISE:\n- Emma: \"Es ist nicht so, wie du denkst, Nex.\"\n- Emma: \"Ich kann nicht einfach aufhören, es ist wichtig.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex Emma, dass sie die Insider an den Influencer verkauft, weil sie Fotos von ihr mit dem Influencer gesehen hat.\n\nESKALATION: Nex postet einen wütenden Kommentar unter einem von Emmas Fotos, was zu einem Streit zwischen den beiden führt. Robin versucht, die beiden zu beschwichtigen, aber es wird nur noch schlimmer.\n\nWENDUNG: Emma enthüllt, dass sie für eine Organisation arbeitet, die Jugendliche über Fake-News aufklärt.\n\nAUFLOESUNG: Emma: \"Ich habe unsere Insider als Test verwendet, um zu zeigen, wie leicht Privates im Netz verbreitet wird.\"\n\nENDE: Nex entschuldigt sich bei Emma und verspricht, ihre Arbeit zu unterstützen. Robin ist erleichtert, dass Emma nicht in Schwierigkeiten steckt. Mia ist froh, dass die Wahrheit ans Licht gekommen ist.\n\nSTIMMUNG: drama\n\nORTE: jugendzimmer, nacht",
+ "versuch": 1,
+ "dauer_s": 1334.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 75.6,
+  "plan_s": 251.5,
+  "dialog_s": 359.9,
+  "lektorat_s": 329.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "aecf808d6e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Wichtig? Du verrätst uns an einen Influencer!",
+     "kriterium": "dialog",
+     "problem": "Die Emotion und der Tonfall von Nex scheinen nicht zu seiner späteren Handlung zu passen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Ich bin komplett ausgeflippt.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Nex so schnell ausflippt, da er zuvor nicht so reagiert hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Was gibt es da zu erklären? Du hast uns verraten!",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog wirkt hier etwas unlogisch, da er zuvor gesagt hat, dass er nachdenken will.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Emma hat Geheimnisse der Gruppe an einen Influencer verraten.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was waren die Geheimnisse?",
+     "Warum hat Emma das gemacht?"
+    ]
+   },
+   "zusammenfassung": "Emma hat Geheimnisse der Gruppe an einen Influencer verraten, was Nex sehr wütend macht. Mia und Robin versuchen, Nex zu beruhigen und Emma zu verteidigen. Nex ist jedoch so aufgebracht, dass er geht und Zeit für sich braucht.",
+   "anweisungen": [
+    "Klarstellen, warum Nex so schnell ausflippt und warum er später seine Meinung ändert.",
+    "Die Motivation von Emma für ihre Handlungen klarer machen.",
+    "Nex' Dialoge anpassen, um seine Emotionen und Handlungen konsistenter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 198.4
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 3.66,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Emma! Was soll das?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder zweiten Zeile ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Was? Was geht hier ab?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist generisch und wenig aussagekräftig. Er könnte von jeder Figur gesagt werden.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Und dann postest du das auch noch online?!",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und wiederholt bereits Gesagtes. Der Schock, dass es online ist, wurde bereits impliziert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Emma hat ihre Gründe.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage kommt ohne Vorbereitung und Erklärung. Es fehlt eine Andeutung, was Emmas Gründe sein könnten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ohne Spaß jetzt? Das ist krass.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist weiterhin unnatürlich und wirkt wie eine Übersetzung. 'Krass' passt nicht zum Ton der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Und ich bin komplett ausgeflippt.",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt übertrieben und wenig nuanciert. 'Ausflippen' ist ein Klischee.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich bin so erleichtert, Bruder!",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang und unpassende Anrede. Die Erleichterung ist unmotiviert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Emma hat das nicht böse gemeint.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage kommt zu früh und ohne Grundlage. Es fehlt die Möglichkeit, dass Emma es böse gemeint haben könnte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Emma versucht, es wieder gutzumachen.",
+     "kriterium": "logik",
+     "problem": "Es gibt keine Hinweise darauf, dass Emma versucht, etwas wieder gutzumachen. Diese Aussage kommt aus dem Nichts.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Ich will nichts mehr hören. Ich geh.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Nex' Entscheidung ist nicht gut begründet und lässt die Geschichte offen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 32,
+     "Zitat": "Ehrlich jetzt?",
+     "kriterium": "dialog",
+     "problem": "Die Zeile ist inhaltslos und trägt nicht zur Geschichte bei.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Emma hat die Geheimnisse der Gruppe an einen Influencer verraten und Fotos davon online gestellt.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Emma die Geheimnisse verraten?",
+     "Was genau hat Emma online gestellt?",
+     "Was hat Emma gesagt, worauf Nex sich bezieht?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Freunden entdeckt, dass ihre Freundin Emma ihre Geheimnisse an einen Influencer verraten hat. Nex ist wütend und will nichts mehr mit Emma zu tun haben, während Robin und Mia versuchen, Nex zu beruhigen und Emma eine Chance zu geben. Nex zieht sich zurück, um Zeit für sich zu haben, und die Zuschauer werden gefragt, ob sie Emma verziehen hätten.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg.",
+    "Zeile 8: Füge eine Andeutung hinzu, was Emmas Gründe sein könnten (z.B. einen kurzen Flashback oder eine Andeutung von Mia).",
+    "Zeile 14: Formuliere Nex' Reaktion nuancierter und vermeide Klischees.",
+    "Zeile 20: Entferne die Zeile oder füge eine Szene hinzu, die zeigt, dass Emma versucht, etwas wieder gutzumachen.",
+    "Zeile 26: Gib Nex einen stärkeren Grund für seine Entscheidung und lasse Mia oder Robin eine überzeugende Antwort geben, die Nex zum Nachdenken anregt.",
+    "Zeile 30: Lasse Nex zumindest kurz zögern, bevor er sich zurückzieht, um die Spannung zu erhöhen.",
+    "Überprüfe den gesamten Dialog auf Natürlichkeit und vermeide übermäßigen Slang."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 410.2
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 4.5,
+   "wendung": 2.5,
+   "ende": 4.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.51,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Wichtig? Du verrätst uns an einen Influencer!",
+      "kriterium": "dialog",
+      "problem": "Die Emotion und der Tonfall von Nex scheinen nicht zu seiner späteren Handlung zu passen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Ich bin komplett ausgeflippt.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Nex so schnell ausflippt, da er zuvor nicht so reagiert hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Was gibt es da zu erklären? Du hast uns verraten!",
+      "kriterium": "dialog",
+      "problem": "Nex' Dialog wirkt hier etwas unlogisch, da er zuvor gesagt hat, dass er nachdenken will.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Emma hat Geheimnisse der Gruppe an einen Influencer verraten.",
+     "wer_ist_verantwortlich": "Emma",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was waren die Geheimnisse?",
+      "Warum hat Emma das gemacht?"
+     ]
+    },
+    "zusammenfassung": "Emma hat Geheimnisse der Gruppe an einen Influencer verraten, was Nex sehr wütend macht. Mia und Robin versuchen, Nex zu beruhigen und Emma zu verteidigen. Nex ist jedoch so aufgebracht, dass er geht und Zeit für sich braucht.",
+    "anweisungen": [
+     "Klarstellen, warum Nex so schnell ausflippt und warum er später seine Meinung ändert.",
+     "Die Motivation von Emma für ihre Handlungen klarer machen.",
+     "Nex' Dialoge anpassen, um seine Emotionen und Handlungen konsistenter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 198.4
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 3.66,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Emma! Was soll das?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder zweiten Zeile ist übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Was? Was geht hier ab?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist generisch und wenig aussagekräftig. Er könnte von jeder Figur gesagt werden.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Und dann postest du das auch noch online?!",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und wiederholt bereits Gesagtes. Der Schock, dass es online ist, wurde bereits impliziert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Emma hat ihre Gründe.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage kommt ohne Vorbereitung und Erklärung. Es fehlt eine Andeutung, was Emmas Gründe sein könnten.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ohne Spaß jetzt? Das ist krass.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist weiterhin unnatürlich und wirkt wie eine Übersetzung. 'Krass' passt nicht zum Ton der Geschichte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Und ich bin komplett ausgeflippt.",
+      "kriterium": "figuren",
+      "problem": "Nex' Reaktion wirkt übertrieben und wenig nuanciert. 'Ausflippen' ist ein Klischee.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich bin so erleichtert, Bruder!",
+      "kriterium": "dialog",
+      "problem": "Wiederholter Slang und unpassende Anrede. Die Erleichterung ist unmotiviert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Emma hat das nicht böse gemeint.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage kommt zu früh und ohne Grundlage. Es fehlt die Möglichkeit, dass Emma es böse gemeint haben könnte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Emma versucht, es wieder gutzumachen.",
+      "kriterium": "logik",
+      "problem": "Es gibt keine Hinweise darauf, dass Emma versucht, etwas wieder gutzumachen. Diese Aussage kommt aus dem Nichts.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Ich will nichts mehr hören. Ich geh.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Nex' Entscheidung ist nicht gut begründet und lässt die Geschichte offen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 32,
+      "Zitat": "Ehrlich jetzt?",
+      "kriterium": "dialog",
+      "problem": "Die Zeile ist inhaltslos und trägt nicht zur Geschichte bei.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Emma hat die Geheimnisse der Gruppe an einen Influencer verraten und Fotos davon online gestellt.",
+     "wer_ist_verantwortlich": "Emma",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Emma die Geheimnisse verraten?",
+      "Was genau hat Emma online gestellt?",
+      "Was hat Emma gesagt, worauf Nex sich bezieht?"
+     ]
+    },
+    "zusammenfassung": "Eine Gruppe von Freunden entdeckt, dass ihre Freundin Emma ihre Geheimnisse an einen Influencer verraten hat. Nex ist wütend und will nichts mehr mit Emma zu tun haben, während Robin und Mia versuchen, Nex zu beruhigen und Emma eine Chance zu geben. Nex zieht sich zurück, um Zeit für sich zu haben, und die Zuschauer werden gefragt, ob sie Emma verziehen hätten.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg.",
+     "Zeile 8: Füge eine Andeutung hinzu, was Emmas Gründe sein könnten (z.B. einen kurzen Flashback oder eine Andeutung von Mia).",
+     "Zeile 14: Formuliere Nex' Reaktion nuancierter und vermeide Klischees.",
+     "Zeile 20: Entferne die Zeile oder füge eine Szene hinzu, die zeigt, dass Emma versucht, etwas wieder gutzumachen.",
+     "Zeile 26: Gib Nex einen stärkeren Grund für seine Entscheidung und lasse Mia oder Robin eine überzeugende Antwort geben, die Nex zum Nachdenken anregt.",
+     "Zeile 30: Lasse Nex zumindest kurz zögern, bevor er sich zurückzieht, um die Spannung zu erhöhen.",
+     "Überprüfe den gesamten Dialog auf Natürlichkeit und vermeide übermäßigen Slang."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 410.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.66",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Wichtig? Du verrätst uns an einen Influencer!",
+    "kriterium": "dialog",
+    "problem": "Die Emotion und der Tonfall von Nex scheinen nicht zu seiner späteren Handlung zu passen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Ich bin komplett ausgeflippt.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Nex so schnell ausflippt, da er zuvor nicht so reagiert hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Was gibt es da zu erklären? Du hast uns verraten!",
+    "kriterium": "dialog",
+    "problem": "Nex' Dialog wirkt hier etwas unlogisch, da er zuvor gesagt hat, dass er nachdenken will.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Emma! Was soll das?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in jeder zweiten Zeile ist übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Was? Was geht hier ab?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist generisch und wenig aussagekräftig. Er könnte von jeder Figur gesagt werden.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Und dann postest du das auch noch online?!",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und wiederholt bereits Gesagtes. Der Schock, dass es online ist, wurde bereits impliziert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Emma hat ihre Gründe.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage kommt ohne Vorbereitung und Erklärung. Es fehlt eine Andeutung, was Emmas Gründe sein könnten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ohne Spaß jetzt? Das ist krass.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist weiterhin unnatürlich und wirkt wie eine Übersetzung. 'Krass' passt nicht zum Ton der Geschichte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Und ich bin komplett ausgeflippt.",
+    "kriterium": "figuren",
+    "problem": "Nex' Reaktion wirkt übertrieben und wenig nuanciert. 'Ausflippen' ist ein Klischee.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ich bin so erleichtert, Bruder!",
+    "kriterium": "dialog",
+    "problem": "Wiederholter Slang und unpassende Anrede. Die Erleichterung ist unmotiviert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Emma hat das nicht böse gemeint.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage kommt zu früh und ohne Grundlage. Es fehlt die Möglichkeit, dass Emma es böse gemeint haben könnte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Emma versucht, es wieder gutzumachen.",
+    "kriterium": "logik",
+    "problem": "Es gibt keine Hinweise darauf, dass Emma versucht, etwas wieder gutzumachen. Diese Aussage kommt aus dem Nichts.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Ich will nichts mehr hören. Ich geh.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Nex' Entscheidung ist nicht gut begründet und lässt die Geschichte offen.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Emma hat die Geheimnisse der Gruppe an einen Influencer verraten und Fotos davon online gestellt.",
+   "wer_ist_verantwortlich": "Emma",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Emma die Geheimnisse verraten?",
+    "Was genau hat Emma online gestellt?",
+    "Was hat Emma gesagt, worauf Nex sich bezieht?"
+   ]
+  },
+  "zusammenfassung": "Eine Gruppe von Freunden entdeckt, dass ihre Freundin Emma ihre Geheimnisse an einen Influencer verraten hat. Nex ist wütend und will nichts mehr mit Emma zu tun haben, während Robin und Mia versuchen, Nex zu beruhigen und Emma eine Chance zu geben. Nex zieht sich zurück, um Zeit für sich zu haben, und die Zuschauer werden gefragt, ob sie Emma verziehen hätten.",
+  "anweisungen": [
+   "Klarstellen, warum Nex so schnell ausflippt und warum er später seine Meinung ändert.",
+   "Die Motivation von Emma für ihre Handlungen klarer machen.",
+   "Nex' Dialoge anpassen, um seine Emotionen und Handlungen konsistenter zu gestalten.",
+   "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede oder lasse es weg.",
+   "Zeile 8: Füge eine Andeutung hinzu, was Emmas Gründe sein könnten (z.B. einen kurzen Flashback oder eine Andeutung von Mia).",
+   "Zeile 14: Formuliere Nex' Reaktion nuancierter und vermeide Klischees.",
+   "Zeile 20: Entferne die Zeile oder füge eine Szene hinzu, die zeigt, dass Emma versucht, etwas wieder gutzumachen.",
+   "Zeile 26: Gib Nex einen stärkeren Grund für seine Entscheidung und lasse Mia oder Robin eine überzeugende Antwort geben, die Nex zum Nachdenken anregt.",
+   "Zeile 30: Lasse Nex zumindest kurz zögern, bevor er sich zurückzieht, um die Spannung zu erhöhen.",
+   "Überprüfe den gesamten Dialog auf Natürlichkeit und vermeide übermäßigen Slang."
+  ]
+ },
+ "werkstatt_lauf": "28"
+}
