@@ -1,0 +1,919 @@
+{
+ "saetze": [
+  "Lukas' Kunstwerke sind plötzlich online – aber er hat sie nie verkauft!",
+  "Das kann doch nicht wahr sein! Jemand klaut Lukas' Kunst und verkauft sie einfach!",
+  "Typisch. Immer muss erst alles eskalieren.",
+  "Wir müssen den Betrüger finden! Lukas ist total sauer.",
+  "Can, du checkst dein Handy die ganze Zeit. Was ist los?",
+  "Ich... ich kann nicht. Es ist kompliziert.",
+  "Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.",
+  "Lukas, Bruder, dein Kram ist überall im Netz! Jemand macht Kasse mit deinen Bildern.",
+  "Ich... ich weiß nicht.",
+  "Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.",
+  "Ich wollte nicht, dass jemand davon erfährt. Meine Schwester braucht die Medikamente dringend.",
+  "Huzz, dann machen wir das jetzt zusammen. Eine Spendenaktion für deine Schwester.",
+  "Safe. Endlich mal was Gutes.",
+  "Digga, du hättest uns doch einfach fragen können! Wir wären für dich da gewesen.",
+  "Ich dachte, es wäre die einzige Möglichkeit. Die Behandlung kostet so viel.",
+  "Und du dachtest, du kannst einfach unsere Kunst klauen?",
+  "Es tut mir leid. Ich wollte niemanden verletzen.",
+  "Wild. Endlich mal Action.",
+  "Ich dachte, wenn ich die Kunstwerke auf einer kleinen Plattform verkaufe, merkt es niemand. Aber ich habe nicht daran gedacht, wie das auf Lukas wirkt.",
+  "Genau. Wir sind ein Team.",
+  "Safe. Lasst uns loslegen.",
+  "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "kiki",
+  "nex",
+  "kiki",
+  "can",
+  "nex",
+  "nex",
+  "can",
+  "nex",
+  "can",
+  "nex",
+  "kiki",
+  "nex",
+  "can",
+  "nex",
+  "can",
+  "kiki",
+  "can",
+  "nex",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Kunstwerke",
+  "Betrüger",
+  "Can",
+  "Schwester",
+  "Spendenaktion",
+  "Geheimnis",
+  "Freundschaft",
+  "Unterstützung"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Kunst",
+  "#Spendenaktion",
+  "#Emotion",
+  "#Jugend",
+  "#Storytime"
+ ],
+ "titel": "Kunstwerke im Netz – doch wer steckt dahinter?",
+ "stimmung": "emotional",
+ "beschreibung": "Als Lukas' Kunstwerke online auftauchen, ohne dass er sie verkauft hat, ist das Chaos perfekt. Doch die Wahrheit hinter dem Betrug ist überraschend und emotional.",
+ "pruef_fehler": [],
+ "woerter": 224,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "kiki"
+ ],
+ "idee": "Lukas entdeckt, dass jemand heimlich seine Kunstwerke in einem Online-Shop verkauft, doch die Gewinne gehen an einen guten Zweck – seine kleine Schwester.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Can hat heimlich Lukas' Kunstwerke verkauft, um Geld für die Behandlung seiner kleinen Schwester zu sammeln, die an einer seltenen Krankheit leidet.\nMOTIVE:\n- Nex: Will den Betrüger stellen und Lukas unterstützen.\n- Can: Will die Behandlung für seine Schwester finanzieren und schämt sich, darüber zu sprechen.\n- Kiki: Will die Wahrheit herausfinden und hat Mitleid mit Can, sagt es aber nicht direkt.\nHOOK: \"Lukas' Kunstwerke sind plötzlich online – aber er hat sie nie verkauft!\"\nKONFLIKT: Nex will den Betrüger finden, Can will seine Schwester retten, ohne dass jemand davon erfährt.\nHINWEISE:\n- Can wirkt nervös, als Nex über den Online-Shop spricht.\n- Kiki bemerkt, dass Can oft heimlich sein Handy benutzt.\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex Kiki, weil sie oft allein am Laptop sitzt.\nESKALATION: Nex stellt öffentlich im Schulhof zur Rede, wer die Kunstwerke verkauft.\nWENDUNG: Can gesteht, dass er es war, um das Geld für seine Schwester zu bekommen.\nAUFLOESUNG: \"Ich wollte nicht, dass jemand davon erfährt. Meine Schwester braucht die Medikamente dringend.\" (Can erklärt seine Tat)\nENDE: Die Gruppe entscheidet, gemeinsam eine Spendenaktion für Cans Schwester zu starten.\nSTIMMUNG: emotional\nORTE: schulhof, wohnzimmer",
+ "id": "93958c16fb",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.71,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“",
+    "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Und du dachtest, du kannst einfach unsere Kunst klauen?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen?",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist das feste Kanal-Outro und steht in jedem Video.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lukas' Kunstwerke werden ohne sein Wissen verkauft.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Geld für die Behandlung seiner Schwester beschaffen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lukas' Kunstwerke werden ohne sein Wissen online verkauft. Nex und Kiki versuchen herauszufinden, wer dahintersteckt, und entdecken, dass Can die Kunstwerke verkauft hat, um Geld für die Behandlung seiner Schwester zu beschaffen. Die Gruppe beschließt, eine Spendenaktion zu starten, um das Geld für Cans Schwester zusammenzubekommen.",
+   "anweisungen": [
+    "In Zeile 10 und 18 den Dialog anpassen, damit er natürlicher klingt.",
+    "Das Kanal-Outro nicht als Mangel bewerten, da es in jedem Video enthalten ist.",
+    "Die Geschichte etwas straffer gestalten, um die Handlung besser voranzutreiben.",
+    "Die Motivation von Can klarer herausstellen, um das Verständnis für seine Handlungen zu erhöhen.",
+    "Die Überraschung am Ende der Geschichte etwas überraschender gestalten, um die Geschichte interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 306.3
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“",
+    "dialog −1 (Code-Prüfung): Slang in 9 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das ist ja krass!",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Digga' wirkt hier unpassend.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Wir müssen den Betrüger finden!",
+     "Kriterium": "konflikt",
+     "Problem": "Der Konflikt wird zu schnell und ohne Spannung aufgebaut. Es fehlt eine initiale Reaktion von Lukas.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich... ich kann nicht.",
+     "Kriterium": "figuren",
+     "Problem": "Cans Verhalten wirkt abrupt und unmotiviert. Der Übergang zu seiner Erklärung ist zu holprig.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Bruder, rede Klartext!",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholte Verwendung von 'Bruder' und 'Digga' wirkt repetitiv und wenig natürlich.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Digga, rede Klartext!",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholung des Slangs, siehe Zeile 7.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich wollte nicht, dass jemand davon erfährt.",
+     "Kriterium": "logik",
+     "Problem": "Wenn Can die Kunstwerke online verkauft hat, muss er doch gewusst haben, dass jemand davon erfährt.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und du dachtest, du kannst einfach unsere Kunst klauen?",
+     "Kriterium": "konflikt",
+     "Problem": "Die Anklage ist überzogen. Can hat Lukas' Kunst nicht 'geklaut', sondern verkauft, um eine Notlage zu lösen. Die Reaktion von Nex wirkt unangemessen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Cringe. Aber jetzt wissen wir es.",
+     "Kriterium": "dialog",
+     "Problem": "Kikis Kommentar ist unpassend und unterbricht den Ernst der Situation.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Jetzt lasst uns loslegen! Je schneller, desto besser.",
+     "Kriterium": "straffheit",
+     "Problem": "Die Zeile ist unnötig und treibt die Handlung nicht voran.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lukas' Kunstwerke werden online verkauft, ohne sein Wissen.",
+    "wer_ist_verantwortlich": "Can hat die Kunstwerke online verkauft.",
+    "motiv": "Can wollte Geld für die Medikamente seiner Schwester beschaffen.",
+    "wendung": "Can, ein Freund der Gruppe, ist der Verantwortliche für den Verkauf der Kunstwerke.",
+    "offene_fragen": [
+     "Wie genau hat Can die Kunstwerke online verkauft? (z.B. über welchen Kanal, welche Plattform?)",
+     "Wie reagiert Lukas auf die Spendenaktion und die Enthüllung von Can?",
+     "Wie hoch sind die Kosten für die Medikamente und wie viel Geld wird durch die Spendenaktion gesammelt?"
+    ]
+   },
+   "zusammenfassung": "Lukas' Kunstwerke tauchen plötzlich online auf, ohne sein Einverständnis. Nex und seine Freunde entdecken, dass Can, ein Freund, die Bilder heimlich verkauft hat, um Geld für die teure Medikamentenbehandlung seiner Schwester zu beschaffen. Die Gruppe beschließt, eine Spendenaktion zu starten, um Can zu helfen und Lukas' Kunst zu schützen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, das ist ja krass!' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Das kann doch nicht wahr sein!').",
+    "Zeile 6: Entwickle Cans Zögern und seine Erklärung ausführlicher. Zeige, wie er mit der Situation kämpft, bevor er sie offenbart.",
+    "Zeile 11: Überarbeite die Logik. Erkläre, warum Can dachte, er könnte den Verkauf geheim halten. Vielleicht hat er eine spezielle Plattform genutzt oder war in der Annahme, die Verkäufe wären gering.",
+    "Zeile 17: Formuliere Nex' Reaktion um. Er sollte Mitgefühl zeigen und Can helfen, anstatt ihn zu beschuldigen.",
+    "Zeile 19: Entferne Kiki's 'Cringe'-Kommentar. Der Moment ist zu ernst für Sarkasmus.",
+    "Zeile 21: Streiche die Zeile 'Jetzt lasst uns loslegen! Je schneller, desto besser.' Sie ist überflüssig.",
+    "Füge eine Szene hinzu, in der Lukas auf die Spendenaktion reagiert und seine Dankbarkeit ausdrückt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 562.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.44,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind teilweise gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Wild. Endlich mal Action.",
+     "kriterium": "logik",
+     "problem": "Kikis Kommentar in Zeile 17 passt nicht zum vorherigen Dialog und wirkt unlogisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Outro ist das feste Kanal-Outro und steht in jedem Video, es ist kein echter Abschluss der Geschichte.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lukas' Kunstwerke werden ohne sein Wissen online verkauft.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Geld für die Behandlung seiner Schwester beschaffen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lukas' Kunstwerke werden ohne sein Wissen online verkauft. Nex und Kiki wollen den Verantwortlichen finden, doch es stellt sich heraus, dass Can die Kunstwerke verkauft hat, um Geld für die Behandlung seiner Schwester zu beschaffen. Die Gruppe beschließt, eine Spendenaktion zu starten, um das Geld für Cans Schwester zusammenzubekommen.",
+   "anweisungen": [
+    "In Zeile 10 den Dialog anpassen, damit er natürlicher klingt.",
+    "Kikis Kommentar in Zeile 17 überarbeiten, damit er besser zum vorherigen Dialog passt.",
+    "Das Outro in Zeile 22 durch eine echte Pointe oder Entscheidung ersetzen, die nachwirkt.",
+    "Den Konflikt zwischen Nex und Can in den vorherigen Zeilen stärker aufbauen, um die Wendung in Zeile 11 überraschender zu machen.",
+    "Die Emotionen der Figuren besser herausarbeiten, um die Geschichte packender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 322.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Das kann doch nicht wahr sein!",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Reaktion wirkt übertrieben und wenig nuanciert für den Anfang. Es fehlt eine subtilere Reaktion auf den Diebstahl.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Can, du checkst dein Handy die ganze Zeit.",
+     "Kriterium": "dialog",
+     "Problem": "Die Beobachtung wirkt aufgesetzt und dient nur dazu, Can in die Enge zu treiben. Es ist ein unnatürlicher Gesprächseinstieg.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich... ich kann nicht.",
+     "Kriterium": "figuren",
+     "Problem": "Cans Reaktion ist zu vage und wenig überzeugend. Es fehlt eine konkretere Begründung für seine Zurückhaltung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Bruder, rede Klartext!",
+     "Kriterium": "dialog",
+     "Problem": "Die wiederholte Verwendung von 'Bruder' und 'Digga' wirkt erzwungen und wenig authentisch. Es ist Slang, der nicht natürlich in den Dialog passt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Digga, rede Klartext!",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholung des Slangs, siehe Zeile 7.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich wollte nicht, dass jemand davon erfährt.",
+     "Kriterium": "logik",
+     "Problem": "Wenn Can die Kunstwerke heimlich verkauft hat, warum ging er nicht direkt zu Lukas und bat um Hilfe? Die Logik hinter seiner Entscheidung ist unklar.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Und du dachtest, du kannst einfach unsere Kunst klauen?",
+     "Kriterium": "konflikt",
+     "Problem": "Die Anklage wirkt überzogen, da Can ja aus einem Notstand heraus handelte. Der Konflikt wird zu schnell eskaliert.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Wild. Endlich mal Action.",
+     "Kriterium": "figuren",
+     "Problem": "Kikis Kommentar ist unpassend und trivialisiert die ernste Situation. Es wirkt wie eine billige Pointierung.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen?",
+     "Kriterium": "ende",
+     "Problem": "Die Frage ist zu allgemein und lässt die Geschichte abrupt enden. Es fehlt eine konkretere Auflösung des Konflikts.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lukas' Kunstwerke werden online verkauft, ohne sein Wissen.",
+    "wer_ist_verantwortlich": "Can hat die Kunstwerke online verkauft.",
+    "motiv": "Can wollte Geld für die Medikamente seiner Schwester beschaffen.",
+    "wendung": "Can hat die Kunstwerke heimlich verkauft, was eine Überraschung für Lukas und seine Freunde ist.",
+    "offene_fragen": [
+     "Wie genau hat Can die Kunstwerke online verkauft? (Welche Plattform?)",
+     "Wie hoch ist der Medikamentenbedarf und die Behandlungskosten?",
+     "Wie wird die Spendenaktion ablaufen?"
+    ]
+   },
+   "zusammenfassung": "Lukas' Kunstwerke tauchen plötzlich online auf, ohne dass er sie verkauft hat. Nex und seine Freunde entdecken, dass Can die Bilder heimlich verkauft hat, um Geld für die Medikamente seiner Schwester zu beschaffen. Die Gruppe beschließt, eine Spendenaktion zu starten, um Can zu helfen und Lukas' Kunst zu schützen.",
+   "anweisungen": [
+    "Zeile 2: Nex' Reaktion subtiler gestalten. Statt Wut könnte sie Besorgnis oder Unglaube zeigen.",
+    "Zeile 5: Den Gesprächseinstieg zu Can natürlicher gestalten. Vielleicht eine Beobachtung über sein Verhalten, die nicht direkt auf sein Handy abzielt.",
+    "Zeile 6-11: Cans Zurückhaltung besser erklären. Zeige, dass er Angst vor der Reaktion von Lukas und seinen Freunden hatte.",
+    "Zeile 11: Die Logik hinter Cans Entscheidung überarbeiten. Warum hat er nicht direkt um Hilfe gebeten? Zeige seine Verzweiflung und Angst vor dem Scheitern.",
+    "Zeile 16: Die Anklage an Can entschärfen. Nex könnte stattdessen Mitgefühl zeigen und anbieten zu helfen.",
+    "Zeile 18: Kikis Kommentar entfernen oder durch eine unterstützende Äußerung ersetzen.",
+    "Zeile 22: Das Ende konkretisieren. Zeige, wie die Gruppe die Spendenaktion startet und ob sie erfolgreich ist. Ein kurzer Ausblick auf Cans Schwester wäre wünschenswert."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 570.1
+  }
+ ],
+ "dauer_s": 1537.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 126.8,
+  "plan_s": 259.5,
+  "dialog_s": 469.2,
+  "lektorat_s": 433.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 732.2,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 5.0,
+   "figuren": 6.0,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 6.0,
+   "ende": 3.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 5.26,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.44,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.",
+      "kriterium": "dialog",
+      "problem": "Die Dialoge sind teilweise gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Wild. Endlich mal Action.",
+      "kriterium": "logik",
+      "problem": "Kikis Kommentar in Zeile 17 passt nicht zum vorherigen Dialog und wirkt unlogisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Outro ist das feste Kanal-Outro und steht in jedem Video, es ist kein echter Abschluss der Geschichte.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lukas' Kunstwerke werden ohne sein Wissen online verkauft.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can wollte Geld für die Behandlung seiner Schwester beschaffen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lukas' Kunstwerke werden ohne sein Wissen online verkauft. Nex und Kiki wollen den Verantwortlichen finden, doch es stellt sich heraus, dass Can die Kunstwerke verkauft hat, um Geld für die Behandlung seiner Schwester zu beschaffen. Die Gruppe beschließt, eine Spendenaktion zu starten, um das Geld für Cans Schwester zusammenzubekommen.",
+    "anweisungen": [
+     "In Zeile 10 den Dialog anpassen, damit er natürlicher klingt.",
+     "Kikis Kommentar in Zeile 17 überarbeiten, damit er besser zum vorherigen Dialog passt.",
+     "Das Outro in Zeile 22 durch eine echte Pointe oder Entscheidung ersetzen, die nachwirkt.",
+     "Den Konflikt zwischen Nex und Can in den vorherigen Zeilen stärker aufbauen, um die Wendung in Zeile 11 überraschender zu machen.",
+     "Die Emotionen der Figuren besser herausarbeiten, um die Geschichte packender zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 322.2
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Das kann doch nicht wahr sein!",
+      "Kriterium": "figuren",
+      "Problem": "Nex' Reaktion wirkt übertrieben und wenig nuanciert für den Anfang. Es fehlt eine subtilere Reaktion auf den Diebstahl.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Can, du checkst dein Handy die ganze Zeit.",
+      "Kriterium": "dialog",
+      "Problem": "Die Beobachtung wirkt aufgesetzt und dient nur dazu, Can in die Enge zu treiben. Es ist ein unnatürlicher Gesprächseinstieg.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ich... ich kann nicht.",
+      "Kriterium": "figuren",
+      "Problem": "Cans Reaktion ist zu vage und wenig überzeugend. Es fehlt eine konkretere Begründung für seine Zurückhaltung.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Bruder, rede Klartext!",
+      "Kriterium": "dialog",
+      "Problem": "Die wiederholte Verwendung von 'Bruder' und 'Digga' wirkt erzwungen und wenig authentisch. Es ist Slang, der nicht natürlich in den Dialog passt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Digga, rede Klartext!",
+      "Kriterium": "dialog",
+      "Problem": "Wiederholung des Slangs, siehe Zeile 7.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich wollte nicht, dass jemand davon erfährt.",
+      "Kriterium": "logik",
+      "Problem": "Wenn Can die Kunstwerke heimlich verkauft hat, warum ging er nicht direkt zu Lukas und bat um Hilfe? Die Logik hinter seiner Entscheidung ist unklar.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Und du dachtest, du kannst einfach unsere Kunst klauen?",
+      "Kriterium": "konflikt",
+      "Problem": "Die Anklage wirkt überzogen, da Can ja aus einem Notstand heraus handelte. Der Konflikt wird zu schnell eskaliert.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Wild. Endlich mal Action.",
+      "Kriterium": "figuren",
+      "Problem": "Kikis Kommentar ist unpassend und trivialisiert die ernste Situation. Es wirkt wie eine billige Pointierung.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen?",
+      "Kriterium": "ende",
+      "Problem": "Die Frage ist zu allgemein und lässt die Geschichte abrupt enden. Es fehlt eine konkretere Auflösung des Konflikts.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lukas' Kunstwerke werden online verkauft, ohne sein Wissen.",
+     "wer_ist_verantwortlich": "Can hat die Kunstwerke online verkauft.",
+     "motiv": "Can wollte Geld für die Medikamente seiner Schwester beschaffen.",
+     "wendung": "Can hat die Kunstwerke heimlich verkauft, was eine Überraschung für Lukas und seine Freunde ist.",
+     "offene_fragen": [
+      "Wie genau hat Can die Kunstwerke online verkauft? (Welche Plattform?)",
+      "Wie hoch ist der Medikamentenbedarf und die Behandlungskosten?",
+      "Wie wird die Spendenaktion ablaufen?"
+     ]
+    },
+    "zusammenfassung": "Lukas' Kunstwerke tauchen plötzlich online auf, ohne dass er sie verkauft hat. Nex und seine Freunde entdecken, dass Can die Bilder heimlich verkauft hat, um Geld für die Medikamente seiner Schwester zu beschaffen. Die Gruppe beschließt, eine Spendenaktion zu starten, um Can zu helfen und Lukas' Kunst zu schützen.",
+    "anweisungen": [
+     "Zeile 2: Nex' Reaktion subtiler gestalten. Statt Wut könnte sie Besorgnis oder Unglaube zeigen.",
+     "Zeile 5: Den Gesprächseinstieg zu Can natürlicher gestalten. Vielleicht eine Beobachtung über sein Verhalten, die nicht direkt auf sein Handy abzielt.",
+     "Zeile 6-11: Cans Zurückhaltung besser erklären. Zeige, dass er Angst vor der Reaktion von Lukas und seinen Freunden hatte.",
+     "Zeile 11: Die Logik hinter Cans Entscheidung überarbeiten. Warum hat er nicht direkt um Hilfe gebeten? Zeige seine Verzweiflung und Angst vor dem Scheitern.",
+     "Zeile 16: Die Anklage an Can entschärfen. Nex könnte stattdessen Mitgefühl zeigen und anbieten zu helfen.",
+     "Zeile 18: Kikis Kommentar entfernen oder durch eine unterstützende Äußerung ersetzen.",
+     "Zeile 22: Das Ende konkretisieren. Zeige, wie die Gruppe die Spendenaktion startet und ob sie erfolgreich ist. Ein kurzer Ausblick auf Cans Schwester wäre wünschenswert."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 570.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.44",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.07",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Bruder, rede Klartext! Du bist doch sonst nicht so ein Feigling.“ / „Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Digga, rede Klartext! Du bist doch sonst nicht so ein Feigling.",
+    "kriterium": "dialog",
+    "problem": "Die Dialoge sind teilweise gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Wild. Endlich mal Action.",
+    "kriterium": "logik",
+    "problem": "Kikis Kommentar in Zeile 17 passt nicht zum vorherigen Dialog und wirkt unlogisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Outro ist das feste Kanal-Outro und steht in jedem Video, es ist kein echter Abschluss der Geschichte.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Das kann doch nicht wahr sein!",
+    "Kriterium": "figuren",
+    "Problem": "Nex' Reaktion wirkt übertrieben und wenig nuanciert für den Anfang. Es fehlt eine subtilere Reaktion auf den Diebstahl.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Can, du checkst dein Handy die ganze Zeit.",
+    "Kriterium": "dialog",
+    "Problem": "Die Beobachtung wirkt aufgesetzt und dient nur dazu, Can in die Enge zu treiben. Es ist ein unnatürlicher Gesprächseinstieg.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ich... ich kann nicht.",
+    "Kriterium": "figuren",
+    "Problem": "Cans Reaktion ist zu vage und wenig überzeugend. Es fehlt eine konkretere Begründung für seine Zurückhaltung.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Bruder, rede Klartext!",
+    "Kriterium": "dialog",
+    "Problem": "Die wiederholte Verwendung von 'Bruder' und 'Digga' wirkt erzwungen und wenig authentisch. Es ist Slang, der nicht natürlich in den Dialog passt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Digga, rede Klartext!",
+    "Kriterium": "dialog",
+    "Problem": "Wiederholung des Slangs, siehe Zeile 7.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich wollte nicht, dass jemand davon erfährt.",
+    "Kriterium": "logik",
+    "Problem": "Wenn Can die Kunstwerke heimlich verkauft hat, warum ging er nicht direkt zu Lukas und bat um Hilfe? Die Logik hinter seiner Entscheidung ist unklar.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Und du dachtest, du kannst einfach unsere Kunst klauen?",
+    "Kriterium": "konflikt",
+    "Problem": "Die Anklage wirkt überzogen, da Can ja aus einem Notstand heraus handelte. Der Konflikt wird zu schnell eskaliert.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Wild. Endlich mal Action.",
+    "Kriterium": "figuren",
+    "Problem": "Kikis Kommentar ist unpassend und trivialisiert die ernste Situation. Es wirkt wie eine billige Pointierung.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Wird die Gruppe das Geld für Cans Schwester zusammenbekommen?",
+    "Kriterium": "ende",
+    "Problem": "Die Frage ist zu allgemein und lässt die Geschichte abrupt enden. Es fehlt eine konkretere Auflösung des Konflikts.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lukas' Kunstwerke werden online verkauft, ohne sein Wissen.",
+   "wer_ist_verantwortlich": "Can hat die Kunstwerke online verkauft.",
+   "motiv": "Can wollte Geld für die Medikamente seiner Schwester beschaffen.",
+   "wendung": "Can hat die Kunstwerke heimlich verkauft, was eine Überraschung für Lukas und seine Freunde ist.",
+   "offene_fragen": [
+    "Wie genau hat Can die Kunstwerke online verkauft? (Welche Plattform?)",
+    "Wie hoch ist der Medikamentenbedarf und die Behandlungskosten?",
+    "Wie wird die Spendenaktion ablaufen?"
+   ]
+  },
+  "zusammenfassung": "Lukas' Kunstwerke tauchen plötzlich online auf, ohne dass er sie verkauft hat. Nex und seine Freunde entdecken, dass Can die Bilder heimlich verkauft hat, um Geld für die Medikamente seiner Schwester zu beschaffen. Die Gruppe beschließt, eine Spendenaktion zu starten, um Can zu helfen und Lukas' Kunst zu schützen.",
+  "anweisungen": [
+   "In Zeile 10 den Dialog anpassen, damit er natürlicher klingt.",
+   "Kikis Kommentar in Zeile 17 überarbeiten, damit er besser zum vorherigen Dialog passt.",
+   "Das Outro in Zeile 22 durch eine echte Pointe oder Entscheidung ersetzen, die nachwirkt.",
+   "Den Konflikt zwischen Nex und Can in den vorherigen Zeilen stärker aufbauen, um die Wendung in Zeile 11 überraschender zu machen.",
+   "Die Emotionen der Figuren besser herausarbeiten, um die Geschichte packender zu gestalten.",
+   "Zeile 2: Nex' Reaktion subtiler gestalten. Statt Wut könnte sie Besorgnis oder Unglaube zeigen.",
+   "Zeile 5: Den Gesprächseinstieg zu Can natürlicher gestalten. Vielleicht eine Beobachtung über sein Verhalten, die nicht direkt auf sein Handy abzielt.",
+   "Zeile 6-11: Cans Zurückhaltung besser erklären. Zeige, dass er Angst vor der Reaktion von Lukas und seinen Freunden hatte.",
+   "Zeile 11: Die Logik hinter Cans Entscheidung überarbeiten. Warum hat er nicht direkt um Hilfe gebeten? Zeige seine Verzweiflung und Angst vor dem Scheitern.",
+   "Zeile 16: Die Anklage an Can entschärfen. Nex könnte stattdessen Mitgefühl zeigen und anbieten zu helfen.",
+   "Zeile 18: Kikis Kommentar entfernen oder durch eine unterstützende Äußerung ersetzen.",
+   "Zeile 22: Das Ende konkretisieren. Zeige, wie die Gruppe die Spendenaktion startet und ob sie erfolgreich ist. Ein kurzer Ausblick auf Cans Schwester wäre wünschenswert."
+  ]
+ },
+ "werkstatt_lauf": "29"
+}

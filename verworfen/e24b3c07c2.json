@@ -1,0 +1,737 @@
+{
+ "saetze": [
+  "Lea hat's gesehen – Ben fotografiert ihre geheimsten Notizen!",
+  "Nex, digga, ich hab Ben gesehen. Der macht heimlich Fotos von meinen Notizen. Was soll das?",
+  "Ey, Bruder, das klingt nicht gut. Lass uns mal mit ihm reden, bevor du was Falsches denkst.",
+  "Nein, Nex, das ist doch klar. Der will meine Ideen klauen! Das ist so fies.",
+  "Lea, chill. Vielleicht hat er einen Grund dafür.",
+  "Einen Grund? Der hat keine Erlaubnis! Meine Notizen sind privat!",
+  "Ben, Alter, was soll das mit den Fotos von Leas Notizen?",
+  "Mich überraschen? Indem du meine Ideen klauest? Das ist ja krank!",
+  "Ben, hör zu. Du musst uns erklären, was hier los ist.",
+  "Für mich? Aber warum hast du mir nichts gesagt?",
+  "Es tut mir leid, Ben. Ich hätte dir vertrauen sollen. Ich war nur sauer, weil ich dachte, du willst mich betrügen.",
+  "Alles gut, Leute. Hauptsache, ihr habt euch wieder vertragen.",
+  "Safe.",
+  "Okay, jetzt gehen wir rüber und klären das mit den anderen. Alle sollen wissen, dass Ben kein Dieb ist.",
+  "Ja, ich werde mich bei allen entschuldigen. Das war ein dummer Fehler von mir.",
+  "Aber warum hast du dann niemandem davon erzählt? Das sieht doch total verdächtig aus!",
+  "Lea, jetzt beruhige dich mal. Ben hat es doch nur gut gemeint.",
+  "Okay, okay. Aber versprich mir, dass du so etwas nicht noch mal ohne mein Wissen machst.",
+  "Und Lea? Hat sie aus ihren Fehlern gelernt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "lea",
+  "lea",
+  "nex",
+  "can",
+  "nex",
+  "lea",
+  "lea",
+  "can",
+  "lea",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "traurig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Kunstprojekt",
+  "heimliche Fotos",
+  "Überraschung",
+  "Vertrauen",
+  "Missverständnis"
+ ],
+ "hashtags": [
+  "#Missverständnis",
+  "#Kunstprojekt",
+  "#Vertrauen",
+  "#Freundschaft",
+  "#Überraschung"
+ ],
+ "titel": "Bens geheimes Vorhaben",
+ "stimmung": "drama",
+ "beschreibung": "Lea denkt, Ben stiehlt ihre Ideen, doch die Wahrheit ist überraschend. Eine Geschichte über Vertrauen und Missverständnisse.",
+ "pruef_fehler": [],
+ "woerter": 236,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "can"
+ ],
+ "idee": "Lea sieht, wie ihr bester Freund Ben heimlich Fotos von ihren privaten Notizen macht, und denkt, er will ihre Ideen stehlen, doch tatsächlich will er sie als Überraschung für ihr Kunstprojekt nutzen.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Ben hat heimlich Fotos von Leas Notizen gemacht, um ein Kunstprojekt für sie zu erstellen, da er weiß, wie sehr sie sich über eine Überraschung freuen würde. Er wollte es geheim halten, um den Effekt nicht zu verderben.\n\nMOTIVE:\n- Nex: Will Lea beschützen und die Wahrheit herausfinden, weil sie ihr bester Freund ist.\n- Lea: Will Ben zur Rede stellen, weil sie denkt, er hat ihre Ideen gestohlen.\n- Can: Will den Streit schlichten und herausfinden, was wirklich passiert ist.\n\nHOOK: \"Lea hat's gesehen – Ben fotografiert ihre geheimsten Notizen!\"\n\nKONFLIKT: Lea denkt, Ben will ihre Ideen stehlen. Sie fürchtet um ihren Ruf als Künstlerin.\n\nHINWEISE:\n- Ben: \"Lea, du wirst es lieben, ich verspreche es.\"\n- Can: \"Ben, du weißt doch, wie Lea ist. Sie wird das falsch verstehen.\"\n\nFALSCHE_FAEHRTE: Lea verdächtigt Ben, ihre Ideen zu stehlen, weil sie denkt, er will damit Aufmerksamkeit für sich selbst erhaschen.\n\nESKALATION: Lea verbreitet das Gerücht, Ben sei ein Dieb. Die ganze Schule redet darüber, und Ben wird gemieden.\n\nWENDUNG: Nex entdeckt Bens geheimes Kunstprojekt in seinem Zimmer und erkennt, dass es für Lea bestimmt ist.\n\nAUFLOESUNG: Ben: \"Ich wollte dich überraschen, Lea. Ich wusste, wie sehr du dich über ein Kunstprojekt freuen würdest, das ich für dich gemacht habe.\"\n\nENDE: Lea entschuldigt sich bei Ben und verspricht, kein Gerücht mehr zu verbreiten, ohne die Fakten zu kennen. Nex und Can lächeln erleichtert.\n\nSTIMMUNG: lustig|drama\n\nORTE: jugendzimmer|schulhof",
+ "id": "e24b3c07c2",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.85,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Nein, Nex! Der will nur Aufmerksamkeit!",
+     "kriterium": "dialog",
+     "problem": "Lea's Antwort klingt unnatürlich und übertrieben",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ben, es tut mir leid. Ich hätte dir vertrauen sollen.",
+     "kriterium": "logik",
+     "problem": "Lea ändert ihre Meinung sehr schnell und ohne weitere Informationen",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Aber was, wenn sie mir nicht glauben? Ich war so überzeugend...",
+     "kriterium": "konflikt",
+     "problem": "Lea's Sorge ist unnötig, da sie die Wahrheit kennt",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lea denkt, dass Ben ihre Notizen klaut und verbreitet das Gerücht in der Schule, aber Nex findet heraus, dass Ben ihr eine Überraschung bereitet.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Lea denkt, dass Ben ihre Ideen klauen will",
+    "wendung": "Ben bereitet Lea eine Überraschung",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lea denkt, dass Ben ihre Notizen klaut und verbreitet das Gerücht in der Schule. Nex findet heraus, dass Ben ihr eine Überraschung bereitet und versöhnt sich mit ihm. Sie klären das Missverständnis auf.",
+   "anweisungen": [
+    "In Zeile 4: Lea's Antwort sollte natürlicher klingen, um ihren Charakter glaubwürdiger zu machen.",
+    "In Zeile 10: Fügen Sie eine Zeile hinzu, in der Lea ihre Gedanken erklärt oder warum sie ihre Meinung ändert.",
+    "In Zeile 19: Leas Sorge ist unnötig, da sie die Wahrheit kennt. Entfernen oder ändern Sie diese Zeile, um den Konflikt aufrechtzuerhalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 314.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Der will meine Ideen klauen!",
+     "Kriterium": "dialog",
+     "Problem": "Überdramatisierter, unrealistischer Dialog. Lea reagiert übertrieben.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich verbreit das jetzt in der ganzen Schule.",
+     "Kriterium": "logik",
+     "Problem": "Unrealistisch, dass Lea so impulsiv handelt und Gerüchte verbreitet, ohne vorher nachzuforschen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Lea, warte! Lass uns erst mit Ben reden.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Verhalten wirkt trotzig und wenig überzeugend. Er handelt zuerst und denkt erst dann nach, was hier kontraproduktiv ist.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ben ist doch mein bester Freund!",
+     "Kriterium": "dialog",
+     "Problem": "Der Satz wirkt deplatziert und unpassend im Kontext von Leas Wutausbruch.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Digga, Lea, ich hab Bens Zimmer durchsucht.",
+     "Kriterium": "logik",
+     "Problem": "Das Durchsuchen von Bens Zimmer ist ein großer Vertrauensbruch und wird nicht angemessen thematisiert.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Ey, Ben, warum hast du mir nichts gesagt?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog wirkt gezwungen und wenig natürlich. Die Frage ist zu direkt und wenig nuanciert.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Aber was, wenn sie mir nicht glauben?",
+     "Kriterium": "figuren",
+     "Problem": "Leas Sorge wirkt angesichts der Situation unaufrichtig und dient nur dazu, die Handlung weiterzuziehen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Okay, Leute, ab in die Schule.",
+     "Kriterium": "straffheit",
+     "Problem": "Der Übergang ist abrupt und unmotiviert. Es fehlt eine logische Verbindung zum vorherigen Gespräch.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ben hat Fotos von Leas Notizen gemacht.",
+    "wer_ist_verantwortlich": "Ben hat die Fotos gemacht, Lea hat die Anschuldigungen verbreitet.",
+    "motiv": "unklar (Bens Motiv), Lea wollte Aufmerksamkeit und wollte Ben bestrafen.",
+    "wendung": "Nex findet heraus, dass Ben an einem Projekt für Lea arbeitet.",
+    "offene_fragen": [
+     "Warum hat Ben Fotos von Leas Notizen gemacht?",
+     "Was genau bastelt Ben für Lea?"
+    ]
+   },
+   "zusammenfassung": "Lea beschuldigt Ben, ihre Notizen gestohlen zu haben, nachdem sie ihn beim Fotografieren gesehen hat. Nex durchsucht Bens Zimmer und entdeckt, dass Ben an einem Projekt für Lea arbeitet. Nachdem Lea ihre Anschuldigungen zurückzieht, gestehen sie sich ihre Fehler ein und gehen gemeinsam, um die Wahrheit in der Schule zu verbreiten.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite Leas Dialog, um ihn weniger dramatisch und realistischer zu gestalten. Vermeide übertriebene Formulierungen.",
+    "Zeile 4: Entferne die Zeile über die Verbreitung von Gerüchten. Das untergräbt die Glaubwürdigkeit der Geschichte.",
+    "Zeile 10: Entferne die Szene, in der Nex Bens Zimmer durchsucht. Das ist ein Vertrauensbruch und unnötig kompliziert.",
+    "Zeile 15: Formuliere Bens Antwort um. Lass ihn erklären, warum er Nex nichts gesagt hat, und zeige seine Perspektive.",
+    "Zeile 19: Entferne Leas Sorge, dass ihr nicht geglaubt wird. Konzentriere dich stattdessen auf ihre Reue.",
+    "Zeile 21: Füge eine kurze Szene hinzu, die den Übergang zur Schule erklärt und die Motivation der Charaktere für die Konfrontation verdeutlicht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 470.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Für mich? Aber warum hast du mir nichts gesagt?",
+     "kriterium": "dialog",
+     "problem": "Die Frage 'Für mich? Aber warum hast du mir nichts gesagt?' ist unlogisch, da Lea bereits weiß, dass Ben ihre Notizen fotografiert hat und sie sich über seine Absichten aufregt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Aber warum hast du dann niemandem davon erzählt? Das sieht doch total verdächtig aus!",
+     "kriterium": "dialog",
+     "problem": "Die Frage 'Aber warum hast du dann niemandem davon erzählt? Das sieht doch total verdächtig aus!' ist unlogisch, da Lea bereits weiß, dass Ben ihre Notizen fotografiert hat und sie sich über seine Absichten aufregt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lea hat herausgefunden, dass Ben heimlich Fotos von ihren Notizen macht und vermutet, dass er ihre Ideen klauen will.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lea entdeckt, dass Ben heimlich Fotos von ihren Notizen macht und vermutet, dass er ihre Ideen klauen will. Nex und Can versuchen, den Konflikt zu lösen und herauszufinden, warum Ben das gemacht hat. Am Ende stellt sich heraus, dass Ben es nur gut gemeint hat und Lea sich bei ihm und den anderen entschuldigt.",
+   "anweisungen": [
+    "In Zeile 10 und 16 sollte der Dialog angepasst werden, um logischer zu sein und Leas Verwirrung und Enttäuschung über Bens Handeln besser zum Ausdruck zu bringen.",
+    "Das Motiv von Ben sollte klarer kommuniziert werden, um die Geschichte verständlicher zu machen.",
+    "Die Wendung in der Geschichte sollte überraschender und im Rückblick logisch angedeutet werden, um die Note für 'wendung' zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 304.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Der macht heimlich Fotos",
+     "kriterium": "logik",
+     "problem": "Warum macht er sie heimlich? Das ist ein sofortiger Red Flag, aber es wird nicht erklärt, warum er nicht offen sprechen kann.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Der will meine Ideen klauen!",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion ist übertrieben und unlogisch. Sie springt sofort zu der schlimmsten Annahme, ohne Ben eine Chance zu geben, sich zu erklären.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ben, Alter, was soll das",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist holprig und unnatürlich. Nex' Anrede 'Alter' wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Für mich? Aber warum",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unklar und wirkt uninspiriert. Es fehlt die emotionale Tiefe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Aber warum hast du",
+     "kriterium": "straffheit",
+     "problem": "Die Wiederholung des 'Warum' ist unnötig und wiederholt Leas vorherigen Vorwurf.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Aber versprich mir, dass",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Lea gibt Ben so einfach Recht, ohne die eigentliche Ursache für sein Verhalten zu hinterfragen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ben hat heimlich Fotos von Leas Notizen gemacht.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "unklar. Er erklärt es später, aber das Motiv ist nicht klar.",
+    "wendung": "Ben hat die Fotos gemacht, um Lea zu helfen, nicht um ihre Ideen zu stehlen.",
+    "offene_fragen": [
+     "Warum hat Ben die Fotos gemacht, um Lea zu helfen? Was war das Problem?",
+     "Warum hat Ben Lea nicht einfach gesagt, dass er die Fotos gemacht hat?"
+    ]
+   },
+   "zusammenfassung": "Lea entdeckt, dass Ben heimlich Fotos von ihren Notizen macht und vermutet, er will ihre Ideen stehlen. Nach einem hitzigen Austausch stellt sich heraus, dass Ben die Fotos nur gemacht hat, um Lea bei einem Problem zu helfen, das sie nicht kommuniziert hat. Die Gruppe versöhnt sich und entschließt sich, die Situation öffentlich zu klären.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'heimlich Fotos' durch etwas, das Ben's Handlungen motiviert (z.B. 'Fotos von meinen Notizen, um dir zu helfen!').",
+    "Zeile 4: Reduziere Leas Reaktion. Lass sie besorgt sein, aber nicht sofort paranoid.",
+    "Zeile 7: Überarbeite den Dialog. Lass Nex etwas Cooleres und Natürliches sagen.",
+    "Zeile 10: Gib Ben eine kurze, prägnante Erklärung, warum er die Fotos gemacht hat. Das schafft Spannung und vermeidet die plötzliche Wendung.",
+    "Zeile 16: Entferne die Wiederholung des 'Warum'. Lass Lea ihre Zweifel direkter ausdrücken.",
+    "Zeile 18: Gib Lea eine stärkere Reaktion. Sie sollte Ben zur Rechenschaft ziehen und nicht einfach alles akzeptieren."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 420.7
+  }
+ ],
+ "dauer_s": 1474.6,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 132.9,
+  "plan_s": 303.6,
+  "dialog_s": 454.8,
+  "lektorat_s": 393.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 788.4,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.91,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Für mich? Aber warum hast du mir nichts gesagt?",
+      "kriterium": "dialog",
+      "problem": "Die Frage 'Für mich? Aber warum hast du mir nichts gesagt?' ist unlogisch, da Lea bereits weiß, dass Ben ihre Notizen fotografiert hat und sie sich über seine Absichten aufregt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Aber warum hast du dann niemandem davon erzählt? Das sieht doch total verdächtig aus!",
+      "kriterium": "dialog",
+      "problem": "Die Frage 'Aber warum hast du dann niemandem davon erzählt? Das sieht doch total verdächtig aus!' ist unlogisch, da Lea bereits weiß, dass Ben ihre Notizen fotografiert hat und sie sich über seine Absichten aufregt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lea hat herausgefunden, dass Ben heimlich Fotos von ihren Notizen macht und vermutet, dass er ihre Ideen klauen will.",
+     "wer_ist_verantwortlich": "Ben",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lea entdeckt, dass Ben heimlich Fotos von ihren Notizen macht und vermutet, dass er ihre Ideen klauen will. Nex und Can versuchen, den Konflikt zu lösen und herauszufinden, warum Ben das gemacht hat. Am Ende stellt sich heraus, dass Ben es nur gut gemeint hat und Lea sich bei ihm und den anderen entschuldigt.",
+    "anweisungen": [
+     "In Zeile 10 und 16 sollte der Dialog angepasst werden, um logischer zu sein und Leas Verwirrung und Enttäuschung über Bens Handeln besser zum Ausdruck zu bringen.",
+     "Das Motiv von Ben sollte klarer kommuniziert werden, um die Geschichte verständlicher zu machen.",
+     "Die Wendung in der Geschichte sollte überraschender und im Rückblick logisch angedeutet werden, um die Note für 'wendung' zu erhöhen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 304.8
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Der macht heimlich Fotos",
+      "kriterium": "logik",
+      "problem": "Warum macht er sie heimlich? Das ist ein sofortiger Red Flag, aber es wird nicht erklärt, warum er nicht offen sprechen kann.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Der will meine Ideen klauen!",
+      "kriterium": "figuren",
+      "problem": "Leas Reaktion ist übertrieben und unlogisch. Sie springt sofort zu der schlimmsten Annahme, ohne Ben eine Chance zu geben, sich zu erklären.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Ben, Alter, was soll das",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist holprig und unnatürlich. Nex' Anrede 'Alter' wirkt aufgesetzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Für mich? Aber warum",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist unklar und wirkt uninspiriert. Es fehlt die emotionale Tiefe.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Aber warum hast du",
+      "kriterium": "straffheit",
+      "problem": "Die Wiederholung des 'Warum' ist unnötig und wiederholt Leas vorherigen Vorwurf.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Aber versprich mir, dass",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Lea gibt Ben so einfach Recht, ohne die eigentliche Ursache für sein Verhalten zu hinterfragen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ben hat heimlich Fotos von Leas Notizen gemacht.",
+     "wer_ist_verantwortlich": "Ben",
+     "motiv": "unklar. Er erklärt es später, aber das Motiv ist nicht klar.",
+     "wendung": "Ben hat die Fotos gemacht, um Lea zu helfen, nicht um ihre Ideen zu stehlen.",
+     "offene_fragen": [
+      "Warum hat Ben die Fotos gemacht, um Lea zu helfen? Was war das Problem?",
+      "Warum hat Ben Lea nicht einfach gesagt, dass er die Fotos gemacht hat?"
+     ]
+    },
+    "zusammenfassung": "Lea entdeckt, dass Ben heimlich Fotos von ihren Notizen macht und vermutet, er will ihre Ideen stehlen. Nach einem hitzigen Austausch stellt sich heraus, dass Ben die Fotos nur gemacht hat, um Lea bei einem Problem zu helfen, das sie nicht kommuniziert hat. Die Gruppe versöhnt sich und entschließt sich, die Situation öffentlich zu klären.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'heimlich Fotos' durch etwas, das Ben's Handlungen motiviert (z.B. 'Fotos von meinen Notizen, um dir zu helfen!').",
+     "Zeile 4: Reduziere Leas Reaktion. Lass sie besorgt sein, aber nicht sofort paranoid.",
+     "Zeile 7: Überarbeite den Dialog. Lass Nex etwas Cooleres und Natürliches sagen.",
+     "Zeile 10: Gib Ben eine kurze, prägnante Erklärung, warum er die Fotos gemacht hat. Das schafft Spannung und vermeidet die plötzliche Wendung.",
+     "Zeile 16: Entferne die Wiederholung des 'Warum'. Lass Lea ihre Zweifel direkter ausdrücken.",
+     "Zeile 18: Gib Lea eine stärkere Reaktion. Sie sollte Ben zur Rechenschaft ziehen und nicht einfach alles akzeptieren."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 420.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.76",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Für mich? Aber warum hast du mir nichts gesagt?",
+    "kriterium": "dialog",
+    "problem": "Die Frage 'Für mich? Aber warum hast du mir nichts gesagt?' ist unlogisch, da Lea bereits weiß, dass Ben ihre Notizen fotografiert hat und sie sich über seine Absichten aufregt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Aber warum hast du dann niemandem davon erzählt? Das sieht doch total verdächtig aus!",
+    "kriterium": "dialog",
+    "problem": "Die Frage 'Aber warum hast du dann niemandem davon erzählt? Das sieht doch total verdächtig aus!' ist unlogisch, da Lea bereits weiß, dass Ben ihre Notizen fotografiert hat und sie sich über seine Absichten aufregt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Der macht heimlich Fotos",
+    "kriterium": "logik",
+    "problem": "Warum macht er sie heimlich? Das ist ein sofortiger Red Flag, aber es wird nicht erklärt, warum er nicht offen sprechen kann.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Der will meine Ideen klauen!",
+    "kriterium": "figuren",
+    "problem": "Leas Reaktion ist übertrieben und unlogisch. Sie springt sofort zu der schlimmsten Annahme, ohne Ben eine Chance zu geben, sich zu erklären.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Ben, Alter, was soll das",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist holprig und unnatürlich. Nex' Anrede 'Alter' wirkt aufgesetzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Für mich? Aber warum",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist unklar und wirkt uninspiriert. Es fehlt die emotionale Tiefe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Aber warum hast du",
+    "kriterium": "straffheit",
+    "problem": "Die Wiederholung des 'Warum' ist unnötig und wiederholt Leas vorherigen Vorwurf.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Aber versprich mir, dass",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Lea gibt Ben so einfach Recht, ohne die eigentliche Ursache für sein Verhalten zu hinterfragen.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ben hat heimlich Fotos von Leas Notizen gemacht.",
+   "wer_ist_verantwortlich": "Ben",
+   "motiv": "unklar. Er erklärt es später, aber das Motiv ist nicht klar.",
+   "wendung": "Ben hat die Fotos gemacht, um Lea zu helfen, nicht um ihre Ideen zu stehlen.",
+   "offene_fragen": [
+    "Warum hat Ben die Fotos gemacht, um Lea zu helfen? Was war das Problem?",
+    "Warum hat Ben Lea nicht einfach gesagt, dass er die Fotos gemacht hat?"
+   ]
+  },
+  "zusammenfassung": "Lea entdeckt, dass Ben heimlich Fotos von ihren Notizen macht und vermutet, er will ihre Ideen stehlen. Nach einem hitzigen Austausch stellt sich heraus, dass Ben die Fotos nur gemacht hat, um Lea bei einem Problem zu helfen, das sie nicht kommuniziert hat. Die Gruppe versöhnt sich und entschließt sich, die Situation öffentlich zu klären.",
+  "anweisungen": [
+   "In Zeile 10 und 16 sollte der Dialog angepasst werden, um logischer zu sein und Leas Verwirrung und Enttäuschung über Bens Handeln besser zum Ausdruck zu bringen.",
+   "Das Motiv von Ben sollte klarer kommuniziert werden, um die Geschichte verständlicher zu machen.",
+   "Die Wendung in der Geschichte sollte überraschender und im Rückblick logisch angedeutet werden, um die Note für 'wendung' zu erhöhen.",
+   "Zeile 2: Ersetze 'heimlich Fotos' durch etwas, das Ben's Handlungen motiviert (z.B. 'Fotos von meinen Notizen, um dir zu helfen!').",
+   "Zeile 4: Reduziere Leas Reaktion. Lass sie besorgt sein, aber nicht sofort paranoid.",
+   "Zeile 7: Überarbeite den Dialog. Lass Nex etwas Cooleres und Natürliches sagen.",
+   "Zeile 10: Gib Ben eine kurze, prägnante Erklärung, warum er die Fotos gemacht hat. Das schafft Spannung und vermeidet die plötzliche Wendung.",
+   "Zeile 16: Entferne die Wiederholung des 'Warum'. Lass Lea ihre Zweifel direkter ausdrücken.",
+   "Zeile 18: Gib Lea eine stärkere Reaktion. Sie sollte Ben zur Rechenschaft ziehen und nicht einfach alles akzeptieren."
+  ]
+ },
+ "werkstatt_lauf": "29"
+}

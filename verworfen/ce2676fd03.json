@@ -1,0 +1,622 @@
+{
+ "saetze": [
+  "Lena, ich schwöre, das ist nicht das, wonach es aussieht!",
+  "Ehrlich jetzt? Ich finde, du übertreibst ein bisschen.",
+  "Warte, was? Sie lügen dich an?",
+  "Lena, vielleicht solltest du mal mit ihnen reden.",
+  "Vielleicht ist es wirklich nichts Schlimmes.",
+  "Doch dann entdeckt Lena etwas Unerwartetes...",
+  "Das ist eine Einladungskarte.",
+  "Lena, vielleicht solltest du mal tief durchatmen.",
+  "Leute, bitte streitet euch nicht. Das ist doch albern.",
+  "Lena, du hast echt ein Problem.",
+  "Also, alles gut jetzt?",
+  "Ich hoffe es.",
+  "Was wird Lena tun? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "erzaehler",
+  "mia",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "park",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Geheimnisse",
+  "Überraschung",
+  "Geburtstag",
+  "Freundschaft",
+  "Lügen",
+  "Verstecken",
+  "Emotionen"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnisse",
+  "#Überraschung",
+  "#Geburtstag",
+  "#Eifersucht",
+  "#Emotionen",
+  "#TikTokStory",
+  "#NEXUS"
+ ],
+ "titel": "Geheime Pläne und falsche Verdächtigungen",
+ "stimmung": "emotional",
+ "beschreibung": "Lena ist eifersüchtig, weil ihre beste Freundin Emma und ihr Bruder Ben ständig Geheimnisse vor ihr haben. Doch dann stellt sich heraus, dass sie eine Überraschungsparty für ihren Geburtstag planen.",
+ "pruef_fehler": [
+  "zu kurz: 86 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 86,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "mia"
+ ],
+ "idee": "Lena ist eifersüchtig, weil ihre beste Freundin Emma plötzlich ständig mit ihrem Bruder Ben unterwegs ist, doch dann stellt sich heraus, dass sie heimlich eine Überraschungsparty für Lenas Geburtstag planen.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Emma und Ben planen heimlich eine Geburtstagsparty für Lena, weil sie ihr eine Überraschung bereiten wollen und wissen, dass Lena keine großen Aufhebungen mag.\n\nMOTIVE:\n- Lena: Fühlt sich vernachlässigt, will wissen, was Emma und Ben vor ihr verbergen.\n- Emma: Will Lena überraschen, behält das Party-Planung streng geheim.\n- Ben: Unterstützt Emma, ist aber schlechter im Lügen als sie.\n\nHOOK: \"Lena, ich schwöre, das ist nicht das, wonach es aussieht!\"\n\nKONFLIKT: Lena will wissen, warum ihre beste Freundin und ihr Bruder ständig Geheimnisse vor ihr haben.\n\nHINWEISE:\n- Emma: \"Wir müssen noch die Location klären.\" (auf Nachfrage von Lena, warum sie und Ben im Park sind)\n- Ben: \"Das ist für... äh... ein Schulprojekt.\" (wird von Lena überrascht, als sie ihn mit Luftballons sieht)\n\nFALSCHE_FAEHRTE: Lena denkt, Emma und Ben hätten eine Affäre, weil sie ständig zusammen sind und Geheimnisse haben.\n\nESKALATION:\n- Lena konfrontiert Emma mit ihren Verdächtigungen.\n- Emma wird wütend und sagt, dass Lena ihr nicht vertraut.\n- Ben versucht zu vermitteln, macht aber alles nur schlimmer.\n\nWENDUNG: Lena findet zufällig eine Einladungskarte für ihre Geburtstagsparty in Emmas Schulheft.\n\nAUFLOESUNG: \"Emma: 'Wir wollten dir einfach eine Freude machen, ohne dass du dich unter Druck gesetzt fühlst.'\"\n\nENDE: Lena entschuldigt sich und ist gerührt von der Überraschung, aber jetzt muss sie schnell ihre Wut auf Ben und Emma verbergen, weil die Gäste jeden Moment eintreffen.\n\nSTIMMUNG: emotional\n\nORTE: park, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1880.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 133.7,
+  "plan_s": 303.4,
+  "dialog_s": 584.0,
+  "lektorat_s": 525.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ce2676fd03",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 3,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 3.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 3,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu kurz: 86 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 6,
+     "zitat": "Doch dann entdeckt Lena etwas Unerwartetes...",
+     "kriterium": "wendung",
+     "problem": "Die Geschichte bricht ab, bevor die Überraschung enthüllt wird.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Lena, du hast echt ein Problem.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen den Figuren ist zu vage und gibt keine Hinweise auf den Konflikt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Was wird Lena tun? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende der Geschichte ist unvollständig und bricht abrupt ab.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "unklar",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was hat Lena entdeckt?",
+     "Wer hat ihr die Einladungskarte geschickt?",
+     "Worum geht es bei dem Streit?"
+    ]
+   },
+   "zusammenfassung": "Lena entdeckt etwas Unerwartetes und bekommt eine Einladungskarte. Sie gerät in Streit mit Mia und Robin, aber was sie gefunden hat, bleibt unklar.",
+   "anweisungen": [
+    "Bitte füge mehr Informationen hinzu, um das zentrale Ereignis und den Konflikt zwischen den Figuren zu klären.",
+    "Entwickle die Charaktere weiter, um ihre Motivationen und Emotionen besser zu verstehen.",
+    "Stelle sicher, dass die Geschichte eine klare Auflösung oder Wendung hat, bevor das Kanal-Outro erscheint.",
+    "Vermeide es, den Konflikt zwischen den Figuren zu sehr zu verwässern, um die Spannung aufrechtzuerhalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 276.4
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "gesamt": 4.0,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 3,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu kurz: 86 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Lena, ich schwöre, das ist nicht das, wonach es aussieht!",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist schwach und generisch. Es fehlt eine konkrete Beschreibung des Vorfalls.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 0,
+     "zitat": "Ich finde, du übertreibst ein bisschen.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und dient nur dazu, die Situation zu erklären, anstatt sie zu zeigen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Warte, was? Sie lügen dich an?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist holprig und unpassend für die Situation. 'Sie lügen dich an?' ist eine sehr direkte und ungeschickte Formulierung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "zitat": "Leute, bitte streitet euch nicht.",
+     "kriterium": "figuren",
+     "problem": "Robin's Intervention ist unmotiviert und wirkt aufgesetzt. Er versucht, die Situation zu beschwichtigen, ohne einen klaren Grund.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Lena, du hast echt ein Problem.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar ist unangebracht und unhöflich. Mia sollte einfühlsamer reagieren.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Was wird Lena tun? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung und lässt den Zuschauer mit einer Frage zurück.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena wird beschuldigt, etwas getan zu haben, das sie nicht getan hat, und eine Einladungskarte wird gefunden.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "Die Entdeckung der Einladungskarte.",
+    "offene_fragen": [
+     "Was hat Lena angeblich getan?",
+     "Wer beschuldigt Lena?",
+     "Was zeigt die Einladungskarte?",
+     "Warum wird Lena beschuldigt?",
+     "Wer hat die Einladungskarte platziert?"
+    ]
+   },
+   "zusammenfassung": "Lena wird beschuldigt, etwas getan zu haben, das sie nicht getan hat. Mia entdeckt eine Einladungskarte, die möglicherweise mit der Situation zusammenhängt. Die Geschichte endet abrupt mit der Frage, was Lena tun wird.",
+   "anweisungen": [
+    "Zeile 0: Ersetze den generischen Einstieg durch eine konkrete Szene, die zeigt, was Lena angeblich getan hat. Zeige, nicht erzähle.",
+    "Zeile 3: Überarbeite den Dialog, um ihn natürlicher und weniger erklärend zu gestalten. Vermeide direkte Aussagen über Lügen.",
+    "Zeile 9: Gib Robin einen stärkeren Grund, sich einzumischen. Vielleicht hat er eine persönliche Beziehung zu Lena oder ist besorgt um den Konflikt.",
+    "Zeile 10: Formuliere Mias Kommentar um, um ihn einfühlsamer und unterstützender zu gestalten.",
+    "Zeile 13: Ersetze das Outro durch eine kurze Szene, die Lena eine erste Entscheidung treffen lässt, z.B. ob sie die Einladung annimmt oder nicht. Das gibt dem Zuschauer einen kleinen Abschluss.",
+    "Füge mehr Informationen über die Einladungskarte hinzu. Was steht darauf? Wer hat sie geschickt? Das ist der Schlüssel zur Lösung des Rätsels."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 407.8
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.0,
+   "logik": 3.5,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 3.5,
+   "wendung": 4.5,
+   "ende": 2.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 3.99,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 3,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 3.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 3,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu kurz: 86 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 6,
+      "zitat": "Doch dann entdeckt Lena etwas Unerwartetes...",
+      "kriterium": "wendung",
+      "problem": "Die Geschichte bricht ab, bevor die Überraschung enthüllt wird.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Lena, du hast echt ein Problem.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen den Figuren ist zu vage und gibt keine Hinweise auf den Konflikt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Was wird Lena tun? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende der Geschichte ist unvollständig und bricht abrupt ab.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "unklar",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was hat Lena entdeckt?",
+      "Wer hat ihr die Einladungskarte geschickt?",
+      "Worum geht es bei dem Streit?"
+     ]
+    },
+    "zusammenfassung": "Lena entdeckt etwas Unerwartetes und bekommt eine Einladungskarte. Sie gerät in Streit mit Mia und Robin, aber was sie gefunden hat, bleibt unklar.",
+    "anweisungen": [
+     "Bitte füge mehr Informationen hinzu, um das zentrale Ereignis und den Konflikt zwischen den Figuren zu klären.",
+     "Entwickle die Charaktere weiter, um ihre Motivationen und Emotionen besser zu verstehen.",
+     "Stelle sicher, dass die Geschichte eine klare Auflösung oder Wendung hat, bevor das Kanal-Outro erscheint.",
+     "Vermeide es, den Konflikt zwischen den Figuren zu sehr zu verwässern, um die Spannung aufrechtzuerhalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 276.4
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "gesamt": 4.0,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 3,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu kurz: 86 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Lena, ich schwöre, das ist nicht das, wonach es aussieht!",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist schwach und generisch. Es fehlt eine konkrete Beschreibung des Vorfalls.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 0,
+      "zitat": "Ich finde, du übertreibst ein bisschen.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und dient nur dazu, die Situation zu erklären, anstatt sie zu zeigen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Warte, was? Sie lügen dich an?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist holprig und unpassend für die Situation. 'Sie lügen dich an?' ist eine sehr direkte und ungeschickte Formulierung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "zitat": "Leute, bitte streitet euch nicht.",
+      "kriterium": "figuren",
+      "problem": "Robin's Intervention ist unmotiviert und wirkt aufgesetzt. Er versucht, die Situation zu beschwichtigen, ohne einen klaren Grund.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Lena, du hast echt ein Problem.",
+      "kriterium": "dialog",
+      "problem": "Der Kommentar ist unangebracht und unhöflich. Mia sollte einfühlsamer reagieren.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Was wird Lena tun? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung und lässt den Zuschauer mit einer Frage zurück.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena wird beschuldigt, etwas getan zu haben, das sie nicht getan hat, und eine Einladungskarte wird gefunden.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "Die Entdeckung der Einladungskarte.",
+     "offene_fragen": [
+      "Was hat Lena angeblich getan?",
+      "Wer beschuldigt Lena?",
+      "Was zeigt die Einladungskarte?",
+      "Warum wird Lena beschuldigt?",
+      "Wer hat die Einladungskarte platziert?"
+     ]
+    },
+    "zusammenfassung": "Lena wird beschuldigt, etwas getan zu haben, das sie nicht getan hat. Mia entdeckt eine Einladungskarte, die möglicherweise mit der Situation zusammenhängt. Die Geschichte endet abrupt mit der Frage, was Lena tun wird.",
+    "anweisungen": [
+     "Zeile 0: Ersetze den generischen Einstieg durch eine konkrete Szene, die zeigt, was Lena angeblich getan hat. Zeige, nicht erzähle.",
+     "Zeile 3: Überarbeite den Dialog, um ihn natürlicher und weniger erklärend zu gestalten. Vermeide direkte Aussagen über Lügen.",
+     "Zeile 9: Gib Robin einen stärkeren Grund, sich einzumischen. Vielleicht hat er eine persönliche Beziehung zu Lena oder ist besorgt um den Konflikt.",
+     "Zeile 10: Formuliere Mias Kommentar um, um ihn einfühlsamer und unterstützender zu gestalten.",
+     "Zeile 13: Ersetze das Outro durch eine kurze Szene, die Lena eine erste Entscheidung treffen lässt, z.B. ob sie die Einladung annimmt oder nicht. Das gibt dem Zuschauer einen kleinen Abschluss.",
+     "Füge mehr Informationen über die Einladungskarte hinzu. Was steht darauf? Wer hat sie geschickt? Das ist der Schlüssel zur Lösung des Rätsels."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 407.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 3.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.0",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [
+   "zu kurz: 86 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 6,
+    "zitat": "Doch dann entdeckt Lena etwas Unerwartetes...",
+    "kriterium": "wendung",
+    "problem": "Die Geschichte bricht ab, bevor die Überraschung enthüllt wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Lena, du hast echt ein Problem.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen den Figuren ist zu vage und gibt keine Hinweise auf den Konflikt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Was wird Lena tun? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende der Geschichte ist unvollständig und bricht abrupt ab.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Lena, ich schwöre, das ist nicht das, wonach es aussieht!",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist schwach und generisch. Es fehlt eine konkrete Beschreibung des Vorfalls.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Ich finde, du übertreibst ein bisschen.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist unnatürlich und dient nur dazu, die Situation zu erklären, anstatt sie zu zeigen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Warte, was? Sie lügen dich an?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist holprig und unpassend für die Situation. 'Sie lügen dich an?' ist eine sehr direkte und ungeschickte Formulierung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "zitat": "Leute, bitte streitet euch nicht.",
+    "kriterium": "figuren",
+    "problem": "Robin's Intervention ist unmotiviert und wirkt aufgesetzt. Er versucht, die Situation zu beschwichtigen, ohne einen klaren Grund.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Lena, du hast echt ein Problem.",
+    "kriterium": "dialog",
+    "problem": "Der Kommentar ist unangebracht und unhöflich. Mia sollte einfühlsamer reagieren.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Was wird Lena tun? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung und lässt den Zuschauer mit einer Frage zurück.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lena wird beschuldigt, etwas getan zu haben, das sie nicht getan hat, und eine Einladungskarte wird gefunden.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "Die Entdeckung der Einladungskarte.",
+   "offene_fragen": [
+    "Was hat Lena angeblich getan?",
+    "Wer beschuldigt Lena?",
+    "Was zeigt die Einladungskarte?",
+    "Warum wird Lena beschuldigt?",
+    "Wer hat die Einladungskarte platziert?"
+   ]
+  },
+  "zusammenfassung": "Lena wird beschuldigt, etwas getan zu haben, das sie nicht getan hat. Mia entdeckt eine Einladungskarte, die möglicherweise mit der Situation zusammenhängt. Die Geschichte endet abrupt mit der Frage, was Lena tun wird.",
+  "anweisungen": [
+   "Bitte füge mehr Informationen hinzu, um das zentrale Ereignis und den Konflikt zwischen den Figuren zu klären.",
+   "Entwickle die Charaktere weiter, um ihre Motivationen und Emotionen besser zu verstehen.",
+   "Stelle sicher, dass die Geschichte eine klare Auflösung oder Wendung hat, bevor das Kanal-Outro erscheint.",
+   "Vermeide es, den Konflikt zwischen den Figuren zu sehr zu verwässern, um die Spannung aufrechtzuerhalten.",
+   "Zeile 0: Ersetze den generischen Einstieg durch eine konkrete Szene, die zeigt, was Lena angeblich getan hat. Zeige, nicht erzähle.",
+   "Zeile 3: Überarbeite den Dialog, um ihn natürlicher und weniger erklärend zu gestalten. Vermeide direkte Aussagen über Lügen.",
+   "Zeile 9: Gib Robin einen stärkeren Grund, sich einzumischen. Vielleicht hat er eine persönliche Beziehung zu Lena oder ist besorgt um den Konflikt.",
+   "Zeile 10: Formuliere Mias Kommentar um, um ihn einfühlsamer und unterstützender zu gestalten.",
+   "Zeile 13: Ersetze das Outro durch eine kurze Szene, die Lena eine erste Entscheidung treffen lässt, z.B. ob sie die Einladung annimmt oder nicht. Das gibt dem Zuschauer einen kleinen Abschluss.",
+   "Füge mehr Informationen über die Einladungskarte hinzu. Was steht darauf? Wer hat sie geschickt? Das ist der Schlüssel zur Lösung des Rätsels."
+  ]
+ },
+ "werkstatt_lauf": "29"
+}

@@ -1,0 +1,603 @@
+{
+ "saetze": [
+  "Hey Nex, sieh dir das an – das bist du, aber wer hat das aufgenommen?",
+  "Nex, Bruder, da ist ein Video von dir auf nem USB-Stick. Du hast es nicht gemacht, oder?",
+  "Nein, natürlich nicht! Wo hast du den her?",
+  "Der lag in deinem Rucksack. Ich schwöre, ich hab nichts angerührt.",
+  "Robin, wenn das ein Witz sein soll...",
+  "Ohne Scheiß, Nex! Ich hab den heute Morgen gefunden.",
+  "Was geht ab? Warum so laut?",
+  "Jonas, hast du was mitgekriegt? Irgendwer hat ein Video von mir gemacht, ohne dass ich es weiß.",
+  "Ach, das? Ich hab das Video gesehen. Lustig, oder?",
+  "Lustig? Das ist nicht lustig! Das ist verdammt unheimlich!",
+  "Jonas, du weißt, wer das war, oder? Raus mit der Sprache!",
+  "Ich? Keine Ahnung, Nex. Vielleicht war's Robin? Der ist doch der Technik-Freak hier.",
+  "Hey, ich war's nicht! Warum sollte ich das machen?",
+  "Okay, okay. Robin, check mal die Aufnahmezeit. Wann wurde das Video gemacht?",
+  "Ähm... vor zwei Wochen. Warte, das war doch beim Schulwettbewerb!",
+  "Jonas, du warst da auch. Hast du was gesehen?",
+  "Ich? Nein, ich hab nur mein eigenes Ding gemacht.",
+  "Jonas, du lügst! Das Video ist zu professionell für eine normale Aufnahme. Du hast das gemacht, um mich aus dem Wettbewerb zu kicken, oder?",
+  "Was? Das ist lächerlich. Ich schwöre, ich war's nicht.",
+  "Dann beweis es! Beweis, dass du nichts damit zu tun hast!",
+  "Wird Nex die Wahrheit herausfinden? Und was passiert, wenn das Video öffentlich wird? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Video",
+  "USB-Stick",
+  "Schulwettbewerb",
+  "Geheimnis",
+  "Manipulation",
+  "Freundschaft",
+  "Verdacht",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Geheimnis",
+  "#Manipulation",
+  "#Freundschaft",
+  "#Schulwettbewerb",
+  "#Verdacht",
+  "#Wahrheit",
+  "#Mystery"
+ ],
+ "titel": "Wer hat Nex gefilmt?",
+ "stimmung": "spannung",
+ "beschreibung": "Nex findet ein mysteriöses Video von sich selbst und muss herausfinden, wer es aufgenommen hat. Doch die Wahrheit ist gefährlicher als sie denkt.",
+ "pruef_fehler": [],
+ "woerter": 243,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin"
+ ],
+ "idee": "Lena findet einen USB-Stick mit einem geheimnisvollen Video von sich selbst, das sie nie aufgenommen hat – doch wer hat es gemacht und warum?",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Jonas hat das Video heimlich aufgenommen, um Nex zu manipulieren. Er wollte sie dazu bringen, sich bei einem Schulwettbewerb zu disqualifizieren, damit sein eigenes Team gewinnt.\nMOTIVE: Nex will die Wahrheit herausfinden und ihre Privatsphäre schützen. Jonas will gewinnen und ist bereit, unethische Methoden zu nutzen. Robin will helfen, aber macht alles nur schlimmer.\nHOOK: \"Hey Nex, sieh dir das an – das bist du, aber wer hat das aufgenommen?\"\nKONFLIKT: Nex will herausfinden, wer das Video gemacht hat, Jonas will seinen Sieg sichern, Robin will beweisen, dass er ein guter Freund ist.\nHINWEISE: Jonas erwähnt beiläufig den Schulwettbewerb. Robin fällt auf, dass die Kamerawinkel zu professionell für eine normale Aufnahme sind.\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex Robin, weil er oft ungeschickt mit Technik umgeht und das Video gefunden hat.\nESKALATION: Das Video wird im Schul-Chat geteilt, Nex wird öffentlich bloßgestellt. Jonas droht, mehr Videos zu veröffentlichen, wenn Nex nicht zurücktritt.\nWENDUNG: Nex findet heraus, dass die Aufnahmezeit des Videos mit dem Schulwettbewerb übereinstimmt, bei dem Jonas sie gesehen haben muss.\nAUFLOESUNG: \"Jonas, du hast das Video aufgenommen, um mich aus dem Wettbewerb zu kicken, oder?\" – Nex konfrontiert Jonas direkt.\nENDE: Nex entscheidet sich, das Video öffentlich zu entlarven und Jonas' Manipulation aufzudecken. Der Wettbewerb wird neu gestartet, aber Nex verliert das Vertrauen in ihre Freunde.\nSTIMMUNG: spannung\nORTE: klassenzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 2291.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 322.7,
+  "plan_s": 414.3,
+  "dialog_s": 825.1,
+  "lektorat_s": 729.0,
+  "wiederholungen_entfernt": 0
+ },
+ "id": "9e019e2a25",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "gesamt": 4.95,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Das ist verdammt unheimlich!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Nex erscheint übertrieben für die gegebene Information.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Jonas, du lügst! Das Video ist zu professionell für eine normale Aufnahme.",
+     "kriterium": "logik",
+     "problem": "Nex' Schlussfolgerung, dass Jonas das Video gemacht haben muss, weil es professionell ist, ist unlogisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Dann beweis es! Beweis, dass du nichts damit zu tun hast!",
+     "kriterium": "konflikt",
+     "problem": "Nex' Forderung an Jonas, seine Unschuld zu beweisen, ist unlogisch, da Jonas bereits geleugnet hat und es keine Beweise gibt.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex entdeckt ein Video von sich, das er nicht gemacht hat.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Video gemacht?",
+     "Warum wurde es gemacht?"
+    ]
+   },
+   "zusammenfassung": "Nex findet ein mysteriöses Video von sich selbst und versucht herauszufinden, wer es gemacht hat. Jonas und Robin sind verdächtig, aber Jonas leugnet. Nex will Jonas dazu bringen, seine Unschuld zu beweisen.",
+   "anweisungen": [
+    "In Zeile 10: Nex' Reaktion sollte angepasst werden, um realistisch zu sein.",
+    "In Zeile 18: Nex' Schlussfolgerung sollte entfernt oder durch eine logischere Begründung ersetzt werden.",
+    "In Zeile 20: Nexs Forderung sollte durch eine logischere Handlung ersetzt werden, z.B. Jonas um Hilfe bei der Suche nach dem Verantwortlichen zu bitten.",
+    "Die offenen Fragen sollten im Laufe der Geschichte aufgelöst werden.",
+    "Einige Füllsätze sollten entfernt werden, um die Straffheit der Geschichte zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 417.1
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.07,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Hey Nex, sieh dir das an",
+     "kriterium": "hook",
+     "problem": "Der Erzähler-Intro ist unpassend und wirkt aufgesetzt. Es bricht die Immersion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Robin, wenn das ein Witz sein soll...",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Nex wirkt übertrieben und wenig glaubwürdig. Ein simpler 'Nein!' wäre stärker.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Der ist doch der Technik-Freak hier.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Unterstellung gegenüber Robin ist ein billiger Strohmann-Argument. Es ist eine schwache Charakterisierung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich? Nein, ich hab nur mein eigenes Ding gemacht.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort ist klischeehaft und wenig aussagekräftig. Es verstärkt den Eindruck eines Stereotyp-Charakters.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Du hast das gemacht, um mich aus dem Wettbewerb zu kicken, oder?",
+     "kriterium": "konflikt",
+     "problem": "Nex' Anschuldigung ist zu schnell und ohne Beweise. Es wirkt konstruiert und wenig dramatisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Wird Nex die Wahrheit herausfinden?",
+     "kriterium": "ende",
+     "problem": "Die Frage des Erzählers ist eine billige Cliffhanger-Masche und bietet keine echte Auflösung. Das Ende ist unbefriedigend.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Video von Nex wird auf einem USB-Stick gefunden.",
+    "wer_ist_verantwortlich": "Unklar. Nex beschuldigt Jonas, aber dieser bestreitet es.",
+    "motiv": "Nex vermutet, dass Jonas das Video aufgenommen hat, um ihn aus dem Wettbewerb zu werfen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Video aufgenommen?",
+     "Was zeigt das Video?",
+     "Was ist der Schulwettbewerb?",
+     "Warum ist das Video 'zu professionell'?"
+    ]
+   },
+   "zusammenfassung": "Ein Video von Nex taucht auf einem USB-Stick auf, was bei Nex und seinen Freunden Alarm schlägt. Nex beschuldigt Jonas, das Video heimlich aufgenommen und veröffentlicht zu haben, um ihn aus einem Wettbewerb zu werfen. Jonas weist die Anschuldigung zurück, und die Freunde geraten in Streit, während die Frage bleibt, wer das Video aufgenommen hat und ob es öffentlich wird.",
+   "anweisungen": [
+    "Zeile 1: Entferne den Erzähler-Intro komplett. Lass die Geschichte direkt mit Robins Entdeckung beginnen.",
+    "Zeile 5: Ändere Nex' Reaktion auf 'Nein!' oder 'Was soll das?!'.",
+    "Zeile 12: Lass Jonas' Unterstellung fallen. Konzentriere dich auf seine Verteidigung.",
+    "Zeile 18: Gib Nex einen konkreteren Grund für den Verdacht gegen Jonas (z.B. Jonas hat ihn neulich bedroht).",
+    "Zeile 21: Ersetze die Frage des Erzählers durch eine kurze, prägnante Aussage, die die Spannung aufrechterhält (z.B. 'Nex' Leben steht auf dem Spiel.').",
+    "Füge eine Szene hinzu, in der Robin einen Hinweis findet, der entweder Jonas entlastet oder belastet. Das würde die Spannung erhöhen und die Geschichte interessanter machen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 582.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.51,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "gesamt": 4.95,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Das ist verdammt unheimlich!",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion von Nex erscheint übertrieben für die gegebene Information.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Jonas, du lügst! Das Video ist zu professionell für eine normale Aufnahme.",
+      "kriterium": "logik",
+      "problem": "Nex' Schlussfolgerung, dass Jonas das Video gemacht haben muss, weil es professionell ist, ist unlogisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Dann beweis es! Beweis, dass du nichts damit zu tun hast!",
+      "kriterium": "konflikt",
+      "problem": "Nex' Forderung an Jonas, seine Unschuld zu beweisen, ist unlogisch, da Jonas bereits geleugnet hat und es keine Beweise gibt.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex entdeckt ein Video von sich, das er nicht gemacht hat.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat das Video gemacht?",
+      "Warum wurde es gemacht?"
+     ]
+    },
+    "zusammenfassung": "Nex findet ein mysteriöses Video von sich selbst und versucht herauszufinden, wer es gemacht hat. Jonas und Robin sind verdächtig, aber Jonas leugnet. Nex will Jonas dazu bringen, seine Unschuld zu beweisen.",
+    "anweisungen": [
+     "In Zeile 10: Nex' Reaktion sollte angepasst werden, um realistisch zu sein.",
+     "In Zeile 18: Nex' Schlussfolgerung sollte entfernt oder durch eine logischere Begründung ersetzt werden.",
+     "In Zeile 20: Nexs Forderung sollte durch eine logischere Handlung ersetzt werden, z.B. Jonas um Hilfe bei der Suche nach dem Verantwortlichen zu bitten.",
+     "Die offenen Fragen sollten im Laufe der Geschichte aufgelöst werden.",
+     "Einige Füllsätze sollten entfernt werden, um die Straffheit der Geschichte zu erhöhen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 417.1
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.07,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Hey Nex, sieh dir das an",
+      "kriterium": "hook",
+      "problem": "Der Erzähler-Intro ist unpassend und wirkt aufgesetzt. Es bricht die Immersion.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Robin, wenn das ein Witz sein soll...",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion von Nex wirkt übertrieben und wenig glaubwürdig. Ein simpler 'Nein!' wäre stärker.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Der ist doch der Technik-Freak hier.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Unterstellung gegenüber Robin ist ein billiger Strohmann-Argument. Es ist eine schwache Charakterisierung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich? Nein, ich hab nur mein eigenes Ding gemacht.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort ist klischeehaft und wenig aussagekräftig. Es verstärkt den Eindruck eines Stereotyp-Charakters.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Du hast das gemacht, um mich aus dem Wettbewerb zu kicken, oder?",
+      "kriterium": "konflikt",
+      "problem": "Nex' Anschuldigung ist zu schnell und ohne Beweise. Es wirkt konstruiert und wenig dramatisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Wird Nex die Wahrheit herausfinden?",
+      "kriterium": "ende",
+      "problem": "Die Frage des Erzählers ist eine billige Cliffhanger-Masche und bietet keine echte Auflösung. Das Ende ist unbefriedigend.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Video von Nex wird auf einem USB-Stick gefunden.",
+     "wer_ist_verantwortlich": "Unklar. Nex beschuldigt Jonas, aber dieser bestreitet es.",
+     "motiv": "Nex vermutet, dass Jonas das Video aufgenommen hat, um ihn aus dem Wettbewerb zu werfen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat das Video aufgenommen?",
+      "Was zeigt das Video?",
+      "Was ist der Schulwettbewerb?",
+      "Warum ist das Video 'zu professionell'?"
+     ]
+    },
+    "zusammenfassung": "Ein Video von Nex taucht auf einem USB-Stick auf, was bei Nex und seinen Freunden Alarm schlägt. Nex beschuldigt Jonas, das Video heimlich aufgenommen und veröffentlicht zu haben, um ihn aus einem Wettbewerb zu werfen. Jonas weist die Anschuldigung zurück, und die Freunde geraten in Streit, während die Frage bleibt, wer das Video aufgenommen hat und ob es öffentlich wird.",
+    "anweisungen": [
+     "Zeile 1: Entferne den Erzähler-Intro komplett. Lass die Geschichte direkt mit Robins Entdeckung beginnen.",
+     "Zeile 5: Ändere Nex' Reaktion auf 'Nein!' oder 'Was soll das?!'.",
+     "Zeile 12: Lass Jonas' Unterstellung fallen. Konzentriere dich auf seine Verteidigung.",
+     "Zeile 18: Gib Nex einen konkreteren Grund für den Verdacht gegen Jonas (z.B. Jonas hat ihn neulich bedroht).",
+     "Zeile 21: Ersetze die Frage des Erzählers durch eine kurze, prägnante Aussage, die die Spannung aufrechterhält (z.B. 'Nex' Leben steht auf dem Spiel.').",
+     "Füge eine Szene hinzu, in der Robin einen Hinweis findet, der entweder Jonas entlastet oder belastet. Das würde die Spannung erhöhen und die Geschichte interessanter machen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 582.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.95",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.07",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Das ist verdammt unheimlich!",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion von Nex erscheint übertrieben für die gegebene Information.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Jonas, du lügst! Das Video ist zu professionell für eine normale Aufnahme.",
+    "kriterium": "logik",
+    "problem": "Nex' Schlussfolgerung, dass Jonas das Video gemacht haben muss, weil es professionell ist, ist unlogisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Dann beweis es! Beweis, dass du nichts damit zu tun hast!",
+    "kriterium": "konflikt",
+    "problem": "Nex' Forderung an Jonas, seine Unschuld zu beweisen, ist unlogisch, da Jonas bereits geleugnet hat und es keine Beweise gibt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Hey Nex, sieh dir das an",
+    "kriterium": "hook",
+    "problem": "Der Erzähler-Intro ist unpassend und wirkt aufgesetzt. Es bricht die Immersion.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Robin, wenn das ein Witz sein soll...",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion von Nex wirkt übertrieben und wenig glaubwürdig. Ein simpler 'Nein!' wäre stärker.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Der ist doch der Technik-Freak hier.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Unterstellung gegenüber Robin ist ein billiger Strohmann-Argument. Es ist eine schwache Charakterisierung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich? Nein, ich hab nur mein eigenes Ding gemacht.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Antwort ist klischeehaft und wenig aussagekräftig. Es verstärkt den Eindruck eines Stereotyp-Charakters.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Du hast das gemacht, um mich aus dem Wettbewerb zu kicken, oder?",
+    "kriterium": "konflikt",
+    "problem": "Nex' Anschuldigung ist zu schnell und ohne Beweise. Es wirkt konstruiert und wenig dramatisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Wird Nex die Wahrheit herausfinden?",
+    "kriterium": "ende",
+    "problem": "Die Frage des Erzählers ist eine billige Cliffhanger-Masche und bietet keine echte Auflösung. Das Ende ist unbefriedigend.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Video von Nex wird auf einem USB-Stick gefunden.",
+   "wer_ist_verantwortlich": "Unklar. Nex beschuldigt Jonas, aber dieser bestreitet es.",
+   "motiv": "Nex vermutet, dass Jonas das Video aufgenommen hat, um ihn aus dem Wettbewerb zu werfen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat das Video aufgenommen?",
+    "Was zeigt das Video?",
+    "Was ist der Schulwettbewerb?",
+    "Warum ist das Video 'zu professionell'?"
+   ]
+  },
+  "zusammenfassung": "Ein Video von Nex taucht auf einem USB-Stick auf, was bei Nex und seinen Freunden Alarm schlägt. Nex beschuldigt Jonas, das Video heimlich aufgenommen und veröffentlicht zu haben, um ihn aus einem Wettbewerb zu werfen. Jonas weist die Anschuldigung zurück, und die Freunde geraten in Streit, während die Frage bleibt, wer das Video aufgenommen hat und ob es öffentlich wird.",
+  "anweisungen": [
+   "In Zeile 10: Nex' Reaktion sollte angepasst werden, um realistisch zu sein.",
+   "In Zeile 18: Nex' Schlussfolgerung sollte entfernt oder durch eine logischere Begründung ersetzt werden.",
+   "In Zeile 20: Nexs Forderung sollte durch eine logischere Handlung ersetzt werden, z.B. Jonas um Hilfe bei der Suche nach dem Verantwortlichen zu bitten.",
+   "Die offenen Fragen sollten im Laufe der Geschichte aufgelöst werden.",
+   "Einige Füllsätze sollten entfernt werden, um die Straffheit der Geschichte zu erhöhen.",
+   "Zeile 1: Entferne den Erzähler-Intro komplett. Lass die Geschichte direkt mit Robins Entdeckung beginnen.",
+   "Zeile 5: Ändere Nex' Reaktion auf 'Nein!' oder 'Was soll das?!'.",
+   "Zeile 12: Lass Jonas' Unterstellung fallen. Konzentriere dich auf seine Verteidigung.",
+   "Zeile 18: Gib Nex einen konkreteren Grund für den Verdacht gegen Jonas (z.B. Jonas hat ihn neulich bedroht).",
+   "Zeile 21: Ersetze die Frage des Erzählers durch eine kurze, prägnante Aussage, die die Spannung aufrechterhält (z.B. 'Nex' Leben steht auf dem Spiel.').",
+   "Füge eine Szene hinzu, in der Robin einen Hinweis findet, der entweder Jonas entlastet oder belastet. Das würde die Spannung erhöhen und die Geschichte interessanter machen."
+  ]
+ },
+ "werkstatt_lauf": "29"
+}

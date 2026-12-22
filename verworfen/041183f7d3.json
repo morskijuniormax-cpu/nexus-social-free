@@ -1,0 +1,653 @@
+{
+ "saetze": [
+  "Ich wusste, dass sie nicht nett ist, aber das...?",
+  "Alter, du hast doch gestern noch was Neues hochgeladen, oder?",
+  "Warte, was? Meine Skizzen sind auch weg!",
+  "Komm schon, Lena, du spinnst doch!",
+  "Wallah, Lena, du bist ja paranoid. Sarah würde so was nie tun.",
+  "Warte, was? Meine Skizzen sind auch weg! Die von gestern! Die mit den Blumen!",
+  "Okay, okay, beruhigt euch. Vielleicht gibt es eine logische Erklärung.",
+  "Aber... aber ich habe meine Skizzenbuch immer in meinem Rucksack. Wie konnte sie das nehmen?",
+  "Bruder, du solltest echt deine Sicherheit überprüfen, Lena.",
+  "Okay, okay, lasst uns nicht übertreiben. Vielleicht können wir das in Ruhe klären.",
+  "Ja, bitte, lasst uns nicht streiten. Wir sind doch Freunde!",
+  "Okay, das reicht. Ich denke, wir sollten alle mal tief durchatmen und dann in Ruhe darüber reden.",
+  "Ja, bitte. Ich will nicht, dass ihr euch deswegen streitet.",
+  "Wer hat schon mal die Wahrheit so spektakulär enthüllt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "robin",
+  "jonas",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "frech",
+  "frech",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "frech",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Kunst",
+  "Betrug",
+  "Freundschaft",
+  "Rache",
+  "Schulhof",
+  "Geständnis"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Rache",
+  "#Freundschaft",
+  "#Betrug",
+  "#Kunst",
+  "#Schule",
+  "#Enthüllung",
+  "#Jugendgeschichten"
+ ],
+ "titel": "Die Kunst der Lüge",
+ "stimmung": "spannung",
+ "beschreibung": "Lena deckt Sarahs Betrug auf und enthüllt ihre wahren Farben vor der ganzen Schule. Eine Geschichte über Freundschaft und Gerechtigkeit.",
+ "pruef_fehler": [
+  "zu kurz: 155 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 155,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin"
+ ],
+ "idee": "Lena entdeckt, dass ihre \"beste\" Freundin Sarah heimlich ihre Kunstprojekte als ihre eigenen ausgibt, um bei einem Wettbewerb zu gewinnen, und plant eine raffinierte Rache, die Sarahs wahre Farben vor der ganzen Schule enthüllt.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Sarah hat Lena's Kunstprojekte gestohlen, weil sie selbst nicht kreativ genug ist, um den Wettbewerb zu gewinnen. Sie hat heimlich Zugang zu Lena's Cloud-Speicher und druckt ihre Designs aus.\nMOTIVE:\n- Lena: Will Gerechtigkeit, fühlt sich betrogen.\n- Sarah: Will gewinnen, ist neidisch auf Lena's Talent.\n- Jonas: Will Sarah beeindrucken, hofft auf ein Date.\n- Robin: Will Frieden, versteht nicht, was los ist.\n\nHOOK: \"Ich wusste, dass sie nicht nett ist, aber das...?\"\n\nKONFLIKT: Lena will Sarahs Betrug aufdecken, Sarah will ihren Ruf retten. Lena riskiert ihre Freundschaft, Sarah ihren Sieg.\n\nHINWEISE:\n- Sarah: \"Ich verstehe nicht, warum deine Dateien plötzlich weg sind.\"\n- Jonas: \"Alter, du hast doch gestern noch was Neues hochgeladen, oder?\"\n\nFALSCHE_FAEHRTE: Robin wird zuerst verdächtigt, weil er oft in Lena's Zimmer ist und ihre Sachen \"aus Versehen\" anfasst.\n\nESKALATION: Lena konfrontiert Sarah öffentlich im Klassenzimmer, doch Sarah zeigt ein anderes Kunstwerk als \"Beweis\". Die ganze Klasse lacht über Lena.\n\nWENDUNG: Lena erkennt, dass Sarahs neues Kunstwerk eine leicht veränderte Version von Robin's Skizzenbuch ist. Sie hat nicht nur Lena, sondern auch Robin bestohlen.\n\nAUFLOESUNG: Lena: \"Und ich dachte, du klaust nur mir. Aber nein, du nimmst von jedem, was du brauchst.\"\n\nENDE: Lena stellt alle gestohlenen Kunstwerke auf dem Schulhof aus, mit kleinen Zetteln: \"Inspiriert von [Name]\". Sarah wird rot, die Klasse ist schockiert.\n\nSTIMMUNG: drama|spannung\nORTE: klassenzimmer|schulhof",
+ "versuch": 1,
+ "dauer_s": 1609.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 131.2,
+  "plan_s": 326.8,
+  "dialog_s": 382.7,
+  "lektorat_s": 344.9,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "041183f7d3",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 155 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Ich wusste, dass sie nicht nett ist, aber das...?",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist schwach und gibt keine klare Richtung für die Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Wallah, Lena, du bist ja paranoid. Sarah würde so was nie tun.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage ist zu selbstsicher und passt nicht zu seiner Figur.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Wer hat schon mal die Wahrheit so spektakulär enthüllt? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Skizzen von Lena und Robin sind verschwunden.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Skizzen genommen?",
+     "Weshalb wurden sie genommen?"
+    ]
+   },
+   "zusammenfassung": "Lena und Robin beschweren sich, dass ihre Skizzen verschwunden sind. Jonas glaubt nicht, dass Sarah, die sie verdächtigen, etwas damit zu tun hat. Nex wird die Wahrheit aufdecken.",
+   "anweisungen": [
+    "Bringe die Einleitung klarer und fesselnder.",
+    "Entwickle Jonas' Figur weiter, um seine Aussagen glaubwürdiger zu machen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Löse den Konflikt im Ende und bringe die Geschichte zu einem befriedigenden Abschluss.",
+    "Verwende mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog realistischer zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 278.0
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 3.41,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 155 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, du hast doch gestern",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Warte, was? Meine Skizzen",
+     "Kriterium": "dialog",
+     "problem": "Die wiederholte Reaktion 'Warte, was?' wirkt repetitiv und wenig überzeugend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Komm schon, Lena, du spinnst",
+     "Kriterium": "dialog",
+     "problem": "Die Anklage ist abrupt und ohne Kontext. Es wirkt unlogisch, Lena direkt zu beschuldigen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Wallah, Lena, du bist ja",
+     "Kriterium": "dialog",
+     "problem": "Der Gebrauch von 'Wallah' wirkt unpassend und könnte abschreckend wirken. Es ist nicht klar, ob dies Teil des Charakters ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Okay, okay, beruhigt euch.",
+     "Kriterium": "dialog",
+     "problem": "Jonas' Reaktion wirkt uninspiriert und wenig hilfreich. Es fehlt eine aktive Rolle bei der Problemlösung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Okay, okay, lasst uns nicht",
+     "Kriterium": "straffheit",
+     "problem": "Die wiederholte Phrase 'Okay, okay...' unterbricht den Fluss und wirkt unnötig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Wir sind doch Freunde!",
+     "Kriterium": "figuren",
+     "problem": "Diese Aussage kommt ohne Vorbereitung und wirkt unaufrichtig angesichts der Vorwürfe.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich denke, wir sollten alle",
+     "Kriterium": "straffheit",
+     "problem": "Die Aussage ist passiv und löst das Problem nicht. Es fehlt eine aktive Handlung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Folg NEXUS für mehr Storys.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder Spannung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Robins Skizzen sind verschwunden.",
+    "wer_ist_verantwortlich": "Unklar. Jonas vermutet Lena, Robin Sarah.",
+    "motiv": "Unklar.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Skizzen genommen?",
+     "Warum wurden die Skizzen genommen?",
+     "Was passiert als nächstes?"
+    ]
+   },
+   "zusammenfassung": "Jemand hat die Skizzen von Robin gestohlen, was ihn und Jonas beunruhigt. Sie diskutieren, wer dafür verantwortlich sein könnte, ohne eine klare Lösung zu finden. Die Geschichte endet abrupt mit einer Frage an die Zuschauer und einem Call-to-Action für den Kanal.",
+   "anweisungen": [
+    "Zeile 4 & 5: Entferne die direkte Beschuldigung von Lena/Sarah. Lass die Figuren spekulieren, aber vermeide unbegründete Anschuldigungen.",
+    "Zeile 2: Überarbeite den Slang, um ihn natürlicher und passender für die Charaktere zu gestalten. Vermeide übermäßige Verwendung von Slang.",
+    "Zeile 3: Variiere die Reaktionen von Robin. 'Warte, was?' sollte nicht so oft wiederholt werden.",
+    "Zeile 12: Lass Jonas eine konkrete Idee vorschlagen, wie sie das Problem lösen können (z.B. Lena/Sarah befragen).",
+    "Zeile 14: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Fortsetzung zu erwarten (z.B. 'Ein mysteriöses Notizchen liegt auf Robins Schreibtisch...').",
+    "Gesamt: Füge einen Konflikt hinzu. Die Figuren sollten aktiv nach den Skizzen suchen oder Verdächtige befragen. Das Drehbuch braucht mehr Spannung."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 500.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 2.5,
+   "ende": 2.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 3.89,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 155 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Ich wusste, dass sie nicht nett ist, aber das...?",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist schwach und gibt keine klare Richtung für die Geschichte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Wallah, Lena, du bist ja paranoid. Sarah würde so was nie tun.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Aussage ist zu selbstsicher und passt nicht zu seiner Figur.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Wer hat schon mal die Wahrheit so spektakulär enthüllt? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Skizzen von Lena und Robin sind verschwunden.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Skizzen genommen?",
+      "Weshalb wurden sie genommen?"
+     ]
+    },
+    "zusammenfassung": "Lena und Robin beschweren sich, dass ihre Skizzen verschwunden sind. Jonas glaubt nicht, dass Sarah, die sie verdächtigen, etwas damit zu tun hat. Nex wird die Wahrheit aufdecken.",
+    "anweisungen": [
+     "Bringe die Einleitung klarer und fesselnder.",
+     "Entwickle Jonas' Figur weiter, um seine Aussagen glaubwürdiger zu machen.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+     "Löse den Konflikt im Ende und bringe die Geschichte zu einem befriedigenden Abschluss.",
+     "Verwende mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog realistischer zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 278.0
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 3.41,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 155 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Alter, du hast doch gestern",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Warte, was? Meine Skizzen",
+      "Kriterium": "dialog",
+      "problem": "Die wiederholte Reaktion 'Warte, was?' wirkt repetitiv und wenig überzeugend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Komm schon, Lena, du spinnst",
+      "Kriterium": "dialog",
+      "problem": "Die Anklage ist abrupt und ohne Kontext. Es wirkt unlogisch, Lena direkt zu beschuldigen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Wallah, Lena, du bist ja",
+      "Kriterium": "dialog",
+      "problem": "Der Gebrauch von 'Wallah' wirkt unpassend und könnte abschreckend wirken. Es ist nicht klar, ob dies Teil des Charakters ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Okay, okay, beruhigt euch.",
+      "Kriterium": "dialog",
+      "problem": "Jonas' Reaktion wirkt uninspiriert und wenig hilfreich. Es fehlt eine aktive Rolle bei der Problemlösung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Okay, okay, lasst uns nicht",
+      "Kriterium": "straffheit",
+      "problem": "Die wiederholte Phrase 'Okay, okay...' unterbricht den Fluss und wirkt unnötig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Wir sind doch Freunde!",
+      "Kriterium": "figuren",
+      "problem": "Diese Aussage kommt ohne Vorbereitung und wirkt unaufrichtig angesichts der Vorwürfe.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ich denke, wir sollten alle",
+      "Kriterium": "straffheit",
+      "problem": "Die Aussage ist passiv und löst das Problem nicht. Es fehlt eine aktive Handlung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Folg NEXUS für mehr Storys.",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder Spannung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Robins Skizzen sind verschwunden.",
+     "wer_ist_verantwortlich": "Unklar. Jonas vermutet Lena, Robin Sarah.",
+     "motiv": "Unklar.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Skizzen genommen?",
+      "Warum wurden die Skizzen genommen?",
+      "Was passiert als nächstes?"
+     ]
+    },
+    "zusammenfassung": "Jemand hat die Skizzen von Robin gestohlen, was ihn und Jonas beunruhigt. Sie diskutieren, wer dafür verantwortlich sein könnte, ohne eine klare Lösung zu finden. Die Geschichte endet abrupt mit einer Frage an die Zuschauer und einem Call-to-Action für den Kanal.",
+    "anweisungen": [
+     "Zeile 4 & 5: Entferne die direkte Beschuldigung von Lena/Sarah. Lass die Figuren spekulieren, aber vermeide unbegründete Anschuldigungen.",
+     "Zeile 2: Überarbeite den Slang, um ihn natürlicher und passender für die Charaktere zu gestalten. Vermeide übermäßige Verwendung von Slang.",
+     "Zeile 3: Variiere die Reaktionen von Robin. 'Warte, was?' sollte nicht so oft wiederholt werden.",
+     "Zeile 12: Lass Jonas eine konkrete Idee vorschlagen, wie sie das Problem lösen können (z.B. Lena/Sarah befragen).",
+     "Zeile 14: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Fortsetzung zu erwarten (z.B. 'Ein mysteriöses Notizchen liegt auf Robins Schreibtisch...').",
+     "Gesamt: Füge einen Konflikt hinzu. Die Figuren sollten aktiv nach den Skizzen suchen oder Verdächtige befragen. Das Drehbuch braucht mehr Spannung."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 500.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.41",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 155 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Ich wusste, dass sie nicht nett ist, aber das...?",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist schwach und gibt keine klare Richtung für die Geschichte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Wallah, Lena, du bist ja paranoid. Sarah würde so was nie tun.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Aussage ist zu selbstsicher und passt nicht zu seiner Figur.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Wer hat schon mal die Wahrheit so spektakulär enthüllt? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Alter, du hast doch gestern",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Warte, was? Meine Skizzen",
+    "Kriterium": "dialog",
+    "problem": "Die wiederholte Reaktion 'Warte, was?' wirkt repetitiv und wenig überzeugend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Komm schon, Lena, du spinnst",
+    "Kriterium": "dialog",
+    "problem": "Die Anklage ist abrupt und ohne Kontext. Es wirkt unlogisch, Lena direkt zu beschuldigen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Wallah, Lena, du bist ja",
+    "Kriterium": "dialog",
+    "problem": "Der Gebrauch von 'Wallah' wirkt unpassend und könnte abschreckend wirken. Es ist nicht klar, ob dies Teil des Charakters ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Okay, okay, beruhigt euch.",
+    "Kriterium": "dialog",
+    "problem": "Jonas' Reaktion wirkt uninspiriert und wenig hilfreich. Es fehlt eine aktive Rolle bei der Problemlösung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Okay, okay, lasst uns nicht",
+    "Kriterium": "straffheit",
+    "problem": "Die wiederholte Phrase 'Okay, okay...' unterbricht den Fluss und wirkt unnötig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Wir sind doch Freunde!",
+    "Kriterium": "figuren",
+    "problem": "Diese Aussage kommt ohne Vorbereitung und wirkt unaufrichtig angesichts der Vorwürfe.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ich denke, wir sollten alle",
+    "Kriterium": "straffheit",
+    "problem": "Die Aussage ist passiv und löst das Problem nicht. Es fehlt eine aktive Handlung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Folg NEXUS für mehr Storys.",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung oder Spannung.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Robins Skizzen sind verschwunden.",
+   "wer_ist_verantwortlich": "Unklar. Jonas vermutet Lena, Robin Sarah.",
+   "motiv": "Unklar.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat die Skizzen genommen?",
+    "Warum wurden die Skizzen genommen?",
+    "Was passiert als nächstes?"
+   ]
+  },
+  "zusammenfassung": "Jemand hat die Skizzen von Robin gestohlen, was ihn und Jonas beunruhigt. Sie diskutieren, wer dafür verantwortlich sein könnte, ohne eine klare Lösung zu finden. Die Geschichte endet abrupt mit einer Frage an die Zuschauer und einem Call-to-Action für den Kanal.",
+  "anweisungen": [
+   "Bringe die Einleitung klarer und fesselnder.",
+   "Entwickle Jonas' Figur weiter, um seine Aussagen glaubwürdiger zu machen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+   "Löse den Konflikt im Ende und bringe die Geschichte zu einem befriedigenden Abschluss.",
+   "Verwende mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog realistischer zu gestalten.",
+   "Zeile 4 & 5: Entferne die direkte Beschuldigung von Lena/Sarah. Lass die Figuren spekulieren, aber vermeide unbegründete Anschuldigungen.",
+   "Zeile 2: Überarbeite den Slang, um ihn natürlicher und passender für die Charaktere zu gestalten. Vermeide übermäßige Verwendung von Slang.",
+   "Zeile 3: Variiere die Reaktionen von Robin. 'Warte, was?' sollte nicht so oft wiederholt werden.",
+   "Zeile 12: Lass Jonas eine konkrete Idee vorschlagen, wie sie das Problem lösen können (z.B. Lena/Sarah befragen).",
+   "Zeile 14: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Fortsetzung zu erwarten (z.B. 'Ein mysteriöses Notizchen liegt auf Robins Schreibtisch...').",
+   "Gesamt: Füge einen Konflikt hinzu. Die Figuren sollten aktiv nach den Skizzen suchen oder Verdächtige befragen. Das Drehbuch braucht mehr Spannung."
+  ]
+ },
+ "werkstatt_lauf": "29"
+}

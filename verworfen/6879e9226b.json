@@ -1,0 +1,661 @@
+{
+ "saetze": [
+  "Luca flüstert: \"Ich habe kein Geschenk, aber das weiß keiner...",
+  "Kein Geschenk? Alter, das ist nicht dein Ernst!",
+  "Du hast uns alle angelogen!",
+  "Okay, okay, wir finden eine Lösung. Robin, du hast doch diesen alten Gameboy, den keiner mehr will.",
+  "Aber das ist doch kein Geburtstagsgeschenk!",
+  "Ist es doch! Hauptsache, es ist eingepackt.",
+  "Warte, der Hund bellt immer, wenn du lügst, Luca!",
+  "Was? Das ist ja genial! Wir können ihn als Lügendetektor benutzen!",
+  "Vielleicht.",
+  "Okay, also Can hat das Futter manipuliert. Warum?",
+  "Ich wusste, du lügst, um dich nicht zu blamieren, also habe ich das Futter verändert.",
+  "Ohne Spaß jetzt? Das ist ja krank!",
+  "Okay, neue Idee. Wir sagen einfach die Wahrheit.",
+  "Aber du hast keins!",
+  "Okay, ich gestehe. Ich habe das Geschenk verloren.",
+  "Was? Du hast es verloren? Das ist ja noch schlimmer!",
+  "Okay, okay, wir müssen einen Plan B haben. Robin, du hast doch diesen Gutschein von vorigem Jahr, den du nie eingelöst hast?",
+  "Ja, aber der ist für ein Eis. Das ist doch kein Geburtstagsgeschenk!",
+  "Vielleicht sollten wir einfach ehrlich sein. Es ist nicht das Ende der Welt.",
+  "Nein, nein, das geht nicht. Wir sind doch ein Team! Wir finden eine Lösung.",
+  "Okay, okay, ich habe noch eine Idee. Was, wenn wir sagen, dass das Geschenk unterwegs ist und noch geliefert wird?",
+  "Luca, warum hast du überhaupt gelogen? Du hättest uns einfach die Wahrheit sagen können.",
+  "Okay, okay, wir sagen einfach, dass das Geschenk ein Geheimnis ist und erst später überreicht wird.",
+  "Das könnte funktionieren! Wir müssen nur sicherstellen, dass Kurt nicht wieder bellt.",
+  "Luca gesteht die Wahrheit, und alle lachen – außer dem Hund, der jetzt bei jeder Aussage bellt.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "can",
+  "nex",
+  "can",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Hund",
+  "Lügen",
+  "Geburtstagsgeschenk",
+  "Chaos",
+  "Wahrheit",
+  "Freundschaften",
+  "Manipulation",
+  "Geständnis"
+ ],
+ "hashtags": [
+  "#Lügen",
+  "#Freundschaften",
+  "#Chaos",
+  "#Wahrheit",
+  "#Geburtstagsgeschenk",
+  "#Hund",
+  "#NEXUS",
+  "#Lustig"
+ ],
+ "titel": "Hund gegen Lügenmaschine",
+ "stimmung": "lustig",
+ "beschreibung": "Luca steckt in der Klemme, als sein Hund jede Lüge aufdeckt. Mit seinen Freunden versucht er, die Situation zu retten – mit chaotischen Ergebnissen.",
+ "pruef_fehler": [],
+ "woerter": 283,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "robin"
+ ],
+ "idee": "Luca entdeckt, dass sein Hund jedes Mal, wenn er lügt, laut bellt, und nun muss er herausfinden, wie er das vor seinen Freunden geheim hält, die ihn zum Geburtstagsgeschenk-Bluff herausfordern.",
+ "kategorie": "Lustig und absurd",
+ "plan": "WAHRHEIT: Can hat heimlich das Hundefutter mit einem natürlichen, bellfördernden Zusatz versetzt, weil er weiß, dass Luca lügt, um sich nicht zu blamieren.\nMOTIVE:\n- Nex: Will Luca helfen, aber macht alles nur schlimmer.\n- Can: Weiß von Lucas Lüge und will ihn vor den Freunden schützen.\n- Robin: Will unbedingt das Geheimnis lüften und stößt ins Fettnäpfchen.\n- Luca: Lügt, um sein Geschenk zu beschützen, und kämpft mit dem bellenden Hund.\nHOOK: Luca flüstert: \"Ich habe kein Geschenk, aber das weiß keiner...\"\nKONFLIKT: Luca will seine Lüge geheim halten, aber sein Hund bellt bei jedem Unwahrheitsmoment.\nHINWEISE:\n- Can fragt: \"Hast du das Hundefutter heute gewechselt?\"\n- Robin bemerkt: \"Der Hund bellt immer, wenn du lügst, Luca!\"\nFALSCHE_FAEHRTE: Robin verdächtigt Nex, den Hund manipuliert zu haben, weil sie immer im Chaos steckt.\nESKALATION: Die Freunde fordern Luca heraus, immer dreistere Lügen zu erzählen, und der Hund bellt lauter.\nWENDUNG: Can gibt zu, das Futter manipuliert zu haben, um Luca zu schützen.\nAUFLOESUNG: Can: \"Ich wusste, du lügst, um dich nicht zu blamieren, also habe ich das Futter verändert.\"\nENDE: Luca gesteht die Wahrheit, und alle lachen – außer dem Hund, der jetzt bei jeder Aussage bellt.\nSTIMMUNG: lustig\nORTE: wohnzimmer, jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 2590.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 334.3,
+  "plan_s": 407.2,
+  "dialog_s": 824.7,
+  "lektorat_s": 602.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "6879e9226b",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.27,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay wir“, „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „okay okay wir“, „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Ich habe kein Geschenk, aber das weiß keiner...",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und gibt keine Spannung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und gibt keine Auflösung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 10,
+     "zitat": "Vielleicht.",
+     "kriterium": "dialog",
+     "problem": "Can's Antwort auf Nex' Frage ist unklar und gibt keine Informationen.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Luca hat kein Geschenk für seinen Freund und lügt, um es zu vertuschen.",
+    "wer_ist_verantwortlich": "Luca",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Luca hat kein Geschenk für seinen Freund, aber Nex und seine Freunde helfen ihm, eine Lösung zu finden. Sie versuchen, eine Lüge zu vertuschen, aber am Ende gesteht Luca die Wahrheit.",
+   "anweisungen": [
+    "Zeile 1: Füge eine Spannung oder eine Frage hinzu, um das Interesse der Zuschauer zu wecken.",
+    "Zeile 10: Can sollte eine klare Antwort geben, die die Handlung vorantreibt.",
+    "Zeile 25: Füge eine Auflösung oder eine Pointe hinzu, um das Ende der Geschichte abzurunden.",
+    "Entwickle das Motiv von Luca, warum er gelogen hat, um die Geschichte verständlicher zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 396.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 3.66,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay wir“, „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „okay okay wir“, „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, das ist nicht dein Ernst!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben für den Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Aber das ist doch kein Geburtstagsgeschenk!",
+     "kriterium": "dialog",
+     "problem": "Die wiederholten Einwände gegen die Geschenke wirken repetitiv und wenig kreativ.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Wir können ihn als Lügendetektor benutzen!",
+     "kriterium": "logik",
+     "problem": "Die Idee, einen Hund als Lügendetektor zu benutzen, ist unrealistisch und unlogisch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich wusste, du lügst...",
+     "kriterium": "figuren",
+     "problem": "Cans Motivation, das Futter zu manipulieren, ist schwach und unplausibel.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Robin, du hast doch diesen Gutschein...",
+     "kriterium": "straffheit",
+     "problem": "Die Lösung mit dem Gutschein kommt aus dem Nichts und wirkt erzwungen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Wir sind doch ein Team!",
+     "kriterium": "dialog",
+     "problem": "Die Phrase ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Luca gesteht die Wahrheit, und alle lachen",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unbefriedigend und bietet keine echte Auflösung oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Luca hat kein Geburtstagsgeschenk und versucht, dies zu vertuschen, was zu einer Reihe von missglückten Versuchen führt, ein Geschenk vorzutäuschen.",
+    "wer_ist_verantwortlich": "Luca ist für das Fehlen des Geschenks verantwortlich, aber Can hat die Situation verschlimmert, indem er Lucs Futter manipuliert hat.",
+    "motiv": "Luca wollte sich nicht blamieren, weil er kein Geschenk hatte.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Luca das Geschenk verloren?",
+     "Warum bellt der Hund, wenn Luca lügt?"
+    ]
+   },
+   "zusammenfassung": "Luca hat kein Geburtstagsgeschenk für einen Freund, was zu Panik und einem verzweifelten Plan führt, ein Geschenk vorzutäuschen. Die Gruppe versucht, die Situation mit einem alten Gameboy, einem Gutschein und einem Lügendetektor-Hund zu retten, scheitert aber immer wieder. Am Ende gesteht Luca die Wahrheit, woraufhin alle lachen – außer dem Hund.",
+   "anweisungen": [
+    "Zeile 8: Die Idee mit dem Hund als Lügendetektor komplett streichen. Es untergräbt die Glaubwürdigkeit der Geschichte.",
+    "Zeile 11: Cans Motivation für die Futtermanipulation erklären oder entfernen. Sonst wirkt er willkürlich.",
+    "Zeile 17: Den Gutschein-Plot besser vorbereiten. Andeuten, dass Robin ihn besitzt, bevor er als Lösung auftaucht.",
+    "Zeile 25: Das Ende neu schreiben. Statt nur zu lachen, könnte Luca eine Lektion lernen oder die Freundschaft wird dadurch gestärkt.",
+    "Dialog generell überarbeiten: Slang reduzieren und natürlichere Formulierungen verwenden.",
+    "Die Geschichte straffen: Wiederholungen und unnötige Dialoge entfernen, um das Tempo zu erhöhen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 580.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 2.5,
+   "ende": 2.5,
+   "straffheit": 4.5
+  },
+  "gesamt": 3.96,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.27,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay wir“, „das ist ja“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „okay okay wir“, „das ist ja“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Ich habe kein Geschenk, aber das weiß keiner...",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist langweilig und gibt keine Spannung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und gibt keine Auflösung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 10,
+      "zitat": "Vielleicht.",
+      "kriterium": "dialog",
+      "problem": "Can's Antwort auf Nex' Frage ist unklar und gibt keine Informationen.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Luca hat kein Geschenk für seinen Freund und lügt, um es zu vertuschen.",
+     "wer_ist_verantwortlich": "Luca",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Luca hat kein Geschenk für seinen Freund, aber Nex und seine Freunde helfen ihm, eine Lösung zu finden. Sie versuchen, eine Lüge zu vertuschen, aber am Ende gesteht Luca die Wahrheit.",
+    "anweisungen": [
+     "Zeile 1: Füge eine Spannung oder eine Frage hinzu, um das Interesse der Zuschauer zu wecken.",
+     "Zeile 10: Can sollte eine klare Antwort geben, die die Handlung vorantreibt.",
+     "Zeile 25: Füge eine Auflösung oder eine Pointe hinzu, um das Ende der Geschichte abzurunden.",
+     "Entwickle das Motiv von Luca, warum er gelogen hat, um die Geschichte verständlicher zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 396.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 3.66,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay wir“, „das ist ja“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „okay okay wir“, „das ist ja“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Alter, das ist nicht dein Ernst!",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben für den Kontext.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Aber das ist doch kein Geburtstagsgeschenk!",
+      "kriterium": "dialog",
+      "problem": "Die wiederholten Einwände gegen die Geschenke wirken repetitiv und wenig kreativ.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Wir können ihn als Lügendetektor benutzen!",
+      "kriterium": "logik",
+      "problem": "Die Idee, einen Hund als Lügendetektor zu benutzen, ist unrealistisch und unlogisch.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich wusste, du lügst...",
+      "kriterium": "figuren",
+      "problem": "Cans Motivation, das Futter zu manipulieren, ist schwach und unplausibel.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Robin, du hast doch diesen Gutschein...",
+      "kriterium": "straffheit",
+      "problem": "Die Lösung mit dem Gutschein kommt aus dem Nichts und wirkt erzwungen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Wir sind doch ein Team!",
+      "kriterium": "dialog",
+      "problem": "Die Phrase ist klischeehaft und wenig originell.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Luca gesteht die Wahrheit, und alle lachen",
+      "kriterium": "ende",
+      "problem": "Das Ende ist unbefriedigend und bietet keine echte Auflösung oder Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Luca hat kein Geburtstagsgeschenk und versucht, dies zu vertuschen, was zu einer Reihe von missglückten Versuchen führt, ein Geschenk vorzutäuschen.",
+     "wer_ist_verantwortlich": "Luca ist für das Fehlen des Geschenks verantwortlich, aber Can hat die Situation verschlimmert, indem er Lucs Futter manipuliert hat.",
+     "motiv": "Luca wollte sich nicht blamieren, weil er kein Geschenk hatte.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Luca das Geschenk verloren?",
+      "Warum bellt der Hund, wenn Luca lügt?"
+     ]
+    },
+    "zusammenfassung": "Luca hat kein Geburtstagsgeschenk für einen Freund, was zu Panik und einem verzweifelten Plan führt, ein Geschenk vorzutäuschen. Die Gruppe versucht, die Situation mit einem alten Gameboy, einem Gutschein und einem Lügendetektor-Hund zu retten, scheitert aber immer wieder. Am Ende gesteht Luca die Wahrheit, woraufhin alle lachen – außer dem Hund.",
+    "anweisungen": [
+     "Zeile 8: Die Idee mit dem Hund als Lügendetektor komplett streichen. Es untergräbt die Glaubwürdigkeit der Geschichte.",
+     "Zeile 11: Cans Motivation für die Futtermanipulation erklären oder entfernen. Sonst wirkt er willkürlich.",
+     "Zeile 17: Den Gutschein-Plot besser vorbereiten. Andeuten, dass Robin ihn besitzt, bevor er als Lösung auftaucht.",
+     "Zeile 25: Das Ende neu schreiben. Statt nur zu lachen, könnte Luca eine Lektion lernen oder die Freundschaft wird dadurch gestärkt.",
+     "Dialog generell überarbeiten: Slang reduzieren und natürlichere Formulierungen verwenden.",
+     "Die Geschichte straffen: Wiederholungen und unnötige Dialoge entfernen, um das Tempo zu erhöhen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 580.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.66",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay wir“, „das ist ja“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „okay okay wir“, „das ist ja“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „okay okay wir“, „das ist ja“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Ich habe kein Geschenk, aber das weiß keiner...",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist langweilig und gibt keine Spannung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und gibt keine Auflösung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Alter, das ist nicht dein Ernst!",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und übertrieben für den Kontext.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Aber das ist doch kein Geburtstagsgeschenk!",
+    "kriterium": "dialog",
+    "problem": "Die wiederholten Einwände gegen die Geschenke wirken repetitiv und wenig kreativ.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Wir können ihn als Lügendetektor benutzen!",
+    "kriterium": "logik",
+    "problem": "Die Idee, einen Hund als Lügendetektor zu benutzen, ist unrealistisch und unlogisch.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich wusste, du lügst...",
+    "kriterium": "figuren",
+    "problem": "Cans Motivation, das Futter zu manipulieren, ist schwach und unplausibel.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Robin, du hast doch diesen Gutschein...",
+    "kriterium": "straffheit",
+    "problem": "Die Lösung mit dem Gutschein kommt aus dem Nichts und wirkt erzwungen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Wir sind doch ein Team!",
+    "kriterium": "dialog",
+    "problem": "Die Phrase ist klischeehaft und wenig originell.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Luca gesteht die Wahrheit, und alle lachen",
+    "kriterium": "ende",
+    "problem": "Das Ende ist unbefriedigend und bietet keine echte Auflösung oder Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Luca hat kein Geburtstagsgeschenk und versucht, dies zu vertuschen, was zu einer Reihe von missglückten Versuchen führt, ein Geschenk vorzutäuschen.",
+   "wer_ist_verantwortlich": "Luca ist für das Fehlen des Geschenks verantwortlich, aber Can hat die Situation verschlimmert, indem er Lucs Futter manipuliert hat.",
+   "motiv": "Luca wollte sich nicht blamieren, weil er kein Geschenk hatte.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Luca das Geschenk verloren?",
+    "Warum bellt der Hund, wenn Luca lügt?"
+   ]
+  },
+  "zusammenfassung": "Luca hat kein Geburtstagsgeschenk für einen Freund, was zu Panik und einem verzweifelten Plan führt, ein Geschenk vorzutäuschen. Die Gruppe versucht, die Situation mit einem alten Gameboy, einem Gutschein und einem Lügendetektor-Hund zu retten, scheitert aber immer wieder. Am Ende gesteht Luca die Wahrheit, woraufhin alle lachen – außer dem Hund.",
+  "anweisungen": [
+   "Zeile 1: Füge eine Spannung oder eine Frage hinzu, um das Interesse der Zuschauer zu wecken.",
+   "Zeile 10: Can sollte eine klare Antwort geben, die die Handlung vorantreibt.",
+   "Zeile 25: Füge eine Auflösung oder eine Pointe hinzu, um das Ende der Geschichte abzurunden.",
+   "Entwickle das Motiv von Luca, warum er gelogen hat, um die Geschichte verständlicher zu machen.",
+   "Zeile 8: Die Idee mit dem Hund als Lügendetektor komplett streichen. Es untergräbt die Glaubwürdigkeit der Geschichte.",
+   "Zeile 11: Cans Motivation für die Futtermanipulation erklären oder entfernen. Sonst wirkt er willkürlich.",
+   "Zeile 17: Den Gutschein-Plot besser vorbereiten. Andeuten, dass Robin ihn besitzt, bevor er als Lösung auftaucht.",
+   "Zeile 25: Das Ende neu schreiben. Statt nur zu lachen, könnte Luca eine Lektion lernen oder die Freundschaft wird dadurch gestärkt.",
+   "Dialog generell überarbeiten: Slang reduzieren und natürlichere Formulierungen verwenden.",
+   "Die Geschichte straffen: Wiederholungen und unnötige Dialoge entfernen, um das Tempo zu erhöhen."
+  ]
+ },
+ "werkstatt_lauf": "29"
+}
