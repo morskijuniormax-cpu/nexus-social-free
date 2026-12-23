@@ -1,0 +1,646 @@
+{
+ "saetze": [
+  "Lina, deine App zeigt morgen an, wer den Schulwettbewerb gewinnt!",
+  "Alter, das ist ja krass! Robin, komm her!",
+  "Ey, wie geht das denn?",
+  "Was ist los? Erzählt mal!",
+  "Aber die App funktioniert nur, wenn Lina jeden Morgen um 6 Uhr aufsteht.",
+  "Neulich habe ich eine komische App im Internet gesehen...",
+  "Robin, hast du was damit zu tun? Du bist doch immer so ungeschickt!",
+  "Ich? Nein, echt nicht!",
+  "Die App zeigt immer genau die Dinge an, die ich vorher erwähnt habe...",
+  "Huzz, die App zeigt an, dass Lea die App installiert hat!",
+  "Okay, ich war's. Ich wollte testen, ob ich selbst die Zukunft vorhersagen kann.",
+  "Okay, dann gewinne ich den Wettbewerb eben auf die altmodische Art – mit Spickzetteln!",
+  "Lea, du hast uns echt in die Scheiße geritten!",
+  "Nenn mich nicht so, Digga! Ich wollte doch nur helfen!",
+  "Leute, beruhigt euch! Wir finden schon eine Lösung.",
+  "Aber wir brauchen sie, um den Wettbewerb zu gewinnen!",
+  "Vielleicht können wir die App hacken? Dann muss Lina nicht früh aufstehen.",
+  "Robin, du bist so naiv! Das geht doch nicht so einfach.",
+  "Okay, dann versuche ich es ohne die App. Aber ich schwöre, ich gewinne!",
+  "Ich wette, du verlierst spektakulär!",
+  "Und ich wette, ich gewinne spektakulärer!",
+  "Und du? Würdest du eine Zukunfts-App nutzen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "nex",
+  "lea",
+  "robin",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "laut",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "lustig",
+  "wuetend",
+  "wuetend",
+  "nervoes",
+  "nervoes",
+  "aufgeregt",
+  "lustig",
+  "wuetend",
+  "lustig",
+  "lustig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<App",
+  "Zukunft",
+  "Schulwettbewerb",
+  "heimlich",
+  "Spickzettel>"
+ ],
+ "hashtags": [
+  "#Kurzgeschichte",
+  "#TikTok",
+  "#Jugendliche",
+  "#App",
+  "#Zukunft",
+  "#Schulwettbewerb",
+  "#Lea>"
+ ],
+ "titel": "<Linas Handy spielt verrückt!>",
+ "stimmung": "lustig",
+ "beschreibung": "Lina entdeckt eine mysteriöse App, die die Zukunft vorhersagt. Doch es stellt sich heraus, dass Lea sie heimlich installiert hat.",
+ "pruef_fehler": [
+  "zu kurz: 213 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 213,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "lea"
+ ],
+ "idee": "Linas Handy zeigt plötzlich eine App an, die sie nie installiert hat – sie kann die Zukunft vorhersagen, doch nur, wenn sie jeden Morgen um 6 Uhr aufsteht.",
+ "kategorie": "Lustig und absurd",
+ "plan": "WAHRHEIT: <Lea hat heimlich die App auf Linas Handy installiert, weil sie wissen wollte, ob sie selbst die \"prophetische\" App im Internet gefunden hat, die sie vorher gesehen hatte. Sie wollte testen, ob sie selbst die Zukunft vorhersagen kann.>\n\nMOTIVE: <Nex: will die App nutzen, um den Schulwettbewerb zu gewinnen und Robin zu beeindrucken. Robin: will unbedingt der Gruppe helfen, aber macht alles nur schlimmer. Lea: will heimlich testen, ob sie selbst die Zukunft vorhersagen kann.>\n\nHOOK: <\"Lina, deine App zeigt morgen an, wer den Schulwettbewerb gewinnt!\">\n\nKONFLIKT: <Nex will unbedingt den Wettbewerb gewinnen, aber die App funktioniert nur, wenn Lina jeden Morgen um 6 Uhr aufsteht. Lea will nicht zugeben, dass sie die App installiert hat.>\n\nHINWEISE: <1. Lea erwähnt, dass sie \"neulich eine komische App im Internet gesehen hat\". 2. Die App zeigt immer genau die Dinge an, die Lea vorher erwähnt hat.>\n\nFALSCHE_FAEHRTE: <Nex verdächtigt zuerst Robin, weil er so tollpatschig ist und immer alles kaputt macht.>\n\nESKALATION: <Die App zeigt immer absurdere Dinge an, Lina kann nicht mehr schlafen, Nex wird immer verzweifelter, weil er den Wettbewerb gewinnen will.>\n\nWENDUNG: <Die App zeigt plötzlich an, dass Lea die App installiert hat.>\n\nAUFLOESUNG: <\"Lea, du hast die App installiert, weil du wissen wolltest, ob du selbst die Zukunft vorhersagen kannst!\" – Nex>\n\nENDE: <Lina wirft die App weg und sagt: \"Ich will keine App, die mich um 6 Uhr morgens weckt!\" Nex lacht und sagt: \"Okay, dann gewinne ich den Wettbewerb eben auf die altmodische Art – mit Cheat-Sheets!\">\n\nSTIMMUNG: <lustig>\n\nORTE: <klassenzimmer, jugendzimmer>",
+ "versuch": 1,
+ "dauer_s": 2344.2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 327.3,
+  "plan_s": 465.7,
+  "dialog_s": 717.2,
+  "lektorat_s": 540.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ff81c9bd35",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 213 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Okay, ich war's. Ich wollte testen, ob ich selbst die Zukunft vorhersagen kann.",
+     "kriterium": "logik",
+     "problem": "Das Motiv von Lea ist unklar und es ist nicht ersichtlich, warum sie die App installiert hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Vielleicht können wir die App hacken? Dann muss Lina nicht früh aufstehen.",
+     "kriterium": "logik",
+     "problem": "Es ist unwahrscheinlich, dass Robin und Lea in der Lage sind, die App zu hacken, ohne über entsprechende Kenntnisse zu verfügen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Ich wette, du verlierst spektakulär!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Lea und Nex klingt nicht authentisch und passt nicht zu ihren Charakteren.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina hat eine App entdeckt, die den Gewinner eines Schulwettbewerbs voraussagt, wenn sie jeden Morgen um 6 Uhr aufsteht.",
+    "wer_ist_verantwortlich": "Lina",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lina entdeckt eine App, die den Gewinner eines Schulwettbewerbs voraussagt, wenn sie jeden Morgen um 6 Uhr aufsteht. Nex, Robin und Lea versuchen, die App zu nutzen, um den Wettbewerb zu gewinnen, aber sie geraten in Streit, als sie herausfinden, dass Lea die App installiert hat. Nex beschließt, den Wettbewerb auf die altmodische Art zu gewinnen, während Robin und Lea versuchen, die App zu hacken.",
+   "anweisungen": [
+    "Klarstellen, warum Lea die App installiert hat und was sie damit erreichen wollte.",
+    "Erklären, wie Robin und Lea versuchen, die App zu hacken und warum sie glauben, dass sie Erfolg haben werden.",
+    "Verbessern des Dialogs zwischen Lea und Nex, um ihn authentischer und passender zu ihren Charakteren zu machen.",
+    "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+    "Das Ende der Geschichte überdenken, um sicherzustellen, dass es eine Pointe oder Entscheidung enthält, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 431.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 5,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 5,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 213 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Lina, deine App zeigt morgen an",
+     "kriterium": "logik",
+     "problem": "Die App hat keinen Namen und die Handlung beginnt mit einer Information, die nicht erklärt wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Aber die App funktioniert nur",
+     "kriterium": "logik",
+     "problem": "Die Bedingung für die Funktionsweise der App ist willkürlich und unplausibel.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Robin, hast du was damit zu tun?",
+     "kriterium": "figuren",
+     "problem": "Nex' Vorwurf an Robin ist unbegründet und wirkt aus der Luft gegriffen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Huzz, die App zeigt an",
+     "kriterium": "straffheit",
+     "problem": "Der Ausruf 'Huzz' ist unpassend und lenkt ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Okay, dann gewinne ich den Wettbewerb eben",
+     "kriterium": "figuren",
+     "problem": "Nex' Entscheidung, Spickzettel zu benutzen, ist eine plötzliche und unpassende Reaktion auf die Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Ich wollte doch nur helfen!",
+     "kriterium": "dialog",
+     "problem": "Leas Rechtfertigung wirkt schwach und unaufrichtig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Vielleicht können wir die App hacken?",
+     "kriterium": "logik",
+     "problem": "Der Vorschlag, die App zu hacken, ist unrealistisch und dient nur der Füllung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Ich wette, du verlierst spektakulär!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine App, die die Zukunft vorhersagt, wird entdeckt und von Lea heimlich installiert.",
+    "wer_ist_verantwortlich": "Lea hat die App installiert.",
+    "motiv": "Lea wollte testen, ob sie die Zukunft vorhersagen kann.",
+    "wendung": "Lea hat die App installiert, um die Zukunft vorherzusagen.",
+    "offene_fragen": [
+     "Warum zeigt die App nur die Dinge an, die Lea vorher erwähnt hat?",
+     "Wie funktioniert die App genau und warum muss Lina um 6 Uhr aufstehen?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Schülern entdeckt eine App, die die Zukunft vorhersagt. Lea installiert die App heimlich, um zu testen, ob sie die Zukunft beeinflussen kann, was zu Chaos und Streit führt. Am Ende beschließen sie, den Schulwettbewerb auf die traditionelle Weise zu gewinnen, wobei Nex mit Spickzetteln plant.",
+   "anweisungen": [
+    "Zeile 5: Erkläre die Funktionsweise der App und Linas Rolle klarer. Warum muss sie um 6 Uhr aufstehen? Eine plausible Erklärung ist notwendig.",
+    "Zeile 7: Entferne den unbegründeten Vorwurf an Robin. Konzentriere dich stattdessen auf die Problematik der App.",
+    "Zeile 12: Überdenke Nex' Entscheidung, Spickzettel zu benutzen. Eine kreativere Lösung für den Wettbewerb wäre passender.",
+    "Zeile 17: Streiche den unrealistischen Vorschlag, die App zu hacken. Konzentriere dich auf die Konsequenzen von Leas Handlungen.",
+    "Zeile 20: Verbessere den Dialog, indem du originellere und witzigere Formulierungen verwendest.",
+    "Zeile 0: Gib der App einen Namen und etabliere das Problem (die Vorhersage) direkt, um den Zuschauer zu fesseln."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 556.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.0,
+   "ende": 5.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.96,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 213 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Okay, ich war's. Ich wollte testen, ob ich selbst die Zukunft vorhersagen kann.",
+      "kriterium": "logik",
+      "problem": "Das Motiv von Lea ist unklar und es ist nicht ersichtlich, warum sie die App installiert hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Vielleicht können wir die App hacken? Dann muss Lina nicht früh aufstehen.",
+      "kriterium": "logik",
+      "problem": "Es ist unwahrscheinlich, dass Robin und Lea in der Lage sind, die App zu hacken, ohne über entsprechende Kenntnisse zu verfügen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Ich wette, du verlierst spektakulär!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Lea und Nex klingt nicht authentisch und passt nicht zu ihren Charakteren.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina hat eine App entdeckt, die den Gewinner eines Schulwettbewerbs voraussagt, wenn sie jeden Morgen um 6 Uhr aufsteht.",
+     "wer_ist_verantwortlich": "Lina",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lina entdeckt eine App, die den Gewinner eines Schulwettbewerbs voraussagt, wenn sie jeden Morgen um 6 Uhr aufsteht. Nex, Robin und Lea versuchen, die App zu nutzen, um den Wettbewerb zu gewinnen, aber sie geraten in Streit, als sie herausfinden, dass Lea die App installiert hat. Nex beschließt, den Wettbewerb auf die altmodische Art zu gewinnen, während Robin und Lea versuchen, die App zu hacken.",
+    "anweisungen": [
+     "Klarstellen, warum Lea die App installiert hat und was sie damit erreichen wollte.",
+     "Erklären, wie Robin und Lea versuchen, die App zu hacken und warum sie glauben, dass sie Erfolg haben werden.",
+     "Verbessern des Dialogs zwischen Lea und Nex, um ihn authentischer und passender zu ihren Charakteren zu machen.",
+     "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+     "Das Ende der Geschichte überdenken, um sicherzustellen, dass es eine Pointe oder Entscheidung enthält, die nachwirkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 431.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 5,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 5,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 213 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Lina, deine App zeigt morgen an",
+      "kriterium": "logik",
+      "problem": "Die App hat keinen Namen und die Handlung beginnt mit einer Information, die nicht erklärt wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Aber die App funktioniert nur",
+      "kriterium": "logik",
+      "problem": "Die Bedingung für die Funktionsweise der App ist willkürlich und unplausibel.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Robin, hast du was damit zu tun?",
+      "kriterium": "figuren",
+      "problem": "Nex' Vorwurf an Robin ist unbegründet und wirkt aus der Luft gegriffen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Huzz, die App zeigt an",
+      "kriterium": "straffheit",
+      "problem": "Der Ausruf 'Huzz' ist unpassend und lenkt ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Okay, dann gewinne ich den Wettbewerb eben",
+      "kriterium": "figuren",
+      "problem": "Nex' Entscheidung, Spickzettel zu benutzen, ist eine plötzliche und unpassende Reaktion auf die Situation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Ich wollte doch nur helfen!",
+      "kriterium": "dialog",
+      "problem": "Leas Rechtfertigung wirkt schwach und unaufrichtig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Vielleicht können wir die App hacken?",
+      "kriterium": "logik",
+      "problem": "Der Vorschlag, die App zu hacken, ist unrealistisch und dient nur der Füllung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Ich wette, du verlierst spektakulär!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig originell.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Eine App, die die Zukunft vorhersagt, wird entdeckt und von Lea heimlich installiert.",
+     "wer_ist_verantwortlich": "Lea hat die App installiert.",
+     "motiv": "Lea wollte testen, ob sie die Zukunft vorhersagen kann.",
+     "wendung": "Lea hat die App installiert, um die Zukunft vorherzusagen.",
+     "offene_fragen": [
+      "Warum zeigt die App nur die Dinge an, die Lea vorher erwähnt hat?",
+      "Wie funktioniert die App genau und warum muss Lina um 6 Uhr aufstehen?"
+     ]
+    },
+    "zusammenfassung": "Eine Gruppe von Schülern entdeckt eine App, die die Zukunft vorhersagt. Lea installiert die App heimlich, um zu testen, ob sie die Zukunft beeinflussen kann, was zu Chaos und Streit führt. Am Ende beschließen sie, den Schulwettbewerb auf die traditionelle Weise zu gewinnen, wobei Nex mit Spickzetteln plant.",
+    "anweisungen": [
+     "Zeile 5: Erkläre die Funktionsweise der App und Linas Rolle klarer. Warum muss sie um 6 Uhr aufstehen? Eine plausible Erklärung ist notwendig.",
+     "Zeile 7: Entferne den unbegründeten Vorwurf an Robin. Konzentriere dich stattdessen auf die Problematik der App.",
+     "Zeile 12: Überdenke Nex' Entscheidung, Spickzettel zu benutzen. Eine kreativere Lösung für den Wettbewerb wäre passender.",
+     "Zeile 17: Streiche den unrealistischen Vorschlag, die App zu hacken. Konzentriere dich auf die Konsequenzen von Leas Handlungen.",
+     "Zeile 20: Verbessere den Dialog, indem du originellere und witzigere Formulierungen verwendest.",
+     "Zeile 0: Gib der App einen Namen und etabliere das Problem (die Vorhersage) direkt, um den Zuschauer zu fesseln."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 556.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.76",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 213 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Okay, ich war's. Ich wollte testen, ob ich selbst die Zukunft vorhersagen kann.",
+    "kriterium": "logik",
+    "problem": "Das Motiv von Lea ist unklar und es ist nicht ersichtlich, warum sie die App installiert hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Vielleicht können wir die App hacken? Dann muss Lina nicht früh aufstehen.",
+    "kriterium": "logik",
+    "problem": "Es ist unwahrscheinlich, dass Robin und Lea in der Lage sind, die App zu hacken, ohne über entsprechende Kenntnisse zu verfügen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Ich wette, du verlierst spektakulär!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Lea und Nex klingt nicht authentisch und passt nicht zu ihren Charakteren.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Lina, deine App zeigt morgen an",
+    "kriterium": "logik",
+    "problem": "Die App hat keinen Namen und die Handlung beginnt mit einer Information, die nicht erklärt wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Aber die App funktioniert nur",
+    "kriterium": "logik",
+    "problem": "Die Bedingung für die Funktionsweise der App ist willkürlich und unplausibel.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Robin, hast du was damit zu tun?",
+    "kriterium": "figuren",
+    "problem": "Nex' Vorwurf an Robin ist unbegründet und wirkt aus der Luft gegriffen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Huzz, die App zeigt an",
+    "kriterium": "straffheit",
+    "problem": "Der Ausruf 'Huzz' ist unpassend und lenkt ab.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Okay, dann gewinne ich den Wettbewerb eben",
+    "kriterium": "figuren",
+    "problem": "Nex' Entscheidung, Spickzettel zu benutzen, ist eine plötzliche und unpassende Reaktion auf die Situation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Ich wollte doch nur helfen!",
+    "kriterium": "dialog",
+    "problem": "Leas Rechtfertigung wirkt schwach und unaufrichtig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Vielleicht können wir die App hacken?",
+    "kriterium": "logik",
+    "problem": "Der Vorschlag, die App zu hacken, ist unrealistisch und dient nur der Füllung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Ich wette, du verlierst spektakulär!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig originell.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Eine App, die die Zukunft vorhersagt, wird entdeckt und von Lea heimlich installiert.",
+   "wer_ist_verantwortlich": "Lea hat die App installiert.",
+   "motiv": "Lea wollte testen, ob sie die Zukunft vorhersagen kann.",
+   "wendung": "Lea hat die App installiert, um die Zukunft vorherzusagen.",
+   "offene_fragen": [
+    "Warum zeigt die App nur die Dinge an, die Lea vorher erwähnt hat?",
+    "Wie funktioniert die App genau und warum muss Lina um 6 Uhr aufstehen?"
+   ]
+  },
+  "zusammenfassung": "Eine Gruppe von Schülern entdeckt eine App, die die Zukunft vorhersagt. Lea installiert die App heimlich, um zu testen, ob sie die Zukunft beeinflussen kann, was zu Chaos und Streit führt. Am Ende beschließen sie, den Schulwettbewerb auf die traditionelle Weise zu gewinnen, wobei Nex mit Spickzetteln plant.",
+  "anweisungen": [
+   "Klarstellen, warum Lea die App installiert hat und was sie damit erreichen wollte.",
+   "Erklären, wie Robin und Lea versuchen, die App zu hacken und warum sie glauben, dass sie Erfolg haben werden.",
+   "Verbessern des Dialogs zwischen Lea und Nex, um ihn authentischer und passender zu ihren Charakteren zu machen.",
+   "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu gestalten.",
+   "Das Ende der Geschichte überdenken, um sicherzustellen, dass es eine Pointe oder Entscheidung enthält, die nachwirkt.",
+   "Zeile 5: Erkläre die Funktionsweise der App und Linas Rolle klarer. Warum muss sie um 6 Uhr aufstehen? Eine plausible Erklärung ist notwendig.",
+   "Zeile 7: Entferne den unbegründeten Vorwurf an Robin. Konzentriere dich stattdessen auf die Problematik der App.",
+   "Zeile 12: Überdenke Nex' Entscheidung, Spickzettel zu benutzen. Eine kreativere Lösung für den Wettbewerb wäre passender.",
+   "Zeile 17: Streiche den unrealistischen Vorschlag, die App zu hacken. Konzentriere dich auf die Konsequenzen von Leas Handlungen.",
+   "Zeile 20: Verbessere den Dialog, indem du originellere und witzigere Formulierungen verwendest.",
+   "Zeile 0: Gib der App einen Namen und etabliere das Problem (die Vorhersage) direkt, um den Zuschauer zu fesseln."
+  ]
+ },
+ "werkstatt_lauf": "30"
+}

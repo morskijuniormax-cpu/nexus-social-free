@@ -1,0 +1,810 @@
+{
+ "saetze": [
+  "Kikis Handy vibriert unaufhörlich. Ihre Freunde schauen sie an, als wäre sie ein Alien.",
+  "Alter, was ist das denn? Meine Storys sind voll mit peinlichen Fotos!",
+  "Brother, das ist nicht normal. Wer macht so was?",
+  "Ehrlich jetzt? Das muss doch jemand aus unserem Umfeld sein.",
+  "Ich hab keine Ahnung, wer das sein soll. Aber ich weiß, dass ich keine peinlichen Fotos habe.",
+  "Ich kenne dich, Kiki. Du würdest nie solche Fotos posten. Das ist nicht dein Stil. Da steckt mehr dahinter.",
+  "Und was, wenn es jemand ist, der dich nicht mag?",
+  "Aber wer? Ich komm nicht drauf.",
+  "Tim aus unserem Jahrgang. Der hat gestern komisch reagiert, als du von deinen Social-Media-Aktivitäten erzählt hast.",
+  "Tim? Der ist doch harmlos.",
+  "Aber Nex hat recht. Wir sollten mit ihm reden.",
+  "Tim, wir müssen reden. Es geht um Kiki.",
+  "Du weißt genau, was ich meine. Die Fotos. Die Storys.",
+  "Brother, ich seh doch, dass du lügst. Warum tust du das?",
+  "Was? Wer?",
+  "Das ist nicht witzig, Tim.",
+  "Warum hast du nichts gesagt?",
+  "Und die Fotos?",
+  "Aber wenn nicht Tim, wer dann?",
+  "Kiki, wer hat noch Zugang zu deinen Accounts?",
+  "Mein Bruder. Aber warum sollte er das tun?",
+  "Vielleicht wollte er dich schützen. Wie Tim.",
+  "Ich ruf ihn an. Sofort.",
+  "Kikis Bruder gesteht: Er wollte sie vor dem Stalker schützen. Aber war das die richtige Entscheidung? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "nex",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "kiki",
+  "nex",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "wütend",
+  "nervös",
+  "wütend",
+  "aufgeregt",
+  "wütend",
+  "nervös",
+  "aufgeregt",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "traurig",
+  "nervös",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Hacker",
+  "Stalker",
+  "Bruder",
+  "Schutz",
+  "Geheimnis",
+  "Social Media",
+  "Verdacht",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#Hacker",
+  "#SocialMedia",
+  "#Stalker",
+  "#Geheimnis",
+  "#Schutz",
+  "#Wahrheit",
+  "#Freundschaft",
+  "#NEXUS"
+ ],
+ "titel": "Kikis digitales Dilemma",
+ "stimmung": "spannung",
+ "beschreibung": "Kiki wird erpresst: Jemand hackt ihre Social-Media-Accounts und postet peinliche Fotos. Nex und Mia helfen ihr, den Täter zu finden. Doch die Wahrheit ist überraschend.",
+ "pruef_fehler": [],
+ "woerter": 226,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Kiki findet heraus, dass jemand ihre Social-Media-Accounts hackt und peinliche Fotos postet, doch der Täter ist ihr Bruder, der sie vor einem gefährlichen Online-Stalker schützen will.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Kikis Bruder hat ihre Accounts gehackt, um sie vor einem gefährlichen Stalker zu schützen, der sie seit Wochen verfolgt.\n\nMOTIVE:\n- Kiki: Will ihren guten Ruf zurück, verbirgt ihre Angst vor dem Stalker.\n- Nex: Will Kiki helfen, verbirgt seine Wut auf den Hacker.\n- Mia: Will die Wahrheit herausfinden, verbirgt ihre Sorge um Kiki.\n\nHOOK: \"Kikis peinliche Fotos? Jemand hat ihre Accounts geknackt!\"\n\nKONFLIKT: Kiki will den Hacker stoppen, bevor ihr Leben ruiniert ist. Nex will den Hacker zur Rede stellen. Mia will verhindern, dass alles eskaliert.\n\nHINWEISE:\n1. Kiki: \"Ich hab keine Ahnung, wer das sein soll. Aber ich weiß, dass ich keine peinlichen Fotos habe.\"\n2. Nex: \"Ich kenne dich, Kiki. Du würdest nie solche Fotos posten. Das ist nicht dein Stil.\"\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex einen Mitschüler, der schon immer auf Kiki stand, weil er kürzlich seltsam reagiert hat, als Kiki über ihre Social-Media-Aktivitäten sprach.\n\nESKALATION: Immer mehr peinliche Fotos werden gepostet, Kikis Ruf ist in Gefahr. Nex konfrontiert den falschen Verdächtigen, was die Situation nur verschlimmert. Mia findet heraus, dass der Stalker Kiki schon seit Wochen verfolgt.\n\nWENDUNG: Kiki erkennt, dass ihr Bruder die Fotos gepostet hat, um den Stalker zu täuschen und von ihr abzulenken.\n\nAUFLOESUNG: Kiki: \"Du bist das? Du hast meine Accounts gehackt? Warum?\" Bruder: \"Ich wollte dich schützen. Dieser Stalker... er ist gefährlich. Ich dachte, wenn ich peinliche Fotos poste, würde er das Interesse an dir verlieren.\"\n\nENDE: Kiki entschuldigt sich bei ihrem Bruder, dass sie ihn verdächtigt hat, und verspricht, vorsichtiger zu sein. Nex ist erleichtert, dass Kiki in Sicherheit ist, aber besorgt, dass der Stalker noch da draußen ist.\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, hochhaus",
+ "id": "48f60f4066",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.44,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Warte, Nex! Lass uns erst reden.",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind manchmal unnatürlich und nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Mein Bruder. Er hat die Fotos gepostet.",
+     "kriterium": "wendung",
+     "problem": "Die Wendung, dass Kikis Bruder die Fotos gepostet hat, ist vorhersehbar.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 33,
+     "zitat": "Aber wer ist der Stalker? Und warum hat er es auf Kiki abgesehen? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende bricht ab und lässt zu viele Fragen offen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kikis Fotos wurden auf Social Media veröffentlicht.",
+    "wer_ist_verantwortlich": "Kikis Bruder",
+    "motiv": "Um Kiki vor einem Stalker zu schützen",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kikis Fotos werden auf Social Media veröffentlicht, was Nex und Mia dazu veranlasst, den Hacker zu finden. Sie verdächtigen Tim, doch es stellt sich heraus, dass Kikis Bruder die Fotos gepostet hat, um sie vor einem Stalker zu schützen. Nex und Mia beschließen, Kiki zu schützen und den Stalker zu stoppen.",
+   "anweisungen": [
+    "Die Dialoge sollten natürlicher und wie echte 16- bis 18-Jährige klingen.",
+    "Die Wendung sollte überraschender und im Rückblick logisch angedeutet sein.",
+    "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt und nicht so viele Fragen offen lassen.",
+    "Die Geschichte sollte straffer erzählt werden, um jede Zeile die Handlung voranzutreiben.",
+    "Die offenen Fragen sollten beantwortet werden, um das Ende der Geschichte abzurunden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 336.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Kikis peinliche Fotos? Jemand hat",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist zu passiv und wenig aufregend. 'Peinliche Fotos' ist ein Klischee.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich kenne dich, Kiki.",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage ist unbegründet und wirkt willkürlich. Warum glaubt er, dass hinter den Fotos mehr steckt?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich konfrontier ihn. Sofort.",
+     "kriterium": "logik",
+     "problem": "Nex' impulsives Handeln ohne weitere Überlegung ist zwar Teil seines Charakters, aber hier übertrieben und unrealistisch. Es ist ein Klischee.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Du machst alles schlimmer.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist oft zu direkt und wenig natürlich. Die Sätze sind zu kurz und abgehackt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Er wollte mich schützen.",
+     "kriterium": "logik",
+     "problem": "Die Motivation des Bruders ist zwar erklärt, aber wirkt etwas konstruiert und unglaubwürdig. Warum hat er nicht einfach mit Kiki gesprochen?",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 32,
+     "Zitat": "Wild.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unpassend. 'Wild' ist hier völlig deplatziert.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Kikis peinliche Fotos werden online gepostet.",
+    "wer_ist_verantwortlich": "Kikis Bruder hat die Fotos gepostet.",
+    "motiv": "Er wollte Kiki vor einem Stalker schützen.",
+    "wendung": "Kikis Bruder hat die Fotos gepostet, nicht ein Hacker.",
+    "offene_fragen": [
+     "Wer ist der Stalker?",
+     "Warum hat der Stalker es auf Kiki abgesehen?"
+    ]
+   },
+   "zusammenfassung": "Kikis peinliche Fotos tauchen online auf, was zu Verdächtigungen und Streit führt. Nex will den Hacker sofort konfrontieren, doch Kiki enthüllt, dass ihr Bruder die Fotos gepostet hat, um sie vor einem Stalker zu schützen. Die Gruppe beschließt, den Stalker zu finden und Kiki zu beschützen.",
+   "anweisungen": [
+    "Zeile 0: Überarbeite den Einstieg, um Neugier zu wecken. Vermeide Klischees und zeige stattdessen direkt die Folgen der Fotos.",
+    "Zeile 6: Gib Nex einen konkreten Grund für seine Vermutung. Was hat Kiki gesagt oder getan, das ihn stutzig macht?",
+    "Zeile 11: Lass Nex' Impulsivität durch einen inneren Monolog oder eine kurze Szene zeigen, bevor er handelt. Zeige seine Zweifel, bevor er sich auf den Weg macht.",
+    "Zeile 15: Überarbeite den Dialog, um ihn natürlicher und weniger direkt zu gestalten. Lass die Figuren subtiler kommunizieren.",
+    "Zeile 24: Erkläre, warum der Bruder nicht einfach mit Kiki gesprochen hat. Gib ihm eine plausible Rechtfertigung.",
+    "Zeile 32: Entferne 'Wild'. Suche nach einem passenderen Abschluss, der die Solidarität der Gruppe unterstreicht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 435.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Tim? Der ist doch harmlos.",
+     "kriterium": "logik",
+     "problem": "Kiki zweifelt an Nex' Verdacht gegen Tim, obwohl sie selbst unsicher ist, wer hinter den Fotos steckt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ich ruf ihn an. Sofort.",
+     "kriterium": "konflikt",
+     "problem": "Die Geschichte endet abrupt, als Kiki beschließt, ihren Bruder anzurufen, ohne dass es zu einer Konfrontation kommt.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki erhält peinliche Fotos auf ihren Social-Media-Accounts.",
+    "wer_ist_verantwortlich": "Kikis Bruder",
+    "motiv": "Er wollte Kiki vor einem Stalker schützen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki bekommt unaufhörlich peinliche Fotos auf ihre Social-Media-Accounts geschickt. Nex und Mia verdächtigen Tim, aber es stellt sich heraus, dass Kikis Bruder dahintersteckt, um sie vor einem Stalker zu schützen.",
+   "anweisungen": [
+    "In Zeile 10: Kiki sollte ihre Unsicherheit zeigen, anstatt Tims Harmlosigkeit zu betonen.",
+    "In Zeile 23: Füge eine Szene ein, in der Kiki mit ihrem Bruder spricht und die Wahrheit herausfindet, um die Geschichte zu Ende zu bringen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 278.9
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Meine Storys sind voll mit peinlichen Fotos!",
+     "kriterium": "dialog",
+     "problem": "Der Satz ist unnatürlich und klingt nach einer Übersetzung. 'Storys' ist hier unpassend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Da steckt mehr dahinter.",
+     "kriterium": "dialog",
+     "problem": "Klischeehafter Dialog. Nex sagt etwas, das jeder sagen würde.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Der hat gestern komisch reagiert",
+     "kriterium": "logik",
+     "problem": "Ein 'komisches' Verhalten reicht nicht aus, um Tim als Verdächtigen zu sehen. Das ist zu schwach als Grundlage für den Verdacht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Brother, ich seh doch, dass du lügst.",
+     "kriterium": "dialog",
+     "problem": "Der Satz ist übertrieben und wirkt unpassend für die Situation. Nex reagiert unverhältnismäßig aggressiv.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Warum hast du nichts gesagt?",
+     "kriterium": "dialog",
+     "problem": "Mia's Frage ist unklar. Warum sollte sie Tim etwas sagen?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Vielleicht wollte er dich schützen. Wie Tim.",
+     "kriterium": "logik",
+     "problem": "Die Verknüpfung mit Tim ist willkürlich und ergibt keinen Sinn, da Tim ja bereits ausgeschlossen wurde.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Aber war das die richtige Entscheidung?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist zu allgemein und bietet keine echte Pointe oder Reflexion. Es ist eine billige Cliffhanger-Masche.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Peinliche Fotos von Kiki tauchen in ihren Social-Media-Accounts auf.",
+    "wer_ist_verantwortlich": "Kiki's Bruder",
+    "motiv": "Er wollte Kiki vor einem Stalker schützen.",
+    "wendung": "Die Enthüllung, dass Kiki's Bruder für die Fotos verantwortlich ist, nachdem Tim als Verdächtiger ausgeschlossen wurde.",
+    "offene_fragen": [
+     "Wer ist der Stalker?",
+     "Warum hat Kiki's Bruder die Fotos nicht direkt mit ihr besprochen?"
+    ]
+   },
+   "zusammenfassung": "Kiki entdeckt, dass peinliche Fotos von ihr in den sozialen Medien auftauchen. Ihre Freunde Nex und Mia vermuten zunächst einen Mobber, doch der Verdacht fällt schließlich auf Kiki's Bruder, der behauptet, sie vor einem Stalker schützen zu wollen. Die Geschichte endet mit der Frage, ob seine Entscheidung richtig war.",
+   "anweisungen": [
+    "Zeile 2: Schreibe den Dialog um. Vermeide 'Storys' und formuliere den Satz natürlicher. Zum Beispiel: 'Alter, was ist das denn? Meine Freunde haben mir komische Bilder geschickt!'",
+    "Zeile 9: Ersetze 'komisch reagiert' durch etwas Konkreteres, das den Verdacht auf Tim begründet. Zum Beispiel: 'Der hat mich gestern gefragt, ob ich ein Problem mit dir habe.'",
+    "Zeile 13: Reduziere Nex' Aggressivität. Formuliere den Satz um, um ihn weniger konfrontativ zu gestalten. Zum Beispiel: 'Tim, wir müssen mit dir reden. Es geht um die Fotos, die online sind.'",
+    "Zeile 17: Lösche diese Zeile. Mia's Frage ist unnötig und lenkt ab.",
+    "Zeile 22: Entferne die Verknüpfung mit Tim. Die Aussage ist unlogisch.",
+    "Zeile 24: Überarbeite das Ende. Gib der Geschichte eine konkretere Pointe oder eine Reflexion über Kikis Reaktion auf die Situation. Vermeide die generische Frage.",
+    "Überprüfe den gesamten Dialog auf Authentizität. Lass die Figuren wie echte Teenager sprechen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 475.1
+  }
+ ],
+ "dauer_s": 1758.8,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 132.3,
+  "plan_s": 363.5,
+  "dialog_s": 663.3,
+  "lektorat_s": 599.7,
+  "wiederholungen_entfernt": 0,
+  "ueberarbeitung_s": 871.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.5,
+   "figuren": 6.0,
+   "konflikt": 4.5,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 3.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.71,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Tim? Der ist doch harmlos.",
+      "kriterium": "logik",
+      "problem": "Kiki zweifelt an Nex' Verdacht gegen Tim, obwohl sie selbst unsicher ist, wer hinter den Fotos steckt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Ich ruf ihn an. Sofort.",
+      "kriterium": "konflikt",
+      "problem": "Die Geschichte endet abrupt, als Kiki beschließt, ihren Bruder anzurufen, ohne dass es zu einer Konfrontation kommt.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki erhält peinliche Fotos auf ihren Social-Media-Accounts.",
+     "wer_ist_verantwortlich": "Kikis Bruder",
+     "motiv": "Er wollte Kiki vor einem Stalker schützen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Kiki bekommt unaufhörlich peinliche Fotos auf ihre Social-Media-Accounts geschickt. Nex und Mia verdächtigen Tim, aber es stellt sich heraus, dass Kikis Bruder dahintersteckt, um sie vor einem Stalker zu schützen.",
+    "anweisungen": [
+     "In Zeile 10: Kiki sollte ihre Unsicherheit zeigen, anstatt Tims Harmlosigkeit zu betonen.",
+     "In Zeile 23: Füge eine Szene ein, in der Kiki mit ihrem Bruder spricht und die Wahrheit herausfindet, um die Geschichte zu Ende zu bringen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 278.9
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Meine Storys sind voll mit peinlichen Fotos!",
+      "kriterium": "dialog",
+      "problem": "Der Satz ist unnatürlich und klingt nach einer Übersetzung. 'Storys' ist hier unpassend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Da steckt mehr dahinter.",
+      "kriterium": "dialog",
+      "problem": "Klischeehafter Dialog. Nex sagt etwas, das jeder sagen würde.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Der hat gestern komisch reagiert",
+      "kriterium": "logik",
+      "problem": "Ein 'komisches' Verhalten reicht nicht aus, um Tim als Verdächtigen zu sehen. Das ist zu schwach als Grundlage für den Verdacht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Brother, ich seh doch, dass du lügst.",
+      "kriterium": "dialog",
+      "problem": "Der Satz ist übertrieben und wirkt unpassend für die Situation. Nex reagiert unverhältnismäßig aggressiv.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Warum hast du nichts gesagt?",
+      "kriterium": "dialog",
+      "problem": "Mia's Frage ist unklar. Warum sollte sie Tim etwas sagen?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Vielleicht wollte er dich schützen. Wie Tim.",
+      "kriterium": "logik",
+      "problem": "Die Verknüpfung mit Tim ist willkürlich und ergibt keinen Sinn, da Tim ja bereits ausgeschlossen wurde.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Aber war das die richtige Entscheidung?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist zu allgemein und bietet keine echte Pointe oder Reflexion. Es ist eine billige Cliffhanger-Masche.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Peinliche Fotos von Kiki tauchen in ihren Social-Media-Accounts auf.",
+     "wer_ist_verantwortlich": "Kiki's Bruder",
+     "motiv": "Er wollte Kiki vor einem Stalker schützen.",
+     "wendung": "Die Enthüllung, dass Kiki's Bruder für die Fotos verantwortlich ist, nachdem Tim als Verdächtiger ausgeschlossen wurde.",
+     "offene_fragen": [
+      "Wer ist der Stalker?",
+      "Warum hat Kiki's Bruder die Fotos nicht direkt mit ihr besprochen?"
+     ]
+    },
+    "zusammenfassung": "Kiki entdeckt, dass peinliche Fotos von ihr in den sozialen Medien auftauchen. Ihre Freunde Nex und Mia vermuten zunächst einen Mobber, doch der Verdacht fällt schließlich auf Kiki's Bruder, der behauptet, sie vor einem Stalker schützen zu wollen. Die Geschichte endet mit der Frage, ob seine Entscheidung richtig war.",
+    "anweisungen": [
+     "Zeile 2: Schreibe den Dialog um. Vermeide 'Storys' und formuliere den Satz natürlicher. Zum Beispiel: 'Alter, was ist das denn? Meine Freunde haben mir komische Bilder geschickt!'",
+     "Zeile 9: Ersetze 'komisch reagiert' durch etwas Konkreteres, das den Verdacht auf Tim begründet. Zum Beispiel: 'Der hat mich gestern gefragt, ob ich ein Problem mit dir habe.'",
+     "Zeile 13: Reduziere Nex' Aggressivität. Formuliere den Satz um, um ihn weniger konfrontativ zu gestalten. Zum Beispiel: 'Tim, wir müssen mit dir reden. Es geht um die Fotos, die online sind.'",
+     "Zeile 17: Lösche diese Zeile. Mia's Frage ist unnötig und lenkt ab.",
+     "Zeile 22: Entferne die Verknüpfung mit Tim. Die Aussage ist unlogisch.",
+     "Zeile 24: Überarbeite das Ende. Gib der Geschichte eine konkretere Pointe oder eine Reflexion über Kikis Reaktion auf die Situation. Vermeide die generische Frage.",
+     "Überprüfe den gesamten Dialog auf Authentizität. Lass die Figuren wie echte Teenager sprechen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 475.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist nicht“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Tim? Der ist doch harmlos.",
+    "kriterium": "logik",
+    "problem": "Kiki zweifelt an Nex' Verdacht gegen Tim, obwohl sie selbst unsicher ist, wer hinter den Fotos steckt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Ich ruf ihn an. Sofort.",
+    "kriterium": "konflikt",
+    "problem": "Die Geschichte endet abrupt, als Kiki beschließt, ihren Bruder anzurufen, ohne dass es zu einer Konfrontation kommt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Meine Storys sind voll mit peinlichen Fotos!",
+    "kriterium": "dialog",
+    "problem": "Der Satz ist unnatürlich und klingt nach einer Übersetzung. 'Storys' ist hier unpassend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Da steckt mehr dahinter.",
+    "kriterium": "dialog",
+    "problem": "Klischeehafter Dialog. Nex sagt etwas, das jeder sagen würde.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Der hat gestern komisch reagiert",
+    "kriterium": "logik",
+    "problem": "Ein 'komisches' Verhalten reicht nicht aus, um Tim als Verdächtigen zu sehen. Das ist zu schwach als Grundlage für den Verdacht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Brother, ich seh doch, dass du lügst.",
+    "kriterium": "dialog",
+    "problem": "Der Satz ist übertrieben und wirkt unpassend für die Situation. Nex reagiert unverhältnismäßig aggressiv.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Warum hast du nichts gesagt?",
+    "kriterium": "dialog",
+    "problem": "Mia's Frage ist unklar. Warum sollte sie Tim etwas sagen?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Vielleicht wollte er dich schützen. Wie Tim.",
+    "kriterium": "logik",
+    "problem": "Die Verknüpfung mit Tim ist willkürlich und ergibt keinen Sinn, da Tim ja bereits ausgeschlossen wurde.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Aber war das die richtige Entscheidung?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist zu allgemein und bietet keine echte Pointe oder Reflexion. Es ist eine billige Cliffhanger-Masche.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Peinliche Fotos von Kiki tauchen in ihren Social-Media-Accounts auf.",
+   "wer_ist_verantwortlich": "Kiki's Bruder",
+   "motiv": "Er wollte Kiki vor einem Stalker schützen.",
+   "wendung": "Die Enthüllung, dass Kiki's Bruder für die Fotos verantwortlich ist, nachdem Tim als Verdächtiger ausgeschlossen wurde.",
+   "offene_fragen": [
+    "Wer ist der Stalker?",
+    "Warum hat Kiki's Bruder die Fotos nicht direkt mit ihr besprochen?"
+   ]
+  },
+  "zusammenfassung": "Kiki entdeckt, dass peinliche Fotos von ihr in den sozialen Medien auftauchen. Ihre Freunde Nex und Mia vermuten zunächst einen Mobber, doch der Verdacht fällt schließlich auf Kiki's Bruder, der behauptet, sie vor einem Stalker schützen zu wollen. Die Geschichte endet mit der Frage, ob seine Entscheidung richtig war.",
+  "anweisungen": [
+   "In Zeile 10: Kiki sollte ihre Unsicherheit zeigen, anstatt Tims Harmlosigkeit zu betonen.",
+   "In Zeile 23: Füge eine Szene ein, in der Kiki mit ihrem Bruder spricht und die Wahrheit herausfindet, um die Geschichte zu Ende zu bringen.",
+   "Zeile 2: Schreibe den Dialog um. Vermeide 'Storys' und formuliere den Satz natürlicher. Zum Beispiel: 'Alter, was ist das denn? Meine Freunde haben mir komische Bilder geschickt!'",
+   "Zeile 9: Ersetze 'komisch reagiert' durch etwas Konkreteres, das den Verdacht auf Tim begründet. Zum Beispiel: 'Der hat mich gestern gefragt, ob ich ein Problem mit dir habe.'",
+   "Zeile 13: Reduziere Nex' Aggressivität. Formuliere den Satz um, um ihn weniger konfrontativ zu gestalten. Zum Beispiel: 'Tim, wir müssen mit dir reden. Es geht um die Fotos, die online sind.'",
+   "Zeile 17: Lösche diese Zeile. Mia's Frage ist unnötig und lenkt ab.",
+   "Zeile 22: Entferne die Verknüpfung mit Tim. Die Aussage ist unlogisch.",
+   "Zeile 24: Überarbeite das Ende. Gib der Geschichte eine konkretere Pointe oder eine Reflexion über Kikis Reaktion auf die Situation. Vermeide die generische Frage.",
+   "Überprüfe den gesamten Dialog auf Authentizität. Lass die Figuren wie echte Teenager sprechen."
+  ]
+ },
+ "werkstatt_lauf": "30"
+}

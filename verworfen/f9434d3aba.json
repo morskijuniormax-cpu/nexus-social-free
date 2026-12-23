@@ -1,0 +1,730 @@
+{
+ "saetze": [
+  "Sophie hat meine Designs geklaut – und ich weiß es genau!",
+  "Sophie, was soll der Mist? Meine Designs beim Wettbewerb?",
+  "Alter, Sophie hat dich echt abserviert!",
+  "Digga, was ist hier los?",
+  "Du warst mit Max unterwegs. Was hat der damit zu tun?",
+  "Beschützen? Du Diebin!",
+  "Ich werde das klären, und zwar jetzt.",
+  "Was? Das ist ja krank.",
+  "Bruder, das ist heftig.",
+  "Und ich dachte, es gibt Drama.",
+  "Warum hast du mir nichts gesagt?",
+  "Tut mir leid, Sophie. Ich hätte dir vertrauen sollen.",
+  "Und ich dachte, ich kriege was zu tratschen.",
+  "Wild.",
+  "Leute, das ist doch krass! Sophie, die Diebin!",
+  "Okay, okay, beruhigt euch alle. Sophie, erzähl mir alles von Anfang an.",
+  "Das ist ja mal ein richtig fettes Ding.",
+  "Und du hast einfach beschlossen, sie einzureichen? Ohne Nex zu fragen?",
+  "Und warum hast du es mir nicht einfach gesagt?",
+  "Das ist ja noch verrückter als ich dachte!",
+  "Bruder, das ist richtig übel gelaufen.",
+  "Okay, ich muss das erstmal verdauen. Sophie, ich glaube dir. Aber wir müssen das mit Max klären.",
+  "Ich weiß. Lass uns das in Ordnung bringen.",
+  "Und ich dachte, ich kriege was richtig Fettes zu tratschen.",
+  "Digga, das ist echt krass.",
+  "Was wird Nex jetzt tun? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "lea",
+  "nex",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "wütend",
+  "nervös",
+  "neutral",
+  "aufgeregt",
+  "nervös",
+  "nervös",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "nervös",
+  "neutral",
+  "aufgeregt",
+  "nervös",
+  "aufgeregt",
+  "neutral",
+  "nervös",
+  "nervös",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Designs",
+  "klauen",
+  "Max",
+  "Sophie",
+  "Nex",
+  "LEA",
+  "KIKI"
+ ],
+ "hashtags": [
+  "#Drama",
+  "#Freundschaft",
+  "#Lügen",
+  "#Vertrauen",
+  "#NEXUS"
+ ],
+ "titel": "Gefährliche Designs",
+ "stimmung": "spannung",
+ "beschreibung": "Nex entdeckt, dass Sophie ihre Designs eingereicht hat. Doch die Wahrheit ist überraschend. Wer hat recht und wer wird sich entschuldigen?",
+ "pruef_fehler": [
+  "zu kurz: 203 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 203,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "lea"
+ ],
+ "idee": "Lena entdeckt, dass ihre Freundin Sophie heimlich ihre Designs für einen Wettbewerb einreicht, doch als Lena ihre Rache plant, stellt sie fest, dass Sophie es tat, um Lena vor einem Betrug durch eine Drittperson zu schützen.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Sophie hat Lenas Designs eingereicht, um sie vor Max zu schützen, der Lenas Ideen stiehlt und sie als seine ausgibt.\n\nMOTIVE:\n- Nex: Will Sophie zur Rede stellen, weil sie ihre Designs geklaut hat.\n- Kiki: Will wissen, was wirklich passiert ist, und beobachtet die Situation genau.\n- Lea: Will das Drama genießen und verbreiten, weil sie Gerüchte liebt.\n\nHOOK: \"Sophie hat meine Designs geklaut – und ich weiß es genau!\"\n\nKONFLIKT: Nex will Sophie zur Rede stellen, weil ihre Designs für den Wettbewerb eingereicht wurden. Persönlich steht ihr Ruf und ihre Karriere als Designerin auf dem Spiel.\n\nHINWEISE:\n- Nex: \"Warum warst du letzte Woche so oft mit Max zusammen?\"\n- Sophie: \"Ich habe etwas gesehen, das ich nicht ignorieren konnte.\"\n\nFALSCHE_FAEHRTE: Max, weil er bekannt dafür ist, Ideen zu stehlen, und Sophie oft mit ihm gesehen wurde.\n\nESKALATION: Nex plant, Sophie öffentlich zu konfrontieren und ihre Freundschaft zu beenden. Lea verbreitet das Gerücht, dass Sophie eine Diebin ist.\n\nWENDUNG: Sophie gesteht, dass sie Lenas Designs eingereicht hat, um sie vor Max zu schützen, der vorhatte, Lenas Ideen zu stehlen und als seine eigenen auszugeben.\n\nAUFLOESUNG: Sophie: \"Max hat mir gesagt, er würde deine Designs klauen und als seine ausgeben. Ich wollte dich schützen.\"\n\nENDE: Nex entschuldigt sich bei Sophie und beschließt, Max stattdessen zur Rede zu stellen. Lea ist enttäuscht, dass das Drama vorbei ist.\n\nSTIMMUNG: Spannung\n\nORTE: Schulhof, Jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1709.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 151.1,
+  "plan_s": 339.8,
+  "dialog_s": 469.6,
+  "lektorat_s": 411.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "f9434d3aba",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.78,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“, „und ich dachte“"
+   ],
+   "code_fehler": [
+    "zu kurz: 203 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“, „und ich dachte“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Sophie, was soll der Mist?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog zwischen Nex und Sophie ist zu aggressiv und es fehlt eine Erklärung von Sophie.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Tut mir leid, Sophie. Ich hätte dir vertrauen sollen.",
+     "kriterium": "logik",
+     "problem": "Nex entschuldigt sich bei Sophie, obwohl sie noch nicht erklärt hat, warum sie die Designs eingereicht hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Und warum hast du es mir nicht einfach gesagt?",
+     "kriterium": "konflikt",
+     "problem": "Die Frage nach dem Warum von Sophie fehlt und der Konflikt zwischen Nex und Sophie bleibt ungelöst.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat Nex' Designs beim Wettbewerb eingereicht, ohne ihn zu fragen.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "warum hat Sophie die Designs eingereicht?",
+     "warum hat Max Sophie dazu gedrängt?"
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass Sophie seine Designs beim Wettbewerb eingereicht hat, ohne ihn zu fragen. Nex ist wütend und will die Sache klären, aber Sophie erklärt, dass sie es aus Versehen gemacht hat und Max sie dazu gedrängt hat. Nex glaubt Sophie und will das Problem mit Max lösen.",
+   "anweisungen": [
+    "In Zeile 5: Nex sollte Sophie eine Chance geben, sich zu erklären, bevor er sie angreift.",
+    "In Zeile 12: Nex sollte erst nach einer Erklärung von Sophie fragen, bevor er sich entschuldigt.",
+    "In Zeile 19: Sophie sollte ihre Erklärung geben, warum sie die Designs eingereicht hat, um den Konflikt zwischen ihr und Nex zu lösen.",
+    "Fügen Sie eine Szene ein, in der Max seine Rolle in der Geschichte erklärt, um die offenen Fragen zu beantworten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 385.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 3
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“, „und ich dachte“"
+   ],
+   "code_fehler": [
+    "zu kurz: 203 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“, „und ich dachte“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Meine Designs beim Wettbewerb?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist holprig und unnatürlich. Nex schreit 'Was soll der Mist?' und fragt dann direkt nach den Designs. Das wirkt unorganisch.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Alter, Sophie hat dich echt abserviert!",
+     "Kriterium": "dialog",
+     "Problem": "Slang wirkt aufgesetzt und passt nicht zum Ton der Geschichte. Lea's Kommentar ist unnötig und lenkt ab.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Beschützen? Du Diebin!",
+     "Kriterium": "dialog",
+     "Problem": "Der Satz ist unklar und ergibt keinen Sinn. Es ist nicht klar, wer wen beschützen soll und warum Lea Sophie als Diebin bezeichnet.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Warum hast du mir nichts gesagt?",
+     "Kriterium": "logik",
+     "Problem": "Nex stellt diese Frage, nachdem Sophie bereits ihre Reue ausgedrückt hat (Zeile 12). Das wirkt redundant.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Und ich dachte, ich kriege was zu tratschen.",
+     "Kriterium": "figuren",
+     "Problem": "Leas Kommentar ist wieder unnötig und unterstreicht ihr Klatschverhalten, ohne einen Mehrwert für die Geschichte zu bieten. Es wirkt wie eine stereotype Darstellung.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Okay, okay, beruhigt euch alle.",
+     "Kriterium": "straffheit",
+     "Problem": "Nex sagt dies, obwohl niemand sich gerade beruhigt. Es ist ein unnötiger Kommentar, der die Handlung nicht vorantreibt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Sophie, ich glaube dir.",
+     "Kriterium": "logik",
+     "Problem": "Nex glaubt Sophie, ohne weitere Erklärung oder Beweise. Das ist unlogisch und untergräbt die Glaubwürdigkeit der Geschichte.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und ich dachte, ich kriege was richtig Fettes zu tratschen.",
+     "Kriterium": "figuren",
+     "Problem": "Wiederholt Lea's Klatschverhalten ohne Mehrwert. Stereotyp und ablenkend.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat Nex' Designs für einen Wettbewerb geklaut und eingereicht.",
+    "wer_ist_verantwortlich": "Sophie, mit Beteiligung von Max (unklar in welcher Form).",
+    "motiv": "unklar. Sophie gibt keine Erklärung ab.",
+    "wendung": "Sophie hat die Designs gestohlen und eingereicht, ohne Nex zu sagen, was Nex überrascht.",
+    "offene_fragen": [
+     "Warum hat Sophie die Designs gestohlen?",
+     "Welche Rolle spielt Max bei der Sache?",
+     "Was genau wird Nex jetzt tun?"
+    ]
+   },
+   "zusammenfassung": "Nex entdeckt, dass ihre Designs von Sophie geklaut wurden, die sie für einen Wettbewerb eingereicht hat. Nach anfänglichem Zorn und Verwirrung glaubt Nex Sophie und will das Problem mit Max klären, der offenbar in die Angelegenheit verwickelt ist. Die Geschichte endet mit der Frage, was Nex als nächstes tun wird.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger holprig zu gestalten. Lass Nex die Situation ruhiger ansprechen.",
+    "Zeile 3 & 13 & 24: Streiche Leas Klatschkommentare. Sie tragen nichts zur Handlung bei und wirken aufgesetzt.",
+    "Zeile 6: Lösche diesen Satz komplett. Er ist unklar und lenkt ab.",
+    "Zeile 11: Entferne die Frage, da sie redundant ist. Nex' Vertrauen in Sophie sollte sich aus der vorherigen Reue ergeben.",
+    "Zeile 22: Füge eine kurze Begründung hinzu, warum Nex Sophie glaubt. Zum Beispiel: 'Sophie, ich sehe, dass du wirklich leidest. Ich glaube dir.'",
+    "Zeile 17: Ersetze 'Bruder, das ist richtig übel gelaufen' durch etwas, das Kiki's sarkastischen Ton besser widerspiegelt, z.B. 'Na, das ist ja mal ein Spaß.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 605.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 6.0,
+   "straffheit": 4.0
+  },
+  "gesamt": 4.9,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.78,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“, „und ich dachte“"
+    ],
+    "code_fehler": [
+     "zu kurz: 203 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“, „und ich dachte“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Sophie, was soll der Mist?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog zwischen Nex und Sophie ist zu aggressiv und es fehlt eine Erklärung von Sophie.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Tut mir leid, Sophie. Ich hätte dir vertrauen sollen.",
+      "kriterium": "logik",
+      "problem": "Nex entschuldigt sich bei Sophie, obwohl sie noch nicht erklärt hat, warum sie die Designs eingereicht hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Und warum hast du es mir nicht einfach gesagt?",
+      "kriterium": "konflikt",
+      "problem": "Die Frage nach dem Warum von Sophie fehlt und der Konflikt zwischen Nex und Sophie bleibt ungelöst.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat Nex' Designs beim Wettbewerb eingereicht, ohne ihn zu fragen.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "warum hat Sophie die Designs eingereicht?",
+      "warum hat Max Sophie dazu gedrängt?"
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass Sophie seine Designs beim Wettbewerb eingereicht hat, ohne ihn zu fragen. Nex ist wütend und will die Sache klären, aber Sophie erklärt, dass sie es aus Versehen gemacht hat und Max sie dazu gedrängt hat. Nex glaubt Sophie und will das Problem mit Max lösen.",
+    "anweisungen": [
+     "In Zeile 5: Nex sollte Sophie eine Chance geben, sich zu erklären, bevor er sie angreift.",
+     "In Zeile 12: Nex sollte erst nach einer Erklärung von Sophie fragen, bevor er sich entschuldigt.",
+     "In Zeile 19: Sophie sollte ihre Erklärung geben, warum sie die Designs eingereicht hat, um den Konflikt zwischen ihr und Nex zu lösen.",
+     "Fügen Sie eine Szene ein, in der Max seine Rolle in der Geschichte erklärt, um die offenen Fragen zu beantworten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 385.1
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 3
+    },
+    "gesamt": 5.02,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“, „und ich dachte“"
+    ],
+    "code_fehler": [
+     "zu kurz: 203 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist ja“, „und ich dachte“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Meine Designs beim Wettbewerb?",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist holprig und unnatürlich. Nex schreit 'Was soll der Mist?' und fragt dann direkt nach den Designs. Das wirkt unorganisch.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Alter, Sophie hat dich echt abserviert!",
+      "Kriterium": "dialog",
+      "Problem": "Slang wirkt aufgesetzt und passt nicht zum Ton der Geschichte. Lea's Kommentar ist unnötig und lenkt ab.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Beschützen? Du Diebin!",
+      "Kriterium": "dialog",
+      "Problem": "Der Satz ist unklar und ergibt keinen Sinn. Es ist nicht klar, wer wen beschützen soll und warum Lea Sophie als Diebin bezeichnet.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Warum hast du mir nichts gesagt?",
+      "Kriterium": "logik",
+      "Problem": "Nex stellt diese Frage, nachdem Sophie bereits ihre Reue ausgedrückt hat (Zeile 12). Das wirkt redundant.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Und ich dachte, ich kriege was zu tratschen.",
+      "Kriterium": "figuren",
+      "Problem": "Leas Kommentar ist wieder unnötig und unterstreicht ihr Klatschverhalten, ohne einen Mehrwert für die Geschichte zu bieten. Es wirkt wie eine stereotype Darstellung.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Okay, okay, beruhigt euch alle.",
+      "Kriterium": "straffheit",
+      "Problem": "Nex sagt dies, obwohl niemand sich gerade beruhigt. Es ist ein unnötiger Kommentar, der die Handlung nicht vorantreibt.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Sophie, ich glaube dir.",
+      "Kriterium": "logik",
+      "Problem": "Nex glaubt Sophie, ohne weitere Erklärung oder Beweise. Das ist unlogisch und untergräbt die Glaubwürdigkeit der Geschichte.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Und ich dachte, ich kriege was richtig Fettes zu tratschen.",
+      "Kriterium": "figuren",
+      "Problem": "Wiederholt Lea's Klatschverhalten ohne Mehrwert. Stereotyp und ablenkend.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat Nex' Designs für einen Wettbewerb geklaut und eingereicht.",
+     "wer_ist_verantwortlich": "Sophie, mit Beteiligung von Max (unklar in welcher Form).",
+     "motiv": "unklar. Sophie gibt keine Erklärung ab.",
+     "wendung": "Sophie hat die Designs gestohlen und eingereicht, ohne Nex zu sagen, was Nex überrascht.",
+     "offene_fragen": [
+      "Warum hat Sophie die Designs gestohlen?",
+      "Welche Rolle spielt Max bei der Sache?",
+      "Was genau wird Nex jetzt tun?"
+     ]
+    },
+    "zusammenfassung": "Nex entdeckt, dass ihre Designs von Sophie geklaut wurden, die sie für einen Wettbewerb eingereicht hat. Nach anfänglichem Zorn und Verwirrung glaubt Nex Sophie und will das Problem mit Max klären, der offenbar in die Angelegenheit verwickelt ist. Die Geschichte endet mit der Frage, was Nex als nächstes tun wird.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger holprig zu gestalten. Lass Nex die Situation ruhiger ansprechen.",
+     "Zeile 3 & 13 & 24: Streiche Leas Klatschkommentare. Sie tragen nichts zur Handlung bei und wirken aufgesetzt.",
+     "Zeile 6: Lösche diesen Satz komplett. Er ist unklar und lenkt ab.",
+     "Zeile 11: Entferne die Frage, da sie redundant ist. Nex' Vertrauen in Sophie sollte sich aus der vorherigen Reue ergeben.",
+     "Zeile 22: Füge eine kurze Begründung hinzu, warum Nex Sophie glaubt. Zum Beispiel: 'Sophie, ich sehe, dass du wirklich leidest. Ich glaube dir.'",
+     "Zeile 17: Ersetze 'Bruder, das ist richtig übel gelaufen' durch etwas, das Kiki's sarkastischen Ton besser widerspiegelt, z.B. 'Na, das ist ja mal ein Spaß.'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 605.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.78",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.02",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“, „und ich dachte“",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“, „und ich dachte“"
+  ],
+  "code_fehler": [
+   "zu kurz: 203 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Und ich dachte, ich kriege was zu tratschen.“ / „Und ich dachte, ich kriege was richtig Fettes zu tratschen.“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist ja“, „und ich dachte“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Sophie, was soll der Mist?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog zwischen Nex und Sophie ist zu aggressiv und es fehlt eine Erklärung von Sophie.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Tut mir leid, Sophie. Ich hätte dir vertrauen sollen.",
+    "kriterium": "logik",
+    "problem": "Nex entschuldigt sich bei Sophie, obwohl sie noch nicht erklärt hat, warum sie die Designs eingereicht hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Und warum hast du es mir nicht einfach gesagt?",
+    "kriterium": "konflikt",
+    "problem": "Die Frage nach dem Warum von Sophie fehlt und der Konflikt zwischen Nex und Sophie bleibt ungelöst.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Meine Designs beim Wettbewerb?",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist holprig und unnatürlich. Nex schreit 'Was soll der Mist?' und fragt dann direkt nach den Designs. Das wirkt unorganisch.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Alter, Sophie hat dich echt abserviert!",
+    "Kriterium": "dialog",
+    "Problem": "Slang wirkt aufgesetzt und passt nicht zum Ton der Geschichte. Lea's Kommentar ist unnötig und lenkt ab.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Beschützen? Du Diebin!",
+    "Kriterium": "dialog",
+    "Problem": "Der Satz ist unklar und ergibt keinen Sinn. Es ist nicht klar, wer wen beschützen soll und warum Lea Sophie als Diebin bezeichnet.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Warum hast du mir nichts gesagt?",
+    "Kriterium": "logik",
+    "Problem": "Nex stellt diese Frage, nachdem Sophie bereits ihre Reue ausgedrückt hat (Zeile 12). Das wirkt redundant.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Und ich dachte, ich kriege was zu tratschen.",
+    "Kriterium": "figuren",
+    "Problem": "Leas Kommentar ist wieder unnötig und unterstreicht ihr Klatschverhalten, ohne einen Mehrwert für die Geschichte zu bieten. Es wirkt wie eine stereotype Darstellung.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Okay, okay, beruhigt euch alle.",
+    "Kriterium": "straffheit",
+    "Problem": "Nex sagt dies, obwohl niemand sich gerade beruhigt. Es ist ein unnötiger Kommentar, der die Handlung nicht vorantreibt.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Sophie, ich glaube dir.",
+    "Kriterium": "logik",
+    "Problem": "Nex glaubt Sophie, ohne weitere Erklärung oder Beweise. Das ist unlogisch und untergräbt die Glaubwürdigkeit der Geschichte.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Und ich dachte, ich kriege was richtig Fettes zu tratschen.",
+    "Kriterium": "figuren",
+    "Problem": "Wiederholt Lea's Klatschverhalten ohne Mehrwert. Stereotyp und ablenkend.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sophie hat Nex' Designs für einen Wettbewerb geklaut und eingereicht.",
+   "wer_ist_verantwortlich": "Sophie, mit Beteiligung von Max (unklar in welcher Form).",
+   "motiv": "unklar. Sophie gibt keine Erklärung ab.",
+   "wendung": "Sophie hat die Designs gestohlen und eingereicht, ohne Nex zu sagen, was Nex überrascht.",
+   "offene_fragen": [
+    "Warum hat Sophie die Designs gestohlen?",
+    "Welche Rolle spielt Max bei der Sache?",
+    "Was genau wird Nex jetzt tun?"
+   ]
+  },
+  "zusammenfassung": "Nex entdeckt, dass ihre Designs von Sophie geklaut wurden, die sie für einen Wettbewerb eingereicht hat. Nach anfänglichem Zorn und Verwirrung glaubt Nex Sophie und will das Problem mit Max klären, der offenbar in die Angelegenheit verwickelt ist. Die Geschichte endet mit der Frage, was Nex als nächstes tun wird.",
+  "anweisungen": [
+   "In Zeile 5: Nex sollte Sophie eine Chance geben, sich zu erklären, bevor er sie angreift.",
+   "In Zeile 12: Nex sollte erst nach einer Erklärung von Sophie fragen, bevor er sich entschuldigt.",
+   "In Zeile 19: Sophie sollte ihre Erklärung geben, warum sie die Designs eingereicht hat, um den Konflikt zwischen ihr und Nex zu lösen.",
+   "Fügen Sie eine Szene ein, in der Max seine Rolle in der Geschichte erklärt, um die offenen Fragen zu beantworten.",
+   "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger holprig zu gestalten. Lass Nex die Situation ruhiger ansprechen.",
+   "Zeile 3 & 13 & 24: Streiche Leas Klatschkommentare. Sie tragen nichts zur Handlung bei und wirken aufgesetzt.",
+   "Zeile 6: Lösche diesen Satz komplett. Er ist unklar und lenkt ab.",
+   "Zeile 11: Entferne die Frage, da sie redundant ist. Nex' Vertrauen in Sophie sollte sich aus der vorherigen Reue ergeben.",
+   "Zeile 22: Füge eine kurze Begründung hinzu, warum Nex Sophie glaubt. Zum Beispiel: 'Sophie, ich sehe, dass du wirklich leidest. Ich glaube dir.'",
+   "Zeile 17: Ersetze 'Bruder, das ist richtig übel gelaufen' durch etwas, das Kiki's sarkastischen Ton besser widerspiegelt, z.B. 'Na, das ist ja mal ein Spaß.'"
+  ]
+ },
+ "werkstatt_lauf": "30"
+}

@@ -1,0 +1,692 @@
+{
+ "saetze": [
+  "Sophie hat was getan, das uns alle schockiert hat...",
+  "Wallah, Sophie, was soll der Scheiß? Warum hast du meine Hausaufgaben in den Chat gestellt?",
+  "Hilfe? Oder willst du dich wichtigmachen, Sophie?",
+  "Nex, du warst letztens nicht da, oder?",
+  "Das geht dich nichts an, Mia!",
+  "Sophie, du bist doch immer die Perfekte, oder?",
+  "Sophie, sag die Wahrheit. Es ist okay.",
+  "Warum hast du nicht einfach mit mir geredet?",
+  "Ich bin sauer, aber nicht auf dich. Auf mich. Ich muss meine Fehlzeiten in den Griff bekommen.",
+  "...",
+  "Du hast meine Noten ruiniert, Digga! Wer weiß, ob die Lehrer das glauben?",
+  "Typisch Sophie, immer die Heldin spielen.",
+  "Jonas, halt die Klappe. Es geht hier nicht um dich.",
+  "Ach, jetzt bin ich der Böse? Ich hab doch gar nichts gemacht!",
+  "Nein, aber du genießt es, oder?",
+  "Ich genieße gar nichts. Ich sag nur, wie es ist.",
+  "Sophie, warum hast du nicht einfach Nex gefragt?",
+  "Und du hast einfach entschieden, was das Beste für mich ist?",
+  "Das ist ja richtig rührend hier.",
+  "Jonas, verschwind einfach.",
+  "Okay, okay. Ich geh ja schon.",
+  "Sophie, ich... ich weiß nicht, was ich sagen soll.",
+  "Nex, du musst mit den Lehrern reden. Sofort.",
+  "Du hast recht. Ich mach das. Danke, Mia.",
+  "Manchmal verstecken sich die größten Wahrheiten in den geheimen Motiven. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "frech",
+  "neutral",
+  "wuetend",
+  "frech",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "frech",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Verrat",
+  "Wahrheit",
+  "Schutz",
+  "Schule",
+  "Gruppenchat",
+  "Geheimnis",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Verrat",
+  "#Wahrheit",
+  "#Schule",
+  "#Geheimnis",
+  "#Entschuldigung",
+  "#NEXUS",
+  "#Storytime"
+ ],
+ "titel": "Sophie, die heimliche Heldin",
+ "stimmung": "emotional",
+ "beschreibung": "Nex ist sauer auf Sophie, weil sie heimlich ihre Hausaufgaben in den Gruppenchat gestellt hat. Doch die Wahrheit ist überraschend und emotional.",
+ "pruef_fehler": [],
+ "woerter": 216,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "mia"
+ ],
+ "idee": "Lena entdeckt, dass ihre beste Freundin Sophie heimlich ihre Hausaufgaben in den Gruppenchat stellt, um Aufmerksamkeit zu bekommen, doch als Lena sie zur Rede stellt, stellt sich heraus, dass Sophie eigentlich nur versucht, Lena vor dem Rauswurf aus der Gruppe zu bewahren.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Sophie hat Lenas Hausaufgaben heimlich in den Gruppenchat gestellt, weil sie wusste, dass Lena sonst wegen zu vieler Fehlzeiten rausgeworfen würde. Sie wollte Lena schützen, aber die Situation ist ihr entglitten.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Sophie zur Rede stellen, weil sie sich verraten fühlt.\n- Jonas: Will die Situation ausnutzen, um Sophie zu demütigen und sich selbst wichtig zu machen.\n- Mia: Will die Wahrheit sagen, auch wenn es unangenehm ist, weil sie das Drama beenden will.\n\nHOOK: \"Sophie hat was getan, das uns alle schockiert hat...\"\n\nKONFLIKT: Nex will Sophie zur Rede stellen, weil sie sich verraten fühlt. Sophie will nicht, dass Nex rausgeworfen wird, aber sie hat Angst, die Wahrheit zu sagen.\n\nHINWEISE:\n- Jonas: \"Sophie, du bist doch immer die Perfekte, oder?\"\n- Mia: \"Lena, du warst letztens nicht da, oder?\"\n\nFALSCHE_FAEHRTE: Jonas, weil er die Situation ausnutzt und sophie demütigt, als wäre er selbst das Opfer.\n\nESKALATION: Nex konfrontiert Sophie öffentlich im Gruppenchat, Jonas stachelt die anderen auf, und Sophie wird immer defensiver.\n\nWENDUNG: Sophie gesteht, dass sie Lenas Hausaufgaben gestellt hat, um sie vor dem Rauswurf zu bewahren.\n\nAUFLOESUNG: Sophie: \"Ich wusste, dass du rausgeworfen wirst, wenn du noch eine Aufgabe verpasst. Ich wollte dich nur beschützen.\"\n\nENDE: Nex entschuldigt sich bei Sophie und verspricht, ihre Fehlzeiten in den Griff zu bekommen. Jonas ist still, aber man sieht, dass er sich schämt.\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 2269.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 340.4,
+  "plan_s": 443.7,
+  "dialog_s": 672.4,
+  "lektorat_s": 432.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "4cd71a93b6",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „warum hast du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Das geht dich nichts an, Mia!",
+     "kriterium": "dialog",
+     "problem": "Nex' Antwort auf Mia ist unhöflich und unnötig, da Mia nur versucht, die Wahrheit herauszufinden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Typisch Sophie, immer die Heldin spielen.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Kommentar ist unfair gegenüber Sophie und zeigt ihn in einem negativen Licht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Und du hast einfach entschieden, was das Beste für mich ist?",
+     "kriterium": "logik",
+     "problem": "Nex' Aussage ist unlogisch, da Sophie ihm helfen wollte.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat Nex' Hausaufgaben in den Chat gestellt.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Sophie hat Nex' Hausaufgaben in den Chat gestellt, was Nex wütend macht. Mia versucht, die Wahrheit herauszufinden, während Jonas freche Kommentare abgibt. Nex ist traurig und enttäuscht, aber am Ende verspricht er, mit den Lehrern zu sprechen.",
+   "anweisungen": [
+    "Entscheide Sophies Motiv klarer.",
+    "Mache Jonas' Kommentare weniger unhöflich und unfair.",
+    "Kläre Nex' Antwort auf Mia auf, um höflicher zu sein.",
+    "Entferne unnötige Konflikte, um die Geschichte straffer zu gestalten.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 385.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 3.56,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „warum hast du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wallah, Sophie, was soll der Scheiß?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Wallah' und 'Scheiß' in einem Satz wirken erzwungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Hilfe? Oder willst du dich wichtigmachen, Sophie?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und wirkt wie eine billige, stereotype Darstellung eines frechen Teenagers. Der Ton ist zu aggressiv und unpassend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Das geht dich nichts an, Mia!",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt unmotiviert und widerspricht seinem Charakter als loyal und mit großem Herzen. Warum reagiert er so aggressiv auf Mias Frage?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Typisch Sophie, immer die Heldin spielen.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Er ist eher ein billiger Spruch als ein Charakterzug.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Ach, jetzt bin ich der Böse?",
+     "kriterium": "dialog",
+     "problem": "Jonas' Reaktion ist übertrieben und unlogisch. Er reagiert defensiv auf eine Aussage, die ihn gar nicht direkt angreift.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Das ist ja richtig rührend hier.",
+     "kriterium": "dialog",
+     "problem": "Der Kommentar ist sarkastisch und unpassend. Er unterbricht den emotionalen Fluss der Szene und wirkt distanziert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Sophie, ich... ich weiß nicht, was ich sagen soll.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist schwach und uninspiriert. Nex' Reaktion ist zu passiv und zeigt wenig Emotion.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Manchmal verstecken sich die größten Wahrheiten in den geheimen Motiven.",
+     "kriterium": "ende",
+     "problem": "Die Erzählerzeile ist ein billiger Cliffhanger-Versuch und passt nicht zum Rest der Geschichte. Sie wirkt aufgesetzt und unpassend.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Sophie hat Nex' Hausaufgaben in den Chat gestellt.",
+    "wer_ist_verantwortlich": "Sophie",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Sophie Nex' Hausaufgaben in den Chat gestellt?",
+     "Was genau ist Nex' Problem mit Fehlzeiten?",
+     "Warum hat Sophie Nex nicht direkt gefragt?"
+    ]
+   },
+   "zusammenfassung": "Sophie hat Nex' Hausaufgaben in den Chat gestellt, was zu einem Streit führt. Nex erkennt, dass er seine Fehlzeiten in den Griff bekommen muss und dass Sophie ihn eigentlich nur schützen wollte. Mia rät Nex, mit den Lehrern zu sprechen, und Nex beschließt, dies zu tun.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Wallah, Sophie, was soll der Scheiß?' durch eine natürlichere Reaktion, die Nex' Wut zeigt, ohne Slang zu verwenden. Zum Beispiel: 'Sophie, was ist los? Warum hast du das gemacht?'",
+    "Zeile 3: Überarbeite Jonas' Kommentar, um ihn weniger stereotyp und aggressiv zu gestalten. Ersetze ihn durch einen subtileren, frechen Spruch.",
+    "Zeile 5: Entferne die Zeile oder überarbeite sie, um Nex' Reaktion zu rechtfertigen. Zeige, warum er so reagiert, oder lass die Frage von Mia unbeantwortet.",
+    "Zeile 12: Entferne den Kommentar von Jonas. Er ist unnötig und trägt nicht zur Geschichte bei.",
+    "Zeile 19: Entferne Jonas' sarkastischen Kommentar. Er unterbricht den emotionalen Fluss der Szene.",
+    "Zeile 22: Gib Nex einen stärkeren, emotionaleren Dialog. Lass ihn seine Gefühle deutlicher ausdrücken.",
+    "Zeile 25: Entferne die Erzählerzeile. Sie ist ein billiger Cliffhanger und passt nicht zur Geschichte. Konzentriere dich stattdessen darauf, Nex' Entscheidung, mit den Lehrern zu sprechen, zu betonen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 597.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 4.5,
+   "konflikt": 5.5,
+   "dialog": 4.0,
+   "wendung": 2.5,
+   "ende": 4.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.27,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „warum hast du“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Das geht dich nichts an, Mia!",
+      "kriterium": "dialog",
+      "problem": "Nex' Antwort auf Mia ist unhöflich und unnötig, da Mia nur versucht, die Wahrheit herauszufinden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Typisch Sophie, immer die Heldin spielen.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Kommentar ist unfair gegenüber Sophie und zeigt ihn in einem negativen Licht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Und du hast einfach entschieden, was das Beste für mich ist?",
+      "kriterium": "logik",
+      "problem": "Nex' Aussage ist unlogisch, da Sophie ihm helfen wollte.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat Nex' Hausaufgaben in den Chat gestellt.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Sophie hat Nex' Hausaufgaben in den Chat gestellt, was Nex wütend macht. Mia versucht, die Wahrheit herauszufinden, während Jonas freche Kommentare abgibt. Nex ist traurig und enttäuscht, aber am Ende verspricht er, mit den Lehrern zu sprechen.",
+    "anweisungen": [
+     "Entscheide Sophies Motiv klarer.",
+     "Mache Jonas' Kommentare weniger unhöflich und unfair.",
+     "Kläre Nex' Antwort auf Mia auf, um höflicher zu sein.",
+     "Entferne unnötige Konflikte, um die Geschichte straffer zu gestalten.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 385.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 3.56,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „warum hast du“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Wallah, Sophie, was soll der Scheiß?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Wallah' und 'Scheiß' in einem Satz wirken erzwungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Hilfe? Oder willst du dich wichtigmachen, Sophie?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und wirkt wie eine billige, stereotype Darstellung eines frechen Teenagers. Der Ton ist zu aggressiv und unpassend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Das geht dich nichts an, Mia!",
+      "kriterium": "figuren",
+      "problem": "Nex' Reaktion wirkt unmotiviert und widerspricht seinem Charakter als loyal und mit großem Herzen. Warum reagiert er so aggressiv auf Mias Frage?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Typisch Sophie, immer die Heldin spielen.",
+      "kriterium": "dialog",
+      "problem": "Der Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Er ist eher ein billiger Spruch als ein Charakterzug.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Ach, jetzt bin ich der Böse?",
+      "kriterium": "dialog",
+      "problem": "Jonas' Reaktion ist übertrieben und unlogisch. Er reagiert defensiv auf eine Aussage, die ihn gar nicht direkt angreift.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Das ist ja richtig rührend hier.",
+      "kriterium": "dialog",
+      "problem": "Der Kommentar ist sarkastisch und unpassend. Er unterbricht den emotionalen Fluss der Szene und wirkt distanziert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Sophie, ich... ich weiß nicht, was ich sagen soll.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist schwach und uninspiriert. Nex' Reaktion ist zu passiv und zeigt wenig Emotion.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Manchmal verstecken sich die größten Wahrheiten in den geheimen Motiven.",
+      "kriterium": "ende",
+      "problem": "Die Erzählerzeile ist ein billiger Cliffhanger-Versuch und passt nicht zum Rest der Geschichte. Sie wirkt aufgesetzt und unpassend.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Sophie hat Nex' Hausaufgaben in den Chat gestellt.",
+     "wer_ist_verantwortlich": "Sophie",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Sophie Nex' Hausaufgaben in den Chat gestellt?",
+      "Was genau ist Nex' Problem mit Fehlzeiten?",
+      "Warum hat Sophie Nex nicht direkt gefragt?"
+     ]
+    },
+    "zusammenfassung": "Sophie hat Nex' Hausaufgaben in den Chat gestellt, was zu einem Streit führt. Nex erkennt, dass er seine Fehlzeiten in den Griff bekommen muss und dass Sophie ihn eigentlich nur schützen wollte. Mia rät Nex, mit den Lehrern zu sprechen, und Nex beschließt, dies zu tun.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Wallah, Sophie, was soll der Scheiß?' durch eine natürlichere Reaktion, die Nex' Wut zeigt, ohne Slang zu verwenden. Zum Beispiel: 'Sophie, was ist los? Warum hast du das gemacht?'",
+     "Zeile 3: Überarbeite Jonas' Kommentar, um ihn weniger stereotyp und aggressiv zu gestalten. Ersetze ihn durch einen subtileren, frechen Spruch.",
+     "Zeile 5: Entferne die Zeile oder überarbeite sie, um Nex' Reaktion zu rechtfertigen. Zeige, warum er so reagiert, oder lass die Frage von Mia unbeantwortet.",
+     "Zeile 12: Entferne den Kommentar von Jonas. Er ist unnötig und trägt nicht zur Geschichte bei.",
+     "Zeile 19: Entferne Jonas' sarkastischen Kommentar. Er unterbricht den emotionalen Fluss der Szene.",
+     "Zeile 22: Gib Nex einen stärkeren, emotionaleren Dialog. Lass ihn seine Gefühle deutlicher ausdrücken.",
+     "Zeile 25: Entferne die Erzählerzeile. Sie ist ein billiger Cliffhanger und passt nicht zur Geschichte. Konzentriere dich stattdessen darauf, Nex' Entscheidung, mit den Lehrern zu sprechen, zu betonen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 597.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.56",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „warum hast du“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Das geht dich nichts an, Mia!",
+    "kriterium": "dialog",
+    "problem": "Nex' Antwort auf Mia ist unhöflich und unnötig, da Mia nur versucht, die Wahrheit herauszufinden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Typisch Sophie, immer die Heldin spielen.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Kommentar ist unfair gegenüber Sophie und zeigt ihn in einem negativen Licht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Und du hast einfach entschieden, was das Beste für mich ist?",
+    "kriterium": "logik",
+    "problem": "Nex' Aussage ist unlogisch, da Sophie ihm helfen wollte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Wallah, Sophie, was soll der Scheiß?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Wallah' und 'Scheiß' in einem Satz wirken erzwungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Hilfe? Oder willst du dich wichtigmachen, Sophie?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist unnatürlich und wirkt wie eine billige, stereotype Darstellung eines frechen Teenagers. Der Ton ist zu aggressiv und unpassend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Das geht dich nichts an, Mia!",
+    "kriterium": "figuren",
+    "problem": "Nex' Reaktion wirkt unmotiviert und widerspricht seinem Charakter als loyal und mit großem Herzen. Warum reagiert er so aggressiv auf Mias Frage?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Typisch Sophie, immer die Heldin spielen.",
+    "kriterium": "dialog",
+    "problem": "Der Kommentar ist klischeehaft und trägt nicht zur Geschichte bei. Er ist eher ein billiger Spruch als ein Charakterzug.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Ach, jetzt bin ich der Böse?",
+    "kriterium": "dialog",
+    "problem": "Jonas' Reaktion ist übertrieben und unlogisch. Er reagiert defensiv auf eine Aussage, die ihn gar nicht direkt angreift.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Das ist ja richtig rührend hier.",
+    "kriterium": "dialog",
+    "problem": "Der Kommentar ist sarkastisch und unpassend. Er unterbricht den emotionalen Fluss der Szene und wirkt distanziert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Sophie, ich... ich weiß nicht, was ich sagen soll.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist schwach und uninspiriert. Nex' Reaktion ist zu passiv und zeigt wenig Emotion.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Manchmal verstecken sich die größten Wahrheiten in den geheimen Motiven.",
+    "kriterium": "ende",
+    "problem": "Die Erzählerzeile ist ein billiger Cliffhanger-Versuch und passt nicht zum Rest der Geschichte. Sie wirkt aufgesetzt und unpassend.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Sophie hat Nex' Hausaufgaben in den Chat gestellt.",
+   "wer_ist_verantwortlich": "Sophie",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Sophie Nex' Hausaufgaben in den Chat gestellt?",
+    "Was genau ist Nex' Problem mit Fehlzeiten?",
+    "Warum hat Sophie Nex nicht direkt gefragt?"
+   ]
+  },
+  "zusammenfassung": "Sophie hat Nex' Hausaufgaben in den Chat gestellt, was zu einem Streit führt. Nex erkennt, dass er seine Fehlzeiten in den Griff bekommen muss und dass Sophie ihn eigentlich nur schützen wollte. Mia rät Nex, mit den Lehrern zu sprechen, und Nex beschließt, dies zu tun.",
+  "anweisungen": [
+   "Entscheide Sophies Motiv klarer.",
+   "Mache Jonas' Kommentare weniger unhöflich und unfair.",
+   "Kläre Nex' Antwort auf Mia auf, um höflicher zu sein.",
+   "Entferne unnötige Konflikte, um die Geschichte straffer zu gestalten.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+   "Zeile 2: Ersetze 'Wallah, Sophie, was soll der Scheiß?' durch eine natürlichere Reaktion, die Nex' Wut zeigt, ohne Slang zu verwenden. Zum Beispiel: 'Sophie, was ist los? Warum hast du das gemacht?'",
+   "Zeile 3: Überarbeite Jonas' Kommentar, um ihn weniger stereotyp und aggressiv zu gestalten. Ersetze ihn durch einen subtileren, frechen Spruch.",
+   "Zeile 5: Entferne die Zeile oder überarbeite sie, um Nex' Reaktion zu rechtfertigen. Zeige, warum er so reagiert, oder lass die Frage von Mia unbeantwortet.",
+   "Zeile 12: Entferne den Kommentar von Jonas. Er ist unnötig und trägt nicht zur Geschichte bei.",
+   "Zeile 19: Entferne Jonas' sarkastischen Kommentar. Er unterbricht den emotionalen Fluss der Szene.",
+   "Zeile 22: Gib Nex einen stärkeren, emotionaleren Dialog. Lass ihn seine Gefühle deutlicher ausdrücken.",
+   "Zeile 25: Entferne die Erzählerzeile. Sie ist ein billiger Cliffhanger und passt nicht zur Geschichte. Konzentriere dich stattdessen darauf, Nex' Entscheidung, mit den Lehrern zu sprechen, zu betonen."
+  ]
+ },
+ "werkstatt_lauf": "30"
+}

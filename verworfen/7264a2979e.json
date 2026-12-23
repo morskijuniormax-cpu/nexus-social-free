@@ -1,0 +1,899 @@
+{
+ "saetze": [
+  "Lena, dein Fahrradschloss hat Besuch.",
+  "Digga, was ist das denn? Wieder so'n Zettel?",
+  "Jeden Morgen was Neues. Das ist nicht normal.",
+  "Vielleicht ist das ein Liebesbrief, Lena.",
+  "Alter, hör auf mit dem Quatsch. Die Botschaften führen irgendwohin.",
+  "Ich schwöre, das ist langweilig. Aber wenn ihr unbedingt spielen wollt...",
+  "Sie führen zum alten Kunstzimmer. Frau Becker hat immer von gefährlichen Menschen in der Kunstwelt gesprochen.",
+  "Und jetzt ist sie verschwunden. Das ist kein Zufall.",
+  "Mein Vater ist Kunsthändler. Vielleicht hat er was damit zu tun.",
+  "Warum sagst du das erst jetzt?",
+  "Ich dachte nicht, dass es wichtig ist.",
+  "Hier, die letzte Botschaft zeigt auf den Schrank.",
+  "Oh mein Gott, da sind Gemälde! Die sehen wertvoll aus.",
+  "Das sind echt teure Stücke. Die gehören meinem Vater.",
+  "Dein Vater? Der Kunsthändler?",
+  "Wallah, ja. Aber woher wisst ihr das?",
+  "Frau Becker hat immer von gefährlichen Menschen in der Kunstwelt gesprochen.",
+  "Vielleicht sollten wir die Polizei rufen.",
+  "Oder ich poste die Story online! Ich will nicht, dass uns noch was passiert.",
+  "Lea, das ist keine Story! Das ist ernst!",
+  "Mein Vater ist kein Verbrecher! Das kann nicht sein.",
+  "Aber die Kunstwerke... die sind doch Beweis genug, oder?",
+  "Wir müssen Frau Beckers Tagebuch finden. Vielleicht hat sie alles aufgeschrieben.",
+  "Im Lehrerzimmer, in ihrem Schreibtisch. Aber wir müssen schnell sein.",
+  "Und wenn wir erwischt werden? Das ist Hausfriedensbruch!",
+  "Lea, du bist doch sonst nicht so ängstlich. Was ist los?",
+  "Ich will nicht enden wie Frau Becker. Das ist alles.",
+  "Ich kann nicht glauben, dass mein Vater etwas mit ihrem Verschwinden zu tun hat.",
+  "Die Beweise sind da. Wir müssen handeln.",
+  "Okay, ich helfe euch. Aber wir müssen vorsichtig sein.",
+  "Ich hoffe, wir tun das Richtige.",
+  "Wir müssen die Kunstwerke der Polizei geben und meinen Vater stoppen.",
+  "Ich hoffe, Frau Becker geht es gut.",
+  "Ich auch.",
+  "Was würdet ihr tun, wenn ihr in so einer Situation wärt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "lea",
+  "nex",
+  "jonas",
+  "lea",
+  "nex",
+  "jonas",
+  "lea",
+  "nex",
+  "lea",
+  "jonas",
+  "nex",
+  "jonas",
+  "lea",
+  "nex",
+  "lea",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "frech",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Kunstwerke",
+  "Jonas",
+  "Frau Becker",
+  "gefährliche Menschen",
+  "Polizei",
+  "Angst",
+  "versteckt"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Geheimnis",
+  "#Kunst",
+  "#Schule",
+  "#Freundschaft",
+  "#Gefahr",
+  "#Spannung",
+  "#Abenteuer"
+ ],
+ "titel": "Lenas mysteriöse Kunst-Spur",
+ "stimmung": "spannung",
+ "beschreibung": "Nex, Jonas und Lea entdecken mysteriöse Botschaften, die sie zu versteckten Kunstwerken führen. Sie finden heraus, dass Frau Beckers Verschwinden mit Jonas' Vater zusammenhängt.",
+ "pruef_fehler": [],
+ "woerter": 314,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "lea"
+ ],
+ "idee": "Lena findet jeden Morgen eine mysteriöse Botschaft an ihrem Fahrradschloss, die sie zu einem versteckten Ort in der Schule führt, wo sie schließlich entdeckt, dass ihre verschwundene Lehrerin geheime Kunstwerke versteckt hat.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Frau Becker, die verschwundene Lehrerin, hat die Kunstwerke versteckt, um sie vor Jonas' Vater, einem skrupellosen Kunsthändler, zu schützen, der sie illegal verkaufen wollte.\n\nMOTIVE:\n- Nex: Will herausfinden, was mit Frau Becker passiert ist und die Kunstwerke beschützen.\n- Jonas: Will die Kunstwerke finden, um seinen Vater zu beeindrucken und profitieren zu können.\n- Lea: Will als Erste die heiße Story verbreiten und berühmt werden.\n\nHOOK: \"Lena, dein Fahrradschloss hat Besuch.\"\n\nKONFLIKT: Nex will die Wahrheit über Frau Becker herausfinden und die Kunstwerke beschützen, während Jonas sie für sich beanspruchen will und Lea die Geschichte an die Öffentlichkeit bringen möchte.\n\nHINWEISE:\n1. Jonas erwähnt beiläufig, dass sein Vater Kunsthändler ist.\n2. Lea erwähnt, dass Frau Becker immer von \"gefährlichen Menschen\" in der Kunstwelt sprach.\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Lea, weil sie immer Klatsch verbreitet und die Geschichte ausnutzen könnte.\n\nESKALATION: Nex und Jonas folgen den Hinweisen und entdecken die versteckten Kunstwerke im leerstehenden Klassenzimmer. Lea filmt alles und droht, die Story zu posten.\n\nWENDUNG: Nex findet Frau Beckers Tagebuch, das enthüllt, dass Jonas' Vater hinter ihrem Verschwinden steckt.\n\nAUFLOESUNG: \"Frau Becker hat die Kunstwerke versteckt, um sie vor meinem Vater zu schützen. Er wollte sie illegal verkaufen.\" (Jonas)\n\nENDE: Nex überredet Jonas, die Kunstwerke der Polizei zu geben und seinen Vater zu stoppen. Lea entscheidet sich, die Story nicht zu posten, um Nex zu helfen.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, klassenzimmer",
+ "id": "7264a2979e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 5,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 5,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „frau becker hat“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „frau becker hat“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Das sind wertvolle Kunstwerke! Die gehören meinem Vater.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Jonas weiß, dass die Kunstwerke seinem Vater gehören.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Frau Becker hat immer von gefährlichen Menschen in der Kunstwelt gesprochen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Lea und Nex wissen, dass Frau Beckers Verschwinden mit den Kunstwerken zusammenhängt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 29,
+     "zitat": "Frau Becker hat die Kunstwerke versteckt, um sie vor meinem Vater zu schützen. Er wollte sie illegal verkaufen.",
+     "kriterium": "wendung",
+     "problem": "Diese Information kommt plötzlich und ohne Vorwarnung, was die Geschichte weniger überraschend macht.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena und ihre Freunde haben Kunstwerke entdeckt und verdächtigen Jonas' Vater, etwas mit dem Verschwinden von Frau Becker zu tun zu haben.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Botschaften an Lenas Fahrradschloss hinterlassen?",
+     "Was hat Jonas' Vater mit dem Verschwinden von Frau Becker zu tun?"
+    ]
+   },
+   "zusammenfassung": "Lena findet mysteriöse Botschaften an ihrem Fahrradschloss, die sie und ihre Freunde zu einem versteckten Raum voller wertvoller Kunstwerke führen. Sie verdächtigen Jonas' Vater, einen Kunsthändler, und versuchen, Beweise zu finden, dass er etwas mit dem Verschwinden ihrer Lehrerin Frau Becker zu tun hat.",
+   "anweisungen": [
+    "Klarstellen, wie Jonas weiß, dass die Kunstwerke seinem Vater gehören.",
+    "Erklären, warum Lena und ihre Freunde glauben, dass Frau Beckers Verschwinden mit den Kunstwerken zusammenhängt.",
+    "Die Information über Jonas' Vater und Frau Beckers Motiv früher einbauen, um die Geschichte überraschender zu machen.",
+    "Mehr Konflikte zwischen den Figuren einbauen, um die Geschichte packender zu gestalten.",
+    "Den Dialog an einigen Stellen anpassen, um ihn natürlicher klingen zu lassen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 411.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.95,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „frau becker hat“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „frau becker hat“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was ist das denn?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Vielleicht hat sich jemand in dich verknallt, Lena.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Oder ich poste die Story online! Ich werde berühmt!",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion ist unrealistisch und widerspricht ihrer vorherigen Nervosität. Sie wirkt hier platt und stereotyp.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Das ist doch verrückt! Mein Vater ist kein Verbrecher!",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Reaktion ist zu schwach angesichts der Beweislage. Es fehlt an innerem Konflikt und emotionaler Tiefe.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 29,
+     "Zitat": "Frau Becker hat die Kunstwerke versteckt, um sie vor meinem Vater zu schützen.",
+     "kriterium": "logik",
+     "problem": "Die Erzähler-Offenbarung am Ende kommt zu spät und löst den Konflikt zu einfach. Die Informationen hätten früher eingebaut werden müssen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung des Konflikts und endet mit einer generischen Frage an die Zuschauer.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Fahrradschloss mit Botschaften führt zu versteckten Kunstwerken und dem Verschwinden von Frau Becker.",
+    "wer_ist_verantwortlich": "Jonas' Vater ist für den illegalen Kunsthandel verantwortlich und möglicherweise für Frau Beckers Verschwinden.",
+    "motiv": "Jonas' Vater will die Kunstwerke illegal verkaufen. Frau Becker wollte sie schützen.",
+    "wendung": "Die Kunstwerke gehören Jonas' Vater, was die Situation persönlich und kompliziert macht.",
+    "offene_fragen": [
+     "Was ist mit Frau Becker passiert?",
+     "Wie genau ist Jonas' Vater in den Kunsthandel verwickelt?",
+     "Warum hat Frau Becker die Kunstwerke versteckt und nicht die Polizei gerufen?"
+    ]
+   },
+   "zusammenfassung": "Ein Fahrradschloss mit Botschaften führt Nex, Jonas und Lea zu einem versteckten Kunstzimmer. Dort entdecken sie wertvolle Gemälde, die Jonas' Vater besitzt und offenbar illegal verkaufen wollte. Die Freunde beschließen, Beweise zu sammeln, um Jonas' Vater zu überführen, nachdem ihre Lehrerin Frau Becker spurlos verschwunden ist.",
+   "anweisungen": [
+    "Zeile 4: Ersetze den klischeehaften Dialog durch eine realistischere Reaktion auf die Botschaften.",
+    "Zeile 17: Überarbeite Leas Reaktion, um sie glaubwürdiger zu machen. Vielleicht könnte sie aus Angst handeln, anstatt nach Ruhm zu streben.",
+    "Zeile 22: Gib Jonas eine stärkere, emotionalere Reaktion auf die Enthüllung über seinen Vater. Zeige seinen inneren Konflikt.",
+    "Zeile 29: Integriere die Information über Frau Beckers Motivation und die Gefahr durch Jonas' Vater früher in die Geschichte, z.B. durch eine frühere Botschaft oder ein Gespräch.",
+    "Zeile 30: Ersetze die Frage an die Zuschauer durch eine kurze, prägnante Auflösung oder einen Cliffhanger, der die Zuschauer neugierig auf die Fortsetzung macht.",
+    "Gesamt: Überdenke die gesamte Struktur der Geschichte, um einen stärkeren Konflikt und eine befriedigendere Auflösung zu schaffen. Die Enthüllung über Jonas' Vater sollte nicht so plötzlich kommen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 616.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ich dachte nicht, dass es wichtig ist.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort klingt unglaubwürdig, da er die Informationen zurückhält, die für die anderen relevant sind.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Mein Vater ist kein Verbrecher! Das kann nicht sein.",
+     "kriterium": "logik",
+     "problem": "Jonas' Aussage ist unlogisch, da er die Möglichkeit nicht in Betracht zieht, dass sein Vater doch in die Sache verwickelt sein könnte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "zitat": "Ich will nicht enden wie Frau Becker. Das ist alles.",
+     "kriterium": "figuren",
+     "problem": "Leas Angst ist plötzlich und unerwartet, es fehlt eine Erklärung dafür.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena findet Botschaften, die sie zu einem Versteck mit Kunstwerken führen, die Jonas' Vater gehören.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Botschaften hinterlassen?",
+     "Wer hat Frau Becker entführt?",
+     "Was hat Jonas' Vater mit der Sache zu tun?"
+    ]
+   },
+   "zusammenfassung": "Lena findet mysteriöse Botschaften an ihrem Fahrradschloss, die sie zu einem Versteck führen, in dem wertvolle Kunstwerke lagern. Sie vermutet, dass diese mit dem Verschwinden ihrer Lehrerin Frau Becker zusammenhängen. Jonas, ein Mitschüler, erfährt, dass die Kunstwerke seinem Vater gehören, und sie beschließen, Frau Beckers Tagebuch zu suchen, um mehr herauszufinden.",
+   "anweisungen": [
+    "Entwickle Jonas' Charakter weiter, um seine Handlungen und Entscheidungen besser zu erklären.",
+    "Erkläre, warum Lea plötzlich Angst hat und warum sie sich so sehr vor dem gleichen Schicksal wie Frau Becker fürchtet.",
+    "Gib mehr Informationen über Jonas' Vater und seine mögliche Verbindung zu Frau Beckers Verschwinden.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Kläre einige der offenen Fragen auf, um die Geschichte voranzutreiben und die Spannung aufrechtzuerhalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 420.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.95,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was ist das denn?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zum Rest des Dialogs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Vielleicht ist das ein Liebesbrief, Lena.",
+     "Kriterium": "dialog",
+     "problem": "Der Kommentar ist unpassend und lenkt von der eigentlichen Gefahr ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Aber wenn ihr unbedingt spielen wollt...",
+     "Kriterium": "figuren",
+     "problem": "Jonas' Reaktion wirkt passiv und uninteressiert, obwohl die Situation ernst ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich dachte nicht, dass es wichtig ist.",
+     "Kriterium": "logik",
+     "problem": "Diese Aussage ist unlogisch, da Jonas' Vater Kunsthändler ist und die Gemälde gefunden wurden. Es sollte ihm zumindest auffallen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Oder ich poste die Story online!",
+     "Kriterium": "figuren",
+     "problem": "Leas Reaktion ist unrealistisch und widerspricht ihrer vorherigen Nervosität. Sie würde in dieser Situation eher zögern.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Lea, du bist doch sonst nicht so ängstlich.",
+     "Kriterium": "figuren",
+     "problem": "Diese Frage ist unnötig und lenkt von der eigentlichen Gefahr ab. Es wird nicht erklärt, warum Lea plötzlich ängstlich ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "Zitat": "Wir müssen die Kunstwerke der Polizei geben und meinen Vater stoppen.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Auflösung des Konflikts und eine Erklärung für Frau Beckers Verschwinden.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 16,
+     "Zitat": "Wallah, ja.",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unpassend für die Situation.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Fahrradschloss mit Zetteln, Kunstzimmer mit Gemälden, Verschwinden von Frau Becker.",
+    "wer_ist_verantwortlich": "Unklar. Vermutlich Jonas' Vater, aber das ist nicht bewiesen.",
+    "motiv": "Unklar. Frau Beckers Motiv für die Nachrichten ist unbekannt. Jonas' Vaters Motiv ist ebenfalls unklar.",
+    "wendung": "Jonas' Vater ist Kunsthändler und die Gemälde gehören ihm.",
+    "offene_fragen": [
+     "Was ist mit Frau Becker passiert?",
+     "Warum hat Jonas' Vater die Gemälde versteckt?",
+     "Was steht in Frau Beckers Tagebuch?",
+     "Warum hat Jonas die Information über seinen Vater so spät preisgegeben?"
+    ]
+   },
+   "zusammenfassung": "Nex, Jonas und Lea entdecken verschlüsselte Nachrichten, die sie zu Frau Beckers verschwundenem Kunstzimmer führen. Dort finden sie wertvolle Gemälde, die möglicherweise mit Jonas' Vater, einem Kunsthändler, in Verbindung stehen. Die Freunde beschließen, die Polizei zu rufen und Frau Beckers Tagebuch zu suchen, um die Wahrheit herauszufinden.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+    "Zeile 4: Entferne den Kommentar von Jonas. Er lenkt ab und ist nicht hilfreich.",
+    "Zeile 6: Gib Jonas einen stärkeren Motivationsgrund, sich zu beteiligen. Er könnte z.B. neugierig sein oder Angst haben, dass sein Vater in Schwierigkeiten steckt.",
+    "Zeile 11: Überarbeite Jonas' Aussage, um sie logischer zu machen. Er könnte z.B. sagen, dass er gehofft hat, es sei ein Missverständnis.",
+    "Zeile 16: Entferne 'Wallah'. Der Slang wirkt hier deplatziert.",
+    "Zeile 19: Ändere Leas Reaktion. Sie sollte vorsichtiger sein und sich nicht voreilig entscheiden.",
+    "Zeile 26: Erkläre, warum Lea plötzlich ängstlich ist. Vielleicht hat sie eine schlimme Vorahnung oder erinnert sich an eine beängstigende Geschichte.",
+    "Zeile 32-35: Schreibe ein neues Ende, das den Konflikt auflöst und eine Erklärung für Frau Beckers Verschwinden liefert. Zeige, wie die Gruppe die Polizei einschaltet und wie Jonas mit der Situation seines Vaters umgeht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 649.6
+  }
+ ],
+ "dauer_s": 1761.1,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 145.5,
+  "plan_s": 351.7,
+  "dialog_s": 573.0,
+  "lektorat_s": 500.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 973.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.11,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Ich dachte nicht, dass es wichtig ist.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort klingt unglaubwürdig, da er die Informationen zurückhält, die für die anderen relevant sind.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Mein Vater ist kein Verbrecher! Das kann nicht sein.",
+      "kriterium": "logik",
+      "problem": "Jonas' Aussage ist unlogisch, da er die Möglichkeit nicht in Betracht zieht, dass sein Vater doch in die Sache verwickelt sein könnte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "zitat": "Ich will nicht enden wie Frau Becker. Das ist alles.",
+      "kriterium": "figuren",
+      "problem": "Leas Angst ist plötzlich und unerwartet, es fehlt eine Erklärung dafür.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena findet Botschaften, die sie zu einem Versteck mit Kunstwerken führen, die Jonas' Vater gehören.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Botschaften hinterlassen?",
+      "Wer hat Frau Becker entführt?",
+      "Was hat Jonas' Vater mit der Sache zu tun?"
+     ]
+    },
+    "zusammenfassung": "Lena findet mysteriöse Botschaften an ihrem Fahrradschloss, die sie zu einem Versteck führen, in dem wertvolle Kunstwerke lagern. Sie vermutet, dass diese mit dem Verschwinden ihrer Lehrerin Frau Becker zusammenhängen. Jonas, ein Mitschüler, erfährt, dass die Kunstwerke seinem Vater gehören, und sie beschließen, Frau Beckers Tagebuch zu suchen, um mehr herauszufinden.",
+    "anweisungen": [
+     "Entwickle Jonas' Charakter weiter, um seine Handlungen und Entscheidungen besser zu erklären.",
+     "Erkläre, warum Lea plötzlich Angst hat und warum sie sich so sehr vor dem gleichen Schicksal wie Frau Becker fürchtet.",
+     "Gib mehr Informationen über Jonas' Vater und seine mögliche Verbindung zu Frau Beckers Verschwinden.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+     "Kläre einige der offenen Fragen auf, um die Geschichte voranzutreiben und die Spannung aufrechtzuerhalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 420.6
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.95,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, was ist das denn?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zum Rest des Dialogs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Vielleicht ist das ein Liebesbrief, Lena.",
+      "Kriterium": "dialog",
+      "problem": "Der Kommentar ist unpassend und lenkt von der eigentlichen Gefahr ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Aber wenn ihr unbedingt spielen wollt...",
+      "Kriterium": "figuren",
+      "problem": "Jonas' Reaktion wirkt passiv und uninteressiert, obwohl die Situation ernst ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich dachte nicht, dass es wichtig ist.",
+      "Kriterium": "logik",
+      "problem": "Diese Aussage ist unlogisch, da Jonas' Vater Kunsthändler ist und die Gemälde gefunden wurden. Es sollte ihm zumindest auffallen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Oder ich poste die Story online!",
+      "Kriterium": "figuren",
+      "problem": "Leas Reaktion ist unrealistisch und widerspricht ihrer vorherigen Nervosität. Sie würde in dieser Situation eher zögern.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Lea, du bist doch sonst nicht so ängstlich.",
+      "Kriterium": "figuren",
+      "problem": "Diese Frage ist unnötig und lenkt von der eigentlichen Gefahr ab. Es wird nicht erklärt, warum Lea plötzlich ängstlich ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 32,
+      "Zitat": "Wir müssen die Kunstwerke der Polizei geben und meinen Vater stoppen.",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Auflösung des Konflikts und eine Erklärung für Frau Beckers Verschwinden.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 16,
+      "Zitat": "Wallah, ja.",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt aufgesetzt und unpassend für die Situation.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Fahrradschloss mit Zetteln, Kunstzimmer mit Gemälden, Verschwinden von Frau Becker.",
+     "wer_ist_verantwortlich": "Unklar. Vermutlich Jonas' Vater, aber das ist nicht bewiesen.",
+     "motiv": "Unklar. Frau Beckers Motiv für die Nachrichten ist unbekannt. Jonas' Vaters Motiv ist ebenfalls unklar.",
+     "wendung": "Jonas' Vater ist Kunsthändler und die Gemälde gehören ihm.",
+     "offene_fragen": [
+      "Was ist mit Frau Becker passiert?",
+      "Warum hat Jonas' Vater die Gemälde versteckt?",
+      "Was steht in Frau Beckers Tagebuch?",
+      "Warum hat Jonas die Information über seinen Vater so spät preisgegeben?"
+     ]
+    },
+    "zusammenfassung": "Nex, Jonas und Lea entdecken verschlüsselte Nachrichten, die sie zu Frau Beckers verschwundenem Kunstzimmer führen. Dort finden sie wertvolle Gemälde, die möglicherweise mit Jonas' Vater, einem Kunsthändler, in Verbindung stehen. Die Freunde beschließen, die Polizei zu rufen und Frau Beckers Tagebuch zu suchen, um die Wahrheit herauszufinden.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+     "Zeile 4: Entferne den Kommentar von Jonas. Er lenkt ab und ist nicht hilfreich.",
+     "Zeile 6: Gib Jonas einen stärkeren Motivationsgrund, sich zu beteiligen. Er könnte z.B. neugierig sein oder Angst haben, dass sein Vater in Schwierigkeiten steckt.",
+     "Zeile 11: Überarbeite Jonas' Aussage, um sie logischer zu machen. Er könnte z.B. sagen, dass er gehofft hat, es sei ein Missverständnis.",
+     "Zeile 16: Entferne 'Wallah'. Der Slang wirkt hier deplatziert.",
+     "Zeile 19: Ändere Leas Reaktion. Sie sollte vorsichtiger sein und sich nicht voreilig entscheiden.",
+     "Zeile 26: Erkläre, warum Lea plötzlich ängstlich ist. Vielleicht hat sie eine schlimme Vorahnung oder erinnert sich an eine beängstigende Geschichte.",
+     "Zeile 32-35: Schreibe ein neues Ende, das den Konflikt auflöst und eine Erklärung für Frau Beckers Verschwinden liefert. Zeige, wie die Gruppe die Polizei einschaltet und wie Jonas mit der Situation seines Vaters umgeht."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 649.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.95",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Ich dachte nicht, dass es wichtig ist.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Antwort klingt unglaubwürdig, da er die Informationen zurückhält, die für die anderen relevant sind.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Mein Vater ist kein Verbrecher! Das kann nicht sein.",
+    "kriterium": "logik",
+    "problem": "Jonas' Aussage ist unlogisch, da er die Möglichkeit nicht in Betracht zieht, dass sein Vater doch in die Sache verwickelt sein könnte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "zitat": "Ich will nicht enden wie Frau Becker. Das ist alles.",
+    "kriterium": "figuren",
+    "problem": "Leas Angst ist plötzlich und unerwartet, es fehlt eine Erklärung dafür.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, was ist das denn?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt aufgesetzt und unnatürlich. 'Digga' passt nicht zum Rest des Dialogs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Vielleicht ist das ein Liebesbrief, Lena.",
+    "Kriterium": "dialog",
+    "problem": "Der Kommentar ist unpassend und lenkt von der eigentlichen Gefahr ab.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Aber wenn ihr unbedingt spielen wollt...",
+    "Kriterium": "figuren",
+    "problem": "Jonas' Reaktion wirkt passiv und uninteressiert, obwohl die Situation ernst ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich dachte nicht, dass es wichtig ist.",
+    "Kriterium": "logik",
+    "problem": "Diese Aussage ist unlogisch, da Jonas' Vater Kunsthändler ist und die Gemälde gefunden wurden. Es sollte ihm zumindest auffallen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Oder ich poste die Story online!",
+    "Kriterium": "figuren",
+    "problem": "Leas Reaktion ist unrealistisch und widerspricht ihrer vorherigen Nervosität. Sie würde in dieser Situation eher zögern.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Lea, du bist doch sonst nicht so ängstlich.",
+    "Kriterium": "figuren",
+    "problem": "Diese Frage ist unnötig und lenkt von der eigentlichen Gefahr ab. Es wird nicht erklärt, warum Lea plötzlich ängstlich ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 32,
+    "Zitat": "Wir müssen die Kunstwerke der Polizei geben und meinen Vater stoppen.",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Auflösung des Konflikts und eine Erklärung für Frau Beckers Verschwinden.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Fahrradschloss mit Zetteln, Kunstzimmer mit Gemälden, Verschwinden von Frau Becker.",
+   "wer_ist_verantwortlich": "Unklar. Vermutlich Jonas' Vater, aber das ist nicht bewiesen.",
+   "motiv": "Unklar. Frau Beckers Motiv für die Nachrichten ist unbekannt. Jonas' Vaters Motiv ist ebenfalls unklar.",
+   "wendung": "Jonas' Vater ist Kunsthändler und die Gemälde gehören ihm.",
+   "offene_fragen": [
+    "Was ist mit Frau Becker passiert?",
+    "Warum hat Jonas' Vater die Gemälde versteckt?",
+    "Was steht in Frau Beckers Tagebuch?",
+    "Warum hat Jonas die Information über seinen Vater so spät preisgegeben?"
+   ]
+  },
+  "zusammenfassung": "Nex, Jonas und Lea entdecken verschlüsselte Nachrichten, die sie zu Frau Beckers verschwundenem Kunstzimmer führen. Dort finden sie wertvolle Gemälde, die möglicherweise mit Jonas' Vater, einem Kunsthändler, in Verbindung stehen. Die Freunde beschließen, die Polizei zu rufen und Frau Beckers Tagebuch zu suchen, um die Wahrheit herauszufinden.",
+  "anweisungen": [
+   "Entwickle Jonas' Charakter weiter, um seine Handlungen und Entscheidungen besser zu erklären.",
+   "Erkläre, warum Lea plötzlich Angst hat und warum sie sich so sehr vor dem gleichen Schicksal wie Frau Becker fürchtet.",
+   "Gib mehr Informationen über Jonas' Vater und seine mögliche Verbindung zu Frau Beckers Verschwinden.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+   "Kläre einige der offenen Fragen auf, um die Geschichte voranzutreiben und die Spannung aufrechtzuerhalten.",
+   "Zeile 2: Ersetze 'Digga' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+   "Zeile 4: Entferne den Kommentar von Jonas. Er lenkt ab und ist nicht hilfreich.",
+   "Zeile 6: Gib Jonas einen stärkeren Motivationsgrund, sich zu beteiligen. Er könnte z.B. neugierig sein oder Angst haben, dass sein Vater in Schwierigkeiten steckt.",
+   "Zeile 11: Überarbeite Jonas' Aussage, um sie logischer zu machen. Er könnte z.B. sagen, dass er gehofft hat, es sei ein Missverständnis.",
+   "Zeile 16: Entferne 'Wallah'. Der Slang wirkt hier deplatziert.",
+   "Zeile 19: Ändere Leas Reaktion. Sie sollte vorsichtiger sein und sich nicht voreilig entscheiden.",
+   "Zeile 26: Erkläre, warum Lea plötzlich ängstlich ist. Vielleicht hat sie eine schlimme Vorahnung oder erinnert sich an eine beängstigende Geschichte.",
+   "Zeile 32-35: Schreibe ein neues Ende, das den Konflikt auflöst und eine Erklärung für Frau Beckers Verschwinden liefert. Zeige, wie die Gruppe die Polizei einschaltet und wie Jonas mit der Situation seines Vaters umgeht."
+  ]
+ },
+ "werkstatt_lauf": "30"
+}

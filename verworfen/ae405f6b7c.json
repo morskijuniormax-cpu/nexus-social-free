@@ -1,0 +1,726 @@
+{
+ "saetze": [
+  "Lena weint. Finns Geheimnis ist gelüftet.",
+  "Finn, was zum Teufel ist das hier?",
+  "Digga, was geht ab?",
+  "Wallah, das ist so krass! Finn hat eine Gruppe gemacht, in der alle über Lena lachen!",
+  "Finn, du hast doch immer gesagt, du stehst zu uns.",
+  "Finn, der heimliche Clown. Wer hätte das gedacht?",
+  "Bruder, hör zu. Lass uns das klären, ohne es eskalieren zu lassen.",
+  "Eskaralieren? Lena weint sich die Augen aus! Das ist nicht lustig, Finn!",
+  "Finn, du hast es nicht böse gemeint, aber du hättest mit uns reden sollen.",
+  "Okay, Leute. Lena, komm. Wir starten unsere eigene Gruppe. Eine, wo wir selbst über die anderen schreiben. Witzig, aber nicht gemein.",
+  "Was? Ohne mich?",
+  "Sorry, Bruder. Du bist einfach zu giftig.",
+  "Und warum hast du uns nichts gesagt, Finn?",
+  "Klar, Finn. Du bist ja auch der König der peinlichen Ideen.",
+  "Jonas, chill mal. Das hilft jetzt niemandem.",
+  "Ach, jetzt spielst du den Friedensstifter? Du hast doch auch mitgeschrieben!",
+  "Einmal, Bruder. Einmal.",
+  "Und was machen wir jetzt? Die ganze Schule hat mitgelesen!",
+  "Also, was jetzt? Sollen wir die Gruppe löschen?",
+  "Und den Spaß verderben? Kommt schon, Leute!",
+  "Oder wir nutzen die Chance und zeigen ihnen, dass wir besser sind.",
+  "Genau. Lena, komm. Wir machen das richtig.",
+  "Und Jonas? Der ist jetzt allein mit seinen Sprüchen. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "can",
+  "nex",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "can",
+  "jonas",
+  "can",
+  "nex",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "lächelnd",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "WhatsApp-Gruppe",
+  "Freundschaft",
+  "Missverständnis",
+  "Schule",
+  "Witz",
+  "Eifersucht",
+  "Streit"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Freundschaft",
+  "#Missverständnis",
+  "#Schule",
+  "#WhatsApp",
+  "#Witz",
+  "#Eifersucht",
+  "#Streit"
+ ],
+ "titel": "Finns peinliches Geheimnis",
+ "stimmung": "spannung",
+ "beschreibung": "Finn hat eine WhatsApp-Gruppe erstellt, in der über Lena gelacht wird. Doch die Wahrheit kommt ans Licht und alles ist anders, als es scheint.",
+ "pruef_fehler": [],
+ "woerter": 218,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "jonas"
+ ],
+ "idee": "Lena findet heraus, dass ihr bester Freund Finn heimlich eine WhatsApp-Gruppe mit ihren Klassenkameraden hat, in der sie über sie gelacht wird.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Finn hat die WhatsApp-Gruppe nicht aus Bosheit erstellt, sondern weil er dachte, Lena würde sich über die Aufmerksamkeit freuen und ihre Popularität steigern. Er wollte helfen, hat aber die Reaktionen falsch eingeschätzt.\nMOTIVE:\n- Nex: Will Finn zur Rede stellen und Lena verteidigen, verbirgt aber ihre eigene Unsicherheit.\n- Can: Will den Konflikt lösen, ohne dass es eskaliert, verbirgt seine Skepsis gegenüber Jonas.\n- Jonas: Will die Situation ausnutzen, um Finn zu demütigen, verbirgt seine Eifersucht auf Finns Freundschaft mit Lena.\nHOOK: \"Lena weint. Finns Geheimnis ist gelüftet.\"\nKONFLIKT: Nex will Finn zur Rede stellen, weil Lena verletzt ist. Jonas will die Situation ausnutzen. Can will den Frieden wahren.\nHINWEISE:\n- Nex: \"Finn, du hast doch immer gesagt, du stehst zu uns.\"\n- Jonas: \"Finn, der heimliche Clown.\"\nFALSCHE_FAEHRTE: Jonas scheint der Anstifter der Gruppe zu sein, weil er die Nachrichten besonders gemein findet.\nESKALATION: Die Nachrichtengeheimnis verbreitet sich, und immer mehr Leute schließen sich der Gruppe an. Lena fühlt sich immer isolierter.\nWENDUNG: Finn gesteht, dass er die Gruppe erstellt hat, um Lena zu helfen, aber alles falsch verstanden hat.\nAUFLOESUNG: Can: \"Finn, du hast es nicht böse gemeint, aber du hättest mit uns reden sollen.\"\nENDE: Nex überredet Lena, mit ihr und Can eine eigene Gruppe zu starten, wo sie selbst über die Klassenkameraden witzige Geschichten schreibt. Jonas ist sauer, weil er nicht eingeladen wird.\nSTIMMUNG: drama|spannung\nORTE: jugendzimmer|schulhof",
+ "versuch": 1,
+ "dauer_s": 2189.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 324.0,
+  "plan_s": 430.3,
+  "dialog_s": 704.0,
+  "lektorat_s": 476.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ae405f6b7c",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Finn hat eine Gruppe gemacht, in der alle über Lena lachen!",
+     "kriterium": "motiv",
+     "problem": "Das Motiv von Finn ist nicht klar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Sorry, Bruder. Du bist einfach zu giftig.",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile klingt nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Ach, jetzt spielst du den Friedensstifter? Du hast doch auch mitgeschrieben!",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Can nur einmal mitgeschrieben haben soll.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Finn hat eine Gruppe erstellt, in der er über Lena gelacht hat.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lena ist traurig, weil Finn ein Geheimnis hatte, in dem er über sie gelacht hat. Nex und Can sind wütend auf Finn, während Jonas aufgeregt ist. Nex und Can beschließen, eine neue Gruppe zu gründen, in der sie selbst über andere schreiben, ohne gemein zu sein. Jonas ist sauer, weil er nicht dabei sein darf.",
+   "anweisungen": [
+    "Klarstellen, warum Finn die Gruppe erstellt hat.",
+    "Den Dialog anpassen, um natürlicher zu klingen.",
+    "Erklären, warum Can nur einmal mitgeschrieben hat.",
+    "Eine überraschende Wendung einbauen.",
+    "Das Ende stärken, um eine nachwirkende Pointe zu haben."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 395.2
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.68,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Lena weint. Finns Geheimnis ist gelüftet.",
+     "Kriterium": "hook",
+     "Problem": "Die Eröffnung ist passiv und wenig fesselnd. Es fehlt ein direkter Einstieg in die Handlung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Digga, was geht ab?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt gezwungen und wenig authentisch. Es ist ein Klischee.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Wallah, das ist so krass!",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt gezwungen und wenig authentisch. Es ist ein Klischee.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Finn, der heimliche Clown. Wer hätte das gedacht?",
+     "Kriterium": "figuren",
+     "Problem": "Diese Aussage ist unnötig und liefert keine neue Information. Es ist eine Wiederholung dessen, was bereits gesagt wurde.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Was? Ohne mich?",
+     "Kriterium": "konflikt",
+     "Problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Es fehlt eine stärkere Begründung für seinen Ärger.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Sorry, Bruder. Du bist einfach zu giftig.",
+     "Kriterium": "figuren",
+     "Problem": "Die Begründung für Jonas' Ausschluss ist schwach und wenig überzeugend. Es wirkt willkürlich.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Klar, Finn. Du bist ja auch der König der peinlichen Ideen.",
+     "Kriterium": "dialog",
+     "Problem": "Der Spruch ist unoriginell und trägt nicht zur Charakterentwicklung bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ach, jetzt spielst du den Friedensstifter?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist holprig und wirkt unnatürlich. Die Anklage gegen Can ist unklar.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Also, was jetzt? Sollen wir die Gruppe löschen?",
+     "Kriterium": "ende",
+     "Problem": "Die Frage ist zu simpel und bietet keine spannende Lösung. Es fehlt eine kreativere Idee.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Oder wir nutzen die Chance und zeigen ihnen, dass wir besser sind.",
+     "Kriterium": "logik",
+     "Problem": "Diese Lösung ist abrupt und wenig überzeugend. Es fehlt eine Erklärung, wie sie das konkret umsetzen wollen.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Finn hat eine Gruppe erstellt, in der über Lena gelacht wird, was zu einem Konflikt führt.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "unklar",
+    "wendung": "Finn hat eine geheime Gruppe erstellt, in der über Lena gelacht wird.",
+    "offene_fragen": [
+     "Warum hat Finn die Gruppe erstellt?",
+     "Was genau wurde in der Gruppe über Lena geschrieben?",
+     "Warum hat Can mitgeschrieben und bereut es jetzt?"
+    ]
+   },
+   "zusammenfassung": "Lena weint, weil Finn eine geheime Gruppe erstellt hat, in der über sie gelacht wird. Nex will mit seiner Clique eine eigene Gruppe gründen, um Finn zu übertrumpfen, während Jonas dagegen ist und die Gruppe nicht löschen will. Am Ende beschließen sie, die Situation zu nutzen, um zu zeigen, dass sie besser sind, und Jonas bleibt allein zurück.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die passive Eröffnung durch eine dynamische Szene, die den Konflikt direkt zeigt (z.B. eine hitzige Diskussion oder eine Entdeckung).",
+    "Zeile 3 & 4: Überarbeite den Slang, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übermäßige Verwendung von 'Digga' und 'Wallah'.",
+    "Zeile 11: Gib Jonas einen stärkeren Grund für seinen Ärger und seine Reaktion. Zeige, warum er unbedingt in der neuen Gruppe dabei sein will.",
+    "Zeile 12: Erkläre Nex' Entscheidung, Jonas auszuschließen, detaillierter und überzeugender. Zeige, warum Jonas 'zu giftig' ist.",
+    "Zeile 18: Entwickle eine kreativere Lösung für das Problem als das bloße Löschen der Gruppe. Lass die Figuren eine originelle Idee entwickeln.",
+    "Zeile 21: Zeige konkret, wie die Gruppe beweisen will, dass sie 'besser' ist. Was wollen sie tun?",
+    "Füge eine Motivation für Finns Verhalten hinzu. Warum hat er die Gruppe erstellt? War es ein schlechter Scherz, Neid oder etwas anderes?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 663.8
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 3.5,
+   "wendung": 5.0,
+   "ende": 5.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.93,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 4,
+      "zitat": "Finn hat eine Gruppe gemacht, in der alle über Lena lachen!",
+      "kriterium": "motiv",
+      "problem": "Das Motiv von Finn ist nicht klar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Sorry, Bruder. Du bist einfach zu giftig.",
+      "kriterium": "dialog",
+      "problem": "Diese Zeile klingt nicht wie echte 16- bis 18-Jährige.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Ach, jetzt spielst du den Friedensstifter? Du hast doch auch mitgeschrieben!",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Can nur einmal mitgeschrieben haben soll.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Finn hat eine Gruppe erstellt, in der er über Lena gelacht hat.",
+     "wer_ist_verantwortlich": "Finn",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lena ist traurig, weil Finn ein Geheimnis hatte, in dem er über sie gelacht hat. Nex und Can sind wütend auf Finn, während Jonas aufgeregt ist. Nex und Can beschließen, eine neue Gruppe zu gründen, in der sie selbst über andere schreiben, ohne gemein zu sein. Jonas ist sauer, weil er nicht dabei sein darf.",
+    "anweisungen": [
+     "Klarstellen, warum Finn die Gruppe erstellt hat.",
+     "Den Dialog anpassen, um natürlicher zu klingen.",
+     "Erklären, warum Can nur einmal mitgeschrieben hat.",
+     "Eine überraschende Wendung einbauen.",
+     "Das Ende stärken, um eine nachwirkende Pointe zu haben."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 395.2
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.68,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Lena weint. Finns Geheimnis ist gelüftet.",
+      "Kriterium": "hook",
+      "Problem": "Die Eröffnung ist passiv und wenig fesselnd. Es fehlt ein direkter Einstieg in die Handlung.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Digga, was geht ab?",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt gezwungen und wenig authentisch. Es ist ein Klischee.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Wallah, das ist so krass!",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt gezwungen und wenig authentisch. Es ist ein Klischee.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Finn, der heimliche Clown. Wer hätte das gedacht?",
+      "Kriterium": "figuren",
+      "Problem": "Diese Aussage ist unnötig und liefert keine neue Information. Es ist eine Wiederholung dessen, was bereits gesagt wurde.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Was? Ohne mich?",
+      "Kriterium": "konflikt",
+      "Problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Es fehlt eine stärkere Begründung für seinen Ärger.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Sorry, Bruder. Du bist einfach zu giftig.",
+      "Kriterium": "figuren",
+      "Problem": "Die Begründung für Jonas' Ausschluss ist schwach und wenig überzeugend. Es wirkt willkürlich.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Klar, Finn. Du bist ja auch der König der peinlichen Ideen.",
+      "Kriterium": "dialog",
+      "Problem": "Der Spruch ist unoriginell und trägt nicht zur Charakterentwicklung bei.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ach, jetzt spielst du den Friedensstifter?",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist holprig und wirkt unnatürlich. Die Anklage gegen Can ist unklar.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Also, was jetzt? Sollen wir die Gruppe löschen?",
+      "Kriterium": "ende",
+      "Problem": "Die Frage ist zu simpel und bietet keine spannende Lösung. Es fehlt eine kreativere Idee.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Oder wir nutzen die Chance und zeigen ihnen, dass wir besser sind.",
+      "Kriterium": "logik",
+      "Problem": "Diese Lösung ist abrupt und wenig überzeugend. Es fehlt eine Erklärung, wie sie das konkret umsetzen wollen.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Finn hat eine Gruppe erstellt, in der über Lena gelacht wird, was zu einem Konflikt führt.",
+     "wer_ist_verantwortlich": "Finn",
+     "motiv": "unklar",
+     "wendung": "Finn hat eine geheime Gruppe erstellt, in der über Lena gelacht wird.",
+     "offene_fragen": [
+      "Warum hat Finn die Gruppe erstellt?",
+      "Was genau wurde in der Gruppe über Lena geschrieben?",
+      "Warum hat Can mitgeschrieben und bereut es jetzt?"
+     ]
+    },
+    "zusammenfassung": "Lena weint, weil Finn eine geheime Gruppe erstellt hat, in der über sie gelacht wird. Nex will mit seiner Clique eine eigene Gruppe gründen, um Finn zu übertrumpfen, während Jonas dagegen ist und die Gruppe nicht löschen will. Am Ende beschließen sie, die Situation zu nutzen, um zu zeigen, dass sie besser sind, und Jonas bleibt allein zurück.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die passive Eröffnung durch eine dynamische Szene, die den Konflikt direkt zeigt (z.B. eine hitzige Diskussion oder eine Entdeckung).",
+     "Zeile 3 & 4: Überarbeite den Slang, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übermäßige Verwendung von 'Digga' und 'Wallah'.",
+     "Zeile 11: Gib Jonas einen stärkeren Grund für seinen Ärger und seine Reaktion. Zeige, warum er unbedingt in der neuen Gruppe dabei sein will.",
+     "Zeile 12: Erkläre Nex' Entscheidung, Jonas auszuschließen, detaillierter und überzeugender. Zeige, warum Jonas 'zu giftig' ist.",
+     "Zeile 18: Entwickle eine kreativere Lösung für das Problem als das bloße Löschen der Gruppe. Lass die Figuren eine originelle Idee entwickeln.",
+     "Zeile 21: Zeige konkret, wie die Gruppe beweisen will, dass sie 'besser' ist. Was wollen sie tun?",
+     "Füge eine Motivation für Finns Verhalten hinzu. Warum hat er die Gruppe erstellt? War es ein schlechter Scherz, Neid oder etwas anderes?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 663.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.68",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 4,
+    "zitat": "Finn hat eine Gruppe gemacht, in der alle über Lena lachen!",
+    "kriterium": "motiv",
+    "problem": "Das Motiv von Finn ist nicht klar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Sorry, Bruder. Du bist einfach zu giftig.",
+    "kriterium": "dialog",
+    "problem": "Diese Zeile klingt nicht wie echte 16- bis 18-Jährige.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Ach, jetzt spielst du den Friedensstifter? Du hast doch auch mitgeschrieben!",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Can nur einmal mitgeschrieben haben soll.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Lena weint. Finns Geheimnis ist gelüftet.",
+    "Kriterium": "hook",
+    "Problem": "Die Eröffnung ist passiv und wenig fesselnd. Es fehlt ein direkter Einstieg in die Handlung.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Digga, was geht ab?",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt gezwungen und wenig authentisch. Es ist ein Klischee.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Wallah, das ist so krass!",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt gezwungen und wenig authentisch. Es ist ein Klischee.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Finn, der heimliche Clown. Wer hätte das gedacht?",
+    "Kriterium": "figuren",
+    "Problem": "Diese Aussage ist unnötig und liefert keine neue Information. Es ist eine Wiederholung dessen, was bereits gesagt wurde.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Was? Ohne mich?",
+    "Kriterium": "konflikt",
+    "Problem": "Jonas' Reaktion wirkt übertrieben und unmotiviert. Es fehlt eine stärkere Begründung für seinen Ärger.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Sorry, Bruder. Du bist einfach zu giftig.",
+    "Kriterium": "figuren",
+    "Problem": "Die Begründung für Jonas' Ausschluss ist schwach und wenig überzeugend. Es wirkt willkürlich.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Klar, Finn. Du bist ja auch der König der peinlichen Ideen.",
+    "Kriterium": "dialog",
+    "Problem": "Der Spruch ist unoriginell und trägt nicht zur Charakterentwicklung bei.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ach, jetzt spielst du den Friedensstifter?",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist holprig und wirkt unnatürlich. Die Anklage gegen Can ist unklar.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Also, was jetzt? Sollen wir die Gruppe löschen?",
+    "Kriterium": "ende",
+    "Problem": "Die Frage ist zu simpel und bietet keine spannende Lösung. Es fehlt eine kreativere Idee.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Oder wir nutzen die Chance und zeigen ihnen, dass wir besser sind.",
+    "Kriterium": "logik",
+    "Problem": "Diese Lösung ist abrupt und wenig überzeugend. Es fehlt eine Erklärung, wie sie das konkret umsetzen wollen.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Finn hat eine Gruppe erstellt, in der über Lena gelacht wird, was zu einem Konflikt führt.",
+   "wer_ist_verantwortlich": "Finn",
+   "motiv": "unklar",
+   "wendung": "Finn hat eine geheime Gruppe erstellt, in der über Lena gelacht wird.",
+   "offene_fragen": [
+    "Warum hat Finn die Gruppe erstellt?",
+    "Was genau wurde in der Gruppe über Lena geschrieben?",
+    "Warum hat Can mitgeschrieben und bereut es jetzt?"
+   ]
+  },
+  "zusammenfassung": "Lena weint, weil Finn eine geheime Gruppe erstellt hat, in der über sie gelacht wird. Nex will mit seiner Clique eine eigene Gruppe gründen, um Finn zu übertrumpfen, während Jonas dagegen ist und die Gruppe nicht löschen will. Am Ende beschließen sie, die Situation zu nutzen, um zu zeigen, dass sie besser sind, und Jonas bleibt allein zurück.",
+  "anweisungen": [
+   "Klarstellen, warum Finn die Gruppe erstellt hat.",
+   "Den Dialog anpassen, um natürlicher zu klingen.",
+   "Erklären, warum Can nur einmal mitgeschrieben hat.",
+   "Eine überraschende Wendung einbauen.",
+   "Das Ende stärken, um eine nachwirkende Pointe zu haben.",
+   "Zeile 1: Ersetze die passive Eröffnung durch eine dynamische Szene, die den Konflikt direkt zeigt (z.B. eine hitzige Diskussion oder eine Entdeckung).",
+   "Zeile 3 & 4: Überarbeite den Slang, um ihn authentischer und weniger klischeehaft zu gestalten. Vermeide übermäßige Verwendung von 'Digga' und 'Wallah'.",
+   "Zeile 11: Gib Jonas einen stärkeren Grund für seinen Ärger und seine Reaktion. Zeige, warum er unbedingt in der neuen Gruppe dabei sein will.",
+   "Zeile 12: Erkläre Nex' Entscheidung, Jonas auszuschließen, detaillierter und überzeugender. Zeige, warum Jonas 'zu giftig' ist.",
+   "Zeile 18: Entwickle eine kreativere Lösung für das Problem als das bloße Löschen der Gruppe. Lass die Figuren eine originelle Idee entwickeln.",
+   "Zeile 21: Zeige konkret, wie die Gruppe beweisen will, dass sie 'besser' ist. Was wollen sie tun?",
+   "Füge eine Motivation für Finns Verhalten hinzu. Warum hat er die Gruppe erstellt? War es ein schlechter Scherz, Neid oder etwas anderes?"
+  ]
+ },
+ "werkstatt_lauf": "30"
+}

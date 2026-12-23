@@ -1,0 +1,846 @@
+{
+ "saetze": [
+  "Lena hat's satt: Jemand verrät ihre Freunde an die Schulzeitung!",
+  "Das ist echt nicht fair! Wer macht denn so was?",
+  "Die Artikel sind echt gut geschrieben. Wer könnte das sein?",
+  "Ich war's nicht, Bruder. Ich hab Wichtigeres zu tun.",
+  "Klar, du bist ja auch zu faul zum Schreiben.",
+  "Ich bin nicht faul. Ich bin einfach... selektiv.",
+  "Okay, wer hat noch Zugang zu den Artikeln?",
+  "Äh, ich weiß nicht... Tom vielleicht?",
+  "Tom? Der ist doch immer so still.",
+  "Genau! Weil er was zu verstecken hat.",
+  "Warum nicht?",
+  "Ohne Spaß jetzt? Du schreibst die Artikel?",
+  "Und ich dachte schon, ich hätte dich in der Hand. Ich wollte dich erpressen, damit du mir bei den Matheaufgaben hilfst.",
+  "Lass ihn in Ruhe, Bruder.",
+  "Warum? Er hat doch was zu verbergen.",
+  "Was? Warum?",
+  "Besser im Schreiben?",
+  "Haha, das ist ja mal lächerlich.",
+  "Halt die Klappe, Jonas.",
+  "Was? Er will einfach nur Mitleid.",
+  "Weil er's verdient, eine Chance zu kriegen.",
+  "Klar, du willst wieder der Held sein.",
+  "Ich will kein Held sein. Ich will nur Gerechtigkeit.",
+  "Ich glaube dir, Tom. Und ich werde dir helfen, dein Stottern zu überwinden.",
+  "Das ist ja mal lächerlich. Ihr seid beide bescheuert.",
+  "Ja, und du bist ein Feigling.",
+  "Aber wie willst du ihm denn helfen, Nex? Das ist doch nicht so einfach.",
+  "Genau, Nex. Du kannst doch nicht einfach versprechen, ihm zu helfen. Was, wenn du's nicht schaffst?",
+  "Ich weiß, dass es nicht einfach ist, Jonas. Aber ich werde nicht einfach zuschauen, wie er leidet.",
+  "Keine Sorge, Tom. Ich weiß, was ich tue. Und ich werde nicht zulassen, dass Jonas dich erpresst.",
+  "Na gut, Nex. Aber wenn du Scheitern, dann lache ich mich kaputt.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "robin",
+  "nex",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "nex",
+  "robin",
+  "jonas",
+  "nex",
+  "nex",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Schulzeitung",
+  "Stottern",
+  "Geheimnis",
+  "Erpressung",
+  "Freundschaft",
+  "Überwindung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Überwindung",
+  "#Schulzeitung",
+  "#Stottern",
+  "#Jugend",
+  "#TikTok",
+  "#Storytime"
+ ],
+ "titel": "Tom schreibt heimlich",
+ "stimmung": "emotional",
+ "beschreibung": "Lena findet heraus, dass ihr bester Freund Tom heimlich für die Schulzeitung schreibt. Doch als sie ihn zur Rede stellt, stellt sich heraus, dass er eigentlich nur versucht, sein Stottern zu überwinden.",
+ "pruef_fehler": [],
+ "woerter": 283,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin"
+ ],
+ "idee": "Lena findet heraus, dass ihr bester Freund Tom heimlich für eine Schulzeitung Artikel schreibt, in denen er über ihre Freunde klatscht - doch als sie ihn zur Rede stellt, stellt sich heraus, dass er eigentlich nur versucht, sein Stottern zu überwinden.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Tom schreibt anonym unter Pseudonym, weil er mit seinem Stottern nicht öffentlich auftreten kann. Er hat Angst, dass seine Freunde ihn dann anders behandeln.\nMOTIVE: Nex will Gerechtigkeit für ihre Freunde, Tom will sich selbst überwinden, Jonas will die Situation ausnutzen.\nHOOK: \"Lena hat's satt: Jemand verrät ihre Freunde an die Schulzeitung!\"\nKONFLIKT: Nex will Tom stoppen, Tom will weiter schreiben, Jonas will Tom erpressen.\nHINWEISE: \"Ich kann nicht einfach so vor allen reden\" (Tom), \"Die Artikel sind immer so perfekt\" (Nex).\nFALSCHE_FAEHRTE: Jonas wird zuerst verdächtigt, weil er gerne tratscht.\nESKALATION: Nex droht, Tom bei der Schule zu melden, Jonas bietet an, Toms Geheimnis zu bewahren – für einen Preis.\nWENDUNG: Tom gesteht, dass er der Autor ist und erklärt, warum er es tut.\nAUFLOESUNG: \"Ich habe Angst, dass sie mich anders behandeln würden, wenn sie wüssten, dass ich es bin\" (Tom).\nENDE: Nex beschließt, Toms Geheimnis zu bewahren und hilft ihm, sein Stottern zu überwinden. Jonas wird ausgelacht, als er versucht, Nex zu erpressen.\nSTIMMUNG: emotional\nORTE: klassenzimmer, jugendzimmer",
+ "id": "c7f6282533",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 208 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ohne Spaß jetzt? Du schreibst die Artikel?",
+     "kriterium": "dialog",
+     "problem": "Die Frage klingt nicht natürlich und passt nicht zum vorherigen Tonfall von Nex.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Haha, das ist ja mal lächerlich.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort ist unpassend und gibt keine Erklärung für sein Verhalten.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 15,
+     "zitat": "Was? Warum?",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort auf Nex' Frage ist unklar und gibt keine Informationen.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Artikel über seine Freunde in der Schulzeitung veröffentlicht, ohne dass sie es wussten.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und seine Freunde müssen herausfinden, wer hinter den Artikeln in der Schulzeitung steckt, die ihre Freunde verraten. Sie verdächtigen Tom, doch Jonas gibt schließlich zu, dass er der Schreiber ist. Nex ist enttäuscht von Jonas' Verhalten und will ihm helfen, eine Chance zu kriegen.",
+   "anweisungen": [
+    "In Zeile 11: Nex' Frage sollte natürlicher klingen und besser zum vorherigen Tonfall passen.",
+    "In Zeile 15: Jonas sollte eine klare Antwort geben, die sein Verhalten erklärt.",
+    "In Zeile 22: Jonas' Antwort sollte eine Erklärung für sein Verhalten enthalten.",
+    "Das Motiv von Jonas sollte klarer werden, um die Geschichte verständlicher zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 420.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.05,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 208 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das ist ja mal richtig krass!",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' in diesem Kontext ist übertrieben.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Klar, du bist ja auch zu faul",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist oft platt und wenig originell. Die Sätze sind klischeehaft und wenig informativ.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Genau! Weil er was zu verstecken hat.",
+     "Kriterium": "logik",
+     "Problem": "Die Schlussfolgerung, dass Tom etwas zu verstecken hat, nur weil er still ist, ist schwach und basiert auf einem Klischee.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Und ich dachte schon, ich hätte dich",
+     "Kriterium": "dialog",
+     "Problem": "Der Satz ist unklar und wirkt unpassend im Kontext. Was meint Jonas damit?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Klar, du wolltest nur Aufmerksamkeit.",
+     "Kriterium": "konflikt",
+     "Problem": "Jonas' Erklärung wirkt schwach und unüberzeugend. Es ist eine billige Ausrede, die den Konflikt nicht wirklich vertieft.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Was? Er will einfach nur Mitleid.",
+     "Kriterium": "figuren",
+     "Problem": "Jonas' Sprüche wirken hier überzogen und unpassend. Er wirkt eher wie eine Karikatur als ein glaubwürdiger Teenager.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Ich will nur Gerechtigkeit.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' Aussage wirkt plötzlich sehr pathetisch und passt nicht zu seinem bisherigen Charakter. Es fehlt die Verbindung zu seinen vorherigen Handlungen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Weil er's verdient, eine Chance zu kriegen.",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt und unbefriedigend. Nex' plötzliche Gnade gegenüber Jonas ist nicht nachvollziehbar und lässt den Konflikt ungelöst.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat Lena verraten und die Informationen an die Schulzeitung weitergegeben.",
+    "wer_ist_verantwortlich": "Jonas hat die Artikel an die Schulzeitung weitergegeben.",
+    "motiv": "Jonas wollte Aufmerksamkeit erlangen.",
+    "wendung": "Jonas war der Autor der Artikel, was überraschend ist, da er sich zuvor unschuldig gab.",
+    "offene_fragen": [
+     "Warum hat Jonas Lena verraten?",
+     "Was genau hat Lena erfahren, das an die Schulzeitung weitergegeben wurde?",
+     "Warum verteidigt Nex Jonas, obwohl er Lena verraten hat?"
+    ]
+   },
+   "zusammenfassung": "Jemand hat Lena verraten und an die Schulzeitung verraten, was zu Wut und Misstrauen unter ihren Freunden Nex, Jonas und Robin führt. Im Laufe der Ermittlungen stellt sich heraus, dass Jonas der Schuldige ist, der die Artikel geschrieben hat, um Aufmerksamkeit zu erlangen. Nex verteidigt Jonas und gibt ihm eine zweite Chance, was zu einem Streit führt.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, das ist ja mal richtig krass!' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Das ist echt nicht fair!').",
+    "Zeile 5: Überarbeite den Dialog, um ihn weniger klischeehaft und authentischer zu gestalten. Vermeide übermäßigen Slang.",
+    "Zeile 13: Erkläre Jonas' Aussage 'Und ich dachte schon, ich hätte dich' deutlicher. Was meint er damit?",
+    "Zeile 19: Gib Jonas einen überzeugenderen Grund für seine Handlungen. Eine einfache 'Aufmerksamkeit' ist zu schwach.",
+    "Zeile 24: Reduziere Jonas' spöttische Kommentare. Er wirkt dadurch unsympathisch und die Geschichte verliert an Tiefe.",
+    "Zeile 27-28: Überarbeite Nex' plötzliche Gnade gegenüber Jonas. Gib ihm einen nachvollziehbaren Grund für seine Entscheidung oder zeige einen inneren Konflikt.",
+    "Zeile 29: Überdenke das Ende. Es sollte eine klarere Konsequenz für Jonas geben oder Nex' Entscheidung besser begründen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 679.0
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lena hat's satt: Jemand verrät ihre Freunde an die Schulzeitung!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Tom? Der ist doch immer so still.",
+     "kriterium": "logik",
+     "problem": "Es ist unlogisch, dass Nex Tom verdächtigt, nur weil er still ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Aber wie willst du ihm denn helfen, Nex? Das ist doch nicht so einfach.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat Lenas Freunde an die Schulzeitung verraten.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte Nex erpressen, damit er ihm bei den Matheaufgaben hilft.",
+    "wendung": "Nex will Jonas helfen, sein Stottern zu überwinden.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lena ist sauer, weil jemand ihre Freunde an die Schulzeitung verraten hat. Nex will herausfinden, wer dahintersteckt, und entdeckt, dass Jonas die Artikel geschrieben hat. Jonas wollte Nex erpressen, aber Nex will ihm helfen, sein Stottern zu überwinden.",
+   "anweisungen": [
+    "Zeile 1: Überarbeiten, um die Einleitung interessanter zu gestalten.",
+    "Zeile 10: Überarbeiten, um eine logischere Verdächtigung von Tom zu geben.",
+    "Zeile 28: Überarbeiten, um den Dialog realistischer zu gestalten.",
+    "Hinzufügen von mehr Konflikten und Wendungen, um die Geschichte packender zu machen.",
+    "Entwickeln der Charaktere von Jonas und Tom, um ihre Motivationen und Handlungen besser zu verstehen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 459.4
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 5,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 5,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Das ist echt nicht fair!",
+     "kriterium": "figuren",
+     "problem": "Die Reaktion wirkt übertrieben für den Anfang. 'Nicht fair' ist schwach.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich war's nicht, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und wenig subtil. Jonas wirkt sofort negativ.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich wollte dich erpressen",
+     "kriterium": "konflikt",
+     "problem": "Die Enthüllung ist abrupt und wenig spannend. Es fehlt eine Vorbereitung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Besser im Schreiben?",
+     "kriterium": "logik",
+     "problem": "Robins Frage ist unklar und wirkt deplatziert. Warum fragt er das?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Weil er's verdient, eine Chance zu kriegen.",
+     "kriterium": "figuren",
+     "problem": "Nex' Aussage wirkt plötzlich und ohne Vorbereitung. Warum ist er so plötzlich so mitfühlend?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Aber wie willst du ihm denn helfen, Nex?",
+     "kriterium": "straffheit",
+     "problem": "Die Frage ist unnötig und unterbricht den Fluss. Sie wiederholt die Bedenken, die bereits impliziert sind.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Na gut, Nex. Aber wenn du Scheitern, dann lache ich mich kaputt.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Kommentar ist übertrieben und wirkt aufgesetzt. Es ist ein billiger Versuch, Bedrohung zu erzeugen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat die Freunde an die Schulzeitung verraten.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte Nex erpressen, damit dieser ihm bei den Matheaufgaben hilft.",
+    "wendung": "Jonas hat die Artikel geschrieben, um Nex zu erpressen.",
+    "offene_fragen": [
+     "Warum hat Jonas die Artikel geschrieben?",
+     "Was genau hat Tom verheimlicht?",
+     "Wie wird Nex Tom helfen?"
+    ]
+   },
+   "zusammenfassung": "Jemand hat Freunde an die Schulzeitung verraten, was zu Verdächtigungen und Streit führt. Nex findet heraus, dass Jonas die Artikel geschrieben hat, um Nex zu erpressen, damit dieser ihm bei Mathe hilft. Nex beschließt, Tom zu helfen, sein Stottern zu überwinden und Jonas' Erpressungsversuch zu vereiteln.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Das ist echt nicht fair!' durch eine spezifischere und emotionalere Reaktion, die Nex' Charakter besser widerspiegelt (z.B. 'Ich kann nicht glauben, dass jemand das getan hat!').",
+    "Zeile 13: Baue subtile Hinweise auf Jonas' Plan ein, bevor die Enthüllung erfolgt. Lass ihn beispielsweise vage Andeutungen machen oder sich auffällig interessieren, was Nex lernt.",
+    "Zeile 17: Entferne Robins Frage oder ersetze sie durch eine, die direkter mit der Handlung zusammenhängt (z.B. 'Was hat Tom dir erzählt?').",
+    "Zeile 21: Zeige Nex' Mitgefühl durch eine Handlung, nicht nur durch eine Aussage. Vielleicht bietet er Tom direkt seine Hilfe an.",
+    "Zeile 27: Entferne die Frage. Nex' Entschlossenheit sollte klar sein.",
+    "Zeile 31: Reduziere Jonas' Kommentar auf etwas weniger theatralisches. Ein einfacher 'Wir werden sehen' wäre effektiver.",
+    "Füge eine Szene hinzu, in der Nex und Tom kurz über Toms Stottern sprechen, um die Herausforderung zu verdeutlichen und Nex' Engagement glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 644.3
+  }
+ ],
+ "dauer_s": 2314.9,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 341.2,
+  "plan_s": 369.7,
+  "dialog_s": 677.6,
+  "lektorat_s": 560.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1393.5,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 5.5,
+   "ende": 5.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 5.2,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.56,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lena hat's satt: Jemand verrät ihre Freunde an die Schulzeitung!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist langweilig und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Tom? Der ist doch immer so still.",
+      "kriterium": "logik",
+      "problem": "Es ist unlogisch, dass Nex Tom verdächtigt, nur weil er still ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "zitat": "Aber wie willst du ihm denn helfen, Nex? Das ist doch nicht so einfach.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jemand hat Lenas Freunde an die Schulzeitung verraten.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Er wollte Nex erpressen, damit er ihm bei den Matheaufgaben hilft.",
+     "wendung": "Nex will Jonas helfen, sein Stottern zu überwinden.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lena ist sauer, weil jemand ihre Freunde an die Schulzeitung verraten hat. Nex will herausfinden, wer dahintersteckt, und entdeckt, dass Jonas die Artikel geschrieben hat. Jonas wollte Nex erpressen, aber Nex will ihm helfen, sein Stottern zu überwinden.",
+    "anweisungen": [
+     "Zeile 1: Überarbeiten, um die Einleitung interessanter zu gestalten.",
+     "Zeile 10: Überarbeiten, um eine logischere Verdächtigung von Tom zu geben.",
+     "Zeile 28: Überarbeiten, um den Dialog realistischer zu gestalten.",
+     "Hinzufügen von mehr Konflikten und Wendungen, um die Geschichte packender zu machen.",
+     "Entwickeln der Charaktere von Jonas und Tom, um ihre Motivationen und Handlungen besser zu verstehen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 459.4
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 5,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 5,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Das ist echt nicht fair!",
+      "kriterium": "figuren",
+      "problem": "Die Reaktion wirkt übertrieben für den Anfang. 'Nicht fair' ist schwach.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ich war's nicht, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und wenig subtil. Jonas wirkt sofort negativ.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich wollte dich erpressen",
+      "kriterium": "konflikt",
+      "problem": "Die Enthüllung ist abrupt und wenig spannend. Es fehlt eine Vorbereitung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Besser im Schreiben?",
+      "kriterium": "logik",
+      "problem": "Robins Frage ist unklar und wirkt deplatziert. Warum fragt er das?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Weil er's verdient, eine Chance zu kriegen.",
+      "kriterium": "figuren",
+      "problem": "Nex' Aussage wirkt plötzlich und ohne Vorbereitung. Warum ist er so plötzlich so mitfühlend?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Aber wie willst du ihm denn helfen, Nex?",
+      "kriterium": "straffheit",
+      "problem": "Die Frage ist unnötig und unterbricht den Fluss. Sie wiederholt die Bedenken, die bereits impliziert sind.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Na gut, Nex. Aber wenn du Scheitern, dann lache ich mich kaputt.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Kommentar ist übertrieben und wirkt aufgesetzt. Es ist ein billiger Versuch, Bedrohung zu erzeugen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jemand hat die Freunde an die Schulzeitung verraten.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Jonas wollte Nex erpressen, damit dieser ihm bei den Matheaufgaben hilft.",
+     "wendung": "Jonas hat die Artikel geschrieben, um Nex zu erpressen.",
+     "offene_fragen": [
+      "Warum hat Jonas die Artikel geschrieben?",
+      "Was genau hat Tom verheimlicht?",
+      "Wie wird Nex Tom helfen?"
+     ]
+    },
+    "zusammenfassung": "Jemand hat Freunde an die Schulzeitung verraten, was zu Verdächtigungen und Streit führt. Nex findet heraus, dass Jonas die Artikel geschrieben hat, um Nex zu erpressen, damit dieser ihm bei Mathe hilft. Nex beschließt, Tom zu helfen, sein Stottern zu überwinden und Jonas' Erpressungsversuch zu vereiteln.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Das ist echt nicht fair!' durch eine spezifischere und emotionalere Reaktion, die Nex' Charakter besser widerspiegelt (z.B. 'Ich kann nicht glauben, dass jemand das getan hat!').",
+     "Zeile 13: Baue subtile Hinweise auf Jonas' Plan ein, bevor die Enthüllung erfolgt. Lass ihn beispielsweise vage Andeutungen machen oder sich auffällig interessieren, was Nex lernt.",
+     "Zeile 17: Entferne Robins Frage oder ersetze sie durch eine, die direkter mit der Handlung zusammenhängt (z.B. 'Was hat Tom dir erzählt?').",
+     "Zeile 21: Zeige Nex' Mitgefühl durch eine Handlung, nicht nur durch eine Aussage. Vielleicht bietet er Tom direkt seine Hilfe an.",
+     "Zeile 27: Entferne die Frage. Nex' Entschlossenheit sollte klar sein.",
+     "Zeile 31: Reduziere Jonas' Kommentar auf etwas weniger theatralisches. Ein einfacher 'Wir werden sehen' wäre effektiver.",
+     "Füge eine Szene hinzu, in der Nex und Tom kurz über Toms Stottern sprechen, um die Herausforderung zu verdeutlichen und Nex' Engagement glaubwürdiger zu machen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 644.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.83"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lena hat's satt: Jemand verrät ihre Freunde an die Schulzeitung!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist langweilig und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Tom? Der ist doch immer so still.",
+    "kriterium": "logik",
+    "problem": "Es ist unlogisch, dass Nex Tom verdächtigt, nur weil er still ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "zitat": "Aber wie willst du ihm denn helfen, Nex? Das ist doch nicht so einfach.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Das ist echt nicht fair!",
+    "kriterium": "figuren",
+    "problem": "Die Reaktion wirkt übertrieben für den Anfang. 'Nicht fair' ist schwach.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ich war's nicht, Bruder.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und wenig subtil. Jonas wirkt sofort negativ.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich wollte dich erpressen",
+    "kriterium": "konflikt",
+    "problem": "Die Enthüllung ist abrupt und wenig spannend. Es fehlt eine Vorbereitung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Besser im Schreiben?",
+    "kriterium": "logik",
+    "problem": "Robins Frage ist unklar und wirkt deplatziert. Warum fragt er das?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Weil er's verdient, eine Chance zu kriegen.",
+    "kriterium": "figuren",
+    "problem": "Nex' Aussage wirkt plötzlich und ohne Vorbereitung. Warum ist er so plötzlich so mitfühlend?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Aber wie willst du ihm denn helfen, Nex?",
+    "kriterium": "straffheit",
+    "problem": "Die Frage ist unnötig und unterbricht den Fluss. Sie wiederholt die Bedenken, die bereits impliziert sind.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Na gut, Nex. Aber wenn du Scheitern, dann lache ich mich kaputt.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Kommentar ist übertrieben und wirkt aufgesetzt. Es ist ein billiger Versuch, Bedrohung zu erzeugen.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jemand hat die Freunde an die Schulzeitung verraten.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Jonas wollte Nex erpressen, damit dieser ihm bei den Matheaufgaben hilft.",
+   "wendung": "Jonas hat die Artikel geschrieben, um Nex zu erpressen.",
+   "offene_fragen": [
+    "Warum hat Jonas die Artikel geschrieben?",
+    "Was genau hat Tom verheimlicht?",
+    "Wie wird Nex Tom helfen?"
+   ]
+  },
+  "zusammenfassung": "Jemand hat Freunde an die Schulzeitung verraten, was zu Verdächtigungen und Streit führt. Nex findet heraus, dass Jonas die Artikel geschrieben hat, um Nex zu erpressen, damit dieser ihm bei Mathe hilft. Nex beschließt, Tom zu helfen, sein Stottern zu überwinden und Jonas' Erpressungsversuch zu vereiteln.",
+  "anweisungen": [
+   "Zeile 1: Überarbeiten, um die Einleitung interessanter zu gestalten.",
+   "Zeile 10: Überarbeiten, um eine logischere Verdächtigung von Tom zu geben.",
+   "Zeile 28: Überarbeiten, um den Dialog realistischer zu gestalten.",
+   "Hinzufügen von mehr Konflikten und Wendungen, um die Geschichte packender zu machen.",
+   "Entwickeln der Charaktere von Jonas und Tom, um ihre Motivationen und Handlungen besser zu verstehen.",
+   "Zeile 2: Ersetze 'Das ist echt nicht fair!' durch eine spezifischere und emotionalere Reaktion, die Nex' Charakter besser widerspiegelt (z.B. 'Ich kann nicht glauben, dass jemand das getan hat!').",
+   "Zeile 13: Baue subtile Hinweise auf Jonas' Plan ein, bevor die Enthüllung erfolgt. Lass ihn beispielsweise vage Andeutungen machen oder sich auffällig interessieren, was Nex lernt.",
+   "Zeile 17: Entferne Robins Frage oder ersetze sie durch eine, die direkter mit der Handlung zusammenhängt (z.B. 'Was hat Tom dir erzählt?').",
+   "Zeile 21: Zeige Nex' Mitgefühl durch eine Handlung, nicht nur durch eine Aussage. Vielleicht bietet er Tom direkt seine Hilfe an.",
+   "Zeile 27: Entferne die Frage. Nex' Entschlossenheit sollte klar sein.",
+   "Zeile 31: Reduziere Jonas' Kommentar auf etwas weniger theatralisches. Ein einfacher 'Wir werden sehen' wäre effektiver.",
+   "Füge eine Szene hinzu, in der Nex und Tom kurz über Toms Stottern sprechen, um die Herausforderung zu verdeutlichen und Nex' Engagement glaubwürdiger zu machen."
+  ]
+ },
+ "werkstatt_lauf": "30"
+}
