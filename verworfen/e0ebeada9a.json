@@ -1,0 +1,768 @@
+{
+ "saetze": [
+  "Jeden Morgen ein Rätsel, das mir unter die Haut geht.",
+  "Digga, das ist ja voll krass! Wer hat denn Zugang zu deinem Zimmer?",
+  "Wallah, ich war's nicht. Aber Mia, die beobachtet doch alles.",
+  "Ehrlich jetzt? Warum sollte ich das tun?",
+  "Bruder, das wird ja immer schlimmer. Wir müssen das rausfinden.",
+  "Heute Umfrage für das Projekt machen.\" Das ist doch verrückt!",
+  "Ich schwöre, ich wollte nur sehen, was du so drauf hast.",
+  "Ich hab was gesehen. Jonas, du warst heute Morgen an Linas Pinnwand.",
+  "Was? Du spinnst doch! Warum sollte ich das tun?",
+  "Ich hab Beweise. Ich hab dich beobachtet.",
+  "Okay, okay. Ich war's. Ich wollte das Projekt für mich haben. Nex, du hast immer die besten Ideen.",
+  "Alter, das ist ja mal richtig dreist! Und was ist mit den anderen Nachrichten?",
+  "Ich wollte einfach auch mal im Rampenlicht stehen. Aber ich hab nicht nur die Nachrichten geschrieben. Ich hab auch deine Pläne für die Uni gelesen.",
+  "Das ist nicht in Ordnung, Jonas. Du hast ihr Vertrauen missbraucht.",
+  "Es tut mir leid, echt. Ich weiß nicht, was in mich gefahren ist.",
+  "Na gut, aber jetzt wissen wir's. Und jetzt müssen wir das wieder geradebiegen.",
+  "Ich hoffe, du hast daraus gelernt, Jonas.",
+  "Ich werde mich bei Lina entschuldigen und ihr bei ihrem Projekt helfen.",
+  "Das ist das Mindeste, was du tun kannst.",
+  "Wer hätte gedacht, dass Jonas so hinterhältig sein kann? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Botschaft",
+  "Pinnwand",
+  "Projekt",
+  "Jonas",
+  "Mia",
+  "Nex",
+  "Wahrheit",
+  "Rampenlicht"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Geheimnis",
+  "#Freunde",
+  "#Schule",
+  "#Lüge",
+  "#Wahrheit",
+  "#Geheimnisvoll",
+  "#NEXUS"
+ ],
+ "titel": "Wer schreibt Lina's Geheimnisse?",
+ "stimmung": "spannung",
+ "beschreibung": "Lina findet mysteriöse Botschaften an ihrer Pinnwand. Wer schreibt sie? Und was will derjenige? Nex, Mia und Jonas sind dabei, das Geheimnis zu lüften.",
+ "pruef_fehler": [],
+ "woerter": 234,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "mia"
+ ],
+ "idee": "Lina findet jeden Morgen eine unverschlüsselte Botschaft an ihre Pinnwand, die genau beschreibt, was sie an dem Tag vorhat – doch sie hat die Nachrichten nie geschrieben.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Jonas hat die Nachrichten geschrieben, um Lina zu manipulieren und ihre Pläne für ein Projekt zu stehlen, das sie für die Uni bewerben will. Mia hat es herausgefunden und die Wahrheit gesagt.\nMOTIVE: <Nex will Lina helfen und herausfinden, wer die Nachrichten schreibt. Jonas will das Projekt für sich. Mia will die Wahrheit sagen, egal was passiert. Lina will verstehen, was los ist.>\nHOOK: Jeden Morgen eine Botschaft, die ich nicht geschrieben habe. Wer weiß, was ich vorhabe?\nKONFLIKT: <Lina will herausfinden, wer die Nachrichten schreibt. Jonas will das Projekt stehlen. Mia will die Wahrheit sagen. Nex will Lina helfen.>\nHINWEISE: <Jonas fragt Lina immer, was sie heute vorhat. Mia beobachtet Jonas oft, ohne dass es jemand merkt.>\nFALSCHE_FAEHRTE: <Mia, weil sie so ruhig ist und alles beobachtet.>\nESKALATION: <Die Nachrichten werden immer detaillierter und geben Linas Pläne für das Projekt preis. Jonas beginnt, ähnliche Ideen in der Schule zu präsentieren.>\nWENDUNG: <Mia konfrontiert Jonas und zeigt Beweise, dass er die Nachrichten geschrieben hat.>\nAUFLOESUNG: <Mia: \"Jonas hat die Nachrichten geschrieben, um deine Pläne zu stehlen. Ich habe ihn beobachtet und Beweise gesammelt.\">\nENDE: <Lina entscheidet sich, das Projekt trotzdem einzureichen und Jonas zur Rede zu stellen. Nex ist bereit, sie zu unterstützen.>\nSTIMMUNG: <spannung>\nORTE: <klassenzimmer, stadt>",
+ "id": "e0ebeada9a",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ich wollte das Projekt für mich haben. Es ist einfach so gut.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Motiv klingt nicht glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Nichts, ich schwöre! Nur das Projekt.",
+     "kriterium": "logik",
+     "problem": "Jonas leugnet, obwohl er bereits zugegeben hat, dass er die Nachrichten manipuliert hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Es tut mir leid, echt. Ich weiß nicht, was in mich gefahren ist.",
+     "kriterium": "figuren",
+     "problem": "Jonas' schnelle Entschuldigung und sein Unwissen über seine Handlungen wirken unglaubwürdig.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Nex' Morgenbotschaften manipuliert und ihre Uni-Pläne gestohlen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte das Projekt für sich haben und Nex' Pläne stehlen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex' Morgenroutine wird gestört, als sie eine mysteriöse Botschaft erhält. Jonas wird verdächtigt und gibt schließlich zu, dass er hinter den Nachrichten steckt. Mia enthüllt, dass Jonas auch Nex' Uni-Pläne gestohlen hat.",
+   "anweisungen": [
+    "In Zeile 11: Jonas' Motiv sollte glaubwürdiger klingen.",
+    "In Zeile 17: Jonas sollte seine vorherige Aussage nicht leugnen.",
+    "In Zeile 21: Jonas' Entschuldigung sollte glaubwürdiger und weniger schnell kommen.",
+    "Entwickle die Figuren Jonas und Mia weiter, um ihre Handlungen und Motive besser zu verstehen.",
+    "Füge mehr Konflikte und Spannung hinzu, um das Ende packender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 295.4
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wer hat denn Zugang zu deinem Zimmer?",
+     "kriterium": "hook",
+     "problem": "Die Frage ist zu direkt und wenig spannend. Es fehlt ein Hauch von Geheimnis.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Heute Umfrage für das Projekt machen.",
+     "kriterium": "straffheit",
+     "problem": "Diese Zeile ist unnötig und unterbricht den Fluss der Handlung. Warum ist das wichtig?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich wollte das Projekt für mich haben.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Motiv ist schwach und wenig überzeugend. Nur weil er etwas 'Besonderes' schaffen will, rechtfertigt das nicht Betrug und Diebstahl.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Jonas hat deine Pläne für die Uni gestohlen.",
+     "kriterium": "logik",
+     "problem": "Das kommt ohne Vorwarnung und wirkt aufgesetzt. Es ist eine zu große Wendung ohne Vorbereitung.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Ich wollte sehen, was du so machst.",
+     "kriterium": "dialog",
+     "problem": "Diese Begründung wirkt schwach und unplausibel. Es ist eine billige Ausrede für Stalking.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Und jetzt müssen wir das wieder geradebiegen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Konsequenz für Jonas' Taten.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat Nex' Zimmer betreten, Nachrichten verschickt und ihre Uni-Pläne gestohlen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte das Projekt für sich haben und Nex' Uni-Pläne sabotieren, weil er selbst etwas Besonderes schaffen wollte.",
+    "wendung": "Die Enthüllung, dass Jonas nicht nur das Projekt, sondern auch Nex' Uni-Pläne gestohlen hat.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt, dass jemand in ihr Zimmer eingedrungen ist und mysteriöse Nachrichten verschickt hat. Durch Nachforschungen stellt sich heraus, dass Jonas hinter den Aktionen steckt, um Nex' Projekt zu stehlen und ihre Uni-Pläne zu sabotieren. Am Ende gesteht Jonas seine Taten und entschuldigt sich, während Nex und Mia ihm zeigen, dass er aus seinen Fehlern lernen muss.",
+   "anweisungen": [
+    "Zeile 2: Ersetze die Frage durch eine atmosphärischere Beschreibung der Botschaft, die Nex erhält. Etwas wie: 'Jeden Morgen ein Rätsel, das mir unter die Haut geht.'",
+    "Zeile 6: Entferne diese Zeile komplett. Sie ist irrelevant für die Handlung.",
+    "Zeile 11: Gib Jonas ein stärkeres Motiv. Vielleicht ist er eifersüchtig auf Nex' Talent und will sie sabotieren, um selbst im Rampenlicht zu stehen.",
+    "Zeile 16: Baue Hinweise auf den Diebstahl der Uni-Pläne im Laufe der Geschichte ein, damit die Wendung nicht so plötzlich kommt.",
+    "Zeile 19: Lass Jonas eine glaubwürdigere Erklärung für das Stalking geben, z.B. dass er Nex' Erfolg fürchtet und sich dadurch unsicher fühlt.",
+    "Zeile 22: Füge eine Konsequenz für Jonas hinzu. Vielleicht muss er Nex bei ihrem Projekt helfen oder sich bei der ganzen Klasse entschuldigen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 500.5
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jeden Morgen ein Rätsel, das mir unter die Haut geht.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ich wollte einfach auch mal im Rampenlicht stehen.",
+     "kriterium": "motiv",
+     "problem": "Das Motiv von Jonas ist zu einfach und nicht ausreichend motiviert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ich werde mich bei Lina entschuldigen und ihr bei ihrem Projekt helfen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu einfach und es fehlt eine Pointe oder Entscheidung, die nachwirkt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex bekommt rätselhafte Nachrichten in ihr Zimmer geschickt und verdächtigt Jonas, der jedoch abstreitet und Mia beschuldigt. Mia hat Jonas dabei beobachtet, wie er an Linas Pinnwand war und er gibt schließlich zu, dass er die Nachrichten geschrieben hat.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte im Rampenlicht stehen und Nex' Pläne für die Uni lesen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jeden Morgen bekommt Nex rätselhafte Nachrichten, die in ihr Zimmer geschickt werden. Sie verdächtigt Jonas, der jedoch abstreitet und Mia beschuldigt. Mia jedoch hat Jonas dabei beobachtet, wie er an Linas Pinnwand war. Jonas gibt schließlich zu, dass er die Nachrichten geschrieben hat, um im Rampenlicht zu stehen und Nex' Pläne für die Uni gelesen hat. Nex und Mia sind enttäuscht von Jonas' Verhalten, aber Jonas entschuldigt sich und verspricht, es wiedergutzumachen.",
+   "anweisungen": [
+    "Die Einleitung sollte stärker sein und einen Anreiz geben, die Geschichte weiterzuverfolgen.",
+    "Das Motiv von Jonas sollte besser motiviert sein und seine Handlungen sollten konsequenter sein.",
+    "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt.",
+    "Die Charaktere sollten mehr Tiefe haben und ihre Entscheidungen sollten besser motiviert sein.",
+    "Der Konflikt zwischen den Charakteren sollte stärker sein und persönlicher."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 330.9
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.2,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das ist ja voll krass!",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Digga' und 'voll krass' in derselben Zeile wirken unnatürlich.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Bruder, das wird ja immer schlimmer.",
+     "Kriterium": "dialog",
+     "problem": "Ähnlich wie in Zeile 2 wirkt der Slang hier unnatürlich und übertrieben.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Heute Umfrage für das Projekt machen.",
+     "Kriterium": "logik",
+     "problem": "Der Satz ist unklar. Warum ist das relevant für die Geschichte? Es wirkt wie eine Füllung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ich schwöre, ich wollte nur sehen, was du so drauf hast.",
+     "Kriterium": "figuren",
+     "problem": "Jonas' Begründung wirkt schwach und unplausibel. Warum sollte er Nex' Zimmer betreten, um zu sehen, was sie 'drauf hat'?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich wollte einfach auch mal im Rampenlicht stehen.",
+     "Kriterium": "motiv",
+     "problem": "Das Motiv ist zu simpel und wenig überzeugend. Es erklärt nicht, warum Jonas so weit gehen würde, Nex' Pläne zu stehlen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich hab auch deine Pläne für die Uni gelesen.",
+     "Kriterium": "konflikt",
+     "problem": "Das ist ein großer Vertrauensbruch, der nicht angemessen emotional reagiert wird. Nex' Reaktion in Zeile 16 ist zu neutral.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich hoffe, du hast daraus gelernt, Jonas.",
+     "Kriterium": "ende",
+     "problem": "Die Zeile ist eine Plattitüde und bietet keine echte Auflösung oder Reflexion.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat sich in Nex' Zimmer geschlichen und ihre Uni-Pläne gelesen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Jonas wollte im Rampenlicht stehen und Nex' Ideen für das Projekt haben.",
+    "wendung": "Jonas hat nicht nur die Nachrichten gefälscht, sondern auch Nex' Uni-Pläne gelesen.",
+    "offene_fragen": [
+     "Warum hat Jonas Linas Pinnwand besucht?",
+     "Wie hat Jonas Zugang zu Nex' Zimmer erhalten?"
+    ]
+   },
+   "zusammenfassung": "Jemand hat sich in Nex' Zimmer geschlichen und ihre Uni-Pläne gelesen. Nex, Jonas und Mia untersuchen den Vorfall und entdecken, dass Jonas die Nachrichten gefälscht und Nex' Pläne eingesehen hat, weil er im Rampenlicht stehen wollte. Jonas entschuldigt sich und verspricht, Lina zu helfen, und Nex akzeptiert die Entschuldigung.",
+   "anweisungen": [
+    "Zeile 2 & 5: Überarbeite den Slang, um ihn authentischer und weniger aufgesetzt klingen zu lassen. Vermeide übermäßige Verwendung von 'Digga' und 'Bruder'.",
+    "Zeile 6: Entferne die Zeile über die Umfrage. Sie ist irrelevant und lenkt von der Handlung ab.",
+    "Zeile 7: Gib Jonas eine stärkere, glaubwürdigere Motivation für das Eindringen in Nex' Zimmer. Vielleicht wollte er Nex' Ideen stehlen, um sich selbst zu beweisen, dass er auch etwas kann.",
+    "Zeile 13: Lass Nex emotionaler auf die Entdeckung reagieren, dass Jonas ihre Uni-Pläne gelesen hat. Zeige ihren Schock und ihre Enttäuschung deutlicher.",
+    "Zeile 17: Ersetze die Plattitüde durch eine konkretere Aussage, die Jonas' Entwicklung zeigt. Zum Beispiel: 'Ich glaube, du hast verstanden, dass Vertrauen nicht selbstverständlich ist.'",
+    "Zeile 11: Erweitere Jonas' Motiv. Er könnte Angst haben, von Nex übertroffen zu werden und versucht, sich einen Vorteil zu verschaffen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 519.4
+  }
+ ],
+ "dauer_s": 1584.1,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 124.5,
+  "plan_s": 288.6,
+  "dialog_s": 510.8,
+  "lektorat_s": 449.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 698.4,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.16,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jeden Morgen ein Rätsel, das mir unter die Haut geht.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ich wollte einfach auch mal im Rampenlicht stehen.",
+      "kriterium": "motiv",
+      "problem": "Das Motiv von Jonas ist zu einfach und nicht ausreichend motiviert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Ich werde mich bei Lina entschuldigen und ihr bei ihrem Projekt helfen.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu einfach und es fehlt eine Pointe oder Entscheidung, die nachwirkt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex bekommt rätselhafte Nachrichten in ihr Zimmer geschickt und verdächtigt Jonas, der jedoch abstreitet und Mia beschuldigt. Mia hat Jonas dabei beobachtet, wie er an Linas Pinnwand war und er gibt schließlich zu, dass er die Nachrichten geschrieben hat.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Jonas wollte im Rampenlicht stehen und Nex' Pläne für die Uni lesen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jeden Morgen bekommt Nex rätselhafte Nachrichten, die in ihr Zimmer geschickt werden. Sie verdächtigt Jonas, der jedoch abstreitet und Mia beschuldigt. Mia jedoch hat Jonas dabei beobachtet, wie er an Linas Pinnwand war. Jonas gibt schließlich zu, dass er die Nachrichten geschrieben hat, um im Rampenlicht zu stehen und Nex' Pläne für die Uni gelesen hat. Nex und Mia sind enttäuscht von Jonas' Verhalten, aber Jonas entschuldigt sich und verspricht, es wiedergutzumachen.",
+    "anweisungen": [
+     "Die Einleitung sollte stärker sein und einen Anreiz geben, die Geschichte weiterzuverfolgen.",
+     "Das Motiv von Jonas sollte besser motiviert sein und seine Handlungen sollten konsequenter sein.",
+     "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt.",
+     "Die Charaktere sollten mehr Tiefe haben und ihre Entscheidungen sollten besser motiviert sein.",
+     "Der Konflikt zwischen den Charakteren sollte stärker sein und persönlicher."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 330.9
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.2,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, das ist ja voll krass!",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Digga' und 'voll krass' in derselben Zeile wirken unnatürlich.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Bruder, das wird ja immer schlimmer.",
+      "Kriterium": "dialog",
+      "problem": "Ähnlich wie in Zeile 2 wirkt der Slang hier unnatürlich und übertrieben.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Heute Umfrage für das Projekt machen.",
+      "Kriterium": "logik",
+      "problem": "Der Satz ist unklar. Warum ist das relevant für die Geschichte? Es wirkt wie eine Füllung.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Ich schwöre, ich wollte nur sehen, was du so drauf hast.",
+      "Kriterium": "figuren",
+      "problem": "Jonas' Begründung wirkt schwach und unplausibel. Warum sollte er Nex' Zimmer betreten, um zu sehen, was sie 'drauf hat'?",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich wollte einfach auch mal im Rampenlicht stehen.",
+      "Kriterium": "motiv",
+      "problem": "Das Motiv ist zu simpel und wenig überzeugend. Es erklärt nicht, warum Jonas so weit gehen würde, Nex' Pläne zu stehlen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich hab auch deine Pläne für die Uni gelesen.",
+      "Kriterium": "konflikt",
+      "problem": "Das ist ein großer Vertrauensbruch, der nicht angemessen emotional reagiert wird. Nex' Reaktion in Zeile 16 ist zu neutral.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich hoffe, du hast daraus gelernt, Jonas.",
+      "Kriterium": "ende",
+      "problem": "Die Zeile ist eine Plattitüde und bietet keine echte Auflösung oder Reflexion.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jemand hat sich in Nex' Zimmer geschlichen und ihre Uni-Pläne gelesen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Jonas wollte im Rampenlicht stehen und Nex' Ideen für das Projekt haben.",
+     "wendung": "Jonas hat nicht nur die Nachrichten gefälscht, sondern auch Nex' Uni-Pläne gelesen.",
+     "offene_fragen": [
+      "Warum hat Jonas Linas Pinnwand besucht?",
+      "Wie hat Jonas Zugang zu Nex' Zimmer erhalten?"
+     ]
+    },
+    "zusammenfassung": "Jemand hat sich in Nex' Zimmer geschlichen und ihre Uni-Pläne gelesen. Nex, Jonas und Mia untersuchen den Vorfall und entdecken, dass Jonas die Nachrichten gefälscht und Nex' Pläne eingesehen hat, weil er im Rampenlicht stehen wollte. Jonas entschuldigt sich und verspricht, Lina zu helfen, und Nex akzeptiert die Entschuldigung.",
+    "anweisungen": [
+     "Zeile 2 & 5: Überarbeite den Slang, um ihn authentischer und weniger aufgesetzt klingen zu lassen. Vermeide übermäßige Verwendung von 'Digga' und 'Bruder'.",
+     "Zeile 6: Entferne die Zeile über die Umfrage. Sie ist irrelevant und lenkt von der Handlung ab.",
+     "Zeile 7: Gib Jonas eine stärkere, glaubwürdigere Motivation für das Eindringen in Nex' Zimmer. Vielleicht wollte er Nex' Ideen stehlen, um sich selbst zu beweisen, dass er auch etwas kann.",
+     "Zeile 13: Lass Nex emotionaler auf die Entdeckung reagieren, dass Jonas ihre Uni-Pläne gelesen hat. Zeige ihren Schock und ihre Enttäuschung deutlicher.",
+     "Zeile 17: Ersetze die Plattitüde durch eine konkretere Aussage, die Jonas' Entwicklung zeigt. Zum Beispiel: 'Ich glaube, du hast verstanden, dass Vertrauen nicht selbstverständlich ist.'",
+     "Zeile 11: Erweitere Jonas' Motiv. Er könnte Angst haben, von Nex übertroffen zu werden und versucht, sich einen Vorteil zu verschaffen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 519.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.2"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jeden Morgen ein Rätsel, das mir unter die Haut geht.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, die Geschichte weiterzuverfolgen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ich wollte einfach auch mal im Rampenlicht stehen.",
+    "kriterium": "motiv",
+    "problem": "Das Motiv von Jonas ist zu einfach und nicht ausreichend motiviert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Ich werde mich bei Lina entschuldigen und ihr bei ihrem Projekt helfen.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu einfach und es fehlt eine Pointe oder Entscheidung, die nachwirkt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, das ist ja voll krass!",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Digga' und 'voll krass' in derselben Zeile wirken unnatürlich.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Bruder, das wird ja immer schlimmer.",
+    "Kriterium": "dialog",
+    "problem": "Ähnlich wie in Zeile 2 wirkt der Slang hier unnatürlich und übertrieben.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Heute Umfrage für das Projekt machen.",
+    "Kriterium": "logik",
+    "problem": "Der Satz ist unklar. Warum ist das relevant für die Geschichte? Es wirkt wie eine Füllung.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Ich schwöre, ich wollte nur sehen, was du so drauf hast.",
+    "Kriterium": "figuren",
+    "problem": "Jonas' Begründung wirkt schwach und unplausibel. Warum sollte er Nex' Zimmer betreten, um zu sehen, was sie 'drauf hat'?",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich wollte einfach auch mal im Rampenlicht stehen.",
+    "Kriterium": "motiv",
+    "problem": "Das Motiv ist zu simpel und wenig überzeugend. Es erklärt nicht, warum Jonas so weit gehen würde, Nex' Pläne zu stehlen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich hab auch deine Pläne für die Uni gelesen.",
+    "Kriterium": "konflikt",
+    "problem": "Das ist ein großer Vertrauensbruch, der nicht angemessen emotional reagiert wird. Nex' Reaktion in Zeile 16 ist zu neutral.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich hoffe, du hast daraus gelernt, Jonas.",
+    "Kriterium": "ende",
+    "problem": "Die Zeile ist eine Plattitüde und bietet keine echte Auflösung oder Reflexion.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jemand hat sich in Nex' Zimmer geschlichen und ihre Uni-Pläne gelesen.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Jonas wollte im Rampenlicht stehen und Nex' Ideen für das Projekt haben.",
+   "wendung": "Jonas hat nicht nur die Nachrichten gefälscht, sondern auch Nex' Uni-Pläne gelesen.",
+   "offene_fragen": [
+    "Warum hat Jonas Linas Pinnwand besucht?",
+    "Wie hat Jonas Zugang zu Nex' Zimmer erhalten?"
+   ]
+  },
+  "zusammenfassung": "Jemand hat sich in Nex' Zimmer geschlichen und ihre Uni-Pläne gelesen. Nex, Jonas und Mia untersuchen den Vorfall und entdecken, dass Jonas die Nachrichten gefälscht und Nex' Pläne eingesehen hat, weil er im Rampenlicht stehen wollte. Jonas entschuldigt sich und verspricht, Lina zu helfen, und Nex akzeptiert die Entschuldigung.",
+  "anweisungen": [
+   "Die Einleitung sollte stärker sein und einen Anreiz geben, die Geschichte weiterzuverfolgen.",
+   "Das Motiv von Jonas sollte besser motiviert sein und seine Handlungen sollten konsequenter sein.",
+   "Das Ende sollte eine Pointe oder Entscheidung enthalten, die nachwirkt.",
+   "Die Charaktere sollten mehr Tiefe haben und ihre Entscheidungen sollten besser motiviert sein.",
+   "Der Konflikt zwischen den Charakteren sollte stärker sein und persönlicher.",
+   "Zeile 2 & 5: Überarbeite den Slang, um ihn authentischer und weniger aufgesetzt klingen zu lassen. Vermeide übermäßige Verwendung von 'Digga' und 'Bruder'.",
+   "Zeile 6: Entferne die Zeile über die Umfrage. Sie ist irrelevant und lenkt von der Handlung ab.",
+   "Zeile 7: Gib Jonas eine stärkere, glaubwürdigere Motivation für das Eindringen in Nex' Zimmer. Vielleicht wollte er Nex' Ideen stehlen, um sich selbst zu beweisen, dass er auch etwas kann.",
+   "Zeile 13: Lass Nex emotionaler auf die Entdeckung reagieren, dass Jonas ihre Uni-Pläne gelesen hat. Zeige ihren Schock und ihre Enttäuschung deutlicher.",
+   "Zeile 17: Ersetze die Plattitüde durch eine konkretere Aussage, die Jonas' Entwicklung zeigt. Zum Beispiel: 'Ich glaube, du hast verstanden, dass Vertrauen nicht selbstverständlich ist.'",
+   "Zeile 11: Erweitere Jonas' Motiv. Er könnte Angst haben, von Nex übertroffen zu werden und versucht, sich einen Vorteil zu verschaffen."
+  ]
+ },
+ "werkstatt_lauf": "31"
+}

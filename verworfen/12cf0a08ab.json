@@ -1,0 +1,684 @@
+{
+ "saetze": [
+  "Meine Noten? Total durchgeknallt!",
+  "Digga, wie kann man von A auf F absteigen?",
+  "Alter, was hast du angestellt?",
+  "Nichts! Das war jemand anderes.",
+  "Nex, ich weiß, dass du nicht gemein bist.",
+  "Was? Ich bin nicht gemein! Aber irgendwer hat meine Noten manipuliert!",
+  "Max ist doch erst zwölf, was soll der schon anstellen?",
+  "Mia, du warst oft mit meiner App gesehen. Hast du was damit zu tun?",
+  "Nex, bitte. Ich würde dir nie schaden.",
+  "Dann sag mir, wer es war!",
+  "Ich... ich weiß es nicht.",
+  "Wir müssen das herausfinden. Teamwork!",
+  "Nex' Lehrer droht mit Nachprüfungen.",
+  "Das kann nicht wahr sein!",
+  "Nex, bitte glaub mir.",
+  "Dann beweis es mir!",
+  "Max? Du?",
+  "Was? Nein, Bruder! Wir sind beste Freunde.",
+  "Okay, du kleiner Hacker. Aber nächste Mal fragst du erst!",
+  "Und warum hast du dann nichts gesagt, Mia?",
+  "Ich wollte dich nicht verletzen.",
+  "Das ist ja mal eine krasse Geschichte.",
+  "Krass ist gar kein Wort dafür!",
+  "Nex, bitte versteh doch.",
+  "Verstehen? Mia, du hast mich in die Scheiße geritten!",
+  "Okay, Leute, chillt mal. Wir kriegen das hin.",
+  "Max, warum hast du das getan?",
+  "Und mich einfach so in den Abgrund schicken?",
+  "Nex, reg dich ab. Wir finden eine Lösung.",
+  "Nex, bitte. Es tut mir leid.",
+  "Tut mir leid? Das reicht nicht!",
+  "Nex, komm schon. Gib Mia eine Chance.",
+  "Eine Chance? Sie hat mich verraten!",
+  "Nex, ich... ich liebe dich als Freundin.",
+  "Wer hätte gedacht, dass ein kleiner Bruder so viel Chaos anrichten kann? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "erzaehler",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "aufgeregt",
+  "lustig",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Noten",
+  "Hacker",
+  "Schuld",
+  "Freundschaft",
+  "Chaos",
+  "Schule"
+ ],
+ "hashtags": [
+  "#Nexus",
+  "#Freundschaft",
+  "#Schule",
+  "#Missverständnis",
+  "#TikTok",
+  "#Kurzgeschichte",
+  "#Animation",
+  "#Deutsch"
+ ],
+ "titel": "Noten-Hacker im Visier",
+ "stimmung": "lustig",
+ "beschreibung": "Nex' Noten sind plötzlich im Keller. Wer steckt dahinter? Und warum vertuscht Mia etwas? Eine verrückte Geschichte über Freundschaft und Missverständnisse.",
+ "pruef_fehler": [],
+ "woerter": 244,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Linas Noten gehen plötzlich von A auf F runter, obwohl sie immer gut in der Schule war. Sie verdächtigt ihre Klassenkameradin Mia, bis sie herausfindet, dass Mias kleiner Bruder heimlich ihre Schul-App manipuliert.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Mias kleiner Bruder, Max, hat Nex' Schul-App manipuliert, weil er dachte, Nex sei gemein zu Mia. Er wollte sie beschützen, ohne dass Mia es wusste.\nMOTIVE:\n- Nex: Will ihre Noten zurück und den Schuldigen finden. Verbirgt ihre Wut und Verdacht gegen Mia.\n- Mia: Will Nex helfen, aber vertuscht Max' Rolle. Verbirgt ihre Angst, Nex zu verlieren.\n- Jonas: Will Nex beeindrucken und den Helden spielen. Verbirgt seine Unsicherheit.\nHOOK: \"Meine Noten? Total durchgeknallt!\"\nKONFLIKT: Nex vs. Mia – Nex will den Täter finden, Mia will Nex schützen.\nHINWEISE:\n- Mia: \"Nex, ich weiß, dass du nicht gemein bist.\"\n- Jonas: \"Max ist doch erst zwölf, was soll der schon anstellen?\"\nFALSCHE_FAEHRTE: Nex verdächtigt Mia, weil sie oft mit Nex' Noten-App gesehen wurde.\nESKALATION: Nex' Lehrer droht mit Nachprüfungen, Jonas macht sich zum Anführer der \"Ermittlungen\".\nWENDUNG: Max gesteht, dass er die App manipuliert hat.\nAUFLOESUNG: Max: \"Ich dachte, du bist gemein zu Mia.\"\nENDE: Nex lacht und sagt: \"Okay, du kleiner Hacker. Aber nächste Mal fragst du erst!\"\nSTIMMUNG: lustig|spannung\nORTE: klassenzimmer|jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1728.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 152.4,
+  "plan_s": 303.2,
+  "dialog_s": 521.5,
+  "lektorat_s": 498.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "12cf0a08ab",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Nex, ich weiß, dass du nicht gemein bist.",
+     "kriterium": "dialog",
+     "problem": "Mia sagt hier etwas, das nicht direkt auf die Situation passt und die Spannung verringert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich... ich weiß es nicht.",
+     "kriterium": "konflikt",
+     "problem": "Mia gibt hier keine klare Antwort, was den Konflikt nicht vorantreibt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Tut mir leid? Das reicht nicht!",
+     "kriterium": "ende",
+     "problem": "Diese Zeile lässt die Geschichte abrupt enden, ohne dass eine Lösung oder Versöhnung angedeutet wird.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex' Noten wurden manipuliert.",
+    "wer_ist_verantwortlich": "Max, Nex' kleiner Bruder.",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex' Noten werden manipuliert, was ihn wütend macht. Er verdächtigt Mia, die jedoch unschuldig ist. Max, Nex' kleiner Bruder, gibt schließlich zu, dass er die Noten manipuliert hat. Mia hatte Angst, Nex zu verletzen, und sagt nichts. Nex ist enttäuscht von Mia und Max.",
+   "anweisungen": [
+    "In Zeile 5 sollte Mia eine Frage stellen oder eine klare Aussage machen, die den Konflikt verstärkt.",
+    "In Zeile 10 sollte Mia eine klare Antwort geben oder zumindest eine Andeutung machen, wer responsible sein könnte.",
+    "In Zeile 25 sollte eine Lösung oder Versöhnung angedeutet werden, um die Geschichte weniger abrupt enden zu lassen.",
+    "Es wäre hilfreich, das Motiv von Max für die Notenmanipulation zu klären.",
+    "Ein paar mehr Füllsätze oder Wiederholungen könnten entfernt werden, um die Straffheit zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 389.2
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 3,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.2,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 3,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "2 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, wie kann man von A auf F absteigen?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' und die Formulierung sind nicht glaubwürdig für 17-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Nichts! Das war jemand anderes.",
+     "kriterium": "figuren",
+     "problem": "Nex' Verhalten ist unlogisch. Er beschuldigt seine Freunde, ohne Beweise, und weigert sich, Verantwortung zu übernehmen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Hast du was damit zu tun?",
+     "kriterium": "dialog",
+     "problem": "Die Anschuldigung an Mia kommt abrupt und ohne Vorbereitung. Nex hat keinen Grund, sie zu verdächtigen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Und warum hast du dann nichts gesagt, Mia?",
+     "kriterium": "logik",
+     "problem": "Mia's Schweigen ist unplausibel. Wenn sie nichts wusste, hätte sie das sofort klargestellt. Wenn sie es wusste, hätte sie Nex gewarnt.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Mia, du hast mich in die Scheiße geritten!",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu vulgär für die Zielgruppe und der Ausdruck ist übertrieben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 34,
+     "Zitat": "Nex, ich... ich liebe dich als Freundin.",
+     "kriterium": "figuren",
+     "problem": "Diese Aussage kommt völlig unerwartet und ohne Vorbereitung. Die Beziehung zwischen Nex und Mia wird nicht ausreichend etabliert, um diese Aussage glaubwürdig zu machen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 12,
+     "Zitat": "Teamwork!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Ausruf wirkt aufgesetzt und unpassend im Kontext der angespannten Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Max? Du? Was? Nein, Bruder!",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind übertrieben und wirken unnatürlich. Die Wiederholung von 'Was?' ist unnötig.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "NEX' Noten wurden manipuliert, was zu Nachprüfungen führen könnte.",
+    "wer_ist_verantwortlich": "Max",
+    "motiv": "unklar",
+    "wendung": "Max, der jüngere Bruder, ist der Verantwortliche.",
+    "offene_fragen": [
+     "Warum hat Max die Noten manipuliert?",
+     "Warum hat Mia nicht sofort gesagt, dass Max es war?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil seine Noten plötzlich schlecht sind. Er beschuldigt seine Freunde Mia und Jonas, etwas damit zu tun zu haben, und findet schließlich heraus, dass sein jüngerer Bruder Max, ein Hacker, die Noten manipuliert hat. Am Ende versöhnen sich Nex und Mia, nachdem Max sich entschuldigt hat.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, wie kann man von A auf F absteigen?' durch eine natürlichere Formulierung, die Nex' Frustration ausdrückt, ohne Slang zu verwenden.",
+    "Zeile 4: Überarbeite Nex' Reaktion, um ihn verantwortungsbewusster und weniger impulsiv darzustellen. Lass ihn zunächst die Situation analysieren, bevor er Anschuldigungen erhebt.",
+    "Zeile 8: Füge eine Szene hinzu, in der Mia und Nex eine engere Beziehung haben, um die spätere Aussage in Zeile 34 glaubwürdiger zu machen.",
+    "Zeile 17: Vereinfache den Dialog. 'Max? Du? Was? Nein, Bruder!' kann zu 'Max? Du hast das gemacht?' reduziert werden.",
+    "Zeile 20: Gib Mia einen plausiblen Grund für ihr Schweigen. Vielleicht hat sie Angst gehabt, Nex noch mehr in Schwierigkeiten zu bringen.",
+    "Zeile 25: Ersetze 'Mia, du hast mich in die Scheiße geritten!' durch eine weniger vulgäre Formulierung, die Nex' Ärger ausdrückt, aber nicht beleidigend ist.",
+    "Zeile 34: Entferne die Aussage 'Nex, ich... ich liebe dich als Freundin.' oder etabliere eine romantische Spannung zwischen den Charakteren vorher."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 675.8
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 4.5,
+   "konflikt": 5.0,
+   "dialog": 4.0,
+   "wendung": 4.5,
+   "ende": 3.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.45,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.71,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Nex, ich weiß, dass du nicht gemein bist.",
+      "kriterium": "dialog",
+      "problem": "Mia sagt hier etwas, das nicht direkt auf die Situation passt und die Spannung verringert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich... ich weiß es nicht.",
+      "kriterium": "konflikt",
+      "problem": "Mia gibt hier keine klare Antwort, was den Konflikt nicht vorantreibt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Tut mir leid? Das reicht nicht!",
+      "kriterium": "ende",
+      "problem": "Diese Zeile lässt die Geschichte abrupt enden, ohne dass eine Lösung oder Versöhnung angedeutet wird.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex' Noten wurden manipuliert.",
+     "wer_ist_verantwortlich": "Max, Nex' kleiner Bruder.",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex' Noten werden manipuliert, was ihn wütend macht. Er verdächtigt Mia, die jedoch unschuldig ist. Max, Nex' kleiner Bruder, gibt schließlich zu, dass er die Noten manipuliert hat. Mia hatte Angst, Nex zu verletzen, und sagt nichts. Nex ist enttäuscht von Mia und Max.",
+    "anweisungen": [
+     "In Zeile 5 sollte Mia eine Frage stellen oder eine klare Aussage machen, die den Konflikt verstärkt.",
+     "In Zeile 10 sollte Mia eine klare Antwort geben oder zumindest eine Andeutung machen, wer responsible sein könnte.",
+     "In Zeile 25 sollte eine Lösung oder Versöhnung angedeutet werden, um die Geschichte weniger abrupt enden zu lassen.",
+     "Es wäre hilfreich, das Motiv von Max für die Notenmanipulation zu klären.",
+     "Ein paar mehr Füllsätze oder Wiederholungen könnten entfernt werden, um die Straffheit zu erhöhen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 389.2
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 3,
+     "konflikt": 5,
+     "dialog": 2,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.2,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 3,
+     "konflikt": 5,
+     "dialog": 2,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "2 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, wie kann man von A auf F absteigen?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' und die Formulierung sind nicht glaubwürdig für 17-Jährige.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Nichts! Das war jemand anderes.",
+      "kriterium": "figuren",
+      "problem": "Nex' Verhalten ist unlogisch. Er beschuldigt seine Freunde, ohne Beweise, und weigert sich, Verantwortung zu übernehmen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Hast du was damit zu tun?",
+      "kriterium": "dialog",
+      "problem": "Die Anschuldigung an Mia kommt abrupt und ohne Vorbereitung. Nex hat keinen Grund, sie zu verdächtigen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Und warum hast du dann nichts gesagt, Mia?",
+      "kriterium": "logik",
+      "problem": "Mia's Schweigen ist unplausibel. Wenn sie nichts wusste, hätte sie das sofort klargestellt. Wenn sie es wusste, hätte sie Nex gewarnt.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Mia, du hast mich in die Scheiße geritten!",
+      "kriterium": "dialog",
+      "problem": "Die Sprache ist zu vulgär für die Zielgruppe und der Ausdruck ist übertrieben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 34,
+      "Zitat": "Nex, ich... ich liebe dich als Freundin.",
+      "kriterium": "figuren",
+      "problem": "Diese Aussage kommt völlig unerwartet und ohne Vorbereitung. Die Beziehung zwischen Nex und Mia wird nicht ausreichend etabliert, um diese Aussage glaubwürdig zu machen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 12,
+      "Zitat": "Teamwork!",
+      "kriterium": "dialog",
+      "problem": "Jonas' Ausruf wirkt aufgesetzt und unpassend im Kontext der angespannten Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Max? Du? Was? Nein, Bruder!",
+      "kriterium": "dialog",
+      "problem": "Die Dialoge sind übertrieben und wirken unnatürlich. Die Wiederholung von 'Was?' ist unnötig.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "NEX' Noten wurden manipuliert, was zu Nachprüfungen führen könnte.",
+     "wer_ist_verantwortlich": "Max",
+     "motiv": "unklar",
+     "wendung": "Max, der jüngere Bruder, ist der Verantwortliche.",
+     "offene_fragen": [
+      "Warum hat Max die Noten manipuliert?",
+      "Warum hat Mia nicht sofort gesagt, dass Max es war?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil seine Noten plötzlich schlecht sind. Er beschuldigt seine Freunde Mia und Jonas, etwas damit zu tun zu haben, und findet schließlich heraus, dass sein jüngerer Bruder Max, ein Hacker, die Noten manipuliert hat. Am Ende versöhnen sich Nex und Mia, nachdem Max sich entschuldigt hat.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, wie kann man von A auf F absteigen?' durch eine natürlichere Formulierung, die Nex' Frustration ausdrückt, ohne Slang zu verwenden.",
+     "Zeile 4: Überarbeite Nex' Reaktion, um ihn verantwortungsbewusster und weniger impulsiv darzustellen. Lass ihn zunächst die Situation analysieren, bevor er Anschuldigungen erhebt.",
+     "Zeile 8: Füge eine Szene hinzu, in der Mia und Nex eine engere Beziehung haben, um die spätere Aussage in Zeile 34 glaubwürdiger zu machen.",
+     "Zeile 17: Vereinfache den Dialog. 'Max? Du? Was? Nein, Bruder!' kann zu 'Max? Du hast das gemacht?' reduziert werden.",
+     "Zeile 20: Gib Mia einen plausiblen Grund für ihr Schweigen. Vielleicht hat sie Angst gehabt, Nex noch mehr in Schwierigkeiten zu bringen.",
+     "Zeile 25: Ersetze 'Mia, du hast mich in die Scheiße geritten!' durch eine weniger vulgäre Formulierung, die Nex' Ärger ausdrückt, aber nicht beleidigend ist.",
+     "Zeile 34: Entferne die Aussage 'Nex, ich... ich liebe dich als Freundin.' oder etabliere eine romantische Spannung zwischen den Charakteren vorher."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 675.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.71",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.2",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "2 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Nex, ich weiß, dass du nicht gemein bist.",
+    "kriterium": "dialog",
+    "problem": "Mia sagt hier etwas, das nicht direkt auf die Situation passt und die Spannung verringert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich... ich weiß es nicht.",
+    "kriterium": "konflikt",
+    "problem": "Mia gibt hier keine klare Antwort, was den Konflikt nicht vorantreibt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Tut mir leid? Das reicht nicht!",
+    "kriterium": "ende",
+    "problem": "Diese Zeile lässt die Geschichte abrupt enden, ohne dass eine Lösung oder Versöhnung angedeutet wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, wie kann man von A auf F absteigen?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' und die Formulierung sind nicht glaubwürdig für 17-Jährige.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Nichts! Das war jemand anderes.",
+    "kriterium": "figuren",
+    "problem": "Nex' Verhalten ist unlogisch. Er beschuldigt seine Freunde, ohne Beweise, und weigert sich, Verantwortung zu übernehmen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Hast du was damit zu tun?",
+    "kriterium": "dialog",
+    "problem": "Die Anschuldigung an Mia kommt abrupt und ohne Vorbereitung. Nex hat keinen Grund, sie zu verdächtigen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Und warum hast du dann nichts gesagt, Mia?",
+    "kriterium": "logik",
+    "problem": "Mia's Schweigen ist unplausibel. Wenn sie nichts wusste, hätte sie das sofort klargestellt. Wenn sie es wusste, hätte sie Nex gewarnt.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Mia, du hast mich in die Scheiße geritten!",
+    "kriterium": "dialog",
+    "problem": "Die Sprache ist zu vulgär für die Zielgruppe und der Ausdruck ist übertrieben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 34,
+    "Zitat": "Nex, ich... ich liebe dich als Freundin.",
+    "kriterium": "figuren",
+    "problem": "Diese Aussage kommt völlig unerwartet und ohne Vorbereitung. Die Beziehung zwischen Nex und Mia wird nicht ausreichend etabliert, um diese Aussage glaubwürdig zu machen.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "NEX' Noten wurden manipuliert, was zu Nachprüfungen führen könnte.",
+   "wer_ist_verantwortlich": "Max",
+   "motiv": "unklar",
+   "wendung": "Max, der jüngere Bruder, ist der Verantwortliche.",
+   "offene_fragen": [
+    "Warum hat Max die Noten manipuliert?",
+    "Warum hat Mia nicht sofort gesagt, dass Max es war?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil seine Noten plötzlich schlecht sind. Er beschuldigt seine Freunde Mia und Jonas, etwas damit zu tun zu haben, und findet schließlich heraus, dass sein jüngerer Bruder Max, ein Hacker, die Noten manipuliert hat. Am Ende versöhnen sich Nex und Mia, nachdem Max sich entschuldigt hat.",
+  "anweisungen": [
+   "In Zeile 5 sollte Mia eine Frage stellen oder eine klare Aussage machen, die den Konflikt verstärkt.",
+   "In Zeile 10 sollte Mia eine klare Antwort geben oder zumindest eine Andeutung machen, wer responsible sein könnte.",
+   "In Zeile 25 sollte eine Lösung oder Versöhnung angedeutet werden, um die Geschichte weniger abrupt enden zu lassen.",
+   "Es wäre hilfreich, das Motiv von Max für die Notenmanipulation zu klären.",
+   "Ein paar mehr Füllsätze oder Wiederholungen könnten entfernt werden, um die Straffheit zu erhöhen.",
+   "Zeile 2: Ersetze 'Digga, wie kann man von A auf F absteigen?' durch eine natürlichere Formulierung, die Nex' Frustration ausdrückt, ohne Slang zu verwenden.",
+   "Zeile 4: Überarbeite Nex' Reaktion, um ihn verantwortungsbewusster und weniger impulsiv darzustellen. Lass ihn zunächst die Situation analysieren, bevor er Anschuldigungen erhebt.",
+   "Zeile 8: Füge eine Szene hinzu, in der Mia und Nex eine engere Beziehung haben, um die spätere Aussage in Zeile 34 glaubwürdiger zu machen.",
+   "Zeile 17: Vereinfache den Dialog. 'Max? Du? Was? Nein, Bruder!' kann zu 'Max? Du hast das gemacht?' reduziert werden.",
+   "Zeile 20: Gib Mia einen plausiblen Grund für ihr Schweigen. Vielleicht hat sie Angst gehabt, Nex noch mehr in Schwierigkeiten zu bringen.",
+   "Zeile 25: Ersetze 'Mia, du hast mich in die Scheiße geritten!' durch eine weniger vulgäre Formulierung, die Nex' Ärger ausdrückt, aber nicht beleidigend ist.",
+   "Zeile 34: Entferne die Aussage 'Nex, ich... ich liebe dich als Freundin.' oder etabliere eine romantische Spannung zwischen den Charakteren vorher."
+  ]
+ },
+ "werkstatt_lauf": "31"
+}

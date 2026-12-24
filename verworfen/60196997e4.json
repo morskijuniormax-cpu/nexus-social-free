@@ -1,0 +1,678 @@
+{
+ "saetze": [
+  "Mia, ich brauche deine Hilfe – wieder.",
+  "Schon wieder so eine Nachricht? Was steht drin?",
+  "Finde den Schlüssel, der die Tür zur Wahrheit öffnet, bevor die Zeit abläuft.",
+  "Was macht ihr da?",
+  "Nichts, Lea. Geh einfach.",
+  "Ihr seid so komisch! Ich will auch mitmachen!",
+  "Nein, das ist zu gefährlich.",
+  "Okay, wir müssen zum alten Schullager. Da gibt es eine Geheimtür.",
+  "Und was dann?",
+  "Wir finden den Schlüssel und beenden das.",
+  "Ich komm mit, ob ihr wollt oder nicht!",
+  "Verdammt, Lea, das ist kein Spiel!",
+  "Lass sie, Nex. Sie wird es eh herausfinden.",
+  "Mia, ich kann nicht immer hier sein, um dich zu beschützen.",
+  "Warum sagst du so was?",
+  "Diese Nachrichten... sie sind wichtig, glaub mir.",
+  "Okay, jetzt redet mal Klartext! Was ist hier los?",
+  "Lea, wenn du mitkommst, musst du versprechen, still zu sein.",
+  "Versprochen! Wild, oder?",
+  "Nein, das ist nicht wild, Lea. Das ist ernst.",
+  "Wir müssen uns beeilen. Die Zeit läuft uns davon.",
+  "Okay, lasst uns gehen.",
+  "Ich bin kein normaler Schüler. Ich bin hier, um dich zu beschützen, Mia.",
+  "Warum hast du mir das nicht früher gesagt?",
+  "Weil ich dich nicht in noch größere Gefahr bringen wollte.",
+  "Warte, Nex. Wenn du ein Undercover-Agent bist, wer sind dann die Leute, die diese Nachrichten schicken?",
+  "Meine Vorgesetzten. Sie geben mir die Aufgaben, um die Gang zu stoppen.",
+  "Und warum sollte ich dir glauben? Vielleicht bist du einfach nur verrückt!",
+  "Lea, halt die Klappe! Nex versucht, uns zu helfen.",
+  "Mia, ich wollte dich nicht anlügen. Ich wollte dich nur beschützen.",
+  "Ich weiß, Nex. Aber warum hast du mir das nicht früher gesagt?",
+  "Was? Das ist ja krass! Ich muss das sofort posten!",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "lea",
+  "nex",
+  "nex",
+  "mia",
+  "nex",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "geheimnisvolle Nachrichten",
+  "Undercover-Agent",
+  "gefährliche Gang",
+  "Schutz",
+  "Wahrheit",
+  "Geheimnis",
+  "Schlüssel",
+  "Gefahr"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Undercover",
+  "#Gefahr",
+  "#Geheimnis",
+  "#Schule",
+  "#TikTok",
+  "#Kurzgeschichte",
+  "#Nexus"
+ ],
+ "titel": "Wer schickt die geheimnisvollen Nachrichten?",
+ "stimmung": "spannung",
+ "beschreibung": "Mia erhält mysteriöse Nachrichten und muss mit Hilfe ihres rätselhaften Mitschülers Nex Aufgaben lösen. Doch die letzte Aufgabe enthüllt eine überraschende Wahrheit über ihn.",
+ "pruef_fehler": [],
+ "woerter": 281,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Mia erhält täglich eine mysteriöse Nachricht mit einer Aufgabe, die sie nur mit Hilfe ihres neuen, rätselhaften Mitschülers lösen kann, doch die letzte Aufgabe enthüllt eine überraschende Wahrheit über ihn.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Nex ist eigentlich ein Undercover-Agent, der Mia vor einer gefährlichen Gang beschützen soll. Die mysteriösen Nachrichten stammen von seinen Vorgesetzten.\n\nMOTIVE:\n- Nex: Will Mia beschützen und die Gang aufhalten, ohne seine wahre Identität preiszugeben.\n- Mia: Will die Aufgaben lösen und herausfinden, wer hinter den Nachrichten steckt.\n- Lea: Will das Geheimnis um Nex und die Nachrichten aufdecken, um eine spannende Story zu haben.\n\nHOOK: \"Mia, ich brauche deine Hilfe – wieder.\"\n\nKONFLIKT: Mia und Nex wollen die Aufgaben lösen, aber Lea droht, ihr Geheimnis zu verraten. Mia riskiert, in Gefahr zu geraten, wenn sie die Aufgaben nicht löst.\n\nHINWEISE:\n- Nex: \"Ich kann nicht immer hier sein, um dich zu beschützen.\"\n- Nex: \"Diese Nachrichten... sie sind wichtig, glaub mir.\"\n\nFALSCHE_FAEHRTE: Lea, weil sie ständig neugierig ist und versucht, das Geheimnis zu lügen.\n\nESKALATION: Die Aufgaben werden immer gefährlicher, und Lea droht, alles an die ganze Schule zu verbreiten.\n\nWENDUNG: Nex enthüllt seine wahre Identität als Undercover-Agent.\n\nAUFLOESUNG: Nex: \"Ich bin kein normaler Schüler. Ich bin hier, um dich zu beschützen, Mia.\"\n\nENDE: Mia: \"Warum hast du mir das nicht früher gesagt?\" Nex: \"Weil ich dich nicht in noch größere Gefahr bringen wollte.\" (Lea steht mit offenem Mund da und hält ihr Handy bereit.)\n\nSTIMMUNG: Spannung\n\nORTE: Klassenzimmer, Schulhof",
+ "versuch": 1,
+ "dauer_s": 1651.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 132.1,
+  "plan_s": 289.6,
+  "dialog_s": 576.6,
+  "lektorat_s": 495.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "60196997e4",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "zitat": "Finde den Schlüssel, der die Tür zur Wahrheit öffnet, bevor die Zeit abläuft.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, was der Schlüssel mit der Wahrheit zu tun hat und warum er gefunden werden muss.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Ich bin kein normaler Schüler. Ich bin hier, um dich zu beschützen, Mia.",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile klingt zu gestelzt und nicht wie ein echter Teenager.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "zitat": "Was? Das ist ja krass! Ich muss das sofort posten!",
+     "kriterium": "konflikt",
+     "problem": "Dieser Konflikt zwischen Lea und den anderen Figuren wird nicht ausreichend aufgelöst.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia und Nex müssen einen Schlüssel finden, um eine Tür zur Wahrheit zu öffnen.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer schickt die Nachrichten?",
+     "Welche Gang will Nex stoppen?",
+     "Was hat der Schlüssel mit der Wahrheit zu tun?"
+    ]
+   },
+   "zusammenfassung": "Mia erhält eine Nachricht, die sie und Nex auf die Suche nach einem Schlüssel zur Wahrheit führt. Lea will mitmachen, doch Nex warnt sie vor der Gefahr. Mia erfährt, dass Nex ein Undercover-Agent ist, der sie beschützt.",
+   "anweisungen": [
+    "Klarstellen, wer die Nachrichten schickt und warum der Schlüssel gefunden werden muss.",
+    "Die Konflikte zwischen den Figuren besser auflösen.",
+    "Den Dialog natürlicher gestalten, damit er echter klingt.",
+    "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu machen.",
+    "Die Handlung straffer gestalten, um Füllsätze und Wiederholungen zu vermeiden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 314.4
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Schon wieder so eine Nachricht?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig informativ. Er gibt keinen Aufschluss über den Inhalt der Nachrichten.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Finde den Schlüssel, der die Tür zur Wahrheit öffnet",
+     "kriterium": "logik",
+     "problem": "Die Formulierung ist sehr abstrakt und wenig greifbar. Was bedeutet 'Tür zur Wahrheit'? Es wirkt konstruiert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ihr seid so komisch!",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion wirkt überzogen und wenig motiviert. Warum ist sie wütend?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Verdammt, Lea, das ist kein Spiel!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist steif und wenig natürlich. Nex' Reaktion wirkt übertrieben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Diese Nachrichten... sie sind wichtig, glaub mir.",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und wiederholt, dass die Nachrichten wichtig sind. Es fügt nichts zur Handlung hinzu.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Ich bin kein normaler Schüler.",
+     "kriterium": "logik",
+     "problem": "Die Enthüllung kommt zu spät und wirkt erzwungen. Es hätte früher angedeutet werden können, dass Nex etwas verbirgt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 32,
+     "Zitat": "Ich muss das sofort posten!",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion ist wieder einmal klischeehaft und wenig überraschend. Es verstärkt das Bild einer oberflächlichen Figur.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia und Nex müssen einen Schlüssel finden, um eine Tür zur Wahrheit zu öffnen, und begeben sich zu einem alten Schullager.",
+    "wer_ist_verantwortlich": "Unklar, wer die Nachrichten schickt, aber Nex' Vorgesetzte geben ihm die Aufgaben.",
+    "motiv": "Nex will Mia beschützen und die Gang stoppen.",
+    "wendung": "Nex ist ein Undercover-Agent.",
+    "offene_fragen": [
+     "Was ist die 'Wahrheit', die der Schlüssel öffnet?",
+     "Welche Gang will Nex stoppen?",
+     "Wer hat die Nachrichten geschickt und warum?",
+     "Was ist Nex' eigentliche Aufgabe?"
+    ]
+   },
+   "zusammenfassung": "Mia erhält eine mysteriöse Nachricht, die sie und Nex zu einem alten Schullager führt, um einen Schlüssel zu finden. Lea schließt sich ihnen an, obwohl Nex sie warnt, und es stellt sich heraus, dass Nex ein Undercover-Agent ist, der eine Gang aufhalten soll. Mia ist verärgert, dass Nex ihr die Wahrheit verschwiegen hat, und Lea will die Enthüllung sofort posten.",
+   "anweisungen": [
+    "Zeile 3: Formuliere die Nachricht um, um sie konkreter und spannender zu machen. Statt 'Tür zur Wahrheit' könnte es z.B. 'den Beweis für den Verrat' sein.",
+    "Zeile 6: Gib Lea einen stärkeren Motiv für ihre Wut. Vielleicht hat sie etwas mit der 'Wahrheit' zu tun.",
+    "Zeile 16: Streiche die Zeile. Die Wichtigkeit der Nachrichten sollte sich aus der Handlung ergeben, nicht durch eine explizite Aussage.",
+    "Zeile 23: Baue subtile Hinweise auf Nex' ungewöhnliche Situation ein, bevor er seine Rolle enthüllt. Das macht die Wendung glaubwürdiger.",
+    "Zeile 32: Gib Lea eine komplexere Motivation für das Posten. Vielleicht will sie Aufmerksamkeit oder hat Angst.",
+    "Überarbeite den Dialog insgesamt, um ihn natürlicher und weniger klischeehaft zu gestalten. Nutze Slang, der zur Zielgruppe passt, aber vermeide es, ihn in jeden Satz zu packen.",
+    "Entwickle die offenen Fragen weiter. Was ist die Gang? Was ist die 'Wahrheit'? Das gibt der Geschichte mehr Tiefe und Potenzial für Fortsetzungen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 560.8
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 5.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.85,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 3,
+      "zitat": "Finde den Schlüssel, der die Tür zur Wahrheit öffnet, bevor die Zeit abläuft.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, was der Schlüssel mit der Wahrheit zu tun hat und warum er gefunden werden muss.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Ich bin kein normaler Schüler. Ich bin hier, um dich zu beschützen, Mia.",
+      "kriterium": "dialog",
+      "problem": "Diese Zeile klingt zu gestelzt und nicht wie ein echter Teenager.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 32,
+      "zitat": "Was? Das ist ja krass! Ich muss das sofort posten!",
+      "kriterium": "konflikt",
+      "problem": "Dieser Konflikt zwischen Lea und den anderen Figuren wird nicht ausreichend aufgelöst.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia und Nex müssen einen Schlüssel finden, um eine Tür zur Wahrheit zu öffnen.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer schickt die Nachrichten?",
+      "Welche Gang will Nex stoppen?",
+      "Was hat der Schlüssel mit der Wahrheit zu tun?"
+     ]
+    },
+    "zusammenfassung": "Mia erhält eine Nachricht, die sie und Nex auf die Suche nach einem Schlüssel zur Wahrheit führt. Lea will mitmachen, doch Nex warnt sie vor der Gefahr. Mia erfährt, dass Nex ein Undercover-Agent ist, der sie beschützt.",
+    "anweisungen": [
+     "Klarstellen, wer die Nachrichten schickt und warum der Schlüssel gefunden werden muss.",
+     "Die Konflikte zwischen den Figuren besser auflösen.",
+     "Den Dialog natürlicher gestalten, damit er echter klingt.",
+     "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu machen.",
+     "Die Handlung straffer gestalten, um Füllsätze und Wiederholungen zu vermeiden."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 314.4
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Schon wieder so eine Nachricht?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig informativ. Er gibt keinen Aufschluss über den Inhalt der Nachrichten.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Finde den Schlüssel, der die Tür zur Wahrheit öffnet",
+      "kriterium": "logik",
+      "problem": "Die Formulierung ist sehr abstrakt und wenig greifbar. Was bedeutet 'Tür zur Wahrheit'? Es wirkt konstruiert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Ihr seid so komisch!",
+      "kriterium": "figuren",
+      "problem": "Leas Reaktion wirkt überzogen und wenig motiviert. Warum ist sie wütend?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Verdammt, Lea, das ist kein Spiel!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist steif und wenig natürlich. Nex' Reaktion wirkt übertrieben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Diese Nachrichten... sie sind wichtig, glaub mir.",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und wiederholt, dass die Nachrichten wichtig sind. Es fügt nichts zur Handlung hinzu.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Ich bin kein normaler Schüler.",
+      "kriterium": "logik",
+      "problem": "Die Enthüllung kommt zu spät und wirkt erzwungen. Es hätte früher angedeutet werden können, dass Nex etwas verbirgt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 32,
+      "Zitat": "Ich muss das sofort posten!",
+      "kriterium": "figuren",
+      "problem": "Leas Reaktion ist wieder einmal klischeehaft und wenig überraschend. Es verstärkt das Bild einer oberflächlichen Figur.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia und Nex müssen einen Schlüssel finden, um eine Tür zur Wahrheit zu öffnen, und begeben sich zu einem alten Schullager.",
+     "wer_ist_verantwortlich": "Unklar, wer die Nachrichten schickt, aber Nex' Vorgesetzte geben ihm die Aufgaben.",
+     "motiv": "Nex will Mia beschützen und die Gang stoppen.",
+     "wendung": "Nex ist ein Undercover-Agent.",
+     "offene_fragen": [
+      "Was ist die 'Wahrheit', die der Schlüssel öffnet?",
+      "Welche Gang will Nex stoppen?",
+      "Wer hat die Nachrichten geschickt und warum?",
+      "Was ist Nex' eigentliche Aufgabe?"
+     ]
+    },
+    "zusammenfassung": "Mia erhält eine mysteriöse Nachricht, die sie und Nex zu einem alten Schullager führt, um einen Schlüssel zu finden. Lea schließt sich ihnen an, obwohl Nex sie warnt, und es stellt sich heraus, dass Nex ein Undercover-Agent ist, der eine Gang aufhalten soll. Mia ist verärgert, dass Nex ihr die Wahrheit verschwiegen hat, und Lea will die Enthüllung sofort posten.",
+    "anweisungen": [
+     "Zeile 3: Formuliere die Nachricht um, um sie konkreter und spannender zu machen. Statt 'Tür zur Wahrheit' könnte es z.B. 'den Beweis für den Verrat' sein.",
+     "Zeile 6: Gib Lea einen stärkeren Motiv für ihre Wut. Vielleicht hat sie etwas mit der 'Wahrheit' zu tun.",
+     "Zeile 16: Streiche die Zeile. Die Wichtigkeit der Nachrichten sollte sich aus der Handlung ergeben, nicht durch eine explizite Aussage.",
+     "Zeile 23: Baue subtile Hinweise auf Nex' ungewöhnliche Situation ein, bevor er seine Rolle enthüllt. Das macht die Wendung glaubwürdiger.",
+     "Zeile 32: Gib Lea eine komplexere Motivation für das Posten. Vielleicht will sie Aufmerksamkeit oder hat Angst.",
+     "Überarbeite den Dialog insgesamt, um ihn natürlicher und weniger klischeehaft zu gestalten. Nutze Slang, der zur Zielgruppe passt, aber vermeide es, ihn in jeden Satz zu packen.",
+     "Entwickle die offenen Fragen weiter. Was ist die Gang? Was ist die 'Wahrheit'? Das gibt der Geschichte mehr Tiefe und Potenzial für Fortsetzungen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 560.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.63",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 3,
+    "zitat": "Finde den Schlüssel, der die Tür zur Wahrheit öffnet, bevor die Zeit abläuft.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, was der Schlüssel mit der Wahrheit zu tun hat und warum er gefunden werden muss.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Ich bin kein normaler Schüler. Ich bin hier, um dich zu beschützen, Mia.",
+    "kriterium": "dialog",
+    "problem": "Diese Zeile klingt zu gestelzt und nicht wie ein echter Teenager.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 32,
+    "zitat": "Was? Das ist ja krass! Ich muss das sofort posten!",
+    "kriterium": "konflikt",
+    "problem": "Dieser Konflikt zwischen Lea und den anderen Figuren wird nicht ausreichend aufgelöst.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Schon wieder so eine Nachricht?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig informativ. Er gibt keinen Aufschluss über den Inhalt der Nachrichten.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Finde den Schlüssel, der die Tür zur Wahrheit öffnet",
+    "kriterium": "logik",
+    "problem": "Die Formulierung ist sehr abstrakt und wenig greifbar. Was bedeutet 'Tür zur Wahrheit'? Es wirkt konstruiert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Ihr seid so komisch!",
+    "kriterium": "figuren",
+    "problem": "Leas Reaktion wirkt überzogen und wenig motiviert. Warum ist sie wütend?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Verdammt, Lea, das ist kein Spiel!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist steif und wenig natürlich. Nex' Reaktion wirkt übertrieben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Diese Nachrichten... sie sind wichtig, glaub mir.",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und wiederholt, dass die Nachrichten wichtig sind. Es fügt nichts zur Handlung hinzu.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Ich bin kein normaler Schüler.",
+    "kriterium": "logik",
+    "problem": "Die Enthüllung kommt zu spät und wirkt erzwungen. Es hätte früher angedeutet werden können, dass Nex etwas verbirgt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 32,
+    "Zitat": "Ich muss das sofort posten!",
+    "kriterium": "figuren",
+    "problem": "Leas Reaktion ist wieder einmal klischeehaft und wenig überraschend. Es verstärkt das Bild einer oberflächlichen Figur.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia und Nex müssen einen Schlüssel finden, um eine Tür zur Wahrheit zu öffnen, und begeben sich zu einem alten Schullager.",
+   "wer_ist_verantwortlich": "Unklar, wer die Nachrichten schickt, aber Nex' Vorgesetzte geben ihm die Aufgaben.",
+   "motiv": "Nex will Mia beschützen und die Gang stoppen.",
+   "wendung": "Nex ist ein Undercover-Agent.",
+   "offene_fragen": [
+    "Was ist die 'Wahrheit', die der Schlüssel öffnet?",
+    "Welche Gang will Nex stoppen?",
+    "Wer hat die Nachrichten geschickt und warum?",
+    "Was ist Nex' eigentliche Aufgabe?"
+   ]
+  },
+  "zusammenfassung": "Mia erhält eine mysteriöse Nachricht, die sie und Nex zu einem alten Schullager führt, um einen Schlüssel zu finden. Lea schließt sich ihnen an, obwohl Nex sie warnt, und es stellt sich heraus, dass Nex ein Undercover-Agent ist, der eine Gang aufhalten soll. Mia ist verärgert, dass Nex ihr die Wahrheit verschwiegen hat, und Lea will die Enthüllung sofort posten.",
+  "anweisungen": [
+   "Klarstellen, wer die Nachrichten schickt und warum der Schlüssel gefunden werden muss.",
+   "Die Konflikte zwischen den Figuren besser auflösen.",
+   "Den Dialog natürlicher gestalten, damit er echter klingt.",
+   "Eine überraschende Wendung einbauen, um die Geschichte interessanter zu machen.",
+   "Die Handlung straffer gestalten, um Füllsätze und Wiederholungen zu vermeiden.",
+   "Zeile 3: Formuliere die Nachricht um, um sie konkreter und spannender zu machen. Statt 'Tür zur Wahrheit' könnte es z.B. 'den Beweis für den Verrat' sein.",
+   "Zeile 6: Gib Lea einen stärkeren Motiv für ihre Wut. Vielleicht hat sie etwas mit der 'Wahrheit' zu tun.",
+   "Zeile 16: Streiche die Zeile. Die Wichtigkeit der Nachrichten sollte sich aus der Handlung ergeben, nicht durch eine explizite Aussage.",
+   "Zeile 23: Baue subtile Hinweise auf Nex' ungewöhnliche Situation ein, bevor er seine Rolle enthüllt. Das macht die Wendung glaubwürdiger.",
+   "Zeile 32: Gib Lea eine komplexere Motivation für das Posten. Vielleicht will sie Aufmerksamkeit oder hat Angst.",
+   "Überarbeite den Dialog insgesamt, um ihn natürlicher und weniger klischeehaft zu gestalten. Nutze Slang, der zur Zielgruppe passt, aber vermeide es, ihn in jeden Satz zu packen.",
+   "Entwickle die offenen Fragen weiter. Was ist die Gang? Was ist die 'Wahrheit'? Das gibt der Geschichte mehr Tiefe und Potenzial für Fortsetzungen."
+  ]
+ },
+ "werkstatt_lauf": "31"
+}

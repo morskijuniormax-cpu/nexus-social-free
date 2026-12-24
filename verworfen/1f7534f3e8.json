@@ -1,0 +1,685 @@
+{
+ "saetze": [
+  "Lena, dein bester Freund ist ein Dieb!",
+  "Digga, Max! Was sollte das?",
+  "Komplett lost! Erzählt mir alles!",
+  "Bruder, wir brauchen Fakten.",
+  "Ich hab Beweise! Das Video zeigt alles!",
+  "Wild! Er hat echt Geld geklaut!",
+  "Max, du bist in letzter Zeit oft allein nach der Schule gegangen.",
+  "Ich habe gehört, dass jemand deine Mutter im Krankenhaus besucht hat.",
+  "Ich post das Video jetzt!",
+  "Safe. Aber denk nach.",
+  "Okay, okay. Beruhigt euch alle.",
+  "Krank! Wer ist das?",
+  "Das ändert alles.",
+  "Ich lösch das Video sofort.",
+  "Versprochen, ich sage nichts.",
+  "Ich finde den Typen.",
+  "Max, warum hast du nicht früher was gesagt?",
+  "Das ist so krass! Wer macht denn so was?",
+  "Wir müssen herausfinden, wer das ist.",
+  "Dieser Typ ist echt krank. Wir können das nicht durchgehen lassen.",
+  "Aber die ganze Schule denkt, du bist ein Dieb!",
+  "Wir müssen das richtig machen. Keine voreiligen Schritte.",
+  "Okay, okay. Aber wir müssen was unternehmen.",
+  "Wir helfen dir, Max. Keine Sorge.",
+  "Nex, lösch das Video. Wir brauchen Zeit.",
+  "Aber was, wenn jemand es schon gesehen hat?",
+  "Nicht, wenn wir den wahren Schuldigen finden!",
+  "Genau. Wir müssen Beweise sammeln.",
+  "Und dann? Was machen wir dann?",
+  "Das ist das Mindeste, was wir tun können!",
+  "Jetzt beruhigen wir uns alle und überlegen einen Plan.",
+  "Max, wir stehen das zusammen durch.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "lea",
+  "nex",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Dieb",
+  "Video",
+  "Erpresser",
+  "Schule",
+  "Mutter",
+  "Wahrheit",
+  "Freundschaft",
+  "Chaos"
+ ],
+ "hashtags": [
+  "#FalscheAnschuldigung",
+  "#Freundschaft",
+  "#Erpressung",
+  "#Schuldrama",
+  "#TikTokStory"
+ ],
+ "titel": "Max, der Dieb? Die Wahrheit kommt raus!",
+ "stimmung": "spannung",
+ "beschreibung": "Nex findet ein Video, das seinen besten Freund Max als Dieb zeigt. Doch die Wahrheit ist komplizierter als gedacht. Wer hat Max erpresst und warum?",
+ "pruef_fehler": [],
+ "woerter": 220,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "lea"
+ ],
+ "idee": "Lena findet eine anonymen USB-Stick mit einem Video, das zeigt, wie ihr bester Freund Max heimlich Geld aus der Schulkasse nimmt, aber als sie ihn konfrontiert, stellt sich heraus, dass das Video manipuliert ist.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Max wurde erpresst, das Geld zu nehmen, um seine kranke Mutter zu schützen. Der Erpresser hat das Video gefälscht und den USB-Stick verloren.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Max helfen, aber gerät in Chaos.\n- Can: Will Ruhe bewahren und die Situation logisch lösen.\n- Lea: Will das Drama verbreiten, aber auch Max helfen, weil sie ihn mag.\n\nHOOK: \"Lena, dein bester Freund ist ein Dieb!\"\n\nKONFLIKT: Nex will Max konfrontieren, Can will Beweise finden, Lea will es allen erzählen. Max droht, suspendiert zu werden.\n\nHINWEISE:\n- Can: \"Max, du bist in letzter Zeit oft allein nach der Schule gegangen.\"\n- Lea: \"Ich habe gehört, dass jemand deine Mutter im Krankenhaus besucht hat.\"\n\nFALSCHE_FAEHRTE: Max selbst, weil er nervös wirkt und keine klare Erklärung hat.\n\nESKALATION: Nex postet das Video online, die ganze Schule denkt, Max ist ein Dieb. Max droht, von der Schule zu fliegen.\n\nWENDUNG: Max zeigt ein Foto von einem Unbekannten, der ihn erpresst hat.\n\nAUFLOESUNG: \"Max: 'Der Typ hat gedroht, meiner Mutter etwas anzutun, wenn ich nicht mitspiele.'\"\n\nENDE: Nex löscht das Video, Can findet den Erpresser, Lea verspricht, nichts zu sagen. Max ist gerettet, aber die Gruppe schwört, zusammenzuhalten.\n\nSTIMMUNG: spannung\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1924.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 181.6,
+  "plan_s": 358.1,
+  "dialog_s": 558.9,
+  "lektorat_s": 465.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1f7534f3e8",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Ich hab Beweise! Das Video zeigt alles!",
+     "kriterium": "logik",
+     "problem": "Es wird nicht erklärt, wie Lena von dem Video erfahren hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Safe. Aber denk nach.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht natürlicherweise für Teenager.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Aber was, wenn jemand es schon gesehen hat?",
+     "kriterium": "konflikt",
+     "problem": "Dieser Konflikt wird nicht weiter vertieft und bleibt ungelöst.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena entdeckt, dass Max ein Dieb ist.",
+    "wer_ist_verantwortlich": "Max (fälschlicherweise)",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Geld wirklich gestohlen?",
+     "Warum hat Max gelogen?"
+    ]
+   },
+   "zusammenfassung": "Lena erfährt, dass ihr bester Freund Max ein Dieb ist. Sie versucht, ihn zu verteidigen, aber Max verhält sich verdächtig. Schließlich finden sie heraus, dass Max unschuldig ist und jemand anderes das Geld gestohlen hat.",
+   "anweisungen": [
+    "Erklären Sie, wie Lena von dem Video erfahren hat (Zeile 5).",
+    "Verwenden Sie einen natürlichen Teenager-Dialog (Zeile 10).",
+    "Lösen Sie den Konflikt in Zeile 26 auf."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 345.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was sollte das?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist zu vage und unnatürlich. Nex reagiert übertrieben auf das Video.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ich hab Beweise! Das Video zeigt alles!",
+     "Kriterium": "straffheit",
+     "Problem": "Wiederholung. Die Information, dass es ein Video gibt, ist bereits bekannt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Ich habe gehört, dass jemand deine Mutter im Krankenhaus besucht hat.",
+     "Kriterium": "logik",
+     "Problem": "Diese Information kommt ohne Vorwarnung und wirkt willkürlich. Wie weiß Lea das?",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Krank! Wer ist das?",
+     "Kriterium": "dialog",
+     "Problem": "Lea's Reaktion ist übertrieben und unpassend. Es fehlt Kontext, um ihre Aufregung zu verstehen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Max, warum hast du nicht früher was gesagt?",
+     "Kriterium": "figuren",
+     "Problem": "Max hat noch nichts gesagt. Die Frage ist unangebracht und verwirrend.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Aber die ganze Schule denkt, du bist ein Dieb!",
+     "Kriterium": "logik",
+     "Problem": "Es gibt keinen Hinweis darauf, dass die Schule etwas weiß. Diese Aussage ist unbegründet.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Nicht, wenn wir den wahren Schuldigen finden!",
+     "Kriterium": "dialog",
+     "Problem": "Die Aussage ist platt und wenig originell.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Das ist das Mindeste, was wir tun können!",
+     "Kriterium": "straffheit",
+     "Problem": "Klischeehafter Abschluss. Bietet keine neue Erkenntnis.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Video taucht auf, das Max beim Stehlen von Geld zeigt.",
+    "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass Max der Täter ist, aber später stellt sich heraus, dass er unschuldig ist.",
+    "motiv": "Unklar, warum Max im Video Geld stiehlt. Unklar, warum jemand Max' Mutter im Krankenhaus besucht.",
+    "wendung": "Die Wendung ist, dass Max nicht der Täter ist und die Situation mit dem Krankenhausbesuch zusammenhängt.",
+    "offene_fragen": [
+     "Wer hat das Video aufgenommen?",
+     "Wer hat Max' Mutter im Krankenhaus besucht und warum?",
+     "Wer ist der eigentliche Dieb?",
+     "Warum hat Max nicht früher über die Situation mit seiner Mutter gesprochen?"
+    ]
+   },
+   "zusammenfassung": "Ein Video zeigt, wie Max, ein Mitschüler, Geld stiehlt. Nex will das Video sofort veröffentlichen, wird aber von Can zur Vorsicht gemanzt. Durch eine Wendung stellt sich heraus, dass Max nicht der Täter ist, sondern jemand anderes im Krankenhaus seine Mutter besucht hat, was den Diebstahl erklären könnte. Die Freunde beschließen, die Wahrheit herauszufinden und Max zu helfen.",
+   "anweisungen": [
+    "Zeile 8: Lösche die Zeile komplett. Die Information ist unlogisch und lenkt von der eigentlichen Handlung ab.",
+    "Zeile 17: Ändere die Zeile in: 'Max, warum hast du es nicht früher erzählt?'",
+    "Zeile 21: Entferne die Zeile. Es gibt keinen Grund anzunehmen, dass die Schule etwas weiß.",
+    "Zeile 2: Schreibe Nex' Reaktion um, um sie realistischer und weniger übertrieben zu gestalten. Z.B.: 'Was zur Hölle ist das?!'",
+    "Füge eine Szene hinzu, in der Max erklärt, warum er nicht früher über die Situation mit seiner Mutter gesprochen hat (Angst, Scham, etc.).",
+    "Entwickle den wahren Schuldigen und sein Motiv weiter. Mache ihn zu einer interessanten Figur und nicht nur zu einem Plot Device."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 593.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.91,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Ich hab Beweise! Das Video zeigt alles!",
+      "kriterium": "logik",
+      "problem": "Es wird nicht erklärt, wie Lena von dem Video erfahren hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Safe. Aber denk nach.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht natürlicherweise für Teenager.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Aber was, wenn jemand es schon gesehen hat?",
+      "kriterium": "konflikt",
+      "problem": "Dieser Konflikt wird nicht weiter vertieft und bleibt ungelöst.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena entdeckt, dass Max ein Dieb ist.",
+     "wer_ist_verantwortlich": "Max (fälschlicherweise)",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat das Geld wirklich gestohlen?",
+      "Warum hat Max gelogen?"
+     ]
+    },
+    "zusammenfassung": "Lena erfährt, dass ihr bester Freund Max ein Dieb ist. Sie versucht, ihn zu verteidigen, aber Max verhält sich verdächtig. Schließlich finden sie heraus, dass Max unschuldig ist und jemand anderes das Geld gestohlen hat.",
+    "anweisungen": [
+     "Erklären Sie, wie Lena von dem Video erfahren hat (Zeile 5).",
+     "Verwenden Sie einen natürlichen Teenager-Dialog (Zeile 10).",
+     "Lösen Sie den Konflikt in Zeile 26 auf."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 345.8
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Was sollte das?",
+      "Kriterium": "dialog",
+      "Problem": "Die Frage ist zu vage und unnatürlich. Nex reagiert übertrieben auf das Video.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Ich hab Beweise! Das Video zeigt alles!",
+      "Kriterium": "straffheit",
+      "Problem": "Wiederholung. Die Information, dass es ein Video gibt, ist bereits bekannt.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Ich habe gehört, dass jemand deine Mutter im Krankenhaus besucht hat.",
+      "Kriterium": "logik",
+      "Problem": "Diese Information kommt ohne Vorwarnung und wirkt willkürlich. Wie weiß Lea das?",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Krank! Wer ist das?",
+      "Kriterium": "dialog",
+      "Problem": "Lea's Reaktion ist übertrieben und unpassend. Es fehlt Kontext, um ihre Aufregung zu verstehen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Max, warum hast du nicht früher was gesagt?",
+      "Kriterium": "figuren",
+      "Problem": "Max hat noch nichts gesagt. Die Frage ist unangebracht und verwirrend.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Aber die ganze Schule denkt, du bist ein Dieb!",
+      "Kriterium": "logik",
+      "Problem": "Es gibt keinen Hinweis darauf, dass die Schule etwas weiß. Diese Aussage ist unbegründet.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Nicht, wenn wir den wahren Schuldigen finden!",
+      "Kriterium": "dialog",
+      "Problem": "Die Aussage ist platt und wenig originell.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Das ist das Mindeste, was wir tun können!",
+      "Kriterium": "straffheit",
+      "Problem": "Klischeehafter Abschluss. Bietet keine neue Erkenntnis.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Video taucht auf, das Max beim Stehlen von Geld zeigt.",
+     "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass Max der Täter ist, aber später stellt sich heraus, dass er unschuldig ist.",
+     "motiv": "Unklar, warum Max im Video Geld stiehlt. Unklar, warum jemand Max' Mutter im Krankenhaus besucht.",
+     "wendung": "Die Wendung ist, dass Max nicht der Täter ist und die Situation mit dem Krankenhausbesuch zusammenhängt.",
+     "offene_fragen": [
+      "Wer hat das Video aufgenommen?",
+      "Wer hat Max' Mutter im Krankenhaus besucht und warum?",
+      "Wer ist der eigentliche Dieb?",
+      "Warum hat Max nicht früher über die Situation mit seiner Mutter gesprochen?"
+     ]
+    },
+    "zusammenfassung": "Ein Video zeigt, wie Max, ein Mitschüler, Geld stiehlt. Nex will das Video sofort veröffentlichen, wird aber von Can zur Vorsicht gemanzt. Durch eine Wendung stellt sich heraus, dass Max nicht der Täter ist, sondern jemand anderes im Krankenhaus seine Mutter besucht hat, was den Diebstahl erklären könnte. Die Freunde beschließen, die Wahrheit herauszufinden und Max zu helfen.",
+    "anweisungen": [
+     "Zeile 8: Lösche die Zeile komplett. Die Information ist unlogisch und lenkt von der eigentlichen Handlung ab.",
+     "Zeile 17: Ändere die Zeile in: 'Max, warum hast du es nicht früher erzählt?'",
+     "Zeile 21: Entferne die Zeile. Es gibt keinen Grund anzunehmen, dass die Schule etwas weiß.",
+     "Zeile 2: Schreibe Nex' Reaktion um, um sie realistischer und weniger übertrieben zu gestalten. Z.B.: 'Was zur Hölle ist das?!'",
+     "Füge eine Szene hinzu, in der Max erklärt, warum er nicht früher über die Situation mit seiner Mutter gesprochen hat (Angst, Scham, etc.).",
+     "Entwickle den wahren Schuldigen und sein Motiv weiter. Mache ihn zu einer interessanten Figur und nicht nur zu einem Plot Device."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 593.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.76",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Ich hab Beweise! Das Video zeigt alles!",
+    "kriterium": "logik",
+    "problem": "Es wird nicht erklärt, wie Lena von dem Video erfahren hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Safe. Aber denk nach.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht natürlicherweise für Teenager.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Aber was, wenn jemand es schon gesehen hat?",
+    "kriterium": "konflikt",
+    "problem": "Dieser Konflikt wird nicht weiter vertieft und bleibt ungelöst.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Was sollte das?",
+    "Kriterium": "dialog",
+    "Problem": "Die Frage ist zu vage und unnatürlich. Nex reagiert übertrieben auf das Video.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Ich hab Beweise! Das Video zeigt alles!",
+    "Kriterium": "straffheit",
+    "Problem": "Wiederholung. Die Information, dass es ein Video gibt, ist bereits bekannt.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Ich habe gehört, dass jemand deine Mutter im Krankenhaus besucht hat.",
+    "Kriterium": "logik",
+    "Problem": "Diese Information kommt ohne Vorwarnung und wirkt willkürlich. Wie weiß Lea das?",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Krank! Wer ist das?",
+    "Kriterium": "dialog",
+    "Problem": "Lea's Reaktion ist übertrieben und unpassend. Es fehlt Kontext, um ihre Aufregung zu verstehen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Max, warum hast du nicht früher was gesagt?",
+    "Kriterium": "figuren",
+    "Problem": "Max hat noch nichts gesagt. Die Frage ist unangebracht und verwirrend.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Aber die ganze Schule denkt, du bist ein Dieb!",
+    "Kriterium": "logik",
+    "Problem": "Es gibt keinen Hinweis darauf, dass die Schule etwas weiß. Diese Aussage ist unbegründet.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Nicht, wenn wir den wahren Schuldigen finden!",
+    "Kriterium": "dialog",
+    "Problem": "Die Aussage ist platt und wenig originell.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Das ist das Mindeste, was wir tun können!",
+    "Kriterium": "straffheit",
+    "Problem": "Klischeehafter Abschluss. Bietet keine neue Erkenntnis.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Video taucht auf, das Max beim Stehlen von Geld zeigt.",
+   "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass Max der Täter ist, aber später stellt sich heraus, dass er unschuldig ist.",
+   "motiv": "Unklar, warum Max im Video Geld stiehlt. Unklar, warum jemand Max' Mutter im Krankenhaus besucht.",
+   "wendung": "Die Wendung ist, dass Max nicht der Täter ist und die Situation mit dem Krankenhausbesuch zusammenhängt.",
+   "offene_fragen": [
+    "Wer hat das Video aufgenommen?",
+    "Wer hat Max' Mutter im Krankenhaus besucht und warum?",
+    "Wer ist der eigentliche Dieb?",
+    "Warum hat Max nicht früher über die Situation mit seiner Mutter gesprochen?"
+   ]
+  },
+  "zusammenfassung": "Ein Video zeigt, wie Max, ein Mitschüler, Geld stiehlt. Nex will das Video sofort veröffentlichen, wird aber von Can zur Vorsicht gemanzt. Durch eine Wendung stellt sich heraus, dass Max nicht der Täter ist, sondern jemand anderes im Krankenhaus seine Mutter besucht hat, was den Diebstahl erklären könnte. Die Freunde beschließen, die Wahrheit herauszufinden und Max zu helfen.",
+  "anweisungen": [
+   "Erklären Sie, wie Lena von dem Video erfahren hat (Zeile 5).",
+   "Verwenden Sie einen natürlichen Teenager-Dialog (Zeile 10).",
+   "Lösen Sie den Konflikt in Zeile 26 auf.",
+   "Zeile 8: Lösche die Zeile komplett. Die Information ist unlogisch und lenkt von der eigentlichen Handlung ab.",
+   "Zeile 17: Ändere die Zeile in: 'Max, warum hast du es nicht früher erzählt?'",
+   "Zeile 21: Entferne die Zeile. Es gibt keinen Grund anzunehmen, dass die Schule etwas weiß.",
+   "Zeile 2: Schreibe Nex' Reaktion um, um sie realistischer und weniger übertrieben zu gestalten. Z.B.: 'Was zur Hölle ist das?!'",
+   "Füge eine Szene hinzu, in der Max erklärt, warum er nicht früher über die Situation mit seiner Mutter gesprochen hat (Angst, Scham, etc.).",
+   "Entwickle den wahren Schuldigen und sein Motiv weiter. Mache ihn zu einer interessanten Figur und nicht nur zu einem Plot Device."
+  ]
+ },
+ "werkstatt_lauf": "31"
+}

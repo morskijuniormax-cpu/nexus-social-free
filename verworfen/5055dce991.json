@@ -1,0 +1,742 @@
+{
+ "saetze": [
+  "Mia hat Beweise, dass Can sie verrät – doch nichts ist, wie es scheint.",
+  "Ich hab's gesehen, Can. Deine peinlichen TikToks von uns.",
+  "Was redest du da?",
+  "Dein Konto ist voller Clips von uns. Und die Witze sind typisch du.",
+  "Ich schwöre, ich war das nicht.",
+  "Dein Passwort ist immer noch 'Fussball12'.",
+  "Woher weißt du das?",
+  "Ich hab dein Handy benutzt. Gestern.",
+  "Ich habe gestern Abend mein Handy nicht benutzt.",
+  "Bruder, was geht hier ab?",
+  "Er postet unsere peinlichen Momente online!",
+  "Digga, bist du irre?",
+  "Ich war das nicht. Jemand hat mein Konto gehackt.",
+  "Dann beweis es!",
+  "Ja, komm, zeig uns dein Konto.",
+  "Chill. Ich zeig's euch.",
+  "Und wenn es doch deins ist?",
+  "Dann bin ich erledigt.",
+  "Ich mein ja nur. Es sieht nicht gut aus für dich.",
+  "Mia hat recht. Wer sonst hätte Zugang?",
+  "Ich weiß es nicht. Aber ich war es nicht.",
+  "Aber wer sonst?",
+  "Keine Ahnung. Vielleicht jemand, der mir eins auswischen will.",
+  "Wallah, das ist krass.",
+  "Aber wer würde so etwas tun und warum?",
+  "Ich weiß es nicht, aber wir finden es heraus.",
+  "Erstmal: Keine Panik. Wir kriegen das hin.",
+  "Okay.",
+  "Safe.",
+  "Aber wie?",
+  "Wir checken die Likes und Kommentare. Vielleicht finden wir einen Hinweis.",
+  "Aber wer hat dann die neuen Videos hochgeladen? Das sind doch deine Witze!",
+  "Ich weiß es nicht. Aber ich schwöre, ich war es nicht.",
+  "Und was, wenn jemand deine Passwörter kennt? Vielleicht jemand aus der Schule?",
+  "Das wäre krass. Aber wer?",
+  "Wallah, wir müssen das rausfinden. Wer hat dich zuletzt auf dem Kicker?",
+  "Keine Ahnung. Vielleicht Tim oder Max.",
+  "Dann fragen wir sie einfach!",
+  "Genau! Und wenn sie es nicht waren, dann wissen sie vielleicht, wer es war.",
+  "Okay, lasst uns das machen.",
+  "Aber was, wenn sie sauer sind, dass wir sie verdächtigen?",
+  "Dann ist das ihr Problem. Wir müssen die Wahrheit wissen.",
+  "Und wer hat Can wirklich gehackt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "nex",
+  "can",
+  "mia",
+  "can",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "TikTok",
+  "Verrat",
+  "Hacker",
+  "Freundschaft",
+  "Geheimnis",
+  "Beweise",
+  "Schulhof",
+  "Jugendzimmer"
+ ],
+ "hashtags": [
+  "#TikTok",
+  "#Verrat",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#NEXUS",
+  "#Storytime",
+  "#Drama",
+  "#Jugend"
+ ],
+ "titel": "TikTok-Terror und echte Freunde",
+ "stimmung": "spannung",
+ "beschreibung": "Mia entdeckt peinliche TikToks von Can und denkt, er verrät sie. Doch nichts ist, wie es scheint. Gemeinsam mit Nex und Can macht sie sich auf die Suche nach der Wahrheit.",
+ "pruef_fehler": [],
+ "woerter": 313,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Mia entdeckt, dass ihr bester Freund Can heimlich ein TikTok-Konto betreibt, auf dem er peinliche Momente aus ihrem Freundeskreis postet, doch als sie ihn konfrontiert, stellt sich heraus, dass das Konto von jemand anderem genutzt wird.",
+ "kategorie": "Verrat",
+ "plan": "**WAHRHEIT:** Can wurde von einem unbekannten Klassenkamerad gehackt, der dessen TikTok-Konto missbraucht hat, um den Freundeskreis zu blamieren.\n\n**MOTIVE:**\n- **Nex:** Will Can verteidigen und die Wahrheit herausfinden, verbirgt aber seine Wut.\n- **Mia:** Will den Verrat aufklären, verbirgt ihre Enttäuschung über Cans vermeintlichen Verrat.\n- **Can:** Will das Problem lösen, verbirgt seine Verwirrung und Schuldgefühle.\n\n**HOOK:** \"Mia hat Beweise, dass Can sie verrät – doch nichts ist, wie es scheint.\"\n\n**KONFLIKT:** Mia will Can zur Rede stellen, weil sie denkt, er postet peinliche Momente aus ihrem Freundeskreis. Can will beweisen, dass er unschuldig ist. Beide riskieren den Verlust ihrer Freundschaft.\n\n**HINWEISE:**\n1. Mia: \"Dein Passwort ist immer noch 'Fussball12'.\" (Can: \"Woher weißt du das?\")\n2. Can: \"Ich habe gestern Abend mein Handy nicht benutzt.\"\n\n**FALSCHE_FAEHRTE:** Zuerst verdächtigt Mia Can, weil sie sein TikTok-Konto mit seinen typischen Insider-Witzen gesehen hat.\n\n**ESKALATION:** Mia droht, Cans Verrat öffentlich zu machen, Nex will Can zur Rede stellen, Can ist verzweifelt und weiß nicht, wie er sich verteidigen soll.\n\n**WENDUNG:** Sie entdecken, dass Cans TikTok-Konto von jemand anderem genutzt wird, der sich als Can ausgibt.\n\n**AUFLOESUNG:** Mia: \"Aber wer würde so etwas tun und warum?\" Can: \"Ich weiß es nicht, aber wir finden es heraus.\"\n\n**ENDE:** Nex: \"Erstmal: Keine Panik. Wir kriegen das hin.\" (Mia und Can nicken entschlossen.)\n\n**STIMMUNG:** spannung\n\n**ORTE:** jugendzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1813.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 137.5,
+  "plan_s": 344.8,
+  "dialog_s": 546.1,
+  "lektorat_s": 573.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "5055dce991",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia hat Beweise, dass Can sie verrät",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 10,
+     "zitat": "Nex (aufgeregt): Bruder, was geht hier ab?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht authentisch für 17-jährige Charaktere.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 33,
+     "zitat": "Can (neutral): Ich weiß es nicht. Aber ich schwöre, ich war es nicht.",
+     "kriterium": "konflikt",
+     "problem": "Can gibt keine überzeugenden Gründe oder Beweise dafür, dass er nicht der Täter ist.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Beweise gefunden, dass Can ihre peinlichen Momente online gestellt hat.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Can gehackt?",
+     "Warum wurde Can gehackt?"
+    ]
+   },
+   "zusammenfassung": "Mia findet heraus, dass Can ihre peinlichen Momente online gestellt hat, und beschuldigt ihn. Can behauptet, gehackt worden zu sein, und die Freunde versuchen herauszufinden, wer dahintersteckt.",
+   "anweisungen": [
+    "In der Einleitung sollte mehr Spannung oder Neugierde geweckt werden.",
+    "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Charaktere zu klingen.",
+    "Can sollte überzeugendere Gründe oder Beweise dafür liefern, dass er nicht der Täter ist.",
+    "Es sollte mehr Hinweise oder Verdächtige geben, um die Geschichte spannender zu gestalten.",
+    "Die Geschichte sollte eine überraschende Wendung haben, um das Ende interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 323.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 3
+   },
+   "gesamt": 4.1,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich hab's gesehen, Can.",
+     "Kriterium": "logik",
+     "Problem": "Mia beschuldigt Can sofort, ohne weitere Beweise zu präsentieren. Das wirkt unlogisch und überstürzt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Dein Passwort ist immer noch 'Fussball12'.",
+     "Kriterium": "logik",
+     "Problem": "Ein so einfaches Passwort in 2024 ist unrealistisch und untergräbt die Glaubwürdigkeit der Geschichte.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich war das nicht. Jemand hat mein Konto gehackt.",
+     "Kriterium": "figuren",
+     "Problem": "Can's Reaktion ist zu passiv. Er sollte energischer reagieren und sofort Maßnahmen ergreifen, um sein Konto zu sichern.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Wir checken die Likes und Kommentare.",
+     "Kriterium": "straffheit",
+     "Problem": "Diese Handlung ist unrealistisch und dient nur der Füllung. Likes und Kommentare geben selten Hinweise auf Hacker.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 36,
+     "Zitat": "Wer hat dich zuletzt auf dem Kicker?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist völlig irrelevant für die Handlung und wirkt aufgesetzt. Sie lenkt von der eigentlichen Problematik ab.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 43,
+     "Zitat": "Und wer hat Can wirklich gehackt?",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist ein bloßer Cliffhanger ohne Auflösung oder Pointe. Es hinterlässt beim Zuschauer ein Gefühl der Frustration.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Can wird beschuldigt, peinliche TikToks von Mia und ihm selbst gepostet zu haben.",
+    "wer_ist_verantwortlich": "Unklar. Can behauptet, gehackt worden zu sein.",
+    "motiv": "Unklar. Es wird spekuliert, dass jemand Can eins auswischen will.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Can gehackt?",
+     "Warum wurde Can gehackt?",
+     "Wer hat Zugang zu Can's Passwort gehabt?",
+     "Warum hat Mia Can's Handy benutzt?"
+    ]
+   },
+   "zusammenfassung": "Mia beschuldigt Can, peinliche TikToks von ihnen zu posten, nachdem sie sein Handy benutzt hat. Can behauptet, gehackt worden zu sein, und die Gruppe beschließt, die Likes und Kommentare zu überprüfen, um den Hacker zu finden. Die Geschichte endet mit der Frage, wer Can wirklich gehackt hat.",
+   "anweisungen": [
+    "Zeile 6: Ändere das Passwort auf etwas realistischeres und komplexeres.",
+    "Zeile 2: Lass Mia zunächst nur Zweifel äußern, bevor sie Can direkt beschuldigt. Füge eine Szene hinzu, in der sie Beweise sammelt.",
+    "Zeile 13: Gib Can eine aktivere Rolle bei der Aufklärung. Er sollte sofort sein Passwort ändern und die Zwei-Faktor-Authentifizierung aktivieren.",
+    "Zeile 31: Streiche die Szene mit den Likes und Kommentaren. Konzentriere dich stattdessen auf die Untersuchung von Can's Kontakten.",
+    "Zeile 36: Entferne die irrelevante Frage nach dem Kicker.",
+    "Zeile 43: Entwickle ein überraschendes Ende, das die Motivation des Hackers enthüllt und eine logische Auflösung bietet."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 505.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.0,
+   "straffheit": 4.0
+  },
+  "gesamt": 4.37,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mia hat Beweise, dass Can sie verrät",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 10,
+      "zitat": "Nex (aufgeregt): Bruder, was geht hier ab?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht authentisch für 17-jährige Charaktere.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 33,
+      "zitat": "Can (neutral): Ich weiß es nicht. Aber ich schwöre, ich war es nicht.",
+      "kriterium": "konflikt",
+      "problem": "Can gibt keine überzeugenden Gründe oder Beweise dafür, dass er nicht der Täter ist.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Beweise gefunden, dass Can ihre peinlichen Momente online gestellt hat.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Can gehackt?",
+      "Warum wurde Can gehackt?"
+     ]
+    },
+    "zusammenfassung": "Mia findet heraus, dass Can ihre peinlichen Momente online gestellt hat, und beschuldigt ihn. Can behauptet, gehackt worden zu sein, und die Freunde versuchen herauszufinden, wer dahintersteckt.",
+    "anweisungen": [
+     "In der Einleitung sollte mehr Spannung oder Neugierde geweckt werden.",
+     "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Charaktere zu klingen.",
+     "Can sollte überzeugendere Gründe oder Beweise dafür liefern, dass er nicht der Täter ist.",
+     "Es sollte mehr Hinweise oder Verdächtige geben, um die Geschichte spannender zu gestalten.",
+     "Die Geschichte sollte eine überraschende Wendung haben, um das Ende interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 323.0
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 3
+    },
+    "gesamt": 4.1,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Ich hab's gesehen, Can.",
+      "Kriterium": "logik",
+      "Problem": "Mia beschuldigt Can sofort, ohne weitere Beweise zu präsentieren. Das wirkt unlogisch und überstürzt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Dein Passwort ist immer noch 'Fussball12'.",
+      "Kriterium": "logik",
+      "Problem": "Ein so einfaches Passwort in 2024 ist unrealistisch und untergräbt die Glaubwürdigkeit der Geschichte.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich war das nicht. Jemand hat mein Konto gehackt.",
+      "Kriterium": "figuren",
+      "Problem": "Can's Reaktion ist zu passiv. Er sollte energischer reagieren und sofort Maßnahmen ergreifen, um sein Konto zu sichern.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Wir checken die Likes und Kommentare.",
+      "Kriterium": "straffheit",
+      "Problem": "Diese Handlung ist unrealistisch und dient nur der Füllung. Likes und Kommentare geben selten Hinweise auf Hacker.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 36,
+      "Zitat": "Wer hat dich zuletzt auf dem Kicker?",
+      "Kriterium": "dialog",
+      "Problem": "Die Frage ist völlig irrelevant für die Handlung und wirkt aufgesetzt. Sie lenkt von der eigentlichen Problematik ab.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 43,
+      "Zitat": "Und wer hat Can wirklich gehackt?",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist ein bloßer Cliffhanger ohne Auflösung oder Pointe. Es hinterlässt beim Zuschauer ein Gefühl der Frustration.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Can wird beschuldigt, peinliche TikToks von Mia und ihm selbst gepostet zu haben.",
+     "wer_ist_verantwortlich": "Unklar. Can behauptet, gehackt worden zu sein.",
+     "motiv": "Unklar. Es wird spekuliert, dass jemand Can eins auswischen will.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Can gehackt?",
+      "Warum wurde Can gehackt?",
+      "Wer hat Zugang zu Can's Passwort gehabt?",
+      "Warum hat Mia Can's Handy benutzt?"
+     ]
+    },
+    "zusammenfassung": "Mia beschuldigt Can, peinliche TikToks von ihnen zu posten, nachdem sie sein Handy benutzt hat. Can behauptet, gehackt worden zu sein, und die Gruppe beschließt, die Likes und Kommentare zu überprüfen, um den Hacker zu finden. Die Geschichte endet mit der Frage, wer Can wirklich gehackt hat.",
+    "anweisungen": [
+     "Zeile 6: Ändere das Passwort auf etwas realistischeres und komplexeres.",
+     "Zeile 2: Lass Mia zunächst nur Zweifel äußern, bevor sie Can direkt beschuldigt. Füge eine Szene hinzu, in der sie Beweise sammelt.",
+     "Zeile 13: Gib Can eine aktivere Rolle bei der Aufklärung. Er sollte sofort sein Passwort ändern und die Zwei-Faktor-Authentifizierung aktivieren.",
+     "Zeile 31: Streiche die Szene mit den Likes und Kommentaren. Konzentriere dich stattdessen auf die Untersuchung von Can's Kontakten.",
+     "Zeile 36: Entferne die irrelevante Frage nach dem Kicker.",
+     "Zeile 43: Entwickle ein überraschendes Ende, das die Motivation des Hackers enthüllt und eine logische Auflösung bietet."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 505.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.63",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.1",
+   "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Ich weiß es nicht. Aber ich war es nicht.“ / „Ich weiß es nicht. Aber ich schwöre, ich war es nicht.“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich weiß es“, „weiß es nicht“, „es nicht aber“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mia hat Beweise, dass Can sie verrät",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Ich hab's gesehen, Can.",
+    "Kriterium": "logik",
+    "Problem": "Mia beschuldigt Can sofort, ohne weitere Beweise zu präsentieren. Das wirkt unlogisch und überstürzt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Dein Passwort ist immer noch 'Fussball12'.",
+    "Kriterium": "logik",
+    "Problem": "Ein so einfaches Passwort in 2024 ist unrealistisch und untergräbt die Glaubwürdigkeit der Geschichte.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich war das nicht. Jemand hat mein Konto gehackt.",
+    "Kriterium": "figuren",
+    "Problem": "Can's Reaktion ist zu passiv. Er sollte energischer reagieren und sofort Maßnahmen ergreifen, um sein Konto zu sichern.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Wir checken die Likes und Kommentare.",
+    "Kriterium": "straffheit",
+    "Problem": "Diese Handlung ist unrealistisch und dient nur der Füllung. Likes und Kommentare geben selten Hinweise auf Hacker.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 36,
+    "Zitat": "Wer hat dich zuletzt auf dem Kicker?",
+    "Kriterium": "dialog",
+    "Problem": "Die Frage ist völlig irrelevant für die Handlung und wirkt aufgesetzt. Sie lenkt von der eigentlichen Problematik ab.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 43,
+    "Zitat": "Und wer hat Can wirklich gehackt?",
+    "Kriterium": "ende",
+    "Problem": "Das Ende ist ein bloßer Cliffhanger ohne Auflösung oder Pointe. Es hinterlässt beim Zuschauer ein Gefühl der Frustration.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Can wird beschuldigt, peinliche TikToks von Mia und ihm selbst gepostet zu haben.",
+   "wer_ist_verantwortlich": "Unklar. Can behauptet, gehackt worden zu sein.",
+   "motiv": "Unklar. Es wird spekuliert, dass jemand Can eins auswischen will.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat Can gehackt?",
+    "Warum wurde Can gehackt?",
+    "Wer hat Zugang zu Can's Passwort gehabt?",
+    "Warum hat Mia Can's Handy benutzt?"
+   ]
+  },
+  "zusammenfassung": "Mia beschuldigt Can, peinliche TikToks von ihnen zu posten, nachdem sie sein Handy benutzt hat. Can behauptet, gehackt worden zu sein, und die Gruppe beschließt, die Likes und Kommentare zu überprüfen, um den Hacker zu finden. Die Geschichte endet mit der Frage, wer Can wirklich gehackt hat.",
+  "anweisungen": [
+   "In der Einleitung sollte mehr Spannung oder Neugierde geweckt werden.",
+   "Der Dialog sollte überarbeitet werden, um authentischer für 17-jährige Charaktere zu klingen.",
+   "Can sollte überzeugendere Gründe oder Beweise dafür liefern, dass er nicht der Täter ist.",
+   "Es sollte mehr Hinweise oder Verdächtige geben, um die Geschichte spannender zu gestalten.",
+   "Die Geschichte sollte eine überraschende Wendung haben, um das Ende interessanter zu machen.",
+   "Zeile 6: Ändere das Passwort auf etwas realistischeres und komplexeres.",
+   "Zeile 2: Lass Mia zunächst nur Zweifel äußern, bevor sie Can direkt beschuldigt. Füge eine Szene hinzu, in der sie Beweise sammelt.",
+   "Zeile 13: Gib Can eine aktivere Rolle bei der Aufklärung. Er sollte sofort sein Passwort ändern und die Zwei-Faktor-Authentifizierung aktivieren.",
+   "Zeile 31: Streiche die Szene mit den Likes und Kommentaren. Konzentriere dich stattdessen auf die Untersuchung von Can's Kontakten.",
+   "Zeile 36: Entferne die irrelevante Frage nach dem Kicker.",
+   "Zeile 43: Entwickle ein überraschendes Ende, das die Motivation des Hackers enthüllt und eine logische Auflösung bietet."
+  ]
+ },
+ "werkstatt_lauf": "31"
+}

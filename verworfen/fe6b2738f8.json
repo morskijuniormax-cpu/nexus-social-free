@@ -1,0 +1,850 @@
+{
+ "saetze": [
+  "Mia findet einen Brief, der alles ändert.",
+  "Can, ich muss dir was zeigen.",
+  "Was ist los?",
+  "Jemand behauptet, du singst für eine andere Band.",
+  "Und?",
+  "Und? Das ist Verrat, Can!",
+  "Mia, es ist nicht so einfach.",
+  "Nicht so einfach? Du lügst uns an!",
+  "Was ist los, Can?",
+  "Er singt heimlich für eine andere Band. Das ist der Beweis.",
+  "Can, stimmt das?",
+  "Ja, aber...",
+  "Aber was? Du willst uns verlassen?",
+  "Nein, Mia. Ich brauche das Geld.",
+  "Für was? Für Ruhm?",
+  "Nein, für etwas Wichtigeres.",
+  "Was könnte wichtiger sein als unsere Band?",
+  "Warum hast du mir das nicht gesagt? Ich dachte, wir könnten alles teilen.",
+  "Ich wollte dich nicht belasten.",
+  "Belasten? Wovon redest du?",
+  "Dein Bruder. Seine Behandlung kostet viel Geld.",
+  "Was? Du bezahlst seine Behandlung?",
+  "Ja. Ich wollte nicht, dass du dich sorgst.",
+  "Can, das hättest du mir sagen müssen.",
+  "Ich wusste nicht, wie.",
+  "Mia, ich verstehe, dass du wütend bist.",
+  "Ich bin nicht wütend. Ich bin dankbar.",
+  "Mia...",
+  "Danke, Can. Danke, dass du das für mich tust.",
+  "Immer, Mia.",
+  "Aber warum hast du mir das nicht früher gesagt? Ich hätte helfen können!",
+  "Ja, Bruder, wir wären alle für dich da gewesen.",
+  "Ich wollte euch nicht mit meinen Problemen belasten.",
+  "Das ist kein Problem, Can! Das ist unser Leben!",
+  "Genau, Digga. Wir sind ein Team.",
+  "Ich dachte, ich schaffe das alleine.",
+  "Aber du musstest das nicht alleine schaffen, Can.",
+  "Ich weiß. Es tut mir leid.",
+  "Es tut dir leid? Das reicht nicht, Can.",
+  "Was kann ich tun, um das wieder gut zu machen?",
+  "Was würdest du tun, wenn dein bester Freund ein Geheimnis für dich bewahrt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Geheimnis",
+  "Krankenhaus",
+  "Band",
+  "Wahrheit",
+  "Verantwortung",
+  "Belastung",
+  "Zusammenhalt"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Wahrheit",
+  "#Band",
+  "#Verantwortung",
+  "#NEXUS"
+ ],
+ "titel": "Wer singt für wen?",
+ "stimmung": "emotional",
+ "beschreibung": "Mia entdeckt, dass ihr bester Freund Can heimlich für eine andere Band singt, um die Behandlung ihres Bruders zu bezahlen. Eine berührende Geschichte über Freundschaft und Opferbereitschaft.",
+ "pruef_fehler": [],
+ "woerter": 270,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Mia findet einen anonymen Brief in ihrem Spind, der behauptet, dass ihr bester Freund Can heimlich für eine andere Band vorsingt, was ihre gemeinsame Band gefährden könnte, doch die Wahrheit ist überraschend anders.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Can singt für eine andere Band, weil er das Geld für Mias kranken Bruder braucht, von dem sie nichts wissen.\n\nMOTIVE: <Nex will Can verteidigen, weil er sein bester Freund ist. Mia will die Wahrheit herausfinden, weil sie ihre Band nicht verlieren will. Can will das Geld für Mias Bruder beschaffen, weil er Mia nicht belasten will.>\n\nHOOK: \"Mia, dein bester Freund lügt dich an!\"\n\nKONFLIKT: <Mia will Can zur Rede stellen, weil sie denkt, er verrät die Band. Can will das Geheimnis bewahren, weil er Mia schützen will. Nex will beide beruhigen, weil er die Freundschaft nicht verlieren will.>\n\nHINWEISE: <Mia: \"Can, du hast letzte Woche von Geld für 'etwas Wichtiges' geredet.\" Can: \"Ich kann nicht immer über alles reden, Mia.\">\n\nFALSCHE_FAEHRTE: <Mia verdächtigt Can, wegen Ruhm zur anderen Band zu wechseln, weil er früher mal davon träumte, berühmt zu sein.>\n\nESKALATION: <Mia konfrontiert Can öffentlich vor der Bandprobe, Nex versucht zu schlichten, aber Can geht wütend weg.>\n\nWENDUNG: <Can zeigt Mia einen Brief von einem Krankenhaus, in dem steht, dass er die Behandlung für ihren Bruder bezahlt hat.>\n\nAUFLOESUNG: <Mia: \"Can, warum hast du mir das nicht gesagt?\" Can: \"Ich wollte dich nicht belasten, Mia. Du hast genug um die Ohren.\">\n\nENDE: <Nex: \"Okay, Leute, wir haben eine neue Band-Regel: Keine Geheimnisse mehr, die uns auseinanderbringen.\" Die Band stimmt zu und umarmt sich.>\n\nSTIMMUNG: <emotional|spannung>\n\nORTE: <klassenzimmer|stadt>",
+ "id": "fe6b2738f8",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 13,
+     "zitat": "Mia, das ist nicht, was du denkst.",
+     "kriterium": "dialog",
+     "problem": "Can gibt keine klare Antwort auf Mias Frage, was zu Verwirrung führt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Alter, Can, du musst ihr das erklären. Mia ist am Ende.",
+     "kriterium": "logik",
+     "problem": "Nex' Aussage ist unlogisch, da Mia gerade sehr wütend ist und nicht 'am Ende' zu sein scheint.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 35,
+     "zitat": "Um was? Um Ruhm? Um Geld?",
+     "kriterium": "dialog",
+     "problem": "Mias Fragen sind sehr vage und geben Can keine Möglichkeit, seine Gründe zu erklären.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat herausgefunden, dass Can heimlich für eine andere Band singt.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum singt Can für eine andere Band? Was ist das Geheimnis, das er bewahrt?"
+    ]
+   },
+   "zusammenfassung": "Mia findet heraus, dass ihr bester Freund Can heimlich für eine andere Band singt. Sie ist wütend und fühlt sich betrogen. Can erklärt, dass er es aus einem guten Grund tut, aber Mia will die Wahrheit wissen. Nex versucht, die Situation zu schlichten.",
+   "anweisungen": [
+    "In Zeile 13 sollte Can eine klare Antwort auf Mias Frage geben, um Verwirrung zu vermeiden.",
+    "In Zeile 25 sollte Nex' Aussage angepasst werden, um logischer zu sein.",
+    "In Zeile 35 sollte Mia spezifischere Fragen stellen, um Can die Möglichkeit zu geben, seine Gründe zu erklären.",
+    "Es wäre hilfreich, wenn Can seine Gründe für das Singen für eine andere Band früher im Drehbuch erklärt, um die Motivation offenzulegen.",
+    "Eine überraschende Wendung am Ende der Geschichte würde die Geschichte interessanter machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 342.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 5,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.15,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 5,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 6,
+     "Zitat": "Bruder, was läuft hier?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang ist unpassend und wirkt aufgesetzt. Nex's Reaktion ist zu salopp für die Situation.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Can würde uns nie verraten.",
+     "Kriterium": "figuren",
+     "Problem": "Nex's Aussage wirkt unglaubwürdig, da Can gerade etwas getan hat, das Mia verletzt. Es fehlt eine Erklärung für Nex's blinden Glauben.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Can, warum hast du mir das nicht gesagt?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist zu direkt und wiederholt das, was bereits klar ist. Es fehlt eine subtilere emotionale Tiefe.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Keine Geheimnisse mehr, die uns auseinanderbringen.",
+     "Kriterium": "dialog",
+     "Problem": "Die 'neue Regel' ist klischeehaft und unpassend für die Ernsthaftigkeit der Situation.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Wallah, das war knapp.",
+     "Kriterium": "dialog",
+     "Problem": "Der Ausdruck 'Wallah' wirkt deplatziert und unpassend für den Kontext. Es wirkt wie ein Versuch, cool zu wirken, der scheitert.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 33,
+     "Zitat": "Mia, du übertreibst.",
+     "Kriterium": "figuren",
+     "Problem": "Nex's Kommentar ist unangebracht und minimiert Mias Gefühle. Es verstärkt den Eindruck, dass Nex die Situation nicht ernst nimmt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 35,
+     "Zitat": "Es geht um deinen Bruder.",
+     "Kriterium": "wendung",
+     "Problem": "Die Enthüllung ist abrupt und wenig überraschend. Es fehlt eine subtile Vorbereitung darauf.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Mia, schau mal!",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist unnatürlich und wirkt gezwungen. 'Mia, schau mal!' ist eine sehr schwache Eröffnung.",
+     "Schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Can singt heimlich für eine andere Band.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Mia nicht belasten und wollte sie schützen, da es um ihren Bruder geht.",
+    "wendung": "Can singt für eine andere Band, was Mia überrascht.",
+    "offene_fragen": [
+     "Was genau ist mit Mias Bruder los?",
+     "Warum muss Can Mia vor seinem Bruder schützen?",
+     "Welche Rolle spielt der Bruder in der Geschichte?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt einen anonymen Brief, der besagt, dass Can heimlich für eine andere Band singt. Sie konfrontiert Can wütend, und es kommt zu einem Streit, in dem Mia seine Motive in Frage stellt. Schließlich erklärt Can, dass er das Geheimnis bewahrt hat, um Mia zu schützen, da es um ihren Bruder geht.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Mia, schau mal!' durch eine subtilere Eröffnung, die Mias Aufregung andeutet, z.B. 'Can, ich muss dir was zeigen.'",
+    "Zeile 6: Entferne 'Bruder, was läuft hier?' und ersetze es durch eine Frage, die die Situation besser reflektiert, z.B. 'Was ist los, Can?'",
+    "Zeile 10: Entferne die Zeile. Nex's blinder Glaube an Can sollte sich später als falsch herausstellen, um Spannung zu erzeugen.",
+    "Zeile 17: Formuliere die Frage um, um mehr emotionale Tiefe zu zeigen, z.B. 'Warum hast du mir das nicht gesagt? Ich dachte, wir könnten alles teilen.'",
+    "Zeile 21: Entferne die 'neue Regel'-Szene. Sie ist unnötig und lenkt von der eigentlichen Geschichte ab.",
+    "Zeile 24: Entferne 'Wallah, das war knapp.'",
+    "Zeile 33: Formuliere Nex's Kommentar um, um ihn einfühlsamer zu gestalten, z.B. 'Mia, ich verstehe, dass du wütend bist.'",
+    "Zeile 35: Baue subtile Hinweise auf Mias Bruder in den vorherigen Szenen ein, um die Enthüllung glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 529.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.85,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 15,
+     "zitat": "für etwas Wichtigeres",
+     "kriterium": "dialog",
+     "problem": "Can gibt keine spezifische Antwort auf Mias Frage, was wichtiger sein könnte als ihre Band.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Dein Bruder. Seine Behandlung kostet viel Geld.",
+     "kriterium": "logik",
+     "problem": "Es wird nicht erwähnt, warum Can nicht einfach Mia oder die Band um Hilfe bitten konnte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "zitat": "Genau, Digga. Wir sind ein Team.",
+     "kriterium": "dialog",
+     "problem": "Nex verwendet eine abwertende Bezeichnung ('Digga') für Can, was nicht zum vorherigen Verhalten der Figur passt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat herausgefunden, dass Can heimlich für eine andere Band singt.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can singt für eine andere Band, um das Geld für Mias kranken Bruder zu verdienen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet heraus, dass Can heimlich für eine andere Band singt, um das Geld für Mias kranken Bruder zu verdienen. Sie ist initially wütend, aber dankbar, als sie die Wahrheit erfährt. Can entschuldigt sich für das Geheimnis und verspricht, es in Zukunft besser zu machen.",
+   "anweisungen": [
+    "In Zeile 15 sollte Can eine spezifische Antwort auf Mias Frage geben.",
+    "In Zeile 21 sollte Can erwähnen, warum er nicht einfach Mia oder die Band um Hilfe bitten konnte.",
+    "In Zeile 32 sollte Nex eine andere Bezeichnung als 'Digga' für Can verwenden, um zum vorherigen Verhalten der Figur zu passen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 322.8
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Mia findet einen Brief, der alles ändert.",
+     "Kriterium": "hook",
+     "problem": "Der Brief ist ein deus ex machina. Es ist unklar, warum der Brief existiert und warum Mia ihn findet.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Und? Das ist Verrat, Can!",
+     "Kriterium": "dialog",
+     "problem": "Mias Reaktion ist übertrieben und unglaubwürdig. Sie springt sofort zu Verrat, ohne Can die Chance zu geben, sich zu erklären.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Nein, für etwas Wichtigeres.",
+     "Kriterium": "straffheit",
+     "problem": "Diese Zeile ist unnötig und verlängert die Spannung ohne Mehrwert. Die Enthüllung sollte direkt erfolgen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Ich wollte nicht, dass du dich sorgst.",
+     "Kriterium": "figuren",
+     "problem": "Cans Begründung wirkt schwach und unauthentisch. Es ist unklar, warum er glaubte, Mia würde sich nicht sorgen, wenn er ihr die Wahrheit sagt.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Aber warum hast du mir das nicht früher gesagt?",
+     "Kriterium": "konflikt",
+     "problem": "Die Frage wird wiederholt und die Diskussion dreht sich im Kreis. Es fehlt eine echte Lösung oder Konsequenz.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 35,
+     "Zitat": "Genau, Digga. Wir sind ein Team.",
+     "Kriterium": "dialog",
+     "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zum Ton der Geschichte.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Can singt heimlich für eine andere Band.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can möchte Geld für die Behandlung seines Bruders verdienen.",
+    "wendung": "Can singt für eine andere Band, um seinen Bruder zu bezahlen, nicht für Ruhm.",
+    "offene_fragen": [
+     "Wie schlimm ist die Krankheit des Bruders?",
+     "Warum hat Can Mia nicht früher von der Situation erzählt?"
+    ]
+   },
+   "zusammenfassung": "Mia findet einen Brief, der enthüllt, dass Can heimlich für eine andere Band singt. Sie ist zunächst wütend und fühlt sich verraten, doch als Can erklärt, dass er das Geld für die Behandlung seines Bruders benötigt, ändert sich ihre Stimmung. Am Ende sind sie dankbar füreinander, obwohl Mia immer noch enttäuscht ist, dass Can ihr das Geheimnis nicht früher erzählt hat.",
+   "anweisungen": [
+    "Zeile 2: Ersetze die Erzählerzeile durch eine Szene, in der Mia den Brief findet und ihre Reaktion zeigt. Zeige, wie sie den Brief entdeckt, anstatt es nur zu erzählen.",
+    "Zeile 6: Reduziere Mias anfängliche Reaktion. Lass sie zunächst besorgt sein, bevor sie wütend wird. Gib Can die Möglichkeit, sich zu erklären, bevor sie ihn beschuldigt.",
+    "Zeile 16: Entferne diese Zeile und lass Can direkt erklären, dass er das Geld für seinen Bruder benötigt.",
+    "Zeile 21: Gib Can eine stärkere Begründung, warum er Mia nicht die Wahrheit gesagt hat. Zum Beispiel, dass er Angst hatte, sie zu belasten oder dass er nicht wusste, wie er es ihr sagen sollte.",
+    "Zeile 31: Vermeide die Wiederholung der Frage. Lass Mia eine konkrete Lösung vorschlagen, wie sie Can helfen kann.",
+    "Zeile 35: Entferne das 'Digga'. Verwende eine natürlichere Formulierung, die zum Charakter von Nex passt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 466.7
+  }
+ ],
+ "dauer_s": 1604.1,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 133.7,
+  "plan_s": 311.1,
+  "dialog_s": 514.8,
+  "lektorat_s": 465.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 852.4,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 6.0,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 6.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.61,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.85,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 15,
+      "zitat": "für etwas Wichtigeres",
+      "kriterium": "dialog",
+      "problem": "Can gibt keine spezifische Antwort auf Mias Frage, was wichtiger sein könnte als ihre Band.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Dein Bruder. Seine Behandlung kostet viel Geld.",
+      "kriterium": "logik",
+      "problem": "Es wird nicht erwähnt, warum Can nicht einfach Mia oder die Band um Hilfe bitten konnte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 32,
+      "zitat": "Genau, Digga. Wir sind ein Team.",
+      "kriterium": "dialog",
+      "problem": "Nex verwendet eine abwertende Bezeichnung ('Digga') für Can, was nicht zum vorherigen Verhalten der Figur passt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat herausgefunden, dass Can heimlich für eine andere Band singt.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can singt für eine andere Band, um das Geld für Mias kranken Bruder zu verdienen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet heraus, dass Can heimlich für eine andere Band singt, um das Geld für Mias kranken Bruder zu verdienen. Sie ist initially wütend, aber dankbar, als sie die Wahrheit erfährt. Can entschuldigt sich für das Geheimnis und verspricht, es in Zukunft besser zu machen.",
+    "anweisungen": [
+     "In Zeile 15 sollte Can eine spezifische Antwort auf Mias Frage geben.",
+     "In Zeile 21 sollte Can erwähnen, warum er nicht einfach Mia oder die Band um Hilfe bitten konnte.",
+     "In Zeile 32 sollte Nex eine andere Bezeichnung als 'Digga' für Can verwenden, um zum vorherigen Verhalten der Figur zu passen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 322.8
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Mia findet einen Brief, der alles ändert.",
+      "Kriterium": "hook",
+      "problem": "Der Brief ist ein deus ex machina. Es ist unklar, warum der Brief existiert und warum Mia ihn findet.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Und? Das ist Verrat, Can!",
+      "Kriterium": "dialog",
+      "problem": "Mias Reaktion ist übertrieben und unglaubwürdig. Sie springt sofort zu Verrat, ohne Can die Chance zu geben, sich zu erklären.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Nein, für etwas Wichtigeres.",
+      "Kriterium": "straffheit",
+      "problem": "Diese Zeile ist unnötig und verlängert die Spannung ohne Mehrwert. Die Enthüllung sollte direkt erfolgen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Ich wollte nicht, dass du dich sorgst.",
+      "Kriterium": "figuren",
+      "problem": "Cans Begründung wirkt schwach und unauthentisch. Es ist unklar, warum er glaubte, Mia würde sich nicht sorgen, wenn er ihr die Wahrheit sagt.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Aber warum hast du mir das nicht früher gesagt?",
+      "Kriterium": "konflikt",
+      "problem": "Die Frage wird wiederholt und die Diskussion dreht sich im Kreis. Es fehlt eine echte Lösung oder Konsequenz.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 35,
+      "Zitat": "Genau, Digga. Wir sind ein Team.",
+      "Kriterium": "dialog",
+      "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zum Ton der Geschichte.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Can singt heimlich für eine andere Band.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can möchte Geld für die Behandlung seines Bruders verdienen.",
+     "wendung": "Can singt für eine andere Band, um seinen Bruder zu bezahlen, nicht für Ruhm.",
+     "offene_fragen": [
+      "Wie schlimm ist die Krankheit des Bruders?",
+      "Warum hat Can Mia nicht früher von der Situation erzählt?"
+     ]
+    },
+    "zusammenfassung": "Mia findet einen Brief, der enthüllt, dass Can heimlich für eine andere Band singt. Sie ist zunächst wütend und fühlt sich verraten, doch als Can erklärt, dass er das Geld für die Behandlung seines Bruders benötigt, ändert sich ihre Stimmung. Am Ende sind sie dankbar füreinander, obwohl Mia immer noch enttäuscht ist, dass Can ihr das Geheimnis nicht früher erzählt hat.",
+    "anweisungen": [
+     "Zeile 2: Ersetze die Erzählerzeile durch eine Szene, in der Mia den Brief findet und ihre Reaktion zeigt. Zeige, wie sie den Brief entdeckt, anstatt es nur zu erzählen.",
+     "Zeile 6: Reduziere Mias anfängliche Reaktion. Lass sie zunächst besorgt sein, bevor sie wütend wird. Gib Can die Möglichkeit, sich zu erklären, bevor sie ihn beschuldigt.",
+     "Zeile 16: Entferne diese Zeile und lass Can direkt erklären, dass er das Geld für seinen Bruder benötigt.",
+     "Zeile 21: Gib Can eine stärkere Begründung, warum er Mia nicht die Wahrheit gesagt hat. Zum Beispiel, dass er Angst hatte, sie zu belasten oder dass er nicht wusste, wie er es ihr sagen sollte.",
+     "Zeile 31: Vermeide die Wiederholung der Frage. Lass Mia eine konkrete Lösung vorschlagen, wie sie Can helfen kann.",
+     "Zeile 35: Entferne das 'Digga'. Verwende eine natürlichere Formulierung, die zum Charakter von Nex passt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 466.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.85",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.37"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 15,
+    "zitat": "für etwas Wichtigeres",
+    "kriterium": "dialog",
+    "problem": "Can gibt keine spezifische Antwort auf Mias Frage, was wichtiger sein könnte als ihre Band.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Dein Bruder. Seine Behandlung kostet viel Geld.",
+    "kriterium": "logik",
+    "problem": "Es wird nicht erwähnt, warum Can nicht einfach Mia oder die Band um Hilfe bitten konnte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 32,
+    "zitat": "Genau, Digga. Wir sind ein Team.",
+    "kriterium": "dialog",
+    "problem": "Nex verwendet eine abwertende Bezeichnung ('Digga') für Can, was nicht zum vorherigen Verhalten der Figur passt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Mia findet einen Brief, der alles ändert.",
+    "Kriterium": "hook",
+    "problem": "Der Brief ist ein deus ex machina. Es ist unklar, warum der Brief existiert und warum Mia ihn findet.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Und? Das ist Verrat, Can!",
+    "Kriterium": "dialog",
+    "problem": "Mias Reaktion ist übertrieben und unglaubwürdig. Sie springt sofort zu Verrat, ohne Can die Chance zu geben, sich zu erklären.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Nein, für etwas Wichtigeres.",
+    "Kriterium": "straffheit",
+    "problem": "Diese Zeile ist unnötig und verlängert die Spannung ohne Mehrwert. Die Enthüllung sollte direkt erfolgen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Ich wollte nicht, dass du dich sorgst.",
+    "Kriterium": "figuren",
+    "problem": "Cans Begründung wirkt schwach und unauthentisch. Es ist unklar, warum er glaubte, Mia würde sich nicht sorgen, wenn er ihr die Wahrheit sagt.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Aber warum hast du mir das nicht früher gesagt?",
+    "Kriterium": "konflikt",
+    "problem": "Die Frage wird wiederholt und die Diskussion dreht sich im Kreis. Es fehlt eine echte Lösung oder Konsequenz.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 35,
+    "Zitat": "Genau, Digga. Wir sind ein Team.",
+    "Kriterium": "dialog",
+    "problem": "Die Verwendung von 'Digga' wirkt aufgesetzt und passt nicht zum Ton der Geschichte.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Can singt heimlich für eine andere Band.",
+   "wer_ist_verantwortlich": "Can",
+   "motiv": "Can möchte Geld für die Behandlung seines Bruders verdienen.",
+   "wendung": "Can singt für eine andere Band, um seinen Bruder zu bezahlen, nicht für Ruhm.",
+   "offene_fragen": [
+    "Wie schlimm ist die Krankheit des Bruders?",
+    "Warum hat Can Mia nicht früher von der Situation erzählt?"
+   ]
+  },
+  "zusammenfassung": "Mia findet einen Brief, der enthüllt, dass Can heimlich für eine andere Band singt. Sie ist zunächst wütend und fühlt sich verraten, doch als Can erklärt, dass er das Geld für die Behandlung seines Bruders benötigt, ändert sich ihre Stimmung. Am Ende sind sie dankbar füreinander, obwohl Mia immer noch enttäuscht ist, dass Can ihr das Geheimnis nicht früher erzählt hat.",
+  "anweisungen": [
+   "In Zeile 15 sollte Can eine spezifische Antwort auf Mias Frage geben.",
+   "In Zeile 21 sollte Can erwähnen, warum er nicht einfach Mia oder die Band um Hilfe bitten konnte.",
+   "In Zeile 32 sollte Nex eine andere Bezeichnung als 'Digga' für Can verwenden, um zum vorherigen Verhalten der Figur zu passen.",
+   "Zeile 2: Ersetze die Erzählerzeile durch eine Szene, in der Mia den Brief findet und ihre Reaktion zeigt. Zeige, wie sie den Brief entdeckt, anstatt es nur zu erzählen.",
+   "Zeile 6: Reduziere Mias anfängliche Reaktion. Lass sie zunächst besorgt sein, bevor sie wütend wird. Gib Can die Möglichkeit, sich zu erklären, bevor sie ihn beschuldigt.",
+   "Zeile 16: Entferne diese Zeile und lass Can direkt erklären, dass er das Geld für seinen Bruder benötigt.",
+   "Zeile 21: Gib Can eine stärkere Begründung, warum er Mia nicht die Wahrheit gesagt hat. Zum Beispiel, dass er Angst hatte, sie zu belasten oder dass er nicht wusste, wie er es ihr sagen sollte.",
+   "Zeile 31: Vermeide die Wiederholung der Frage. Lass Mia eine konkrete Lösung vorschlagen, wie sie Can helfen kann.",
+   "Zeile 35: Entferne das 'Digga'. Verwende eine natürlichere Formulierung, die zum Charakter von Nex passt."
+  ]
+ },
+ "werkstatt_lauf": "31"
+}

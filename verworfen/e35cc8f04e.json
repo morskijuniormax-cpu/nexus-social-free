@@ -1,0 +1,660 @@
+{
+ "saetze": [
+  "Mia hat Kikis Tagebuch gefunden – und jetzt ist alles anders.",
+  "Kiki, was ist das hier? \"Mia wird Augen machen\" – was soll der Mist?",
+  "Cringe. Das ist nicht von mir.",
+  "Deine Schrift, dein Tagebuch! Lüg mich nicht an!",
+  "Ich lüge nicht. Frag Nex, wenn du mir nicht glaubst.",
+  "Deine Brille! Du fasst sie immer an, wenn du lügst.",
+  "ORT: wohnzimmer",
+  "Okay, was ist hier los? Mia, chill mal.",
+  "Kiki plant was hinter meinem Rücken! Sie schreibt von einer großen Überraschung.",
+  "Kiki, sag doch was!",
+  "Ich plane nichts. Das Tagebuch ist von meiner kleinen Schwester. Ich hab es geschrieben.",
+  "Warum? Das macht doch keinen Sinn!",
+  "Ich wollte sehen, ob du Geheimnisse für dich behalten kannst.",
+  "Das ist krank. Du hast mich getestet?",
+  "Ich brauchte Sicherheit, bevor ich dir was Wichtiges anvertraue.",
+  "Typisch Kiki, immer dramatisch.",
+  "Huzz, jetzt sind wir im Team! Lasst uns der Kleinen ne echte Überraschung machen!",
+  "Digga, Kiki, du und deine Tests. Immer so kompliziert.",
+  "Besser kompliziert als naiv.",
+  "Ich bin nicht naiv! Ich will nur die Wahrheit wissen.",
+  "Die Wahrheit ist, ich vertraue dir. Aber ich musste sicher sein.",
+  "Und? Bist du jetzt sicher?",
+  "Ich war es nie. Nicht wirklich.",
+  "Warum hast du mich dann getestet?",
+  "Weil ich dich brauche. Als Freundin.",
+  "Das ist das Dümmste, was ich je gehört habe.",
+  "Huzz, aber das Süßeste. Kommt her, ihr Zicken.",
+  "Wer hätte gedacht, dass ein Tagebuch so viel Chaos auslösen kann? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "nex",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "nex",
+  "kiki",
+  "mia",
+  "kiki",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "lustig",
+  "lustig",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "lustig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Tagebuch",
+  "Geheimnis",
+  "Vertrauen",
+  "Überraschung",
+  "Test",
+  "Freundschaft",
+  "Chaos",
+  "Enthüllung"
+ ],
+ "hashtags": [
+  "#TikTok",
+  "#Kurzgeschichte",
+  "#Missverständnis",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Überraschung",
+  "#Chaos",
+  "#Wahrheit"
+ ],
+ "titel": "Kikis Geheimnis Tagebuch",
+ "stimmung": "lustig",
+ "beschreibung": "Mia findet ein Tagebuch und denkt, Kiki plant eine große Lüge. Doch die Wahrheit ist überraschender als erwartet. Wer hat am Ende recht?",
+ "pruef_fehler": [],
+ "woerter": 239,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Mia entdeckt ein geheimes Tagebuch von Kiki, in dem sie über eine \"große Überraschung\" für Mia schreibt, doch kurz darauf behauptet Kiki, nichts zu planen und Mia beschuldigt sie der Lüge.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Kiki hat das Tagebuch ihrer kleinen Schwester geschrieben, um Mia zu testen, ob sie vertrauenswürdig ist. Sie wollte sicherstellen, dass Mia ihre Geheimnisse bewahren kann, bevor sie ihr etwas wirklich Wichtiges anvertraut.\n\nMOTIVE:\n- Nex: Will das Drama beenden und Mia helfen, aber macht alles nur schlimmer.\n- Kiki: Will testen, ob Mia vertrauenswürdig ist, aber verbirgt den wahren Grund.\n- Mia: Will die Wahrheit wissen und beschuldigt Kiki der Lüge, weil sie ehrlich ist.\n\nHOOK: \"Mia hat Kikis Tagebuch gefunden – und jetzt ist alles anders.\"\n\nKONFLIKT: Mia will die Wahrheit über die \"große Überraschung\" wissen, während Kiki behauptet, nichts zu planen. Mia fühlt sich betrogen und ihre Freundschaft steht auf dem Spiel.\n\nHINWEISE:\n- Kiki erwähnt beiläufig, dass sie \"immer auf Sauberkeit achtet\" (ein Hinweis darauf, dass sie das Tagebuch absichtlich liegen ließ).\n- Mia bemerkt, dass Kiki nervös ihre Fliegerbrille anfasst, wenn sie lügt.\n\nFALSCHE_FAEHRTE: Mia verdächtigt Kiki, eine große Lüge zu planen, weil sie denkt, Kiki würde sie absichtlich täuschen.\n\nESKALATION: Nex mischt sich ein und versucht zu vermitteln, macht aber alles nur schlimmer, indem sie Kiki noch mehr in die Enge treibt.\n\nWENDUNG: Kiki gesteht, dass sie das Tagebuch ihrer kleinen Schwester geschrieben hat, um Mia zu testen.\n\nAUFLOESUNG: \"Ich wollte sicher sein, dass du vertrauenswürdig bist, bevor ich dir etwas wirklich Wichtiges anvertraue.\" – Kiki\n\nENDE: Mia ist erst sauer, aber dann lacht sie und sagt: \"Typisch Kiki, immer dramatisch.\" Die drei beschließen, einen Plan zu schmieden, um der kleinen Schwester eine echte Überraschung zu bereiten.\n\nSTIMMUNG: lustig|spannung\n\nORTE: jugendzimmer|wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1752.2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 144.7,
+  "plan_s": 392.6,
+  "dialog_s": 529.1,
+  "lektorat_s": 489.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "e35cc8f04e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia hat Kikis Tagebuch gefunden – und jetzt ist alles anders.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ich plane nichts. Das Tagebuch ist von meiner kleinen Schwester. Ich hab es geschrieben.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Kiki das Tagebuch ihrer Schwester verwendet hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Ich war es nie. Nicht wirklich.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat Kikis Tagebuch gefunden und entdeckt, dass Kiki sie getestet hat.",
+    "wer_ist_verantwortlich": "Kiki",
+    "motiv": "Kiki wollte sicher sein, dass Mia Geheimnisse für sich behalten kann.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet Kikis Tagebuch und entdeckt, dass Kiki sie getestet hat. Nex und Mia helfen Kiki, ihre Freundschaft zu festigen.",
+   "anweisungen": [
+    "Bearbeite die Einleitung, um mehr Spannung und Interesse zu erzeugen.",
+    "Kläre auf, warum Kiki das Tagebuch ihrer Schwester verwendet hat.",
+    "Passe den Dialog an, um echter zu klingen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+    "Stelle sicher, dass das Ende eine nachwirkende Pointe hat."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 357.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Mia wird Augen machen",
+     "kriterium": "dialog",
+     "problem": "Klingt unnatürlich und generisch. Der Satz ist unnötig und trägt nicht zur Handlung bei.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Das ist nicht von mir.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist zu kurz und unbefriedigend. Kiki sollte hier mehr Widerstand leisten.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich plane nichts.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage ist direkt nach der Enthüllung des Tagebuchsinks, die impliziert, dass sie etwas plant. Es ist widersprüchlich und unlogisch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich wollte sehen, ob du Geheimnisse",
+     "kriterium": "figuren",
+     "problem": "Kikis Motivation ist schwach und unplausibel. Warum sollte sie Mia testen, indem sie ihr ein Geheimnis anvertraut?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Typisch Kiki, immer dramatisch.",
+     "kriterium": "straffheit",
+     "problem": "Diese Zeile ist unnötig und unterbricht den Fluss der Geschichte. Sie erklärt etwas, das bereits offensichtlich ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Huzz, jetzt sind wir im Team!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Nex ist unpassend und wirkt aufgesetzt. Es ist eine billige Möglichkeit, die Situation zu entschärfen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Ich war es nie.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage widerspricht Kikis vorheriger Aussage, dass sie Mia brauche. Es ist inkonsistent und verwirrend.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Das ist das Dümmste, was ich je gehört habe.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Mia ist übertrieben und unpassend. Sie wirkt unauthentisch.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Kikis Tagebuch, das Einträge über einen Test enthält, den Kiki an Mia durchführt.",
+    "wer_ist_verantwortlich": "Kiki hat das Tagebuch geschrieben, obwohl sie behauptet, es nicht zu sein.",
+    "motiv": "Kiki wollte testen, ob Mia Geheimnisse für sie behalten kann, um Vertrauen aufzubauen, bevor sie ihr etwas Wichtiges anvertraut.",
+    "wendung": "Die Überraschung besteht darin, dass das Tagebuch von Kikis kleiner Schwester ist und Kiki es geschrieben hat, um Mia zu testen.",
+    "offene_fragen": [
+     "Warum hat Kiki das Tagebuch ihrer Schwester benutzt?",
+     "Was ist das 'Wichtige', das Kiki Mia anvertrauen wollte?"
+    ]
+   },
+   "zusammenfassung": "Mia findet Kikis Tagebuch und ist überzeugt, Kiki plane etwas hinter ihrem Rücken. Es stellt sich heraus, dass Kiki einen Test durchgeführt hat, um Mias Vertrauenswürdigkeit zu prüfen, bevor sie ihr etwas Wichtiges anvertrauen kann. Am Ende gesteht Kiki, dass sie Mia als Freundin braucht, obwohl sie sich nie ganz sicher sein konnte.",
+   "anweisungen": [
+    "Zeile 2: Entferne die Zeile komplett. Sie fügt nichts zur Geschichte hinzu.",
+    "Zeile 11: Schreibe Kikis Reaktion um, um mehr Widerstand und Spannung zu erzeugen. Lass sie versuchen, die Lüge zu vertuschen, anstatt sie sofort zu gestehen.",
+    "Zeile 13: Überarbeite Kikis Motivation. Gib ihr einen plausibleren Grund, Mia zu testen, der mit ihrer Persönlichkeit und ihren Ängsten übereinstimmt.",
+    "Zeile 16: Entferne diese Zeile. Sie ist unnötig und unterbricht den Fluss der Geschichte.",
+    "Zeile 17: Schreibe Nex' Reaktion um. Lass ihn eine unterstützende, aber nicht aufgesetzte Reaktion zeigen.",
+    "Zeile 23: Überarbeite diese Zeile, um die Inkonsistenz mit Kikis vorheriger Aussage zu beseitigen. Lass sie ihre Unsicherheit und ihre Gefühle für Mia besser ausdrücken.",
+    "Zeile 26: Schreibe Mias Reaktion um. Lass sie eine nachvollziehbarere Reaktion zeigen, die ihre Verwirrung und ihren Schmerz widerspiegelt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 631.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 5.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.96,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mia hat Kikis Tagebuch gefunden – und jetzt ist alles anders.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ich plane nichts. Das Tagebuch ist von meiner kleinen Schwester. Ich hab es geschrieben.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Kiki das Tagebuch ihrer Schwester verwendet hat.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Ich war es nie. Nicht wirklich.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat Kikis Tagebuch gefunden und entdeckt, dass Kiki sie getestet hat.",
+     "wer_ist_verantwortlich": "Kiki",
+     "motiv": "Kiki wollte sicher sein, dass Mia Geheimnisse für sich behalten kann.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet Kikis Tagebuch und entdeckt, dass Kiki sie getestet hat. Nex und Mia helfen Kiki, ihre Freundschaft zu festigen.",
+    "anweisungen": [
+     "Bearbeite die Einleitung, um mehr Spannung und Interesse zu erzeugen.",
+     "Kläre auf, warum Kiki das Tagebuch ihrer Schwester verwendet hat.",
+     "Passe den Dialog an, um echter zu klingen.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+     "Stelle sicher, dass das Ende eine nachwirkende Pointe hat."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 357.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Mia wird Augen machen",
+      "kriterium": "dialog",
+      "problem": "Klingt unnatürlich und generisch. Der Satz ist unnötig und trägt nicht zur Handlung bei.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Das ist nicht von mir.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion ist zu kurz und unbefriedigend. Kiki sollte hier mehr Widerstand leisten.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich plane nichts.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage ist direkt nach der Enthüllung des Tagebuchsinks, die impliziert, dass sie etwas plant. Es ist widersprüchlich und unlogisch.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich wollte sehen, ob du Geheimnisse",
+      "kriterium": "figuren",
+      "problem": "Kikis Motivation ist schwach und unplausibel. Warum sollte sie Mia testen, indem sie ihr ein Geheimnis anvertraut?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Typisch Kiki, immer dramatisch.",
+      "kriterium": "straffheit",
+      "problem": "Diese Zeile ist unnötig und unterbricht den Fluss der Geschichte. Sie erklärt etwas, das bereits offensichtlich ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Huzz, jetzt sind wir im Team!",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion von Nex ist unpassend und wirkt aufgesetzt. Es ist eine billige Möglichkeit, die Situation zu entschärfen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Ich war es nie.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage widerspricht Kikis vorheriger Aussage, dass sie Mia brauche. Es ist inkonsistent und verwirrend.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Das ist das Dümmste, was ich je gehört habe.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion von Mia ist übertrieben und unpassend. Sie wirkt unauthentisch.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet Kikis Tagebuch, das Einträge über einen Test enthält, den Kiki an Mia durchführt.",
+     "wer_ist_verantwortlich": "Kiki hat das Tagebuch geschrieben, obwohl sie behauptet, es nicht zu sein.",
+     "motiv": "Kiki wollte testen, ob Mia Geheimnisse für sie behalten kann, um Vertrauen aufzubauen, bevor sie ihr etwas Wichtiges anvertraut.",
+     "wendung": "Die Überraschung besteht darin, dass das Tagebuch von Kikis kleiner Schwester ist und Kiki es geschrieben hat, um Mia zu testen.",
+     "offene_fragen": [
+      "Warum hat Kiki das Tagebuch ihrer Schwester benutzt?",
+      "Was ist das 'Wichtige', das Kiki Mia anvertrauen wollte?"
+     ]
+    },
+    "zusammenfassung": "Mia findet Kikis Tagebuch und ist überzeugt, Kiki plane etwas hinter ihrem Rücken. Es stellt sich heraus, dass Kiki einen Test durchgeführt hat, um Mias Vertrauenswürdigkeit zu prüfen, bevor sie ihr etwas Wichtiges anvertrauen kann. Am Ende gesteht Kiki, dass sie Mia als Freundin braucht, obwohl sie sich nie ganz sicher sein konnte.",
+    "anweisungen": [
+     "Zeile 2: Entferne die Zeile komplett. Sie fügt nichts zur Geschichte hinzu.",
+     "Zeile 11: Schreibe Kikis Reaktion um, um mehr Widerstand und Spannung zu erzeugen. Lass sie versuchen, die Lüge zu vertuschen, anstatt sie sofort zu gestehen.",
+     "Zeile 13: Überarbeite Kikis Motivation. Gib ihr einen plausibleren Grund, Mia zu testen, der mit ihrer Persönlichkeit und ihren Ängsten übereinstimmt.",
+     "Zeile 16: Entferne diese Zeile. Sie ist unnötig und unterbricht den Fluss der Geschichte.",
+     "Zeile 17: Schreibe Nex' Reaktion um. Lass ihn eine unterstützende, aber nicht aufgesetzte Reaktion zeigen.",
+     "Zeile 23: Überarbeite diese Zeile, um die Inkonsistenz mit Kikis vorheriger Aussage zu beseitigen. Lass sie ihre Unsicherheit und ihre Gefühle für Mia besser ausdrücken.",
+     "Zeile 26: Schreibe Mias Reaktion um. Lass sie eine nachvollziehbarere Reaktion zeigen, die ihre Verwirrung und ihren Schmerz widerspiegelt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 631.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.8"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mia hat Kikis Tagebuch gefunden – und jetzt ist alles anders.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ich plane nichts. Das Tagebuch ist von meiner kleinen Schwester. Ich hab es geschrieben.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Kiki das Tagebuch ihrer Schwester verwendet hat.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Ich war es nie. Nicht wirklich.",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt nicht wie eine echte 16- bis 18-Jährige.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Mia wird Augen machen",
+    "kriterium": "dialog",
+    "problem": "Klingt unnatürlich und generisch. Der Satz ist unnötig und trägt nicht zur Handlung bei.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Das ist nicht von mir.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion ist zu kurz und unbefriedigend. Kiki sollte hier mehr Widerstand leisten.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich plane nichts.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage ist direkt nach der Enthüllung des Tagebuchsinks, die impliziert, dass sie etwas plant. Es ist widersprüchlich und unlogisch.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich wollte sehen, ob du Geheimnisse",
+    "kriterium": "figuren",
+    "problem": "Kikis Motivation ist schwach und unplausibel. Warum sollte sie Mia testen, indem sie ihr ein Geheimnis anvertraut?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Typisch Kiki, immer dramatisch.",
+    "kriterium": "straffheit",
+    "problem": "Diese Zeile ist unnötig und unterbricht den Fluss der Geschichte. Sie erklärt etwas, das bereits offensichtlich ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Huzz, jetzt sind wir im Team!",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion von Nex ist unpassend und wirkt aufgesetzt. Es ist eine billige Möglichkeit, die Situation zu entschärfen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Ich war es nie.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage widerspricht Kikis vorheriger Aussage, dass sie Mia brauche. Es ist inkonsistent und verwirrend.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Das ist das Dümmste, was ich je gehört habe.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion von Mia ist übertrieben und unpassend. Sie wirkt unauthentisch.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet Kikis Tagebuch, das Einträge über einen Test enthält, den Kiki an Mia durchführt.",
+   "wer_ist_verantwortlich": "Kiki hat das Tagebuch geschrieben, obwohl sie behauptet, es nicht zu sein.",
+   "motiv": "Kiki wollte testen, ob Mia Geheimnisse für sie behalten kann, um Vertrauen aufzubauen, bevor sie ihr etwas Wichtiges anvertraut.",
+   "wendung": "Die Überraschung besteht darin, dass das Tagebuch von Kikis kleiner Schwester ist und Kiki es geschrieben hat, um Mia zu testen.",
+   "offene_fragen": [
+    "Warum hat Kiki das Tagebuch ihrer Schwester benutzt?",
+    "Was ist das 'Wichtige', das Kiki Mia anvertrauen wollte?"
+   ]
+  },
+  "zusammenfassung": "Mia findet Kikis Tagebuch und ist überzeugt, Kiki plane etwas hinter ihrem Rücken. Es stellt sich heraus, dass Kiki einen Test durchgeführt hat, um Mias Vertrauenswürdigkeit zu prüfen, bevor sie ihr etwas Wichtiges anvertrauen kann. Am Ende gesteht Kiki, dass sie Mia als Freundin braucht, obwohl sie sich nie ganz sicher sein konnte.",
+  "anweisungen": [
+   "Bearbeite die Einleitung, um mehr Spannung und Interesse zu erzeugen.",
+   "Kläre auf, warum Kiki das Tagebuch ihrer Schwester verwendet hat.",
+   "Passe den Dialog an, um echter zu klingen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+   "Stelle sicher, dass das Ende eine nachwirkende Pointe hat.",
+   "Zeile 2: Entferne die Zeile komplett. Sie fügt nichts zur Geschichte hinzu.",
+   "Zeile 11: Schreibe Kikis Reaktion um, um mehr Widerstand und Spannung zu erzeugen. Lass sie versuchen, die Lüge zu vertuschen, anstatt sie sofort zu gestehen.",
+   "Zeile 13: Überarbeite Kikis Motivation. Gib ihr einen plausibleren Grund, Mia zu testen, der mit ihrer Persönlichkeit und ihren Ängsten übereinstimmt.",
+   "Zeile 16: Entferne diese Zeile. Sie ist unnötig und unterbricht den Fluss der Geschichte.",
+   "Zeile 17: Schreibe Nex' Reaktion um. Lass ihn eine unterstützende, aber nicht aufgesetzte Reaktion zeigen.",
+   "Zeile 23: Überarbeite diese Zeile, um die Inkonsistenz mit Kikis vorheriger Aussage zu beseitigen. Lass sie ihre Unsicherheit und ihre Gefühle für Mia besser ausdrücken.",
+   "Zeile 26: Schreibe Mias Reaktion um. Lass sie eine nachvollziehbarere Reaktion zeigen, die ihre Verwirrung und ihren Schmerz widerspiegelt."
+  ]
+ },
+ "werkstatt_lauf": "31"
+}
