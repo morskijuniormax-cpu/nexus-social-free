@@ -1,0 +1,844 @@
+{
+ "saetze": [
+  "Hey, schaut mal! Ein USB-Stick, voll mit Videos!",
+  "Wallah, die sind von unseren Lehrern! Was machen die da?",
+  "Krass! Das ist die Story des Jahres! Die müssen alle sehen!",
+  "Bruder, das ist ernst. Die Videos könnten wichtig sein.",
+  "Warum hat Herr Meier die Videos gemacht? Das ist doch nicht normal.",
+  "Der ist echt unseriös! Der sollte sich schämen!",
+  "Der Direktor war letzten Monat total nervös, als die Bücher geprüft wurden.",
+  "Der hat was zu verstecken! Die Videos beweisen alles!",
+  "Ich könnte die an die Schulzeitung verkaufen! Die würden mir einen Kredit dafür geben!",
+  "Lea, das ist keine gute Idee. Denk an die Konsequenzen.",
+  "Okay, okay. Aber wir können die Videos nicht einfach ignorieren.",
+  "Herr Meier gesteht! Er hat die Videos gedreht, um den Direktor zu stoppen!",
+  "Wild! Der Direktor ist ein Betrüger!",
+  "Safe. Jetzt wissen wir die Wahrheit.",
+  "Aber was machen wir jetzt?",
+  "Nex, du kannst nicht einfach die Polizei rufen! Denk an den Skandal!",
+  "Lea, das ist kein Spiel! Der Direktor hat Gelder unterschlagen!",
+  "Bruder, hör zu. Wir sollten erst mal mit Herr Meier reden.",
+  "Mit dem? Der hat uns alle belauscht! Der gehört vor Gericht!",
+  "Can hat recht. Wir brauchen mehr Infos, bevor wir handeln.",
+  "Ihr seid so langweilig! Ich poste die Videos jetzt!",
+  "Lea, stop! Denk an die Folgen.",
+  "Lea, wenn du das tust, bist du genauso schlimm wie der Direktor!",
+  "Ihr seid meine Freunde! Warum versteht ihr das nicht?",
+  "Lea, es geht nicht um uns. Es geht um das Richtige zu tun.",
+  "Okay, okay. Lass uns zusammen eine Lösung finden.",
+  "Versprechen wir euch, dass wir die Videos irgendwann veröffentlichen?",
+  "Versprochen. Aber erst, wenn wir sicher sind, dass es richtig ist.",
+  "Safe. Jetzt lass uns zu Herr Meier gehen.",
+  "Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "nex",
+  "can",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "nex",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "USB-Stick",
+  "Lehrer",
+  "Direktor",
+  "Videos",
+  "Wahrheit",
+  "Schule",
+  "Gerüchte",
+  "Konsequenzen"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Schule",
+  "#Wahrheit",
+  "#Entscheidung",
+  "#Lehrer",
+  "#Direktor",
+  "#Gerüchte",
+  "#NEXUS"
+ ],
+ "titel": "USB-Geheimnis",
+ "stimmung": "spannung",
+ "beschreibung": "Nex findet einen USB-Stick mit geheimen Videos von Lehrern. Die Videos beweisen, dass der Direktor Gelder unterschlägt. Die Freunde müssen entscheiden, was sie mit den Informationen machen.",
+ "pruef_fehler": [],
+ "woerter": 287,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "lea"
+ ],
+ "idee": "Lena findet einen USB-Stick mit geheimen Videos von Lehrern – sie muss entscheiden, ob sie sie veröffentlicht oder an den Schuldirektor gibt.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "**WAHRHEIT:** Herr Meier, der beliebteste Lehrer der Schule, hat die Videos heimlich gedreht, um die Schule von einem korrupten Direktor zu befreien, der Gelder unterschlägt. Die Videos beweisen seine Machenschaften.\n\n**MOTIVE:**\n- Nex: Will die Wahrheit ans Licht bringen und die Schule schützen, handelt impulsiv.\n- Can: Will vermeiden, dass Unschuldige leiden und die Situation diplomatisch lösen.\n- Lea: Will die Sensation verbreiten und Aufmerksamkeit erlangen, ohne die Konsequenzen zu bedenken.\n\n**HOOK:** \"Alter, checkt mal, was ich auf dem Schulhof gefunden hab!\"\n\n**KONFLIKT:** Nex will die Videos veröffentlichen, um den Direktor zu stürzen, Can will sie dem Direktor geben, um Chaos zu vermeiden, Lea will sie an die Presse verkaufen.\n\n**HINWEISE:**\n- Nex: \"Warum hat Herr Meier die Videos überhaupt gemacht?\"\n- Can: \"Der Direktor war letzten Monat total nervös, als die Bücher geprüft wurden.\"\n\n**FALSCHE_FAEHRTE:** Man verdächtigt zuerst Herrn Meier, ein Voyeur zu sein, weil er die Videos gedreht hat.\n\n**ESKALATION:** Die Videos werden an die Schulzeitung geleakt, Gerüchte breiten sich aus, die Polizei wird involviert.\n\n**WENDUNG:** Herr Meier gesteht, dass er die Videos als Beweis für die Unterschlagung des Direktors gedreht hat.\n\n**AUFLOESUNG:** Can: \"Herr Meier, Sie haben die Videos gedreht, um den Direktor zu stoppen, oder?\"\n\n**ENDE:** Nex entscheidet, die Videos an die Behörden zu geben, um den Direktor anzuklagen, und wird zur Heldin der Schule.\n\n**STIMMUNG:** spannung\n\n**ORTE:** schulhof, klassenzimmer",
+ "id": "4117c34d64",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Alter, checkt mal, was ich auf dem Schulhof gefunden hab!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Okay, okay. Aber wir können die Videos nicht einfach ignorieren.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum sie die Videos nicht ignorieren können.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Ihr seid so langweilig! Ich poste die Videos jetzt!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Lea und den anderen ist nicht ausreichend entwickelt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde haben Videos von Lehrern gefunden, die den Direktor erpressen.",
+    "wer_ist_verantwortlich": "Die Lehrerschaft",
+    "motiv": "Erpressung",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex und seine Freunde finden einen USB-Stick mit Videos von Lehrern, die den Direktor erpressen. Sie müssen entscheiden, was sie damit machen sollen, und entdecken schließlich ein Korruptionsproblem.",
+   "anweisungen": [
+    "Die Einleitung sollte interessanter gestaltet werden.",
+    "Die Motivation der Figuren sollte klarer herausgearbeitet werden.",
+    "Der Konflikt zwischen Lea und den anderen sollte besser entwickelt werden.",
+    "Die Wendung sollte überraschender sein.",
+    "Die Geschichte sollte straffer erzählt werden, um die Spannung aufrechtzuerhalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 274.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.51,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, ein USB-Stick! Voller Videos",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' und die allgemeine Ausdrucksweise sind zu aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Der ist so ein Spanner!",
+     "kriterium": "dialog",
+     "problem": "Die Wortwahl ist unpassend und abwertend. Es ist eine unnötig aggressive Reaktion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich verkauf die an die Presse!",
+     "kriterium": "figuren",
+     "problem": "Leas Verhalten wirkt unrealistisch und unlogisch. Eine 17-Jährige würde sich nicht so leicht für Ruhm und Geld verkaufen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Und dann passiert das Unfassbare...",
+     "kriterium": "straffheit",
+     "problem": "Die Erzähler-Einmischung ist unnötig und unterbricht den Fluss der Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Digga, Nex, du kannst nicht einfach",
+     "kriterium": "dialog",
+     "problem": "Wiederholter, unnatürlicher Slang.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Ihr seid so langweilig! Ich poste",
+     "kriterium": "figuren",
+     "problem": "Leas plötzliche Eskalation wirkt übertrieben und unmotiviert. Es fehlt eine nachvollziehbare Entwicklung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Versprecht ihr mir, dass wir die",
+     "kriterium": "dialog",
+     "problem": "Die Formulierung ist umständlich und klingt nicht nach jugendlicher Sprache.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Gruppe findet einen USB-Stick mit kompromittierenden Videos von Lehrern, die von Herrn Meier aufgenommen wurden, um den Direktor zu entlarven.",
+    "wer_ist_verantwortlich": "Herr Meier hat die Videos aufgenommen, der Direktor hat Gelder unterschlagen.",
+    "motiv": "Herr Meier wollte den Direktor entlarven, Lea wollte Ruhm und Aufmerksamkeit durch die Veröffentlichung der Videos erlangen.",
+    "wendung": "Herr Meier gesteht, die Videos aufgenommen zu haben, um den Direktor zu stoppen.",
+    "offene_fragen": [
+     "Warum hat Herr Meier die Videos aufgenommen?",
+     "Wie hat Herr Meier die Videos aufgenommen, ohne entdeckt zu werden?",
+     "Welche Art von Geldern hat der Direktor unterschlagen?"
+    ]
+   },
+   "zusammenfassung": "Die Gruppe Nex, Can und Lea finden einen USB-Stick mit Videos von Lehrern. Sie entdecken, dass Herr Meier die Videos heimlich aufgenommen hat, um den Direktor, der Gelder unterschlagen hat, zu überführen. Nach anfänglichem Zögern und einem Streit über die Vorgehensweise beschließen sie, mit Herrn Meier zu sprechen, bevor sie die Videos veröffentlichen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, ein USB-Stick! Voller Videos' durch eine natürlichere Formulierung, z.B. 'Hey, schaut mal! Ein USB-Stick, voll mit Videos!'",
+    "Zeile 6: Ersetze 'Der ist so ein Spanner!' durch eine weniger aggressive Reaktion, z.B. 'Der ist echt unseriös!'",
+    "Zeile 9: Überarbeite Leas Motivation, die Videos zu verkaufen. Mache es glaubwürdiger und weniger oberflächlich.",
+    "Zeile 12: Entferne die Erzähler-Einmischung und lasse die Geschichte direkt fortsetzen.",
+    "Zeile 17: Vermeide die wiederholte Verwendung von 'Digga'.",
+    "Zeile 22: Überarbeite Leas Eskalation, um sie nachvollziehbarer zu machen. Gib ihr eine stärkere Motivation, die Videos zu posten, die über reine Langeweile hinausgeht.",
+    "Zeile 28: Formuliere den Satz um, um ihn natürlicher klingen zu lassen, z.B. 'Versprechen wir euch, dass wir die Videos irgendwann veröffentlichen?'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 567.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Okay, okay. Aber wir können die Videos nicht einfach ignorieren.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum sie die Videos nicht ignorieren können, da sie keine Informationen darüber haben, was darauf zu sehen ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Nex, du kannst nicht einfach die Polizei rufen! Denk an den Skandal!",
+     "kriterium": "dialog",
+     "problem": "Es ist unwahrscheinlich, dass Lea so reagieren würde, da sie zuvor selbst daran interessiert war, die Videos zu veröffentlichen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Ihr seid meine Freunde! Warum versteht ihr das nicht?",
+     "kriterium": "figuren",
+     "problem": "Leas Verhalten und Argumente sind inkonsistent und schwer nachvollziehbar.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Hauptfiguren haben Videos von Lehrern gefunden und vermuten, dass der Direktor etwas zu verstecken hat.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Videos gemacht und warum?",
+     "Was hat der Direktor zu verstecken?",
+     "Was werden die Hauptfiguren beim Gespräch mit dem Lehrer herausfinden?"
+    ]
+   },
+   "zusammenfassung": "Die Hauptfiguren Nex, Can und Lea entdecken einen USB-Stick mit Videos von ihren Lehrern. Sie vermuten, dass der Direktor etwas zu verstecken hat und dass die Videos wichtig sind. Nex und Can wollen erst mehr Informationen sammeln, während Lea die Videos an die Schulzeitung verkaufen will. Schließlich entscheiden sie sich, mit dem Lehrer zu sprechen, der die Videos gemacht hat.",
+   "anweisungen": [
+    "Klarstellen, wer die Videos gemacht hat und warum.",
+    "Motivationen der Figuren klarer herausarbeiten.",
+    "Leas Verhalten und Argumente konsistenter gestalten.",
+    "Mehr Informationen über den Direktor und seine möglichen Verfehlungen geben.",
+    "Eine überraschendere Wendung einbauen, um das Ende interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 342.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.24,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "konflikt auf 5 gedeckelt (schwerer Mangel)"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wallah, die sind von unseren Lehrern!",
+     "kriterium": "dialog",
+     "problem": "Der Slang 'Wallah' wirkt unnatürlich und passt nicht zum Rest des Dialogs. Es wirkt, als ob es eingefügt wurde, um 'cool' zu wirken.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Krass! Das ist die Story des Jahres!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion wirkt übertrieben und wenig originell. Lea's Charakter ist laut und dramatisch, aber das ist zu einfach.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Der ist echt unseriös! Der sollte sich schämen!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist zu direkt und wenig nuanciert. Es fehlt eine subtile Andeutung des Misstrauens.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich könnte die an die Schulzeitung verkaufen!",
+     "kriterium": "figuren",
+     "problem": "Lea's Motivation, die Videos zu verkaufen, wirkt unpassend und oberflächlich. Es lenkt von der eigentlichen Problematik ab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Nex, du kannst nicht einfach die Polizei rufen!",
+     "kriterium": "logik",
+     "problem": "Die Aussage ist zu vage. Warum sollte Nex nicht einfach die Polizei rufen? Es fehlt eine Begründung, die über den 'Skandal' hinausgeht.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Ich poste die Videos jetzt!",
+     "kriterium": "konflikt",
+     "problem": "Leas plötzliche Aktion ist unmotiviert und eskaliert den Konflikt abrupt. Es fehlt eine Vorbereitung oder Andeutung.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Versprechen wir euch, dass wir die Videos irgendwann veröffentlichen?",
+     "kriterium": "ende",
+     "problem": "Das Versprechen wirkt hohl und unbefriedigend. Es lässt die Geschichte offen, ohne eine klare Richtung oder Konsequenz.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde finden ein USB-Stick mit Videos von Lehrern.",
+    "wer_ist_verantwortlich": "Herr Meier hat die Videos aufgenommen.",
+    "motiv": "Herr Meier wollte den Direktor bei Unterschlagung überführen.",
+    "wendung": "Herr Meier gesteht, die Videos gedreht zu haben, um den Direktor zu stoppen.",
+    "offene_fragen": [
+     "Warum war der Direktor letzten Monat nervös, als die Bücher geprüft wurden?",
+     "Wie genau hat der Direktor Gelder unterschlagen?",
+     "Was genau steht in den Videos?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Can und Lea stoßen auf ein USB-Stick mit Videos von Lehrern, die verdächtig erscheinen. Sie entdecken, dass Herr Meier die Videos aufgenommen hat, um den Direktor bei Unterschlagung zu überführen. Nach anfänglichem Zögern und Streit einigen sie sich, mit Herrn Meier zu sprechen, bevor sie die Videos veröffentlichen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Wallah' durch eine natürlichere Reaktion, die Nex's Aufregung ausdrückt.",
+    "Zeile 3: Überarbeite Leas Reaktion, um sie weniger klischeehaft und mehr charakteristisch zu gestalten. Vielleicht eine übertriebene, aber lustige Vermutung, was die Videos enthalten könnten.",
+    "Zeile 9: Entferne oder überarbeite Leas Idee, die Videos zu verkaufen. Konzentriere dich stattdessen auf die moralische Verantwortung.",
+    "Zeile 16: Gib eine konkrete Begründung, warum Nex nicht einfach die Polizei rufen sollte (z.B. Angst vor falscher Anschuldigung, Beweisprobleme).",
+    "Zeile 21: Baue eine Vorbereitung oder Andeutung auf, die Leas plötzliche Aktion glaubwürdiger macht. Vielleicht ein Gespräch, in dem sie ihre Frustration äußert.",
+    "Zeile 27: Ersetze das Versprechen durch eine konkretere Entscheidung, wie die Gruppe vorgehen will (z.B. weitere Informationen sammeln, mit Herrn Meier sprechen).",
+    "Zeile 30: Füge eine kurze Andeutung hinzu, was die Gruppe als nächstes tun wird, um die Geschichte nicht abrupt zu beenden."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 600.6
+  }
+ ],
+ "dauer_s": 1562.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 130.8,
+  "plan_s": 321.7,
+  "dialog_s": 457.3,
+  "lektorat_s": 392.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 824.2,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 5.0,
+   "figuren": 5.0,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.21,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Okay, okay. Aber wir können die Videos nicht einfach ignorieren.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum sie die Videos nicht ignorieren können, da sie keine Informationen darüber haben, was darauf zu sehen ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Nex, du kannst nicht einfach die Polizei rufen! Denk an den Skandal!",
+      "kriterium": "dialog",
+      "problem": "Es ist unwahrscheinlich, dass Lea so reagieren würde, da sie zuvor selbst daran interessiert war, die Videos zu veröffentlichen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Ihr seid meine Freunde! Warum versteht ihr das nicht?",
+      "kriterium": "figuren",
+      "problem": "Leas Verhalten und Argumente sind inkonsistent und schwer nachvollziehbar.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Hauptfiguren haben Videos von Lehrern gefunden und vermuten, dass der Direktor etwas zu verstecken hat.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Videos gemacht und warum?",
+      "Was hat der Direktor zu verstecken?",
+      "Was werden die Hauptfiguren beim Gespräch mit dem Lehrer herausfinden?"
+     ]
+    },
+    "zusammenfassung": "Die Hauptfiguren Nex, Can und Lea entdecken einen USB-Stick mit Videos von ihren Lehrern. Sie vermuten, dass der Direktor etwas zu verstecken hat und dass die Videos wichtig sind. Nex und Can wollen erst mehr Informationen sammeln, während Lea die Videos an die Schulzeitung verkaufen will. Schließlich entscheiden sie sich, mit dem Lehrer zu sprechen, der die Videos gemacht hat.",
+    "anweisungen": [
+     "Klarstellen, wer die Videos gemacht hat und warum.",
+     "Motivationen der Figuren klarer herausarbeiten.",
+     "Leas Verhalten und Argumente konsistenter gestalten.",
+     "Mehr Informationen über den Direktor und seine möglichen Verfehlungen geben.",
+     "Eine überraschendere Wendung einbauen, um das Ende interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 342.2
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.24,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "konflikt auf 5 gedeckelt (schwerer Mangel)"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Wallah, die sind von unseren Lehrern!",
+      "kriterium": "dialog",
+      "problem": "Der Slang 'Wallah' wirkt unnatürlich und passt nicht zum Rest des Dialogs. Es wirkt, als ob es eingefügt wurde, um 'cool' zu wirken.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Krass! Das ist die Story des Jahres!",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion wirkt übertrieben und wenig originell. Lea's Charakter ist laut und dramatisch, aber das ist zu einfach.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Der ist echt unseriös! Der sollte sich schämen!",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion ist zu direkt und wenig nuanciert. Es fehlt eine subtile Andeutung des Misstrauens.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Ich könnte die an die Schulzeitung verkaufen!",
+      "kriterium": "figuren",
+      "problem": "Lea's Motivation, die Videos zu verkaufen, wirkt unpassend und oberflächlich. Es lenkt von der eigentlichen Problematik ab.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Nex, du kannst nicht einfach die Polizei rufen!",
+      "kriterium": "logik",
+      "problem": "Die Aussage ist zu vage. Warum sollte Nex nicht einfach die Polizei rufen? Es fehlt eine Begründung, die über den 'Skandal' hinausgeht.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Ich poste die Videos jetzt!",
+      "kriterium": "konflikt",
+      "problem": "Leas plötzliche Aktion ist unmotiviert und eskaliert den Konflikt abrupt. Es fehlt eine Vorbereitung oder Andeutung.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Versprechen wir euch, dass wir die Videos irgendwann veröffentlichen?",
+      "kriterium": "ende",
+      "problem": "Das Versprechen wirkt hohl und unbefriedigend. Es lässt die Geschichte offen, ohne eine klare Richtung oder Konsequenz.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde finden ein USB-Stick mit Videos von Lehrern.",
+     "wer_ist_verantwortlich": "Herr Meier hat die Videos aufgenommen.",
+     "motiv": "Herr Meier wollte den Direktor bei Unterschlagung überführen.",
+     "wendung": "Herr Meier gesteht, die Videos gedreht zu haben, um den Direktor zu stoppen.",
+     "offene_fragen": [
+      "Warum war der Direktor letzten Monat nervös, als die Bücher geprüft wurden?",
+      "Wie genau hat der Direktor Gelder unterschlagen?",
+      "Was genau steht in den Videos?"
+     ]
+    },
+    "zusammenfassung": "Die Freunde Nex, Can und Lea stoßen auf ein USB-Stick mit Videos von Lehrern, die verdächtig erscheinen. Sie entdecken, dass Herr Meier die Videos aufgenommen hat, um den Direktor bei Unterschlagung zu überführen. Nach anfänglichem Zögern und Streit einigen sie sich, mit Herrn Meier zu sprechen, bevor sie die Videos veröffentlichen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Wallah' durch eine natürlichere Reaktion, die Nex's Aufregung ausdrückt.",
+     "Zeile 3: Überarbeite Leas Reaktion, um sie weniger klischeehaft und mehr charakteristisch zu gestalten. Vielleicht eine übertriebene, aber lustige Vermutung, was die Videos enthalten könnten.",
+     "Zeile 9: Entferne oder überarbeite Leas Idee, die Videos zu verkaufen. Konzentriere dich stattdessen auf die moralische Verantwortung.",
+     "Zeile 16: Gib eine konkrete Begründung, warum Nex nicht einfach die Polizei rufen sollte (z.B. Angst vor falscher Anschuldigung, Beweisprobleme).",
+     "Zeile 21: Baue eine Vorbereitung oder Andeutung auf, die Leas plötzliche Aktion glaubwürdiger macht. Vielleicht ein Gespräch, in dem sie ihre Frustration äußert.",
+     "Zeile 27: Ersetze das Versprechen durch eine konkretere Entscheidung, wie die Gruppe vorgehen will (z.B. weitere Informationen sammeln, mit Herrn Meier sprechen).",
+     "Zeile 30: Füge eine kurze Andeutung hinzu, was die Gruppe als nächstes tun wird, um die Geschichte nicht abrupt zu beenden."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 600.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.24",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "konflikt auf 5 gedeckelt (schwerer Mangel)"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Okay, okay. Aber wir können die Videos nicht einfach ignorieren.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum sie die Videos nicht ignorieren können, da sie keine Informationen darüber haben, was darauf zu sehen ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Nex, du kannst nicht einfach die Polizei rufen! Denk an den Skandal!",
+    "kriterium": "dialog",
+    "problem": "Es ist unwahrscheinlich, dass Lea so reagieren würde, da sie zuvor selbst daran interessiert war, die Videos zu veröffentlichen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Ihr seid meine Freunde! Warum versteht ihr das nicht?",
+    "kriterium": "figuren",
+    "problem": "Leas Verhalten und Argumente sind inkonsistent und schwer nachvollziehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Wallah, die sind von unseren Lehrern!",
+    "kriterium": "dialog",
+    "problem": "Der Slang 'Wallah' wirkt unnatürlich und passt nicht zum Rest des Dialogs. Es wirkt, als ob es eingefügt wurde, um 'cool' zu wirken.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Krass! Das ist die Story des Jahres!",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion wirkt übertrieben und wenig originell. Lea's Charakter ist laut und dramatisch, aber das ist zu einfach.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Der ist echt unseriös! Der sollte sich schämen!",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion ist zu direkt und wenig nuanciert. Es fehlt eine subtile Andeutung des Misstrauens.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Ich könnte die an die Schulzeitung verkaufen!",
+    "kriterium": "figuren",
+    "problem": "Lea's Motivation, die Videos zu verkaufen, wirkt unpassend und oberflächlich. Es lenkt von der eigentlichen Problematik ab.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Nex, du kannst nicht einfach die Polizei rufen!",
+    "kriterium": "logik",
+    "problem": "Die Aussage ist zu vage. Warum sollte Nex nicht einfach die Polizei rufen? Es fehlt eine Begründung, die über den 'Skandal' hinausgeht.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Ich poste die Videos jetzt!",
+    "kriterium": "konflikt",
+    "problem": "Leas plötzliche Aktion ist unmotiviert und eskaliert den Konflikt abrupt. Es fehlt eine Vorbereitung oder Andeutung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Versprechen wir euch, dass wir die Videos irgendwann veröffentlichen?",
+    "kriterium": "ende",
+    "problem": "Das Versprechen wirkt hohl und unbefriedigend. Es lässt die Geschichte offen, ohne eine klare Richtung oder Konsequenz.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Die Freunde finden ein USB-Stick mit Videos von Lehrern.",
+   "wer_ist_verantwortlich": "Herr Meier hat die Videos aufgenommen.",
+   "motiv": "Herr Meier wollte den Direktor bei Unterschlagung überführen.",
+   "wendung": "Herr Meier gesteht, die Videos gedreht zu haben, um den Direktor zu stoppen.",
+   "offene_fragen": [
+    "Warum war der Direktor letzten Monat nervös, als die Bücher geprüft wurden?",
+    "Wie genau hat der Direktor Gelder unterschlagen?",
+    "Was genau steht in den Videos?"
+   ]
+  },
+  "zusammenfassung": "Die Freunde Nex, Can und Lea stoßen auf ein USB-Stick mit Videos von Lehrern, die verdächtig erscheinen. Sie entdecken, dass Herr Meier die Videos aufgenommen hat, um den Direktor bei Unterschlagung zu überführen. Nach anfänglichem Zögern und Streit einigen sie sich, mit Herrn Meier zu sprechen, bevor sie die Videos veröffentlichen.",
+  "anweisungen": [
+   "Klarstellen, wer die Videos gemacht hat und warum.",
+   "Motivationen der Figuren klarer herausarbeiten.",
+   "Leas Verhalten und Argumente konsistenter gestalten.",
+   "Mehr Informationen über den Direktor und seine möglichen Verfehlungen geben.",
+   "Eine überraschendere Wendung einbauen, um das Ende interessanter zu gestalten.",
+   "Zeile 2: Ersetze 'Wallah' durch eine natürlichere Reaktion, die Nex's Aufregung ausdrückt.",
+   "Zeile 3: Überarbeite Leas Reaktion, um sie weniger klischeehaft und mehr charakteristisch zu gestalten. Vielleicht eine übertriebene, aber lustige Vermutung, was die Videos enthalten könnten.",
+   "Zeile 9: Entferne oder überarbeite Leas Idee, die Videos zu verkaufen. Konzentriere dich stattdessen auf die moralische Verantwortung.",
+   "Zeile 16: Gib eine konkrete Begründung, warum Nex nicht einfach die Polizei rufen sollte (z.B. Angst vor falscher Anschuldigung, Beweisprobleme).",
+   "Zeile 21: Baue eine Vorbereitung oder Andeutung auf, die Leas plötzliche Aktion glaubwürdiger macht. Vielleicht ein Gespräch, in dem sie ihre Frustration äußert.",
+   "Zeile 27: Ersetze das Versprechen durch eine konkretere Entscheidung, wie die Gruppe vorgehen will (z.B. weitere Informationen sammeln, mit Herrn Meier sprechen).",
+   "Zeile 30: Füge eine kurze Andeutung hinzu, was die Gruppe als nächstes tun wird, um die Geschichte nicht abrupt zu beenden."
+  ]
+ },
+ "werkstatt_lauf": "32"
+}

@@ -1,0 +1,689 @@
+{
+ "saetze": [
+  "Mein Bruder hat meine Kleider verkauft – und ich seine Seele.",
+  "Lina, ich kann das erklären.",
+  "Ich wollte nur helfen.",
+  "Leute, Nex ist ein Dieb! Er hat Lina bestohlen!",
+  "Digga, bitte.",
+  "Lina, du hast meine Sachen online gestellt!",
+  "Ich wollte nur, dass du wieder lächeln kannst.",
+  "Ich wusste, du würdest nein sagen.",
+  "Ich habe es absichtlich kaputt gemacht.",
+  "Ich wollte das Geld für deine Gitarre sparen.",
+  "Wild! Nex, du bist so ein Heuchler!",
+  "Lea, halt die Klappe.",
+  "Nein, ich will wissen, warum er Lina bestohlen hat!",
+  "Ich habe nichts gestohlen!",
+  "Und du hast meine Sachen online gestellt!",
+  "Leute, das ist das beste Drama ever!",
+  "Cringe.",
+  "Und du hast mein Handy kaputt gemacht!",
+  "Klar, und das mit den Kleidern war auch ein Unfall?",
+  "Und ich habe deine Gitarre absichtlich kaputt gemacht!",
+  "Was? Das ist ja krass!",
+  "Digga, bitte.",
+  "Ich wollte dir eine Freude machen.",
+  "Ich hatte Angst, dass du nein sagen würdest.",
+  "Leute, das ist so emotional!",
+  "Wild.",
+  "Wer hat Leas Handy geklaut? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "lea",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "nex",
+  "lea",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "wütend",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Bruder",
+  "Kleider",
+  "Rache",
+  "Gitarre",
+  "Geheimnis",
+  "Versteigerung",
+  "Schuldgefühle",
+  "Überraschung"
+ ],
+ "hashtags": [
+  "#Rache",
+  "#Bruder",
+  "#Schuldgefühle",
+  "#Überraschung",
+  "#Gitarre",
+  "#Geheimnis",
+  "#Drama",
+  "#Familie"
+ ],
+ "titel": "Bruder, was hast du getan?",
+ "stimmung": "emotional",
+ "beschreibung": "Lina entdeckt, dass ihr Bruder heimlich ihre Kleider verkauft hat. Doch die Wahrheit ist überraschend – und sie muss sich entschuldigen.",
+ "pruef_fehler": [
+  "zu kurz: 167 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 167,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "kiki"
+ ],
+ "idee": "Lina entdeckt, dass ihr Bruder heimlich ihre Kleider verkauft, um sich ein neues Handy zu kaufen; sie schlägt zurück, indem sie seine Lieblingssachen versteigert – doch am Ende stellt sich heraus, dass er das Geld für ihre kaputte Gitarre gespart hat.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Lina hat heimlich Neks Handy kaputt gemacht, als er ihr Vertrauen missbraucht hat; er wollte das Geld für ihre Gitarre sparen, ohne dass sie es merkt.\n\nMOTIVE:\n- Lina: Sie will Rache für die geklauten Kleider und hat Schuldgefühle wegen des Handys.\n- Nex: Er will Lina glücklich machen und schämt sich für sein Geheimnis.\n- Lea: Sie will Drama verbreiten und ist neugierig auf die Wahrheit.\n- Kiki: Sie will Nex helfen, weil sie weiß, dass er ein guter Kerl ist.\n\nHOOK: \"Mein Bruder hat meine Kleider verkauft – und ich seine Seele.\"\n\nKONFLIKT: Lina will Nex bestrafen, Nex will Lina überraschen, Lea will alles wissen.\n\nHINWEISE:\n- Nex sagt: \"Ich wollte nur, dass du wieder lächeln kannst.\"\n- Lina erwidnt: \"Du hättest einfach fragen können, ich hätte dir geholfen.\"\n\nFALSCHE_FAEHRTE: Lea verdächtigt zuerst den Nachbarn, weil er immer neugierig ist und gerne Dinge \"ausleiht\".\n\nESKALATION:\n- Lina verkauft Neks Lieblingssachen online.\n- Nex findet heraus, was Lina gemacht hat und konfrontiert sie.\n- Lea verbreitet das Gerücht, dass Nex Lina bestohlen hat.\n\nWENDUNG: Nex zeigt Lina den kaputten Gitarrenkörper und das gesparte Geld.\n\nAUFLOESUNG: Lina: \"Du hast mein Handy absichtlich kaputt gemacht, oder?\"\n\nENDE: Lina entschuldigt sich und kauft Nex ein neues Handy; Nex repariert die Gitarre. (Cliffhanger: Wer hat Leas Handy geklaut?)\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1557.2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 143.6,
+  "plan_s": 301.1,
+  "dialog_s": 455.1,
+  "lektorat_s": 351.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "f5a953d59a",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.46,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+   ],
+   "code_fehler": [
+    "zu kurz: 167 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mein Bruder hat meine Kleider verkauft – und ich seine Seele.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist unklar und verwirrend.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 11,
+     "zitat": "Lea (aufgeregt): Wild! Nex, du bist so ein Heuchler!",
+     "kriterium": "figuren",
+     "problem": "Leas Verhalten ist unangemessen und übertrieben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Nex (traurig): Ich wollte dir eine Freude machen.",
+     "kriterium": "logik",
+     "problem": "Nex' Handlungen sind nicht logisch mit seinem Motiv vereinbar.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat Leas Kleider verkauft, um ihre Gitarre zu reparieren.",
+    "wer_ist_verantwortlich": "Nex",
+    "motiv": "Er wollte seiner Schwester Lina eine Freude machen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex versucht, seiner Schwester Lina eine Freude zu machen, indem er ihre Gitarre repariert. Als er ihre Kleider verkauft, um das Geld für die Reparatur zu beschaffen, gerät er in Schwierigkeiten, weil Lina und ihre Freunde denken, er hätte sie bestohlen.",
+   "anweisungen": [
+    "Klarstellen, was mit 'Seele' gemeint ist (Zeile 1).",
+    "Leas Verhalten anpassen, um realistisch und angemessen zu sein (Zeile 11).",
+    "Nex' Handlungen und Motive in Einklang bringen (Zeile 23).",
+    "Eine überraschende Wendung einbauen, um das Ende interessanter zu gestalten.",
+    "Den Konflikt zwischen Nex und Lina vertiefen, um die Geschichte packender zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 294.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 2,
+    "figuren": 3,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 4,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 3.27,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 2,
+    "figuren": 3,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 4,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+   ],
+   "code_fehler": [
+    "zu kurz: 167 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Ich wollte nur helfen.",
+     "Kriterium": "logik",
+     "problem": "Die Handlung ist extrem widersprüchlich. Nex' Verhalten ist nicht logisch, wenn er helfen wollte.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich habe es absichtlich kaputt gemacht.",
+     "Kriterium": "logik",
+     "problem": "Die Motivation, eine Gitarre absichtlich zu zerstören, um Geld zu sparen, ist unplausibel und widerspricht dem vermeintlichen Ziel, Lina zu helfen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Wild! Nex, du bist so ein Heuchler!",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist übertrieben und unnatürlich. Lea's Reaktion ist unrealistisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Leute, das ist das beste Drama ever!",
+     "Kriterium": "dialog",
+     "problem": "Der Kommentar bricht die Immersion und wirkt aufgesetzt. Es ist eine unnötige Meta-Ebene.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Und ich habe deine Gitarre absichtlich kaputt gemacht!",
+     "Kriterium": "figuren",
+     "problem": "Nex' Verhalten wird immer unlogischer und widerspricht seinem Charakterprofil (mutig, witzig, loyal, großes Herz).",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Leute, das ist so emotional!",
+     "Kriterium": "dialog",
+     "problem": "Ähnlich wie Zeile 16 bricht dieser Kommentar die Immersion.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Wer hat Leas Handy geklaut? Folg NEXUS …",
+     "Kriterium": "ende",
+     "problem": "Die Frage ist unbefriedigend und dient nur als Cliffhanger, ohne die Geschichte voranzutreiben. Das Outro ist hier zu früh.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 22,
+     "Zitat": "Digga, bitte.",
+     "Kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von 'Digga, bitte' wirkt repetitiv und wenig aussagekräftig.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex und Lina beschuldigen sich gegenseitig des Diebstahls und anderer Taten.",
+    "wer_ist_verantwortlich": "Nex hat die Kleider verkauft und die Gitarre kaputt gemacht. Unklar, wer Leas Handy geklaut hat.",
+    "motiv": "Nex wollte Lina eine Freude machen und Geld für ihre Gitarre sparen, indem er ihre Kleider verkaufte und die Gitarre kaputt machte, weil er dachte, sie würde 'nein' sagen.",
+    "wendung": "Nex hat die Gitarre absichtlich kaputt gemacht, um Lina zu helfen.",
+    "offene_fragen": [
+     "Wer hat Leas Handy geklaut?",
+     "Warum hat Nex Lina beschuldigt, seine Sachen online gestellt zu haben?"
+    ]
+   },
+   "zusammenfassung": "Nex beschuldigt Lina des Diebstahls, während Lina ihn des Diebstahls beschuldigt. Es stellt sich heraus, dass Nex versucht hat, Lina auf eine komplizierte und destruktive Weise zu helfen, indem er ihre Sachen verkauft und ihre Gitarre kaputt gemacht hat, um Geld für sie zu sparen. Die Geschichte endet mit der Frage, wer Leas Handy geklaut hat.",
+   "anweisungen": [
+    "Zeile 2: Entferne die Zeile 'Ich wollte nur helfen.' Sie ist irreführend und erklärt Nex' Verhalten nicht.",
+    "Zeile 9-20: Überarbeite die gesamte Sequenz, in der Nex die Gitarre kaputt macht und Lina beschuldigt. Die Motivation muss glaubwürdiger sein oder die Szene muss komplett gestrichen werden.",
+    "Zeile 16 & 25: Entferne die Meta-Kommentare. Sie lenken vom Drama ab.",
+    "Zeile 22: Ersetze 'Digga, bitte' durch einen passenderen Kommentar, der Kiki's sarkastischen Charakter widerspiegelt.",
+    "Zeile 27: Überdenke das Ende. Entweder die Frage nach dem Handyklau wird beantwortet oder die Geschichte wird offener gestaltet, um eine echte Neugier zu wecken. Das Outro sollte erst am Ende kommen.",
+    "Gesamt: Überprüfe die gesamte Geschichte auf Logikfehler und übertriebene Dialoge. Konzentriere dich auf eine glaubwürdigere Motivation für Nex' Handlungen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 499.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 3.5,
+   "figuren": 4.5,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 3.5,
+   "ende": 4.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.37,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.46,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+    ],
+    "code_fehler": [
+     "zu kurz: 167 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mein Bruder hat meine Kleider verkauft – und ich seine Seele.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist unklar und verwirrend.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 11,
+      "zitat": "Lea (aufgeregt): Wild! Nex, du bist so ein Heuchler!",
+      "kriterium": "figuren",
+      "problem": "Leas Verhalten ist unangemessen und übertrieben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Nex (traurig): Ich wollte dir eine Freude machen.",
+      "kriterium": "logik",
+      "problem": "Nex' Handlungen sind nicht logisch mit seinem Motiv vereinbar.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex hat Leas Kleider verkauft, um ihre Gitarre zu reparieren.",
+     "wer_ist_verantwortlich": "Nex",
+     "motiv": "Er wollte seiner Schwester Lina eine Freude machen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex versucht, seiner Schwester Lina eine Freude zu machen, indem er ihre Gitarre repariert. Als er ihre Kleider verkauft, um das Geld für die Reparatur zu beschaffen, gerät er in Schwierigkeiten, weil Lina und ihre Freunde denken, er hätte sie bestohlen.",
+    "anweisungen": [
+     "Klarstellen, was mit 'Seele' gemeint ist (Zeile 1).",
+     "Leas Verhalten anpassen, um realistisch und angemessen zu sein (Zeile 11).",
+     "Nex' Handlungen und Motive in Einklang bringen (Zeile 23).",
+     "Eine überraschende Wendung einbauen, um das Ende interessanter zu gestalten.",
+     "Den Konflikt zwischen Nex und Lina vertiefen, um die Geschichte packender zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 294.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 2,
+     "figuren": 3,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 4,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 3.27,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 2,
+     "figuren": 3,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 4,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+    ],
+    "code_fehler": [
+     "zu kurz: 167 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Ich wollte nur helfen.",
+      "Kriterium": "logik",
+      "problem": "Die Handlung ist extrem widersprüchlich. Nex' Verhalten ist nicht logisch, wenn er helfen wollte.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Ich habe es absichtlich kaputt gemacht.",
+      "Kriterium": "logik",
+      "problem": "Die Motivation, eine Gitarre absichtlich zu zerstören, um Geld zu sparen, ist unplausibel und widerspricht dem vermeintlichen Ziel, Lina zu helfen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Wild! Nex, du bist so ein Heuchler!",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist übertrieben und unnatürlich. Lea's Reaktion ist unrealistisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Leute, das ist das beste Drama ever!",
+      "Kriterium": "dialog",
+      "problem": "Der Kommentar bricht die Immersion und wirkt aufgesetzt. Es ist eine unnötige Meta-Ebene.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Und ich habe deine Gitarre absichtlich kaputt gemacht!",
+      "Kriterium": "figuren",
+      "problem": "Nex' Verhalten wird immer unlogischer und widerspricht seinem Charakterprofil (mutig, witzig, loyal, großes Herz).",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Leute, das ist so emotional!",
+      "Kriterium": "dialog",
+      "problem": "Ähnlich wie Zeile 16 bricht dieser Kommentar die Immersion.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Wer hat Leas Handy geklaut? Folg NEXUS …",
+      "Kriterium": "ende",
+      "problem": "Die Frage ist unbefriedigend und dient nur als Cliffhanger, ohne die Geschichte voranzutreiben. Das Outro ist hier zu früh.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 22,
+      "Zitat": "Digga, bitte.",
+      "Kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von 'Digga, bitte' wirkt repetitiv und wenig aussagekräftig.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex und Lina beschuldigen sich gegenseitig des Diebstahls und anderer Taten.",
+     "wer_ist_verantwortlich": "Nex hat die Kleider verkauft und die Gitarre kaputt gemacht. Unklar, wer Leas Handy geklaut hat.",
+     "motiv": "Nex wollte Lina eine Freude machen und Geld für ihre Gitarre sparen, indem er ihre Kleider verkaufte und die Gitarre kaputt machte, weil er dachte, sie würde 'nein' sagen.",
+     "wendung": "Nex hat die Gitarre absichtlich kaputt gemacht, um Lina zu helfen.",
+     "offene_fragen": [
+      "Wer hat Leas Handy geklaut?",
+      "Warum hat Nex Lina beschuldigt, seine Sachen online gestellt zu haben?"
+     ]
+    },
+    "zusammenfassung": "Nex beschuldigt Lina des Diebstahls, während Lina ihn des Diebstahls beschuldigt. Es stellt sich heraus, dass Nex versucht hat, Lina auf eine komplizierte und destruktive Weise zu helfen, indem er ihre Sachen verkauft und ihre Gitarre kaputt gemacht hat, um Geld für sie zu sparen. Die Geschichte endet mit der Frage, wer Leas Handy geklaut hat.",
+    "anweisungen": [
+     "Zeile 2: Entferne die Zeile 'Ich wollte nur helfen.' Sie ist irreführend und erklärt Nex' Verhalten nicht.",
+     "Zeile 9-20: Überarbeite die gesamte Sequenz, in der Nex die Gitarre kaputt macht und Lina beschuldigt. Die Motivation muss glaubwürdiger sein oder die Szene muss komplett gestrichen werden.",
+     "Zeile 16 & 25: Entferne die Meta-Kommentare. Sie lenken vom Drama ab.",
+     "Zeile 22: Ersetze 'Digga, bitte' durch einen passenderen Kommentar, der Kiki's sarkastischen Charakter widerspiegelt.",
+     "Zeile 27: Überdenke das Ende. Entweder die Frage nach dem Handyklau wird beantwortet oder die Geschichte wird offener gestaltet, um eine echte Neugier zu wecken. Das Outro sollte erst am Ende kommen.",
+     "Gesamt: Überprüfe die gesamte Geschichte auf Logikfehler und übertriebene Dialoge. Konzentriere dich auf eine glaubwürdigere Motivation für Nex' Handlungen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 499.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.46",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.27",
+   "2 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+  ],
+  "code_fehler": [
+   "zu kurz: 167 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Lina, du hast meine Sachen online gestellt!“ / „Und du hast meine Sachen online gestellt!“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mein Bruder hat meine Kleider verkauft – und ich seine Seele.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist unklar und verwirrend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Ich wollte nur helfen.",
+    "Kriterium": "logik",
+    "problem": "Die Handlung ist extrem widersprüchlich. Nex' Verhalten ist nicht logisch, wenn er helfen wollte.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Ich habe es absichtlich kaputt gemacht.",
+    "Kriterium": "logik",
+    "problem": "Die Motivation, eine Gitarre absichtlich zu zerstören, um Geld zu sparen, ist unplausibel und widerspricht dem vermeintlichen Ziel, Lina zu helfen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Wild! Nex, du bist so ein Heuchler!",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist übertrieben und unnatürlich. Lea's Reaktion ist unrealistisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Leute, das ist das beste Drama ever!",
+    "Kriterium": "dialog",
+    "problem": "Der Kommentar bricht die Immersion und wirkt aufgesetzt. Es ist eine unnötige Meta-Ebene.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Und ich habe deine Gitarre absichtlich kaputt gemacht!",
+    "Kriterium": "figuren",
+    "problem": "Nex' Verhalten wird immer unlogischer und widerspricht seinem Charakterprofil (mutig, witzig, loyal, großes Herz).",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Leute, das ist so emotional!",
+    "Kriterium": "dialog",
+    "problem": "Ähnlich wie Zeile 16 bricht dieser Kommentar die Immersion.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Wer hat Leas Handy geklaut? Folg NEXUS …",
+    "Kriterium": "ende",
+    "problem": "Die Frage ist unbefriedigend und dient nur als Cliffhanger, ohne die Geschichte voranzutreiben. Das Outro ist hier zu früh.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex und Lina beschuldigen sich gegenseitig des Diebstahls und anderer Taten.",
+   "wer_ist_verantwortlich": "Nex hat die Kleider verkauft und die Gitarre kaputt gemacht. Unklar, wer Leas Handy geklaut hat.",
+   "motiv": "Nex wollte Lina eine Freude machen und Geld für ihre Gitarre sparen, indem er ihre Kleider verkaufte und die Gitarre kaputt machte, weil er dachte, sie würde 'nein' sagen.",
+   "wendung": "Nex hat die Gitarre absichtlich kaputt gemacht, um Lina zu helfen.",
+   "offene_fragen": [
+    "Wer hat Leas Handy geklaut?",
+    "Warum hat Nex Lina beschuldigt, seine Sachen online gestellt zu haben?"
+   ]
+  },
+  "zusammenfassung": "Nex beschuldigt Lina des Diebstahls, während Lina ihn des Diebstahls beschuldigt. Es stellt sich heraus, dass Nex versucht hat, Lina auf eine komplizierte und destruktive Weise zu helfen, indem er ihre Sachen verkauft und ihre Gitarre kaputt gemacht hat, um Geld für sie zu sparen. Die Geschichte endet mit der Frage, wer Leas Handy geklaut hat.",
+  "anweisungen": [
+   "Klarstellen, was mit 'Seele' gemeint ist (Zeile 1).",
+   "Leas Verhalten anpassen, um realistisch und angemessen zu sein (Zeile 11).",
+   "Nex' Handlungen und Motive in Einklang bringen (Zeile 23).",
+   "Eine überraschende Wendung einbauen, um das Ende interessanter zu gestalten.",
+   "Den Konflikt zwischen Nex und Lina vertiefen, um die Geschichte packender zu machen.",
+   "Zeile 2: Entferne die Zeile 'Ich wollte nur helfen.' Sie ist irreführend und erklärt Nex' Verhalten nicht.",
+   "Zeile 9-20: Überarbeite die gesamte Sequenz, in der Nex die Gitarre kaputt macht und Lina beschuldigt. Die Motivation muss glaubwürdiger sein oder die Szene muss komplett gestrichen werden.",
+   "Zeile 16 & 25: Entferne die Meta-Kommentare. Sie lenken vom Drama ab.",
+   "Zeile 22: Ersetze 'Digga, bitte' durch einen passenderen Kommentar, der Kiki's sarkastischen Charakter widerspiegelt.",
+   "Zeile 27: Überdenke das Ende. Entweder die Frage nach dem Handyklau wird beantwortet oder die Geschichte wird offener gestaltet, um eine echte Neugier zu wecken. Das Outro sollte erst am Ende kommen.",
+   "Gesamt: Überprüfe die gesamte Geschichte auf Logikfehler und übertriebene Dialoge. Konzentriere dich auf eine glaubwürdigere Motivation für Nex' Handlungen."
+  ]
+ },
+ "werkstatt_lauf": "32"
+}

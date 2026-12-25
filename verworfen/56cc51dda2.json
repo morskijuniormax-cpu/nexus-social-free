@@ -1,0 +1,688 @@
+{
+ "saetze": [
+  "Mia findet nachts einen Zettel mit Koordinaten.",
+  "Nex, was zum Teufel ist das?",
+  "Digga, keine Ahnung! Aber lass uns das klären.",
+  "Ihr seid verrückt. Das ist bestimmt ein Streich.",
+  "Aber von wem? Und warum?",
+  "Egal, Bruder! Wir finden es raus.",
+  "Hier ist es! Aber es ist leer.",
+  "Wallah, das gibt's doch nicht!",
+  "Vielleicht ist das Paket noch nicht da.",
+  "Oder es war eine Falle.",
+  "Huzz, jetzt mach mal halblang!",
+  "Ich mein ja nur. Das ist alles zu komisch.",
+  "Mia, jetzt reiß dich zusammen!",
+  "Okay, okay. Lasst uns mal nachdenken.",
+  "Ich schwöre, wenn das einer aus der Schule war, kriegt der was von mir zu spüren.",
+  "Nex, beruhig dich!",
+  "Da! Unter dem Stein!",
+  "Ein Paket! Für mich?",
+  "Mach es auf, Mia!",
+  "Es ist eine Nachricht. \"Ihr seid einen Schritt näher. Nächstes Ziel: Park, morgen Nacht.",
+  "Das ist kein Streich. Das ist ernst.",
+  "Bruder, das wird ja immer besser!",
+  "Jonas, was weißt du?",
+  "Ich? Nichts. Aber ich hab in letzter Zeit auch komische Sachen gesehen.",
+  "Digga, du musst uns alles sagen!",
+  "Ich schwöre, ich weiß nichts. Aber ich bin dabei.",
+  "Ehrlich jetzt? Das ist doch nicht normal!",
+  "Mia, chill! Das ist doch genau unser Ding!",
+  "Ich wollte nur sicher sein, dass ihr zu mir steht, wenn es wirklich drauf ankommt.",
+  "Das ist nicht fair, Jonas.",
+  "Wallah, das ist ja mal krass! Jonas, du bist so ein Genie!",
+  "Wer steht wirklich zu Jonas? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Koordinaten",
+  "Geheimnis",
+  "Paket",
+  "Test",
+  "Loyalität",
+  "Abenteuer"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Abenteuer",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#NEXUS"
+ ],
+ "titel": "Geheimnisvolle Koordinaten",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet nachts einen mysteriösen Zettel mit Koordinaten und stößt auf ein verstecktes Paket. Wer hat es hinterlassen und warum?",
+ "pruef_fehler": [],
+ "woerter": 235,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia findet nachts in ihrem Zimmer einen Zettel mit Koordinaten und einem Fragezeichen, die sie zu einem versteckten Ort in der Stadt führen, an dem jemand ein geheimnisvolles Paket für sie hinterlassen hat.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Jonas hat die Koordinaten und das Paket hinterlassen, weil er Mia testen wollte, ob sie loyal genug ist, um sein geheimes Projekt zu unterstützen.\nMOTIVE: Nex will Abenteuer und Spaß haben; Mia will die Wahrheit herausfinden und Jonas vertrauen; Jonas will ein Team für sein Geheimprojekt aufbauen und testen, wer wirklich zu ihm steht.\nHOOK: \"Mia, was zum Teufel ist das?\"\nKONFLIKT: Mia will wissen, wer das Paket hinterlassen hat und warum, während Jonas seine Absichten verheimlicht und Nex nur Spaß haben will.\nHINWEISE: Jonas erwähnt beiläufig ein \"geheimes Projekt\"; Nex sagt, dass Jonas in letzter Zeit oft allein unterwegs war.\nFALSCHE_FAEHRTE: Anfangs vermuten sie, dass es sich um eine Falle oder einen Streich von jemandem aus der Schule handelt.\nESKALATION: Das Paket enthält eine weitere Nachricht mit einer neuen Aufgabe, die sie in Gefahr bringt.\nWENDUNG: Sie entdecken, dass Jonas die Nachrichten geschrieben hat und er das Ganze inszeniert hat.\nAUFLOESUNG: \"Ich wollte nur sicher sein, dass ihr zu mir steht, wenn es wirklich drauf ankommt.\" - Jonas\nENDE: Mia ist sauer, Nex findet es lustig, aber Jonas hat nun ein Team für sein Geheimprojekt.\nSTIMMUNG: spannung\nORTE: stadt, hochhaus",
+ "versuch": 1,
+ "dauer_s": 1944.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 192.5,
+  "plan_s": 332.3,
+  "dialog_s": 751.2,
+  "lektorat_s": 668.5,
+  "wiederholungen_entfernt": 0
+ },
+ "id": "56cc51dda2",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Huzz, jetzt mach mal halblang!",
+     "kriterium": "dialog",
+     "problem": "Die Ausdrucksweise von Nex in Zeile 11 klingt nicht authentisch für einen 17-jährigen Teenager.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Ich schwöre, ich weiß nichts.",
+     "kriterium": "logik",
+     "problem": "Jonas gibt an, nichts zu wissen, aber er hat in letzter Zeit auch komische Sachen gesehen. Dies ist ein Widerspruch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 30,
+     "zitat": "Das ist nicht fair, Jonas.",
+     "kriterium": "konflikt",
+     "problem": "Mia sagt, dass Jonas' Verhalten unfair ist, aber es gibt keinen Konflikt zwischen den Figuren, der dies unterstützt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet einen Zettel mit Koordinaten, die zu einem leeren Ort führen, und sie und ihre Freunde erhalten ein Paket mit einer weiteren Nachricht.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat den Zettel und das Paket geschickt?",
+     "Was hat Jonas gesehen?"
+    ]
+   },
+   "zusammenfassung": "Mia findet nachts einen Zettel mit Koordinaten, die zu einem leeren Ort führen. Sie und ihre Freunde Nex und Jonas erhalten ein Paket mit einer weiteren Nachricht, die sie zu einem Park führt. Jonas gibt zu, dass er in letzter Zeit auch komische Sachen gesehen hat, aber er weiß nichts Genaues.",
+   "anweisungen": [
+    "In Zeile 11 sollte Nexs Ausdrucksweise angepasst werden, um authentischer zu klingen.",
+    "In Zeile 24 sollte Jonas' Aussage angepasst werden, um den Widerspruch aufzulösen.",
+    "In Zeile 30 sollte der Konflikt zwischen Mia und Jonas besser entwickelt werden, um ihre Aussage zu unterstützen.",
+    "Es wäre hilfreich, mehr Informationen über die Person zu geben, die den Zettel und das Paket geschickt hat, um die offenen Fragen zu beantworten.",
+    "Es wäre auch hilfreich, mehr Informationen darüber zu geben, was Jonas gesehen hat, um die offenen Fragen zu beantworten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 431.7
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.85,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Nex, was zum Teufel ist das?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Was zum Teufel' passt nicht zu den Figuren.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Digga, keine Ahnung! Aber lass uns das klären.",
+     "kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von 'Digga' wirkt schnell abgedroschen und wenig authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Egal, Bruder! Wir finden es raus.",
+     "kriterium": "dialog",
+     "problem": "Die ständige Verwendung von 'Bruder' und 'Digga' wirkt repetitiv und wenig originell.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "wenn das einer aus der Schule war, kriegt der was von mir zu spüren.",
+     "kriterium": "figuren",
+     "problem": "Nex' Verhalten ist impulsiv und unrealistisch. Eine Drohung in dieser Situation wirkt übertrieben und wenig glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Bruder, das wird ja immer besser!",
+     "kriterium": "dialog",
+     "problem": "Die übermäßige Verwendung von Slang und Umgangssprache wirkt aufgesetzt und wenig authentisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Ehrlich jetzt? Das ist doch nicht normal!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist oft klischeehaft und wenig originell. Mia's Aussage ist zu direkt und wenig subtil.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Wallah, das ist ja mal krass! Jonas, du bist so ein Genie!",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Wallah' wirkt unpassend und könnte für manche Zuschauer anstößig sein. Die Aussage über Jonas ist übertrieben und wenig glaubwürdig.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 32,
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung oder Pointe. Die Frage an die Zuschauer ist ein Standard-Outro und kein befriedigendes Ende der Geschichte.",
+     "schwere": "schwer"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet Koordinaten, die zu einem Paket mit einer Nachricht führen.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "Die Nachricht im Paket deutet auf eine weitere Aufgabe hin.",
+    "offene_fragen": [
+     "Wer hat die Koordinaten und das Paket geschickt?",
+     "Warum werden Mia, Nex und Jonas in diese Situation verwickelt?",
+     "Was ist das 'nächste Ziel' und was wird dort geschehen?",
+     "Was weiß Jonas wirklich?",
+     "Was ist der Zweck dieser 'Spiele'?"
+    ]
+   },
+   "zusammenfassung": "Mia findet nachts einen Zettel mit Koordinaten, die sie mit Nex und Jonas verfolgt. Sie entdecken ein Paket, das eine kryptische Nachricht enthält, die sie zu einem weiteren Treffpunkt führt. Jonas scheint mehr zu wissen, als er zugibt, und die drei geraten in eine mysteriöse Situation.",
+   "anweisungen": [
+    "Zeile 2-6: Überarbeite den Dialog, um die Slangausdrücke zu reduzieren und die Sprache natürlicher klingen zu lassen. Vermeide die ständige Verwendung von 'Digga' und 'Bruder'.",
+    "Zeile 15: Reduziere Nex' impulsive Reaktion. Ersetze die Drohung durch eine weniger aggressive Formulierung.",
+    "Zeile 22: Vermeide die übermäßige Verwendung von Slang. Formuliere den Satz um, um ihn weniger aufgesetzt zu wirken.",
+    "Zeile 27: Überarbeite Mias Dialog, um ihn subtiler und weniger klischeehaft zu gestalten.",
+    "Zeile 31: Entferne 'Wallah' und formuliere die Aussage über Jonas um, um sie glaubwürdiger zu machen.",
+    "Zeile 32: Ersetze das Standard-Outro durch ein Cliffhanger-Ende, das die Zuschauer neugierig auf die nächste Folge macht. Zum Beispiel: 'Jonas' Blick verrät mehr, als er zugibt. Was verbirgt er wirklich?'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 688.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 4.5,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.91,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Huzz, jetzt mach mal halblang!",
+      "kriterium": "dialog",
+      "problem": "Die Ausdrucksweise von Nex in Zeile 11 klingt nicht authentisch für einen 17-jährigen Teenager.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Ich schwöre, ich weiß nichts.",
+      "kriterium": "logik",
+      "problem": "Jonas gibt an, nichts zu wissen, aber er hat in letzter Zeit auch komische Sachen gesehen. Dies ist ein Widerspruch.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 30,
+      "zitat": "Das ist nicht fair, Jonas.",
+      "kriterium": "konflikt",
+      "problem": "Mia sagt, dass Jonas' Verhalten unfair ist, aber es gibt keinen Konflikt zwischen den Figuren, der dies unterstützt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet einen Zettel mit Koordinaten, die zu einem leeren Ort führen, und sie und ihre Freunde erhalten ein Paket mit einer weiteren Nachricht.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat den Zettel und das Paket geschickt?",
+      "Was hat Jonas gesehen?"
+     ]
+    },
+    "zusammenfassung": "Mia findet nachts einen Zettel mit Koordinaten, die zu einem leeren Ort führen. Sie und ihre Freunde Nex und Jonas erhalten ein Paket mit einer weiteren Nachricht, die sie zu einem Park führt. Jonas gibt zu, dass er in letzter Zeit auch komische Sachen gesehen hat, aber er weiß nichts Genaues.",
+    "anweisungen": [
+     "In Zeile 11 sollte Nexs Ausdrucksweise angepasst werden, um authentischer zu klingen.",
+     "In Zeile 24 sollte Jonas' Aussage angepasst werden, um den Widerspruch aufzulösen.",
+     "In Zeile 30 sollte der Konflikt zwischen Mia und Jonas besser entwickelt werden, um ihre Aussage zu unterstützen.",
+     "Es wäre hilfreich, mehr Informationen über die Person zu geben, die den Zettel und das Paket geschickt hat, um die offenen Fragen zu beantworten.",
+     "Es wäre auch hilfreich, mehr Informationen darüber zu geben, was Jonas gesehen hat, um die offenen Fragen zu beantworten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 431.7
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.85,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Nex, was zum Teufel ist das?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Was zum Teufel' passt nicht zu den Figuren.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Digga, keine Ahnung! Aber lass uns das klären.",
+      "kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von 'Digga' wirkt schnell abgedroschen und wenig authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Egal, Bruder! Wir finden es raus.",
+      "kriterium": "dialog",
+      "problem": "Die ständige Verwendung von 'Bruder' und 'Digga' wirkt repetitiv und wenig originell.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "wenn das einer aus der Schule war, kriegt der was von mir zu spüren.",
+      "kriterium": "figuren",
+      "problem": "Nex' Verhalten ist impulsiv und unrealistisch. Eine Drohung in dieser Situation wirkt übertrieben und wenig glaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Bruder, das wird ja immer besser!",
+      "kriterium": "dialog",
+      "problem": "Die übermäßige Verwendung von Slang und Umgangssprache wirkt aufgesetzt und wenig authentisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Ehrlich jetzt? Das ist doch nicht normal!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist oft klischeehaft und wenig originell. Mia's Aussage ist zu direkt und wenig subtil.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Wallah, das ist ja mal krass! Jonas, du bist so ein Genie!",
+      "kriterium": "dialog",
+      "problem": "Die Verwendung von 'Wallah' wirkt unpassend und könnte für manche Zuschauer anstößig sein. Die Aussage über Jonas ist übertrieben und wenig glaubwürdig.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 32,
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung oder Pointe. Die Frage an die Zuschauer ist ein Standard-Outro und kein befriedigendes Ende der Geschichte.",
+      "schwere": "schwer"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet Koordinaten, die zu einem Paket mit einer Nachricht führen.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "Die Nachricht im Paket deutet auf eine weitere Aufgabe hin.",
+     "offene_fragen": [
+      "Wer hat die Koordinaten und das Paket geschickt?",
+      "Warum werden Mia, Nex und Jonas in diese Situation verwickelt?",
+      "Was ist das 'nächste Ziel' und was wird dort geschehen?",
+      "Was weiß Jonas wirklich?",
+      "Was ist der Zweck dieser 'Spiele'?"
+     ]
+    },
+    "zusammenfassung": "Mia findet nachts einen Zettel mit Koordinaten, die sie mit Nex und Jonas verfolgt. Sie entdecken ein Paket, das eine kryptische Nachricht enthält, die sie zu einem weiteren Treffpunkt führt. Jonas scheint mehr zu wissen, als er zugibt, und die drei geraten in eine mysteriöse Situation.",
+    "anweisungen": [
+     "Zeile 2-6: Überarbeite den Dialog, um die Slangausdrücke zu reduzieren und die Sprache natürlicher klingen zu lassen. Vermeide die ständige Verwendung von 'Digga' und 'Bruder'.",
+     "Zeile 15: Reduziere Nex' impulsive Reaktion. Ersetze die Drohung durch eine weniger aggressive Formulierung.",
+     "Zeile 22: Vermeide die übermäßige Verwendung von Slang. Formuliere den Satz um, um ihn weniger aufgesetzt zu wirken.",
+     "Zeile 27: Überarbeite Mias Dialog, um ihn subtiler und weniger klischeehaft zu gestalten.",
+     "Zeile 31: Entferne 'Wallah' und formuliere die Aussage über Jonas um, um sie glaubwürdiger zu machen.",
+     "Zeile 32: Ersetze das Standard-Outro durch ein Cliffhanger-Ende, das die Zuschauer neugierig auf die nächste Folge macht. Zum Beispiel: 'Jonas' Blick verrät mehr, als er zugibt. Was verbirgt er wirklich?'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 688.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.85",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Huzz, jetzt mach mal halblang!",
+    "kriterium": "dialog",
+    "problem": "Die Ausdrucksweise von Nex in Zeile 11 klingt nicht authentisch für einen 17-jährigen Teenager.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Ich schwöre, ich weiß nichts.",
+    "kriterium": "logik",
+    "problem": "Jonas gibt an, nichts zu wissen, aber er hat in letzter Zeit auch komische Sachen gesehen. Dies ist ein Widerspruch.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 30,
+    "zitat": "Das ist nicht fair, Jonas.",
+    "kriterium": "konflikt",
+    "problem": "Mia sagt, dass Jonas' Verhalten unfair ist, aber es gibt keinen Konflikt zwischen den Figuren, der dies unterstützt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Nex, was zum Teufel ist das?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und übertrieben. 'Was zum Teufel' passt nicht zu den Figuren.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Digga, keine Ahnung! Aber lass uns das klären.",
+    "kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von 'Digga' wirkt schnell abgedroschen und wenig authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Egal, Bruder! Wir finden es raus.",
+    "kriterium": "dialog",
+    "problem": "Die ständige Verwendung von 'Bruder' und 'Digga' wirkt repetitiv und wenig originell.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "wenn das einer aus der Schule war, kriegt der was von mir zu spüren.",
+    "kriterium": "figuren",
+    "problem": "Nex' Verhalten ist impulsiv und unrealistisch. Eine Drohung in dieser Situation wirkt übertrieben und wenig glaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Bruder, das wird ja immer besser!",
+    "kriterium": "dialog",
+    "problem": "Die übermäßige Verwendung von Slang und Umgangssprache wirkt aufgesetzt und wenig authentisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Ehrlich jetzt? Das ist doch nicht normal!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist oft klischeehaft und wenig originell. Mia's Aussage ist zu direkt und wenig subtil.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Wallah, das ist ja mal krass! Jonas, du bist so ein Genie!",
+    "kriterium": "dialog",
+    "problem": "Die Verwendung von 'Wallah' wirkt unpassend und könnte für manche Zuschauer anstößig sein. Die Aussage über Jonas ist übertrieben und wenig glaubwürdig.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet Koordinaten, die zu einem Paket mit einer Nachricht führen.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "Die Nachricht im Paket deutet auf eine weitere Aufgabe hin.",
+   "offene_fragen": [
+    "Wer hat die Koordinaten und das Paket geschickt?",
+    "Warum werden Mia, Nex und Jonas in diese Situation verwickelt?",
+    "Was ist das 'nächste Ziel' und was wird dort geschehen?",
+    "Was weiß Jonas wirklich?",
+    "Was ist der Zweck dieser 'Spiele'?"
+   ]
+  },
+  "zusammenfassung": "Mia findet nachts einen Zettel mit Koordinaten, die sie mit Nex und Jonas verfolgt. Sie entdecken ein Paket, das eine kryptische Nachricht enthält, die sie zu einem weiteren Treffpunkt führt. Jonas scheint mehr zu wissen, als er zugibt, und die drei geraten in eine mysteriöse Situation.",
+  "anweisungen": [
+   "In Zeile 11 sollte Nexs Ausdrucksweise angepasst werden, um authentischer zu klingen.",
+   "In Zeile 24 sollte Jonas' Aussage angepasst werden, um den Widerspruch aufzulösen.",
+   "In Zeile 30 sollte der Konflikt zwischen Mia und Jonas besser entwickelt werden, um ihre Aussage zu unterstützen.",
+   "Es wäre hilfreich, mehr Informationen über die Person zu geben, die den Zettel und das Paket geschickt hat, um die offenen Fragen zu beantworten.",
+   "Es wäre auch hilfreich, mehr Informationen darüber zu geben, was Jonas gesehen hat, um die offenen Fragen zu beantworten.",
+   "Zeile 2-6: Überarbeite den Dialog, um die Slangausdrücke zu reduzieren und die Sprache natürlicher klingen zu lassen. Vermeide die ständige Verwendung von 'Digga' und 'Bruder'.",
+   "Zeile 15: Reduziere Nex' impulsive Reaktion. Ersetze die Drohung durch eine weniger aggressive Formulierung.",
+   "Zeile 22: Vermeide die übermäßige Verwendung von Slang. Formuliere den Satz um, um ihn weniger aufgesetzt zu wirken.",
+   "Zeile 27: Überarbeite Mias Dialog, um ihn subtiler und weniger klischeehaft zu gestalten.",
+   "Zeile 31: Entferne 'Wallah' und formuliere die Aussage über Jonas um, um sie glaubwürdiger zu machen.",
+   "Zeile 32: Ersetze das Standard-Outro durch ein Cliffhanger-Ende, das die Zuschauer neugierig auf die nächste Folge macht. Zum Beispiel: 'Jonas' Blick verrät mehr, als er zugibt. Was verbirgt er wirklich?'"
+  ]
+ },
+ "werkstatt_lauf": "32"
+}

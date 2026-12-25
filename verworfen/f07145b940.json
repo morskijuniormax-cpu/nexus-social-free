@@ -1,0 +1,712 @@
+{
+ "saetze": [
+  "Mia: 'Lea, wer zum Teufel ist Paul?'\" (Mia starrt auf Leas vibrierendes Handy)",
+  "Lea, seit Tagen chattest du nur noch mit dem.",
+  "Mia, was ist dein Problem? Er ist einfach mega.",
+  "Mega? Du lächelst wie beim ersten Date.",
+  "Besser. Er kennt mich einfach zu gut.",
+  "Woher denn?",
+  "Das geht dich nichts an.",
+  "Das ist nicht fair. Du bist meine beste Freundin.",
+  "Und du spinnst. Vertrau mir einfach.",
+  "Das tue ich! Aber wer ist Paul?",
+  "Mein Bruder.",
+  "Dein was?",
+  "Wir haben uns erst kürzlich wiedergefunden.",
+  "Warum hast du nichts gesagt?",
+  "Ich wollte sichergehen.",
+  "Und ich dachte, du betrügst mich mit einem Typen.",
+  "Digga, du lügst mich an. Das ist nicht dein Bruder.",
+  "Und du vertraust mir nicht. Was soll das?",
+  "Ich sehe die Fotos, Lea. Ihr seid zu vertraut.",
+  "Das geht dich nichts an. Er ist wichtig für mich.",
+  "Wichtiger als ich? Huzz, sag schon!",
+  "Das ist nicht fair, Mia. Du übertreibst.",
+  "Ich übertreibe? Du hast Geheimnisse vor mir.",
+  "Ich wollte den richtigen Moment abwarten.",
+  "Und ich sitze hier und denke, du betrügst mich.",
+  "Es tut mir leid. Ich wollte dich nicht verletzen.",
+  "Dann sag mir die Wahrheit. Bitte.",
+  "Ich zeige es dir. Aber versprich, nicht sauer zu sein.",
+  "Ich verspreche es. Aber es muss die Wahrheit sein.",
+  "Das ist sie. Vertrau mir.",
+  "Okay. Ich vertraue dir. Zeig mir, wer Paul ist.",
+  "Immer so dramatisch!",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "mia",
+  "lea",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "aufgeregt",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "nervoes",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "traurig",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "lustig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Paul",
+  "Bruder",
+  "Eifersucht",
+  "Freundschaft",
+  "Vertrauen",
+  "Geheimnis",
+  "Wiederfinden",
+  "Lachen"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Überraschung",
+  "#Lea",
+  "#Mia",
+  "#Paul",
+  "#Wahrheit",
+  "#TikTokStory"
+ ],
+ "titel": "Paul oder Betrug?",
+ "stimmung": "drama",
+ "beschreibung": "Mia ist eifersüchtig, weil Lea ständig mit Paul schreibt. Doch die Wahrheit überrascht alle! Wer ist Paul wirklich?",
+ "pruef_fehler": [
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 233,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Mia bemerkt, dass ihre beste Freundin Lea ständig mit ihrem neuen Kollegen Paul schreibt, und wird eifersüchtig, bis sie entdeckt, dass Paul eigentlich Leas verloren geglaubter Bruder ist.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Paul ist Leas verlorengegangener Bruder, den sie vor Jahren bei einer Trennung der Eltern verloren hat. Er hat sie gerade erst gefunden, aber wollte es erst sichern, bevor er es ihr sagte.\n\nMOTIVE:\n- Mia: Will Leas Vertrauen nicht verlieren, versteckt ihre Eifersucht.\n- Lea: Ist glücklich über Paul, versteckt ihre Familiengeschichte.\n- Paul: Will Lea nicht überrumpeln, versteckt seine Identität.\n\nHOOK: \"Mia: 'Lea, wer zum Teufel ist Paul?'\" (Mia starrt auf Leas vibrierendes Handy)\n\nKONFLIKT: Mia will wissen, warum Lea ständig mit Paul schreibt, riskiert dabei ihre Freundschaft.\n\nHINWEISE:\n- Mia: \"Du lächelst wie beim ersten Date.\" (Lea lacht und sagt: \"Besser.\")\n- Lea: \"Er kennt mich einfach zu gut.\" (Mia: \"Woher denn?\")\n\nFALSCHE_FAEHRTE: Mia denkt, Paul ist Leas heimlicher Freund, weil Lea so geheimnisvoll tut.\n\nESKALATION: Mia konfrontiert Lea direkt, die wird wütend und wirft Mia vor, ihr nicht zu vertrauen. Paul schreibt Lea in dem Moment, dass er sie treffen will.\n\nWENDUNG: Lea zeigt Mia ein altes Foto von sich und Paul als Kinder. Paul ist derselbe wie auf den Chat-Bildern.\n\nAUFLOESUNG: Lea: \"Er ist mein Bruder. Wir haben uns erst kürzlich wiedergefunden.\"\n\nENDE: Mia: \"Und ich dachte, du betrügst mich mit einem Typen.\" (Lea lacht: \"Immer so dramatisch!\")\n\nSTIMMUNG: drama|lustig\n\nORTE: jugendzimmer|stadt",
+ "versuch": 1,
+ "dauer_s": 1539.8,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 135.5,
+  "plan_s": 329.9,
+  "dialog_s": 428.7,
+  "lektorat_s": 382.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "f07145b940",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 7,
+     "zitat": "Das geht dich nichts an.",
+     "kriterium": "dialog",
+     "problem": "Lea weigert sich, Mia Informationen zu geben, was den Konflikt verschärft.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Das ist nicht dein Bruder.",
+     "kriterium": "logik",
+     "problem": "Mia zweifelt an Leas Aussage, ohne Beweise zu haben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Ich verspreche es. Aber es muss die Wahrheit sein.",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer Cliffhanger-ähnlichen Situation, ohne dass die Wahrheit offenbart wird.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia und Lea haben einen Streit wegen Leas Geheimnissen.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was sind Leas Geheimnisse?",
+     "Wer ist Paul wirklich?"
+    ]
+   },
+   "zusammenfassung": "Lea hat Geheimnisse vor Mia, was zu einem Konflikt führt. Mia denkt, Lea betrügt sie, aber es stellt sich heraus, dass Lea ihren Bruder wiedergefunden hat. Sie verspricht Mia, ihr die Wahrheit zu zeigen.",
+   "anweisungen": [
+    "In Zeile 7: Lea sollte Mia zumindest einen Hinweis geben, warum sie ihr nichts sagen will.",
+    "In Zeile 17: Mia sollte ihre Zweifel an Leas Aussage mit Beweisen untermauern.",
+    "In Zeile 28: Die Geschichte sollte mit der Offenbarung von Leas Geheimnis enden, um den Cliffhanger aufzulösen.",
+    "Die Geschichte könnte mehr Konflikthöhe und eine überraschendere Wendung gebrauchen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 359.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 4.78,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+   ],
+   "code_fehler": [
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Mia: 'Lea, wer zum Teufel ist Paul?'",
+     "kriterium": "dialog",
+     "problem": "Der Einstieg ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Und du spinnst. Vertrau mir einfach.",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion wirkt unpassend und unlogisch. Eine beste Freundin würde sich eher erklären.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und du vertraust mir nicht. Was soll das?",
+     "kriterium": "dialog",
+     "problem": "Die Wiederholung von 'Vertrau mir' wirkt abgedroschen und unnötig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Wichtiger als ich? Huzz, sag schon!",
+     "kriterium": "dialog",
+     "problem": "Die Formulierung 'Huzz, sag schon!' ist unpassend für den Kontext und wirkt aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Ich wollte den richtigen Moment abwarten.",
+     "kriterium": "logik",
+     "problem": "Diese Begründung ist schwach und unbefriedigend. Warum sollte es einen 'richtigen Moment' geben, um die Existenz eines Bruders zu offenbaren?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Ich zeige es dir. Aber versprich, nicht sauer zu sein.",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile ist unnötig und erzeugt eine künstliche Spannung. Mia hat doch schon ihr Unbehagen ausgedrückt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 32,
+     "Zitat": "Immer so dramatisch!",
+     "kriterium": "ende",
+     "problem": "Leas Kommentar am Ende ist unpassend und entwertet die emotionale Entwicklung der Geschichte.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia konfrontiert Lea wegen ihrer intensiven Kommunikation mit Paul, was zu einem Streit führt, der sich als Missverständnis herausstellt.",
+    "wer_ist_verantwortlich": "Mia löst den Konflikt aus, indem sie Lea verdächtigt. Lea trägt zur Eskalation bei, indem sie zunächst ausweichend antwortet.",
+    "motiv": "Mia ist besorgt, dass Lea sie betrügt. Lea wollte Mia nicht verletzen, indem sie ihr die Wiedervereinigung mit ihrem Bruder vorhält.",
+    "wendung": "Lea ist Paul, ihr Bruder, was Mia überrascht.",
+    "offene_fragen": [
+     "Warum hat Lea Mia so lange nichts von ihrem Bruder erzählt?",
+     "Wie lange ist Lea mit Paul getrennt gewesen?"
+    ]
+   },
+   "zusammenfassung": "Mia wird wütend, weil ihre beste Freundin Lea ständig mit jemandem namens Paul schreibt. Nach einem hitzigen Streit stellt sich heraus, dass Paul Leas Bruder ist, den sie erst kürzlich wiedergefunden hat. Mia entschuldigt sich und Lea zeigt ihr ein Foto, um ihre Loyalität zu beweisen.",
+   "anweisungen": [
+    "Zeile 1: Ersetze den klischeehaften Einstieg durch eine subtilere Andeutung des Konflikts.",
+    "Zeile 9: Überarbeite Leas Reaktion, um sie glaubwürdiger und einfühlsamer zu gestalten. Eine Erklärung oder Entschuldigung wäre angemessener.",
+    "Zeile 17: Vermeide die wiederholte Verwendung von 'Vertrau mir'. Zeige stattdessen durch Handlungen und Dialog, dass Lea Mia vertrauen möchte.",
+    "Zeile 21: Formuliere Mias Frage um, um sie weniger dramatisch und weniger konfrontativ zu gestalten.",
+    "Zeile 24: Lösche diese Zeile oder finde eine stärkere, logischere Begründung für Leas Geheimhaltung.",
+    "Zeile 28: Entferne diese Zeile, da sie unnötig ist und die Spannung nicht rechtfertigt.",
+    "Zeile 32: Streiche Leas Kommentar am Ende komplett. Ein offenes Ende, das die Freundschaft betont, wäre besser."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 582.5
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 6.5,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 2.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.84,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.9,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+    ],
+    "code_fehler": [
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 7,
+      "zitat": "Das geht dich nichts an.",
+      "kriterium": "dialog",
+      "problem": "Lea weigert sich, Mia Informationen zu geben, was den Konflikt verschärft.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Das ist nicht dein Bruder.",
+      "kriterium": "logik",
+      "problem": "Mia zweifelt an Leas Aussage, ohne Beweise zu haben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "zitat": "Ich verspreche es. Aber es muss die Wahrheit sein.",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer Cliffhanger-ähnlichen Situation, ohne dass die Wahrheit offenbart wird.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia und Lea haben einen Streit wegen Leas Geheimnissen.",
+     "wer_ist_verantwortlich": "Lea",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was sind Leas Geheimnisse?",
+      "Wer ist Paul wirklich?"
+     ]
+    },
+    "zusammenfassung": "Lea hat Geheimnisse vor Mia, was zu einem Konflikt führt. Mia denkt, Lea betrügt sie, aber es stellt sich heraus, dass Lea ihren Bruder wiedergefunden hat. Sie verspricht Mia, ihr die Wahrheit zu zeigen.",
+    "anweisungen": [
+     "In Zeile 7: Lea sollte Mia zumindest einen Hinweis geben, warum sie ihr nichts sagen will.",
+     "In Zeile 17: Mia sollte ihre Zweifel an Leas Aussage mit Beweisen untermauern.",
+     "In Zeile 28: Die Geschichte sollte mit der Offenbarung von Leas Geheimnis enden, um den Cliffhanger aufzulösen.",
+     "Die Geschichte könnte mehr Konflikthöhe und eine überraschendere Wendung gebrauchen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 359.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 4.78,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+    ],
+    "code_fehler": [
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „das ist nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Mia: 'Lea, wer zum Teufel ist Paul?'",
+      "kriterium": "dialog",
+      "problem": "Der Einstieg ist klischeehaft und wenig originell.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Und du spinnst. Vertrau mir einfach.",
+      "kriterium": "figuren",
+      "problem": "Leas Reaktion wirkt unpassend und unlogisch. Eine beste Freundin würde sich eher erklären.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Und du vertraust mir nicht. Was soll das?",
+      "kriterium": "dialog",
+      "problem": "Die Wiederholung von 'Vertrau mir' wirkt abgedroschen und unnötig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Wichtiger als ich? Huzz, sag schon!",
+      "kriterium": "dialog",
+      "problem": "Die Formulierung 'Huzz, sag schon!' ist unpassend für den Kontext und wirkt aufgesetzt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Ich wollte den richtigen Moment abwarten.",
+      "kriterium": "logik",
+      "problem": "Diese Begründung ist schwach und unbefriedigend. Warum sollte es einen 'richtigen Moment' geben, um die Existenz eines Bruders zu offenbaren?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Ich zeige es dir. Aber versprich, nicht sauer zu sein.",
+      "kriterium": "dialog",
+      "problem": "Diese Zeile ist unnötig und erzeugt eine künstliche Spannung. Mia hat doch schon ihr Unbehagen ausgedrückt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 32,
+      "Zitat": "Immer so dramatisch!",
+      "kriterium": "ende",
+      "problem": "Leas Kommentar am Ende ist unpassend und entwertet die emotionale Entwicklung der Geschichte.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia konfrontiert Lea wegen ihrer intensiven Kommunikation mit Paul, was zu einem Streit führt, der sich als Missverständnis herausstellt.",
+     "wer_ist_verantwortlich": "Mia löst den Konflikt aus, indem sie Lea verdächtigt. Lea trägt zur Eskalation bei, indem sie zunächst ausweichend antwortet.",
+     "motiv": "Mia ist besorgt, dass Lea sie betrügt. Lea wollte Mia nicht verletzen, indem sie ihr die Wiedervereinigung mit ihrem Bruder vorhält.",
+     "wendung": "Lea ist Paul, ihr Bruder, was Mia überrascht.",
+     "offene_fragen": [
+      "Warum hat Lea Mia so lange nichts von ihrem Bruder erzählt?",
+      "Wie lange ist Lea mit Paul getrennt gewesen?"
+     ]
+    },
+    "zusammenfassung": "Mia wird wütend, weil ihre beste Freundin Lea ständig mit jemandem namens Paul schreibt. Nach einem hitzigen Streit stellt sich heraus, dass Paul Leas Bruder ist, den sie erst kürzlich wiedergefunden hat. Mia entschuldigt sich und Lea zeigt ihr ein Foto, um ihre Loyalität zu beweisen.",
+    "anweisungen": [
+     "Zeile 1: Ersetze den klischeehaften Einstieg durch eine subtilere Andeutung des Konflikts.",
+     "Zeile 9: Überarbeite Leas Reaktion, um sie glaubwürdiger und einfühlsamer zu gestalten. Eine Erklärung oder Entschuldigung wäre angemessener.",
+     "Zeile 17: Vermeide die wiederholte Verwendung von 'Vertrau mir'. Zeige stattdessen durch Handlungen und Dialog, dass Lea Mia vertrauen möchte.",
+     "Zeile 21: Formuliere Mias Frage um, um sie weniger dramatisch und weniger konfrontativ zu gestalten.",
+     "Zeile 24: Lösche diese Zeile oder finde eine stärkere, logischere Begründung für Leas Geheimhaltung.",
+     "Zeile 28: Entferne diese Zeile, da sie unnötig ist und die Spannung nicht rechtfertigt.",
+     "Zeile 32: Streiche Leas Kommentar am Ende komplett. Ein offenes Ende, das die Freundschaft betont, wäre besser."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 582.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.9",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.78",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“"
+  ],
+  "code_fehler": [
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „das ist nicht“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 7,
+    "zitat": "Das geht dich nichts an.",
+    "kriterium": "dialog",
+    "problem": "Lea weigert sich, Mia Informationen zu geben, was den Konflikt verschärft.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Das ist nicht dein Bruder.",
+    "kriterium": "logik",
+    "problem": "Mia zweifelt an Leas Aussage, ohne Beweise zu haben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "zitat": "Ich verspreche es. Aber es muss die Wahrheit sein.",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer Cliffhanger-ähnlichen Situation, ohne dass die Wahrheit offenbart wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Mia: 'Lea, wer zum Teufel ist Paul?'",
+    "kriterium": "dialog",
+    "problem": "Der Einstieg ist klischeehaft und wenig originell.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Und du spinnst. Vertrau mir einfach.",
+    "kriterium": "figuren",
+    "problem": "Leas Reaktion wirkt unpassend und unlogisch. Eine beste Freundin würde sich eher erklären.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Und du vertraust mir nicht. Was soll das?",
+    "kriterium": "dialog",
+    "problem": "Die Wiederholung von 'Vertrau mir' wirkt abgedroschen und unnötig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Wichtiger als ich? Huzz, sag schon!",
+    "kriterium": "dialog",
+    "problem": "Die Formulierung 'Huzz, sag schon!' ist unpassend für den Kontext und wirkt aufgesetzt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Ich wollte den richtigen Moment abwarten.",
+    "kriterium": "logik",
+    "problem": "Diese Begründung ist schwach und unbefriedigend. Warum sollte es einen 'richtigen Moment' geben, um die Existenz eines Bruders zu offenbaren?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Ich zeige es dir. Aber versprich, nicht sauer zu sein.",
+    "kriterium": "dialog",
+    "problem": "Diese Zeile ist unnötig und erzeugt eine künstliche Spannung. Mia hat doch schon ihr Unbehagen ausgedrückt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 32,
+    "Zitat": "Immer so dramatisch!",
+    "kriterium": "ende",
+    "problem": "Leas Kommentar am Ende ist unpassend und entwertet die emotionale Entwicklung der Geschichte.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia konfrontiert Lea wegen ihrer intensiven Kommunikation mit Paul, was zu einem Streit führt, der sich als Missverständnis herausstellt.",
+   "wer_ist_verantwortlich": "Mia löst den Konflikt aus, indem sie Lea verdächtigt. Lea trägt zur Eskalation bei, indem sie zunächst ausweichend antwortet.",
+   "motiv": "Mia ist besorgt, dass Lea sie betrügt. Lea wollte Mia nicht verletzen, indem sie ihr die Wiedervereinigung mit ihrem Bruder vorhält.",
+   "wendung": "Lea ist Paul, ihr Bruder, was Mia überrascht.",
+   "offene_fragen": [
+    "Warum hat Lea Mia so lange nichts von ihrem Bruder erzählt?",
+    "Wie lange ist Lea mit Paul getrennt gewesen?"
+   ]
+  },
+  "zusammenfassung": "Mia wird wütend, weil ihre beste Freundin Lea ständig mit jemandem namens Paul schreibt. Nach einem hitzigen Streit stellt sich heraus, dass Paul Leas Bruder ist, den sie erst kürzlich wiedergefunden hat. Mia entschuldigt sich und Lea zeigt ihr ein Foto, um ihre Loyalität zu beweisen.",
+  "anweisungen": [
+   "In Zeile 7: Lea sollte Mia zumindest einen Hinweis geben, warum sie ihr nichts sagen will.",
+   "In Zeile 17: Mia sollte ihre Zweifel an Leas Aussage mit Beweisen untermauern.",
+   "In Zeile 28: Die Geschichte sollte mit der Offenbarung von Leas Geheimnis enden, um den Cliffhanger aufzulösen.",
+   "Die Geschichte könnte mehr Konflikthöhe und eine überraschendere Wendung gebrauchen.",
+   "Zeile 1: Ersetze den klischeehaften Einstieg durch eine subtilere Andeutung des Konflikts.",
+   "Zeile 9: Überarbeite Leas Reaktion, um sie glaubwürdiger und einfühlsamer zu gestalten. Eine Erklärung oder Entschuldigung wäre angemessener.",
+   "Zeile 17: Vermeide die wiederholte Verwendung von 'Vertrau mir'. Zeige stattdessen durch Handlungen und Dialog, dass Lea Mia vertrauen möchte.",
+   "Zeile 21: Formuliere Mias Frage um, um sie weniger dramatisch und weniger konfrontativ zu gestalten.",
+   "Zeile 24: Lösche diese Zeile oder finde eine stärkere, logischere Begründung für Leas Geheimhaltung.",
+   "Zeile 28: Entferne diese Zeile, da sie unnötig ist und die Spannung nicht rechtfertigt.",
+   "Zeile 32: Streiche Leas Kommentar am Ende komplett. Ein offenes Ende, das die Freundschaft betont, wäre besser."
+  ]
+ },
+ "werkstatt_lauf": "32"
+}

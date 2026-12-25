@@ -1,0 +1,658 @@
+{
+ "saetze": [
+  "Mia, dein Spind ist voller Geheimnisse!",
+  "Was? Was meinst du, Nex?",
+  "Schau selbst. Jemand hat peinliche Videos von allen gemacht.",
+  "Wild! Die gehen gerade rum. Jeder lacht über euch!",
+  "Das ist nicht witzig, Lea. Das ist ernst.",
+  "Mia, du warst die ganze Nacht nicht in deinem Bett.",
+  "Ehrlich jetzt? Und was soll das beweisen?",
+  "Mia, du hast letzte Woche von Kameras geträumt.",
+  "Ich... ich weiß nicht, was ich sagen soll.",
+  "Ich kann nicht mehr. Alle denken, ich war das.",
+  "Beruhig dich. Wir finden heraus, was wirklich passiert ist.",
+  "Vergesst es, Leute. Mia ist die Täterin. Sie wollte uns alle blamieren!",
+  "Das stimmt nicht! Ich würde so etwas nie tun.",
+  "Halt die Klappe, Lea. Mia würde uns nie verraten.",
+  "Ich... ich war das. Ich habe das alles im Schlaf gemacht. Unter Stress steh ich nicht mehr gut im Bett.",
+  "Komm schon, Mia. Gib es zu! Du hast die Videos gemacht!",
+  "Nein, das habe ich nicht! Warum sollte ich das tun?",
+  "Lea, hör auf, Mia zu beschuldigen. Das bringt nichts.",
+  "Ach, und du weißt alles besser, Nex? Vielleicht warst du es ja!",
+  "Digga, ich war den ganzen Abend mit dir zusammen, remember?",
+  "Ich verstehe das nicht. Warum passiert das alles?",
+  "Weil du unsere peinlichsten Momente gefilmt hast, Mia!",
+  "Das ist nicht fair! Ich würde so etwas nie tun!",
+  "Mia, beruhig dich. Wir finden die Wahrheit heraus.",
+  "Die Wahrheit ist doch klar! Mia ist die Täterin!",
+  "Lea, halt endlich deine Klappe! Du machst alles nur schlimmer.",
+  "Ich... ich glaube, ich weiß, was passiert ist.",
+  "Okay, dann besorgen wir dir erstmal einen neuen USB-Stick – und vielleicht einen Schlafanzug ohne Taschen.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "nervoes",
+  "nervoes",
+  "traurig",
+  "nervoes",
+  "sanft",
+  "laut",
+  "traurig",
+  "mutig",
+  "nervoes",
+  "aufgeregt",
+  "wütend",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "traurig",
+  "dramatisch",
+  "wütend",
+  "sanft",
+  "aufgeregt",
+  "wütend",
+  "nervoes",
+  "lächelnd",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "peinliche Videos",
+  "Schlafwandeln",
+  "Geheimnisse",
+  "Freundschaft",
+  "Lügen"
+ ],
+ "hashtags": [
+  "#Missverständnis",
+  "#Freundschaft",
+  "#Geheimnisse",
+  "#Schlafwandeln"
+ ],
+ "titel": "Mia, wer hat dich verraten?",
+ "stimmung": "emotional",
+ "beschreibung": "Mia findet einen USB-Stick mit peinlichen Videos ihrer Freunde. Wer hat sie gemacht? Und warum?",
+ "pruef_fehler": [],
+ "woerter": 276,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Mia findet einen geheimnisvollen USB-Stick in ihrem Spind, der Videos ihrer Freunde zeigt, die sie in peinlichen Situationen verraten - doch am Ende stellt sich heraus, dass sie selbst die Täterin war, ohne es zu merken.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Mia hat im Schlafwandel die Videos gedreht und den USB-Stick versteckt, weil sie unter Stress steht und ihre Ängste durch diese Kontrolle ausgleicht.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Mia helfen, ohne dass sie in Schwierigkeiten gerät.\n- Mia: Will verstehen, was passiert ist, und ist schockiert von den Videos, ohne zu wissen, dass sie selbst sie gemacht hat.\n- Lea: Will das Drama genießen und die peinlichen Videos verbreiten, um Aufmerksamkeit zu bekommen.\n\nHOOK: \"Mia, dein Spind ist voller Geheimnisse!\"\n\nKONFLIKT: Mia will wissen, wer die Videos gemacht hat, und Nex will verhindern, dass Lea sie verbreitet. Mia riskiert ihren Ruf und ihre Freundschaften.\n\nHINWEISE:\n- Lea: \"Mia, du warst die ganze Nacht nicht in deinem Bett.\"\n- Nex: \"Mia, du hast letzte Woche von Kameras geträumt.\"\n\nFALSCHE_FAEHRTE: Lea wird zuerst verdächtigt, weil sie die Videos verbreiten will und ein Motiv für Klatsch hat.\n\nESKALATION: Die Videos werden in der Schule herumgereicht, und Mia wird von allen gemieden.\n\nWENDUNG: Mia erkennt, dass sie die Videos im Schlaf gemacht hat, als sie ein Foto von sich mit der Kamera in der Hand findet.\n\nAUFLOESUNG: Mia: \"Ich... ich war das. Ich habe das alles im Schlaf gemacht.\"\n\nENDE: Nex: \"Okay, dann besorgen wir dir erstmal einen neuen USB-Stick – und vielleicht einen Schlafanzug ohne Taschen.\"\n\nSTIMMUNG: lustig|emotional\n\nORTE: schulhof|wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 2079.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 336.2,
+  "plan_s": 405.7,
+  "dialog_s": 651.8,
+  "lektorat_s": 437.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "6eb2d9b410",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Vergesst es, Leute. Mia ist die Täterin.",
+     "kriterium": "konflikt",
+     "problem": "Lea beschuldigt Mia zu schnell und ohne Beweise.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Ich... ich war das. Ich habe das alles im Schlaf gemacht.",
+     "kriterium": "logik",
+     "problem": "Mia gibt zu, die Videos gemacht zu haben, obwohl sie vorher beteuert hat, es nicht getan zu haben.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Die Wahrheit ist doch klar! Mia ist die Täterin!",
+     "kriterium": "dialog",
+     "problem": "Lea wiederholt ihre Anschuldigungen, ohne auf Mias Beteuerungen einzugehen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Peinliche Videos von Mia und ihren Freunden wurden gemacht und verbreitet.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Videos gemacht?",
+     "Warum wurden die Videos gemacht?",
+     "War Mia wirklich schlafwandelnd und hat die Videos gemacht?"
+    ]
+   },
+   "zusammenfassung": "Mia findet heraus, dass jemand peinliche Videos von ihr und ihren Freunden gemacht hat. Sie wird verdächtigt, es selbst getan zu haben, aber Nex glaubt an ihre Unschuld und will die Wahrheit herausfinden.",
+   "anweisungen": [
+    "Entscheide, wer die Videos gemacht hat und warum.",
+    "Entwickle den Konflikt zwischen Mia und Lea weiter.",
+    "Lass Mia ihre Unschuld beweisen, anstatt sie einfach zuzugeben.",
+    "Entscheide, ob Mia wirklich schlafwandelnd war oder nicht.",
+    "Entwickle den Charakter von Nex weiter, damit er mehr tut, als nur Mia zu verteidigen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 420.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 3,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 4,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 4.15,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 3,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 4,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was? Was meinst du, Nex?",
+     "Kriterium": "dialog",
+     "Problem": "Die Reaktion wirkt unnatürlich und übertrieben für die Situation. Eine ruhigere Reaktion wäre glaubwürdiger.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Das ist nicht witzig, Lea. Das ist ernst.",
+     "Kriterium": "dialog",
+     "Problem": "Die Aussage ist zu direkt und moralisierend. Sie wirkt aufgesetzt und wenig authentisch für Teenager.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Ich... ich war das. Ich habe das alles im Schlaf gemacht.",
+     "Kriterium": "logik",
+     "Problem": "Die Erklärung, dass Mia die Videos im Schlaf aufgenommen hat, ist extrem unglaubwürdig und unterbricht die Spannung. Es gibt keine plausible Erklärung dafür, wie das möglich sein sollte.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Okay, dann besorgen wir dir erstmal einen neuen USB-Stick",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt, unbefriedigend und trivialisiert die Schwere der Anschuldigung und die emotionale Belastung für Mia. Es bietet keine echte Auflösung oder Pointe.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Komm schon, Mia. Gib es zu!",
+     "Kriterium": "figuren",
+     "Problem": "Leas Verhalten ist übertrieben und wirkt wie eine Karikatur. Ihre ständige Dramatik und ihr Klatschverhalten sind zwar Teil ihres Charakters, aber hier wird es ins Lächerliche gezogen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Lea, halt endlich deine Klappe!",
+     "Kriterium": "straffheit",
+     "Problem": "Die Zeile ist ein billiger Ausweg, um die Situation zu beenden, anstatt sie aufzulösen. Sie unterbricht den Fluss der Geschichte und bietet keine neue Information.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Peinliche Videos von Schülern kursieren.",
+    "wer_ist_verantwortlich": "Mia (angeblich im Schlaf)",
+    "motiv": "unklar",
+    "wendung": "Mia gesteht, die Videos im Schlaf aufgenommen zu haben.",
+    "offene_fragen": [
+     "Warum hat Mia von Kameras geträumt?",
+     "Wie konnte Mia im Schlaf Videos aufnehmen und speichern?",
+     "Warum hatte Mia einen USB-Stick in ihrem Schlafanzug?"
+    ]
+   },
+   "zusammenfassung": "Ein Video kursiert, das peinliche Momente von Schülern zeigt. Mia wird beschuldigt, die Videos aufgenommen zu haben, da sie letzte Woche von Kameras geträumt hat und in der Nacht des Vorfalls nicht zu Hause war. Nachdem sie zunächst leugnet, gesteht Mia schließlich, die Videos im Schlaf aufgenommen zu haben, und Nex schlägt vor, ihr einen neuen USB-Stick und einen Schlafanzug ohne Taschen zu besorgen.",
+   "anweisungen": [
+    "Zeile 15: Die Erklärung, dass Mia die Videos im Schlaf aufgenommen hat, muss komplett entfernt oder durch eine glaubwürdigere ersetzt werden. Eine alternative Lösung könnte sein, dass jemand anderes Mia's Traum als Vorwand benutzt hat.",
+    "Zeile 28: Das Ende muss überarbeitet werden. Statt eines trivialen Vorschlags sollte die Geschichte mit einer überraschenden Enthüllung oder einer emotionalen Konfrontation enden.",
+    "Zeile 16: Leas Dialog sollte subtiler und weniger dramatisch sein. Sie sollte ihre Anschuldigungen weniger offensichtlich äußern.",
+    "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger übertrieben klingen zu lassen.",
+    "Füge eine Szene hinzu, die Mia's Traum von Kameras erklärt oder zumindest andeutet, warum sie diesen Traum hatte.",
+    "Entwickle das Motiv für den wahren Täter (wenn es einen gibt) und baue es subtil in die Geschichte ein, um die Wendung glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 616.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 3.5,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 3.5,
+   "ende": 3.5,
+   "straffheit": 4.5
+  },
+  "gesamt": 4.45,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 12,
+      "zitat": "Vergesst es, Leute. Mia ist die Täterin.",
+      "kriterium": "konflikt",
+      "problem": "Lea beschuldigt Mia zu schnell und ohne Beweise.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Ich... ich war das. Ich habe das alles im Schlaf gemacht.",
+      "kriterium": "logik",
+      "problem": "Mia gibt zu, die Videos gemacht zu haben, obwohl sie vorher beteuert hat, es nicht getan zu haben.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Die Wahrheit ist doch klar! Mia ist die Täterin!",
+      "kriterium": "dialog",
+      "problem": "Lea wiederholt ihre Anschuldigungen, ohne auf Mias Beteuerungen einzugehen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Peinliche Videos von Mia und ihren Freunden wurden gemacht und verbreitet.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Videos gemacht?",
+      "Warum wurden die Videos gemacht?",
+      "War Mia wirklich schlafwandelnd und hat die Videos gemacht?"
+     ]
+    },
+    "zusammenfassung": "Mia findet heraus, dass jemand peinliche Videos von ihr und ihren Freunden gemacht hat. Sie wird verdächtigt, es selbst getan zu haben, aber Nex glaubt an ihre Unschuld und will die Wahrheit herausfinden.",
+    "anweisungen": [
+     "Entscheide, wer die Videos gemacht hat und warum.",
+     "Entwickle den Konflikt zwischen Mia und Lea weiter.",
+     "Lass Mia ihre Unschuld beweisen, anstatt sie einfach zuzugeben.",
+     "Entscheide, ob Mia wirklich schlafwandelnd war oder nicht.",
+     "Entwickle den Charakter von Nex weiter, damit er mehr tut, als nur Mia zu verteidigen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 420.8
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 3,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 4,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 4.15,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 3,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 4,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Was? Was meinst du, Nex?",
+      "Kriterium": "dialog",
+      "Problem": "Die Reaktion wirkt unnatürlich und übertrieben für die Situation. Eine ruhigere Reaktion wäre glaubwürdiger.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Das ist nicht witzig, Lea. Das ist ernst.",
+      "Kriterium": "dialog",
+      "Problem": "Die Aussage ist zu direkt und moralisierend. Sie wirkt aufgesetzt und wenig authentisch für Teenager.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Ich... ich war das. Ich habe das alles im Schlaf gemacht.",
+      "Kriterium": "logik",
+      "Problem": "Die Erklärung, dass Mia die Videos im Schlaf aufgenommen hat, ist extrem unglaubwürdig und unterbricht die Spannung. Es gibt keine plausible Erklärung dafür, wie das möglich sein sollte.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Okay, dann besorgen wir dir erstmal einen neuen USB-Stick",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist abrupt, unbefriedigend und trivialisiert die Schwere der Anschuldigung und die emotionale Belastung für Mia. Es bietet keine echte Auflösung oder Pointe.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Komm schon, Mia. Gib es zu!",
+      "Kriterium": "figuren",
+      "Problem": "Leas Verhalten ist übertrieben und wirkt wie eine Karikatur. Ihre ständige Dramatik und ihr Klatschverhalten sind zwar Teil ihres Charakters, aber hier wird es ins Lächerliche gezogen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Lea, halt endlich deine Klappe!",
+      "Kriterium": "straffheit",
+      "Problem": "Die Zeile ist ein billiger Ausweg, um die Situation zu beenden, anstatt sie aufzulösen. Sie unterbricht den Fluss der Geschichte und bietet keine neue Information.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Peinliche Videos von Schülern kursieren.",
+     "wer_ist_verantwortlich": "Mia (angeblich im Schlaf)",
+     "motiv": "unklar",
+     "wendung": "Mia gesteht, die Videos im Schlaf aufgenommen zu haben.",
+     "offene_fragen": [
+      "Warum hat Mia von Kameras geträumt?",
+      "Wie konnte Mia im Schlaf Videos aufnehmen und speichern?",
+      "Warum hatte Mia einen USB-Stick in ihrem Schlafanzug?"
+     ]
+    },
+    "zusammenfassung": "Ein Video kursiert, das peinliche Momente von Schülern zeigt. Mia wird beschuldigt, die Videos aufgenommen zu haben, da sie letzte Woche von Kameras geträumt hat und in der Nacht des Vorfalls nicht zu Hause war. Nachdem sie zunächst leugnet, gesteht Mia schließlich, die Videos im Schlaf aufgenommen zu haben, und Nex schlägt vor, ihr einen neuen USB-Stick und einen Schlafanzug ohne Taschen zu besorgen.",
+    "anweisungen": [
+     "Zeile 15: Die Erklärung, dass Mia die Videos im Schlaf aufgenommen hat, muss komplett entfernt oder durch eine glaubwürdigere ersetzt werden. Eine alternative Lösung könnte sein, dass jemand anderes Mia's Traum als Vorwand benutzt hat.",
+     "Zeile 28: Das Ende muss überarbeitet werden. Statt eines trivialen Vorschlags sollte die Geschichte mit einer überraschenden Enthüllung oder einer emotionalen Konfrontation enden.",
+     "Zeile 16: Leas Dialog sollte subtiler und weniger dramatisch sein. Sie sollte ihre Anschuldigungen weniger offensichtlich äußern.",
+     "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger übertrieben klingen zu lassen.",
+     "Füge eine Szene hinzu, die Mia's Traum von Kameras erklärt oder zumindest andeutet, warum sie diesen Traum hatte.",
+     "Entwickle das Motiv für den wahren Täter (wenn es einen gibt) und baue es subtil in die Geschichte ein, um die Wendung glaubwürdiger zu machen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 616.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.76",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.15",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Das stimmt nicht! Ich würde so etwas nie tun.“ / „Das ist nicht fair! Ich würde so etwas nie tun!“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 12,
+    "zitat": "Vergesst es, Leute. Mia ist die Täterin.",
+    "kriterium": "konflikt",
+    "problem": "Lea beschuldigt Mia zu schnell und ohne Beweise.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Ich... ich war das. Ich habe das alles im Schlaf gemacht.",
+    "kriterium": "logik",
+    "problem": "Mia gibt zu, die Videos gemacht zu haben, obwohl sie vorher beteuert hat, es nicht getan zu haben.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Die Wahrheit ist doch klar! Mia ist die Täterin!",
+    "kriterium": "dialog",
+    "problem": "Lea wiederholt ihre Anschuldigungen, ohne auf Mias Beteuerungen einzugehen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Was? Was meinst du, Nex?",
+    "Kriterium": "dialog",
+    "Problem": "Die Reaktion wirkt unnatürlich und übertrieben für die Situation. Eine ruhigere Reaktion wäre glaubwürdiger.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Das ist nicht witzig, Lea. Das ist ernst.",
+    "Kriterium": "dialog",
+    "Problem": "Die Aussage ist zu direkt und moralisierend. Sie wirkt aufgesetzt und wenig authentisch für Teenager.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Ich... ich war das. Ich habe das alles im Schlaf gemacht.",
+    "Kriterium": "logik",
+    "Problem": "Die Erklärung, dass Mia die Videos im Schlaf aufgenommen hat, ist extrem unglaubwürdig und unterbricht die Spannung. Es gibt keine plausible Erklärung dafür, wie das möglich sein sollte.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Okay, dann besorgen wir dir erstmal einen neuen USB-Stick",
+    "Kriterium": "ende",
+    "Problem": "Das Ende ist abrupt, unbefriedigend und trivialisiert die Schwere der Anschuldigung und die emotionale Belastung für Mia. Es bietet keine echte Auflösung oder Pointe.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Komm schon, Mia. Gib es zu!",
+    "Kriterium": "figuren",
+    "Problem": "Leas Verhalten ist übertrieben und wirkt wie eine Karikatur. Ihre ständige Dramatik und ihr Klatschverhalten sind zwar Teil ihres Charakters, aber hier wird es ins Lächerliche gezogen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Lea, halt endlich deine Klappe!",
+    "Kriterium": "straffheit",
+    "Problem": "Die Zeile ist ein billiger Ausweg, um die Situation zu beenden, anstatt sie aufzulösen. Sie unterbricht den Fluss der Geschichte und bietet keine neue Information.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Peinliche Videos von Schülern kursieren.",
+   "wer_ist_verantwortlich": "Mia (angeblich im Schlaf)",
+   "motiv": "unklar",
+   "wendung": "Mia gesteht, die Videos im Schlaf aufgenommen zu haben.",
+   "offene_fragen": [
+    "Warum hat Mia von Kameras geträumt?",
+    "Wie konnte Mia im Schlaf Videos aufnehmen und speichern?",
+    "Warum hatte Mia einen USB-Stick in ihrem Schlafanzug?"
+   ]
+  },
+  "zusammenfassung": "Ein Video kursiert, das peinliche Momente von Schülern zeigt. Mia wird beschuldigt, die Videos aufgenommen zu haben, da sie letzte Woche von Kameras geträumt hat und in der Nacht des Vorfalls nicht zu Hause war. Nachdem sie zunächst leugnet, gesteht Mia schließlich, die Videos im Schlaf aufgenommen zu haben, und Nex schlägt vor, ihr einen neuen USB-Stick und einen Schlafanzug ohne Taschen zu besorgen.",
+  "anweisungen": [
+   "Entscheide, wer die Videos gemacht hat und warum.",
+   "Entwickle den Konflikt zwischen Mia und Lea weiter.",
+   "Lass Mia ihre Unschuld beweisen, anstatt sie einfach zuzugeben.",
+   "Entscheide, ob Mia wirklich schlafwandelnd war oder nicht.",
+   "Entwickle den Charakter von Nex weiter, damit er mehr tut, als nur Mia zu verteidigen.",
+   "Zeile 15: Die Erklärung, dass Mia die Videos im Schlaf aufgenommen hat, muss komplett entfernt oder durch eine glaubwürdigere ersetzt werden. Eine alternative Lösung könnte sein, dass jemand anderes Mia's Traum als Vorwand benutzt hat.",
+   "Zeile 28: Das Ende muss überarbeitet werden. Statt eines trivialen Vorschlags sollte die Geschichte mit einer überraschenden Enthüllung oder einer emotionalen Konfrontation enden.",
+   "Zeile 16: Leas Dialog sollte subtiler und weniger dramatisch sein. Sie sollte ihre Anschuldigungen weniger offensichtlich äußern.",
+   "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und weniger übertrieben klingen zu lassen.",
+   "Füge eine Szene hinzu, die Mia's Traum von Kameras erklärt oder zumindest andeutet, warum sie diesen Traum hatte.",
+   "Entwickle das Motiv für den wahren Täter (wenn es einen gibt) und baue es subtil in die Geschichte ein, um die Wendung glaubwürdiger zu machen."
+  ]
+ },
+ "werkstatt_lauf": "32"
+}
