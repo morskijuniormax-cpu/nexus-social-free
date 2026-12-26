@@ -1,0 +1,606 @@
+{
+ "saetze": [
+  "Emma, was zum Teufel machst du mit Max?!",
+  "Alter, was stimmt nicht mit euch?",
+  "Ja, warte, was? Seit wann bist du so geheimnisvoll, Emma?",
+  "Leute, chill mal. Das ist doch kacke.",
+  "Ja, streitet euch nicht. Emma, sag doch einfach, was los ist.",
+  "Alter, jetzt wird’s aber tiefgreifend.",
+  "Ja, das ist so sweet! Emma, du kannst Nex vertrauen.",
+  "Wie wird Max reagieren? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "jonas",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Geheimnis",
+  "Krankheit",
+  "Vertrauen",
+  "Hilfe"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Teenagerleben",
+  "#Emotionen",
+  "#TikTokStory",
+  "#Animiert"
+ ],
+ "titel": "Emma's Geheimnis: Wer ist Max wirklich?",
+ "stimmung": "emotional",
+ "beschreibung": "Lena ist eifersüchtig, weil Emma Zeit mit Max verbringt. Doch dann entdeckt sie ein überraschendes Geheimnis.",
+ "pruef_fehler": [
+  "zu kurz: 66 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 66,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "robin"
+ ],
+ "idee": "Lena ist eifersüchtig, weil ihre beste Freundin Emma plötzlich viel Zeit mit dem neuen Mitschüler Max verbringt, doch dann stellt sich heraus, dass Emma heimlich für Max' kranke Schwester Babysitter spielt.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Emma babysittet heimlich Max' kranke Schwester, weil Max ihr versprochen hat, ihr zu helfen, die Schule zu bestehen.\n\nMOTIVE:\n- Lena: Will Emmas volle Aufmerksamkeit, fühlt sich von Max verdrängt.\n- Emma: Will Max helfen, aber kann es Lena nicht sagen, weil sie ihr Versprechen nicht brechen will.\n- Max: Will seine Schwester unterstützen, ohne dass es jemand erfährt.\n\nHOOK: Lena: \"Emma, was zum Teufel machst du mit Max?!\"\n\nKONFLIKT: Lena will Emmas Freundschaft zurück, Emma will Max' Vertrauen nicht missbrauchen.\n\nHINWEISE:\n- Emma: \"Ich kann nicht, Nex. Es ist kompliziert.\"\n- Max: \"Meine Schwester braucht mich, mehr kann ich nicht sagen.\"\n\nFALSCHE_FAEHRTE: Jonas vermutet, dass Max und Emma ein Geheimnis vor Lena haben, weil sie sich ständig heimlich treffen.\n\nESKALATION:\n- Lena konfrontiert Emma immer wieder.\n- Emma wird immer geheimnisvoller.\n- Max beginnt, Lena zu meiden.\n\nWENDUNG: Lena entdeckt zufällig, dass Emma bei Max' Schwester ist und sie gemeinsam mit ihr lernen.\n\nAUFLOESUNG: Emma: \"Ich wollte es dir sagen, Nex, aber Max hat mir versprochen, dass seine Schwester niemandem davon erzählt.\"\n\nENDE: Lena: \"Okay, aber ich will ab jetzt auch helfen!\" (Cliffhanger: Wie wird Max reagieren?)\n\nSTIMMUNG: emotional\n\nORTE: schulhof, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1935.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 193.0,
+  "plan_s": 354.0,
+  "dialog_s": 509.4,
+  "lektorat_s": 440.7,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "84f7880d4b",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 4.51,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 66 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Emma, was zum Teufel machst du mit Max?!",
+     "kriterium": "konflikt",
+     "problem": "Die Frage ist sehr direkt und aggressiv gestellt, ohne dass der Grund dafür klar ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Alter, was stimmt nicht mit euch?",
+     "kriterium": "dialog",
+     "problem": "Der Spruch 'Alter' ist sehr klischeehaft und passt nicht zu einer ernsten Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Ja, das ist so sweet! Emma, du kannst Nex vertrauen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Robin plötzlich findet, dass Emmas Verhalten 'so sweet' ist und warum sie Nex vertrauen sollte.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Emma verhält sich geheimnisvoll.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was hat Emma mit Max? Warum verhält sie sich geheimnisvoll? Was wird Max tun?"
+    ]
+   },
+   "zusammenfassung": "Emma verhält sich geheimnisvoll, was Max betrifft. Jonas und Robin sind neugierig und aufgeregt. Nex soll Emma helfen.",
+   "anweisungen": [
+    "Klarstellen, warum Emma sich geheimnisvoll verhält und was das mit Max zu tun hat.",
+    "Entwickeln der Konflikte zwischen den Figuren, um sie glaubwürdiger zu machen.",
+    "Vermeiden von klischeehaften Sprüchen und unlogischen Aussagen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 318.3
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 2,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 3.12,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 2,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [
+    "zu kurz: 66 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Emma, was zum Teufel machst du mit Max?!",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu abrupt und ohne Kontext. Der Zuschauer weiß nicht, wer Emma und Max sind oder warum das Verhalten von Emma problematisch ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 0,
+     "zitat": "Alter, was stimmt nicht mit euch?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Alter' wird zu oft verwendet.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 0,
+     "zitat": "Ja, warte, was?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist schwach und wiederholt nur die vorherige Frage.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 0,
+     "zitat": "Leute, chill mal.",
+     "kriterium": "dialog",
+     "problem": "Der Ausdruck 'chill mal' wirkt unpassend und wenig überzeugend in diesem Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 0,
+     "zitat": "Ja, das ist so sweet!",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist unpassend und ohne Vorbereitung. Es fehlt eine Erklärung, warum die Situation 'sweet' sein soll.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 0,
+     "zitat": "Emma, du kannst Nex vertrauen.",
+     "kriterium": "figuren",
+     "problem": "Die Aussage ist ohne Kontext und wirkt willkürlich. Warum sollte Emma Nex vertrauen?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 0,
+     "zitat": "Wie wird Max reagieren? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist ein Cliffhanger ohne Spannung und lässt den Zuschauer frustriert zurück. Die Kanalwerbung am Ende ist unpassend.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Emma macht etwas Geheimnisvolles mit Max, was die anderen Jugendlichen bemerken.",
+    "wer_ist_verantwortlich": "Emma",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was hat Emma mit Max gemacht?",
+     "Warum ist es geheim?",
+     "Wie wird Max reagieren?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Jugendlichen konfrontiert Emma mit einem Geheimnis, das sie mit Max teilt. Die anderen sind neugierig und wollen wissen, was los ist, während Jonas versucht, die Situation herunterzuspielen. Die Geschichte endet mit der Frage, wie Max reagieren wird.",
+   "anweisungen": [
+    "Zeile 01: Ersetze die Eröffnung durch eine Szene, die den Konflikt andeutet und die Beziehung zwischen Emma, Max und den anderen Jugendlichen etabliert.",
+    "Zeile 02-05: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übermäßigen Slang und unpassende Ausdrücke.",
+    "Zeile 07: Gib einen konkreten Grund, warum Robin Emma rät, Nex zu vertrauen. Baue eine frühere Interaktion oder ein gemeinsames Erlebnis ein.",
+    "Zeile 08: Ersetze den Cliffhanger durch eine kurze Pointe oder eine Andeutung, was Emma mit Max gemacht hat. Vermeide die Kanalwerbung am Ende.",
+    "Füge einen Konflikt hinzu: Lass Jonas versuchen, Emma zu manipulieren oder das Geheimnis zu lüften, was zu einem Streit führt.",
+    "Gib dem Drehbuch einen klaren Motiv für Emmas Geheimnis. Was will sie erreichen und warum hält sie es geheim?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 518.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 3.0,
+   "dialog": 3.5,
+   "wendung": 2.5,
+   "ende": 3.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 3.82,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 4.51,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 66 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Emma, was zum Teufel machst du mit Max?!",
+      "kriterium": "konflikt",
+      "problem": "Die Frage ist sehr direkt und aggressiv gestellt, ohne dass der Grund dafür klar ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Alter, was stimmt nicht mit euch?",
+      "kriterium": "dialog",
+      "problem": "Der Spruch 'Alter' ist sehr klischeehaft und passt nicht zu einer ernsten Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Ja, das ist so sweet! Emma, du kannst Nex vertrauen.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Robin plötzlich findet, dass Emmas Verhalten 'so sweet' ist und warum sie Nex vertrauen sollte.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Emma verhält sich geheimnisvoll.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was hat Emma mit Max? Warum verhält sie sich geheimnisvoll? Was wird Max tun?"
+     ]
+    },
+    "zusammenfassung": "Emma verhält sich geheimnisvoll, was Max betrifft. Jonas und Robin sind neugierig und aufgeregt. Nex soll Emma helfen.",
+    "anweisungen": [
+     "Klarstellen, warum Emma sich geheimnisvoll verhält und was das mit Max zu tun hat.",
+     "Entwickeln der Konflikte zwischen den Figuren, um sie glaubwürdiger zu machen.",
+     "Vermeiden von klischeehaften Sprüchen und unlogischen Aussagen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 318.3
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 2,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 3.12,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 2,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [
+     "zu kurz: 66 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Emma, was zum Teufel machst du mit Max?!",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu abrupt und ohne Kontext. Der Zuschauer weiß nicht, wer Emma und Max sind oder warum das Verhalten von Emma problematisch ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 0,
+      "zitat": "Alter, was stimmt nicht mit euch?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Alter' wird zu oft verwendet.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 0,
+      "zitat": "Ja, warte, was?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist schwach und wiederholt nur die vorherige Frage.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 0,
+      "zitat": "Leute, chill mal.",
+      "kriterium": "dialog",
+      "problem": "Der Ausdruck 'chill mal' wirkt unpassend und wenig überzeugend in diesem Kontext.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 0,
+      "zitat": "Ja, das ist so sweet!",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist unpassend und ohne Vorbereitung. Es fehlt eine Erklärung, warum die Situation 'sweet' sein soll.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 0,
+      "zitat": "Emma, du kannst Nex vertrauen.",
+      "kriterium": "figuren",
+      "problem": "Die Aussage ist ohne Kontext und wirkt willkürlich. Warum sollte Emma Nex vertrauen?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 0,
+      "zitat": "Wie wird Max reagieren? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist ein Cliffhanger ohne Spannung und lässt den Zuschauer frustriert zurück. Die Kanalwerbung am Ende ist unpassend.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Emma macht etwas Geheimnisvolles mit Max, was die anderen Jugendlichen bemerken.",
+     "wer_ist_verantwortlich": "Emma",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was hat Emma mit Max gemacht?",
+      "Warum ist es geheim?",
+      "Wie wird Max reagieren?"
+     ]
+    },
+    "zusammenfassung": "Eine Gruppe von Jugendlichen konfrontiert Emma mit einem Geheimnis, das sie mit Max teilt. Die anderen sind neugierig und wollen wissen, was los ist, während Jonas versucht, die Situation herunterzuspielen. Die Geschichte endet mit der Frage, wie Max reagieren wird.",
+    "anweisungen": [
+     "Zeile 01: Ersetze die Eröffnung durch eine Szene, die den Konflikt andeutet und die Beziehung zwischen Emma, Max und den anderen Jugendlichen etabliert.",
+     "Zeile 02-05: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übermäßigen Slang und unpassende Ausdrücke.",
+     "Zeile 07: Gib einen konkreten Grund, warum Robin Emma rät, Nex zu vertrauen. Baue eine frühere Interaktion oder ein gemeinsames Erlebnis ein.",
+     "Zeile 08: Ersetze den Cliffhanger durch eine kurze Pointe oder eine Andeutung, was Emma mit Max gemacht hat. Vermeide die Kanalwerbung am Ende.",
+     "Füge einen Konflikt hinzu: Lass Jonas versuchen, Emma zu manipulieren oder das Geheimnis zu lüften, was zu einem Streit führt.",
+     "Gib dem Drehbuch einen klaren Motiv für Emmas Geheimnis. Was will sie erreichen und warum hält sie es geheim?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 518.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.51",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.12",
+   "dialog −1 (Code-Prüfung): Slang in 3 von 6 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+  ],
+  "code_fehler": [
+   "zu kurz: 66 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 3 von 6 Zeilen – wirkt aufgesetzt"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Emma, was zum Teufel machst du mit Max?!",
+    "kriterium": "konflikt",
+    "problem": "Die Frage ist sehr direkt und aggressiv gestellt, ohne dass der Grund dafür klar ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Alter, was stimmt nicht mit euch?",
+    "kriterium": "dialog",
+    "problem": "Der Spruch 'Alter' ist sehr klischeehaft und passt nicht zu einer ernsten Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Ja, das ist so sweet! Emma, du kannst Nex vertrauen.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Robin plötzlich findet, dass Emmas Verhalten 'so sweet' ist und warum sie Nex vertrauen sollte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Emma, was zum Teufel machst du mit Max?!",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu abrupt und ohne Kontext. Der Zuschauer weiß nicht, wer Emma und Max sind oder warum das Verhalten von Emma problematisch ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Alter, was stimmt nicht mit euch?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und wenig authentisch. 'Alter' wird zu oft verwendet.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Ja, warte, was?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist schwach und wiederholt nur die vorherige Frage.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Leute, chill mal.",
+    "kriterium": "dialog",
+    "problem": "Der Ausdruck 'chill mal' wirkt unpassend und wenig überzeugend in diesem Kontext.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Ja, das ist so sweet!",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist unpassend und ohne Vorbereitung. Es fehlt eine Erklärung, warum die Situation 'sweet' sein soll.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Emma, du kannst Nex vertrauen.",
+    "kriterium": "figuren",
+    "problem": "Die Aussage ist ohne Kontext und wirkt willkürlich. Warum sollte Emma Nex vertrauen?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Wie wird Max reagieren? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist ein Cliffhanger ohne Spannung und lässt den Zuschauer frustriert zurück. Die Kanalwerbung am Ende ist unpassend.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Emma macht etwas Geheimnisvolles mit Max, was die anderen Jugendlichen bemerken.",
+   "wer_ist_verantwortlich": "Emma",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was hat Emma mit Max gemacht?",
+    "Warum ist es geheim?",
+    "Wie wird Max reagieren?"
+   ]
+  },
+  "zusammenfassung": "Eine Gruppe von Jugendlichen konfrontiert Emma mit einem Geheimnis, das sie mit Max teilt. Die anderen sind neugierig und wollen wissen, was los ist, während Jonas versucht, die Situation herunterzuspielen. Die Geschichte endet mit der Frage, wie Max reagieren wird.",
+  "anweisungen": [
+   "Klarstellen, warum Emma sich geheimnisvoll verhält und was das mit Max zu tun hat.",
+   "Entwickeln der Konflikte zwischen den Figuren, um sie glaubwürdiger zu machen.",
+   "Vermeiden von klischeehaften Sprüchen und unlogischen Aussagen.",
+   "Zeile 01: Ersetze die Eröffnung durch eine Szene, die den Konflikt andeutet und die Beziehung zwischen Emma, Max und den anderen Jugendlichen etabliert.",
+   "Zeile 02-05: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übermäßigen Slang und unpassende Ausdrücke.",
+   "Zeile 07: Gib einen konkreten Grund, warum Robin Emma rät, Nex zu vertrauen. Baue eine frühere Interaktion oder ein gemeinsames Erlebnis ein.",
+   "Zeile 08: Ersetze den Cliffhanger durch eine kurze Pointe oder eine Andeutung, was Emma mit Max gemacht hat. Vermeide die Kanalwerbung am Ende.",
+   "Füge einen Konflikt hinzu: Lass Jonas versuchen, Emma zu manipulieren oder das Geheimnis zu lüften, was zu einem Streit führt.",
+   "Gib dem Drehbuch einen klaren Motiv für Emmas Geheimnis. Was will sie erreichen und warum hält sie es geheim?"
+  ]
+ },
+ "werkstatt_lauf": "33"
+}
