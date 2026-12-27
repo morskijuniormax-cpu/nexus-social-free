@@ -1,0 +1,653 @@
+{
+ "saetze": [
+  "Mia, wer ist dieses Mädchen, das dich ständig anstarren?",
+  "Lina, bitte, lass uns später reden.",
+  "Bruder, da stimmt was nicht.",
+  "Es gibt Dinge aus meiner Vergangenheit, die ich lieber vergessen würde.",
+  "Lina, bitte versteh doch...",
+  "Du weißt gar nicht, was du da redest! Geh doch einfach!",
+  "Lina findet ein altes Foto von Mia und einer anderen Person.",
+  "Ich wollte dich nicht anlügen, Lina. Ich hatte nur Angst.",
+  "Ich wollte nicht, dass du mich anders siehst.",
+  "Leute, beruhigt euch erst mal. So kommt ihr nicht weiter.",
+  "Du hast ja keine Ahnung, Lina! Es ist nicht so einfach, wie du denkst.",
+  "Nein, Anna, bitte geh nicht. Es tut mir leid, Lina.",
+  "Das sind wir doch auch. Aber ich hatte Angst, dich zu verlieren.",
+  "Mia, du musst ihr die Wahrheit sagen. Sonst kommt ihr nie darüber hinweg.",
+  "Weil ich nicht wollte, dass du mich anders siehst. Ich hatte Angst, dich zu verlieren.",
+  "Das weiß ich jetzt. Es tut mir leid, dass ich es dir nicht früher gesagt habe.",
+  "Jetzt, wo alles raus ist, können wir das klären. Alles wird gut.",
+  "Versprochen. Ich werde dich nie wieder anlügen.",
+  "Und jetzt? Was machen wir jetzt?",
+  "Wir müssen reden. Alle zusammen.",
+  "Safe. Ich komm mit.",
+  "Was passiert als nächstes? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "can",
+  "mia",
+  "mia",
+  "mia",
+  "erzaehler",
+  "mia",
+  "mia",
+  "can",
+  "mia",
+  "mia",
+  "mia",
+  "can",
+  "mia",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "traurig",
+  "wütend",
+  "neutral",
+  "traurig",
+  "traurig",
+  "neutral",
+  "wütend",
+  "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Zwillinge",
+  "Geheimnis",
+  "Eifersucht",
+  "Freundschaft",
+  "Vergangenheit",
+  "Wahrheit",
+  "Entschuldigung",
+  "Verbindung>"
+ ],
+ "hashtags": [
+  "#Freundschaft,",
+  "#Eifersucht,",
+  "#Zwillinge,",
+  "#TikTokStory,",
+  "#Drama,",
+  "#Jugend,",
+  "#Wahrheit>"
+ ],
+ "titel": "<Geheimnisvolle Zwillinge>",
+ "stimmung": "emotional",
+ "beschreibung": "Lina ist eifersüchtig, weil ihre beste Freundin Mia plötzlich viel Zeit mit der neuen Mitschülerin Anna verbringt. Als Lina herausfindet, dass Anna Mias verschollene Zwillingsschwester ist, eskaliert die Situation.",
+ "pruef_fehler": [
+  "zu kurz: 208 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 208,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Lina ist eifersüchtig, weil ihre beste Freundin Mia plötzlich viel Zeit mit der neuen Mitschülerin Anna verbringt und entdeckt, dass Anna eigentlich ein lang verschollener Zwilling von Mia ist.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: <Mia hat vor Jahren ihre Zwillingsschwester Anna zur Adoption gegeben, weil ihre Eltern sich nicht um beide kümmern konnten. Anna hat gerade Mia gefunden und will sie kennenlernen, ohne dass ihre Vergangenheit bekannt wird.>\n\nMOTIVE:\n- Lina: <Will Mias beste Freundin bleiben und fühlt sich von Anna bedroht. Verbirgt ihre Eifersucht und versucht, Anna loszuwerden.>\n- Mia: <Will Anna schützen und ihre Vergangenheit verbergen. Verbirgt die Wahrheit über ihre Zwillingsschwester.>\n- Can: <Will den Frieden in der Gruppe bewahren und Lina und Mia helfen. Verbirgt nicht, dass er die Situation seltsam findet.>\n\nHOOK: <\"Mia, wer ist dieses Mädchen, das dich ständig anstarren?\">\n\nKONFLIKT: <Lina will, dass Mia sich von Anna distanziert, weil sie ihre Freundschaft bedroht fühlt. Mia will Annas Identität geheim halten, um sie zu schützen.>\n\nHINWEISE:\n1. Anna: \"Manchmal fühle ich mich, als ob wir schon immer zusammengehört haben.\"\n2. Mia: \"Es gibt Dinge aus meiner Vergangenheit, die ich lieber vergessen würde.\"\n\nFALSCHE_FAEHRTE: <Lina verdächtigt Anna, Mia absichtlich zu manipulieren, um ihre Freundschaft zu zerstören.>\n\nESKALATION: <Lina stellt Anna öffentlich zur Rede, Mia wird wütend und geht, Anna folgt ihr und Lina bleibt allein zurück.>\n\nWENDUNG: <Lina findet zufällig ein altes Foto von Mia und einer anderen Person, die Anna zum Verwechseln ähnlich sieht.>\n\nAUFLOESUNG: <\"Anna, du bist Mias Zwillingsschwester, oder?\" fragt Lina. Anna nickt und sagt: \"Mia hat mich vor Jahren zur Adoption gegeben, weil unsere Eltern sich nicht um uns beide kümmern konnten. Ich habe sie gerade erst gefunden.\">\n\nENDE: <Lina entschuldigt sich bei Mia und Anna und sagt: \"Ich wusste nicht, dass ihr so eine tiefe Verbindung habt. Ich will nur, dass du glücklich bist, Mia.\">\n\nSTIMMUNG: <emotional|spannung>\n\nORTE: <schulhof|jugendzimmer>",
+ "versuch": 1,
+ "dauer_s": 2259.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 133.1,
+  "plan_s": 361.0,
+  "dialog_s": 648.1,
+  "lektorat_s": 618.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ea14081f75",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 208 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia, wer ist dieses Mädchen, das dich ständig anstarren?",
+     "kriterium": "hook",
+     "problem": "Die Frage des Erzählers ist zu vage und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "zitat": "Es gibt Dinge aus meiner Vergangenheit, die ich lieber vergessen würde.",
+     "kriterium": "konflikt",
+     "problem": "Mia gibt nur vage Andeutungen über ihre Vergangenheit, was den Konflikt abschwächt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Weil ich nicht wollte, dass du mich anders siehst. Ich hatte Angst, dich zu verlieren.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt zu gestelzt und nicht wie etwas, das eine 16-jährige sagen würde.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat ihre Freunde angelogen, was ihre Vergangenheit betrifft.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Angst, ihre Freunde zu verlieren",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist die Person auf dem Foto mit Mia?",
+     "Was genau hat Mia in ihrer Vergangenheit gemacht?"
+    ]
+   },
+   "zusammenfassung": "Mia hat eine Vergangenheit, die sie vor ihren Freunden verheimlicht. Als Lina ein altes Foto von Mia findet, kommt die Wahrheit ans Licht und Mia muss sich ihren Ängsten stellen.",
+   "anweisungen": [
+    "Ersetzen Sie die vage Frage des Erzählers in Zeile 1 durch eine konkrete Handlung oder Frage, die den Konflikt einführt.",
+    "Lassen Sie Mia in Zeile 4 konkretere Hinweise auf ihre Vergangenheit geben, um den Konflikt zu stärken.",
+    "Überarbeiten Sie den Satz in Zeile 15, damit er natürlicher klingt und besser zu Mias Charakter passt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 299.9
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.66,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [
+    "zu kurz: 208 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Es gibt Dinge aus meiner Vergangenheit...",
+     "kriterium": "straffheit",
+     "problem": "Diese Zeile ist ein Klischee und verzögert die Handlung. Die Vergangenheit sollte schneller enthüllt werden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "zitat": "Du weißt gar nicht, was du da redest!",
+     "kriterium": "dialog",
+     "problem": "Der Wutausbruch wirkt übertrieben und unmotiviert. Es fehlt eine Eskalation, die diesen Ausbruch rechtfertigt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Du hast ja keine Ahnung, Lina!",
+     "kriterium": "dialog",
+     "problem": "Wieder ein ungenauer, unkonstruktiver Ausbruch. Was genau weiß Lina nicht?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Nein, Anna, bitte geh nicht.",
+     "kriterium": "figuren",
+     "problem": "Die plötzliche Erwähnung von 'Anna' ist verwirrend und ohne Kontext. Wer ist Anna und warum sollte sie gehen?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Mia, du musst ihr die Wahrheit sagen.",
+     "kriterium": "dialog",
+     "problem": "Can's Rat ist banal und offensichtlich. Es fehlt an Tiefe und Originalität.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Jetzt, wo alles raus ist, können wir das klären.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts oder eine echte Konsequenz.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Safe. Ich komm mit.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog von Can ist unpassend und wirkt wie ein billiger Slang-Versuch.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "zitat": "Mia, bitte, lass uns später reden.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und abrupt. Warum sollte Mia plötzlich so reagieren?",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia wird von Lina wegen ihres Verhaltens konfrontiert, was zu einem Streit führt, der durch ein altes Foto ausgelöst wird.",
+    "wer_ist_verantwortlich": "Mia ist hauptsächlich verantwortlich, da sie gelogen hat, um Lina nicht zu verlieren.",
+    "motiv": "Mia handelte aus Angst, von Lina anders gesehen zu werden und die Freundschaft zu verlieren.",
+    "wendung": "Die Enthüllung des alten Fotos und die damit verbundene Vergangenheit von Mia.",
+    "offene_fragen": [
+     "Was genau ist in Mias Vergangenheit passiert?",
+     "Wer ist die andere Person auf dem Foto?",
+     "Was wird in dem Gespräch 'alle zusammen' besprochen?"
+    ]
+   },
+   "zusammenfassung": "Mia wird von Lina wegen eines unklaren Verhaltens konfrontiert. Es stellt sich heraus, dass Mia eine dunkle Vergangenheit verbirgt und aus Angst vor Ablehnung gelogen hat. Can versucht zu vermitteln, und schließlich entschließt sich Mia, die Wahrheit zu sagen und ein offenes Gespräch mit Lina und anderen zu führen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze den abrupten Dialog durch eine subtilere Andeutung von Mias Unbehagen.",
+    "Zeile 4: Zeige stattdessen einen konkreten Auslöser für Mias Angst, anstatt nur zu erwähnen, dass es 'Dinge aus ihrer Vergangenheit' gibt.",
+    "Zeile 12: Erkläre, wer Anna ist und warum ihre Anwesenheit relevant ist. Andernfalls streiche die Zeile.",
+    "Zeile 17: Gib Can einen spezifischeren und nachvollziehbareren Rat, der über die bloße Aussage 'sag die Wahrheit' hinausgeht.",
+    "Zeile 20: Gib einen kurzen Hinweis darauf, was im Gespräch 'alle zusammen' besprochen wird, um die Neugier der Zuschauer zu wecken.",
+    "Zeile 22: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die nächste Episode anzusehen. Zum Beispiel: 'Was wird Mia in dem Gespräch enthüllen?'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 483.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.89,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [
+     "zu kurz: 208 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mia, wer ist dieses Mädchen, das dich ständig anstarren?",
+      "kriterium": "hook",
+      "problem": "Die Frage des Erzählers ist zu vage und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "zitat": "Es gibt Dinge aus meiner Vergangenheit, die ich lieber vergessen würde.",
+      "kriterium": "konflikt",
+      "problem": "Mia gibt nur vage Andeutungen über ihre Vergangenheit, was den Konflikt abschwächt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Weil ich nicht wollte, dass du mich anders siehst. Ich hatte Angst, dich zu verlieren.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt zu gestelzt und nicht wie etwas, das eine 16-jährige sagen würde.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat ihre Freunde angelogen, was ihre Vergangenheit betrifft.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Angst, ihre Freunde zu verlieren",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist die Person auf dem Foto mit Mia?",
+      "Was genau hat Mia in ihrer Vergangenheit gemacht?"
+     ]
+    },
+    "zusammenfassung": "Mia hat eine Vergangenheit, die sie vor ihren Freunden verheimlicht. Als Lina ein altes Foto von Mia findet, kommt die Wahrheit ans Licht und Mia muss sich ihren Ängsten stellen.",
+    "anweisungen": [
+     "Ersetzen Sie die vage Frage des Erzählers in Zeile 1 durch eine konkrete Handlung oder Frage, die den Konflikt einführt.",
+     "Lassen Sie Mia in Zeile 4 konkretere Hinweise auf ihre Vergangenheit geben, um den Konflikt zu stärken.",
+     "Überarbeiten Sie den Satz in Zeile 15, damit er natürlicher klingt und besser zu Mias Charakter passt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 299.9
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.66,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [
+     "zu kurz: 208 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 4,
+      "zitat": "Es gibt Dinge aus meiner Vergangenheit...",
+      "kriterium": "straffheit",
+      "problem": "Diese Zeile ist ein Klischee und verzögert die Handlung. Die Vergangenheit sollte schneller enthüllt werden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "zitat": "Du weißt gar nicht, was du da redest!",
+      "kriterium": "dialog",
+      "problem": "Der Wutausbruch wirkt übertrieben und unmotiviert. Es fehlt eine Eskalation, die diesen Ausbruch rechtfertigt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Du hast ja keine Ahnung, Lina!",
+      "kriterium": "dialog",
+      "problem": "Wieder ein ungenauer, unkonstruktiver Ausbruch. Was genau weiß Lina nicht?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Nein, Anna, bitte geh nicht.",
+      "kriterium": "figuren",
+      "problem": "Die plötzliche Erwähnung von 'Anna' ist verwirrend und ohne Kontext. Wer ist Anna und warum sollte sie gehen?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Mia, du musst ihr die Wahrheit sagen.",
+      "kriterium": "dialog",
+      "problem": "Can's Rat ist banal und offensichtlich. Es fehlt an Tiefe und Originalität.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Jetzt, wo alles raus ist, können wir das klären.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts oder eine echte Konsequenz.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Safe. Ich komm mit.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog von Can ist unpassend und wirkt wie ein billiger Slang-Versuch.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "zitat": "Mia, bitte, lass uns später reden.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und abrupt. Warum sollte Mia plötzlich so reagieren?",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia wird von Lina wegen ihres Verhaltens konfrontiert, was zu einem Streit führt, der durch ein altes Foto ausgelöst wird.",
+     "wer_ist_verantwortlich": "Mia ist hauptsächlich verantwortlich, da sie gelogen hat, um Lina nicht zu verlieren.",
+     "motiv": "Mia handelte aus Angst, von Lina anders gesehen zu werden und die Freundschaft zu verlieren.",
+     "wendung": "Die Enthüllung des alten Fotos und die damit verbundene Vergangenheit von Mia.",
+     "offene_fragen": [
+      "Was genau ist in Mias Vergangenheit passiert?",
+      "Wer ist die andere Person auf dem Foto?",
+      "Was wird in dem Gespräch 'alle zusammen' besprochen?"
+     ]
+    },
+    "zusammenfassung": "Mia wird von Lina wegen eines unklaren Verhaltens konfrontiert. Es stellt sich heraus, dass Mia eine dunkle Vergangenheit verbirgt und aus Angst vor Ablehnung gelogen hat. Can versucht zu vermitteln, und schließlich entschließt sich Mia, die Wahrheit zu sagen und ein offenes Gespräch mit Lina und anderen zu führen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze den abrupten Dialog durch eine subtilere Andeutung von Mias Unbehagen.",
+     "Zeile 4: Zeige stattdessen einen konkreten Auslöser für Mias Angst, anstatt nur zu erwähnen, dass es 'Dinge aus ihrer Vergangenheit' gibt.",
+     "Zeile 12: Erkläre, wer Anna ist und warum ihre Anwesenheit relevant ist. Andernfalls streiche die Zeile.",
+     "Zeile 17: Gib Can einen spezifischeren und nachvollziehbareren Rat, der über die bloße Aussage 'sag die Wahrheit' hinausgeht.",
+     "Zeile 20: Gib einen kurzen Hinweis darauf, was im Gespräch 'alle zusammen' besprochen wird, um die Neugier der Zuschauer zu wecken.",
+     "Zeile 22: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die nächste Episode anzusehen. Zum Beispiel: 'Was wird Mia in dem Gespräch enthüllen?'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 483.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.66",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [
+   "zu kurz: 208 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mia, wer ist dieses Mädchen, das dich ständig anstarren?",
+    "kriterium": "hook",
+    "problem": "Die Frage des Erzählers ist zu vage und gibt keine Vorstellung davon, was die Geschichte handeln wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "zitat": "Es gibt Dinge aus meiner Vergangenheit, die ich lieber vergessen würde.",
+    "kriterium": "konflikt",
+    "problem": "Mia gibt nur vage Andeutungen über ihre Vergangenheit, was den Konflikt abschwächt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Weil ich nicht wollte, dass du mich anders siehst. Ich hatte Angst, dich zu verlieren.",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt zu gestelzt und nicht wie etwas, das eine 16-jährige sagen würde.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "zitat": "Es gibt Dinge aus meiner Vergangenheit...",
+    "kriterium": "straffheit",
+    "problem": "Diese Zeile ist ein Klischee und verzögert die Handlung. Die Vergangenheit sollte schneller enthüllt werden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "zitat": "Du weißt gar nicht, was du da redest!",
+    "kriterium": "dialog",
+    "problem": "Der Wutausbruch wirkt übertrieben und unmotiviert. Es fehlt eine Eskalation, die diesen Ausbruch rechtfertigt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Du hast ja keine Ahnung, Lina!",
+    "kriterium": "dialog",
+    "problem": "Wieder ein ungenauer, unkonstruktiver Ausbruch. Was genau weiß Lina nicht?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Nein, Anna, bitte geh nicht.",
+    "kriterium": "figuren",
+    "problem": "Die plötzliche Erwähnung von 'Anna' ist verwirrend und ohne Kontext. Wer ist Anna und warum sollte sie gehen?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Mia, du musst ihr die Wahrheit sagen.",
+    "kriterium": "dialog",
+    "problem": "Can's Rat ist banal und offensichtlich. Es fehlt an Tiefe und Originalität.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Jetzt, wo alles raus ist, können wir das klären.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts oder eine echte Konsequenz.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Safe. Ich komm mit.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog von Can ist unpassend und wirkt wie ein billiger Slang-Versuch.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia wird von Lina wegen ihres Verhaltens konfrontiert, was zu einem Streit führt, der durch ein altes Foto ausgelöst wird.",
+   "wer_ist_verantwortlich": "Mia ist hauptsächlich verantwortlich, da sie gelogen hat, um Lina nicht zu verlieren.",
+   "motiv": "Mia handelte aus Angst, von Lina anders gesehen zu werden und die Freundschaft zu verlieren.",
+   "wendung": "Die Enthüllung des alten Fotos und die damit verbundene Vergangenheit von Mia.",
+   "offene_fragen": [
+    "Was genau ist in Mias Vergangenheit passiert?",
+    "Wer ist die andere Person auf dem Foto?",
+    "Was wird in dem Gespräch 'alle zusammen' besprochen?"
+   ]
+  },
+  "zusammenfassung": "Mia wird von Lina wegen eines unklaren Verhaltens konfrontiert. Es stellt sich heraus, dass Mia eine dunkle Vergangenheit verbirgt und aus Angst vor Ablehnung gelogen hat. Can versucht zu vermitteln, und schließlich entschließt sich Mia, die Wahrheit zu sagen und ein offenes Gespräch mit Lina und anderen zu führen.",
+  "anweisungen": [
+   "Ersetzen Sie die vage Frage des Erzählers in Zeile 1 durch eine konkrete Handlung oder Frage, die den Konflikt einführt.",
+   "Lassen Sie Mia in Zeile 4 konkretere Hinweise auf ihre Vergangenheit geben, um den Konflikt zu stärken.",
+   "Überarbeiten Sie den Satz in Zeile 15, damit er natürlicher klingt und besser zu Mias Charakter passt.",
+   "Zeile 2: Ersetze den abrupten Dialog durch eine subtilere Andeutung von Mias Unbehagen.",
+   "Zeile 4: Zeige stattdessen einen konkreten Auslöser für Mias Angst, anstatt nur zu erwähnen, dass es 'Dinge aus ihrer Vergangenheit' gibt.",
+   "Zeile 12: Erkläre, wer Anna ist und warum ihre Anwesenheit relevant ist. Andernfalls streiche die Zeile.",
+   "Zeile 17: Gib Can einen spezifischeren und nachvollziehbareren Rat, der über die bloße Aussage 'sag die Wahrheit' hinausgeht.",
+   "Zeile 20: Gib einen kurzen Hinweis darauf, was im Gespräch 'alle zusammen' besprochen wird, um die Neugier der Zuschauer zu wecken.",
+   "Zeile 22: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die nächste Episode anzusehen. Zum Beispiel: 'Was wird Mia in dem Gespräch enthüllen?'"
+  ]
+ },
+ "werkstatt_lauf": "34"
+}

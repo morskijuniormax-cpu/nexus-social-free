@@ -1,0 +1,650 @@
+{
+ "saetze": [
+  "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett.",
+  "Bruder, du hast doch nicht etwa einen Stalker?",
+  "Oder ein Geheimagent, der dich beobachtet?",
+  "Jules, du siehst jedes Mal so traurig aus, wenn du die Box öffnest.",
+  "Okay, das ist creepy. Wir müssen rausfinden, wer das macht.",
+  "Vielleicht war es deine Oma! Die war doch letzten Monat hier, oder?",
+  "Vielleicht will sie dir helfen, dich an deinen Vater zu erinnern.",
+  "Oder sie will dich einfach nur verarschen.",
+  "Schaut mal! Heute ist was anderes in der Box!",
+  "Okay, das ist nicht mehr lustig. Das ist richtig gruselig.",
+  "Jules, wir müssen mit deiner Oma reden.",
+  "Digga, du musst. Das ist die einzige Möglichkeit, das zu klären.",
+  "In der Box finden sie einen Brief von Jules' Oma.",
+  "Lies ihn vor, Jules.",
+  "Also war das alles nur ein Missverständnis?",
+  "Und wir dachten, es wäre etwas Böses!",
+  "Jules, geht es dir gut?",
+  "Brüderchen, wenn du reden willst, bin ich da.",
+  "Und ich auch.",
+  "Ich auch! Also, wenn du willst.",
+  "Alter, vielleicht steckt mehr dahinter. Deine Oma könnte was wissen, was du nicht weißt.",
+  "Oder es gibt einen anderen Grund, warum sie das gemacht hat.",
+  "Jules, du musst das nicht alleine durchstehen. Wir sind für dich da.",
+  "Verstehe ich. Aber denk mal daran, wie traurig deine Oma immer war, seit dein Papa nicht mehr da ist.",
+  "Vielleicht wollte sie dir einfach helfen, dich besser zu fühlen.",
+  "Jules, es ist okay, verwirrt zu sein. Aber du solltest mit deiner Oma reden.",
+  "Sag einfach, dass du den Brief gefunden hast und dass du mit ihr reden willst.",
+  "Und dann klärt ihr das alles auf. Zusammen.",
+  "Genau. Und wir sind hier, wenn du uns brauchst.",
+  "Jules entscheidet sich, die Box zu behalten und die Erinnerungen zu schätzen.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "nex",
+  "mia",
+  "nex",
+  "erzaehler",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neugierig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neugierig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Box",
+  "Gegenstände",
+  "Oma",
+  "Erinnerungen",
+  "Vater",
+  "Ehering",
+  "Brief",
+  "Geheimnis"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#freundschaft",
+  "#geheimnis",
+  "#erinnerungen",
+  "#familie",
+  "#jungendzimmer",
+  "#emotional",
+  "#folgenexus"
+ ],
+ "titel": "Jules' mysteriöse Box",
+ "stimmung": "emotional",
+ "beschreibung": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett. Zusammen mit seinen Freunden Nex, Robin und Mia versucht er das Rätsel zu lösen. Doch die Wahrheit ist emotionaler als erwartet.",
+ "pruef_fehler": [],
+ "woerter": 297,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "mia"
+ ],
+ "idee": "Jules findet nachts eine mysteriöse, leere Box unter seinem Bett, die jeden Morgen mit einem Gegenstand gefüllt ist, den er verloren glaubte – bis die Box plötzlich etwas enthält, das er nie verloren hat.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Jules' Oma hat die Box platziert, um ihm zu helfen, mit dem Tod seines Vaters klarzukommen. Die Gegenstände waren Erinnerungen, die Jules verloren hatte, bis die Oma versehentlich ihren eigenen Ehering hinzufügte, den sie nie verloren hatte.\n\nMOTIVE:\n- Nex: Will Jules helfen, die Geheimnisse der Box zu lüften.\n- Robin: Ist fasziniert von der Box und will unbedingt herausfinden, woher die Gegenstände kommen.\n- Mia: Beobachtet Jules und merkt, dass ihn die Box emotional belastet.\n\nHOOK: \"Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett.\"\n\nKONFLIKT: Jules will wissen, woher die Gegenstände kommen, aber er hat Angst vor der Wahrheit. Nex und Robin wollen helfen, Mia will Jules schützen.\n\nHINWEISE:\n- Robin: \"Deine Oma war doch letzten Monat hier, oder?\"\n- Mia: \"Jules, du siehst jedes Mal so traurig aus, wenn du die Box öffnest.\"\n\nFALSCHE_FAEHRTE: Zuerst denken sie, dass jemand Jules ausspioniert und die Gegenstände unter sein Bett legt, um ihn zu verunsichern.\n\nESKALATION: Die Box enthält plötzlich den Ehering von Jules' Oma, den sie nie verloren hat. Jules ist verwirrt und verängstigt.\n\nWENDUNG: Sie finden einen Brief von Jules' Oma in der Box, in dem sie erklärt, warum sie die Box platziert hat.\n\nAUFLOESUNG: \"Ich wollte dir helfen, die Erinnerungen an deinen Vater zu bewahren, Jules. Es tut mir leid, dass ich den Ehering versehentlich dazugelegt habe.\" - Jules' Oma (Brief)\n\nENDE: Jules entscheidet sich, die Box zu behalten und die Erinnerungen zu schätzen. Der Ehering seiner Oma gibt ihm ein Gefühl der Verbindung zu seiner Familie.\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1394.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 83.2,
+  "plan_s": 246.9,
+  "dialog_s": 469.4,
+  "lektorat_s": 413.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "ceaad605d1",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett.",
+     "kriterium": "hook",
+     "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die nicht besonders interessant ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Lies ihn vor, Jules.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 30,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende bricht einfach ab und geht direkt zum Kanal-Outro über.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett.",
+    "wer_ist_verantwortlich": "Jules' Oma",
+    "motiv": "Jules' Oma wollte ihm helfen, sich an seinen Vater zu erinnern.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett, was ihn traurig macht. Nex, Robin und Mia helfen ihm herauszufinden, wer dahintersteckt. Sie finden heraus, dass es Jules' Oma war, die ihm helfen wollte, sich an seinen Vater zu erinnern.",
+   "anweisungen": [
+    "In Zeile 1: Füge eine interessantere Formulierung hinzu, um die Aufmerksamkeit des Zuschauers zu erregen.",
+    "In Zeile 14: Überarbeite den Dialog, um ihn natürlicher und passender für die Zielgruppe klingen zu lassen.",
+    "In Zeile 30: Füge eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um das Ende der Geschichte zu stärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 214.6
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Bruder, du hast doch nicht etwa einen Stalker?",
+     "kriterium": "dialog",
+     "problem": "Der Slang ist unpassend und wirkt aufgesetzt. 'Bruder' und die Formulierung wirken nicht authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Vielleicht war es deine Oma!",
+     "kriterium": "logik",
+     "problem": "Die Vermutung, dass die Oma die Gegenstände platziert, ist ohne weitere Erklärung abrupt und unglaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Okay, das ist nicht mehr lustig.",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und wiederholt die vorherige Aussage. Sie trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Digga, du musst.",
+     "kriterium": "dialog",
+     "problem": "Wiederholter Slang, wirkt unnatürlich und erzwungen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Deine Oma könnte was wissen, was du nicht weißt.",
+     "kriterium": "straffheit",
+     "problem": "Die Aussage ist banal und offensichtlich. Sie fügt der Geschichte nichts Neues hinzu.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Verstehe ich. Aber denk mal daran, wie traurig deine Oma immer war.",
+     "kriterium": "figuren",
+     "problem": "Die plötzliche Erwähnung der Oma's Trauer wirkt aufgesetzt und dient nur dazu, die Handlung zu erklären, anstatt sie organisch zu entwickeln.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Jules entscheidet sich, die Box zu behalten.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine emotionale Auflösung oder eine tiefere Erkenntnis für Jules.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jules findet jeden Morgen unbekannte Gegenstände unter seinem Bett.",
+    "wer_ist_verantwortlich": "Jules' Oma",
+    "motiv": "Jules' Oma wollte Jules helfen, sich an seinen Vater zu erinnern und ihn zu trösten.",
+    "wendung": "Die Gegenstände unter dem Bett sind keine böswilligen Botschaften, sondern Erinnerungsstücke von Jules' Oma.",
+    "offene_fragen": [
+     "Warum hat Jules' Oma die Gegenstände erst jetzt unter sein Bett gelegt?",
+     "Warum hat Jules' Oma Jules nicht direkt kontaktiert?"
+    ]
+   },
+   "zusammenfassung": "Jules findet jeden Morgen unbekannte Gegenstände unter seinem Bett, was ihn und seine Freunde Nex, Robin und Mia beunruhigt. Sie vermuten zunächst einen Stalker oder Geheimagenten, finden dann aber einen Brief von Jules' Oma. Der Brief enthüllt, dass die Gegenstände Erinnerungsstücke sind, die Jules' Oma ihm schicken wollte, um ihm bei der Verarbeitung des Verlusts seines Vaters zu helfen. Jules entscheidet sich, die Box zu behalten und die Erinnerungen zu schätzen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Bruder, du hast doch nicht etwa einen Stalker?' durch eine natürlichere Formulierung, die zum Charakter von Nex passt. Zum Beispiel: 'Echt jetzt, Jules? Hast du das Gefühl, jemand beobachtet dich?'",
+    "Zeile 6: Füge eine Erklärung hinzu, warum Jules' Oma die Gegenstände unter sein Bett legt, anstatt ihn direkt zu kontaktieren. Vielleicht hat sie Angst, ihn zu belasten, oder ist unsicher, wie sie das Thema ansprechen soll.",
+    "Zeile 10: Entferne die Zeile 'Okay, das ist nicht mehr lustig.' Sie ist überflüssig.",
+    "Zeile 12: Ersetze 'Digga, du musst.' durch eine direktere und weniger umgangssprachliche Aufforderung. Zum Beispiel: 'Du musst mit ihr reden.'",
+    "Zeile 24: Integriere die Information über Jules' Oma's Trauer auf subtilere Weise in den Dialog, anstatt sie als Erklärung für ihre Handlungen zu präsentieren.",
+    "Zeile 30: Entwickle das Ende weiter. Zeige, wie Jules mit den Erinnerungen umgeht und welche Erkenntnisse er gewinnt. Lass ihn vielleicht mit seiner Oma sprechen und seine Gefühle ausdrücken.",
+    "Überprüfe den gesamten Dialog auf übermäßige Slang-Ausdrücke und ersetze sie durch natürlichere Formulierungen, die für die Zielgruppe authentisch klingen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 388.2
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 5.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.88,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett.",
+      "kriterium": "hook",
+      "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die nicht besonders interessant ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Lies ihn vor, Jules.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 30,
+      "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende bricht einfach ab und geht direkt zum Kanal-Outro über.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett.",
+     "wer_ist_verantwortlich": "Jules' Oma",
+     "motiv": "Jules' Oma wollte ihm helfen, sich an seinen Vater zu erinnern.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett, was ihn traurig macht. Nex, Robin und Mia helfen ihm herauszufinden, wer dahintersteckt. Sie finden heraus, dass es Jules' Oma war, die ihm helfen wollte, sich an seinen Vater zu erinnern.",
+    "anweisungen": [
+     "In Zeile 1: Füge eine interessantere Formulierung hinzu, um die Aufmerksamkeit des Zuschauers zu erregen.",
+     "In Zeile 14: Überarbeite den Dialog, um ihn natürlicher und passender für die Zielgruppe klingen zu lassen.",
+     "In Zeile 30: Füge eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um das Ende der Geschichte zu stärken."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 214.6
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 4.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Bruder, du hast doch nicht etwa einen Stalker?",
+      "kriterium": "dialog",
+      "problem": "Der Slang ist unpassend und wirkt aufgesetzt. 'Bruder' und die Formulierung wirken nicht authentisch für die Zielgruppe.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Vielleicht war es deine Oma!",
+      "kriterium": "logik",
+      "problem": "Die Vermutung, dass die Oma die Gegenstände platziert, ist ohne weitere Erklärung abrupt und unglaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Okay, das ist nicht mehr lustig.",
+      "kriterium": "straffheit",
+      "problem": "Die Zeile ist unnötig und wiederholt die vorherige Aussage. Sie trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Digga, du musst.",
+      "kriterium": "dialog",
+      "problem": "Wiederholter Slang, wirkt unnatürlich und erzwungen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Deine Oma könnte was wissen, was du nicht weißt.",
+      "kriterium": "straffheit",
+      "problem": "Die Aussage ist banal und offensichtlich. Sie fügt der Geschichte nichts Neues hinzu.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Verstehe ich. Aber denk mal daran, wie traurig deine Oma immer war.",
+      "kriterium": "figuren",
+      "problem": "Die plötzliche Erwähnung der Oma's Trauer wirkt aufgesetzt und dient nur dazu, die Handlung zu erklären, anstatt sie organisch zu entwickeln.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 30,
+      "Zitat": "Jules entscheidet sich, die Box zu behalten.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine emotionale Auflösung oder eine tiefere Erkenntnis für Jules.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jules findet jeden Morgen unbekannte Gegenstände unter seinem Bett.",
+     "wer_ist_verantwortlich": "Jules' Oma",
+     "motiv": "Jules' Oma wollte Jules helfen, sich an seinen Vater zu erinnern und ihn zu trösten.",
+     "wendung": "Die Gegenstände unter dem Bett sind keine böswilligen Botschaften, sondern Erinnerungsstücke von Jules' Oma.",
+     "offene_fragen": [
+      "Warum hat Jules' Oma die Gegenstände erst jetzt unter sein Bett gelegt?",
+      "Warum hat Jules' Oma Jules nicht direkt kontaktiert?"
+     ]
+    },
+    "zusammenfassung": "Jules findet jeden Morgen unbekannte Gegenstände unter seinem Bett, was ihn und seine Freunde Nex, Robin und Mia beunruhigt. Sie vermuten zunächst einen Stalker oder Geheimagenten, finden dann aber einen Brief von Jules' Oma. Der Brief enthüllt, dass die Gegenstände Erinnerungsstücke sind, die Jules' Oma ihm schicken wollte, um ihm bei der Verarbeitung des Verlusts seines Vaters zu helfen. Jules entscheidet sich, die Box zu behalten und die Erinnerungen zu schätzen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Bruder, du hast doch nicht etwa einen Stalker?' durch eine natürlichere Formulierung, die zum Charakter von Nex passt. Zum Beispiel: 'Echt jetzt, Jules? Hast du das Gefühl, jemand beobachtet dich?'",
+     "Zeile 6: Füge eine Erklärung hinzu, warum Jules' Oma die Gegenstände unter sein Bett legt, anstatt ihn direkt zu kontaktieren. Vielleicht hat sie Angst, ihn zu belasten, oder ist unsicher, wie sie das Thema ansprechen soll.",
+     "Zeile 10: Entferne die Zeile 'Okay, das ist nicht mehr lustig.' Sie ist überflüssig.",
+     "Zeile 12: Ersetze 'Digga, du musst.' durch eine direktere und weniger umgangssprachliche Aufforderung. Zum Beispiel: 'Du musst mit ihr reden.'",
+     "Zeile 24: Integriere die Information über Jules' Oma's Trauer auf subtilere Weise in den Dialog, anstatt sie als Erklärung für ihre Handlungen zu präsentieren.",
+     "Zeile 30: Entwickle das Ende weiter. Zeige, wie Jules mit den Erinnerungen umgeht und welche Erkenntnisse er gewinnt. Lass ihn vielleicht mit seiner Oma sprechen und seine Gefühle ausdrücken.",
+     "Überprüfe den gesamten Dialog auf übermäßige Slang-Ausdrücke und ersetze sie durch natürlichere Formulierungen, die für die Zielgruppe authentisch klingen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 388.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.12",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.63",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: was_ist_passiert"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jules findet jeden Morgen einen neuen Gegenstand unter seinem Bett.",
+    "kriterium": "hook",
+    "problem": "Die Geschichte startet mit einer neutralen Beschreibung, die nicht besonders interessant ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Lies ihn vor, Jules.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt nicht wie echter Slang von 16- bis 18-Jährigen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 30,
+    "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende bricht einfach ab und geht direkt zum Kanal-Outro über.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Bruder, du hast doch nicht etwa einen Stalker?",
+    "kriterium": "dialog",
+    "problem": "Der Slang ist unpassend und wirkt aufgesetzt. 'Bruder' und die Formulierung wirken nicht authentisch für die Zielgruppe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Vielleicht war es deine Oma!",
+    "kriterium": "logik",
+    "problem": "Die Vermutung, dass die Oma die Gegenstände platziert, ist ohne weitere Erklärung abrupt und unglaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Okay, das ist nicht mehr lustig.",
+    "kriterium": "straffheit",
+    "problem": "Die Zeile ist unnötig und wiederholt die vorherige Aussage. Sie trägt nicht zur Handlung bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Digga, du musst.",
+    "kriterium": "dialog",
+    "problem": "Wiederholter Slang, wirkt unnatürlich und erzwungen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Deine Oma könnte was wissen, was du nicht weißt.",
+    "kriterium": "straffheit",
+    "problem": "Die Aussage ist banal und offensichtlich. Sie fügt der Geschichte nichts Neues hinzu.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Verstehe ich. Aber denk mal daran, wie traurig deine Oma immer war.",
+    "kriterium": "figuren",
+    "problem": "Die plötzliche Erwähnung der Oma's Trauer wirkt aufgesetzt und dient nur dazu, die Handlung zu erklären, anstatt sie organisch zu entwickeln.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 30,
+    "Zitat": "Jules entscheidet sich, die Box zu behalten.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine emotionale Auflösung oder eine tiefere Erkenntnis für Jules.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jules findet jeden Morgen unbekannte Gegenstände unter seinem Bett.",
+   "wer_ist_verantwortlich": "Jules' Oma",
+   "motiv": "Jules' Oma wollte Jules helfen, sich an seinen Vater zu erinnern und ihn zu trösten.",
+   "wendung": "Die Gegenstände unter dem Bett sind keine böswilligen Botschaften, sondern Erinnerungsstücke von Jules' Oma.",
+   "offene_fragen": [
+    "Warum hat Jules' Oma die Gegenstände erst jetzt unter sein Bett gelegt?",
+    "Warum hat Jules' Oma Jules nicht direkt kontaktiert?"
+   ]
+  },
+  "zusammenfassung": "Jules findet jeden Morgen unbekannte Gegenstände unter seinem Bett, was ihn und seine Freunde Nex, Robin und Mia beunruhigt. Sie vermuten zunächst einen Stalker oder Geheimagenten, finden dann aber einen Brief von Jules' Oma. Der Brief enthüllt, dass die Gegenstände Erinnerungsstücke sind, die Jules' Oma ihm schicken wollte, um ihm bei der Verarbeitung des Verlusts seines Vaters zu helfen. Jules entscheidet sich, die Box zu behalten und die Erinnerungen zu schätzen.",
+  "anweisungen": [
+   "In Zeile 1: Füge eine interessantere Formulierung hinzu, um die Aufmerksamkeit des Zuschauers zu erregen.",
+   "In Zeile 14: Überarbeite den Dialog, um ihn natürlicher und passender für die Zielgruppe klingen zu lassen.",
+   "In Zeile 30: Füge eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um das Ende der Geschichte zu stärken.",
+   "Zeile 2: Ersetze 'Bruder, du hast doch nicht etwa einen Stalker?' durch eine natürlichere Formulierung, die zum Charakter von Nex passt. Zum Beispiel: 'Echt jetzt, Jules? Hast du das Gefühl, jemand beobachtet dich?'",
+   "Zeile 6: Füge eine Erklärung hinzu, warum Jules' Oma die Gegenstände unter sein Bett legt, anstatt ihn direkt zu kontaktieren. Vielleicht hat sie Angst, ihn zu belasten, oder ist unsicher, wie sie das Thema ansprechen soll.",
+   "Zeile 10: Entferne die Zeile 'Okay, das ist nicht mehr lustig.' Sie ist überflüssig.",
+   "Zeile 12: Ersetze 'Digga, du musst.' durch eine direktere und weniger umgangssprachliche Aufforderung. Zum Beispiel: 'Du musst mit ihr reden.'",
+   "Zeile 24: Integriere die Information über Jules' Oma's Trauer auf subtilere Weise in den Dialog, anstatt sie als Erklärung für ihre Handlungen zu präsentieren.",
+   "Zeile 30: Entwickle das Ende weiter. Zeige, wie Jules mit den Erinnerungen umgeht und welche Erkenntnisse er gewinnt. Lass ihn vielleicht mit seiner Oma sprechen und seine Gefühle ausdrücken.",
+   "Überprüfe den gesamten Dialog auf übermäßige Slang-Ausdrücke und ersetze sie durch natürlichere Formulierungen, die für die Zielgruppe authentisch klingen."
+  ]
+ },
+ "werkstatt_lauf": "34"
+}

@@ -1,0 +1,712 @@
+{
+ "saetze": [
+  "Lena hat Fotos von sich, die es so nie gab.",
+  "Digga, Lena, was ist das denn? Die sind ja voll der cringe!",
+  "Wallah, die sind gefaked. Guck mal, die Schatten sind komisch.",
+  "Chill. Wer hatte den Stick zuletzt?",
+  "Das war dieser Ben. Der will sich bei dir beliebt machen, Lena.",
+  "Kiki, check mal! Der USB-Stick ist nagelneu. Der gehört garantiert nicht Ben.",
+  "Wild. Und warum zeigt jedes Foto nur Lena? Komisch.",
+  "Bruder, hör zu. Wir sollten das klären, bevor es schlimmer wird.",
+  "Klar, lass uns zu Ben gehen! Der muss das klarstellen.",
+  "Ben, was soll der Scheiß? Warum hast du die Fotos manipuliert?",
+  "Safe. Aber jetzt wissen wir die Wahrheit. Lass uns das hinter uns lassen.",
+  "Aber so was kommt nie wieder vor, Bruder. Verstanden?",
+  "Digga, aber warum hast du die Fotos an alle verschickt? Das ist doch krank.",
+  "Bruder, das ist Mobbing! Hast du eine Ahnung, wie sehr das wehtut?",
+  "Chill. Ben, du musst das wieder geradebiegen. Entschuldige dich bei allen.",
+  "Digga, bitte. Fang an, die Fotos zurückzunehmen und sag die Wahrheit.",
+  "Wir helfen dir, Lena! Zusammen kriegen wir das hin. Ben, du schuldest uns was.",
+  "Safe. Das ist ein Anfang. Aber denk daran, Ben, Taten sprechen lauter als Worte.",
+  "Digga, wir stehen hinter dir. Zusammen sind wir stark.",
+  "Und ihr? Hättet ihr Ben verziehen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "kiki",
+  "can",
+  "nex",
+  "nex",
+  "kiki",
+  "can",
+  "nex",
+  "nex",
+  "can",
+  "nex",
+  "kiki",
+  "nex",
+  "can",
+  "kiki",
+  "nex",
+  "can",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Fotos",
+  "manipuliert",
+  "Ben",
+  "Lena",
+  "USB-Stick",
+  "Wahrheit",
+  "Beliebtheit",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Freundschaft",
+  "#TikTok",
+  "#Storytime",
+  "#Manipulation",
+  "#Geständnis",
+  "#Schulhof",
+  "#Wahrheit"
+ ],
+ "titel": "Fotos, die nie waren",
+ "stimmung": "lustig",
+ "beschreibung": "Nex und seine Freunde entdecken manipulierte Fotos von Lena und finden heraus, dass Ben dahinter steckt. Kann er sich entschuldigen?",
+ "pruef_fehler": [],
+ "woerter": 221,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "can"
+ ],
+ "idee": "Lena findet einen alten USB-Stick, der angeblich einem Klassenkameraden gehört, und entdeckt darauf peinliche Fotos – doch dann stellt sich heraus, dass die Fotos manipuliert sind.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Ben hat die Fotos selbst manipuliert, um sein Image in der Klasse zu verbessern und sich bei Lena beliebt zu machen. Er wusste, dass sie den USB-Stick finden würde.\nMOTIVE: Nex will das Richtige tun und ihre Freunde schützen; Kiki will die Wahrheit herausfinden und kann Lügen nicht ausstehen; Can will den Konflikt friedlich lösen und will nicht, dass jemand leidet; Ben will beliebt sein und Lena beeindrucken.\nHOOK: \"Lena hat Fotos von sich, die es so nie gab.\"\nKONFLIKT: Ben will Lennas Sympathie, Nex will die Wahrheit, Kiki will Ben entlarven.\nHINWEISE: Kiki bemerkt, dass die Fotos immer nur Lena zeigen, nie andere. Can fällt auf, dass der USB-Stick neu aussieht.\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Lena, die Fotos selbst gemacht zu haben, um Aufmerksamkeit zu bekommen.\nESKALATION: Die Fotos werden an alle in der Klasse verschickt, Lena wird gemobbt.\nWENDUNG: Ben gesteht, dass er die Fotos manipuliert hat.\nAUFLOESUNG: Ben sagt: \"Ich wollte nur, dass Lena mich mag. Ich wusste, dass sie den Stick finden würde.\"\nENDE: Lena entschuldigt sich bei Ben, aber Nex warnt ihn, dass er so etwas nie wieder tun soll.\nSTIMMUNG: lustig|spannung\nORTE: schulhof|jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1703.7,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 148.4,
+  "plan_s": 288.6,
+  "dialog_s": 519.3,
+  "lektorat_s": 452.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "58ce761790",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 1,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.78,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 13 von 18 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Digga, Lena, was ist das denn? Die sind ja voll der cringe!",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ben, was soll der Scheiß? Warum hast du die Fotos manipuliert?",
+     "kriterium": "logik",
+     "problem": "Die Frage nach dem 'warum' wird nicht beantwortet.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Digga, aber warum hast du die Fotos an alle verschickt? Das ist doch krank.",
+     "kriterium": "logik",
+     "problem": "Auch hier wird das 'warum' nicht beantwortet.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena hat Fotos von sich erhalten, die manipuliert wurden.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Ben die Fotos manipuliert?",
+     "Warum hat er sie an alle verschickt?"
+    ]
+   },
+   "zusammenfassung": "Lena hat gefakte Fotos von sich erhalten, die Nex und ihre Freunde aufklären wollen. Sie konfrontieren Ben, der die Fotos manipuliert hat, und zwingen ihn, sich zu entschuldigen und die Fotos zurückzunehmen.",
+   "anweisungen": [
+    "In Zeile 5 den Dialekt anpassen, um natürlicher zu klingen.",
+    "In Zeile 10 und 14 das Motiv von Ben aufklären.",
+    "Die Geschichte könnte von einer überraschenden Wendung profitieren, um die Note für 'wendung' zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 319.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 1,
+    "wendung": 2,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 3.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 2,
+    "wendung": 2,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Die sind ja voll der cringe!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Cringe' ist überstrapaziert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Der will sich bei dir beliebt machen, Lena.",
+     "kriterium": "logik",
+     "problem": "Das Motiv ist schwach und unplausibel. Warum sollte Ben das tun, und warum ist das die erste Erklärung?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Der muss das klarstellen.",
+     "kriterium": "dialog",
+     "problem": "Der Satz ist zu direkt und unnatürlich. Es klingt, als hätte Nex einen vorgefertigten Text.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Safe. Aber jetzt wissen wir die Wahrheit.",
+     "kriterium": "dialog",
+     "problem": "Der Slang und die Abkürzungen sind übertrieben und wirken unauthentisch. 'Safe' ist hier unpassend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Aber so was kommt nie wieder vor, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Der Satz ist klischeehaft und wenig überzeugend. Es klingt, als würde Nex etwas vor sich hin sagen, ohne es wirklich zu meinen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Chill. Ben, du musst das wieder geradebiegen.",
+     "kriterium": "dialog",
+     "problem": "Wieder ein übermäßiger Gebrauch von Slang und Abkürzungen. 'Chill' passt hier nicht zum Ernst der Lage.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Wir helfen dir, Lena! Zusammen kriegen wir das hin.",
+     "kriterium": "figuren",
+     "problem": "Die Reaktion der Gruppe ist übertrieben und unrealistisch. Sie bieten sofort ihre Hilfe an, ohne Bens Reaktion oder Reue zu berücksichtigen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Digga, wir stehen hinter dir. Zusammen sind wir stark.",
+     "kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von Slang, die den Text unnatürlich macht. Der Satz ist auch zu pathetisch für die Situation.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Gefälschte Fotos von Lena wurden verbreitet.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "Um sich bei Lena beliebt zu machen (unklar, ob das wirklich sein Motiv ist).",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Ben die Fotos an alle verschickt?",
+     "Warum hat Ben die Fotos überhaupt manipuliert?"
+    ]
+   },
+   "zusammenfassung": "Ein Freund namens Ben hat gefälschte Fotos von Lena verbreitet. Nex, Kiki und Can konfrontieren Ben und fordern ihn auf, die Fotos zurückzunehmen und sich zu entschuldigen. Die Gruppe verspricht Ben ihre Unterstützung, um die Situation zu bereinigen und ihm zu helfen, sein Fehlverhalten wiedergutzumachen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Die sind ja voll der cringe!' durch eine natürlichere Reaktion, z.B. 'Die sind ja total daneben!' oder 'Was soll der Quatsch?'",
+    "Zeile 5: Entwickle ein glaubwürdigeres Motiv für Bens Handeln. Vielleicht wollte er Lena bloß aufziehen oder hat es nicht ernst gemeint.",
+    "Zeile 9: Formuliere den Satz um, z.B. 'Wir müssen mit ihm reden, bevor es noch schlimmer wird.'",
+    "Zeile 11: Vermeide Slang und Abkürzungen. Schreibe stattdessen: 'Wir haben jetzt die Wahrheit. Lass uns das hinter uns lassen.'",
+    "Zeile 15: Ersetze 'Chill' durch eine angemessenere Aufforderung, z.B. 'Ben, du musst das wiedergutmachen.'",
+    "Zeile 17: Reduziere die Dramatik. Lass die Gruppe Bens Reaktion abwarten, bevor sie ihm ihre Hilfe anbieten.  Vielleicht sagt Lena: 'Wir helfen dir, Ben, aber du musst dich entschuldigen.'",
+    "Überprüfe den gesamten Dialog auf übermäßigen Slang und unnatürliche Formulierungen. Versuche, die Sprache der Figuren authentischer und altersgerechter zu gestalten."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 541.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 1.0,
+   "wendung": 2.5,
+   "ende": 5.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.2,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 1,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.78,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 13 von 18 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Digga, Lena, was ist das denn? Die sind ja voll der cringe!",
+      "kriterium": "dialog",
+      "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ben, was soll der Scheiß? Warum hast du die Fotos manipuliert?",
+      "kriterium": "logik",
+      "problem": "Die Frage nach dem 'warum' wird nicht beantwortet.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Digga, aber warum hast du die Fotos an alle verschickt? Das ist doch krank.",
+      "kriterium": "logik",
+      "problem": "Auch hier wird das 'warum' nicht beantwortet.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena hat Fotos von sich erhalten, die manipuliert wurden.",
+     "wer_ist_verantwortlich": "Ben",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Ben die Fotos manipuliert?",
+      "Warum hat er sie an alle verschickt?"
+     ]
+    },
+    "zusammenfassung": "Lena hat gefakte Fotos von sich erhalten, die Nex und ihre Freunde aufklären wollen. Sie konfrontieren Ben, der die Fotos manipuliert hat, und zwingen ihn, sich zu entschuldigen und die Fotos zurückzunehmen.",
+    "anweisungen": [
+     "In Zeile 5 den Dialekt anpassen, um natürlicher zu klingen.",
+     "In Zeile 10 und 14 das Motiv von Ben aufklären.",
+     "Die Geschichte könnte von einer überraschenden Wendung profitieren, um die Note für 'wendung' zu erhöhen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 319.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 1,
+     "wendung": 2,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 3.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 2,
+     "wendung": 2,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Die sind ja voll der cringe!",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Cringe' ist überstrapaziert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Der will sich bei dir beliebt machen, Lena.",
+      "kriterium": "logik",
+      "problem": "Das Motiv ist schwach und unplausibel. Warum sollte Ben das tun, und warum ist das die erste Erklärung?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Der muss das klarstellen.",
+      "kriterium": "dialog",
+      "problem": "Der Satz ist zu direkt und unnatürlich. Es klingt, als hätte Nex einen vorgefertigten Text.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Safe. Aber jetzt wissen wir die Wahrheit.",
+      "kriterium": "dialog",
+      "problem": "Der Slang und die Abkürzungen sind übertrieben und wirken unauthentisch. 'Safe' ist hier unpassend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Aber so was kommt nie wieder vor, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Der Satz ist klischeehaft und wenig überzeugend. Es klingt, als würde Nex etwas vor sich hin sagen, ohne es wirklich zu meinen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Chill. Ben, du musst das wieder geradebiegen.",
+      "kriterium": "dialog",
+      "problem": "Wieder ein übermäßiger Gebrauch von Slang und Abkürzungen. 'Chill' passt hier nicht zum Ernst der Lage.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Wir helfen dir, Lena! Zusammen kriegen wir das hin.",
+      "kriterium": "figuren",
+      "problem": "Die Reaktion der Gruppe ist übertrieben und unrealistisch. Sie bieten sofort ihre Hilfe an, ohne Bens Reaktion oder Reue zu berücksichtigen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Digga, wir stehen hinter dir. Zusammen sind wir stark.",
+      "kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von Slang, die den Text unnatürlich macht. Der Satz ist auch zu pathetisch für die Situation.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Gefälschte Fotos von Lena wurden verbreitet.",
+     "wer_ist_verantwortlich": "Ben",
+     "motiv": "Um sich bei Lena beliebt zu machen (unklar, ob das wirklich sein Motiv ist).",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Ben die Fotos an alle verschickt?",
+      "Warum hat Ben die Fotos überhaupt manipuliert?"
+     ]
+    },
+    "zusammenfassung": "Ein Freund namens Ben hat gefälschte Fotos von Lena verbreitet. Nex, Kiki und Can konfrontieren Ben und fordern ihn auf, die Fotos zurückzunehmen und sich zu entschuldigen. Die Gruppe verspricht Ben ihre Unterstützung, um die Situation zu bereinigen und ihm zu helfen, sein Fehlverhalten wiedergutzumachen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Die sind ja voll der cringe!' durch eine natürlichere Reaktion, z.B. 'Die sind ja total daneben!' oder 'Was soll der Quatsch?'",
+     "Zeile 5: Entwickle ein glaubwürdigeres Motiv für Bens Handeln. Vielleicht wollte er Lena bloß aufziehen oder hat es nicht ernst gemeint.",
+     "Zeile 9: Formuliere den Satz um, z.B. 'Wir müssen mit ihm reden, bevor es noch schlimmer wird.'",
+     "Zeile 11: Vermeide Slang und Abkürzungen. Schreibe stattdessen: 'Wir haben jetzt die Wahrheit. Lass uns das hinter uns lassen.'",
+     "Zeile 15: Ersetze 'Chill' durch eine angemessenere Aufforderung, z.B. 'Ben, du musst das wiedergutmachen.'",
+     "Zeile 17: Reduziere die Dramatik. Lass die Gruppe Bens Reaktion abwarten, bevor sie ihm ihre Hilfe anbieten.  Vielleicht sagt Lena: 'Wir helfen dir, Ben, aber du musst dich entschuldigen.'",
+     "Überprüfe den gesamten Dialog auf übermäßigen Slang und unnatürliche Formulierungen. Versuche, die Sprache der Figuren authentischer und altersgerechter zu gestalten."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 541.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.78",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.61",
+   "dialog −1 (Code-Prüfung): Slang in 13 von 18 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 4-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 13 von 18 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 4-mal – wirkt wie Füllwort"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Digga, Lena, was ist das denn? Die sind ja voll der cringe!",
+    "kriterium": "dialog",
+    "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ben, was soll der Scheiß? Warum hast du die Fotos manipuliert?",
+    "kriterium": "logik",
+    "problem": "Die Frage nach dem 'warum' wird nicht beantwortet.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Digga, aber warum hast du die Fotos an alle verschickt? Das ist doch krank.",
+    "kriterium": "logik",
+    "problem": "Auch hier wird das 'warum' nicht beantwortet.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Die sind ja voll der cringe!",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Cringe' ist überstrapaziert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Der will sich bei dir beliebt machen, Lena.",
+    "kriterium": "logik",
+    "problem": "Das Motiv ist schwach und unplausibel. Warum sollte Ben das tun, und warum ist das die erste Erklärung?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Der muss das klarstellen.",
+    "kriterium": "dialog",
+    "problem": "Der Satz ist zu direkt und unnatürlich. Es klingt, als hätte Nex einen vorgefertigten Text.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Safe. Aber jetzt wissen wir die Wahrheit.",
+    "kriterium": "dialog",
+    "problem": "Der Slang und die Abkürzungen sind übertrieben und wirken unauthentisch. 'Safe' ist hier unpassend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Aber so was kommt nie wieder vor, Bruder.",
+    "kriterium": "dialog",
+    "problem": "Der Satz ist klischeehaft und wenig überzeugend. Es klingt, als würde Nex etwas vor sich hin sagen, ohne es wirklich zu meinen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Chill. Ben, du musst das wieder geradebiegen.",
+    "kriterium": "dialog",
+    "problem": "Wieder ein übermäßiger Gebrauch von Slang und Abkürzungen. 'Chill' passt hier nicht zum Ernst der Lage.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Wir helfen dir, Lena! Zusammen kriegen wir das hin.",
+    "kriterium": "figuren",
+    "problem": "Die Reaktion der Gruppe ist übertrieben und unrealistisch. Sie bieten sofort ihre Hilfe an, ohne Bens Reaktion oder Reue zu berücksichtigen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Digga, wir stehen hinter dir. Zusammen sind wir stark.",
+    "kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von Slang, die den Text unnatürlich macht. Der Satz ist auch zu pathetisch für die Situation.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Gefälschte Fotos von Lena wurden verbreitet.",
+   "wer_ist_verantwortlich": "Ben",
+   "motiv": "Um sich bei Lena beliebt zu machen (unklar, ob das wirklich sein Motiv ist).",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Ben die Fotos an alle verschickt?",
+    "Warum hat Ben die Fotos überhaupt manipuliert?"
+   ]
+  },
+  "zusammenfassung": "Ein Freund namens Ben hat gefälschte Fotos von Lena verbreitet. Nex, Kiki und Can konfrontieren Ben und fordern ihn auf, die Fotos zurückzunehmen und sich zu entschuldigen. Die Gruppe verspricht Ben ihre Unterstützung, um die Situation zu bereinigen und ihm zu helfen, sein Fehlverhalten wiedergutzumachen.",
+  "anweisungen": [
+   "In Zeile 5 den Dialekt anpassen, um natürlicher zu klingen.",
+   "In Zeile 10 und 14 das Motiv von Ben aufklären.",
+   "Die Geschichte könnte von einer überraschenden Wendung profitieren, um die Note für 'wendung' zu erhöhen.",
+   "Zeile 2: Ersetze 'Die sind ja voll der cringe!' durch eine natürlichere Reaktion, z.B. 'Die sind ja total daneben!' oder 'Was soll der Quatsch?'",
+   "Zeile 5: Entwickle ein glaubwürdigeres Motiv für Bens Handeln. Vielleicht wollte er Lena bloß aufziehen oder hat es nicht ernst gemeint.",
+   "Zeile 9: Formuliere den Satz um, z.B. 'Wir müssen mit ihm reden, bevor es noch schlimmer wird.'",
+   "Zeile 11: Vermeide Slang und Abkürzungen. Schreibe stattdessen: 'Wir haben jetzt die Wahrheit. Lass uns das hinter uns lassen.'",
+   "Zeile 15: Ersetze 'Chill' durch eine angemessenere Aufforderung, z.B. 'Ben, du musst das wiedergutmachen.'",
+   "Zeile 17: Reduziere die Dramatik. Lass die Gruppe Bens Reaktion abwarten, bevor sie ihm ihre Hilfe anbieten.  Vielleicht sagt Lena: 'Wir helfen dir, Ben, aber du musst dich entschuldigen.'",
+   "Überprüfe den gesamten Dialog auf übermäßigen Slang und unnatürliche Formulierungen. Versuche, die Sprache der Figuren authentischer und altersgerechter zu gestalten."
+  ]
+ },
+ "werkstatt_lauf": "34"
+}

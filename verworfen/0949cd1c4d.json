@@ -1,0 +1,652 @@
+{
+ "saetze": [
+  "Lina hat die Mathearbeit im Griff – aber das ist gegen die Regeln!",
+  "Alter, das ist ja verrückt! Aber wo ist der Stick jetzt?",
+  "Alle reden von den Mathearbeiten, die schon bekannt sind. Voll krass!",
+  "Irgendwer hat die Infos verbreitet.",
+  "Alle denken, Lina war das. Voll unfair!",
+  "Lina, wir müssen das klären. Wer könnte den Stick genommen haben?",
+  "Ich schwöre, ich war das nicht! Ich steh auf Drama, aber nicht so was!",
+  "Manchmal muss man jemanden testen, um sicherzugehen, dass er auf dem richtigen Weg ist.",
+  "Ich habe den USB-Stick versteckt, um dich zu testen, Lina. Ich wusste, du würdest fair bleiben.",
+  "Nächstes Mal, Can, mach so einen Test ohne USB-Stick!",
+  "Digga, das ist ja voll krass! Erst der Stick, jetzt das Chaos.",
+  "Wallah, die Lehrerin flippt komplett aus! Sie hat schon die Eltern informiert.",
+  "Chill mal, Lina. Wir finden raus, was passiert ist.",
+  "Aber wer war es dann? Ich meine, wer hätte Interesse, die Arbeit zu verraten?",
+  "Vielleicht einer, der richtig schlecht in Mathe ist. Der würde alles tun, um zu bestehen.",
+  "Safe. Aber wir müssen Beweise finden.",
+  "Ich hab gesehen, wie Can heute Morgen am Spind rumgeschlichen ist. Komplett verdächtig!",
+  "Bruder, hör zu. Ich hatte meine Gründe.",
+  "Alter, Can, was hast du gemacht? Du steckst da mit drin, oder?",
+  "Ich wollte nur sicherstellen, dass du ehrlich bleibst, Lina. Und du hast bestanden.",
+  "Wer würde in dieser Situation fair bleiben? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "can",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "can",
+  "nex",
+  "nex",
+  "lea",
+  "can",
+  "lea",
+  "nex",
+  "can",
+  "lea",
+  "can",
+  "nex",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "lustig",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Mathearbeit",
+  "USB-Stick",
+  "Fairness",
+  "Test",
+  "Gerüchte",
+  "Schulhof",
+  "Klassenzimmer",
+  "Entscheidung"
+ ],
+ "hashtags": [
+  "#Mathearbeit",
+  "#Fairness",
+  "#Gerüchte",
+  "#Schulhof",
+  "#Entscheidung",
+  "#NEXUS",
+  "#Storytime",
+  "#Drama"
+ ],
+ "titel": "Der Mathearbeit-Diebstahl",
+ "stimmung": "spannung",
+ "beschreibung": "Lina findet einen USB-Stick mit den Mathearbeiten und will ihn zurückbringen, aber er verschwindet. Plötzlich hat jeder die Infos. Wer ist schuld und wie wird Lina reagieren?",
+ "pruef_fehler": [],
+ "woerter": 236,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "lea"
+ ],
+ "idee": "Lina findet einen USB-Stick mit geheimen Informationen über die kommende Mathearbeit, doch als sie ihn zurückbringen will, ist er weg – und plötzlich hat jeder Mitschüler die gleichen Infos.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Can hat den USB-Stick versteckt, weil er wusste, dass Lina fair spielen würde und die Infos nicht nutzen würde. Er wollte sie testen, um sicherzugehen, dass sie nicht nachgibt, wenn es um Cheating geht.\nMOTIVE: Nex will helfen und die Situation klären, ohne dass jemand bestraft wird. Can will sicherstellen, dass Lina ehrlich bleibt. Lea will das Drama genießen und die Gerüchte verbreiten.\nHOOK: \"Lina hat die Mathearbeit im Griff – aber das ist gegen die Regeln!\"\nKONFLIKT: Lina will den USB-Stick zurückbringen, aber die Infos verbreiten sich bereits. Nex will verhindern, dass jemand bestraft wird. Can will Lina testen. Lea will das Chaos genießen.\nHINWEISE: Can sagt: \"Manchmal muss man jemanden testen, um sicherzugehen, dass er auf dem richtigen Weg ist.\" Lea bemerkt: \"Can war heute so verdächtig ruhig.\"\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Lea, weil sie die Infos verbreitet hat und immer mittendrin im Chaos steckt.\nESKALATION: Immer mehr Schüler haben die Infos, die Lehrerin droht mit Konsequenzen, Lina wird verdächtigt, die Infos verbreitet zu haben.\nWENDUNG: Can gesteht, dass er den USB-Stick versteckt hat, um Lina zu testen.\nAUFLOESUNG: Can sagt: \"Ich wollte sicherstellen, dass du ehrlich bleibst, Lina. Und du hast bestanden.\"\nENDE: Lina entscheidet, dass sie die Infos nicht nutzen wird, und die Klasse stimmt zu, fair zu bleiben. Nex lacht und sagt: \"Nächstes Mal, Can, mach so einen Test ohne USB-Stick!\"\nSTIMMUNG: spannung\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1113.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 77.5,
+  "plan_s": 222.2,
+  "dialog_s": 334.4,
+  "lektorat_s": 292.2,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "0949cd1c4d",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.83,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lina hat die Mathearbeit im Griff",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist zu neutral und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Nächstes Mal, Can, mach so einen Test ohne USB-Stick!",
+     "kriterium": "logik",
+     "problem": "Diese Zeile bricht den Ernst der Situation und lenkt vom eigentlichen Problem ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Ich hab gesehen, wie Can heute Morgen am Spind rumgeschlichen ist. Komplett verdächtig!",
+     "kriterium": "figuren",
+     "problem": "Lea handelt hier ohne Beweise und wirft Can unnötig in Verdacht.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina wird verdächtigt, Mathearbeiten vorzeitig bekannt gegeben zu haben.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat den USB-Stick genommen?",
+     "Wer hat die Mathearbeiten vorzeitig bekannt gegeben?"
+    ]
+   },
+   "zusammenfassung": "Lina wird verdächtigt, Mathearbeiten vorzeitig bekannt gegeben zu haben. Nex, Can und Lea versuchen, den wahren Schuldigen zu finden. Can gibt zu, den USB-Stick versteckt zu haben, um Lina zu testen.",
+   "anweisungen": [
+    "Stelle den Einstieg interessanter dar, um das Publikum von Anfang an zu fesseln.",
+    "Entferne oder überarbeite die Zeile in Zeile 10, um den Ernst der Situation zu bewahren.",
+    "Lasse Lea nicht ohne Beweise Verdächtigungen aussprechen, um ihre Figur glaubwürdiger zu gestalten.",
+    "Klarere Hinweise auf den wahren Schuldigen geben, um die Geschichte spannender zu gestalten.",
+    "Entwickle das Motiv des wahren Schuldigen, um die Geschichte verständlicher zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 209.0
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 5,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 4.1,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 5,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, das ist ja verrückt!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu salopp und wenig originell. 'Alter' ist überstrapaziert.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Alle reden von den Mathearbeiten",
+     "kriterium": "straffheit",
+     "problem": "Die Information ist unnötig. Es ist klar, dass die Mathearbeiten das Thema sind.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Alle denken, Lina war das.",
+     "kriterium": "logik",
+     "problem": "Warum denken alle, Lina war es? Das wird nicht erklärt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Manchmal muss man jemanden testen",
+     "kriterium": "logik",
+     "problem": "Die Logik des Tests ist schwach. Warum ein Test mit einem USB-Stick?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Digga, das ist ja voll krass!",
+     "kriterium": "dialog",
+     "problem": "Wieder zu viel Slang, wirkt unnatürlich und wenig charakteristisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich hab gesehen, wie Can heute Morgen",
+     "kriterium": "logik",
+     "problem": "Lea's Anschuldigung ist unbegründet und wirkt wie eine billige Wendung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es löst das zentrale Problem nicht und bietet keine echte Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat die Mathearbeiten vorzeitig zugänglich gemacht, was zu Chaos und Verdächtigungen in der Schule führt.",
+    "wer_ist_verantwortlich": "Can hat den USB-Stick versteckt, um Lina zu testen. Es ist unklar, wer die Mathearbeiten zugänglich gemacht hat.",
+    "motiv": "Can wollte Lina testen, um sicherzustellen, dass sie fair bleibt.",
+    "wendung": "Can gesteht, den USB-Stick versteckt zu haben, um Lina zu testen.",
+    "offene_fragen": [
+     "Wer hat die Mathearbeiten zugänglich gemacht?",
+     "Warum hat Can den Test durchgeführt, anstatt Lina direkt zu sagen, dass er sie testen wollte?"
+    ]
+   },
+   "zusammenfassung": "Die Schüler sind in Aufruhr, weil jemand die Mathearbeiten vorzeitig zugänglich gemacht hat. Nex, Lea und Can versuchen herauszufinden, wer dahinter steckt, wobei Can gesteht, den USB-Stick versteckt zu haben, um Lina auf die Probe zu stellen. Am Ende stellt sich heraus, dass Can Lina testen wollte, und sie bestand den Test.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Alter, das ist ja verrückt!' durch einen prägnanteren, charakteristischen Kommentar von Nex.",
+    "Zeile 5: Füge eine Erklärung hinzu, warum Lina verdächtigt wird. Das könnte ein Gerücht oder eine Beobachtung sein.",
+    "Zeile 8: Überarbeite die Test-Szene. Erfinde eine plausiblere Methode, Lina zu testen, die nicht mit einem USB-Stick verbunden ist.",
+    "Zeile 11: Reduziere den Slang. Versuche, authentischere Dialoge zu schreiben, die den Charakteren entsprechen.",
+    "Zeile 17: Lass Lea's Verdacht auf Can durch eine konkrete Beobachtung begründen, die mehr als nur 'rumschleichen' ist.",
+    "Zeile 21: Ersetze das Outro durch ein Ende, das die Frage beantwortet, wer die Mathearbeiten zugänglich gemacht hat, oder zumindest einen Hinweis darauf gibt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 385.4
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 4.0,
+   "figuren": 6.0,
+   "konflikt": 5.5,
+   "dialog": 4.0,
+   "wendung": 4.0,
+   "ende": 4.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.46,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.83,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 7,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lina hat die Mathearbeit im Griff",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist zu neutral und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Nächstes Mal, Can, mach so einen Test ohne USB-Stick!",
+      "kriterium": "logik",
+      "problem": "Diese Zeile bricht den Ernst der Situation und lenkt vom eigentlichen Problem ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Ich hab gesehen, wie Can heute Morgen am Spind rumgeschlichen ist. Komplett verdächtig!",
+      "kriterium": "figuren",
+      "problem": "Lea handelt hier ohne Beweise und wirft Can unnötig in Verdacht.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina wird verdächtigt, Mathearbeiten vorzeitig bekannt gegeben zu haben.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat den USB-Stick genommen?",
+      "Wer hat die Mathearbeiten vorzeitig bekannt gegeben?"
+     ]
+    },
+    "zusammenfassung": "Lina wird verdächtigt, Mathearbeiten vorzeitig bekannt gegeben zu haben. Nex, Can und Lea versuchen, den wahren Schuldigen zu finden. Can gibt zu, den USB-Stick versteckt zu haben, um Lina zu testen.",
+    "anweisungen": [
+     "Stelle den Einstieg interessanter dar, um das Publikum von Anfang an zu fesseln.",
+     "Entferne oder überarbeite die Zeile in Zeile 10, um den Ernst der Situation zu bewahren.",
+     "Lasse Lea nicht ohne Beweise Verdächtigungen aussprechen, um ihre Figur glaubwürdiger zu gestalten.",
+     "Klarere Hinweise auf den wahren Schuldigen geben, um die Geschichte spannender zu gestalten.",
+     "Entwickle das Motiv des wahren Schuldigen, um die Geschichte verständlicher zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 209.0
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 2,
+     "wendung": 5,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 4.1,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 5,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Alter, das ist ja verrückt!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu salopp und wenig originell. 'Alter' ist überstrapaziert.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Alle reden von den Mathearbeiten",
+      "kriterium": "straffheit",
+      "problem": "Die Information ist unnötig. Es ist klar, dass die Mathearbeiten das Thema sind.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Alle denken, Lina war das.",
+      "kriterium": "logik",
+      "problem": "Warum denken alle, Lina war es? Das wird nicht erklärt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Manchmal muss man jemanden testen",
+      "kriterium": "logik",
+      "problem": "Die Logik des Tests ist schwach. Warum ein Test mit einem USB-Stick?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Digga, das ist ja voll krass!",
+      "kriterium": "dialog",
+      "problem": "Wieder zu viel Slang, wirkt unnatürlich und wenig charakteristisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich hab gesehen, wie Can heute Morgen",
+      "kriterium": "logik",
+      "problem": "Lea's Anschuldigung ist unbegründet und wirkt wie eine billige Wendung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es löst das zentrale Problem nicht und bietet keine echte Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jemand hat die Mathearbeiten vorzeitig zugänglich gemacht, was zu Chaos und Verdächtigungen in der Schule führt.",
+     "wer_ist_verantwortlich": "Can hat den USB-Stick versteckt, um Lina zu testen. Es ist unklar, wer die Mathearbeiten zugänglich gemacht hat.",
+     "motiv": "Can wollte Lina testen, um sicherzustellen, dass sie fair bleibt.",
+     "wendung": "Can gesteht, den USB-Stick versteckt zu haben, um Lina zu testen.",
+     "offene_fragen": [
+      "Wer hat die Mathearbeiten zugänglich gemacht?",
+      "Warum hat Can den Test durchgeführt, anstatt Lina direkt zu sagen, dass er sie testen wollte?"
+     ]
+    },
+    "zusammenfassung": "Die Schüler sind in Aufruhr, weil jemand die Mathearbeiten vorzeitig zugänglich gemacht hat. Nex, Lea und Can versuchen herauszufinden, wer dahinter steckt, wobei Can gesteht, den USB-Stick versteckt zu haben, um Lina auf die Probe zu stellen. Am Ende stellt sich heraus, dass Can Lina testen wollte, und sie bestand den Test.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Alter, das ist ja verrückt!' durch einen prägnanteren, charakteristischen Kommentar von Nex.",
+     "Zeile 5: Füge eine Erklärung hinzu, warum Lina verdächtigt wird. Das könnte ein Gerücht oder eine Beobachtung sein.",
+     "Zeile 8: Überarbeite die Test-Szene. Erfinde eine plausiblere Methode, Lina zu testen, die nicht mit einem USB-Stick verbunden ist.",
+     "Zeile 11: Reduziere den Slang. Versuche, authentischere Dialoge zu schreiben, die den Charakteren entsprechen.",
+     "Zeile 17: Lass Lea's Verdacht auf Can durch eine konkrete Beobachtung begründen, die mehr als nur 'rumschleichen' ist.",
+     "Zeile 21: Ersetze das Outro durch ein Ende, das die Frage beantwortet, wer die Mathearbeiten zugänglich gemacht hat, oder zumindest einen Hinweis darauf gibt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 385.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.83",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.1",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): Slang in 9 von 19 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 9 von 19 Zeilen – wirkt aufgesetzt"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lina hat die Mathearbeit im Griff",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist zu neutral und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Nächstes Mal, Can, mach so einen Test ohne USB-Stick!",
+    "kriterium": "logik",
+    "problem": "Diese Zeile bricht den Ernst der Situation und lenkt vom eigentlichen Problem ab.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Ich hab gesehen, wie Can heute Morgen am Spind rumgeschlichen ist. Komplett verdächtig!",
+    "kriterium": "figuren",
+    "problem": "Lea handelt hier ohne Beweise und wirft Can unnötig in Verdacht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Alter, das ist ja verrückt!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu salopp und wenig originell. 'Alter' ist überstrapaziert.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Alle reden von den Mathearbeiten",
+    "kriterium": "straffheit",
+    "problem": "Die Information ist unnötig. Es ist klar, dass die Mathearbeiten das Thema sind.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Alle denken, Lina war das.",
+    "kriterium": "logik",
+    "problem": "Warum denken alle, Lina war es? Das wird nicht erklärt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Manchmal muss man jemanden testen",
+    "kriterium": "logik",
+    "problem": "Die Logik des Tests ist schwach. Warum ein Test mit einem USB-Stick?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Digga, das ist ja voll krass!",
+    "kriterium": "dialog",
+    "problem": "Wieder zu viel Slang, wirkt unnatürlich und wenig charakteristisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich hab gesehen, wie Can heute Morgen",
+    "kriterium": "logik",
+    "problem": "Lea's Anschuldigung ist unbegründet und wirkt wie eine billige Wendung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es löst das zentrale Problem nicht und bietet keine echte Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jemand hat die Mathearbeiten vorzeitig zugänglich gemacht, was zu Chaos und Verdächtigungen in der Schule führt.",
+   "wer_ist_verantwortlich": "Can hat den USB-Stick versteckt, um Lina zu testen. Es ist unklar, wer die Mathearbeiten zugänglich gemacht hat.",
+   "motiv": "Can wollte Lina testen, um sicherzustellen, dass sie fair bleibt.",
+   "wendung": "Can gesteht, den USB-Stick versteckt zu haben, um Lina zu testen.",
+   "offene_fragen": [
+    "Wer hat die Mathearbeiten zugänglich gemacht?",
+    "Warum hat Can den Test durchgeführt, anstatt Lina direkt zu sagen, dass er sie testen wollte?"
+   ]
+  },
+  "zusammenfassung": "Die Schüler sind in Aufruhr, weil jemand die Mathearbeiten vorzeitig zugänglich gemacht hat. Nex, Lea und Can versuchen herauszufinden, wer dahinter steckt, wobei Can gesteht, den USB-Stick versteckt zu haben, um Lina auf die Probe zu stellen. Am Ende stellt sich heraus, dass Can Lina testen wollte, und sie bestand den Test.",
+  "anweisungen": [
+   "Stelle den Einstieg interessanter dar, um das Publikum von Anfang an zu fesseln.",
+   "Entferne oder überarbeite die Zeile in Zeile 10, um den Ernst der Situation zu bewahren.",
+   "Lasse Lea nicht ohne Beweise Verdächtigungen aussprechen, um ihre Figur glaubwürdiger zu gestalten.",
+   "Klarere Hinweise auf den wahren Schuldigen geben, um die Geschichte spannender zu gestalten.",
+   "Entwickle das Motiv des wahren Schuldigen, um die Geschichte verständlicher zu machen.",
+   "Zeile 2: Ersetze 'Alter, das ist ja verrückt!' durch einen prägnanteren, charakteristischen Kommentar von Nex.",
+   "Zeile 5: Füge eine Erklärung hinzu, warum Lina verdächtigt wird. Das könnte ein Gerücht oder eine Beobachtung sein.",
+   "Zeile 8: Überarbeite die Test-Szene. Erfinde eine plausiblere Methode, Lina zu testen, die nicht mit einem USB-Stick verbunden ist.",
+   "Zeile 11: Reduziere den Slang. Versuche, authentischere Dialoge zu schreiben, die den Charakteren entsprechen.",
+   "Zeile 17: Lass Lea's Verdacht auf Can durch eine konkrete Beobachtung begründen, die mehr als nur 'rumschleichen' ist.",
+   "Zeile 21: Ersetze das Outro durch ein Ende, das die Frage beantwortet, wer die Mathearbeiten zugänglich gemacht hat, oder zumindest einen Hinweis darauf gibt."
+  ]
+ },
+ "werkstatt_lauf": "34"
+}

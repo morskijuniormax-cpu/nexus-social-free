@@ -1,0 +1,622 @@
+{
+ "saetze": [
+  "Ich hab nachts 'ne geheime Tür in der Schule gefunden!",
+  "Alter, das ist ja der Hammer! Zeig mal!",
+  "Oh mein Gott, Nex, das ist ja so krass! Ich muss das sehen!",
+  "Digga, das klingt ja wild.",
+  "Kommt, wir gucken uns das an! Kiki, bist du dabei?",
+  "Klar, warum nicht.",
+  "Hier sollte die Tür sein, oder?",
+  "Ja, genau hier.",
+  "Lea, du warst heute Morgen schon mal hier.",
+  "Was? Nein, war ich nicht!",
+  "Du wusstest von der Tür? Warum hast du das nicht früher gesagt?",
+  "Ich dachte, du willst sie mir wegnehmen. Immer bist du der Held!",
+  "Bruder, das stimmt nicht. Wir sind doch Freunde.",
+  "Nex, du hast doch immer die coolsten Geschichten. Diesmal wollte ich mal im Mittelpunkt stehen.",
+  "Digga, das ist doch kein Wettbewerb! Wir sind ein Team!",
+  "Okay, okay. Aber wenn wir die Tür nicht finden, gibt's kein Abenteuer.",
+  "Es tut mir leid, Nex. Ich wollte nicht, dass es so kommt.",
+  "Und was machen wir jetzt? Die Tür ist weg.",
+  "Vielleicht gibt es noch andere Geheimnisse in der Schule.",
+  "Meinst du, es gibt noch mehr Türen?",
+  "Oder etwas anderes? Lass uns zusammen nachschauen!",
+  "Aber erst, wenn ihr euch wieder vertragt.",
+  "Nex, ich verspreche, ich halte mich diesmal zurück.",
+  "Okay, okay. Aber nur, wenn du mir alles erzählst, was du weißt.",
+  "Deal. Und ich halte euch beiden den Rücken frei.",
+  "Das wird das beste Abenteuer ever!",
+  "Wallah, ich kann's kaum erwarten!",
+  "Okay, Leute, beruhigt euch. Die Tür ist weg. Und wir finden sie wieder.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "kiki",
+  "nex",
+  "lea",
+  "kiki",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "traurig",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Tür",
+  "Schule",
+  "Geheimnis",
+  "Streit",
+  "Freundschaft",
+  "Wahrheit",
+  "Kiki",
+  "Nex"
+ ],
+ "hashtags": [
+  "#geheimnis",
+  "#freundschaft",
+  "#schule",
+  "#abenteuer",
+  "#nexus",
+  "#tür",
+  "#wahrheit",
+  "#spannung"
+ ],
+ "titel": "Wer hat die Tür geklaut?",
+ "stimmung": "lustig",
+ "beschreibung": "Nex entdeckt eine geheime Tür in der Schule, doch als er sie mit Lea und Kiki suchen will, ist sie plötzlich verschwunden. Wer hat sie entfernt und warum?",
+ "pruef_fehler": [],
+ "woerter": 253,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "lea"
+ ],
+ "idee": "Linas neuer Kumpel behauptet, er habe nachts eine geheime Tür in der Schule entdeckt – doch als sie gemeinsam nachschauen, findet Linas bester Freund Beweise, dass die Tür schon seit Tagen verschwunden ist.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Lea hat die Tür selbst entfernt, weil sie dachte, Nex würde sie ihr wegnehmen. Sie wollte die Aufmerksamkeit für sich allein haben.\nMOTIVE: Nex will das Geheimnis lösen und ist neugierig, Kiki will die Wahrheit herausfinden und hat keine Lust auf Lügen, Lea will im Mittelpunkt stehen und hat Angst, zurückgesetzt zu werden.\nHOOK: \"Ich hab nachts 'ne geheime Tür in der Schule gefunden!\"\nKONFLIKT: Nex und Lea wollen beide das Geheimnis für sich beanspruchen, Nex riskiert, seine Freundschaft zu Lea zu verlieren.\nHINWEISE: Lea sagt: \"Ich weiß schon lange von der Tür.\" Kiki bemerkt: \"Du bist heute Morgen schon mal hier gewesen, Lea.\"\nFALSCHE_FAEHRTE: Man denkt zuerst, Linas neuer Kumpel hat die Tür entfernt, weil er sie für sich allein haben wollte.\nESKALATION: Die beiden Freunde streiten sich, und die ganze Klasse wird in die Suche eingebunden.\nWENDUNG: Kiki findet heraus, dass Lea die Tür entfernt hat.\nAUFLOESUNG: \"Ich dachte, du willst sie mir wegnehmen. Immer bist du der Held!\" (Lea)\nENDE: Nex und Lea versöhnen sich und beschließen, gemeinsam nach neuen Abenteuern zu suchen.\nSTIMMUNG: lustig|spannung\nORTE: schulhof|klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1446.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 142.1,
+  "plan_s": 276.5,
+  "dialog_s": 419.1,
+  "lektorat_s": 353.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "e9151b6154",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Ich dachte, du willst sie mir wegnehmen.",
+     "kriterium": "dialog",
+     "problem": "Leas Dialog wirkt unnatürlich und passt nicht zu ihrem Charakter.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Es tut mir leid, Nex.",
+     "kriterium": "konflikt",
+     "problem": "Leas Konfliktlösung erscheint zu schnell und einfach.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 28,
+     "zitat": "Okay, Leute, beruhigt euch.",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet abrupt und ohne eine klare Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde haben eine geheime Tür in der Schule entdeckt.",
+    "wer_ist_verantwortlich": "Lea",
+    "motiv": "Eifersucht auf Nex",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Freunde Nex, Kiki und Lea entdecken eine geheime Tür in der Schule. Lea hat die Tür bereits vorher entdeckt, aber aus Eifersucht nichts gesagt. Nex und Kiki sind enttäuscht von Lea, doch sie versöhnen sich und beschließen gemeinsam weitere Geheimnisse in der Schule zu suchen.",
+   "anweisungen": [
+    "In Zeile 12: Lea sollte ihre Eifersucht auf eine andere Weise ausdrücken, die besser zu ihrem Charakter passt.",
+    "In Zeile 17: Die Konfliktlösung sollte langsamer und natürlicher sein, um die Geschichte glaubwürdiger zu machen.",
+    "In Zeile 28: Füge eine klare Pointe hinzu, die die Geschichte abschließt und den Zuschauer zum Nachdenken anregt.",
+    "Entwickle die Charaktere weiter, um sie glaubwürdiger und interessanter zu machen.",
+    "Füge mehr Konflikte und Wendungen hinzu, um die Geschichte spannender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 366.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Ich hab nachts 'ne geheime Tür",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist generisch und wenig aufregend. 'Geheime Tür' ist ein Klischee.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ich muss das sehen!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist oft überflüssig und wiederholt die Emotionen. Lea's Aussage ist klischeehaft.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Du wusstest von der Tür?",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt ist abrupt und wenig nuanciert. Lea's Begründung wirkt schwach und unglaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Diesmal wollte ich mal im Mittelpunkt stehen.",
+     "kriterium": "figuren",
+     "problem": "Lea's Motivation ist banal und reduziert sie auf eine stereotype Figur. Es fehlt an Tiefe.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Es tut mir leid, Nex.",
+     "kriterium": "ende",
+     "problem": "Die Versöhnung ist zu schnell und ohne echte Konsequenzen. Der Konflikt wird nicht wirklich gelöst.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Wallah, ich kann’s kaum erwarten!",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und unpassend für den Kontext. Es wirkt wie ein Versuch, Slang zu erzwingen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine geheime Tür in der Schule verschwindet.",
+    "wer_ist_verantwortlich": "Lea wusste von der Tür und hat es nicht gesagt.",
+    "motiv": "Lea wollte im Mittelpunkt stehen und der Held sein.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wo ist die Tür hin?",
+     "Was ist hinter der Tür?",
+     "Welche anderen Geheimnisse gibt es in der Schule?"
+    ]
+   },
+   "zusammenfassung": "Eine Gruppe von Freunden entdeckt eine geheime Tür in ihrer Schule. Ein Streit entsteht, als sich herausstellt, dass Lea von der Tür wusste und es nicht gesagt hat, weil sie im Mittelpunkt stehen wollte. Nachdem sie sich versöhnt haben, suchen sie gemeinsam nach weiteren Geheimnissen in der Schule.",
+   "anweisungen": [
+    "Zeile 1: Überarbeite den Einstieg, um Neugier zu wecken. Statt 'geheime Tür' könnte man einen Hinweis auf etwas Ungewöhnliches geben, das Nex entdeckt hat.",
+    "Zeile 14: Gib Lea eine tiefere Motivation. Warum fühlt sie sich übergangen? Was ist ihre Beziehung zu Nex?",
+    "Zeile 11-13: Entwickle den Konflikt weiter. Lass Lea's Verhalten Konsequenzen haben. Nex sollte nicht so schnell verzeihen.",
+    "Zeile 17: Zeige, wie die Versöhnung aussieht. Ein Gespräch, eine Geste – etwas, das ihre Freundschaft stärkt.",
+    "Zeile 27: Entferne 'Wallah'. Der Dialog sollte authentisch klingen, ohne Slang zu erzwingen.",
+    "Zeile 28: Füge eine konkrete Andeutung auf das nächste Abenteuer hinzu, um die Zuschauer zu motivieren, weiterzuschauen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 549.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 6.0,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 3.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.82,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.0,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 12,
+      "zitat": "Ich dachte, du willst sie mir wegnehmen.",
+      "kriterium": "dialog",
+      "problem": "Leas Dialog wirkt unnatürlich und passt nicht zu ihrem Charakter.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Es tut mir leid, Nex.",
+      "kriterium": "konflikt",
+      "problem": "Leas Konfliktlösung erscheint zu schnell und einfach.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 28,
+      "zitat": "Okay, Leute, beruhigt euch.",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet abrupt und ohne eine klare Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde haben eine geheime Tür in der Schule entdeckt.",
+     "wer_ist_verantwortlich": "Lea",
+     "motiv": "Eifersucht auf Nex",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Die Freunde Nex, Kiki und Lea entdecken eine geheime Tür in der Schule. Lea hat die Tür bereits vorher entdeckt, aber aus Eifersucht nichts gesagt. Nex und Kiki sind enttäuscht von Lea, doch sie versöhnen sich und beschließen gemeinsam weitere Geheimnisse in der Schule zu suchen.",
+    "anweisungen": [
+     "In Zeile 12: Lea sollte ihre Eifersucht auf eine andere Weise ausdrücken, die besser zu ihrem Charakter passt.",
+     "In Zeile 17: Die Konfliktlösung sollte langsamer und natürlicher sein, um die Geschichte glaubwürdiger zu machen.",
+     "In Zeile 28: Füge eine klare Pointe hinzu, die die Geschichte abschließt und den Zuschauer zum Nachdenken anregt.",
+     "Entwickle die Charaktere weiter, um sie glaubwürdiger und interessanter zu machen.",
+     "Füge mehr Konflikte und Wendungen hinzu, um die Geschichte spannender zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 366.1
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Ich hab nachts 'ne geheime Tür",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist generisch und wenig aufregend. 'Geheime Tür' ist ein Klischee.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Ich muss das sehen!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist oft überflüssig und wiederholt die Emotionen. Lea's Aussage ist klischeehaft.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Du wusstest von der Tür?",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt ist abrupt und wenig nuanciert. Lea's Begründung wirkt schwach und unglaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Diesmal wollte ich mal im Mittelpunkt stehen.",
+      "kriterium": "figuren",
+      "problem": "Lea's Motivation ist banal und reduziert sie auf eine stereotype Figur. Es fehlt an Tiefe.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Es tut mir leid, Nex.",
+      "kriterium": "ende",
+      "problem": "Die Versöhnung ist zu schnell und ohne echte Konsequenzen. Der Konflikt wird nicht wirklich gelöst.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Wallah, ich kann’s kaum erwarten!",
+      "kriterium": "dialog",
+      "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und unpassend für den Kontext. Es wirkt wie ein Versuch, Slang zu erzwingen.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Eine geheime Tür in der Schule verschwindet.",
+     "wer_ist_verantwortlich": "Lea wusste von der Tür und hat es nicht gesagt.",
+     "motiv": "Lea wollte im Mittelpunkt stehen und der Held sein.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wo ist die Tür hin?",
+      "Was ist hinter der Tür?",
+      "Welche anderen Geheimnisse gibt es in der Schule?"
+     ]
+    },
+    "zusammenfassung": "Eine Gruppe von Freunden entdeckt eine geheime Tür in ihrer Schule. Ein Streit entsteht, als sich herausstellt, dass Lea von der Tür wusste und es nicht gesagt hat, weil sie im Mittelpunkt stehen wollte. Nachdem sie sich versöhnt haben, suchen sie gemeinsam nach weiteren Geheimnissen in der Schule.",
+    "anweisungen": [
+     "Zeile 1: Überarbeite den Einstieg, um Neugier zu wecken. Statt 'geheime Tür' könnte man einen Hinweis auf etwas Ungewöhnliches geben, das Nex entdeckt hat.",
+     "Zeile 14: Gib Lea eine tiefere Motivation. Warum fühlt sie sich übergangen? Was ist ihre Beziehung zu Nex?",
+     "Zeile 11-13: Entwickle den Konflikt weiter. Lass Lea's Verhalten Konsequenzen haben. Nex sollte nicht so schnell verzeihen.",
+     "Zeile 17: Zeige, wie die Versöhnung aussieht. Ein Gespräch, eine Geste – etwas, das ihre Freundschaft stärkt.",
+     "Zeile 27: Entferne 'Wallah'. Der Dialog sollte authentisch klingen, ohne Slang zu erzwingen.",
+     "Zeile 28: Füge eine konkrete Andeutung auf das nächste Abenteuer hinzu, um die Zuschauer zu motivieren, weiterzuschauen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 549.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.0",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.63"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 12,
+    "zitat": "Ich dachte, du willst sie mir wegnehmen.",
+    "kriterium": "dialog",
+    "problem": "Leas Dialog wirkt unnatürlich und passt nicht zu ihrem Charakter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Es tut mir leid, Nex.",
+    "kriterium": "konflikt",
+    "problem": "Leas Konfliktlösung erscheint zu schnell und einfach.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 28,
+    "zitat": "Okay, Leute, beruhigt euch.",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet abrupt und ohne eine klare Pointe.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Ich hab nachts 'ne geheime Tür",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist generisch und wenig aufregend. 'Geheime Tür' ist ein Klischee.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Ich muss das sehen!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist oft überflüssig und wiederholt die Emotionen. Lea's Aussage ist klischeehaft.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Du wusstest von der Tür?",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt ist abrupt und wenig nuanciert. Lea's Begründung wirkt schwach und unglaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Diesmal wollte ich mal im Mittelpunkt stehen.",
+    "kriterium": "figuren",
+    "problem": "Lea's Motivation ist banal und reduziert sie auf eine stereotype Figur. Es fehlt an Tiefe.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Es tut mir leid, Nex.",
+    "kriterium": "ende",
+    "problem": "Die Versöhnung ist zu schnell und ohne echte Konsequenzen. Der Konflikt wird nicht wirklich gelöst.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Wallah, ich kann’s kaum erwarten!",
+    "kriterium": "dialog",
+    "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und unpassend für den Kontext. Es wirkt wie ein Versuch, Slang zu erzwingen.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Eine geheime Tür in der Schule verschwindet.",
+   "wer_ist_verantwortlich": "Lea wusste von der Tür und hat es nicht gesagt.",
+   "motiv": "Lea wollte im Mittelpunkt stehen und der Held sein.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wo ist die Tür hin?",
+    "Was ist hinter der Tür?",
+    "Welche anderen Geheimnisse gibt es in der Schule?"
+   ]
+  },
+  "zusammenfassung": "Eine Gruppe von Freunden entdeckt eine geheime Tür in ihrer Schule. Ein Streit entsteht, als sich herausstellt, dass Lea von der Tür wusste und es nicht gesagt hat, weil sie im Mittelpunkt stehen wollte. Nachdem sie sich versöhnt haben, suchen sie gemeinsam nach weiteren Geheimnissen in der Schule.",
+  "anweisungen": [
+   "In Zeile 12: Lea sollte ihre Eifersucht auf eine andere Weise ausdrücken, die besser zu ihrem Charakter passt.",
+   "In Zeile 17: Die Konfliktlösung sollte langsamer und natürlicher sein, um die Geschichte glaubwürdiger zu machen.",
+   "In Zeile 28: Füge eine klare Pointe hinzu, die die Geschichte abschließt und den Zuschauer zum Nachdenken anregt.",
+   "Entwickle die Charaktere weiter, um sie glaubwürdiger und interessanter zu machen.",
+   "Füge mehr Konflikte und Wendungen hinzu, um die Geschichte spannender zu gestalten.",
+   "Zeile 1: Überarbeite den Einstieg, um Neugier zu wecken. Statt 'geheime Tür' könnte man einen Hinweis auf etwas Ungewöhnliches geben, das Nex entdeckt hat.",
+   "Zeile 14: Gib Lea eine tiefere Motivation. Warum fühlt sie sich übergangen? Was ist ihre Beziehung zu Nex?",
+   "Zeile 11-13: Entwickle den Konflikt weiter. Lass Lea's Verhalten Konsequenzen haben. Nex sollte nicht so schnell verzeihen.",
+   "Zeile 17: Zeige, wie die Versöhnung aussieht. Ein Gespräch, eine Geste – etwas, das ihre Freundschaft stärkt.",
+   "Zeile 27: Entferne 'Wallah'. Der Dialog sollte authentisch klingen, ohne Slang zu erzwingen.",
+   "Zeile 28: Füge eine konkrete Andeutung auf das nächste Abenteuer hinzu, um die Zuschauer zu motivieren, weiterzuschauen."
+  ]
+ },
+ "werkstatt_lauf": "34"
+}

@@ -1,0 +1,696 @@
+{
+ "saetze": [
+  "Jemand hackt meine Hausaufgaben – und macht mich zur Lieblingsschülerin.",
+  "Ehrlich jetzt? Jemand hat deine Aufgaben auf den Server geladen?",
+  "Wild! Lina, du bist jetzt die Lieblingsschülerin von Frau Meier. Was geht ab?",
+  "Vielleicht ein Technikfehler?",
+  "Ich mein ja nur, ich war’s nicht.",
+  "Leute, ich hab gehört, Lina hat die Aufgaben von jemand anderem abgeguckt.",
+  "Nein, Lina, ich war’s nicht. Warum denkst du das?",
+  "Das ist nicht fair. Ich versuche nur, dir zu helfen.",
+  "Leute, das wird immer krasser! Erst die Hausaufgaben, jetzt der Streit.",
+  "Aber alle reden darüber! Das ist doch krass.",
+  "Lina, bitte beruhige dich. Wir finden heraus, wer es war.",
+  "Lina, das ist nicht wahr. Ich schwöre es.",
+  "Lina, bitte. Ich war’s nicht. Wir müssen zusammenhalten.",
+  "Okay, dann lass uns zusammen nach Beweisen suchen.",
+  "Okay, das ist ja wie in einem Krimi! Ich helfe euch!",
+  "Ja, danke, Lea. Wir melden uns, wenn wir Hilfe brauchen.",
+  "Und? Wärt ihr auch so ehrlich wie Lina? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "lea",
+  "mia",
+  "mia",
+  "lea",
+  "mia",
+  "mia",
+  "lea",
+  "lea",
+  "mia",
+  "mia",
+  "mia",
+  "mia",
+  "lea",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Hausaufgaben",
+  "Hacker",
+  "Auslandsjahr",
+  "Verrat",
+  "Ehrlichkeit",
+  "Bruder",
+  "Rache",
+  "Lieblingsschülerin"
+ ],
+ "hashtags": [
+  "#Rache",
+  "#Geheimnis",
+  "#Ehrlichkeit",
+  "#Schule",
+  "#Familie",
+  "#NEXUS"
+ ],
+ "titel": "Geheimnisvolle Hausaufgaben-Hackerin",
+ "stimmung": "spannung",
+ "beschreibung": "Lina entdeckt, dass jemand ihre Hausaufgaben hochlädt, um sie beliebt zu machen. Doch die Rache geht nach hinten los, als sie herausfindet, dass es ihr kleiner Bruder war.",
+ "pruef_fehler": [
+  "zu kurz: 161 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 161,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Lina entdeckt, dass jemand heimlich ihre Hausaufgaben in den Schulserver hochlädt, um sie bei der Lehrerin beliebt zu machen, doch die Rache geht nach hinten los, als sich herausstellt, dass es ihr kleiner Bruder war.",
+ "kategorie": "Rache",
+ "plan": "**WAHRHEIT:** Linas kleiner Bruder Max hat heimlich ihre Hausaufgaben hochgeladen, weil er dachte, sie würde sonst sitzenbleiben und nicht zum Auslandsjahr gehen können. Er wollte sie schützen.\n\n**MOTIVE:**\n- **Lina:** Will herausfinden, wer sie verrät, und sich rächen. Verbirgt ihre Angst vor dem Sitzenbleiben.\n- **Mia:** Will die Wahrheit herausfinden, um Lina zu helfen. Verbirgt ihre eigene Angst, dass sie die Nächste sein könnte.\n- **Lea:** Will den Klatsch verbreiten und ist bereit, jeden zu verraten. Verbirgt ihre Bewunderung für Lina.\n\n**HOOK:** \"Jemand hackt meine Hausaufgaben – und macht mich zur Lieblingsschülerin.\"\n\n**KONFLIKT:** Lina will den Verräter entlarven, um ihre Ehre zu retten. Persönlich steht ihr Auslandsjahr auf dem Spiel.\n\n**HINWEISE:**\n1. Lina: \"Nur ich und Max kennen das Passwort...\"\n2. Max: \"Ich will nicht, dass du wegen mir Probleme bekommst.\"\n\n**FALSCHE_FAEHRTE:** Lina verdächtigt zunächst Mia, weil sie immer alles beobachtet und Lina kürzlich einen Streit mit ihr hatte.\n\n**ESKALATION:** Lina stellt Mia zur Rede, die sich weigert, etwas zu sagen. Lea verbreitet das Gerücht, dass Lina die Hausaufgaben von jemand anderem kopiert hat.\n\n**WENDUNG:** Max gesteht, dass er die Hausaufgaben hochgeladen hat, um Lina zu schützen.\n\n**AUFLOESUNG:** Max: \"Ich wollte nicht, dass du sitzenbleibst. Ich dachte, du würdest sonst nicht zum Auslandsjahr gehen können.\"\n\n**ENDE:** Lina entscheidet sich, Max nicht zu verraten, sondern mit der Lehrerin zu reden und die Wahrheit zu sagen. Die Lehrerin ist beeindruckt von Linas Ehrlichkeit und erlaubt ihr, die fehlenden Aufgaben nachzureichen.\n\n**STIMMUNG:** drama|spannung\n\n**ORTE:** klassenzimmer|wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1706.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 136.1,
+  "plan_s": 334.4,
+  "dialog_s": 476.7,
+  "lektorat_s": 452.1,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "03bd8fea59",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“"
+   ],
+   "code_fehler": [
+    "zu kurz: 161 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich war s“, „war s nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Ich war’s nicht.",
+     "kriterium": "dialog",
+     "problem": "Mia beteuert ihre Unschuld, aber es gibt keine Beweise oder Indizien, die ihre Aussage stützen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Aber alle reden darüber! Das ist doch krass.",
+     "kriterium": "logik",
+     "problem": "Lea übertreibt maßlos und lenkt von der eigentlichen Suche nach dem Verantwortlichen ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Lina, bitte. Ich war’s nicht. Wir müssen zusammenhalten.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Lina und Mia wird nicht ausreichend entwickelt und gelöst.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Linas Hausaufgaben wurden ohne ihr Wissen auf den Server geladen, was sie zur Lieblingsschülerin macht.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Linas Hausaufgaben auf den Server geladen? Warum wurde es getan?"
+    ]
+   },
+   "zusammenfassung": "Lina entdeckt, dass jemand ihre Hausaufgaben auf den Server geladen hat, was sie zur Lieblingsschülerin macht. Mia und Lea helfen ihr, den Verantwortlichen zu finden, während Mia beteuert, es nicht gewesen zu sein.",
+   "anweisungen": [
+    "Entwickle den Konflikt zwischen Lina und Mia weiter, um die Spannung aufrechtzuerhalten.",
+    "Füge mehr Indizien oder Beweise ein, um Mias Beteuerungen zu stützen oder zu widerlegen.",
+    "Reduziere Leas übertriebene Reaktionen, um die Geschichte fokussierter zu halten.",
+    "Kläre das Motiv des Verantwortlichen und füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+    "Entwickle die Figuren weiter, um ihre Entscheidungen und Handlungen nachvollziehbarer zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 295.1
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 3.68,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“"
+   ],
+   "code_fehler": [
+    "zu kurz: 161 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich war s“, „war s nicht“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Jemand hackt meine Hausaufgaben",
+     "Kriterium": "hook",
+     "Problem": "Die Eröffnung ist zu passiv und wenig aufregend. 'Jemand hackt...' ist nicht packend.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Wild! Lina, du bist jetzt die Lieblingsschülerin",
+     "Kriterium": "dialog",
+     "Problem": "Leas Reaktion ist übertrieben und unglaubwürdig. 'Wild!' passt nicht zum Kontext.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ich mein ja nur, ich war’s nicht.",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholungen und umständliche Formulierungen. Der Dialog wirkt unnatürlich.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Das ist nicht fair. Ich versuche nur, dir zu helfen.",
+     "Kriterium": "figuren",
+     "Problem": "Mias Verteidigung wirkt passiv und wenig überzeugend. Sie reagiert zu defensiv.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Aber alle reden darüber! Das ist doch krass.",
+     "Kriterium": "dialog",
+     "Problem": "Leas Kommentar ist Klischeehaft und trägt nicht zur Handlung bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Lina, bitte beruhige dich. Wir finden heraus, wer es war.",
+     "Kriterium": "dialog",
+     "Problem": "Mia's Ratschlag ist banal und wenig hilfreich.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Lina, bitte. Ich war’s nicht. Wir müssen zusammenhalten.",
+     "Kriterium": "straffheit",
+     "Problem": "Wiederholung von Mias Aussage. Die Zeile fügt nichts Neues hinzu.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Okay, das ist ja wie in einem Krimi! Ich helfe euch!",
+     "Kriterium": "dialog",
+     "Problem": "Leas Kommentar ist unpassend und trivialisiert die Situation.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und? Wärt ihr auch so ehrlich wie Lina?",
+     "Kriterium": "ende",
+     "Problem": "Die Frage ist generisch und nicht an die Handlung gebunden. Es fehlt eine echte Pointe.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand hat Linas Hausaufgaben auf den Server geladen.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Hausaufgaben hochgeladen?",
+     "Warum wurde Lina zur Lieblingsschülerin?",
+     "Warum wird Mia verdächtigt?"
+    ]
+   },
+   "zusammenfassung": "Jemand hackt Linas Hausaufgaben und lädt sie auf den Server hoch, wodurch sie zur Lieblingsschülerin von Frau Meier wird. Mia wird fälschlicherweise verdächtigt, die Hausaufgaben gestohlen zu haben, und verteidigt sich vehement. Lea schürt Gerüchte und die drei Mädchen suchen gemeinsam nach dem wahren Schuldigen.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die Eröffnung durch eine packendere Szene, die direkt in die Handlung eintaucht (z.B. Lina entdeckt, dass ihre Hausaufgaben online sind).",
+    "Zeile 3: Überarbeite Leas Reaktion, um sie glaubwürdiger und witziger zu gestalten. Vermeide Klischees wie 'Wild!'",
+    "Zeile 5-13: Reduziere die Wiederholungen in Mias Verteidigung. Lass sie aktiver reagieren und Beweise sammeln.",
+    "Zeile 15: Entferne Leas Kommentar über den Krimi. Konzentriere dich auf die Handlung.",
+    "Zeile 17: Formuliere eine Frage, die sich direkt auf die Handlung bezieht und zum Nachdenken anregt (z.B. 'Hättest du Lina vertraut, obwohl alle Beweise gegen sie sprechen?')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 451.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.38,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“"
+    ],
+    "code_fehler": [
+     "zu kurz: 161 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich war s“, „war s nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Ich war’s nicht.",
+      "kriterium": "dialog",
+      "problem": "Mia beteuert ihre Unschuld, aber es gibt keine Beweise oder Indizien, die ihre Aussage stützen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Aber alle reden darüber! Das ist doch krass.",
+      "kriterium": "logik",
+      "problem": "Lea übertreibt maßlos und lenkt von der eigentlichen Suche nach dem Verantwortlichen ab.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Lina, bitte. Ich war’s nicht. Wir müssen zusammenhalten.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Lina und Mia wird nicht ausreichend entwickelt und gelöst.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Linas Hausaufgaben wurden ohne ihr Wissen auf den Server geladen, was sie zur Lieblingsschülerin macht.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Linas Hausaufgaben auf den Server geladen? Warum wurde es getan?"
+     ]
+    },
+    "zusammenfassung": "Lina entdeckt, dass jemand ihre Hausaufgaben auf den Server geladen hat, was sie zur Lieblingsschülerin macht. Mia und Lea helfen ihr, den Verantwortlichen zu finden, während Mia beteuert, es nicht gewesen zu sein.",
+    "anweisungen": [
+     "Entwickle den Konflikt zwischen Lina und Mia weiter, um die Spannung aufrechtzuerhalten.",
+     "Füge mehr Indizien oder Beweise ein, um Mias Beteuerungen zu stützen oder zu widerlegen.",
+     "Reduziere Leas übertriebene Reaktionen, um die Geschichte fokussierter zu halten.",
+     "Kläre das Motiv des Verantwortlichen und füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+     "Entwickle die Figuren weiter, um ihre Entscheidungen und Handlungen nachvollziehbarer zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 295.1
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 3.68,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“"
+    ],
+    "code_fehler": [
+     "zu kurz: 161 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich war s“, „war s nicht“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Jemand hackt meine Hausaufgaben",
+      "Kriterium": "hook",
+      "Problem": "Die Eröffnung ist zu passiv und wenig aufregend. 'Jemand hackt...' ist nicht packend.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Wild! Lina, du bist jetzt die Lieblingsschülerin",
+      "Kriterium": "dialog",
+      "Problem": "Leas Reaktion ist übertrieben und unglaubwürdig. 'Wild!' passt nicht zum Kontext.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Ich mein ja nur, ich war’s nicht.",
+      "Kriterium": "dialog",
+      "Problem": "Wiederholungen und umständliche Formulierungen. Der Dialog wirkt unnatürlich.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Das ist nicht fair. Ich versuche nur, dir zu helfen.",
+      "Kriterium": "figuren",
+      "Problem": "Mias Verteidigung wirkt passiv und wenig überzeugend. Sie reagiert zu defensiv.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Aber alle reden darüber! Das ist doch krass.",
+      "Kriterium": "dialog",
+      "Problem": "Leas Kommentar ist Klischeehaft und trägt nicht zur Handlung bei.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Lina, bitte beruhige dich. Wir finden heraus, wer es war.",
+      "Kriterium": "dialog",
+      "Problem": "Mia's Ratschlag ist banal und wenig hilfreich.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Lina, bitte. Ich war’s nicht. Wir müssen zusammenhalten.",
+      "Kriterium": "straffheit",
+      "Problem": "Wiederholung von Mias Aussage. Die Zeile fügt nichts Neues hinzu.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Okay, das ist ja wie in einem Krimi! Ich helfe euch!",
+      "Kriterium": "dialog",
+      "Problem": "Leas Kommentar ist unpassend und trivialisiert die Situation.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Und? Wärt ihr auch so ehrlich wie Lina?",
+      "Kriterium": "ende",
+      "Problem": "Die Frage ist generisch und nicht an die Handlung gebunden. Es fehlt eine echte Pointe.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jemand hat Linas Hausaufgaben auf den Server geladen.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Hausaufgaben hochgeladen?",
+      "Warum wurde Lina zur Lieblingsschülerin?",
+      "Warum wird Mia verdächtigt?"
+     ]
+    },
+    "zusammenfassung": "Jemand hackt Linas Hausaufgaben und lädt sie auf den Server hoch, wodurch sie zur Lieblingsschülerin von Frau Meier wird. Mia wird fälschlicherweise verdächtigt, die Hausaufgaben gestohlen zu haben, und verteidigt sich vehement. Lea schürt Gerüchte und die drei Mädchen suchen gemeinsam nach dem wahren Schuldigen.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die Eröffnung durch eine packendere Szene, die direkt in die Handlung eintaucht (z.B. Lina entdeckt, dass ihre Hausaufgaben online sind).",
+     "Zeile 3: Überarbeite Leas Reaktion, um sie glaubwürdiger und witziger zu gestalten. Vermeide Klischees wie 'Wild!'",
+     "Zeile 5-13: Reduziere die Wiederholungen in Mias Verteidigung. Lass sie aktiver reagieren und Beweise sammeln.",
+     "Zeile 15: Entferne Leas Kommentar über den Krimi. Konzentriere dich auf die Handlung.",
+     "Zeile 17: Formuliere eine Frage, die sich direkt auf die Handlung bezieht und zum Nachdenken anregt (z.B. 'Hättest du Lina vertraut, obwohl alle Beweise gegen sie sprechen?')."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 451.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.68",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich war s“, „war s nicht“"
+  ],
+  "code_fehler": [
+   "zu kurz: 161 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich war s“, „war s nicht“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Ich war’s nicht.",
+    "kriterium": "dialog",
+    "problem": "Mia beteuert ihre Unschuld, aber es gibt keine Beweise oder Indizien, die ihre Aussage stützen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Aber alle reden darüber! Das ist doch krass.",
+    "kriterium": "logik",
+    "problem": "Lea übertreibt maßlos und lenkt von der eigentlichen Suche nach dem Verantwortlichen ab.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Lina, bitte. Ich war’s nicht. Wir müssen zusammenhalten.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Lina und Mia wird nicht ausreichend entwickelt und gelöst.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Jemand hackt meine Hausaufgaben",
+    "Kriterium": "hook",
+    "Problem": "Die Eröffnung ist zu passiv und wenig aufregend. 'Jemand hackt...' ist nicht packend.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Wild! Lina, du bist jetzt die Lieblingsschülerin",
+    "Kriterium": "dialog",
+    "Problem": "Leas Reaktion ist übertrieben und unglaubwürdig. 'Wild!' passt nicht zum Kontext.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Ich mein ja nur, ich war’s nicht.",
+    "Kriterium": "dialog",
+    "Problem": "Wiederholungen und umständliche Formulierungen. Der Dialog wirkt unnatürlich.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Das ist nicht fair. Ich versuche nur, dir zu helfen.",
+    "Kriterium": "figuren",
+    "Problem": "Mias Verteidigung wirkt passiv und wenig überzeugend. Sie reagiert zu defensiv.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Aber alle reden darüber! Das ist doch krass.",
+    "Kriterium": "dialog",
+    "Problem": "Leas Kommentar ist Klischeehaft und trägt nicht zur Handlung bei.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Lina, bitte beruhige dich. Wir finden heraus, wer es war.",
+    "Kriterium": "dialog",
+    "Problem": "Mia's Ratschlag ist banal und wenig hilfreich.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Lina, bitte. Ich war’s nicht. Wir müssen zusammenhalten.",
+    "Kriterium": "straffheit",
+    "Problem": "Wiederholung von Mias Aussage. Die Zeile fügt nichts Neues hinzu.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Okay, das ist ja wie in einem Krimi! Ich helfe euch!",
+    "Kriterium": "dialog",
+    "Problem": "Leas Kommentar ist unpassend und trivialisiert die Situation.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Und? Wärt ihr auch so ehrlich wie Lina?",
+    "Kriterium": "ende",
+    "Problem": "Die Frage ist generisch und nicht an die Handlung gebunden. Es fehlt eine echte Pointe.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jemand hat Linas Hausaufgaben auf den Server geladen.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat die Hausaufgaben hochgeladen?",
+    "Warum wurde Lina zur Lieblingsschülerin?",
+    "Warum wird Mia verdächtigt?"
+   ]
+  },
+  "zusammenfassung": "Jemand hackt Linas Hausaufgaben und lädt sie auf den Server hoch, wodurch sie zur Lieblingsschülerin von Frau Meier wird. Mia wird fälschlicherweise verdächtigt, die Hausaufgaben gestohlen zu haben, und verteidigt sich vehement. Lea schürt Gerüchte und die drei Mädchen suchen gemeinsam nach dem wahren Schuldigen.",
+  "anweisungen": [
+   "Entwickle den Konflikt zwischen Lina und Mia weiter, um die Spannung aufrechtzuerhalten.",
+   "Füge mehr Indizien oder Beweise ein, um Mias Beteuerungen zu stützen oder zu widerlegen.",
+   "Reduziere Leas übertriebene Reaktionen, um die Geschichte fokussierter zu halten.",
+   "Kläre das Motiv des Verantwortlichen und füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+   "Entwickle die Figuren weiter, um ihre Entscheidungen und Handlungen nachvollziehbarer zu machen.",
+   "Zeile 1: Ersetze die Eröffnung durch eine packendere Szene, die direkt in die Handlung eintaucht (z.B. Lina entdeckt, dass ihre Hausaufgaben online sind).",
+   "Zeile 3: Überarbeite Leas Reaktion, um sie glaubwürdiger und witziger zu gestalten. Vermeide Klischees wie 'Wild!'",
+   "Zeile 5-13: Reduziere die Wiederholungen in Mias Verteidigung. Lass sie aktiver reagieren und Beweise sammeln.",
+   "Zeile 15: Entferne Leas Kommentar über den Krimi. Konzentriere dich auf die Handlung.",
+   "Zeile 17: Formuliere eine Frage, die sich direkt auf die Handlung bezieht und zum Nachdenken anregt (z.B. 'Hättest du Lina vertraut, obwohl alle Beweise gegen sie sprechen?')."
+  ]
+ },
+ "werkstatt_lauf": "34"
+}
