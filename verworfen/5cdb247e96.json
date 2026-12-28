@@ -1,0 +1,724 @@
+{
+ "saetze": [
+  "Mia, deine Spindtür knallt – und was liegt drin, lässt dir das Blut gefrieren.",
+  "Nex, schau mal! Eine anonyme Nachricht!",
+  "Wallah, was steht da?",
+  "Wirst du den Mut haben, das Rätsel zu lösen?",
+  "So eine Aktion würde ich sofort machen.",
+  "Die Hinweise sind alle an Orten, wo Jonas oft ist.",
+  "Lass uns das Rätsel lösen, Mia!",
+  "Aber was, wenn es gefährlich wird?",
+  "Hier ist der nächste Hinweis! Im Keller.",
+  "Nex, das ist nicht sicher!",
+  "Ich schwöre, ich hab damit nichts zu tun.",
+  "Jonas, das warst du die ganze Zeit, oder?",
+  "Alter, das war episch! Aber nächste Mal sag Bescheid!",
+  "Mia, schau mal! Hier liegt ein Zettel unter der Treppe.",
+  "Der nächste Hinweis wartet dort, wo die Zeit stillsteht.",
+  "Digga, das klingt nach der Schuluhr!",
+  "Mia, wir müssen da hin!",
+  "Nex, das ist doch verrückt! Was, wenn das eine Falle ist?",
+  "Ich komm mit, ihr seid ja komplett verloren ohne mich.",
+  "Wallah, Jonas, du bist der Größte!",
+  "Da vorne! Die Uhr tickt rückwärts!",
+  "Das ist doch total fake, oder?",
+  "Nein, schau! Da ist ein Schlüssel versteckt!",
+  "Jonas, du weißt mehr, als du zugibst, oder?",
+  "Ich? Nein, ich hab damit nichts zu tun.",
+  "Mia, schau mal! Hinter der Uhr ist eine Tür!",
+  "Nex, das ist nicht lustig! Wir sollten gehen.",
+  "Ich schwöre, ich war das nicht.",
+  "Mia, entspann dich! Das ist doch nur ein Spiel.",
+  "Ein Spiel? Nex, das ist ernst!",
+  "Wer hätte gedacht, dass Jonas hinter dem Rätsel steckt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "lustig",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "lustig",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "lustig",
+  "wuetend",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Rätsel",
+  "Spind",
+  "Hinweise",
+  "Keller",
+  "Jonas",
+  "Mut",
+  "Gefahr",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#SchoolChallenge",
+  "#NEXUS",
+  "#TikTokStory",
+  "#Rätsel",
+  "#Spannung",
+  "#Jugendliche",
+  "#Abenteuer"
+ ],
+ "titel": "Das Rätsel der nächtlichen Spinde",
+ "stimmung": "spannung",
+ "beschreibung": "Mia und Nex entdecken nachts eine anonyme Nachricht in Mias Spind. Die Hinweise führen sie durch die Schule – doch wer steckt wirklich dahinter?",
+ "pruef_fehler": [],
+ "woerter": 243,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia findet nachts eine anonyme Nachricht in ihrem Spind: \"Wirst du den Mut haben, das Rätsel zu lösen?\" – und entdeckt dabei versteckte Hinweise, die sie durch die ganze Schule führen.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Jonas hat die Hinweise platziert, um die Schule zu unterhalten und Aufmerksamkeit zu bekommen. Er wollte einen Schul-Schnitzeljagd-Trend starten.\n\nMOTIVE:\n- Nex: Will das Rätsel lösen, um sich zu beweisen und Spaß zu haben.\n- Mia: Will die Wahrheit herausfinden und versteckt ihre Angst vor dem Unbekannten.\n- Jonas: Will Aufmerksamkeit und Anerkennung, verheimlicht aber seine Beteiligung.\n\nHOOK: \"Mia, deine Spindtür knallt – und was liegt drin, lässt dir das Blut gefrieren.\"\n\nKONFLIKT: Mia will die Wahrheit wissen, Jonas will seine Identität verbergen, Nex will das Rätsel lösen.\n\nHINWEISE:\n- Jonas meint: \"So eine Aktion würde ich sofort machen.\"\n- Mia bemerkt: \"Die Hinweise sind alle an Orten, wo Jonas oft ist.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt zuerst die Schulleitung, weil die Hinweise so professionell wirken.\n\nESKALATION: Die Hinweise führen zu immer gefährlicheren Orten, wie dem dunklen Keller.\n\nWENDUNG: Im Keller finden sie Jonas, der gerade einen neuen Hinweis platziert.\n\nAUFLOESUNG: Mia: \"Jonas, das warst du die ganze Zeit, oder?\"\n\nENDE: Jonas gibt zu und Nex lacht: \"Alter, das war episch! Aber nächste Mal sag Bescheid!\"\n\nSTIMMUNG: spannung\n\nORTE: schulhof, kellergeschoss",
+ "versuch": 1,
+ "dauer_s": 1544.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 145.8,
+  "plan_s": 298.1,
+  "dialog_s": 440.4,
+  "lektorat_s": 369.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "5cdb247e96",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 5
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nex das ist“, „das ist doch“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „nex das ist“, „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ich schwöre, ich hab damit nichts zu tun.",
+     "kriterium": "dialog",
+     "problem": "Jonas leugnet, obwohl er das Rätsel gestellt hat, was unglaubwürdig ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Ich? Nein, ich hab damit nichts zu tun.",
+     "kriterium": "logik",
+     "problem": "Jonas leugnet weiterhin, obwohl er bereits als Verantwortlicher enttarnt wurde.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 30,
+     "zitat": "Ein Spiel? Nex, das ist ernst!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Mia und Nex wird nicht ausreichend ausgetragen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia und Nex lösen ein Rätsel, das sie zu Jonas führt.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Jonas das Rätsel gestellt?",
+     "Was wäre passiert, wenn Mia und Nex das Rätsel nicht gelöst hätten?"
+    ]
+   },
+   "zusammenfassung": "Mia findet eine anonyme Nachricht in ihrem Spind, die ein Rätsel enthält. Sie und Nex folgen den Hinweisen, die sie zu Jonas führen, der das Rätsel gestellt hat. Mia ist wütend auf Jonas, während Nex das Spiel genießt.",
+   "anweisungen": [
+    "Klarstellen, warum Jonas das Rätsel gestellt hat.",
+    "Jonas' Leugnen überarbeiten, um es glaubwürdiger zu machen.",
+    "Den Konflikt zwischen Mia und Nex vertiefen, um die Geschichte spannender zu gestalten.",
+    "Eine überraschende Wendung einbauen, um das Ende interessanter zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 371.8
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 4
+   },
+   "gesamt": 4.12,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nex das ist“, „das ist doch“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „nex das ist“, „das ist doch“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Mia, deine Spindtür knallt – und was liegt drin",
+     "kriterium": "hook",
+     "problem": "Die Eröffnung ist zu passiv und wenig aufregend. Es fehlt ein direkter Aufhänger.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "So eine Aktion würde ich sofort machen.",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist flach und unnatürlich. Jonas' Aussage ist unmotiviert und wirkt wie eine billige Andeutung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich schwöre, ich hab damit nichts zu tun.",
+     "kriterium": "dialog",
+     "problem": "Diese Phrase wird mehrfach wiederholt und wirkt abgedroschen und wenig überzeugend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Was, wenn das eine Falle ist?",
+     "kriterium": "konflikt",
+     "problem": "Mias Bedenken sind zu kurz und werden nicht weiter ausgebaut. Der Konflikt ist schwach und wird nicht wirklich genutzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Jonas, du weißt mehr, als du zugibst, oder?",
+     "kriterium": "dialog",
+     "problem": "Die Anschuldigung ist plump und vorhersehbar. Es fehlt an subtilen Hinweisen oder cleveren Dialogwendungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 29,
+     "Zitat": "Mia, entspann dich! Das ist doch nur ein Spiel.",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion wirkt unpassend angesichts von Mias offensichtlicher Besorgnis. Es widerspricht seinem Charakter, einfach so zu sagen, dass es nur ein Spiel ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Wer hätte gedacht, dass Jonas hinter dem Rätsel steckt?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Pointe oder eine Konsequenz für Jonas' Aktion.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet eine anonyme Nachricht, die zu einem Rätsel führt, das sie und Nex lösen müssen.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "Die Enthüllung, dass Jonas hinter dem Rätsel steckt.",
+    "offene_fragen": [
+     "Warum hat Jonas das Rätsel inszeniert? Was war sein Motiv?",
+     "Warum hat Jonas die Hinweise so platziert, dass sie Mia und Nex finden?",
+     "Warum hat Jonas sich so lange nicht zugegeben?"
+    ]
+   },
+   "zusammenfassung": "Mia findet eine anonyme Nachricht, die Nex und sie dazu auffordert, ein Rätsel zu lösen. Im Laufe der Suche verdächtigen sie Jonas, der sich wehrt. Am Ende stellt sich heraus, dass Jonas das Rätsel inszeniert hat, um die Freunde zu unterhalten.",
+   "anweisungen": [
+    "Zeile 1: Ersetze die passive Eröffnung durch eine spannungsgeladene Szene, die direkt in die Handlung einzieht (z.B. Mia entdeckt die Nachricht und ist sofort in Gefahr).",
+    "Zeile 5: Lösche diese Zeile. Jonas' Aussage ist unnötig und lenkt ab.",
+    "Zeile 18: Baue Mias Bedenken aus. Lass sie konkrete Ängste äußern und Nex dazu bringen, ihre Sorgen ernst zu nehmen.",
+    "Zeile 24: Ersetze die direkte Anschuldigung durch subtile Hinweise und Andeutungen, die Jonas' Verhalten verdächtig machen.",
+    "Zeile 29: Ändere Nex' Reaktion. Lass ihn Mias Angst ernst nehmen und gemeinsam mit ihr nach einer Lösung suchen.",
+    "Zeile 31: Schreibe ein überraschendes und befriedigendes Ende. Zeige die Konsequenzen von Jonas' Aktion und gib den Charakteren eine Entwicklung.",
+    "Füge ein Motiv für Jonas' Verhalten hinzu. Warum hat er das Rätsel inszeniert? Ist es ein Streich, ein Test oder steckt mehr dahinter?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 632.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 4.5,
+   "straffheit": 4.5
+  },
+  "gesamt": 4.55,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 5
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nex das ist“, „das ist doch“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „nex das ist“, „das ist doch“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Ich schwöre, ich hab damit nichts zu tun.",
+      "kriterium": "dialog",
+      "problem": "Jonas leugnet, obwohl er das Rätsel gestellt hat, was unglaubwürdig ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Ich? Nein, ich hab damit nichts zu tun.",
+      "kriterium": "logik",
+      "problem": "Jonas leugnet weiterhin, obwohl er bereits als Verantwortlicher enttarnt wurde.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 30,
+      "zitat": "Ein Spiel? Nex, das ist ernst!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Mia und Nex wird nicht ausreichend ausgetragen.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia und Nex lösen ein Rätsel, das sie zu Jonas führt.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Jonas das Rätsel gestellt?",
+      "Was wäre passiert, wenn Mia und Nex das Rätsel nicht gelöst hätten?"
+     ]
+    },
+    "zusammenfassung": "Mia findet eine anonyme Nachricht in ihrem Spind, die ein Rätsel enthält. Sie und Nex folgen den Hinweisen, die sie zu Jonas führen, der das Rätsel gestellt hat. Mia ist wütend auf Jonas, während Nex das Spiel genießt.",
+    "anweisungen": [
+     "Klarstellen, warum Jonas das Rätsel gestellt hat.",
+     "Jonas' Leugnen überarbeiten, um es glaubwürdiger zu machen.",
+     "Den Konflikt zwischen Mia und Nex vertiefen, um die Geschichte spannender zu gestalten.",
+     "Eine überraschende Wendung einbauen, um das Ende interessanter zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 371.8
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 4
+    },
+    "gesamt": 4.12,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nex das ist“, „das ist doch“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „nex das ist“, „das ist doch“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Mia, deine Spindtür knallt – und was liegt drin",
+      "kriterium": "hook",
+      "problem": "Die Eröffnung ist zu passiv und wenig aufregend. Es fehlt ein direkter Aufhänger.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "So eine Aktion würde ich sofort machen.",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist flach und unnatürlich. Jonas' Aussage ist unmotiviert und wirkt wie eine billige Andeutung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich schwöre, ich hab damit nichts zu tun.",
+      "kriterium": "dialog",
+      "problem": "Diese Phrase wird mehrfach wiederholt und wirkt abgedroschen und wenig überzeugend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Was, wenn das eine Falle ist?",
+      "kriterium": "konflikt",
+      "problem": "Mias Bedenken sind zu kurz und werden nicht weiter ausgebaut. Der Konflikt ist schwach und wird nicht wirklich genutzt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Jonas, du weißt mehr, als du zugibst, oder?",
+      "kriterium": "dialog",
+      "problem": "Die Anschuldigung ist plump und vorhersehbar. Es fehlt an subtilen Hinweisen oder cleveren Dialogwendungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 29,
+      "Zitat": "Mia, entspann dich! Das ist doch nur ein Spiel.",
+      "kriterium": "figuren",
+      "problem": "Nex' Reaktion wirkt unpassend angesichts von Mias offensichtlicher Besorgnis. Es widerspricht seinem Charakter, einfach so zu sagen, dass es nur ein Spiel ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Wer hätte gedacht, dass Jonas hinter dem Rätsel steckt?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Pointe oder eine Konsequenz für Jonas' Aktion.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet eine anonyme Nachricht, die zu einem Rätsel führt, das sie und Nex lösen müssen.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "unklar",
+     "wendung": "Die Enthüllung, dass Jonas hinter dem Rätsel steckt.",
+     "offene_fragen": [
+      "Warum hat Jonas das Rätsel inszeniert? Was war sein Motiv?",
+      "Warum hat Jonas die Hinweise so platziert, dass sie Mia und Nex finden?",
+      "Warum hat Jonas sich so lange nicht zugegeben?"
+     ]
+    },
+    "zusammenfassung": "Mia findet eine anonyme Nachricht, die Nex und sie dazu auffordert, ein Rätsel zu lösen. Im Laufe der Suche verdächtigen sie Jonas, der sich wehrt. Am Ende stellt sich heraus, dass Jonas das Rätsel inszeniert hat, um die Freunde zu unterhalten.",
+    "anweisungen": [
+     "Zeile 1: Ersetze die passive Eröffnung durch eine spannungsgeladene Szene, die direkt in die Handlung einzieht (z.B. Mia entdeckt die Nachricht und ist sofort in Gefahr).",
+     "Zeile 5: Lösche diese Zeile. Jonas' Aussage ist unnötig und lenkt ab.",
+     "Zeile 18: Baue Mias Bedenken aus. Lass sie konkrete Ängste äußern und Nex dazu bringen, ihre Sorgen ernst zu nehmen.",
+     "Zeile 24: Ersetze die direkte Anschuldigung durch subtile Hinweise und Andeutungen, die Jonas' Verhalten verdächtig machen.",
+     "Zeile 29: Ändere Nex' Reaktion. Lass ihn Mias Angst ernst nehmen und gemeinsam mit ihr nach einer Lösung suchen.",
+     "Zeile 31: Schreibe ein überraschendes und befriedigendes Ende. Zeige die Konsequenzen von Jonas' Aktion und gib den Charakteren eine Entwicklung.",
+     "Füge ein Motiv für Jonas' Verhalten hinzu. Warum hat er das Rätsel inszeniert? Ist es ein Streich, ein Test oder steckt mehr dahinter?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 632.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.12",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nex das ist“, „das ist doch“",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „nex das ist“, „das ist doch“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Ich schwöre, ich hab damit nichts zu tun.“ / „Ich? Nein, ich hab damit nichts zu tun.“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „nex das ist“, „das ist doch“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Ich schwöre, ich hab damit nichts zu tun.",
+    "kriterium": "dialog",
+    "problem": "Jonas leugnet, obwohl er das Rätsel gestellt hat, was unglaubwürdig ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Ich? Nein, ich hab damit nichts zu tun.",
+    "kriterium": "logik",
+    "problem": "Jonas leugnet weiterhin, obwohl er bereits als Verantwortlicher enttarnt wurde.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 30,
+    "zitat": "Ein Spiel? Nex, das ist ernst!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Mia und Nex wird nicht ausreichend ausgetragen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Mia, deine Spindtür knallt – und was liegt drin",
+    "kriterium": "hook",
+    "problem": "Die Eröffnung ist zu passiv und wenig aufregend. Es fehlt ein direkter Aufhänger.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "So eine Aktion würde ich sofort machen.",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist flach und unnatürlich. Jonas' Aussage ist unmotiviert und wirkt wie eine billige Andeutung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich schwöre, ich hab damit nichts zu tun.",
+    "kriterium": "dialog",
+    "problem": "Diese Phrase wird mehrfach wiederholt und wirkt abgedroschen und wenig überzeugend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Was, wenn das eine Falle ist?",
+    "kriterium": "konflikt",
+    "problem": "Mias Bedenken sind zu kurz und werden nicht weiter ausgebaut. Der Konflikt ist schwach und wird nicht wirklich genutzt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Jonas, du weißt mehr, als du zugibst, oder?",
+    "kriterium": "dialog",
+    "problem": "Die Anschuldigung ist plump und vorhersehbar. Es fehlt an subtilen Hinweisen oder cleveren Dialogwendungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 29,
+    "Zitat": "Mia, entspann dich! Das ist doch nur ein Spiel.",
+    "kriterium": "figuren",
+    "problem": "Nex' Reaktion wirkt unpassend angesichts von Mias offensichtlicher Besorgnis. Es widerspricht seinem Charakter, einfach so zu sagen, dass es nur ein Spiel ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Wer hätte gedacht, dass Jonas hinter dem Rätsel steckt?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine Pointe oder eine Konsequenz für Jonas' Aktion.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia findet eine anonyme Nachricht, die zu einem Rätsel führt, das sie und Nex lösen müssen.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "unklar",
+   "wendung": "Die Enthüllung, dass Jonas hinter dem Rätsel steckt.",
+   "offene_fragen": [
+    "Warum hat Jonas das Rätsel inszeniert? Was war sein Motiv?",
+    "Warum hat Jonas die Hinweise so platziert, dass sie Mia und Nex finden?",
+    "Warum hat Jonas sich so lange nicht zugegeben?"
+   ]
+  },
+  "zusammenfassung": "Mia findet eine anonyme Nachricht, die Nex und sie dazu auffordert, ein Rätsel zu lösen. Im Laufe der Suche verdächtigen sie Jonas, der sich wehrt. Am Ende stellt sich heraus, dass Jonas das Rätsel inszeniert hat, um die Freunde zu unterhalten.",
+  "anweisungen": [
+   "Klarstellen, warum Jonas das Rätsel gestellt hat.",
+   "Jonas' Leugnen überarbeiten, um es glaubwürdiger zu machen.",
+   "Den Konflikt zwischen Mia und Nex vertiefen, um die Geschichte spannender zu gestalten.",
+   "Eine überraschende Wendung einbauen, um das Ende interessanter zu machen.",
+   "Zeile 1: Ersetze die passive Eröffnung durch eine spannungsgeladene Szene, die direkt in die Handlung einzieht (z.B. Mia entdeckt die Nachricht und ist sofort in Gefahr).",
+   "Zeile 5: Lösche diese Zeile. Jonas' Aussage ist unnötig und lenkt ab.",
+   "Zeile 18: Baue Mias Bedenken aus. Lass sie konkrete Ängste äußern und Nex dazu bringen, ihre Sorgen ernst zu nehmen.",
+   "Zeile 24: Ersetze die direkte Anschuldigung durch subtile Hinweise und Andeutungen, die Jonas' Verhalten verdächtig machen.",
+   "Zeile 29: Ändere Nex' Reaktion. Lass ihn Mias Angst ernst nehmen und gemeinsam mit ihr nach einer Lösung suchen.",
+   "Zeile 31: Schreibe ein überraschendes und befriedigendes Ende. Zeige die Konsequenzen von Jonas' Aktion und gib den Charakteren eine Entwicklung.",
+   "Füge ein Motiv für Jonas' Verhalten hinzu. Warum hat er das Rätsel inszeniert? Ist es ein Streich, ein Test oder steckt mehr dahinter?"
+  ]
+ },
+ "werkstatt_lauf": "35"
+}

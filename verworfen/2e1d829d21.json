@@ -1,0 +1,808 @@
+{
+ "saetze": [
+  "Max hat ein Problem: Seine Mathe-Hausis sind plötzlich perfekt.",
+  "Digga, Tom, ich check das nicht. Seit Wochen sind deine Notizen plötzlich wie meine.",
+  "Also, ich finde das krass! Erst sind Max' Hausis immer falsch, und jetzt sind sie plötzlich besser als meine!",
+  "Alter, das ist nicht lustig! Ich will wissen, was hier läuft!",
+  "Vielleicht... vielleicht sollte Max mal mit Tom reden, bevor er was Falsches denkt.",
+  "Okay, Tom, ich hab da 'ne Theorie. Was, wenn wir die Aufgaben tauschen? Dann sehen wir, wer wen abschreibt.",
+  "Also, ich hab meine Aufgaben hier reingetan, und du hast sie korrigiert. Warum?",
+  "Oh, mein Gott, das ist so süß! Tom ist ja ein echter Freund!",
+  "Alter, ich dachte, du schreibst ab. Dabei hast du die ganze Zeit für mich gelernt.",
+  "Das ist ja... das ist ja richtig cool, Tom! Aber Max, warum hast du nicht einfach um Hilfe gebeten?",
+  "Ich... ich wollte nicht, dass jemand denkt, ich bin schlecht in Mathe.",
+  "Also, ich finde, das ist die süßeste Freundschaftsgeschichte ever! Aber ich verspreche, ich erzähl's niemandem.",
+  "Danke, Tom. Das... das bedeutet mir echt viel.",
+  "Also, ich kann nicht versprechen, dass ich das für mich behalte. Das ist einfach zu gut, um es nicht zu erzählen!",
+  "Lea, wenn du das weitererzählst, dann... dann weiß ich nicht, was ich mache!",
+  "Leute, bitte streitet nicht. Das ist doch alles nur ein Missverständnis.",
+  "Okay, okay, ich schwöre, ich erzähl's niemandem. Aber nur, wenn ihr mir versprecht, dass es keine Geheimnisse mehr gibt.",
+  "Ich hoffe, du hältst dich dran, Lea. Sonst... sonst weiß ich nicht, was ich tu.",
+  "Werden Tom und Max jetzt ein Mathe-Duo? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "lea",
+  "nex",
+  "robin",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "robin",
+  "lea",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Mathe",
+  "Freundschaft",
+  "Hilfe",
+  "Geheimnis",
+  "Schuld",
+  "Entschuldigung",
+  "Drama",
+  "Loyalität"
+ ],
+ "hashtags": [
+  "#Mathe",
+  "#Freundschaft",
+  "#Hilfe",
+  "#Geheimnis",
+  "#Schule",
+  "#Drama",
+  "#NEXUS",
+  "#TikTokStory"
+ ],
+ "titel": "Der Mathe-Mafia-Coup",
+ "stimmung": "lustig",
+ "beschreibung": "Max denkt, sein Freund Tom schreibt seine Mathe-Hausaufgaben ab. Doch die Wahrheit kommt heraus und zeigt, wie tief ihre Freundschaft wirklich ist. Wer hilft hier wem?",
+ "pruef_fehler": [],
+ "woerter": 271,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "robin"
+ ],
+ "idee": "Max ist überzeugt, dass sein bester Freund Tom heimlich seine Mathe-Hausaufgaben abschreibt, doch als Max die Rollen tauscht, stellt sich heraus, dass Tom die Aufgaben für Max erledigt, um ihm zu helfen.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Tom hat Max' Matheaufgaben heimlich erledigt, weil Max in Mathe schlecht ist und Tom ihm helfen wollte, ohne dass es jemand merkt.\n\nMOTIVE:\n- Max: Will beweisen, dass Tom seine Aufgaben abschreibt, um ihn bloßzustellen.\n- Tom: Will Max helfen, ohne dass es jemand mitbekommt.\n- Lea: Will das Drama genießen und Gerüchte verbreiten.\n\nHOOK: Max hat genug von Toms \"Diebstahl\" seiner Hausaufgaben.\n\nKONFLIKT: Max will Tom erwischen, Tom will Max helfen, Lea will das Drama genießen.\n\nHINWEISE:\n- Tom sagt: \"Ich will nur sichergehen, dass du das verstehst, Max.\"\n- Max bemerkt, dass Toms Notizen genau wie seine eigenen aussehen.\n\nFALSCHE_FAEHRTE: Max verdächtigt Tom, seine Aufgaben abzuschreiben, weil er denkt, dass Tom zu gut in Mathe ist, um die Aufgaben selbst zu machen.\n\nESKALATION: Max tauscht die Aufgaben aus und stellt fest, dass Tom sie korrigiert, anstatt sie abzuschreiben. Die Situation eskaliert, als Lea davon erfährt und Gerüchte verbreitet.\n\nWENDUNG: Tom gesteht, dass er Max' Aufgaben erledigt hat, um ihm zu helfen.\n\nAUFLOESUNG: Tom sagt: \"Ich wollte nur sichergehen, dass du nicht durchfällst, Max. Ich wusste, dass du Hilfe brauchst.\"\n\nENDE: Max ist gerührt und entschuldigt sich bei Tom. Lea versprecht, das Geheimnis zu bewahren, aber man weiß, dass sie es doch weitererzählen wird.\n\nSTIMMUNG: lustig\n\nORTE: klassenzimmer, jugendzimmer",
+ "id": "2e1d829d21",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "gesamt": 6.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Max hat genug von Toms 'Diebstahl' seiner Hausaufgaben.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird sehr plötzlich eingeführt und nicht ausreichend aufgebaut.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Also, Tom, du gibst es zu, oder? Du hast meine Aufgaben gemacht!",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog klingt zu aggressiv und passt nicht zu seinem Charakter als mutig und loyal.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Nein, ich... ich bin nur... dankbar, denke ich.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und lässt den Konflikt unbeendet.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat herausgefunden, dass Tom seine Hausaufgaben gemacht hat, aber es war aus Freundschaft und nicht aus Betrug.",
+    "wer_ist_verantwortlich": "Tom",
+    "motiv": "Freundschaft",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Max beschuldigt Tom, seine Hausaufgaben zu kopieren. Nex versucht, Tom zu überführen, aber es stellt sich heraus, dass Tom Max' Aufgaben aus Freundschaft gemacht hat. Nex ist dankbar und bittet Tom, ihn nächstes Mal zu fragen.",
+   "anweisungen": [
+    "In Zeile 1 den Konflikt langsamer aufbauen, um die Zuschauer besser einzubeziehen.",
+    "In Zeile 12 Nex' Dialog anpassen, um seinen Charakter als mutig und loyal zu betonen.",
+    "In Zeile 20 das Ende erweitern, um den Konflikt zu lösen und eine nachhaltige Pointe zu schaffen.",
+    "Die Rolle von Lea und Robin stärken, um sie besser in die Geschichte einzubeziehen.",
+    "Die Emotionen der Figuren klarer herausarbeiten, um die Geschichte packender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 411.3
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.46,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Tom, ich weiß, was du machst!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt aufgesetzt und unnatürlich für den Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Ich leg ihm mal 'ne Falle.",
+     "kriterium": "logik",
+     "problem": "Die Falle ist unklar und unlogisch. Wie genau tauscht Nex die Aufgaben aus?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ha! Ich hab dich erwischt, Tom! Du hast meine Aufgaben verändert!",
+     "kriterium": "logik",
+     "problem": "Die Zeile impliziert, dass Tom die Aufgaben verändert hat, nachdem Nex die Falle gestellt hat. Das ist widersprüchlich.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Aber ich muss das unbedingt weitererzählen!",
+     "kriterium": "figuren",
+     "problem": "Leas Verhalten ist inkonsistent und dient nur der Füllung. Es gibt keinen Grund, warum sie das Geheimnis verbreiten müsste.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Das ist ja so süß und so falsch zugleich!",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist bedeutungslos und trägt nicht zur Geschichte bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Aber Max, du hast doch selbst gesagt, dass du Mathe hasst.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage kommt ohne Vorwarnung und wirkt aufgesetzt. Es gibt keine Andeutung, dass Nex zuvor erwähnt hat, Mathe zu hassen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Also, Max, was machst du jetzt? Bestrafst du Tom?",
+     "kriterium": "konflikt",
+     "problem": "Die Frage ist unnötig und lenkt von der eigentlichen Auflösung ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Nein, ich... ich bin nur... dankbar, denke ich.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Nex' Dankbarkeit ist unverdient und die Auflösung wirkt gezwungen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 5,
+     "Zitat": "Oh, das ist wild! Tom, bist du ein Betrüger?",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion ist übertrieben und unrealistisch. Sie springt sofort auf die Behauptung des Betrugs.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex beschuldigt Tom des Hausaufgabenklauens, stellt ihn auf frischer Tat bei der Veränderung der Aufgaben und entschuldigt sich dann, als er feststellt, dass Tom ihm geholfen hat.",
+    "wer_ist_verantwortlich": "Tom hat Nex' Hausaufgaben verändert, aber nicht um sie zu klauen, sondern um Nex zu helfen.",
+    "motiv": "Tom hat Nex' Hausaufgaben verändert, weil Nex Mathe hasst und Tom ihm helfen wollte. Nex wollte nicht, dass jemand für ihn arbeitet.",
+    "wendung": "Nex stellt fest, dass er Tom fälschlicherweise beschuldigt hat.",
+    "offene_fragen": [
+     "Warum hat Tom Nex' Hausaufgaben verändert, ohne vorher zu fragen?",
+     "Warum hat Nex Tom beschuldigt, obwohl er wusste, dass Tom ihm helfen will?"
+    ]
+   },
+   "zusammenfassung": "Nex beschuldigt Tom des Hausaufgabenklauens, nachdem er seine eigenen Aufgaben verändert fand. Nach einer Falle stellt sich heraus, dass Nex sich geirrt hat und Tom ihm tatsächlich geholfen hat. Nex ist dankbar, aber fordert Tom auf, ihn in Zukunft zu fragen, bevor er ihm hilft.",
+   "anweisungen": [
+    "Zeile 2: Ersetze den Slang durch natürlichere Sprache, die zum Charakter passt.",
+    "Zeile 5: Reduziere Leas Reaktion auf etwas weniger dramatisch und realistischer.",
+    "Zeile 6-7: Erkläre die 'Falle' genauer oder lasse sie ganz weg. Die aktuelle Darstellung ist verwirrend.",
+    "Zeile 17: Füge eine frühere Andeutung hinzu, dass Nex Mathe hasst, um diese Aussage glaubwürdiger zu machen.",
+    "Zeile 20: Überarbeite das Ende, um Nex' Dankbarkeit zu rechtfertigen und eine zufriedenstellendere Auflösung zu schaffen. Zeige, wie Tom ihm geholfen hat, nicht nur, dass er es getan hat.",
+    "Zeile 10: Entferne diese Zeile, da sie nichts zur Handlung beiträgt und Lea nur als Klatschbase darstellt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 640.8
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "figuren auf 5 gedeckelt (schwerer Mangel)"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Max hat ein Problem: Seine Mathe-Hausis sind plötzlich perfekt.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ich... ich wollte nicht, dass jemand denkt, ich bin schlecht in Mathe.",
+     "kriterium": "logik",
+     "problem": "Max' Handeln ist nicht nachvollziehbar, da er Hilfe braucht, aber nicht um Hilfe bittet.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Also, ich kann nicht versprechen, dass ich das für mich behalte.",
+     "kriterium": "figuren",
+     "problem": "Leas Verhalten ist unlogisch, da sie zuvor versprochen hat, das Geheimnis zu wahren.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max' Mathe-Hausaufgaben sind plötzlich perfekt.",
+    "wer_ist_verantwortlich": "Tom",
+    "motiv": "Er wollte Max helfen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Max' Mathe-Hausaufgaben sind plötzlich perfekt, was Nex misstrauisch macht. Nex und seine Freunde Tom und Lea versuchen herauszufinden, was passiert ist. Tom hat heimlich für Max gelernt, was Nex rührt und Lea zum Tratschen verführt.",
+   "anweisungen": [
+    "Die Einleitung sollte spannender gestaltet werden, um die Zuschauer von Anfang an zu fesseln.",
+    "Max' Handeln sollte besser motiviert werden, um nachvollziehbarer zu sein.",
+    "Leas Verhalten sollte konsistenter sein, um ihre Figur glaubwürdiger zu machen.",
+    "Die Geschichte könnte eine überraschendere Wendung haben, um das Ende interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 407.4
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.71,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Tom, ich check das nicht.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' passt nicht zum Kontext.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Erst sind Max' Hausis immer falsch",
+     "kriterium": "logik",
+     "problem": "Die Formulierung ist holprig und unklar. Was bedeutet 'Hausis'?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Vielleicht... vielleicht sollte Max mal",
+     "kriterium": "straffheit",
+     "problem": "Die Wiederholung von 'vielleicht' ist unnötig und verlangsamt den Dialog.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Oh, mein Gott, das ist so süß!",
+     "kriterium": "figuren",
+     "problem": "Leas Reaktion ist übertrieben und unrealistisch. Es wirkt wie eine billige, dramatische Geste.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Also, ich finde, das ist die süßeste",
+     "kriterium": "dialog",
+     "problem": "Leas Kommentar ist klischeehaft und wenig originell. Es verstärkt das Gefühl der Überzeichnung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Das ist einfach zu gut, um es nicht zu erzählen!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und erklärt zu viel. Lea könnte subtiler andeuten, dass sie die Geschichte verbreiten will.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Aber nur, wenn ihr mir versprecht, dass es",
+     "kriterium": "dialog",
+     "problem": "Leas Forderung ist unpassend und wirkt unlogisch. Warum sollte sie etwas versprechen, das sie sowieso nicht halten will?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Ich hoffe, du hältst dich dran, Lea.",
+     "kriterium": "dialog",
+     "problem": "Nex' Reaktion ist schwach und wenig überzeugend. Er sollte deutlichere Konsequenzen androhen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max vermutet, dass Tom seine Mathehausaufgaben abschreibt, und es kommt zu einer Verwechslung, die sich als freundliche Hilfe herausstellt.",
+    "wer_ist_verantwortlich": "Tom hat Max heimlich geholfen, aber Max hat dies falsch interpretiert.",
+    "motiv": "Tom wollte Max helfen, ohne dass dieser sich schlecht fühlen muss, weil er in Mathe Schwierigkeiten hat.",
+    "wendung": "Die Überraschung ist, dass Tom nicht Max' Hausaufgaben abschreibt, sondern ihn heimlich unterstützt hat.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Max vermutet, dass Tom seine Mathehausaufgaben abschreibt, da diese plötzlich perfekt sind. Nach einem Tausch der Aufgaben stellt sich heraus, dass Tom Max die ganze Zeit heimlich geholfen hat, um ihn zu unterstützen. Lea droht, die Geschichte zu verbreiten, was zu einem angespannten Moment führt, bevor eine Lösung gefunden wird.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, Tom' durch eine natürlichere Anrede, z.B. 'Hey Tom'.",
+    "Zeile 3: Formuliere den Satz um, um 'Hausis' zu vermeiden und klarzustellen, dass es sich um Hausaufgaben handelt (z.B. 'Erst waren deine Hausaufgaben immer falsch').",
+    "Zeile 5: Entferne die Wiederholung von 'vielleicht'.",
+    "Zeile 8: Reduziere Leas Reaktion auf etwas subtileres und weniger dramatisch.",
+    "Zeile 14: Überarbeite den Dialog, um Leas Absicht subtiler zu vermitteln.",
+    "Zeile 17: Lass Lea eine weniger offensichtliche Bedingung stellen.",
+    "Zeile 18: Gib Nex eine stärkere, nachvollziehbarere Reaktion auf Leas Verhalten."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 581.4
+  }
+ ],
+ "dauer_s": 2438.1,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 336.7,
+  "plan_s": 419.4,
+  "dialog_s": 714.2,
+  "lektorat_s": 596.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1458.8,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 6.0,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 6.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.37,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.02,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "figuren auf 5 gedeckelt (schwerer Mangel)"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Max hat ein Problem: Seine Mathe-Hausis sind plötzlich perfekt.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ich... ich wollte nicht, dass jemand denkt, ich bin schlecht in Mathe.",
+      "kriterium": "logik",
+      "problem": "Max' Handeln ist nicht nachvollziehbar, da er Hilfe braucht, aber nicht um Hilfe bittet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Also, ich kann nicht versprechen, dass ich das für mich behalte.",
+      "kriterium": "figuren",
+      "problem": "Leas Verhalten ist unlogisch, da sie zuvor versprochen hat, das Geheimnis zu wahren.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Max' Mathe-Hausaufgaben sind plötzlich perfekt.",
+     "wer_ist_verantwortlich": "Tom",
+     "motiv": "Er wollte Max helfen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Max' Mathe-Hausaufgaben sind plötzlich perfekt, was Nex misstrauisch macht. Nex und seine Freunde Tom und Lea versuchen herauszufinden, was passiert ist. Tom hat heimlich für Max gelernt, was Nex rührt und Lea zum Tratschen verführt.",
+    "anweisungen": [
+     "Die Einleitung sollte spannender gestaltet werden, um die Zuschauer von Anfang an zu fesseln.",
+     "Max' Handeln sollte besser motiviert werden, um nachvollziehbarer zu sein.",
+     "Leas Verhalten sollte konsistenter sein, um ihre Figur glaubwürdiger zu machen.",
+     "Die Geschichte könnte eine überraschendere Wendung haben, um das Ende interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 407.4
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.71,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Tom, ich check das nicht.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' passt nicht zum Kontext.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Erst sind Max' Hausis immer falsch",
+      "kriterium": "logik",
+      "problem": "Die Formulierung ist holprig und unklar. Was bedeutet 'Hausis'?",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Vielleicht... vielleicht sollte Max mal",
+      "kriterium": "straffheit",
+      "problem": "Die Wiederholung von 'vielleicht' ist unnötig und verlangsamt den Dialog.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Oh, mein Gott, das ist so süß!",
+      "kriterium": "figuren",
+      "problem": "Leas Reaktion ist übertrieben und unrealistisch. Es wirkt wie eine billige, dramatische Geste.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Also, ich finde, das ist die süßeste",
+      "kriterium": "dialog",
+      "problem": "Leas Kommentar ist klischeehaft und wenig originell. Es verstärkt das Gefühl der Überzeichnung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Das ist einfach zu gut, um es nicht zu erzählen!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und erklärt zu viel. Lea könnte subtiler andeuten, dass sie die Geschichte verbreiten will.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Aber nur, wenn ihr mir versprecht, dass es",
+      "kriterium": "dialog",
+      "problem": "Leas Forderung ist unpassend und wirkt unlogisch. Warum sollte sie etwas versprechen, das sie sowieso nicht halten will?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Ich hoffe, du hältst dich dran, Lea.",
+      "kriterium": "dialog",
+      "problem": "Nex' Reaktion ist schwach und wenig überzeugend. Er sollte deutlichere Konsequenzen androhen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Max vermutet, dass Tom seine Mathehausaufgaben abschreibt, und es kommt zu einer Verwechslung, die sich als freundliche Hilfe herausstellt.",
+     "wer_ist_verantwortlich": "Tom hat Max heimlich geholfen, aber Max hat dies falsch interpretiert.",
+     "motiv": "Tom wollte Max helfen, ohne dass dieser sich schlecht fühlen muss, weil er in Mathe Schwierigkeiten hat.",
+     "wendung": "Die Überraschung ist, dass Tom nicht Max' Hausaufgaben abschreibt, sondern ihn heimlich unterstützt hat.",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Max vermutet, dass Tom seine Mathehausaufgaben abschreibt, da diese plötzlich perfekt sind. Nach einem Tausch der Aufgaben stellt sich heraus, dass Tom Max die ganze Zeit heimlich geholfen hat, um ihn zu unterstützen. Lea droht, die Geschichte zu verbreiten, was zu einem angespannten Moment führt, bevor eine Lösung gefunden wird.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, Tom' durch eine natürlichere Anrede, z.B. 'Hey Tom'.",
+     "Zeile 3: Formuliere den Satz um, um 'Hausis' zu vermeiden und klarzustellen, dass es sich um Hausaufgaben handelt (z.B. 'Erst waren deine Hausaufgaben immer falsch').",
+     "Zeile 5: Entferne die Wiederholung von 'vielleicht'.",
+     "Zeile 8: Reduziere Leas Reaktion auf etwas subtileres und weniger dramatisch.",
+     "Zeile 14: Überarbeite den Dialog, um Leas Absicht subtiler zu vermitteln.",
+     "Zeile 17: Lass Lea eine weniger offensichtliche Bedingung stellen.",
+     "Zeile 18: Gib Nex eine stärkere, nachvollziehbarere Reaktion auf Leas Verhalten."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 581.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.02",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.71",
+   "figuren auf 5 gedeckelt (schwerer Mangel)"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Max hat ein Problem: Seine Mathe-Hausis sind plötzlich perfekt.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ich... ich wollte nicht, dass jemand denkt, ich bin schlecht in Mathe.",
+    "kriterium": "logik",
+    "problem": "Max' Handeln ist nicht nachvollziehbar, da er Hilfe braucht, aber nicht um Hilfe bittet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Also, ich kann nicht versprechen, dass ich das für mich behalte.",
+    "kriterium": "figuren",
+    "problem": "Leas Verhalten ist unlogisch, da sie zuvor versprochen hat, das Geheimnis zu wahren.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Tom, ich check das nicht.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' passt nicht zum Kontext.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Erst sind Max' Hausis immer falsch",
+    "kriterium": "logik",
+    "problem": "Die Formulierung ist holprig und unklar. Was bedeutet 'Hausis'?",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Vielleicht... vielleicht sollte Max mal",
+    "kriterium": "straffheit",
+    "problem": "Die Wiederholung von 'vielleicht' ist unnötig und verlangsamt den Dialog.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Oh, mein Gott, das ist so süß!",
+    "kriterium": "figuren",
+    "problem": "Leas Reaktion ist übertrieben und unrealistisch. Es wirkt wie eine billige, dramatische Geste.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Also, ich finde, das ist die süßeste",
+    "kriterium": "dialog",
+    "problem": "Leas Kommentar ist klischeehaft und wenig originell. Es verstärkt das Gefühl der Überzeichnung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Das ist einfach zu gut, um es nicht zu erzählen!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und erklärt zu viel. Lea könnte subtiler andeuten, dass sie die Geschichte verbreiten will.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Aber nur, wenn ihr mir versprecht, dass es",
+    "kriterium": "dialog",
+    "problem": "Leas Forderung ist unpassend und wirkt unlogisch. Warum sollte sie etwas versprechen, das sie sowieso nicht halten will?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Ich hoffe, du hältst dich dran, Lea.",
+    "kriterium": "dialog",
+    "problem": "Nex' Reaktion ist schwach und wenig überzeugend. Er sollte deutlichere Konsequenzen androhen.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Max vermutet, dass Tom seine Mathehausaufgaben abschreibt, und es kommt zu einer Verwechslung, die sich als freundliche Hilfe herausstellt.",
+   "wer_ist_verantwortlich": "Tom hat Max heimlich geholfen, aber Max hat dies falsch interpretiert.",
+   "motiv": "Tom wollte Max helfen, ohne dass dieser sich schlecht fühlen muss, weil er in Mathe Schwierigkeiten hat.",
+   "wendung": "Die Überraschung ist, dass Tom nicht Max' Hausaufgaben abschreibt, sondern ihn heimlich unterstützt hat.",
+   "offene_fragen": []
+  },
+  "zusammenfassung": "Max vermutet, dass Tom seine Mathehausaufgaben abschreibt, da diese plötzlich perfekt sind. Nach einem Tausch der Aufgaben stellt sich heraus, dass Tom Max die ganze Zeit heimlich geholfen hat, um ihn zu unterstützen. Lea droht, die Geschichte zu verbreiten, was zu einem angespannten Moment führt, bevor eine Lösung gefunden wird.",
+  "anweisungen": [
+   "Die Einleitung sollte spannender gestaltet werden, um die Zuschauer von Anfang an zu fesseln.",
+   "Max' Handeln sollte besser motiviert werden, um nachvollziehbarer zu sein.",
+   "Leas Verhalten sollte konsistenter sein, um ihre Figur glaubwürdiger zu machen.",
+   "Die Geschichte könnte eine überraschendere Wendung haben, um das Ende interessanter zu gestalten.",
+   "Zeile 2: Ersetze 'Digga, Tom' durch eine natürlichere Anrede, z.B. 'Hey Tom'.",
+   "Zeile 3: Formuliere den Satz um, um 'Hausis' zu vermeiden und klarzustellen, dass es sich um Hausaufgaben handelt (z.B. 'Erst waren deine Hausaufgaben immer falsch').",
+   "Zeile 5: Entferne die Wiederholung von 'vielleicht'.",
+   "Zeile 8: Reduziere Leas Reaktion auf etwas subtileres und weniger dramatisch.",
+   "Zeile 14: Überarbeite den Dialog, um Leas Absicht subtiler zu vermitteln.",
+   "Zeile 17: Lass Lea eine weniger offensichtliche Bedingung stellen.",
+   "Zeile 18: Gib Nex eine stärkere, nachvollziehbarere Reaktion auf Leas Verhalten."
+  ]
+ },
+ "werkstatt_lauf": "35"
+}

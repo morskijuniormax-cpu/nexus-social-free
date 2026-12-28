@@ -1,0 +1,804 @@
+{
+ "saetze": [
+  "Hey, habt ihr das auch gesehen? Lichter in der Schule nachts!",
+  "Digga, da oben! Das Klassenzimmer ist doch abgeschlossen!",
+  "Bruder, das gibt's doch nicht! Wer ist da?",
+  "Chill. Wir checken das. Aber leise.",
+  "Wallah, die Tür steht offen. Das ist ja krass!",
+  "Hier, ein versteckter Raum! Schaut mal!",
+  "Alte Jahrbücher. Interessant.",
+  "Da bin ich! Aber... das ist nicht mein Jahrgang.",
+  "Bruder, die sieht genau aus wie du!",
+  "Mia, guck das Datum. Das ist deine Mutter.",
+  "Ehrlich jetzt? Das kann nicht sein.",
+  "Bruder, deine Mutter war ein Schulrebell!",
+  "Ich kann nicht glauben, dass du das warst, Mom. Die ganze Zeit!",
+  "Bruder, hör zu. Lass uns den Raum zu unserem Geheimort machen.",
+  "Wallah, gute Idee! Wir gründen eine Geheimgesellschaft!",
+  "Ich mein ja nur. Was hat Mom noch alles verborgen?",
+  "Bruder, lass uns da rein! Das muss ein Abenteuer werden!",
+  "Ich weiß nicht, Leute. Das fühlt sich nicht richtig an.",
+  "Mia, du willst doch die Wahrheit wissen, oder?",
+  "Ja, aber... was, wenn es etwas ist, das ich nicht wissen sollte?",
+  "Wallah, jetzt hab dich nicht! Wir sind doch ein Team!",
+  "Mia, vertrau uns. Wir sind bei dir.",
+  "Okay, okay. Aber wenn was schiefgeht, ist das nicht meine Schuld.",
+  "Digga, jetzt mach mal hin! Die Tür ist offen!",
+  "Da sind ja noch mehr Jahrbücher! Die gehen bis in die 90er!",
+  "Schaut mal, die Fotos. Deine Mutter war echt aktiv.",
+  "Bruder, die hat richtig was auf die Kappe!",
+  "Ich kann das nicht glauben. Warum hat sie nie was erzählt?",
+  "Vielleicht wollte sie dich schützen.",
+  "Vor was? Vor der Wahrheit?",
+  "Bruder, jetzt chill mal. Das ist doch megainteressant!",
+  "Ich mein ja nur. Es fühlt sich komisch an.",
+  "Mia, es ist okay, verwirrt zu sein. Aber wir sind hier, um es herauszufinden.",
+  "Wer hat noch Geheimnisse in der Schule? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Doppelgängerin",
+  "Jahrbücher",
+  "Mutter",
+  "Geheimraum",
+  "Abenteuer",
+  "Geheimgesellschaft",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Schule",
+  "#Doppelgängerin",
+  "#Abenteuer",
+  "#Geheimgesellschaft",
+  "#Wahrheit",
+  "#Mia",
+  "#NEXUS"
+ ],
+ "titel": "Mias Geheimnis in der Schule",
+ "stimmung": "spannung",
+ "beschreibung": "Mia entdeckt nachts seltsame Lichter in der Schule und findet einen geheimen Raum mit alten Jahrbüchern, die ihre Doppelgängerin zeigen. Am Ende stellt sich heraus, dass es ihre Mutter in ihrer Jugend war.",
+ "pruef_fehler": [],
+ "woerter": 297,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Mia entdeckt nachts seltsame Lichter in der Schule und findet einen geheimen Raum mit alten Jahrbüchern, die ihre Doppelgängerin zeigen – doch am Ende stellt sich heraus, dass es ihre Mutter in ihrer Jugend war.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Mias Mutter war als Jugendliche ein Schulrebell und hat in einem Geheimraum Jahrbücher versteckt, die ihre Abenteuer zeigen – die Doppelgängerin in den Büchern ist sie selbst.\nMOTIVE: Nex: will Abenteuer erleben, Mia: will die Wahrheit herausfinden, Can: will seine Freunde beschützen.\nHOOK: \"Hey, habt ihr das auch gesehen? Lichter in der Schule nachts!\"\nKONFLIKT: Mia will herausfinden, wer die geheimnisvolle Doppelgängerin ist und was sie mit der Schule zu tun hat. Nex will das Geheimnis lösen und Can will seine Freunde beschützen.\nHINWEISE: Mia erwähnt, dass ihre Mutter früher oft von \"geheimen Orten\" in der Schule gesprochen hat. Can bemerkt, dass die Doppelgängerin in den Jahrbüchern Ähnlichkeiten mit Mias Mutter hat.\nFALSCHE_FAEHRTE: Sie verdächtigen zuerst die Schulleitung, weil sie denken, dass sie etwas zu verbergen hat.\nESKALATION: Sie finden immer mehr Hinweise darauf, dass die Doppelgängerin eine aktuelle Schülerin ist, aber niemand passt auf die Beschreibung.\nWENDUNG: Sie entdecken, dass die Doppelgängerin in den Jahrbüchern eigentlich Mias Mutter in ihrer Jugend ist.\nAUFLOESUNG: \"Ich kann nicht glauben, dass du das warst, Mom. Die ganze Zeit!\" – Mia\nENDE: Die Gruppe beschließt, den Geheimraum zu einem Ort für ihre eigenen Abenteuer zu machen und Mias Mutter zu fragen, was sie noch alles verborgen hat. Nex schlägt vor, eine neue Geheimgesellschaft zu gründen.\nSTIMMUNG: spannung\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 2327.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 333.4,
+  "plan_s": 416.2,
+  "dialog_s": 707.3,
+  "lektorat_s": 472.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "a48195d85d",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 3.88,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "dialog −1 (Code-Prüfung): Slang in 13 von 32 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 7-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „wallah“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 13 von 32 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 7-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„wallah“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Hey, habt ihr das auch gesehen? Lichter in der Schule nachts!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Ich weiß nicht, Leute. Das fühlt sich nicht richtig an.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Mia und den anderen beiden ist nicht ausreichend entwickelt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 34,
+     "zitat": "Wer hat noch Geheimnisse in der Schule? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und bietet keine Pointe oder Entscheidungen, die nachwirken.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Gruppe entdeckt einen versteckten Raum mit Jahrbüchern, in denen sie Mias Mutter als Schulrebell entdecken.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "Neugier und das Verlangen nach Wahrheit",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat den versteckten Raum geschaffen und warum?",
+     "Was hat Mias Mutter verborgen?"
+    ]
+   },
+   "zusammenfassung": "Nex, Mia und Can entdecken nachts in ihrer Schule einen versteckten Raum mit Jahrbüchern, in denen sie herausfinden, dass Mias Mutter früher ein Schulrebell war. Mia fühlt sich unwohl dabei, mehr über ihre Mutter zu erfahren, während Nex und Can neugierig sind.",
+   "anweisungen": [
+    "Verändere die Einleitung, um sie interessanter und einladender zu gestalten.",
+    "Entwickle den Konflikt zwischen Mia und den anderen beiden Figuren, um die Geschichte spannender zu machen.",
+    "Füge eine Pointe oder Entscheidungen am Ende hinzu, die nachwirken und die Geschichte abschließen.",
+    "Entwickle die Charaktere weiter, um ihre Motivationen und Handlungen klarer zu machen.",
+    "Füge mehr Details und Überraschungen hinzu, um die Wendung der Geschichte zu verbessern."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 440.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 1,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 4.85,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 13 von 32 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 7-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 13 von 32 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 7-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„wallah“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, da oben! Das Klassenzimmer",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Digga' in diesem Kontext ist unpassend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Wallah, die Tür steht offen.",
+     "Kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von 'Wallah' wirkt erzwungen und wenig authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Bruder, deine Mutter war ein Schulrebell!",
+     "Kriterium": "dialog",
+     "problem": "Die Aussage ist platt und wenig informativ. Was bedeutet 'Schulrebell' in diesem Kontext?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Bruder, hör zu. Lass uns den Raum zu",
+     "Kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von 'Bruder' wirkt repetitiv und wenig natürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Bruder, lass uns da rein! Das muss",
+     "Kriterium": "figuren",
+     "problem": "Nex' impulsives Handeln ohne weitere Überlegung wirkt unrealistisch, besonders nach der Entdeckung der Mutter.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Wallah, jetzt hab dich nicht!",
+     "Kriterium": "dialog",
+     "problem": "Die Verwendung von 'Wallah' in dieser Situation ist unpassend und wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Bruder, die hat richtig was auf die Kappe!",
+     "Kriterium": "dialog",
+     "problem": "Die Aussage ist vage und wenig aussagekräftig. Was genau hat Mia's Mutter 'auf der Kappe'?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 31,
+     "Zitat": "Bruder, jetzt chill mal. Das ist doch",
+     "Kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von 'Bruder' und 'chill mal' wirkt repetitiv und wenig natürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 33,
+     "Zitat": "Mia, es ist okay, verwirrt zu sein.",
+     "Kriterium": "dialog",
+     "problem": "Die Aussage ist klischeehaft und wenig hilfreich.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Die Freunde finden einen versteckten Raum in der Schule mit alten Jahrbüchern, in denen Mia ihre Mutter als Schulrebellin entdeckt.",
+    "wer_ist_verantwortlich": "Mia's Mutter ist für die Rebellion in der Vergangenheit verantwortlich, aber sie hat es nie erzählt.",
+    "motiv": "Mia's Mutter hat offenbar etwas in ihrer Schulzeit verborgen, der Grund dafür ist unklar.",
+    "wendung": "Die Entdeckung, dass Mia's Mutter eine Schulrebellin war, ist die Überraschung.",
+    "offene_fragen": [
+     "Warum hat Mia's Mutter nie etwas über ihre Vergangenheit erzählt?",
+     "Was genau hat Mia's Mutter in der Schule angestellt?",
+     "Welche Geheimnisse verbirgt der Raum noch?"
+    ]
+   },
+   "zusammenfassung": "Die Freunde Nex, Mia und Can entdecken in der Schule einen versteckten Raum mit alten Jahrbüchern. Mia entdeckt ein Foto ihrer Mutter als Schulrebellin, was sie überrascht und verwirrt. Die Gruppe beschließt, den Raum zu ihrem Geheimort zu machen und weitere Geheimnisse zu erforschen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga, da oben!' durch eine natürlichere Formulierung, z.B. 'Hey, schaut mal da oben!'.",
+    "Zeile 5-7: Entferne oder reduziere die Verwendung von 'Wallah' und 'Bruder' deutlich, um den Dialog authentischer zu gestalten.",
+    "Zeile 12: Ersetze 'Schulrebell!' durch eine konkretere Beschreibung von Mia's Mutter's Handlungen.",
+    "Zeile 17: Gib Nex einen plausibleren Grund für seine impulsive Entscheidung, den Raum zu betreten, z.B. Neugier oder ein Gefühl, dass etwas Wichtiges dort verborgen ist.",
+    "Zeile 27: Konkretisiere, was Mia's Mutter 'auf der Kappe' hat. Gib einen kleinen Hinweis auf ihre Rebellion.",
+    "Zeile 33: Formuliere die Aussage über Mia's Verwirrung um, um sie weniger klischeehaft zu gestalten.",
+    "Füge eine Szene hinzu, in der Mia kurz überlegt, ob sie die Wahrheit über ihre Mutter wirklich wissen will, um den Konflikt zu verstärken."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 652.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.0,
+   "dialog": 2.0,
+   "wendung": 5.0,
+   "ende": 4.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.37,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 3.88,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+     "dialog −1 (Code-Prüfung): Slang in 13 von 32 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „bruder“ 7-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „wallah“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 13 von 32 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 7-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„wallah“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Hey, habt ihr das auch gesehen? Lichter in der Schule nachts!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Ich weiß nicht, Leute. Das fühlt sich nicht richtig an.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Mia und den anderen beiden ist nicht ausreichend entwickelt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 34,
+      "zitat": "Wer hat noch Geheimnisse in der Schule? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und bietet keine Pointe oder Entscheidungen, die nachwirken.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Gruppe entdeckt einen versteckten Raum mit Jahrbüchern, in denen sie Mias Mutter als Schulrebell entdecken.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "Neugier und das Verlangen nach Wahrheit",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat den versteckten Raum geschaffen und warum?",
+      "Was hat Mias Mutter verborgen?"
+     ]
+    },
+    "zusammenfassung": "Nex, Mia und Can entdecken nachts in ihrer Schule einen versteckten Raum mit Jahrbüchern, in denen sie herausfinden, dass Mias Mutter früher ein Schulrebell war. Mia fühlt sich unwohl dabei, mehr über ihre Mutter zu erfahren, während Nex und Can neugierig sind.",
+    "anweisungen": [
+     "Verändere die Einleitung, um sie interessanter und einladender zu gestalten.",
+     "Entwickle den Konflikt zwischen Mia und den anderen beiden Figuren, um die Geschichte spannender zu machen.",
+     "Füge eine Pointe oder Entscheidungen am Ende hinzu, die nachwirken und die Geschichte abschließen.",
+     "Entwickle die Charaktere weiter, um ihre Motivationen und Handlungen klarer zu machen.",
+     "Füge mehr Details und Überraschungen hinzu, um die Wendung der Geschichte zu verbessern."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 440.4
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 1,
+     "wendung": 7,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 4.85,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 13 von 32 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „bruder“ 7-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 13 von 32 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 7-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„wallah“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, da oben! Das Klassenzimmer",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Digga' in diesem Kontext ist unpassend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Wallah, die Tür steht offen.",
+      "Kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von 'Wallah' wirkt erzwungen und wenig authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Bruder, deine Mutter war ein Schulrebell!",
+      "Kriterium": "dialog",
+      "problem": "Die Aussage ist platt und wenig informativ. Was bedeutet 'Schulrebell' in diesem Kontext?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Bruder, hör zu. Lass uns den Raum zu",
+      "Kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von 'Bruder' wirkt repetitiv und wenig natürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Bruder, lass uns da rein! Das muss",
+      "Kriterium": "figuren",
+      "problem": "Nex' impulsives Handeln ohne weitere Überlegung wirkt unrealistisch, besonders nach der Entdeckung der Mutter.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Wallah, jetzt hab dich nicht!",
+      "Kriterium": "dialog",
+      "problem": "Die Verwendung von 'Wallah' in dieser Situation ist unpassend und wirkt aufgesetzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Bruder, die hat richtig was auf die Kappe!",
+      "Kriterium": "dialog",
+      "problem": "Die Aussage ist vage und wenig aussagekräftig. Was genau hat Mia's Mutter 'auf der Kappe'?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 31,
+      "Zitat": "Bruder, jetzt chill mal. Das ist doch",
+      "Kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von 'Bruder' und 'chill mal' wirkt repetitiv und wenig natürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 33,
+      "Zitat": "Mia, es ist okay, verwirrt zu sein.",
+      "Kriterium": "dialog",
+      "problem": "Die Aussage ist klischeehaft und wenig hilfreich.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Die Freunde finden einen versteckten Raum in der Schule mit alten Jahrbüchern, in denen Mia ihre Mutter als Schulrebellin entdeckt.",
+     "wer_ist_verantwortlich": "Mia's Mutter ist für die Rebellion in der Vergangenheit verantwortlich, aber sie hat es nie erzählt.",
+     "motiv": "Mia's Mutter hat offenbar etwas in ihrer Schulzeit verborgen, der Grund dafür ist unklar.",
+     "wendung": "Die Entdeckung, dass Mia's Mutter eine Schulrebellin war, ist die Überraschung.",
+     "offene_fragen": [
+      "Warum hat Mia's Mutter nie etwas über ihre Vergangenheit erzählt?",
+      "Was genau hat Mia's Mutter in der Schule angestellt?",
+      "Welche Geheimnisse verbirgt der Raum noch?"
+     ]
+    },
+    "zusammenfassung": "Die Freunde Nex, Mia und Can entdecken in der Schule einen versteckten Raum mit alten Jahrbüchern. Mia entdeckt ein Foto ihrer Mutter als Schulrebellin, was sie überrascht und verwirrt. Die Gruppe beschließt, den Raum zu ihrem Geheimort zu machen und weitere Geheimnisse zu erforschen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Digga, da oben!' durch eine natürlichere Formulierung, z.B. 'Hey, schaut mal da oben!'.",
+     "Zeile 5-7: Entferne oder reduziere die Verwendung von 'Wallah' und 'Bruder' deutlich, um den Dialog authentischer zu gestalten.",
+     "Zeile 12: Ersetze 'Schulrebell!' durch eine konkretere Beschreibung von Mia's Mutter's Handlungen.",
+     "Zeile 17: Gib Nex einen plausibleren Grund für seine impulsive Entscheidung, den Raum zu betreten, z.B. Neugier oder ein Gefühl, dass etwas Wichtiges dort verborgen ist.",
+     "Zeile 27: Konkretisiere, was Mia's Mutter 'auf der Kappe' hat. Gib einen kleinen Hinweis auf ihre Rebellion.",
+     "Zeile 33: Formuliere die Aussage über Mia's Verwirrung um, um sie weniger klischeehaft zu gestalten.",
+     "Füge eine Szene hinzu, in der Mia kurz überlegt, ob sie die Wahrheit über ihre Mutter wirklich wissen will, um den Konflikt zu verstärken."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 652.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 3.88",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.85",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+   "dialog −1 (Code-Prüfung): Slang in 13 von 32 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „bruder“ 7-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „wallah“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 13 von 32 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „bruder“ 7-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 13 von 32 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 7-mal – wirkt wie Füllwort"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„wallah“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Hey, habt ihr das auch gesehen? Lichter in der Schule nachts!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Ich weiß nicht, Leute. Das fühlt sich nicht richtig an.",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Mia und den anderen beiden ist nicht ausreichend entwickelt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 34,
+    "zitat": "Wer hat noch Geheimnisse in der Schule? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und bietet keine Pointe oder Entscheidungen, die nachwirken.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, da oben! Das Klassenzimmer",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und übertrieben. 'Digga' in diesem Kontext ist unpassend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Wallah, die Tür steht offen.",
+    "Kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von 'Wallah' wirkt erzwungen und wenig authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Bruder, deine Mutter war ein Schulrebell!",
+    "Kriterium": "dialog",
+    "problem": "Die Aussage ist platt und wenig informativ. Was bedeutet 'Schulrebell' in diesem Kontext?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Bruder, hör zu. Lass uns den Raum zu",
+    "Kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von 'Bruder' wirkt repetitiv und wenig natürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Bruder, lass uns da rein! Das muss",
+    "Kriterium": "figuren",
+    "problem": "Nex' impulsives Handeln ohne weitere Überlegung wirkt unrealistisch, besonders nach der Entdeckung der Mutter.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Wallah, jetzt hab dich nicht!",
+    "Kriterium": "dialog",
+    "problem": "Die Verwendung von 'Wallah' in dieser Situation ist unpassend und wirkt aufgesetzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Bruder, die hat richtig was auf die Kappe!",
+    "Kriterium": "dialog",
+    "problem": "Die Aussage ist vage und wenig aussagekräftig. Was genau hat Mia's Mutter 'auf der Kappe'?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 31,
+    "Zitat": "Bruder, jetzt chill mal. Das ist doch",
+    "Kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von 'Bruder' und 'chill mal' wirkt repetitiv und wenig natürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 33,
+    "Zitat": "Mia, es ist okay, verwirrt zu sein.",
+    "Kriterium": "dialog",
+    "problem": "Die Aussage ist klischeehaft und wenig hilfreich.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Die Freunde finden einen versteckten Raum in der Schule mit alten Jahrbüchern, in denen Mia ihre Mutter als Schulrebellin entdeckt.",
+   "wer_ist_verantwortlich": "Mia's Mutter ist für die Rebellion in der Vergangenheit verantwortlich, aber sie hat es nie erzählt.",
+   "motiv": "Mia's Mutter hat offenbar etwas in ihrer Schulzeit verborgen, der Grund dafür ist unklar.",
+   "wendung": "Die Entdeckung, dass Mia's Mutter eine Schulrebellin war, ist die Überraschung.",
+   "offene_fragen": [
+    "Warum hat Mia's Mutter nie etwas über ihre Vergangenheit erzählt?",
+    "Was genau hat Mia's Mutter in der Schule angestellt?",
+    "Welche Geheimnisse verbirgt der Raum noch?"
+   ]
+  },
+  "zusammenfassung": "Die Freunde Nex, Mia und Can entdecken in der Schule einen versteckten Raum mit alten Jahrbüchern. Mia entdeckt ein Foto ihrer Mutter als Schulrebellin, was sie überrascht und verwirrt. Die Gruppe beschließt, den Raum zu ihrem Geheimort zu machen und weitere Geheimnisse zu erforschen.",
+  "anweisungen": [
+   "Verändere die Einleitung, um sie interessanter und einladender zu gestalten.",
+   "Entwickle den Konflikt zwischen Mia und den anderen beiden Figuren, um die Geschichte spannender zu machen.",
+   "Füge eine Pointe oder Entscheidungen am Ende hinzu, die nachwirken und die Geschichte abschließen.",
+   "Entwickle die Charaktere weiter, um ihre Motivationen und Handlungen klarer zu machen.",
+   "Füge mehr Details und Überraschungen hinzu, um die Wendung der Geschichte zu verbessern.",
+   "Zeile 2: Ersetze 'Digga, da oben!' durch eine natürlichere Formulierung, z.B. 'Hey, schaut mal da oben!'.",
+   "Zeile 5-7: Entferne oder reduziere die Verwendung von 'Wallah' und 'Bruder' deutlich, um den Dialog authentischer zu gestalten.",
+   "Zeile 12: Ersetze 'Schulrebell!' durch eine konkretere Beschreibung von Mia's Mutter's Handlungen.",
+   "Zeile 17: Gib Nex einen plausibleren Grund für seine impulsive Entscheidung, den Raum zu betreten, z.B. Neugier oder ein Gefühl, dass etwas Wichtiges dort verborgen ist.",
+   "Zeile 27: Konkretisiere, was Mia's Mutter 'auf der Kappe' hat. Gib einen kleinen Hinweis auf ihre Rebellion.",
+   "Zeile 33: Formuliere die Aussage über Mia's Verwirrung um, um sie weniger klischeehaft zu gestalten.",
+   "Füge eine Szene hinzu, in der Mia kurz überlegt, ob sie die Wahrheit über ihre Mutter wirklich wissen will, um den Konflikt zu verstärken."
+  ]
+ },
+ "werkstatt_lauf": "35"
+}

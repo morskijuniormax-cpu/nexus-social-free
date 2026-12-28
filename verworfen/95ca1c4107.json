@@ -1,0 +1,815 @@
+{
+ "saetze": [
+  "Lina's Kunstwerke sind viral – doch sie hat sie nie gepostet.",
+  "Alter, wer hat das denn gemacht?",
+  "Die sind überall! Wer auch immer das war, hat Geschmack!",
+  "Das war Ben, oder? Der hat echt kein Recht dazu!",
+  "Lasst uns erst reden. Ich weiß, warum er das getan hat.",
+  "Seine Eltern haben ihm gedroht, sein Handy wegzunehmen. Er wollte seine Follower-Zahlen steigern.",
+  "Das ist keine Entschuldigung! Er hat dich benutzt, Lina.",
+  "Ich... ich wusste, dass Ben sein Passwort unter seiner Tastatur versteckt. Ich hab's genommen, um seine Nachrichten zu lesen.",
+  "Und was hast du herausgefunden?",
+  "Er hat deine Kunstwerke absichtlich gepostet, Lina. Er wusste, dass sie gut sind.",
+  "Das ist nicht in Ordnung, Ben. Du hättest sie fragen müssen.",
+  "Und was jetzt? Er muss das wieder gutmachen!",
+  "Ich hab eine Idee! Ben, du postest eine Story, dass Lina die eigentliche Künstlerin ist. Und du entschuldigst dich öffentlich!",
+  "Das ist fair.",
+  "Und du löschst alle Posts, die du ohne ihre Erlaubnis gemacht hast!",
+  "Und du, Lina, kannst deine eigenen Kunstwerke posten und deine Follower-Zahlen steigern!",
+  "Das klingt nach einem Deal.",
+  "Aber wenn er das nicht macht, dann...",
+  "Dann was? Was willst du tun?",
+  "Dann werde ich seine Eltern anrufen und ihnen alles erzählen!",
+  "Das ist nicht nötig. Ben wird das richtig machen.",
+  "Was würdest du tun, wenn dein bester Freund dich betrügt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "nex",
+  "can",
+  "lea",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "nex",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Kunstwerke",
+  "viral",
+  "Betrug",
+  "Instagram",
+  "Konfrontation",
+  "Gerechtigkeit",
+  "Passwort",
+  "Klatsch"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Kurzgeschichte",
+  "#Animiert",
+  "#Jugend",
+  "#Freundschaft",
+  "#Betrug",
+  "#Instagram",
+  "#Gerechtigkeit"
+ ],
+ "titel": "Viral gegen Willen",
+ "stimmung": "drama",
+ "beschreibung": "Lina entdeckt, dass ihr bester Freund Ben ihre Kunstwerke ohne Erlaubnis auf Instagram postet. Sie muss sich entscheiden, ob sie ihn konfrontiert oder selbst aktiv wird. Wer hat recht und wer ist der Schuldige?",
+ "pruef_fehler": [],
+ "woerter": 225,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "can"
+ ],
+ "idee": "Lina entdeckt, dass ihr bester Freund Ben heimlich ihre Kunstwerke für seine Instagram-Seite postet und damit viral geht, ohne sie zu fragen, und sie muss entscheiden, ob sie ihn konfrontiert oder selbst aktiv wird.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Ben hat Lina's Kunstwerke ohne Erlaubnis gepostet, weil er seine eigenen Follower-Zahlen steigern wollte, nachdem seine Eltern ihm drohten, sein Handy wegzunehmen.\n\nMOTIVE:\n- Nex: Will Ben konfrontieren, aber Lina beschützen.\n- Lina: Fühlt sich betrogen und will Gerechtigkeit.\n- Can: Will den Streit schlichten und eine Lösung finden.\n- Lea: Will den Klatsch verbreiten und hat heimlich Bens Passwort gestohlen.\n\nHOOK: \"Lina's Kunstwerke sind viral – doch sie hat sie nie gepostet.\"\n\nKONFLIKT: Lina will Ben zur Rede stellen, weil er ihre Kunstwerke ohne Erlaubnis nutzt. Nex unterstützt sie, während Lea die Geschichte schon überall herum erzählt und Can versucht, die Situation zu beruhigen.\n\nHINWEISE:\n- Lea: \"Ich wusste ja immer, dass Ben ein bisschen zu viel Zeit auf Instagram verbringt.\"\n- Can: \"Ben hat mir letztens erzählt, dass seine Eltern ihm drohten, sein Handy wegzunehmen.\"\n\nFALSCHE_FAEHRTE: Man könnte denken, dass Lea die Kunstwerke gepostet hat, um Aufmerksamkeit zu bekommen, weil sie die Klatschbase ist.\n\nESKALATION: Lina stellt Ben öffentlich zur Rede, und die Situation eskaliert, als Lea Bens Passwort verrät und seine privaten Nachrichten zeigt, die beweisen, dass er die Kunstwerke absichtlich ohne Lina's Erlaubnis gepostet hat.\n\nWENDUNG: Es stellt sich heraus, dass Lea heimlich Bens Passwort gestohlen hat und seine Nachrichten gelesen hat, um Klatsch zu sammeln.\n\nAUFLOESUNG: \"Ich habe sein Passwort gestohlen, um Klatsch zu sammeln. Ich wusste nicht, dass es so ernst war.\" (Lea)\n\nENDE: Lina entscheidet sich, Ben zu vergeben, aber nur, wenn er öffentlich zugibt, was er getan hat und ihre Kunstwerke mit ihrem Namen postet. Nex ist stolz auf Lina, und Can ist erleichtert, dass der Streit beigelegt ist.\n\nSTIMMUNG: drama\n\nORTE: jugendzimmer, schulhof",
+ "id": "95ca1c4107",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.51,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 10 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 191 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 10 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 7,
+     "zitat": "Ich wusste ja immer, dass Ben ein bisschen zu viel Zeit auf Instagram verbringt.",
+     "kriterium": "motiv",
+     "problem": "Es wird angedeutet, dass Ben zu viel Zeit auf Instagram verbringt, aber es ist unklar, ob dies sein Motiv war, Linas Kunstwerke zu posten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich habe sein Passwort gestohlen, um Klatsch zu sammeln. Ich wusste nicht, dass es so ernst war.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Lea an Bens Passwort gekommen ist und warum sie es gestohlen hat, um Klatsch zu sammeln.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Und keine Ausreden mehr, Bruder!",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog klingt nicht wie ein echter 17-Jähriger und ist etwas gestelzt.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Linas Kunstwerke wurden ohne ihre Erlaubnis online gepostet und gingen viral.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "unklar",
+    "wendung": "Lea hat Bens Passwort und schlägt vor, dass er eine Story postet, um Lina als Künstlerin zu erkennen und sich zu entschuldigen.",
+    "offene_fragen": [
+     "Was war Bens Motiv, Linas Kunstwerke zu posten?",
+     "Wird Ben Leas Vorschlag folgen?"
+    ]
+   },
+   "zusammenfassung": "Linas Kunstwerke werden ohne ihre Erlaubnis online gepostet und gehen viral. Nex und ihre Freunde müssen herausfinden, wer dahintersteckt und wie sie es wieder gutmachen können.",
+   "anweisungen": [
+    "Klarstellen, warum Ben Linas Kunstwerke ohne ihre Erlaubnis gepostet hat.",
+    "Erklären, wie Lea an Bens Passwort gekommen ist und warum sie es gestohlen hat.",
+    "Nex' Dialog in Zeile 17 anpassen, damit er natürlicher klingt.",
+    "Die Geschichte könnte etwas mehr Konflikt und Spannung gebrauchen, um das Interesse der Zuschauer zu halten.",
+    "Die Überraschung in Zeile 19 könnte etwas stärker sein, um die Wendung zu verstärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 326.1
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.93,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 10 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 191 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 10 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, wer hat das denn gepostet?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unnatürlich. 'Digga' passt hier nicht zum Ton.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Krank! Die sind komplett viral!",
+     "Kriterium": "dialog",
+     "problem": "Wieder zu viel Slang, wirkt unauthentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich hab sein Passwort! Ich wollte nur ein bisschen Klatsch sammeln.",
+     "Kriterium": "logik",
+     "problem": "Das Motiv ist schwach und unglaubwürdig. Das Stehlen eines Passworts für Klatsch ist übertrieben und wenig nachvollziehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Ich habe sein Passwort gestohlen, um Klatsch zu sammeln. Ich wusste nicht, dass es so ernst war.",
+     "Kriterium": "figuren",
+     "problem": "Leas Aussage wirkt unaufrichtig und entschuldigend. Sie wusste, dass es falsch war, aber tut es herunterspielen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Klar, indem er sich entschuldigt und ihre Kunstwerke löscht!",
+     "Kriterium": "logik",
+     "problem": "Die Lösung ist zu einfach und unrealistisch. Eine öffentliche Entschuldigung löst das Problem nicht vollständig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Ben, du postest eine Story, dass Lina die eigentliche Künstlerin ist.",
+     "Kriterium": "straffheit",
+     "problem": "Die Anweisung ist umständlich formuliert und könnte prägnanter sein.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Was würdest du tun, wenn jemand deine Kunstwerke ohne Erlaubnis postet?",
+     "Kriterium": "ende",
+     "problem": "Die Frage ist generisch und wenig ansprechend. Das Ende ist abrupt und bietet keine echte Pointe.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Linas Kunstwerke werden online viral, ohne dass sie sie gepostet hat.",
+    "wer_ist_verantwortlich": "Ben hat Linas Kunstwerke ohne ihre Erlaubnis gepostet.",
+    "motiv": "Ben wollte Aufmerksamkeit erregen, möglicherweise aufgrund von Problemen mit seinen Eltern.",
+    "wendung": "Lea hat Bens Passwort gestohlen, um Klatsch zu sammeln, was zur Veröffentlichung der Kunstwerke führte.",
+    "offene_fragen": [
+     "Warum hat Ben Lina's Kunstwerke gepostet und nicht seine eigenen?",
+     "Wie genau drohten Bens Eltern ihm, sein Handy wegzunehmen?"
+    ]
+   },
+   "zusammenfassung": "Linas Kunstwerke werden online viral, obwohl sie sie nicht gepostet hat. Nex, Lea und Can entdecken, dass Ben sie ohne ihre Erlaubnis veröffentlicht hat, um Aufmerksamkeit zu erregen, da er selbst Probleme mit seinen Eltern hat. Die Gruppe schmiedet einen Plan, Ben dazu zu bringen, sich öffentlich zu entschuldigen und Lina als die eigentliche Künstlerin zu nennen.",
+   "anweisungen": [
+    "Zeile 2 & 3: Überarbeite den Dialog, um den Slang zu reduzieren und ihn natürlicher klingen zu lassen. Vermeide übertriebene Ausdrücke.",
+    "Zeile 9 & 10: Überdenke Leas Motiv für das Passwort-Stehlen. Mache es glaubwürdiger oder entferne die Szene komplett.",
+    "Zeile 16: Erweitere die Konsequenzen von Bens Entschuldigung. Was passiert, nachdem er sich entschuldigt hat? Gibt es noch Probleme?",
+    "Zeile 19: Formuliere die Anweisung an Ben präziser und direkter.",
+    "Zeile 23: Ersetze die Frage durch eine überraschende Wendung oder eine Cliffhanger-Situation, die zum nächsten Video anregt.",
+    "Gesamt: Entwickle Bens Motiv weiter. Warum postet er Lina's Kunstwerke? Was ist sein Problem mit seinen Eltern wirklich?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 454.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Er hat deine Kunstwerke absichtlich gepostet, Lina. Er wusste, dass sie gut sind.",
+     "kriterium": "logik",
+     "problem": "Dieser Satz ist unlogisch, da Ben die Kunstwerke ohne Linas Erlaubnis gepostet hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Aber wenn er das nicht macht, dann...",
+     "kriterium": "dialog",
+     "problem": "Diese Zeile ist unklar, da Nex keine konkrete Drohung aussprechen möchte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Das ist nicht nötig. Ben wird das richtig machen.",
+     "kriterium": "ende",
+     "problem": "Diese Zeile ist unklar, da Can keine Beweise dafür hat, dass Ben seine Fehler korrigieren wird.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Linas Kunstwerke wurden ohne ihre Erlaubnis online geteilt.",
+    "wer_ist_verantwortlich": "Ben",
+    "motiv": "Er wollte seine Follower-Zahlen steigern.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Linas Kunstwerke werden ohne ihre Erlaubnis online geteilt. Nex und ihre Freunde finden heraus, dass Ben dies getan hat, um seine Follower-Zahlen zu steigern. Sie zwingen ihn, die Wahrheit zu gestehen und sich zu entschuldigen.",
+   "anweisungen": [
+    "In Zeile 10 sollte klargestellt werden, dass Ben die Kunstwerke ohne Linas Wissen gepostet hat.",
+    "In Zeile 18 sollte Nex eine konkrete Drohung aussprechen, um Ben unter Druck zu setzen.",
+    "In Zeile 21 sollte Can eine Begründung dafür geben, warum er glaubt, dass Ben seine Fehler korrigieren wird."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 295.6
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, wer hat das denn gemacht?",
+     "Kriterium": "dialog",
+     "problem": "Der Slang wirkt gezwungen und unnatürlich. Nex klingt zu formell für einen aufgeregten Teenager.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Die sind überall! Wer auch immer das war",
+     "Kriterium": "dialog",
+     "problem": "Lea's Reaktion ist übertrieben und unglaubwürdig. 'Überall' ist zu vage.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Seine Eltern haben ihm gedroht",
+     "Kriterium": "logik",
+     "problem": "Die Motivation für Bens Handlungen ist schwach und unplausibel. Warum drohen die Eltern ihm, das Handy wegzunehmen, wenn er Follower-Zahlen steigern will?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Ich... ich wusste, dass Ben sein Passwort",
+     "Kriterium": "figuren",
+     "problem": "Leas Handlungen sind widersprüchlich. Sie ist laut und dramatisch, aber nervös und zurückhaltend, als sie ihr Geständnis ablegt. Ihre Motivation, Bens Nachrichten zu lesen, ist unklar.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Er muss das wieder gutmachen!",
+     "Kriterium": "dialog",
+     "problem": "Die Formulierung ist steif und unnatürlich. Nex klingt wie ein Erwachsener.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Dann werde ich seine Eltern anrufen",
+     "Kriterium": "konflikt",
+     "problem": "Nex' Drohung ist übertrieben und unrealistisch. Es eskaliert zu schnell und wirkt unglaubwürdig.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Dann werde ich seine Eltern anrufen",
+     "Kriterium": "logik",
+     "problem": "Die Reaktion von Nex ist unverhältnismäßig und unlogisch. Es gibt keinen Grund, warum sie die Eltern anrufen sollte.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Linas Kunstwerke werden online gestellt, ohne ihre Erlaubnis.",
+    "wer_ist_verantwortlich": "Ben hat die Kunstwerke gepostet, nachdem Lea sein Passwort gestohlen hatte.",
+    "motiv": "Ben wollte seine Follower-Zahlen steigern und hat Lina benutzt, um dies zu erreichen.",
+    "wendung": "Lea hat Bens Passwort gestohlen und wusste, dass er Linas Kunstwerke posten würde.",
+    "offene_fragen": [
+     "Warum hat Ben Lina benutzt, anstatt seine eigene Kunst zu posten?",
+     "Wie hat Ben Lina benutzt, ohne dass sie etwas davon wusste?"
+    ]
+   },
+   "zusammenfassung": "Linas Kunstwerke werden ohne ihre Zustimmung online gestellt. Nex, Lea und Can versuchen herauszufinden, wer dafür verantwortlich ist und stellen fest, dass es Ben war, der Leas Passwort gestohlen hat. Sie schmieden einen Plan, um Ben zur Rechenschaft zu ziehen und Lina zu helfen, ihre Kunst zu veröffentlichen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Alter, wer hat das denn gemacht?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zur Hölle?!').",
+    "Zeile 3: Überarbeite Leas Reaktion, um sie weniger übertrieben zu gestalten. Konzentriere dich auf ihre Neugierde und ihren Klatsch-Drang.",
+    "Zeile 6: Entwickle Bens Motivation weiter. Warum drohen seine Eltern ihm? Was ist der Hintergrund?",
+    "Zeile 8: Gib Lea eine stärkere Motivation, Bens Nachrichten zu lesen. Ist sie eifersüchtig, besorgt oder neugierig?",
+    "Zeile 18: Entferne die Drohung, Nex' Eltern anzurufen. Suche nach einer realistischeren und glaubwürdigeren Lösung für den Konflikt.",
+    "Zeile 20: Entferne die Drohung, Nex' Eltern anzurufen. Suche nach einer realistischeren und glaubwürdigeren Lösung für den Konflikt.",
+    "Überprüfe den gesamten Dialog auf natürliche Sprache und vermeide steife Formulierungen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 470.7
+  }
+ ],
+ "dauer_s": 1631.3,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 134.3,
+  "plan_s": 339.1,
+  "dialog_s": 493.1,
+  "lektorat_s": 426.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 686.6,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 5.0,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 6.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.46,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.56,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Er hat deine Kunstwerke absichtlich gepostet, Lina. Er wusste, dass sie gut sind.",
+      "kriterium": "logik",
+      "problem": "Dieser Satz ist unlogisch, da Ben die Kunstwerke ohne Linas Erlaubnis gepostet hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Aber wenn er das nicht macht, dann...",
+      "kriterium": "dialog",
+      "problem": "Diese Zeile ist unklar, da Nex keine konkrete Drohung aussprechen möchte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Das ist nicht nötig. Ben wird das richtig machen.",
+      "kriterium": "ende",
+      "problem": "Diese Zeile ist unklar, da Can keine Beweise dafür hat, dass Ben seine Fehler korrigieren wird.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Linas Kunstwerke wurden ohne ihre Erlaubnis online geteilt.",
+     "wer_ist_verantwortlich": "Ben",
+     "motiv": "Er wollte seine Follower-Zahlen steigern.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Linas Kunstwerke werden ohne ihre Erlaubnis online geteilt. Nex und ihre Freunde finden heraus, dass Ben dies getan hat, um seine Follower-Zahlen zu steigern. Sie zwingen ihn, die Wahrheit zu gestehen und sich zu entschuldigen.",
+    "anweisungen": [
+     "In Zeile 10 sollte klargestellt werden, dass Ben die Kunstwerke ohne Linas Wissen gepostet hat.",
+     "In Zeile 18 sollte Nex eine konkrete Drohung aussprechen, um Ben unter Druck zu setzen.",
+     "In Zeile 21 sollte Can eine Begründung dafür geben, warum er glaubt, dass Ben seine Fehler korrigieren wird."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 295.6
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Alter, wer hat das denn gemacht?",
+      "Kriterium": "dialog",
+      "problem": "Der Slang wirkt gezwungen und unnatürlich. Nex klingt zu formell für einen aufgeregten Teenager.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Die sind überall! Wer auch immer das war",
+      "Kriterium": "dialog",
+      "problem": "Lea's Reaktion ist übertrieben und unglaubwürdig. 'Überall' ist zu vage.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Seine Eltern haben ihm gedroht",
+      "Kriterium": "logik",
+      "problem": "Die Motivation für Bens Handlungen ist schwach und unplausibel. Warum drohen die Eltern ihm, das Handy wegzunehmen, wenn er Follower-Zahlen steigern will?",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Ich... ich wusste, dass Ben sein Passwort",
+      "Kriterium": "figuren",
+      "problem": "Leas Handlungen sind widersprüchlich. Sie ist laut und dramatisch, aber nervös und zurückhaltend, als sie ihr Geständnis ablegt. Ihre Motivation, Bens Nachrichten zu lesen, ist unklar.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Er muss das wieder gutmachen!",
+      "Kriterium": "dialog",
+      "problem": "Die Formulierung ist steif und unnatürlich. Nex klingt wie ein Erwachsener.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Dann werde ich seine Eltern anrufen",
+      "Kriterium": "konflikt",
+      "problem": "Nex' Drohung ist übertrieben und unrealistisch. Es eskaliert zu schnell und wirkt unglaubwürdig.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Dann werde ich seine Eltern anrufen",
+      "Kriterium": "logik",
+      "problem": "Die Reaktion von Nex ist unverhältnismäßig und unlogisch. Es gibt keinen Grund, warum sie die Eltern anrufen sollte.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Linas Kunstwerke werden online gestellt, ohne ihre Erlaubnis.",
+     "wer_ist_verantwortlich": "Ben hat die Kunstwerke gepostet, nachdem Lea sein Passwort gestohlen hatte.",
+     "motiv": "Ben wollte seine Follower-Zahlen steigern und hat Lina benutzt, um dies zu erreichen.",
+     "wendung": "Lea hat Bens Passwort gestohlen und wusste, dass er Linas Kunstwerke posten würde.",
+     "offene_fragen": [
+      "Warum hat Ben Lina benutzt, anstatt seine eigene Kunst zu posten?",
+      "Wie hat Ben Lina benutzt, ohne dass sie etwas davon wusste?"
+     ]
+    },
+    "zusammenfassung": "Linas Kunstwerke werden ohne ihre Zustimmung online gestellt. Nex, Lea und Can versuchen herauszufinden, wer dafür verantwortlich ist und stellen fest, dass es Ben war, der Leas Passwort gestohlen hat. Sie schmieden einen Plan, um Ben zur Rechenschaft zu ziehen und Lina zu helfen, ihre Kunst zu veröffentlichen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Alter, wer hat das denn gemacht?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zur Hölle?!').",
+     "Zeile 3: Überarbeite Leas Reaktion, um sie weniger übertrieben zu gestalten. Konzentriere dich auf ihre Neugierde und ihren Klatsch-Drang.",
+     "Zeile 6: Entwickle Bens Motivation weiter. Warum drohen seine Eltern ihm? Was ist der Hintergrund?",
+     "Zeile 8: Gib Lea eine stärkere Motivation, Bens Nachrichten zu lesen. Ist sie eifersüchtig, besorgt oder neugierig?",
+     "Zeile 18: Entferne die Drohung, Nex' Eltern anzurufen. Suche nach einer realistischeren und glaubwürdigeren Lösung für den Konflikt.",
+     "Zeile 20: Entferne die Drohung, Nex' Eltern anzurufen. Suche nach einer realistischeren und glaubwürdigeren Lösung für den Konflikt.",
+     "Überprüfe den gesamten Dialog auf natürliche Sprache und vermeide steife Formulierungen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 470.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.37"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Er hat deine Kunstwerke absichtlich gepostet, Lina. Er wusste, dass sie gut sind.",
+    "kriterium": "logik",
+    "problem": "Dieser Satz ist unlogisch, da Ben die Kunstwerke ohne Linas Erlaubnis gepostet hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Aber wenn er das nicht macht, dann...",
+    "kriterium": "dialog",
+    "problem": "Diese Zeile ist unklar, da Nex keine konkrete Drohung aussprechen möchte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Das ist nicht nötig. Ben wird das richtig machen.",
+    "kriterium": "ende",
+    "problem": "Diese Zeile ist unklar, da Can keine Beweise dafür hat, dass Ben seine Fehler korrigieren wird.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Alter, wer hat das denn gemacht?",
+    "Kriterium": "dialog",
+    "problem": "Der Slang wirkt gezwungen und unnatürlich. Nex klingt zu formell für einen aufgeregten Teenager.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Die sind überall! Wer auch immer das war",
+    "Kriterium": "dialog",
+    "problem": "Lea's Reaktion ist übertrieben und unglaubwürdig. 'Überall' ist zu vage.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Seine Eltern haben ihm gedroht",
+    "Kriterium": "logik",
+    "problem": "Die Motivation für Bens Handlungen ist schwach und unplausibel. Warum drohen die Eltern ihm, das Handy wegzunehmen, wenn er Follower-Zahlen steigern will?",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Ich... ich wusste, dass Ben sein Passwort",
+    "Kriterium": "figuren",
+    "problem": "Leas Handlungen sind widersprüchlich. Sie ist laut und dramatisch, aber nervös und zurückhaltend, als sie ihr Geständnis ablegt. Ihre Motivation, Bens Nachrichten zu lesen, ist unklar.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Er muss das wieder gutmachen!",
+    "Kriterium": "dialog",
+    "problem": "Die Formulierung ist steif und unnatürlich. Nex klingt wie ein Erwachsener.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Dann werde ich seine Eltern anrufen",
+    "Kriterium": "konflikt",
+    "problem": "Nex' Drohung ist übertrieben und unrealistisch. Es eskaliert zu schnell und wirkt unglaubwürdig.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Dann werde ich seine Eltern anrufen",
+    "Kriterium": "logik",
+    "problem": "Die Reaktion von Nex ist unverhältnismäßig und unlogisch. Es gibt keinen Grund, warum sie die Eltern anrufen sollte.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Linas Kunstwerke werden online gestellt, ohne ihre Erlaubnis.",
+   "wer_ist_verantwortlich": "Ben hat die Kunstwerke gepostet, nachdem Lea sein Passwort gestohlen hatte.",
+   "motiv": "Ben wollte seine Follower-Zahlen steigern und hat Lina benutzt, um dies zu erreichen.",
+   "wendung": "Lea hat Bens Passwort gestohlen und wusste, dass er Linas Kunstwerke posten würde.",
+   "offene_fragen": [
+    "Warum hat Ben Lina benutzt, anstatt seine eigene Kunst zu posten?",
+    "Wie hat Ben Lina benutzt, ohne dass sie etwas davon wusste?"
+   ]
+  },
+  "zusammenfassung": "Linas Kunstwerke werden ohne ihre Zustimmung online gestellt. Nex, Lea und Can versuchen herauszufinden, wer dafür verantwortlich ist und stellen fest, dass es Ben war, der Leas Passwort gestohlen hat. Sie schmieden einen Plan, um Ben zur Rechenschaft zu ziehen und Lina zu helfen, ihre Kunst zu veröffentlichen.",
+  "anweisungen": [
+   "In Zeile 10 sollte klargestellt werden, dass Ben die Kunstwerke ohne Linas Wissen gepostet hat.",
+   "In Zeile 18 sollte Nex eine konkrete Drohung aussprechen, um Ben unter Druck zu setzen.",
+   "In Zeile 21 sollte Can eine Begründung dafür geben, warum er glaubt, dass Ben seine Fehler korrigieren wird.",
+   "Zeile 2: Ersetze 'Alter, wer hat das denn gemacht?' durch eine natürlichere Reaktion, die Nex' Charakter widerspiegelt (z.B. 'Was zur Hölle?!').",
+   "Zeile 3: Überarbeite Leas Reaktion, um sie weniger übertrieben zu gestalten. Konzentriere dich auf ihre Neugierde und ihren Klatsch-Drang.",
+   "Zeile 6: Entwickle Bens Motivation weiter. Warum drohen seine Eltern ihm? Was ist der Hintergrund?",
+   "Zeile 8: Gib Lea eine stärkere Motivation, Bens Nachrichten zu lesen. Ist sie eifersüchtig, besorgt oder neugierig?",
+   "Zeile 18: Entferne die Drohung, Nex' Eltern anzurufen. Suche nach einer realistischeren und glaubwürdigeren Lösung für den Konflikt.",
+   "Zeile 20: Entferne die Drohung, Nex' Eltern anzurufen. Suche nach einer realistischeren und glaubwürdigeren Lösung für den Konflikt.",
+   "Überprüfe den gesamten Dialog auf natürliche Sprache und vermeide steife Formulierungen."
+  ]
+ },
+ "werkstatt_lauf": "35"
+}

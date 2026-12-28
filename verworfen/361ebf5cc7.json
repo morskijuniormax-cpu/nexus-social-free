@@ -1,0 +1,654 @@
+{
+ "saetze": [
+  "Finn weiß alles über dich – selbst deine peinlichsten Gedanken!",
+  "Alter, Finn, was soll der Mist? Du kannst nicht einfach Linas Gedanken ausbreiten!",
+  "Ehrlich jetzt? Wie kannst du das wissen?",
+  "Ohne Scheiß? Finn, du kannst wirklich Gedanken lesen?",
+  "Das ist so unfair! Lina, komm, wir hauen ab.",
+  "Ich mein ja nur, aber Finn kann nicht wirklich Gedanken lesen.",
+  "Warte, was? Mia, wie kannst du das sagen?",
+  "Genau! Finn, du bist so ein Arschloch!",
+  "Nex, schau mal, was ich gefunden habe.",
+  "Huzz, Finns Handy! Und da ist ein Foto von Linas Tagebuch!",
+  "Finn, du hast Linas Tagebuch gelesen, nicht ihre Gedanken!",
+  "Nächstes Mal denkst du lieber zweimal nach, bevor du jemandem wehtust.",
+  "Finn, warum hast du das gemacht? Das ist so falsch!",
+  "Finn, du musst verstehen, dass das sehr verletzend ist.",
+  "Und du hast unsere Clique gegen Lina aufgebracht! Das ist kacke, Alter!",
+  "Aber warum auf diese Art? Das ist doch nicht cool.",
+  "Finn, du musst das wieder gutmachen. Sag allen die Wahrheit.",
+  "Ja, und du wirst dich bei Lina entschuldigen, persönlich!",
+  "Und was ist mit der Clique? Werden sie dir verzeihen?",
+  "Das wird Zeit brauchen. Aber wenn Finn ehrlich ist, haben sie eine Chance.",
+  "Wer von euch hätte in dieser Situation die Wahrheit gesagt? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Gedanken lesen",
+  "Tagebuch",
+  "Privatsphäre",
+  "Lüge",
+  "Freundschaft",
+  "Wahrheit",
+  "Schuld",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Gedankendieb",
+  "#Wahrheit",
+  "#Freundschaft",
+  "#Lüge",
+  "#Tagebuch",
+  "#Schulhof",
+  "#Geheimnis",
+  "#Entschuldigung"
+ ],
+ "titel": "Finn, der Gedankendieb",
+ "stimmung": "emotional",
+ "beschreibung": "Finn behauptet, Gedanken lesen zu können, und verrät Linas peinlichste Gedanken. Doch dann stellt sich heraus, dass er nur ihr Tagebuch gelesen hat. Wer hat recht?",
+ "pruef_fehler": [
+  "zu kurz: 209 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 209,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Linas neuer Mitschüler Finn behauptet, er könne Gedanken lesen, und verrät Linas peinliche Gedanken über ihren crush, was die Clique gegen sie aufbringt, doch dann stellt sich heraus, dass Finn nur ihre Handschrift entziffern konnte, die er an ihrem Spind gesehen hat.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Finn kann keine Gedanken lesen, aber er hat Linas Tagebuch in ihrem Spind gefunden und ihre Gedanken daraus vorgelesen.\n\nMOTIVE:\n- Nex: Will Lina helfen und Finn zur Rede stellen, weil sie unfair behandelt wird.\n- Mia: Will die Wahrheit herausfinden, weil sie merkt, dass etwas nicht stimmt.\n- Robin: Will Frieden in der Clique halten und glaubt Finn, weil er ihn sympathisch findet.\n- Lina: Will ihre Privatsphäre schützen und ist verletzt, weil ihre Gedanken öffentlich wurden.\n- Finn: Will Aufmerksamkeit und Anerkennung, aber nicht durch Betrug.\n\nHOOK: \"Finn weiß alles über dich – selbst deine peinlichsten Gedanken!\"\n\nKONFLIKT: Lina gegen Finn – Lina will ihre Privatsphäre schützen, Finn will Aufmerksamkeit.\n\nHINWEISE:\n- Finn: \"Ich habe deine Handschrift gesehen, sie ist ganz besonders.\"\n- Lina: \"Ich schreibe meine Gedanken immer auf, aber das ist privat!\"\n\nFALSCHE_FAEHRTE: Die Clique verdächtigt Lina, sie würde übertreiben, weil sie denkt, dass Finn wirklich Gedanken lesen kann.\n\nESKALATION: Die Clique lacht Lina aus, weil Finn immer mehr \"Gedanken\" preisgibt, die alle treffen. Lina wird immer verzweifelter.\n\nWENDUNG: Nex findet Finns Handy, auf dem ein Foto von Linas Tagebuch ist.\n\nAUFLOESUNG: Mia: \"Finn, du hast Linas Tagebuch gelesen, nicht ihre Gedanken!\"\n\nENDE: Finn gibt zu und entschuldigt sich. Lina ist erleichtert, aber die Clique ist sauer auf Finn. Nex sagt: \"Nächstes Mal denkst du lieber zweimal nach, bevor du jemandem wehtust.\"\n\nSTIMMUNG: emotional|spannung\n\nORTE: schulhof|klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 2388.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 346.4,
+  "plan_s": 439.1,
+  "dialog_s": 739.8,
+  "lektorat_s": 506.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "361ebf5cc7",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 209 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Alter, Finn, was soll der Mist?",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Ehrlich jetzt? Wie kannst du das wissen?",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Nächstes Mal denkst du lieber zweimal nach, bevor du jemandem wehtust.",
+     "kriterium": "ende",
+     "problem": "Die Pointe fehlt und es gibt keine nachhaltige Wirkung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Finn hat Linas Gedanken gelesen und sie damit verletzt.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Finn hat Linas Gedanken gelesen und sie damit verletzt. Nex und Mia entdecken, dass Finn in Wahrheit Linas Tagebuch gelesen hat. Finn muss sich bei Lina und der Clique entschuldigen und die Wahrheit sagen.",
+   "anweisungen": [
+    "In Zeile 2 und 7 die Sprache an die Zielgruppe anpassen.",
+    "In Zeile 12 eine Pointe oder nachhaltige Wirkung hinzufügen.",
+    "Das Motiv von Finn klarer herausarbeiten.",
+    "Eine überraschende Wendung einbauen.",
+    "Den Konflikt zwischen Finn und der Clique vertiefen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 376.5
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "zu kurz: 209 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Finn weiß alles über dich",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist generisch und wenig fesselnd. Er weckt keine Neugierde auf die spezifische Geschichte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Alter, Finn, was soll der Mist?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben. Die Reaktion von Nex ist überzogen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Ehrlich jetzt? Wie kannst du das wissen?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist repetitiv und wenig informativ. Mias Aussage ist eine Wiederholung von Nex' Frage.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "zitat": "Genau! Finn, du bist so ein Arschloch!",
+     "kriterium": "dialog",
+     "problem": "Die Sprache ist für die Zielgruppe unangemessen und wirkt unpassend. Es ist ein unnötig aggressiver Ausbruch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Nächstes Mal denkst du lieber zweimal nach",
+     "kriterium": "dialog",
+     "problem": "Die Moral von der Geschicht ist platt und der Dialog wirkt wie eine billige Moralpredigt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Und du hast unsere Clique gegen Lina aufgebracht!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt ist oberflächlich und wenig nuanciert. Die Anschuldigungen wirken unbegründet.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Finn, du musst das wieder gutmachen.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Konsequenz für Finns Handlungen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Das wird Zeit brauchen.",
+     "kriterium": "ende",
+     "problem": "Die Aussage ist vage und lässt die Frage offen, ob die Freundschaften wirklich wiederhergestellt werden können.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Finn verbreitet Informationen, die er angeblich aus Linas Gedanken erhalten hat, was zu einem Konflikt führt.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "unklar",
+    "wendung": "Mia enthüllt, dass Finn Linas Tagebuch gelesen hat, nicht ihre Gedanken.",
+    "offene_fragen": [
+     "Warum hat Finn Linas Tagebuch gelesen?",
+     "Wie hat Finn die Informationen aus dem Tagebuch verbreitet?",
+     "Was genau hat Finn in Linas Tagebuch gelesen, das er weitergegeben hat?"
+    ]
+   },
+   "zusammenfassung": "Finn verbreitet scheinbar die Gedanken von Lina, was zu Aufregung und Anschuldigungen in der Clique führt. Mia deckt auf, dass Finn stattdessen Linas Tagebuch gelesen hat. Finn muss sich bei Lina entschuldigen und die Wahrheit sagen, um die Freundschaften zu retten.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog. Reduziere die Aggressivität und finde eine natürlichere Formulierung für Nex' Reaktion.",
+    "Zeile 8: Entferne die Beleidigung. Konzentriere dich auf die Beschreibung von Nex' Frustration, ohne auf vulgäre Ausdrücke zurückzugreifen.",
+    "Zeile 12: Formuliere die Moral des Geschicht subtiler. Lasse die Figuren die Konsequenzen ihrer Handlungen selbst erkennen.",
+    "Zeile 17: Gib Finn eine konkretere Aufgabe, um die Situation zu verbessern. Anstatt nur zu sagen, dass er sich entschuldigen soll, gib ihm eine spezifische Handlung, die er ausführen kann.",
+    "Zeile 20: Gib einen Hoffnungsschimmer für die Zukunft der Freundschaften. Zeige, dass die Clique bereit ist, Finn eine zweite Chance zu geben, wenn er ehrlich ist.",
+    "Zeile 0: Ersetze den generischen Einstieg durch eine fesselnde Szene, die direkt in die Handlung eintaucht und die Neugierde des Zuschauers weckt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 590.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 3.5,
+   "wendung": 5.0,
+   "ende": 3.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.49,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 209 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "zitat": "Alter, Finn, was soll der Mist?",
+      "kriterium": "dialog",
+      "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Ehrlich jetzt? Wie kannst du das wissen?",
+      "kriterium": "dialog",
+      "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Nächstes Mal denkst du lieber zweimal nach, bevor du jemandem wehtust.",
+      "kriterium": "ende",
+      "problem": "Die Pointe fehlt und es gibt keine nachhaltige Wirkung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Finn hat Linas Gedanken gelesen und sie damit verletzt.",
+     "wer_ist_verantwortlich": "Finn",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Finn hat Linas Gedanken gelesen und sie damit verletzt. Nex und Mia entdecken, dass Finn in Wahrheit Linas Tagebuch gelesen hat. Finn muss sich bei Lina und der Clique entschuldigen und die Wahrheit sagen.",
+    "anweisungen": [
+     "In Zeile 2 und 7 die Sprache an die Zielgruppe anpassen.",
+     "In Zeile 12 eine Pointe oder nachhaltige Wirkung hinzufügen.",
+     "Das Motiv von Finn klarer herausarbeiten.",
+     "Eine überraschende Wendung einbauen.",
+     "Den Konflikt zwischen Finn und der Clique vertiefen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 376.5
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "zu kurz: 209 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Finn weiß alles über dich",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist generisch und wenig fesselnd. Er weckt keine Neugierde auf die spezifische Geschichte.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Alter, Finn, was soll der Mist?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und übertrieben. Die Reaktion von Nex ist überzogen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Ehrlich jetzt? Wie kannst du das wissen?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist repetitiv und wenig informativ. Mias Aussage ist eine Wiederholung von Nex' Frage.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "zitat": "Genau! Finn, du bist so ein Arschloch!",
+      "kriterium": "dialog",
+      "problem": "Die Sprache ist für die Zielgruppe unangemessen und wirkt unpassend. Es ist ein unnötig aggressiver Ausbruch.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Nächstes Mal denkst du lieber zweimal nach",
+      "kriterium": "dialog",
+      "problem": "Die Moral von der Geschicht ist platt und der Dialog wirkt wie eine billige Moralpredigt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Und du hast unsere Clique gegen Lina aufgebracht!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt ist oberflächlich und wenig nuanciert. Die Anschuldigungen wirken unbegründet.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Finn, du musst das wieder gutmachen.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Konsequenz für Finns Handlungen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Das wird Zeit brauchen.",
+      "kriterium": "ende",
+      "problem": "Die Aussage ist vage und lässt die Frage offen, ob die Freundschaften wirklich wiederhergestellt werden können.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Finn verbreitet Informationen, die er angeblich aus Linas Gedanken erhalten hat, was zu einem Konflikt führt.",
+     "wer_ist_verantwortlich": "Finn",
+     "motiv": "unklar",
+     "wendung": "Mia enthüllt, dass Finn Linas Tagebuch gelesen hat, nicht ihre Gedanken.",
+     "offene_fragen": [
+      "Warum hat Finn Linas Tagebuch gelesen?",
+      "Wie hat Finn die Informationen aus dem Tagebuch verbreitet?",
+      "Was genau hat Finn in Linas Tagebuch gelesen, das er weitergegeben hat?"
+     ]
+    },
+    "zusammenfassung": "Finn verbreitet scheinbar die Gedanken von Lina, was zu Aufregung und Anschuldigungen in der Clique führt. Mia deckt auf, dass Finn stattdessen Linas Tagebuch gelesen hat. Finn muss sich bei Lina entschuldigen und die Wahrheit sagen, um die Freundschaften zu retten.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog. Reduziere die Aggressivität und finde eine natürlichere Formulierung für Nex' Reaktion.",
+     "Zeile 8: Entferne die Beleidigung. Konzentriere dich auf die Beschreibung von Nex' Frustration, ohne auf vulgäre Ausdrücke zurückzugreifen.",
+     "Zeile 12: Formuliere die Moral des Geschicht subtiler. Lasse die Figuren die Konsequenzen ihrer Handlungen selbst erkennen.",
+     "Zeile 17: Gib Finn eine konkretere Aufgabe, um die Situation zu verbessern. Anstatt nur zu sagen, dass er sich entschuldigen soll, gib ihm eine spezifische Handlung, die er ausführen kann.",
+     "Zeile 20: Gib einen Hoffnungsschimmer für die Zukunft der Freundschaften. Zeige, dass die Clique bereit ist, Finn eine zweite Chance zu geben, wenn er ehrlich ist.",
+     "Zeile 0: Ersetze den generischen Einstieg durch eine fesselnde Szene, die direkt in die Handlung eintaucht und die Neugierde des Zuschauers weckt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 590.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.61",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "zu kurz: 209 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 2,
+    "zitat": "Alter, Finn, was soll der Mist?",
+    "kriterium": "dialog",
+    "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Ehrlich jetzt? Wie kannst du das wissen?",
+    "kriterium": "dialog",
+    "problem": "Die Sprache ist zu gestelzt und passt nicht zur Zielgruppe.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Nächstes Mal denkst du lieber zweimal nach, bevor du jemandem wehtust.",
+    "kriterium": "ende",
+    "problem": "Die Pointe fehlt und es gibt keine nachhaltige Wirkung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Finn weiß alles über dich",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist generisch und wenig fesselnd. Er weckt keine Neugierde auf die spezifische Geschichte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Alter, Finn, was soll der Mist?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und übertrieben. Die Reaktion von Nex ist überzogen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Ehrlich jetzt? Wie kannst du das wissen?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist repetitiv und wenig informativ. Mias Aussage ist eine Wiederholung von Nex' Frage.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "zitat": "Genau! Finn, du bist so ein Arschloch!",
+    "kriterium": "dialog",
+    "problem": "Die Sprache ist für die Zielgruppe unangemessen und wirkt unpassend. Es ist ein unnötig aggressiver Ausbruch.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Nächstes Mal denkst du lieber zweimal nach",
+    "kriterium": "dialog",
+    "problem": "Die Moral von der Geschicht ist platt und der Dialog wirkt wie eine billige Moralpredigt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Und du hast unsere Clique gegen Lina aufgebracht!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt ist oberflächlich und wenig nuanciert. Die Anschuldigungen wirken unbegründet.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Finn, du musst das wieder gutmachen.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine echte Konsequenz für Finns Handlungen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Das wird Zeit brauchen.",
+    "kriterium": "ende",
+    "problem": "Die Aussage ist vage und lässt die Frage offen, ob die Freundschaften wirklich wiederhergestellt werden können.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Finn verbreitet Informationen, die er angeblich aus Linas Gedanken erhalten hat, was zu einem Konflikt führt.",
+   "wer_ist_verantwortlich": "Finn",
+   "motiv": "unklar",
+   "wendung": "Mia enthüllt, dass Finn Linas Tagebuch gelesen hat, nicht ihre Gedanken.",
+   "offene_fragen": [
+    "Warum hat Finn Linas Tagebuch gelesen?",
+    "Wie hat Finn die Informationen aus dem Tagebuch verbreitet?",
+    "Was genau hat Finn in Linas Tagebuch gelesen, das er weitergegeben hat?"
+   ]
+  },
+  "zusammenfassung": "Finn verbreitet scheinbar die Gedanken von Lina, was zu Aufregung und Anschuldigungen in der Clique führt. Mia deckt auf, dass Finn stattdessen Linas Tagebuch gelesen hat. Finn muss sich bei Lina entschuldigen und die Wahrheit sagen, um die Freundschaften zu retten.",
+  "anweisungen": [
+   "In Zeile 2 und 7 die Sprache an die Zielgruppe anpassen.",
+   "In Zeile 12 eine Pointe oder nachhaltige Wirkung hinzufügen.",
+   "Das Motiv von Finn klarer herausarbeiten.",
+   "Eine überraschende Wendung einbauen.",
+   "Den Konflikt zwischen Finn und der Clique vertiefen.",
+   "Zeile 2: Überarbeite den Dialog. Reduziere die Aggressivität und finde eine natürlichere Formulierung für Nex' Reaktion.",
+   "Zeile 8: Entferne die Beleidigung. Konzentriere dich auf die Beschreibung von Nex' Frustration, ohne auf vulgäre Ausdrücke zurückzugreifen.",
+   "Zeile 12: Formuliere die Moral des Geschicht subtiler. Lasse die Figuren die Konsequenzen ihrer Handlungen selbst erkennen.",
+   "Zeile 17: Gib Finn eine konkretere Aufgabe, um die Situation zu verbessern. Anstatt nur zu sagen, dass er sich entschuldigen soll, gib ihm eine spezifische Handlung, die er ausführen kann.",
+   "Zeile 20: Gib einen Hoffnungsschimmer für die Zukunft der Freundschaften. Zeige, dass die Clique bereit ist, Finn eine zweite Chance zu geben, wenn er ehrlich ist.",
+   "Zeile 0: Ersetze den generischen Einstieg durch eine fesselnde Szene, die direkt in die Handlung eintaucht und die Neugierde des Zuschauers weckt."
+  ]
+ },
+ "werkstatt_lauf": "35"
+}
