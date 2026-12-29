@@ -1,0 +1,688 @@
+{
+ "saetze": [
+  "Lina erwischt Mia beim Schreiben mit Finn.",
+  "Lina, das ist nicht, was du denkst.",
+  "Ich hab Mia heute Fotos von Finns Lieblingsorten machen sehen.",
+  "Ich will, dass es eine Überraschung wird! Aber ich wollte nicht, dass du dich einmischst.",
+  "Für Finn. Ich plane eine Überraschungsparty für ihn.",
+  "Ich will ihm zeigen, dass ich ihm keine bösen Gefühle hege.",
+  "Nein, Lina. Ich liebe dich wie eine Schwester.",
+  "Ich helfe euch, die Party vorzubereiten!",
+  "Ich wusste nicht, wie du reagierst.",
+  "Vielleicht hätte Lina ja geholfen! Ich meine, wir sind doch ein Team!",
+  "Huh? Ich?",
+  "Lina, es geht nicht um Vertrauen. Ich wollte einfach keine große Sache draus machen.",
+  "Es ist nicht dein Ex, Lina. Es ist mein Ex.",
+  "Und das bleibe ich auch. Aber ich muss das für mich tun.",
+  "Leute, bitte streitet nicht! Das ist doch albern!",
+  "Nein, äh, ich meine... ich...",
+  "Lina, bitte. Ich brauche deine Unterstützung.",
+  "Es tut mir leid. Ich wollte dich nicht verletzen.",
+  "Du dachtest, ich betrüge dich.",
+  "Also, können wir jetzt die Party planen?",
+  "Und am Ende war alles gut. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "robin",
+  "mia",
+  "mia",
+  "mia",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "robin",
+  "mia",
+  "mia",
+  "mia",
+  "robin",
+  "robin",
+  "mia",
+  "mia",
+  "mia",
+  "robin",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Freundschaft",
+  "Überraschung",
+  "Party",
+  "Finn",
+  "Mia",
+  "Lina",
+  "Robin"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Eifersucht",
+  "#Überraschung",
+  "#Party",
+  "#Drama",
+  "#Jugend",
+  "#Geschichte",
+  "#NEXUS"
+ ],
+ "titel": "Mias geheimes Handy-Geheimnis",
+ "stimmung": "emotional",
+ "beschreibung": "Lina ist eifersüchtig, als sie Mia heimlich mit ihrem Ex-Freund Finn schreiben sieht. Doch dann stellt sich heraus, dass Mia eine Überraschungsparty für ihn plant. Am Ende entschuldigen sich beide und Robin ist erleichtert, dass alles gut ausgeht.",
+ "pruef_fehler": [
+  "zu kurz: 179 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 179,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Lina sieht, wie ihre beste Freundin Mia heimlich Nachrichten mit ihrem Ex-Freund tauscht und ist eifersüchtig, doch dann stellt sich heraus, dass sie nur Pläne für seine Überraschungsparty schmiedet.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Mia plant heimlich eine Überraschungsparty für ihren Ex-Freund Finn, um ihm nach dem Ende ihrer Beziehung zu zeigen, dass sie ihm keine bösen Gefühle hegt. Sie wollte es Lina nicht sagen, weil sie dachte, dass diese sich einmischen würde.\nMOTIVE:\n- Lina: Sie will wissen, was Mia mit ihrem Ex-Freund zu besprechen hat. Sie verbirgt ihre Eifersucht und denkt, dass Mia ihr etwas vorschwindelt.\n- Mia: Sie will Finn eine Überraschungsparty organisieren. Sie verbirgt ihren Plan, um Lina nicht zu verraten.\n- Robin: Er will helfen, aber bringt sich in Schwierigkeiten, weil er nicht weiß, wie er helfen soll.\nHOOK: Lina erwischt Mia mit Nachrichten von ihrem Ex-Freund.\nKONFLIKT: Lina will wissen, was Mia und Finn besprechen. Sie hat Angst, dass Mia ihr etwas verschweigt.\nHINWEISE:\n- Mia: „Ich will, dass es eine Überraschung wird!“ (spielt auf die Party an)\n- Robin: „Ich habe gesehen, wie du Fotos von Finns Lieblingsorten gemacht hast.“ (verrät, dass Mia etwas plant)\nFALSCHE_FAEHRTE: Lina denkt, dass Mia noch Gefühle für Finn hat und sie deshalb hintergeht.\nESKALATION: Lina konfrontiert Mia, die sich weigert, die Wahrheit zu sagen. Robin versucht zu helfen, macht aber alles schlimmer.\nWENDUNG: Lina findet Einladungen zu einer Überraschungsparty in Mias Zimmer.\nAUFLOESUNG: Mia: „Ich wollte Finn überraschen, aber ich wollte nicht, dass du dich einmischst.“ (Lina und Mia streiten sich, während Robin versucht, die Situation zu retten)\nENDE: Lina entschuldigt sich bei Mia und bietet an, ihr zu helfen, die Party vorzubereiten. Robin ist erleichtert, dass alles gut ausgeht.\nSTIMMUNG: emotional|spannung\nORTE: jugendzimmer|stadt",
+ "versuch": 1,
+ "dauer_s": 1053.5,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 75.7,
+  "plan_s": 226.7,
+  "dialog_s": 308.7,
+  "lektorat_s": 233.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "85faadd5a2",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu kurz: 179 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Ich meine, wir sind doch ein Team!",
+     "kriterium": "dialog",
+     "problem": "Robin spricht hier aus der Perspektive von Lina, was für ihn selbst untypisch ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Nein, äh, ich meine... ich...",
+     "kriterium": "dialog",
+     "problem": "Robins Satz ist inkohärent und gibt keine klare Botschaft.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Und am Ende war alles gut.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und gibt keine befriedigende Auflösung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat eine Überraschungsparty für ihren Ex-Freund Finn geplant, ohne Lina davon zu erzählen.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia will Finn zeigen, dass sie ihm keine bösen Gefühle hegt.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia plant eine Überraschungsparty für ihren Ex-Freund Finn, was ihre beste Freundin Lina aufregt. Robin versucht, zwischen den beiden zu vermitteln.",
+   "anweisungen": [
+    "Kläre Robins Perspektive in Zeile 10 auf.",
+    "Bringe Robins Satz in Zeile 16 in Einklang mit seinem Charakter.",
+    "Füge eine befriedigende Auflösung in Zeile 21 hinzu, um das Ende zu stärken.",
+    "Entwickle den Konflikt zwischen Lina und Mia weiter, um die Spannung zu erhöhen.",
+    "Füge mehr Dialoge zwischen den Figuren ein, um ihre Beziehungen und Motivationen zu vertiefen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 178.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 3.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu kurz: 179 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Lina, das ist nicht, was du denkst.",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog ist klischeehaft und wenig informativ. Er gibt keinen Aufschluss darüber, was Lina tatsächlich sieht.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ich hab Mia heute Fotos von Finns Lieblingsorten machen sehen.",
+     "Kriterium": "logik",
+     "Problem": "Robin's Aussage kommt ohne Vorwarnung und wirkt unpassend. Warum beobachtet er Mia und Finn?",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich wollte nicht, dass du dich einmischst.",
+     "Kriterium": "figuren",
+     "Problem": "Mias Aussage wirkt überzogen und unlogisch, da sie Lina zuvor als Schwester bezeichnet hat.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Nein, Lina. Ich liebe dich wie eine Schwester.",
+     "Kriterium": "figuren",
+     "Problem": "Der plötzliche Wechsel von Vorwürfen zu Schwesterliebe wirkt unverdient und unauthentisch.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Vielleicht hätte Lina ja geholfen! Ich meine, wir sind doch ein Team!",
+     "Kriterium": "dialog",
+     "Problem": "Robin's Aussage ist aufgesetzt und wirkt wie eine billige Lösung, um den Konflikt zu lösen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Es ist nicht dein Ex, Lina. Es ist mein Ex.",
+     "Kriterium": "logik",
+     "Problem": "Diese Aussage ist redundant, da dies bereits in Zeile 05 klar ist.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Leute, bitte streitet nicht! Das ist doch albern!",
+     "Kriterium": "dialog",
+     "Problem": "Robins Kommentar ist banal und trägt nicht zur Geschichte bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Also, können wir jetzt die Party planen?",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich auf und bietet keine Auflösung.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia wird beim Schreiben mit Finn beobachtet, was zu einem Gespräch über eine Überraschungsparty für Finn führt.",
+    "wer_ist_verantwortlich": "Lina hat Mia beim Schreiben beobachtet, was die Situation ausgelöst hat. Mia ist für die Planung der Party verantwortlich.",
+    "motiv": "Mia plant die Party, um Finn zu zeigen, dass sie ihm keine bösen Gefühle hegt und eine alte Beziehung zu beenden. Lina will Mia unterstützen, fühlt sich aber durch die Situation verletzt.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Mia eine Überraschungsparty für Finn geplant, obwohl er ihr Ex ist?",
+     "Was genau ist zwischen Lina und Mia passiert, dass Lina sich verletzt fühlt?",
+     "Warum ist Lina Finns Ex?"
+    ]
+   },
+   "zusammenfassung": "Lina entdeckt Mia beim Schreiben mit Finn und ist misstrauisch. Mia erklärt, dass sie eine Überraschungsparty für Finn plant, um ihm ihre Gefühle zu zeigen und alte Missverständnisse auszuräumen. Robin versucht, die Situation zu entschärfen und die Partyplanung zu unterstützen, während Lina sich unsicher fühlt und um Mias Unterstützung bittet.",
+   "anweisungen": [
+    "Zeile 3: Robin's Beobachtung von Mia und Finn muss einen plausiblen Grund haben. Gib ihm eine Motivation, die mit der Geschichte harmoniert.",
+    "Zeile 4: Überarbeite Mias Aussage. Anstatt Vorwürfe zu machen, könnte sie ihre Unsicherheit ausdrücken.",
+    "Zeile 7: Vermeide Klischees. Zeige die Beziehung zwischen Lina und Mia durch Handlungen und subtile Hinweise, anstatt sie direkt zu erklären.",
+    "Zeile 10: Robin's Intervention wirkt aufgesetzt. Lass ihn stattdessen eine konkrete Hilfe anbieten, die zur Partyplanung beiträgt.",
+    "Zeile 13: Diese Zeile ist redundant. Entferne sie oder integriere die Information auf subtilere Weise.",
+    "Zeile 20: Das Ende muss eine echte Auflösung bieten. Lass Lina und Mia einen Dialog führen, der ihre Beziehung stärkt und den Konflikt löst.",
+    "Füge eine Wendung hinzu, die die Erwartungen der Zuschauer untergräbt und die Geschichte überraschend macht."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 338.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 5.0,
+   "konflikt": 5.5,
+   "dialog": 3.5,
+   "wendung": 2.5,
+   "ende": 3.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.49,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.0,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu kurz: 179 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Ich meine, wir sind doch ein Team!",
+      "kriterium": "dialog",
+      "problem": "Robin spricht hier aus der Perspektive von Lina, was für ihn selbst untypisch ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Nein, äh, ich meine... ich...",
+      "kriterium": "dialog",
+      "problem": "Robins Satz ist inkohärent und gibt keine klare Botschaft.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Und am Ende war alles gut.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und gibt keine befriedigende Auflösung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat eine Überraschungsparty für ihren Ex-Freund Finn geplant, ohne Lina davon zu erzählen.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia will Finn zeigen, dass sie ihm keine bösen Gefühle hegt.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia plant eine Überraschungsparty für ihren Ex-Freund Finn, was ihre beste Freundin Lina aufregt. Robin versucht, zwischen den beiden zu vermitteln.",
+    "anweisungen": [
+     "Kläre Robins Perspektive in Zeile 10 auf.",
+     "Bringe Robins Satz in Zeile 16 in Einklang mit seinem Charakter.",
+     "Füge eine befriedigende Auflösung in Zeile 21 hinzu, um das Ende zu stärken.",
+     "Entwickle den Konflikt zwischen Lina und Mia weiter, um die Spannung zu erhöhen.",
+     "Füge mehr Dialoge zwischen den Figuren ein, um ihre Beziehungen und Motivationen zu vertiefen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 178.5
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 3.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu kurz: 179 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Lina, das ist nicht, was du denkst.",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog ist klischeehaft und wenig informativ. Er gibt keinen Aufschluss darüber, was Lina tatsächlich sieht.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Ich hab Mia heute Fotos von Finns Lieblingsorten machen sehen.",
+      "Kriterium": "logik",
+      "Problem": "Robin's Aussage kommt ohne Vorwarnung und wirkt unpassend. Warum beobachtet er Mia und Finn?",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ich wollte nicht, dass du dich einmischst.",
+      "Kriterium": "figuren",
+      "Problem": "Mias Aussage wirkt überzogen und unlogisch, da sie Lina zuvor als Schwester bezeichnet hat.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Nein, Lina. Ich liebe dich wie eine Schwester.",
+      "Kriterium": "figuren",
+      "Problem": "Der plötzliche Wechsel von Vorwürfen zu Schwesterliebe wirkt unverdient und unauthentisch.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Vielleicht hätte Lina ja geholfen! Ich meine, wir sind doch ein Team!",
+      "Kriterium": "dialog",
+      "Problem": "Robin's Aussage ist aufgesetzt und wirkt wie eine billige Lösung, um den Konflikt zu lösen.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Es ist nicht dein Ex, Lina. Es ist mein Ex.",
+      "Kriterium": "logik",
+      "Problem": "Diese Aussage ist redundant, da dies bereits in Zeile 05 klar ist.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Leute, bitte streitet nicht! Das ist doch albern!",
+      "Kriterium": "dialog",
+      "Problem": "Robins Kommentar ist banal und trägt nicht zur Geschichte bei.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Also, können wir jetzt die Party planen?",
+      "Kriterium": "ende",
+      "Problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich auf und bietet keine Auflösung.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia wird beim Schreiben mit Finn beobachtet, was zu einem Gespräch über eine Überraschungsparty für Finn führt.",
+     "wer_ist_verantwortlich": "Lina hat Mia beim Schreiben beobachtet, was die Situation ausgelöst hat. Mia ist für die Planung der Party verantwortlich.",
+     "motiv": "Mia plant die Party, um Finn zu zeigen, dass sie ihm keine bösen Gefühle hegt und eine alte Beziehung zu beenden. Lina will Mia unterstützen, fühlt sich aber durch die Situation verletzt.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Mia eine Überraschungsparty für Finn geplant, obwohl er ihr Ex ist?",
+      "Was genau ist zwischen Lina und Mia passiert, dass Lina sich verletzt fühlt?",
+      "Warum ist Lina Finns Ex?"
+     ]
+    },
+    "zusammenfassung": "Lina entdeckt Mia beim Schreiben mit Finn und ist misstrauisch. Mia erklärt, dass sie eine Überraschungsparty für Finn plant, um ihm ihre Gefühle zu zeigen und alte Missverständnisse auszuräumen. Robin versucht, die Situation zu entschärfen und die Partyplanung zu unterstützen, während Lina sich unsicher fühlt und um Mias Unterstützung bittet.",
+    "anweisungen": [
+     "Zeile 3: Robin's Beobachtung von Mia und Finn muss einen plausiblen Grund haben. Gib ihm eine Motivation, die mit der Geschichte harmoniert.",
+     "Zeile 4: Überarbeite Mias Aussage. Anstatt Vorwürfe zu machen, könnte sie ihre Unsicherheit ausdrücken.",
+     "Zeile 7: Vermeide Klischees. Zeige die Beziehung zwischen Lina und Mia durch Handlungen und subtile Hinweise, anstatt sie direkt zu erklären.",
+     "Zeile 10: Robin's Intervention wirkt aufgesetzt. Lass ihn stattdessen eine konkrete Hilfe anbieten, die zur Partyplanung beiträgt.",
+     "Zeile 13: Diese Zeile ist redundant. Entferne sie oder integriere die Information auf subtilere Weise.",
+     "Zeile 20: Das Ende muss eine echte Auflösung bieten. Lass Lina und Mia einen Dialog führen, der ihre Beziehung stärkt und den Konflikt löst.",
+     "Füge eine Wendung hinzu, die die Erwartungen der Zuschauer untergräbt und die Geschichte überraschend macht."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 338.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.0",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.98",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [
+   "zu kurz: 179 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Ich meine, wir sind doch ein Team!",
+    "kriterium": "dialog",
+    "problem": "Robin spricht hier aus der Perspektive von Lina, was für ihn selbst untypisch ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Nein, äh, ich meine... ich...",
+    "kriterium": "dialog",
+    "problem": "Robins Satz ist inkohärent und gibt keine klare Botschaft.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Und am Ende war alles gut.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und gibt keine befriedigende Auflösung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Lina, das ist nicht, was du denkst.",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog ist klischeehaft und wenig informativ. Er gibt keinen Aufschluss darüber, was Lina tatsächlich sieht.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Ich hab Mia heute Fotos von Finns Lieblingsorten machen sehen.",
+    "Kriterium": "logik",
+    "Problem": "Robin's Aussage kommt ohne Vorwarnung und wirkt unpassend. Warum beobachtet er Mia und Finn?",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ich wollte nicht, dass du dich einmischst.",
+    "Kriterium": "figuren",
+    "Problem": "Mias Aussage wirkt überzogen und unlogisch, da sie Lina zuvor als Schwester bezeichnet hat.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Nein, Lina. Ich liebe dich wie eine Schwester.",
+    "Kriterium": "figuren",
+    "Problem": "Der plötzliche Wechsel von Vorwürfen zu Schwesterliebe wirkt unverdient und unauthentisch.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Vielleicht hätte Lina ja geholfen! Ich meine, wir sind doch ein Team!",
+    "Kriterium": "dialog",
+    "Problem": "Robin's Aussage ist aufgesetzt und wirkt wie eine billige Lösung, um den Konflikt zu lösen.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Es ist nicht dein Ex, Lina. Es ist mein Ex.",
+    "Kriterium": "logik",
+    "Problem": "Diese Aussage ist redundant, da dies bereits in Zeile 05 klar ist.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Leute, bitte streitet nicht! Das ist doch albern!",
+    "Kriterium": "dialog",
+    "Problem": "Robins Kommentar ist banal und trägt nicht zur Geschichte bei.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Also, können wir jetzt die Party planen?",
+    "Kriterium": "ende",
+    "Problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich auf und bietet keine Auflösung.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia wird beim Schreiben mit Finn beobachtet, was zu einem Gespräch über eine Überraschungsparty für Finn führt.",
+   "wer_ist_verantwortlich": "Lina hat Mia beim Schreiben beobachtet, was die Situation ausgelöst hat. Mia ist für die Planung der Party verantwortlich.",
+   "motiv": "Mia plant die Party, um Finn zu zeigen, dass sie ihm keine bösen Gefühle hegt und eine alte Beziehung zu beenden. Lina will Mia unterstützen, fühlt sich aber durch die Situation verletzt.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Mia eine Überraschungsparty für Finn geplant, obwohl er ihr Ex ist?",
+    "Was genau ist zwischen Lina und Mia passiert, dass Lina sich verletzt fühlt?",
+    "Warum ist Lina Finns Ex?"
+   ]
+  },
+  "zusammenfassung": "Lina entdeckt Mia beim Schreiben mit Finn und ist misstrauisch. Mia erklärt, dass sie eine Überraschungsparty für Finn plant, um ihm ihre Gefühle zu zeigen und alte Missverständnisse auszuräumen. Robin versucht, die Situation zu entschärfen und die Partyplanung zu unterstützen, während Lina sich unsicher fühlt und um Mias Unterstützung bittet.",
+  "anweisungen": [
+   "Kläre Robins Perspektive in Zeile 10 auf.",
+   "Bringe Robins Satz in Zeile 16 in Einklang mit seinem Charakter.",
+   "Füge eine befriedigende Auflösung in Zeile 21 hinzu, um das Ende zu stärken.",
+   "Entwickle den Konflikt zwischen Lina und Mia weiter, um die Spannung zu erhöhen.",
+   "Füge mehr Dialoge zwischen den Figuren ein, um ihre Beziehungen und Motivationen zu vertiefen.",
+   "Zeile 3: Robin's Beobachtung von Mia und Finn muss einen plausiblen Grund haben. Gib ihm eine Motivation, die mit der Geschichte harmoniert.",
+   "Zeile 4: Überarbeite Mias Aussage. Anstatt Vorwürfe zu machen, könnte sie ihre Unsicherheit ausdrücken.",
+   "Zeile 7: Vermeide Klischees. Zeige die Beziehung zwischen Lina und Mia durch Handlungen und subtile Hinweise, anstatt sie direkt zu erklären.",
+   "Zeile 10: Robin's Intervention wirkt aufgesetzt. Lass ihn stattdessen eine konkrete Hilfe anbieten, die zur Partyplanung beiträgt.",
+   "Zeile 13: Diese Zeile ist redundant. Entferne sie oder integriere die Information auf subtilere Weise.",
+   "Zeile 20: Das Ende muss eine echte Auflösung bieten. Lass Lina und Mia einen Dialog führen, der ihre Beziehung stärkt und den Konflikt löst.",
+   "Füge eine Wendung hinzu, die die Erwartungen der Zuschauer untergräbt und die Geschichte überraschend macht."
+  ]
+ },
+ "werkstatt_lauf": "36"
+}

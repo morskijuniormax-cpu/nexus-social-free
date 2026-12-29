@@ -1,0 +1,866 @@
+{
+ "saetze": [
+  "Mia, was hast du da gefunden? Das ist das Handy von meinem Bruder.",
+  "Ich hab es in der alten Kiste unter meinem Bett gefunden. Es war einfach da.",
+  "Digga, das ist ja krass. Warum hat er das Handy verschlüsselt, bevor er verschwunden ist?",
+  "Mia, du solltest das nicht anfassen. Manche Dinge sind besser vergessen.",
+  "Vergessen? Mein Bruder ist verschwunden! Ich will wissen, was passiert ist.",
+  "Mia, wir helfen dir. Aber Jonas, was weißt du? Du bist doch immer so geheimnisvoll.",
+  "Gar nichts! Aber ihr wisst nicht, mit wem ihr es zu tun habt. Lasst es einfach sein.",
+  "Die Nachrichten sind alle verschlüsselt. Das dauert ewig.",
+  "Ich hab da ein Programm. Aber es ist kompliziert und könnte den Speicher löschen.",
+  "Es geht um meinen Bruder. Ich nehme das Risiko in Kauf.",
+  "Okay, die erste Nachricht ist durch. 'Vater weiß, was ich weiß. Er ist in etwas Großes verwickelt.'",
+  "Das ist nicht wahr! Mein Vater ist kein Verbrecher.",
+  "Die nächste Nachricht: 'Ich habe Beweise. Er wird mich umbringen, wenn er sie findet.'",
+  "Mia, dein Bruder hat sich versteckt, weil er Beweise gegen Jonas' Vater hatte. Er ist in illegale Geschäfte verwickelt.",
+  "Das ist eine Lüge! Mein Vater ist sauber.",
+  "Die letzte Nachricht ist da. 'Ich bin in Sicherheit. Aber ich kann nicht zurückkommen.'",
+  "Das ist eine Adresse! Wir können ihn finden, Mia.",
+  "Ihr wisst nicht, welche Leute nach deinem Bruder suchen. Das ist zu gefährlich.",
+  "Es geht um meinen Bruder! Ich werde ihn finden, egal was du sagst.",
+  "Was weißt du wirklich über das, was hier vor sich geht, Jonas?",
+  "Mein Vater ist nicht perfekt. Aber er hat nichts mit dem Verschwinden deines Bruders zu tun.",
+  "Jonas, du lügst! Die Nachrichten sind klar.",
+  "Vielleicht weiß ich mehr, als ich sage. Aber ich kann nicht gegen meinen Vater sein.",
+  "Wird Mia ihren Bruder wiederfinden? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "nervoes",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Wahrheit",
+  "Bruder",
+  "Jonas",
+  "Handy",
+  "Gefahr",
+  "Entscheidung",
+  "Familie"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Wahrheit",
+  "#Familie",
+  "#Entscheidung",
+  "#Danger",
+  "#Brother",
+  "#Mystery",
+  "#TikTokStory"
+ ],
+ "titel": "Mias Bruder: Die Wahrheit",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet ein altes Handy mit verschlüsselten Nachrichten von ihrem verschwundenen Bruder. Sie muss sich entscheiden, ob sie die Wahrheit herausfinden will, die möglicherweise gefährlich ist.",
+ "pruef_fehler": [],
+ "woerter": 306,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia findet ein altes Handy mit einer verschlüsselten Nachricht von ihrem Bruder, der vor Jahren verschwunden ist, und muss sich entscheiden, ob sie die möglicherweise gefährliche Wahrheit herausfinden will.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Mias Bruder ist nicht wirklich verschwunden, sondern lebte unter falscher Identität, um sich vor Jonas' Vater zu schützen, der in krumme Geschäfte verwickelt war.\n\nMOTIVE:\n- Nex: Will helfen und die Wahrheit herausfinden, um Mia zu unterstützen.\n- Mia: Will wissen, was mit ihrem Bruder passiert ist, und hat Angst vor der Wahrheit.\n- Jonas: Will verhindern, dass die Wahrheit ans Licht kommt, um seinen Vater zu schützen.\n\nHOOK: \"Mia, was hast du da gefunden? Das ist das Handy von meinem Bruder.\"\n\nKONFLIKT: Mia will die Wahrheit über das Verschwinden ihres Bruders herausfinden, Jonas will sie vertuschen, und Nex will Mia unterstützen.\n\nHINWEISE:\n- Jonas: \"Lass die Vergangenheit ruhen, Mia. Es ist besser, manche Dinge nicht zu wissen.\"\n- Nex: \"Warum hat dein Bruder sein Handy überhaupt verschlüsselt? Das ist doch komisch.\"\n\nFALSCHE_FAEHRTE: Man verdächtigt zunächst Jonas' Vater, etwas mit dem Verschwinden von Mias Bruder zu tun zu haben, weil er sich verdächtig verhält.\n\nESKALATION: Mia entschlüsselt die Nachrichten und findet Hinweise auf Jonas' Vater, Nex will zur Polizei gehen, aber Mia zögert.\n\nWENDUNG: Die letzte entschlüsselte Nachricht zeigt, dass Mias Bruder noch lebt und sich versteckt hält.\n\nAUFLOESUNG: Nex: \"Mia, dein Bruder hat sich versteckt, weil er Angst hatte. Jonas' Vater ist in krumme Geschäfte verwickelt.\"\n\nENDE: Mia: \"Ich muss ihn finden. Aber was ist, wenn er nicht gefunden werden will?\" (Cliffhanger: Wird Mia ihren Bruder wiederfinden?)\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, wohnzimmer",
+ "id": "196fbe8c8f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Lass die Vergangenheit ruhen, Mia. Es ist besser, manche Dinge nicht zu wissen.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Warnung klingt zu vage und unaufrichtig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Vater weiß, was ich weiß.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, was Mias Bruder damit meint und was das mit Jonas' Vater zu tun hat.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Das ist keine gute Idee. Ihr wisst nicht, in was ihr da reingezogen werdet.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Warnung ist zu schwach und sein Konflikt mit Mia nicht ausreichend entwickelt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat das Handy ihres vermissten Bruders gefunden und will es mit Nex' Hilfe entsperren.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "Mia will wissen, was mit ihrem Bruder passiert ist.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was hat Jonas' Vater damit zu tun?",
+     "Wo ist Mias Bruder?",
+     "Wird Mia ihn finden?"
+    ]
+   },
+   "zusammenfassung": "Mia findet das verschlüsselte Handy ihres Bruders und will es mit Nex' Hilfe knacken. Jonas warnt sie davor, aber sie ignoriert ihn. Sie entdecken, dass Jonas' Vater in krumme Geschäfte verwickelt ist und Mias Bruder sich versteckt hat. Mia will ihn finden, egal was Jonas sagt.",
+   "anweisungen": [
+    "Entwickle Jonas' Konflikt mit Mia und seinem Vater weiter, um die Spannung zu erhöhen.",
+    "Kläre auf, was Mias Bruder mit 'Vater weiß, was ich weiß.' meint und wie das mit Jonas' Vater zusammenhängt.",
+    "Stärke Jonas' Warnungen, um seine Motivation und den Konflikt deutlicher herauszustellen.",
+    "Füge mehr Informationen über Mias Bruder und seine Situation ein, um die Geschichte interessanter zu gestalten.",
+    "Entwickle die Beziehung zwischen Nex und Mia weiter, um ihre Zusammenarbeit und Freundschaft zu stärken."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 241.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Warum hat dein Bruder sein Handy verschlüsselt?",
+     "kriterium": "logik",
+     "problem": "Die Frage ist unlogisch, da der Bruder verschwunden ist. Warum sollte er sein Handy verschlüsseln, wenn er nicht mehr da ist?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ihr macht einen Riesenfehler.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Warnung wirkt abrupt und unmotiviert. Es fehlt eine Erklärung, warum er so vehement dagegen ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich hab da ein Programm.",
+     "kriterium": "straffheit",
+     "problem": "Die Lösung des Verschlüsselungsproblems ist zu einfach und dient nur dem Fortschritt der Handlung. Es fehlt an Spannung und Realismus.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Das ist nicht wahr!",
+     "kriterium": "figuren",
+     "problem": "Jonas' Reaktion wirkt übertrieben und unlogisch. Es fehlt eine Vorbereitung oder Andeutung, dass sein Vater in krumme Geschäfte verwickelt ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Jonas, was weißt du darüber?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist zu direkt und konfrontativ. Ein subtilerer Ansatz wäre glaubwürdiger.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Das ist keine gute Idee.",
+     "kriterium": "konflikt",
+     "problem": "Jonas wiederholt seine Warnung, ohne sie zu begründen. Das macht ihn zu einer bloßen Kontrollperson.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Der Bruder von Mia ist verschwunden und hat sein Handy zurückgelassen, das verschlüsselt ist.",
+    "wer_ist_verantwortlich": "Unklar. Der Vater von Jonas scheint in krumme Geschäfte verwickelt zu sein, was zum Verschwinden des Bruders geführt haben könnte.",
+    "motiv": "Der Bruder von Mia hat sich versteckt, weil er Angst vor dem Vater von Jonas hatte. Mia will ihn finden, um herauszufinden, was passiert ist.",
+    "wendung": "Die Enthüllung, dass der Vater von Jonas in krumme Geschäfte verwickelt ist und der Bruder von Mia Angst vor ihm hatte.",
+    "offene_fragen": [
+     "Was genau sind die 'krummen Geschäfte' des Vaters von Jonas?",
+     "Warum hat der Bruder von Mia Angst vor dem Vater von Jonas?",
+     "Wo genau hat sich der Bruder versteckt?",
+     "Warum hat Jonas so lange geschwiegen?"
+    ]
+   },
+   "zusammenfassung": "Mia findet das verschlüsselte Handy ihres verschwundenen Bruders. Mit Hilfe von Nex knacken sie die Nachrichten, die darauf hindeuten, dass der Bruder vor dem Vater von Jonas Angst hatte und sich versteckt hat. Mia will ihren Bruder finden, auch wenn Jonas warnt, dass es gefährlich sein könnte.",
+   "anweisungen": [
+    "Zeile 3: Umformulieren, um die Frage nach der Verschlüsselung plausibler zu machen (z.B. 'Warum hat er das Handy verschlüsselt, bevor er verschwunden ist?').",
+    "Zeile 7: Jonas' Warnung mit einem konkreten Grund versehen (z.B. 'Ihr wisst nicht, mit wem du es zu tun hast, Mia.').",
+    "Zeile 9: Die Lösung des Verschlüsselungsproblems realistischer gestalten oder einen kleinen Konflikt einbauen (z.B. das Programm funktioniert nicht sofort oder hat Nebenwirkungen).",
+    "Zeile 13: Vorbereiten, dass Jonas' Vater in zwielichtige Geschäfte verwickelt ist, bevor diese Enthüllung stattfindet (z.B. durch Andeutungen oder frühere Gespräche).",
+    "Zeile 17: Die Frage umformulieren, um subtiler zu sein (z.B. 'Was weißt du wirklich über das, was hier vor sich geht?').",
+    "Zeile 23: Jonas' Warnung mit einer konkreten Gefahr verbinden (z.B. 'Ihr wisst nicht, welche Leute nach deinem Bruder suchen.')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 381.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.59,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mein vater ist“",
+    "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „mein vater ist“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 14,
+     "zitat": "Ich habe Beweise. Er wird mich umbringen, wenn er sie findet.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wer 'er' ist und warum er Mias Bruder umbringen will.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Mein Vater ist nicht perfekt. Aber er hat nichts mit dem Verschwinden deines Bruders zu tun.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Aussage steht im Widerspruch zu den Nachrichten auf dem Handy.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Wird Mia ihren Bruder wiederfinden?",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer offenen Frage, was unzufriedenstellend für das Publikum sein könnte.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat das Handy ihres verschwundenen Bruders gefunden und möchte es entschlüsseln.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Mias Bruder zum Verschwinden gebracht?",
+     "Was hat Jonas' Vater mit dem Verschwinden von Mias Bruder zu tun?"
+    ]
+   },
+   "zusammenfassung": "Mia findet das verschlüsselte Handy ihres verschwundenen Bruders und bittet Nex und Jonas um Hilfe beim Entschlüsseln. Sie entdecken, dass Jonas' Vater in illegale Geschäfte verwickelt ist und Mias Bruder Beweise hatte. Mia will ihren Bruder finden, während Jonas versucht, seine Familie zu schützen.",
+   "anweisungen": [
+    "Klären Sie die Identität der Person, die Mias Bruder zum Verschwinden bringen will.",
+    "Erklären Sie, warum Jonas' Vater in die Geschichte verwickelt ist und was er mit dem Verschwinden von Mias Bruder zu tun hat.",
+    "Fügen Sie mehr Konflikte zwischen den Figuren hinzu, um die Geschichte spannender zu gestalten.",
+    "Beenden Sie die Geschichte mit einer klaren Pointe oder einer Entscheidung, die nachwirkt.",
+    "Fügen Sie mehr Details hinzu, um die Logik der Geschichte zu verbessern."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 233.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mein vater ist“",
+    "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „mein vater ist“"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "zitat": "Warum hat er das Handy verschlüsselt",
+     "kriterium": "logik",
+     "problem": "Die Frage ist plausibel, aber die Antwort fehlt. Warum verschlüsselt man ein Handy, bevor man verschwindet?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Aber ihr wisst nicht, mit wem",
+     "kriterium": "dialog",
+     "problem": "Die Phrase ist klischeehaft und wenig informativ. Was bedeutet 'mit wem'? Es ist eine leere Drohung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich nehme das Risiko in Kauf.",
+     "kriterium": "figuren",
+     "problem": "Mias Entscheidung ist abrupt und nicht ausreichend motiviert. Warum ist sie bereit, das Risiko einzugehen, ohne weitere Überlegung?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Das ist eine Lüge! Mein Vater",
+     "kriterium": "dialog",
+     "problem": "Jonas' Reaktion ist übertrieben und wirkt unnatürlich. Ein simpler Widerspruch wäre effektiver.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Aber er hat nichts mit dem",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist zu vage und wenig überzeugend. Jonas' Verteidigung wirkt schwach.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Vielleicht weiß ich mehr, als",
+     "kriterium": "dialog",
+     "problem": "Diese Aussage ist ein Klischee und bietet keine neuen Informationen. Es ist eine billige Möglichkeit, Spannung zu erzeugen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Der Bruder von Mia ist verschwunden und sie findet sein verschlüsseltes Handy.",
+    "wer_ist_verantwortlich": "Unklar. Der Vater von Jonas scheint in illegale Geschäfte verwickelt zu sein und hat möglicherweise den Bruder von Mia dazu gebracht, sich zu verstecken.",
+    "motiv": "Der Vater von Jonas will Beweise für seine illegalen Geschäfte verbergen. Mia will ihren Bruder finden.",
+    "wendung": "Die Nachrichten deuten darauf hin, dass Jonas' Vater in die Ermittlungen verwickelt ist.",
+    "offene_fragen": [
+     "Was genau sind die illegalen Geschäfte des Vaters?",
+     "Warum hat Jonas' Vater den Bruder von Mia bedroht?",
+     "Wo ist der Bruder von Mia jetzt?",
+     "Warum lügt Jonas und was verbirgt er wirklich?"
+    ]
+   },
+   "zusammenfassung": "Mia findet das verschlüsselte Handy ihres verschwundenen Bruders. Nex hilft ihr, die Nachrichten zu entschlüsseln, die darauf hindeuten, dass der Vater von Jonas in illegale Geschäfte verwickelt ist und den Bruder bedroht hat. Jonas versucht, die Wahrheit zu verbergen, und es stellt sich heraus, dass er Loyalität gegenüber seinem Vater über die Suche nach dem Bruder stellt.",
+   "anweisungen": [
+    "Zeile 3: Füge eine Zeile hinzu, die erklärt, warum der Bruder das Handy verschlüsselt hat (z.B. 'Er hat mir gesagt, er wollte seine Daten schützen, falls etwas passiert.').",
+    "Zeile 7: Ersetze die Phrase 'mit wem ihr es zu tun habt' durch eine konkretere Drohung, die Jonas' Angst und die Macht seines Vaters verdeutlicht (z.B. 'Ihr riskiert mehr, als ihr euch vorstellen könnt. Mein Vater...').",
+    "Zeile 10: Zeige Mias Zögern und ihre Angst vor den Konsequenzen, bevor sie sich entscheidet, das Risiko einzugehen. (z.B. 'Ich weiß, das ist verrückt, aber ich muss es versuchen.').",
+    "Zeile 15: Lass Jonas' Reaktion subtiler sein. Ein Blick oder eine kurze, abweisende Antwort wäre wirkungsvoller als ein lauter Widerspruch.",
+    "Zeile 21: Gib Jonas' Aussage mehr Gewicht, indem du eine konkrete Begründung hinzufügst, warum er seinen Vater verteidigt (z.B. 'Ich weiß, er hat Fehler gemacht, aber er hat mich immer unterstützt.').",
+    "Zeile 23: Ersetze die Phrase 'Vielleicht weiß ich mehr, als ich sage' durch eine Andeutung, die Jonas' Geheimnis andeutet, ohne zu viel zu verraten (z.B. 'Es gibt Dinge, die du nicht verstehst.')."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 405.7
+  }
+ ],
+ "dauer_s": 1215.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 82.9,
+  "plan_s": 249.2,
+  "dialog_s": 372.1,
+  "lektorat_s": 360.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 554.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 4.0,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 6.0,
+   "ende": 5.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 5.29,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 5.59,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 7,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mein vater ist“",
+     "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „mein vater ist“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 14,
+      "zitat": "Ich habe Beweise. Er wird mich umbringen, wenn er sie findet.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wer 'er' ist und warum er Mias Bruder umbringen will.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Mein Vater ist nicht perfekt. Aber er hat nichts mit dem Verschwinden deines Bruders zu tun.",
+      "kriterium": "konflikt",
+      "problem": "Jonas' Aussage steht im Widerspruch zu den Nachrichten auf dem Handy.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Wird Mia ihren Bruder wiederfinden?",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer offenen Frage, was unzufriedenstellend für das Publikum sein könnte.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat das Handy ihres verschwundenen Bruders gefunden und möchte es entschlüsseln.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Mias Bruder zum Verschwinden gebracht?",
+      "Was hat Jonas' Vater mit dem Verschwinden von Mias Bruder zu tun?"
+     ]
+    },
+    "zusammenfassung": "Mia findet das verschlüsselte Handy ihres verschwundenen Bruders und bittet Nex und Jonas um Hilfe beim Entschlüsseln. Sie entdecken, dass Jonas' Vater in illegale Geschäfte verwickelt ist und Mias Bruder Beweise hatte. Mia will ihren Bruder finden, während Jonas versucht, seine Familie zu schützen.",
+    "anweisungen": [
+     "Klären Sie die Identität der Person, die Mias Bruder zum Verschwinden bringen will.",
+     "Erklären Sie, warum Jonas' Vater in die Geschichte verwickelt ist und was er mit dem Verschwinden von Mias Bruder zu tun hat.",
+     "Fügen Sie mehr Konflikte zwischen den Figuren hinzu, um die Geschichte spannender zu gestalten.",
+     "Beenden Sie die Geschichte mit einer klaren Pointe oder einer Entscheidung, die nachwirkt.",
+     "Fügen Sie mehr Details hinzu, um die Logik der Geschichte zu verbessern."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 233.6
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 5.0,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mein vater ist“",
+     "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „mein vater ist“"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 3,
+      "zitat": "Warum hat er das Handy verschlüsselt",
+      "kriterium": "logik",
+      "problem": "Die Frage ist plausibel, aber die Antwort fehlt. Warum verschlüsselt man ein Handy, bevor man verschwindet?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Aber ihr wisst nicht, mit wem",
+      "kriterium": "dialog",
+      "problem": "Die Phrase ist klischeehaft und wenig informativ. Was bedeutet 'mit wem'? Es ist eine leere Drohung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich nehme das Risiko in Kauf.",
+      "kriterium": "figuren",
+      "problem": "Mias Entscheidung ist abrupt und nicht ausreichend motiviert. Warum ist sie bereit, das Risiko einzugehen, ohne weitere Überlegung?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Das ist eine Lüge! Mein Vater",
+      "kriterium": "dialog",
+      "problem": "Jonas' Reaktion ist übertrieben und wirkt unnatürlich. Ein simpler Widerspruch wäre effektiver.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Aber er hat nichts mit dem",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist zu vage und wenig überzeugend. Jonas' Verteidigung wirkt schwach.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Vielleicht weiß ich mehr, als",
+      "kriterium": "dialog",
+      "problem": "Diese Aussage ist ein Klischee und bietet keine neuen Informationen. Es ist eine billige Möglichkeit, Spannung zu erzeugen.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Der Bruder von Mia ist verschwunden und sie findet sein verschlüsseltes Handy.",
+     "wer_ist_verantwortlich": "Unklar. Der Vater von Jonas scheint in illegale Geschäfte verwickelt zu sein und hat möglicherweise den Bruder von Mia dazu gebracht, sich zu verstecken.",
+     "motiv": "Der Vater von Jonas will Beweise für seine illegalen Geschäfte verbergen. Mia will ihren Bruder finden.",
+     "wendung": "Die Nachrichten deuten darauf hin, dass Jonas' Vater in die Ermittlungen verwickelt ist.",
+     "offene_fragen": [
+      "Was genau sind die illegalen Geschäfte des Vaters?",
+      "Warum hat Jonas' Vater den Bruder von Mia bedroht?",
+      "Wo ist der Bruder von Mia jetzt?",
+      "Warum lügt Jonas und was verbirgt er wirklich?"
+     ]
+    },
+    "zusammenfassung": "Mia findet das verschlüsselte Handy ihres verschwundenen Bruders. Nex hilft ihr, die Nachrichten zu entschlüsseln, die darauf hindeuten, dass der Vater von Jonas in illegale Geschäfte verwickelt ist und den Bruder bedroht hat. Jonas versucht, die Wahrheit zu verbergen, und es stellt sich heraus, dass er Loyalität gegenüber seinem Vater über die Suche nach dem Bruder stellt.",
+    "anweisungen": [
+     "Zeile 3: Füge eine Zeile hinzu, die erklärt, warum der Bruder das Handy verschlüsselt hat (z.B. 'Er hat mir gesagt, er wollte seine Daten schützen, falls etwas passiert.').",
+     "Zeile 7: Ersetze die Phrase 'mit wem ihr es zu tun habt' durch eine konkretere Drohung, die Jonas' Angst und die Macht seines Vaters verdeutlicht (z.B. 'Ihr riskiert mehr, als ihr euch vorstellen könnt. Mein Vater...').",
+     "Zeile 10: Zeige Mias Zögern und ihre Angst vor den Konsequenzen, bevor sie sich entscheidet, das Risiko einzugehen. (z.B. 'Ich weiß, das ist verrückt, aber ich muss es versuchen.').",
+     "Zeile 15: Lass Jonas' Reaktion subtiler sein. Ein Blick oder eine kurze, abweisende Antwort wäre wirkungsvoller als ein lauter Widerspruch.",
+     "Zeile 21: Gib Jonas' Aussage mehr Gewicht, indem du eine konkrete Begründung hinzufügst, warum er seinen Vater verteidigt (z.B. 'Ich weiß, er hat Fehler gemacht, aber er hat mich immer unterstützt.').",
+     "Zeile 23: Ersetze die Phrase 'Vielleicht weiß ich mehr, als ich sage' durch eine Andeutung, die Jonas' Geheimnis andeutet, ohne zu viel zu verraten (z.B. 'Es gibt Dinge, die du nicht verstehst.')."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 405.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.59",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.0",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mein vater ist“",
+   "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „mein vater ist“",
+   "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „mein vater ist“"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 14,
+    "zitat": "Ich habe Beweise. Er wird mich umbringen, wenn er sie findet.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wer 'er' ist und warum er Mias Bruder umbringen will.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Mein Vater ist nicht perfekt. Aber er hat nichts mit dem Verschwinden deines Bruders zu tun.",
+    "kriterium": "konflikt",
+    "problem": "Jonas' Aussage steht im Widerspruch zu den Nachrichten auf dem Handy.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Wird Mia ihren Bruder wiederfinden?",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer offenen Frage, was unzufriedenstellend für das Publikum sein könnte.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Warum hat er das Handy verschlüsselt",
+    "kriterium": "logik",
+    "problem": "Die Frage ist plausibel, aber die Antwort fehlt. Warum verschlüsselt man ein Handy, bevor man verschwindet?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Aber ihr wisst nicht, mit wem",
+    "kriterium": "dialog",
+    "problem": "Die Phrase ist klischeehaft und wenig informativ. Was bedeutet 'mit wem'? Es ist eine leere Drohung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich nehme das Risiko in Kauf.",
+    "kriterium": "figuren",
+    "problem": "Mias Entscheidung ist abrupt und nicht ausreichend motiviert. Warum ist sie bereit, das Risiko einzugehen, ohne weitere Überlegung?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Das ist eine Lüge! Mein Vater",
+    "kriterium": "dialog",
+    "problem": "Jonas' Reaktion ist übertrieben und wirkt unnatürlich. Ein simpler Widerspruch wäre effektiver.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Aber er hat nichts mit dem",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist zu vage und wenig überzeugend. Jonas' Verteidigung wirkt schwach.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Vielleicht weiß ich mehr, als",
+    "kriterium": "dialog",
+    "problem": "Diese Aussage ist ein Klischee und bietet keine neuen Informationen. Es ist eine billige Möglichkeit, Spannung zu erzeugen.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Der Bruder von Mia ist verschwunden und sie findet sein verschlüsseltes Handy.",
+   "wer_ist_verantwortlich": "Unklar. Der Vater von Jonas scheint in illegale Geschäfte verwickelt zu sein und hat möglicherweise den Bruder von Mia dazu gebracht, sich zu verstecken.",
+   "motiv": "Der Vater von Jonas will Beweise für seine illegalen Geschäfte verbergen. Mia will ihren Bruder finden.",
+   "wendung": "Die Nachrichten deuten darauf hin, dass Jonas' Vater in die Ermittlungen verwickelt ist.",
+   "offene_fragen": [
+    "Was genau sind die illegalen Geschäfte des Vaters?",
+    "Warum hat Jonas' Vater den Bruder von Mia bedroht?",
+    "Wo ist der Bruder von Mia jetzt?",
+    "Warum lügt Jonas und was verbirgt er wirklich?"
+   ]
+  },
+  "zusammenfassung": "Mia findet das verschlüsselte Handy ihres verschwundenen Bruders. Nex hilft ihr, die Nachrichten zu entschlüsseln, die darauf hindeuten, dass der Vater von Jonas in illegale Geschäfte verwickelt ist und den Bruder bedroht hat. Jonas versucht, die Wahrheit zu verbergen, und es stellt sich heraus, dass er Loyalität gegenüber seinem Vater über die Suche nach dem Bruder stellt.",
+  "anweisungen": [
+   "Klären Sie die Identität der Person, die Mias Bruder zum Verschwinden bringen will.",
+   "Erklären Sie, warum Jonas' Vater in die Geschichte verwickelt ist und was er mit dem Verschwinden von Mias Bruder zu tun hat.",
+   "Fügen Sie mehr Konflikte zwischen den Figuren hinzu, um die Geschichte spannender zu gestalten.",
+   "Beenden Sie die Geschichte mit einer klaren Pointe oder einer Entscheidung, die nachwirkt.",
+   "Fügen Sie mehr Details hinzu, um die Logik der Geschichte zu verbessern.",
+   "Zeile 3: Füge eine Zeile hinzu, die erklärt, warum der Bruder das Handy verschlüsselt hat (z.B. 'Er hat mir gesagt, er wollte seine Daten schützen, falls etwas passiert.').",
+   "Zeile 7: Ersetze die Phrase 'mit wem ihr es zu tun habt' durch eine konkretere Drohung, die Jonas' Angst und die Macht seines Vaters verdeutlicht (z.B. 'Ihr riskiert mehr, als ihr euch vorstellen könnt. Mein Vater...').",
+   "Zeile 10: Zeige Mias Zögern und ihre Angst vor den Konsequenzen, bevor sie sich entscheidet, das Risiko einzugehen. (z.B. 'Ich weiß, das ist verrückt, aber ich muss es versuchen.').",
+   "Zeile 15: Lass Jonas' Reaktion subtiler sein. Ein Blick oder eine kurze, abweisende Antwort wäre wirkungsvoller als ein lauter Widerspruch.",
+   "Zeile 21: Gib Jonas' Aussage mehr Gewicht, indem du eine konkrete Begründung hinzufügst, warum er seinen Vater verteidigt (z.B. 'Ich weiß, er hat Fehler gemacht, aber er hat mich immer unterstützt.').",
+   "Zeile 23: Ersetze die Phrase 'Vielleicht weiß ich mehr, als ich sage' durch eine Andeutung, die Jonas' Geheimnis andeutet, ohne zu viel zu verraten (z.B. 'Es gibt Dinge, die du nicht verstehst.')."
+  ]
+ },
+ "werkstatt_lauf": "36"
+}

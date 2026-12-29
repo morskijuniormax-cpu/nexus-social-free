@@ -1,0 +1,871 @@
+{
+ "saetze": [
+  "Lina, deine Talente sind online – aber du hast sie nie gefilmt! Und jetzt ist die ganze Schule hinter dir her.",
+  "Was? Wie geht das?",
+  "Jeder hat die Videos gesehen! Das ist so krass.",
+  "Ehrlich jetzt? Das ist seltsam. Ich habe dich nie mit einer Kamera gesehen.",
+  "Wer auch immer das war, das ist nicht cool. Wir finden den Spion.",
+  "Mia, du beobachtest doch immer alles. Hast du was gesehen?",
+  "Ich weiß, wie talentiert du bist, Lina, aber ich hätte nie gedacht, dass jemand dich heimlich filmt.",
+  "Okay, Lea, du liebst Klatsch. Hast du was gehört?",
+  "Ich? Nein! Ich würde so was nie tun! Das ist nicht fair!",
+  "Ich... ich habe die Videos gedreht. Aber nicht aus den Gründen, die ihr denkt.",
+  "Mia! Warum?",
+  "Lina, ich weiß, wie schwer es dir fällt, vor anderen zu performen. Ich wollte, dass du siehst, wie besonders du bist. Ich dachte, wenn du die Videos siehst, würdest du selbstbewusster werden.",
+  "Okay, Leute, jetzt beruhigen wir uns alle. Lina, du zeigst deine Talente jetzt selbst, oder?",
+  "Klar, Lina. Wenn du das nicht willst, dann löschen wir die Videos. Ich unterstütze dich.",
+  "Es tut mir leid, Lina. Ich wollte dir helfen, aber ich habe es falsch gemacht.",
+  "Mia, du hast echt Scheiße gebaut. Aber wir kriegen das hin.",
+  "Ich helfe dir, die Videos zu löschen, Lina. Und ich sage allen, dass sie die Videos nicht teilen sollen.",
+  "Ich bin stolz auf dich, Lina. Du hast das Zeug, deine Talente zu zeigen, wenn du bereit bist.",
+  "Okay, okay. Lina, was willst du tun?",
+  "Egal was, ich bin für dich da.",
+  "Wer hätte gedacht, dass die Wahrheit so nah war? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "mia",
+  "nex",
+  "lea",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "ruhig",
+  "wütend",
+  "wütend",
+  "traurig",
+  "nervoes",
+  "defensiv",
+  "leise",
+  "wütend",
+  "traurig",
+  "aufgeregt",
+  "ruhig",
+  "nervoes",
+  "aufgeregt",
+  "ruhig",
+  "leise",
+  "nervoes",
+  "ruhig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "heimlich",
+  "Talente",
+  "Videos",
+  "Vertrauen",
+  "Freundschaften",
+  "Geheimnis",
+  "Beobachtung",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Freundschaft",
+  "#Talent",
+  "#Wahrheit",
+  "#Schulchaos",
+  "#NEXUS"
+ ],
+ "titel": "Wer hat Linas Geheimnis gestohlen?",
+ "stimmung": "spannung",
+ "beschreibung": "Lina entdeckt Videos von sich, die sie nie gedreht hat. Wer beobachtet sie heimlich? Die Wahrheit kommt ans Licht und stärkt ihre Freundschaften.",
+ "pruef_fehler": [
+  "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+ ],
+ "woerter": 277,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "lea",
+  "mia"
+ ],
+ "idee": "Lina findet einen alten USB-Stick in ihrem Schulspind, der Videos ihrer geheimen Talente zeigt, die sie nie gedreht hat – jemand beobachtet sie und hat ein überraschendes Motiv.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Lina hat nie Videos von ihren Talenten gedreht. Ihre beste Freundin Mia filmte sie heimlich, um sie zu motivieren, ihre Talente öffentlich zu zeigen, da Lina zu schüchtern war.\n\nMOTIVE:\n- Nex: Will Lina helfen, den Spion zu finden, und bringt dabei alles durcheinander.\n- Lea: Will das Geheimnis als Erste verbreiten und macht dabei alles noch chaotischer.\n- Mia: Will Lina unterstützen, hat aber zu viel Druck gemacht und deshalb heimlich gefilmt.\n\nHOOK: \"Lina, deine Talente sind online – aber du hast sie nie gefilmt!\"\n\nKONFLIKT: Lina will wissen, wer sie heimlich gefilmt hat und warum. Persönlich steht ihr Vertrauen in ihre Freundschaften auf dem Spiel.\n\nHINWEISE:\n- Lea erwähnt, dass Mia immer alles beobachtet.\n- Mia sagt, sie wüsste, wie talentiert Lina ist, ohne dass Lina es je gezeigt hat.\n\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Lea, weil sie Klatsch liebt und immer alles wissen will.\n\nESKALATION: Die Videos verbreiten sich in der Schule, und Lina fühlt sich überwacht und verletzt.\n\nWENDUNG: Mia gesteht, die Videos heimlich gedreht zu haben.\n\nAUFLOESUNG: Mia erklärt in der Zeile \"Ich wollte nur, dass du siehst, wie besonders du bist, Lina. Aber ich hätte dich fragen sollen.\"\n\nENDE: Lina entscheidet sich, ihre Talente selbst zu teilen, und die Freundschaften werden gestärkt.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, jugendzimmer",
+ "id": "661507ce67",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 5.1,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich wollte nur“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lina, deine Talente sind online - aber du hast sie nie gefilmt!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und gibt keine Spannung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich... ich habe die Videos gedreht.",
+     "kriterium": "wendung",
+     "problem": "Die Enthüllung, dass Mia die Videos gedreht hat, ist vorhersehbar.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Endlich! Jetzt kann ich die Videos posten!",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unlogisch, da Lea immer noch die Videos posten möchte, obwohl Lina sie löschen will.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Linhas Talente wurden ohne ihr Wissen online geteilt.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Linas Talent zeigen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lina erfährt, dass ihre Talente online geteilt wurden, ohne dass sie es wusste. Ihre Freunde Nex, Lea und Mia versuchen herauszufinden, wer dahintersteckt. Mia gesteht schließlich, dass sie die Videos gedreht hat, um Linas Talent zu zeigen. Lina ist verletzt und möchte die Videos löschen.",
+   "anweisungen": [
+    "Zeile 1: Füge eine überraschende oder spannende Information hinzu, um den Hook zu verbessern.",
+    "Zeile 10: Füge eine überraschende Wendung hinzu, um die Enthüllung von Mias Rolle zu verbessern.",
+    "Zeile 23: Passe das Ende an, um Leas Handeln mit Linas Wünschen in Einklang zu bringen.",
+    "Entwickle die Charaktere weiter, um ihre Entscheidungen und Handlungen besser zu motivieren."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 303.7
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich wollte nur“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Alter, was? Wie kann das sein?",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben für die Situation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Krank! Jeder hat die Videos gesehen!",
+     "Kriterium": "dialog",
+     "problem": "Der Slang ist unpassend und wirkt aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Mia, du beobachtest doch immer alles.",
+     "Kriterium": "logik",
+     "problem": "Warum ist das relevant für die Situation? Es ist ein unmotivierter Seitenhieb.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich? Nein! Ich würde so was nie tun!",
+     "Kriterium": "figuren",
+     "problem": "Leas Reaktion wirkt übertrieben und unglaubwürdig, da sie kurz zuvor noch sehr aufgeregt war.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich wollte nur, dass du siehst, wie besonders du bist.",
+     "Kriterium": "figuren",
+     "problem": "Mias Motiv ist schwach und klischeehaft. Es wirkt nicht überzeugend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Alright, ich post die Videos auf Insta!",
+     "Kriterium": "figuren",
+     "problem": "Leas Verhalten ist inkonsistent. Sie war gerade noch defensiv und jetzt will sie die Videos posten?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Ich verstehe nicht, warum ihr so ein Theater macht.",
+     "Kriterium": "dialog",
+     "problem": "Leas Kommentar ist unpassend und zeigt mangelndes Einfühlungsvermögen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Endlich! Jetzt kann ich die Videos posten!",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es löst den Konflikt nicht wirklich.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Videos von Linas Talenten tauchen online auf.",
+    "wer_ist_verantwortlich": "Mia hat die Videos gedreht und online gestellt.",
+    "motiv": "Mia wollte Lina ermutigen und zeigen, wie besonders sie ist.",
+    "wendung": "Mia gesteht, die Videos gedreht zu haben.",
+    "offene_fragen": [
+     "Welche Talente hat Lina?",
+     "Wie sind die Videos online gelandet, wenn Mia sie nur gedreht hat?"
+    ]
+   },
+   "zusammenfassung": "Lina entdeckt, dass Videos von ihren Talenten online kursieren, ohne ihr Wissen. Mia gesteht, die Videos heimlich gedreht zu haben, weil sie Lina ermutigen wollte. Nex sorgt für Ruhe und stellt sicher, dass Lina entscheidet, was mit den Videos geschieht, während Lea versucht, sie zu veröffentlichen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Alter, was? Wie kann das sein?\" durch eine natürlichere Reaktion, z.B. \"Was? Wie geht das?\"",
+    "Zeile 3: Entferne \"Krank!\" und formuliere den Satz um, um ihn weniger aufgesetzt wirken zu lassen.",
+    "Zeile 5: Entferne diese Zeile komplett, da sie keinen Mehrwert für die Handlung bietet.",
+    "Zeile 9: Reduziere Leas Reaktion auf etwas weniger dramatisch, z.B. \"Das ist nicht fair!\"",
+    "Zeile 12: Gib Mias Motiv mehr Tiefe. Warum fühlt sie sich berufen, Lina zu ermutigen?",
+    "Zeile 15: Ändere Leas Verhalten. Lass sie stattdessen Lina unterstützen und die Videos nicht posten."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 482.7
+  },
+  {
+   "noten": {
+    "hook": 2,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "hook −1 (Code-Prüfung): Hook zu lang (20 Wörter)"
+   ],
+   "code_fehler": [
+    "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "hook",
+     "problem": "Hook zu lang (20 Wörter)"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Lina, deine Talente sind online - aber du hast sie nie gefilmt!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Ich... ich habe die Videos gedreht.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Mia an die Videos gekommen ist und warum sie sie ohne Linas Wissen veröffentlicht hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Okay, okay. Lina, was willst du tun?",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet abrupt und es gibt keine klare Lösung oder Entscheidung.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Linas Talente wurden ohne ihr Wissen online veröffentlicht.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Lina dazu bringen, ihre Talente selbstbewusster zu zeigen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Lina wird bekannt, als ihre Talente online veröffentlicht werden, ohne dass sie es wollte. Sie und ihre Freunde müssen herausfinden, wer dahinter steckt und wie sie damit umgehen sollen.",
+   "anweisungen": [
+    "Die Einleitung sollte spannender und einhaken.",
+    "Erklären, wie Mia an die Videos gekommen ist und warum sie sie ohne Linas Wissen veröffentlicht hat.",
+    "Die Geschichte sollte mit einer klaren Entscheidung oder Lösung enden.",
+    "Die Charaktere sollten mehr Tiefe und Entwicklung erfahren.",
+    "Die Konflikte sollten intensiver und persönlicher sein."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 278.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "hook −1 (Code-Prüfung): Hook zu lang (20 Wörter)"
+   ],
+   "code_fehler": [
+    "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "hook",
+     "problem": "Hook zu lang (20 Wörter)"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was? Wie geht das?",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig informativ. Nex' Reaktion ist übertrieben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Jeder hat die Videos gesehen!",
+     "Kriterium": "logik",
+     "problem": "Es ist unwahrscheinlich, dass *jeder* die Videos gesehen hat. Das ist eine Übertreibung, die die Glaubwürdigkeit untergräbt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Mia, du beobachtest doch immer alles.",
+     "Kriterium": "figuren",
+     "problem": "Die Anschuldigung an Mia wirkt willkürlich und unlogisch. Es wird nicht erklärt, warum Mia verdächtig ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich? Nein! Ich würde so was nie tun!",
+     "Kriterium": "dialog",
+     "problem": "Leas Reaktion ist übertrieben und unnatürlich. Der defensive Ausbruch wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich wollte, dass du siehst, wie besonders du bist.",
+     "Kriterium": "figuren",
+     "problem": "Mias Motiv ist schwach und unglaubwürdig. Es ist unrealistisch, dass sie so handelt, ohne Lina vorher zu sprechen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Mia, du hast echt Scheiße gebaut.",
+     "Kriterium": "dialog",
+     "problem": "Der Slang ist unpassend und wirkt erzwungen. Es ist zu direkt und wenig nuanciert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Du hast das Zeug, deine Talente zu zeigen, wenn du bereit bist.",
+     "Kriterium": "dialog",
+     "problem": "Die Aussage ist klischeehaft und wenig aussagekräftig. Es fügt der Geschichte nichts hinzu.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Egal was, ich bin für dich da.",
+     "Kriterium": "dialog",
+     "problem": "Die Aussage ist generisch und wenig überzeugend. Es fehlt an persönlicher Note.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Heimliche Videos von Lina, die ihre Talente zeigen, tauchen online auf.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Lina ermutigen, ihre Talente zu zeigen und ihr Selbstvertrauen stärken.",
+    "wendung": "Mia gesteht, die Videos gedreht zu haben.",
+    "offene_fragen": [
+     "Welche Talente hat Lina?",
+     "Warum hat Lina Angst, vor anderen zu performen?",
+     "Wie genau sehen die Videos aus?"
+    ]
+   },
+   "zusammenfassung": "Die Schülerin Lina entdeckt, dass heimliche Videos von ihr online gestellt wurden, die ihre Talente zeigen. Ihre Freunde Nex, Lea und Mia versuchen herauszufinden, wer die Videos aufgenommen hat. Mia gesteht, dass sie die Videos gedreht hat, weil sie Lina ermutigen wollte, ihre Talente zu zeigen, und die Gruppe beschließt, die Videos zu löschen und Lina zu unterstützen.",
+   "anweisungen": [
+    "Zeile 3: Ersetze 'Jeder hat die Videos gesehen!' durch eine realistischere Aussage, z.B. 'Viele Schüler haben die Videos gesehen.'",
+    "Zeile 6: Entferne die Anschuldigung an Mia. Konzentriere dich darauf, herauszufinden, wer die Videos aufgenommen hat, ohne Vorurteile.",
+    "Zeile 12: Überarbeite Mias Motiv. Gib ihr eine nachvollziehbarere Motivation, die nicht auf einer unrealistischen Annahme beruht. Vielleicht hat sie Lina beobachtet, weil sie besorgt war, dass Lina sich isoliert.",
+    "Zeile 16: Ersetze 'Mia, du hast echt Scheiße gebaut.' durch eine weniger vulgäre und konstruktivere Formulierung, z.B. 'Mia, das war nicht die richtige Art, Lina zu helfen.'",
+    "Zeile 18: Lösche diese Zeile. Sie ist unnötig und wiederholt bereits Gesagtes.",
+    "Zeile 20: Ersetze 'Egal was, ich bin für dich da.' durch eine spezifischere Aussage, die Leas Unterstützung für Lina verdeutlicht, z.B. 'Ich helfe dir, damit du dich wohlfühlst, Lina.'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 541.6
+  }
+ ],
+ "dauer_s": 1597.6,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 130.4,
+  "plan_s": 290.3,
+  "dialog_s": 487.3,
+  "lektorat_s": 430.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 753.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 3.0,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 5.5,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 5.04,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 2,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 7,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "gesamt": 4.9,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 7,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "hook −1 (Code-Prüfung): Hook zu lang (20 Wörter)"
+    ],
+    "code_fehler": [
+     "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "hook",
+      "problem": "Hook zu lang (20 Wörter)"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Lina, deine Talente sind online - aber du hast sie nie gefilmt!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Ich... ich habe die Videos gedreht.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Mia an die Videos gekommen ist und warum sie sie ohne Linas Wissen veröffentlicht hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "zitat": "Okay, okay. Lina, was willst du tun?",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet abrupt und es gibt keine klare Lösung oder Entscheidung.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Linas Talente wurden ohne ihr Wissen online veröffentlicht.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte Lina dazu bringen, ihre Talente selbstbewusster zu zeigen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Lina wird bekannt, als ihre Talente online veröffentlicht werden, ohne dass sie es wollte. Sie und ihre Freunde müssen herausfinden, wer dahinter steckt und wie sie damit umgehen sollen.",
+    "anweisungen": [
+     "Die Einleitung sollte spannender und einhaken.",
+     "Erklären, wie Mia an die Videos gekommen ist und warum sie sie ohne Linas Wissen veröffentlicht hat.",
+     "Die Geschichte sollte mit einer klaren Entscheidung oder Lösung enden.",
+     "Die Charaktere sollten mehr Tiefe und Entwicklung erfahren.",
+     "Die Konflikte sollten intensiver und persönlicher sein."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 278.1
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "hook −1 (Code-Prüfung): Hook zu lang (20 Wörter)"
+    ],
+    "code_fehler": [
+     "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "hook",
+      "problem": "Hook zu lang (20 Wörter)"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Was? Wie geht das?",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig informativ. Nex' Reaktion ist übertrieben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Jeder hat die Videos gesehen!",
+      "Kriterium": "logik",
+      "problem": "Es ist unwahrscheinlich, dass *jeder* die Videos gesehen hat. Das ist eine Übertreibung, die die Glaubwürdigkeit untergräbt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Mia, du beobachtest doch immer alles.",
+      "Kriterium": "figuren",
+      "problem": "Die Anschuldigung an Mia wirkt willkürlich und unlogisch. Es wird nicht erklärt, warum Mia verdächtig ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Ich? Nein! Ich würde so was nie tun!",
+      "Kriterium": "dialog",
+      "problem": "Leas Reaktion ist übertrieben und unnatürlich. Der defensive Ausbruch wirkt aufgesetzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ich wollte, dass du siehst, wie besonders du bist.",
+      "Kriterium": "figuren",
+      "problem": "Mias Motiv ist schwach und unglaubwürdig. Es ist unrealistisch, dass sie so handelt, ohne Lina vorher zu sprechen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Mia, du hast echt Scheiße gebaut.",
+      "Kriterium": "dialog",
+      "problem": "Der Slang ist unpassend und wirkt erzwungen. Es ist zu direkt und wenig nuanciert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Du hast das Zeug, deine Talente zu zeigen, wenn du bereit bist.",
+      "Kriterium": "dialog",
+      "problem": "Die Aussage ist klischeehaft und wenig aussagekräftig. Es fügt der Geschichte nichts hinzu.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Egal was, ich bin für dich da.",
+      "Kriterium": "dialog",
+      "problem": "Die Aussage ist generisch und wenig überzeugend. Es fehlt an persönlicher Note.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Heimliche Videos von Lina, die ihre Talente zeigen, tauchen online auf.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte Lina ermutigen, ihre Talente zu zeigen und ihr Selbstvertrauen stärken.",
+     "wendung": "Mia gesteht, die Videos gedreht zu haben.",
+     "offene_fragen": [
+      "Welche Talente hat Lina?",
+      "Warum hat Lina Angst, vor anderen zu performen?",
+      "Wie genau sehen die Videos aus?"
+     ]
+    },
+    "zusammenfassung": "Die Schülerin Lina entdeckt, dass heimliche Videos von ihr online gestellt wurden, die ihre Talente zeigen. Ihre Freunde Nex, Lea und Mia versuchen herauszufinden, wer die Videos aufgenommen hat. Mia gesteht, dass sie die Videos gedreht hat, weil sie Lina ermutigen wollte, ihre Talente zu zeigen, und die Gruppe beschließt, die Videos zu löschen und Lina zu unterstützen.",
+    "anweisungen": [
+     "Zeile 3: Ersetze 'Jeder hat die Videos gesehen!' durch eine realistischere Aussage, z.B. 'Viele Schüler haben die Videos gesehen.'",
+     "Zeile 6: Entferne die Anschuldigung an Mia. Konzentriere dich darauf, herauszufinden, wer die Videos aufgenommen hat, ohne Vorurteile.",
+     "Zeile 12: Überarbeite Mias Motiv. Gib ihr eine nachvollziehbarere Motivation, die nicht auf einer unrealistischen Annahme beruht. Vielleicht hat sie Lina beobachtet, weil sie besorgt war, dass Lina sich isoliert.",
+     "Zeile 16: Ersetze 'Mia, du hast echt Scheiße gebaut.' durch eine weniger vulgäre und konstruktivere Formulierung, z.B. 'Mia, das war nicht die richtige Art, Lina zu helfen.'",
+     "Zeile 18: Lösche diese Zeile. Sie ist unnötig und wiederholt bereits Gesagtes.",
+     "Zeile 20: Ersetze 'Egal was, ich bin für dich da.' durch eine spezifischere Aussage, die Leas Unterstützung für Lina verdeutlicht, z.B. 'Ich helfe dir, damit du dich wohlfühlst, Lina.'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 541.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.9",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.17",
+   "hook −1 (Code-Prüfung): Hook zu lang (20 Wörter)",
+   "hook −1 (Code-Prüfung): Hook zu lang (20 Wörter)"
+  ],
+  "code_fehler": [
+   "Hook (Zeile 1) zu lang, höchstens 12 Wörter"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "hook",
+    "problem": "Hook zu lang (20 Wörter)"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Lina, deine Talente sind online - aber du hast sie nie gefilmt!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Ich... ich habe die Videos gedreht.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Mia an die Videos gekommen ist und warum sie sie ohne Linas Wissen veröffentlicht hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "zitat": "Okay, okay. Lina, was willst du tun?",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet abrupt und es gibt keine klare Lösung oder Entscheidung.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Was? Wie geht das?",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig informativ. Nex' Reaktion ist übertrieben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Jeder hat die Videos gesehen!",
+    "Kriterium": "logik",
+    "problem": "Es ist unwahrscheinlich, dass *jeder* die Videos gesehen hat. Das ist eine Übertreibung, die die Glaubwürdigkeit untergräbt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Mia, du beobachtest doch immer alles.",
+    "Kriterium": "figuren",
+    "problem": "Die Anschuldigung an Mia wirkt willkürlich und unlogisch. Es wird nicht erklärt, warum Mia verdächtig ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Ich? Nein! Ich würde so was nie tun!",
+    "Kriterium": "dialog",
+    "problem": "Leas Reaktion ist übertrieben und unnatürlich. Der defensive Ausbruch wirkt aufgesetzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ich wollte, dass du siehst, wie besonders du bist.",
+    "Kriterium": "figuren",
+    "problem": "Mias Motiv ist schwach und unglaubwürdig. Es ist unrealistisch, dass sie so handelt, ohne Lina vorher zu sprechen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Mia, du hast echt Scheiße gebaut.",
+    "Kriterium": "dialog",
+    "problem": "Der Slang ist unpassend und wirkt erzwungen. Es ist zu direkt und wenig nuanciert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Du hast das Zeug, deine Talente zu zeigen, wenn du bereit bist.",
+    "Kriterium": "dialog",
+    "problem": "Die Aussage ist klischeehaft und wenig aussagekräftig. Es fügt der Geschichte nichts hinzu.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Egal was, ich bin für dich da.",
+    "Kriterium": "dialog",
+    "problem": "Die Aussage ist generisch und wenig überzeugend. Es fehlt an persönlicher Note.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Heimliche Videos von Lina, die ihre Talente zeigen, tauchen online auf.",
+   "wer_ist_verantwortlich": "Mia",
+   "motiv": "Mia wollte Lina ermutigen, ihre Talente zu zeigen und ihr Selbstvertrauen stärken.",
+   "wendung": "Mia gesteht, die Videos gedreht zu haben.",
+   "offene_fragen": [
+    "Welche Talente hat Lina?",
+    "Warum hat Lina Angst, vor anderen zu performen?",
+    "Wie genau sehen die Videos aus?"
+   ]
+  },
+  "zusammenfassung": "Die Schülerin Lina entdeckt, dass heimliche Videos von ihr online gestellt wurden, die ihre Talente zeigen. Ihre Freunde Nex, Lea und Mia versuchen herauszufinden, wer die Videos aufgenommen hat. Mia gesteht, dass sie die Videos gedreht hat, weil sie Lina ermutigen wollte, ihre Talente zu zeigen, und die Gruppe beschließt, die Videos zu löschen und Lina zu unterstützen.",
+  "anweisungen": [
+   "Die Einleitung sollte spannender und einhaken.",
+   "Erklären, wie Mia an die Videos gekommen ist und warum sie sie ohne Linas Wissen veröffentlicht hat.",
+   "Die Geschichte sollte mit einer klaren Entscheidung oder Lösung enden.",
+   "Die Charaktere sollten mehr Tiefe und Entwicklung erfahren.",
+   "Die Konflikte sollten intensiver und persönlicher sein.",
+   "Zeile 3: Ersetze 'Jeder hat die Videos gesehen!' durch eine realistischere Aussage, z.B. 'Viele Schüler haben die Videos gesehen.'",
+   "Zeile 6: Entferne die Anschuldigung an Mia. Konzentriere dich darauf, herauszufinden, wer die Videos aufgenommen hat, ohne Vorurteile.",
+   "Zeile 12: Überarbeite Mias Motiv. Gib ihr eine nachvollziehbarere Motivation, die nicht auf einer unrealistischen Annahme beruht. Vielleicht hat sie Lina beobachtet, weil sie besorgt war, dass Lina sich isoliert.",
+   "Zeile 16: Ersetze 'Mia, du hast echt Scheiße gebaut.' durch eine weniger vulgäre und konstruktivere Formulierung, z.B. 'Mia, das war nicht die richtige Art, Lina zu helfen.'",
+   "Zeile 18: Lösche diese Zeile. Sie ist unnötig und wiederholt bereits Gesagtes.",
+   "Zeile 20: Ersetze 'Egal was, ich bin für dich da.' durch eine spezifischere Aussage, die Leas Unterstützung für Lina verdeutlicht, z.B. 'Ich helfe dir, damit du dich wohlfühlst, Lina.'"
+  ]
+ },
+ "werkstatt_lauf": "36"
+}
