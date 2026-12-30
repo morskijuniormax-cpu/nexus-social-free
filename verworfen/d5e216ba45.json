@@ -1,0 +1,711 @@
+{
+ "saetze": [
+  "Meine Hausaufgaben sind weg – und das ist kein Scherz!",
+  "Digga, wer hat meine Hausaufgaben geklaut? Das ist nicht witzig!",
+  "Cringe. Wer würde so dumm sein?",
+  "Finn, du warst letzte Woche auch so komisch, als Lina ihre Mathehausaufgaben vergessen hat.",
+  "Dann beweis es! Ich leg eine Falle, und wenn du unschuldig bist, bist du fein raus.",
+  "Okay, Plan in Aktion. Ich lass meine Hausaufgaben offen liegen.",
+  "Und du denkst, der Dieb beißt an?",
+  "Klar, Bruder! Wer sonst soll es sein?",
+  "Ich hoffe, wir liefern niemanden ans Messer.",
+  "Was? Raus damit!",
+  "Wallah, Finn. Warum hast du nicht einfach Bescheid gesagt?",
+  "Ehrlich jetzt? Das war die Lösung?",
+  "Ich entschuldige mich bei dir, Finn, aber keine Hausaufgaben mehr teilen.",
+  "Digga, Finn, das ist richtig krass. Wie lange gehst du schon an mir vorbei?",
+  "Und warum hast du nicht einfach um Hilfe gebeten?",
+  "Schwach? Digga, bitte. Das ist nur peinlich.",
+  "Peinlich? Finn, du hast mich zum Deppen gemacht!",
+  "Nex, beruhige dich. Das bringt doch nichts.",
+  "Nichts? Mia, der Typ hat mich bestohlen!",
+  "Wild. Du bist echt ein Fall für sich.",
+  "Nex, denk mal daran, wie es ist, unter Druck zu stehen.",
+  "Ach, Mia, immer musst du die Vernünftige spielen.",
+  "Jemand muss es ja tun.",
+  "Hoffentlich, Finn. Hoffentlich.",
+  "Wer war schon mal in so einer Situation? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "nex",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "mia",
+  "nex",
+  "kiki",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Hausaufgaben",
+  "Dieb",
+  "Finn",
+  "Druck",
+  "Eltern",
+  "Falle",
+  "Enthüllung",
+  "Freundschaft"
+ ],
+ "hashtags": [
+  "#Hausaufgaben",
+  "#Dieb",
+  "#Freundschaft",
+  "#Druck",
+  "#Schule",
+  "#Geschichte",
+  "#Animiert",
+  "#TikTok"
+ ],
+ "titel": "Hausaufgaben-Dieb enttarnt!",
+ "stimmung": "emotional",
+ "beschreibung": "Nex entdeckt, dass jemand ihre Hausaufgaben klaut. Wer ist der Dieb und warum? Eine emotionale Geschichte über Freundschaft und Druck.",
+ "pruef_fehler": [],
+ "woerter": 216,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "mia"
+ ],
+ "idee": "Lina entdeckt, dass jemand heimlich ihre Hausaufgaben klaut und als seine eigenen abgibt – sie stellt eine Falle und findet heraus, dass es ihr bester Freund ist, der unter Druck seiner Eltern steht.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Lina's bester Freund Finn klaut ihre Hausaufgaben, weil seine Eltern Druck auf ihn ausüben, nur Einser zu bekommen.\nMOTIVE:\n- Nex: Will den Dieb stellen, fühlt sich betrogen.\n- Kiki: Will Nex helfen, findet das Ganze aber auch lustig.\n- Mia: Will den Frieden wahren, hat aber Zweifel an Finn.\nHOOK: \"Meine Hausaufgaben sind weg – und das ist kein Scherz!\"\nKONFLIKT: Nex will den Dieb stellen, Finn will nicht auffliegen, Mia will vermitteln.\nHINWEISE:\n- Finn: \"Ich schwöre, ich war das nicht!\" (zu schnell, zu nervös)\n- Mia: \"Finn, du warst letzte Woche auch so komisch, als Lina ihre Mathehausaufgaben vergessen hat.\" (beobachtet Finn genau)\nFALSCHE_FAEHRTE: Zuerst verdächtigt Nex einen Mitschüler, der schon mal geschummelt hat, weil er sich verdächtig verhält.\nESKALATION: Nex stellt eine Falle, Finn fällt drauf rein, Nex konfrontiert Finn öffentlich.\nWENDUNG: Finn gesteht, dass er die Hausaufgaben klaut, weil seine Eltern ihn unter Druck setzen.\nAUFLOESUNG: Finn: \"Meine Eltern wollen, dass ich nur Einser habe. Ich konnte nicht nein sagen.\"\nENDE: Nex entschuldigt sich bei Finn, aber sagt, dass er keine Hausaufgaben mehr teilen wird. Finn verspricht, mit seinen Eltern zu reden.\nSTIMMUNG: emotional\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 1133.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 81.9,
+  "plan_s": 208.5,
+  "dialog_s": 333.0,
+  "lektorat_s": 321.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "d5e216ba45",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 4.46,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ich entschuldige mich bei dir, Finn, aber keine Hausaufgaben mehr teilen.",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog wirkt unnatürlich und nicht altersgerecht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Schwach? Digga, bitte. Das ist nur peinlich.",
+     "kriterium": "dialog",
+     "problem": "Kiki's Dialog wirkt gestelzt und nicht altersgerecht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Ach, Mia, immer musst du die Vernünftige spielen.",
+     "kriterium": "figuren",
+     "problem": "Nex' Dialog unterminiert Mias Charakter und Funktion in der Geschichte.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex' Hausaufgaben wurden gestohlen und er verdächtigt Finn.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Nex' Hausaufgaben gestohlen?",
+     "Warum hat Finn Nex' Hausaufgaben gebraucht?"
+    ]
+   },
+   "zusammenfassung": "Nex' Hausaufgaben werden gestohlen, er verdächtigt Finn und stellt eine Falle auf, um den Dieb zu enttarnen. Es stellt sich heraus, dass Finn die Hausaufgaben nicht gestohlen, sondern nur gebraucht hat, um seine eigenen zu kopieren.",
+   "anweisungen": [
+    "Entscheide dich für eine klare Motivation und Verantwortlichkeit für den Diebstahl der Hausaufgaben.",
+    "Entwickle die Charaktere von Nex, Kiki und Mia weiter, um ihre Dialoge natürlicher und altersgerechter zu gestalten.",
+    "Erkläre Finns Motiv klarer und früher in der Geschichte, um die Spannung aufrechtzuerhalten.",
+    "Entwickle den Konflikt zwischen Nex und Finn weiter, um ihn persönlicher und packender zu gestalten.",
+    "Entscheide dich für eine überraschendere Wendung, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 214.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.46,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, wer hat meine Hausaufgaben geklaut?",
+     "kriterium": "dialog",
+     "problem": "Slang wirkt gezwungen und unnatürlich. Der Satz ist zu direkt und wenig spannend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Ich leg eine Falle, und wenn du",
+     "kriterium": "logik",
+     "problem": "Die Falle ist unrealistisch und simpel. Ein Teenager würde nicht einfach seine Hausaufgaben offen liegen lassen, um einen Dieb zu fangen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Klar, Bruder! Wer sonst soll es sein?",
+     "kriterium": "dialog",
+     "problem": "Wieder zu direkter, unnatürlicher Slang-Nutzung. Die Reaktion wirkt unlogisch, da es andere potenzielle Diebe geben könnte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Wallah, Finn. Warum hast du nicht",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und nicht authentisch. Der Satz ist zu lang und umständlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Digga, Finn, das ist richtig krass.",
+     "kriterium": "dialog",
+     "problem": "Wiederholte Slang-Ausdrücke machen den Dialog unnatürlich und abgedroschen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Schwach? Digga, bitte.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist unsinnig und trägt nichts zur Handlung bei. Der Slang wirkt hier besonders deplatziert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Ach, Mia, immer musst du die Vernünftige",
+     "kriterium": "figuren",
+     "problem": "Mias Rolle als 'die Vernünftige' ist klischeehaft und wenig originell. Ihre Aussagen sind vorhersehbar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Hoffentlich, Finn. Hoffentlich.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine wirkliche Auflösung oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 3,
+     "Zitat": "Cringe.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist übertrieben und wenig informativ. Es trägt nicht zur Geschichte bei.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Nems Hausaufgaben verschwinden, und er stellt fest, dass Finn sie genommen hat.",
+    "wer_ist_verantwortlich": "Finn",
+    "motiv": "unklar",
+    "wendung": "Finn hat die Hausaufgaben genommen.",
+    "offene_fragen": [
+     "Warum hat Finn die Hausaufgaben genommen? Was ist sein Problem?",
+     "Warum hat Finn nicht einfach um Hilfe gebeten?"
+    ]
+   },
+   "zusammenfassung": "Nex beschuldigt jemanden, seine Hausaufgaben gestohlen zu haben und stellt eine Falle. Es stellt sich heraus, dass Finn die Hausaufgaben genommen hat, weil er selbst Probleme hat. Nex ist wütend, beruhigt sich aber durch Mias Worte und entschließt sich, Finn nicht mehr zu teilen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, wer hat meine Hausaufgaben geklaut?\" durch eine subtilere, spannungsvollere Formulierung, z.B. \"Meine Hausaufgaben sind weg. Und das ist erst der Anfang.\"",
+    "Zeile 5: Überarbeite die Falle. Lass Nex etwas verstecken, das Finn dazu verleitet, die Hausaufgaben zu nehmen, anstatt sie einfach offen liegen zu lassen.",
+    "Zeile 11: Ersetze \"Wallah, Finn. Warum hast du nicht einfach Bescheid gesagt?\" durch einen natürlicheren Dialog, der Finns Motivation andeutet.",
+    "Zeile 14: Reduziere die Slang-Ausdrücke deutlich. Konzentriere dich auf authentische Teenager-Sprache.",
+    "Zeile 22: Gib Mia mehr Tiefe und vermeide die Klischee-Rolle der 'Vernünftigen'. Lass sie eine überraschende Perspektive einbringen.",
+    "Zeile 24: Entwickle ein stärkeres Ende. Lass Nex eine Entscheidung treffen, die seine Beziehung zu Finn verändert oder eine neue Herausforderung aufwirft.",
+    "Gesamt: Erarbeite Finns Motivation. Warum hat er die Hausaufgaben genommen? Das ist der Kern der Geschichte und muss erklärt werden."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 379.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 2.5,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.46,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 4.46,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Ich entschuldige mich bei dir, Finn, aber keine Hausaufgaben mehr teilen.",
+      "kriterium": "dialog",
+      "problem": "Nex' Dialog wirkt unnatürlich und nicht altersgerecht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "zitat": "Schwach? Digga, bitte. Das ist nur peinlich.",
+      "kriterium": "dialog",
+      "problem": "Kiki's Dialog wirkt gestelzt und nicht altersgerecht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Ach, Mia, immer musst du die Vernünftige spielen.",
+      "kriterium": "figuren",
+      "problem": "Nex' Dialog unterminiert Mias Charakter und Funktion in der Geschichte.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex' Hausaufgaben wurden gestohlen und er verdächtigt Finn.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Nex' Hausaufgaben gestohlen?",
+      "Warum hat Finn Nex' Hausaufgaben gebraucht?"
+     ]
+    },
+    "zusammenfassung": "Nex' Hausaufgaben werden gestohlen, er verdächtigt Finn und stellt eine Falle auf, um den Dieb zu enttarnen. Es stellt sich heraus, dass Finn die Hausaufgaben nicht gestohlen, sondern nur gebraucht hat, um seine eigenen zu kopieren.",
+    "anweisungen": [
+     "Entscheide dich für eine klare Motivation und Verantwortlichkeit für den Diebstahl der Hausaufgaben.",
+     "Entwickle die Charaktere von Nex, Kiki und Mia weiter, um ihre Dialoge natürlicher und altersgerechter zu gestalten.",
+     "Erkläre Finns Motiv klarer und früher in der Geschichte, um die Spannung aufrechtzuerhalten.",
+     "Entwickle den Konflikt zwischen Nex und Finn weiter, um ihn persönlicher und packender zu gestalten.",
+     "Entscheide dich für eine überraschendere Wendung, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 214.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 2,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.46,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, wer hat meine Hausaufgaben geklaut?",
+      "kriterium": "dialog",
+      "problem": "Slang wirkt gezwungen und unnatürlich. Der Satz ist zu direkt und wenig spannend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Ich leg eine Falle, und wenn du",
+      "kriterium": "logik",
+      "problem": "Die Falle ist unrealistisch und simpel. Ein Teenager würde nicht einfach seine Hausaufgaben offen liegen lassen, um einen Dieb zu fangen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Klar, Bruder! Wer sonst soll es sein?",
+      "kriterium": "dialog",
+      "problem": "Wieder zu direkter, unnatürlicher Slang-Nutzung. Die Reaktion wirkt unlogisch, da es andere potenzielle Diebe geben könnte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Wallah, Finn. Warum hast du nicht",
+      "kriterium": "dialog",
+      "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und nicht authentisch. Der Satz ist zu lang und umständlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Digga, Finn, das ist richtig krass.",
+      "kriterium": "dialog",
+      "problem": "Wiederholte Slang-Ausdrücke machen den Dialog unnatürlich und abgedroschen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Schwach? Digga, bitte.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion ist unsinnig und trägt nichts zur Handlung bei. Der Slang wirkt hier besonders deplatziert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Ach, Mia, immer musst du die Vernünftige",
+      "kriterium": "figuren",
+      "problem": "Mias Rolle als 'die Vernünftige' ist klischeehaft und wenig originell. Ihre Aussagen sind vorhersehbar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Hoffentlich, Finn. Hoffentlich.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine wirkliche Auflösung oder Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 3,
+      "Zitat": "Cringe.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion ist übertrieben und wenig informativ. Es trägt nicht zur Geschichte bei.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Nems Hausaufgaben verschwinden, und er stellt fest, dass Finn sie genommen hat.",
+     "wer_ist_verantwortlich": "Finn",
+     "motiv": "unklar",
+     "wendung": "Finn hat die Hausaufgaben genommen.",
+     "offene_fragen": [
+      "Warum hat Finn die Hausaufgaben genommen? Was ist sein Problem?",
+      "Warum hat Finn nicht einfach um Hilfe gebeten?"
+     ]
+    },
+    "zusammenfassung": "Nex beschuldigt jemanden, seine Hausaufgaben gestohlen zu haben und stellt eine Falle. Es stellt sich heraus, dass Finn die Hausaufgaben genommen hat, weil er selbst Probleme hat. Nex ist wütend, beruhigt sich aber durch Mias Worte und entschließt sich, Finn nicht mehr zu teilen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze \"Digga, wer hat meine Hausaufgaben geklaut?\" durch eine subtilere, spannungsvollere Formulierung, z.B. \"Meine Hausaufgaben sind weg. Und das ist erst der Anfang.\"",
+     "Zeile 5: Überarbeite die Falle. Lass Nex etwas verstecken, das Finn dazu verleitet, die Hausaufgaben zu nehmen, anstatt sie einfach offen liegen zu lassen.",
+     "Zeile 11: Ersetze \"Wallah, Finn. Warum hast du nicht einfach Bescheid gesagt?\" durch einen natürlicheren Dialog, der Finns Motivation andeutet.",
+     "Zeile 14: Reduziere die Slang-Ausdrücke deutlich. Konzentriere dich auf authentische Teenager-Sprache.",
+     "Zeile 22: Gib Mia mehr Tiefe und vermeide die Klischee-Rolle der 'Vernünftigen'. Lass sie eine überraschende Perspektive einbringen.",
+     "Zeile 24: Entwickle ein stärkeres Ende. Lass Nex eine Entscheidung treffen, die seine Beziehung zu Finn verändert oder eine neue Herausforderung aufwirft.",
+     "Gesamt: Erarbeite Finns Motivation. Warum hat er die Hausaufgaben genommen? Das ist der Kern der Geschichte und muss erklärt werden."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 379.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.46",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.46",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Ich entschuldige mich bei dir, Finn, aber keine Hausaufgaben mehr teilen.",
+    "kriterium": "dialog",
+    "problem": "Nex' Dialog wirkt unnatürlich und nicht altersgerecht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "zitat": "Schwach? Digga, bitte. Das ist nur peinlich.",
+    "kriterium": "dialog",
+    "problem": "Kiki's Dialog wirkt gestelzt und nicht altersgerecht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Ach, Mia, immer musst du die Vernünftige spielen.",
+    "kriterium": "figuren",
+    "problem": "Nex' Dialog unterminiert Mias Charakter und Funktion in der Geschichte.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, wer hat meine Hausaufgaben geklaut?",
+    "kriterium": "dialog",
+    "problem": "Slang wirkt gezwungen und unnatürlich. Der Satz ist zu direkt und wenig spannend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Ich leg eine Falle, und wenn du",
+    "kriterium": "logik",
+    "problem": "Die Falle ist unrealistisch und simpel. Ein Teenager würde nicht einfach seine Hausaufgaben offen liegen lassen, um einen Dieb zu fangen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Klar, Bruder! Wer sonst soll es sein?",
+    "kriterium": "dialog",
+    "problem": "Wieder zu direkter, unnatürlicher Slang-Nutzung. Die Reaktion wirkt unlogisch, da es andere potenzielle Diebe geben könnte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Wallah, Finn. Warum hast du nicht",
+    "kriterium": "dialog",
+    "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und nicht authentisch. Der Satz ist zu lang und umständlich.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Digga, Finn, das ist richtig krass.",
+    "kriterium": "dialog",
+    "problem": "Wiederholte Slang-Ausdrücke machen den Dialog unnatürlich und abgedroschen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Schwach? Digga, bitte.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion ist unsinnig und trägt nichts zur Handlung bei. Der Slang wirkt hier besonders deplatziert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Ach, Mia, immer musst du die Vernünftige",
+    "kriterium": "figuren",
+    "problem": "Mias Rolle als 'die Vernünftige' ist klischeehaft und wenig originell. Ihre Aussagen sind vorhersehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Hoffentlich, Finn. Hoffentlich.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine wirkliche Auflösung oder Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nems Hausaufgaben verschwinden, und er stellt fest, dass Finn sie genommen hat.",
+   "wer_ist_verantwortlich": "Finn",
+   "motiv": "unklar",
+   "wendung": "Finn hat die Hausaufgaben genommen.",
+   "offene_fragen": [
+    "Warum hat Finn die Hausaufgaben genommen? Was ist sein Problem?",
+    "Warum hat Finn nicht einfach um Hilfe gebeten?"
+   ]
+  },
+  "zusammenfassung": "Nex beschuldigt jemanden, seine Hausaufgaben gestohlen zu haben und stellt eine Falle. Es stellt sich heraus, dass Finn die Hausaufgaben genommen hat, weil er selbst Probleme hat. Nex ist wütend, beruhigt sich aber durch Mias Worte und entschließt sich, Finn nicht mehr zu teilen.",
+  "anweisungen": [
+   "Entscheide dich für eine klare Motivation und Verantwortlichkeit für den Diebstahl der Hausaufgaben.",
+   "Entwickle die Charaktere von Nex, Kiki und Mia weiter, um ihre Dialoge natürlicher und altersgerechter zu gestalten.",
+   "Erkläre Finns Motiv klarer und früher in der Geschichte, um die Spannung aufrechtzuerhalten.",
+   "Entwickle den Konflikt zwischen Nex und Finn weiter, um ihn persönlicher und packender zu gestalten.",
+   "Entscheide dich für eine überraschendere Wendung, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Ersetze \"Digga, wer hat meine Hausaufgaben geklaut?\" durch eine subtilere, spannungsvollere Formulierung, z.B. \"Meine Hausaufgaben sind weg. Und das ist erst der Anfang.\"",
+   "Zeile 5: Überarbeite die Falle. Lass Nex etwas verstecken, das Finn dazu verleitet, die Hausaufgaben zu nehmen, anstatt sie einfach offen liegen zu lassen.",
+   "Zeile 11: Ersetze \"Wallah, Finn. Warum hast du nicht einfach Bescheid gesagt?\" durch einen natürlicheren Dialog, der Finns Motivation andeutet.",
+   "Zeile 14: Reduziere die Slang-Ausdrücke deutlich. Konzentriere dich auf authentische Teenager-Sprache.",
+   "Zeile 22: Gib Mia mehr Tiefe und vermeide die Klischee-Rolle der 'Vernünftigen'. Lass sie eine überraschende Perspektive einbringen.",
+   "Zeile 24: Entwickle ein stärkeres Ende. Lass Nex eine Entscheidung treffen, die seine Beziehung zu Finn verändert oder eine neue Herausforderung aufwirft.",
+   "Gesamt: Erarbeite Finns Motivation. Warum hat er die Hausaufgaben genommen? Das ist der Kern der Geschichte und muss erklärt werden."
+  ]
+ },
+ "werkstatt_lauf": "37"
+}

@@ -1,0 +1,673 @@
+{
+ "saetze": [
+  "Yo, Nex, check mal das Video von damals!",
+  "Digga, was ist das denn? Warum ist Ben nicht dabei?",
+  "Das war doch nur ein dummer Streich, wer regt sich denn darüber auf?",
+  "Jonas, du warst damals doch der Einzige mit der Kamera.",
+  "Bruder, das ist nicht normal. Ben war immer dabei!",
+  "Okay, okay, ich hab das Video gelöscht. Aber nicht, weil... weil ich... Ach, scheiße.",
+  "Du hast was? Warum, Jonas? Was soll der Mist?",
+  "Jonas, was ist wirklich passiert?",
+  "Ben hat mir die Freundin ausgespannt. Ich wollte ihn einfach nicht mehr sehen.",
+  "Das ist so krass untertrieben, Bruder. Du hast ihn rausgedrängt!",
+  "Nex, findest du das Originalvideo? Dann wissen wir sicher, was passiert ist.",
+  "Wallah, ich hab’s! Hier, auf dem alten Handy!",
+  "Bruder, das ist so fies. Wie konntest du nur?",
+  "Ach, jetzt tu nicht so unschuldig! Du hast doch selbst oft genug Mist gebaut.",
+  "Chill mal. Das bringt uns nicht weiter.",
+  "Und was jetzt? Sollen wir einfach so tun, als wäre nichts passiert?",
+  "Nein, aber wir müssen reden. Alle zusammen.",
+  "Ich wollte doch nur... Ich meine, ich dachte...",
+  "Was dachtest du? Dass du einfach so über Ben bestimmen kannst?",
+  "Jonas, du musst dich bei Ben entschuldigen.",
+  "Das ist doch alles Quatsch! Ich muss mich für gar nichts entschuldigen.",
+  "Digga, du hast das Video gelöscht! Das ist nicht okay!",
+  "Okay, okay, vielleicht war das nicht die beste Idee.",
+  "Vielleicht, Jonas. Vielleicht.",
+  "Und was ist mit Ben? Der hat doch gar nichts davon gewusst.",
+  "Genau deshalb müssen wir mit ihm reden.",
+  "Ich... ich weiß nicht, ob ich das kann.",
+  "Du musst, Bruder. Das bist du ihm schuldig.",
+  "Ben steht plötzlich in der Tür. Was wird er sagen?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "nex",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "can",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "wuetend",
+  "wuetend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimvideo",
+  "Mutprobe",
+  "Freundschaft",
+  "Vertrauen",
+  "Wahrheit",
+  "Streit",
+  "Entschuldigung",
+  "Überraschung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Wahrheit",
+  "#NEXUS",
+  "#Storytime",
+  "#Drama",
+  "#Jugend",
+  "#Loyalität"
+ ],
+ "titel": "Geheimvideo und verlorene Freundschaft",
+ "stimmung": "spannung",
+ "beschreibung": "Nex entdeckt ein altes Video, das ein dunkles Geheimnis über Jonas offenbart. Die Gruppe gerät in einen heftigen Streit, doch die Wahrheit kommt ans Licht.",
+ "pruef_fehler": [],
+ "woerter": 284,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "can"
+ ],
+ "idee": "Lukas findet einen alten USB-Stick mit geheimen Videos von sich und seinen Freunden, die zeigen, dass sie vor Jahren eine peinliche Mutprobe gemacht haben – doch einer fehlt plötzlich im Kreis der Freunde.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Jonas hat die Mutprobe gefilmt und das Video von Ben gelöscht, weil er Ben aus der Gruppe drängen wollte.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und die Gruppe zusammenhalten.\n- Jonas: Will Ben loswerden, weil er ihm die Freundin ausgespannt hat (nicht gezeigt, nur angedeutet).\n- Can: Will den Frieden in der Gruppe bewahren und die Wahrheit ans Licht bringen.\n\nHOOK: \"Yo, Nex, check mal das Video von damals!\"\n\nKONFLIKT: Nex will wissen, warum Ben im Video fehlt und Jonas will verhindern, dass die Wahrheit ans Licht kommt.\n\nHINWEISE:\n- Jonas sagt: \"Das war doch nur ein dummer Streich, wer regt sich denn darüber auf?\"\n- Can bemerkt: \"Jonas, du warst damals doch der Einzige mit der Kamera.\"\n\nFALSCHE_FAEHRTE: Ben hat selbst das Video gelöscht, weil er sich schämte.\n\nESKALATION: Die Gruppe gerät in Streit, Nex droht, die Polizei zu rufen, wenn Jonas nicht die Wahrheit sagt.\n\nWENDUNG: Nex findet ein altes Handy mit dem Originalvideo, auf dem zu sehen ist, wie Jonas das Video von Ben löscht.\n\nAUFLOESUNG: \"Jonas, du hast Ben rausgedrängt, weil er dir die Freundin ausgespannt hat! Das ist so krass untertrieben.\" (Can)\n\nENDE: Die Gruppe ist geschockt, Nex entscheidet, dass Ben zurück in die Gruppe darf, aber Jonas muss sich erst mal bei ihm entschuldigen. Ben steht plötzlich in der Tür, hat das Gerücht gehört und will wissen, was los ist.\n\nSTIMMUNG: spannung\n\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1358.6,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 130.9,
+  "plan_s": 285.9,
+  "dialog_s": 381.4,
+  "lektorat_s": 342.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1c875b2945",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 13,
+     "zitat": "Das ist so fies. Wie konntest du nur?",
+     "kriterium": "dialog",
+     "problem": "Die Frage 'Wie konntest du nur?' ist eine klischeehafte und unoriginelle Art, jemanden zu tadeln.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Ach, jetzt tu nicht so unschuldig! Du hast doch selbst oft genug Mist gebaut.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt unglaubwürdig, da Jonas' Verhalten schwerwiegender ist als das, was Nex angeblich getan hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Das ist doch alles Quatsch! Ich muss mich für gar nichts entschuldigen.",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Weigerung, sich zu entschuldigen, obwohl er im Unrecht ist, schwächt den Konflikt und macht ihn unglaubwürdig.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Ben aus der Gruppe gedrängt, weil er ihm die Freundin ausgespannt hat.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Eifersucht und Rache",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt ein altes Video ohne Ben und erfährt, dass Jonas Ben aus der Gruppe gedrängt hat, weil er ihm die Freundin ausgespannt hat. Jonas weigert sich zunächst, sich zu entschuldigen, aber Can und Nex bestehen darauf, dass er sich bei Ben entschuldigt.",
+   "anweisungen": [
+    "Entferne das klischeehafte 'Wie konntest du nur?' in Zeile 13 und ersetze es durch eine originellere und treffendere Formulierung.",
+    "Streiche oder überarbeite Jonas' Verteidigung in Zeile 14, um sie glaubwürdiger zu machen.",
+    "Stärke den Konflikt, indem Jonas sich zunächst weigert, sich zu entschuldigen, aber schließlich doch einlenkt, weil er erkennt, dass er im Unrecht ist."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 326.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "gesamt": 4.2,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 2,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "nur ein dummer Streich",
+     "kriterium": "konflikt",
+     "problem": "Verharmlost die Situation und den Konflikt. Ein Streich, der jemanden ausschließt, ist kein harmloser Spaß.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Okay, okay, ich hab das Video gelöscht.",
+     "kriterium": "logik",
+     "problem": "Die Reaktion wirkt unpassend. Das Löschen eines Videos ist eine extreme Reaktion auf eine vermeintliche Rivalität. Es wirkt unlogisch und übertrieben.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Das ist so krass untertrieben, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Die Formulierung ist unnatürlich und wirkt aufgesetzt. Es ist ein billiger Versuch, Slang zu imitieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Ach, jetzt tu nicht so unschuldig!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und wenig originell. Die Reaktion wirkt vorhersehbar.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Das ist doch alles Quatsch!",
+     "kriterium": "konflikt",
+     "problem": "Jonas' Weigerung, sich zu entschuldigen, wirkt unplausibel und macht ihn unsympathisch. Es eskaliert den Konflikt unnötig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Ich... ich weiß nicht, ob ich das kann.",
+     "kriterium": "figuren",
+     "problem": "Jonas' plötzliche Unsicherheit wirkt unpassend, nachdem er zuvor so stur war. Es widerspricht seinem Charakter.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 29,
+     "Zitat": "Was wird er sagen?",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist ein Standard-Outro, aber hier bricht die Geschichte abrupt ab, ohne eine echte Auflösung oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat ein Video gelöscht, das Ben beinhaltete, nachdem Ben ihm die Freundin ausgespannt hatte.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Rache für eine Beziehungskonkurrenz",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was wird Ben sagen?",
+     "Warum hat Jonas das Video gelöscht, anstatt Ben direkt zu konfrontieren?"
+    ]
+   },
+   "zusammenfassung": "Ein Video von einem Streich taucht auf, das Ben ausschließt. Jonas gesteht, dass er Ben aus Rache für eine Beziehungskonkurrenz herausgedrängt hat und das Video gelöscht hat. Die Gruppe beschließt, mit Ben zu reden und sich zu entschuldigen, aber er steht plötzlich in der Tür.",
+   "anweisungen": [
+    "Zeile 6: Jonas' Reaktion auf Nex' Wut muss glaubwürdiger sein. Er könnte versuchen, die Situation herunterzuspielen oder eine Ausrede finden, anstatt einfach das Video zu löschen.",
+    "Zeile 10: Ersetze die übertriebene Formulierung durch einen natürlicheren Dialog. Zum Beispiel: 'Das war echt heftig, Jonas. Was ist da passiert?'",
+    "Zeile 21: Gib Jonas einen nachvollziehbaren Grund für seine Weigerung, sich zu entschuldigen. Vielleicht hat er Angst vor Bens Reaktion oder fühlt sich ungerecht behandelt.",
+    "Zeile 27: Zeige Jonas' Unsicherheit durch Körpersprache und Mimik, anstatt nur durch Worte. Er könnte zögern, den Blick abwenden oder nervös mit den Händen spielen.",
+    "Zeile 29: Ersetze die Frage an die Zuschauer durch einen Cliffhanger, der die Spannung erhöht. Zum Beispiel: 'Ben blickt Nex direkt an und sagt: 'Ich weiß, was du getan hast.''",
+    "Zeile 30: Entferne das Outro und lasse die Geschichte mit dem Cliffhanger enden. Das erzeugt mehr Spannung und Neugierde."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 477.1
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 5.5,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 3.5,
+   "wendung": 3.0,
+   "ende": 4.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.88,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.56,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 13,
+      "zitat": "Das ist so fies. Wie konntest du nur?",
+      "kriterium": "dialog",
+      "problem": "Die Frage 'Wie konntest du nur?' ist eine klischeehafte und unoriginelle Art, jemanden zu tadeln.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Ach, jetzt tu nicht so unschuldig! Du hast doch selbst oft genug Mist gebaut.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt unglaubwürdig, da Jonas' Verhalten schwerwiegender ist als das, was Nex angeblich getan hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Das ist doch alles Quatsch! Ich muss mich für gar nichts entschuldigen.",
+      "kriterium": "konflikt",
+      "problem": "Jonas' Weigerung, sich zu entschuldigen, obwohl er im Unrecht ist, schwächt den Konflikt und macht ihn unglaubwürdig.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Ben aus der Gruppe gedrängt, weil er ihm die Freundin ausgespannt hat.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Eifersucht und Rache",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex entdeckt ein altes Video ohne Ben und erfährt, dass Jonas Ben aus der Gruppe gedrängt hat, weil er ihm die Freundin ausgespannt hat. Jonas weigert sich zunächst, sich zu entschuldigen, aber Can und Nex bestehen darauf, dass er sich bei Ben entschuldigt.",
+    "anweisungen": [
+     "Entferne das klischeehafte 'Wie konntest du nur?' in Zeile 13 und ersetze es durch eine originellere und treffendere Formulierung.",
+     "Streiche oder überarbeite Jonas' Verteidigung in Zeile 14, um sie glaubwürdiger zu machen.",
+     "Stärke den Konflikt, indem Jonas sich zunächst weigert, sich zu entschuldigen, aber schließlich doch einlenkt, weil er erkennt, dass er im Unrecht ist."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 326.1
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "gesamt": 4.2,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 2,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 3,
+      "Zitat": "nur ein dummer Streich",
+      "kriterium": "konflikt",
+      "problem": "Verharmlost die Situation und den Konflikt. Ein Streich, der jemanden ausschließt, ist kein harmloser Spaß.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Okay, okay, ich hab das Video gelöscht.",
+      "kriterium": "logik",
+      "problem": "Die Reaktion wirkt unpassend. Das Löschen eines Videos ist eine extreme Reaktion auf eine vermeintliche Rivalität. Es wirkt unlogisch und übertrieben.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Das ist so krass untertrieben, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Die Formulierung ist unnatürlich und wirkt aufgesetzt. Es ist ein billiger Versuch, Slang zu imitieren.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Ach, jetzt tu nicht so unschuldig!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und wenig originell. Die Reaktion wirkt vorhersehbar.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Das ist doch alles Quatsch!",
+      "kriterium": "konflikt",
+      "problem": "Jonas' Weigerung, sich zu entschuldigen, wirkt unplausibel und macht ihn unsympathisch. Es eskaliert den Konflikt unnötig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Ich... ich weiß nicht, ob ich das kann.",
+      "kriterium": "figuren",
+      "problem": "Jonas' plötzliche Unsicherheit wirkt unpassend, nachdem er zuvor so stur war. Es widerspricht seinem Charakter.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 29,
+      "Zitat": "Was wird er sagen?",
+      "kriterium": "ende",
+      "problem": "Die Frage an die Zuschauer ist ein Standard-Outro, aber hier bricht die Geschichte abrupt ab, ohne eine echte Auflösung oder Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat ein Video gelöscht, das Ben beinhaltete, nachdem Ben ihm die Freundin ausgespannt hatte.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Rache für eine Beziehungskonkurrenz",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was wird Ben sagen?",
+      "Warum hat Jonas das Video gelöscht, anstatt Ben direkt zu konfrontieren?"
+     ]
+    },
+    "zusammenfassung": "Ein Video von einem Streich taucht auf, das Ben ausschließt. Jonas gesteht, dass er Ben aus Rache für eine Beziehungskonkurrenz herausgedrängt hat und das Video gelöscht hat. Die Gruppe beschließt, mit Ben zu reden und sich zu entschuldigen, aber er steht plötzlich in der Tür.",
+    "anweisungen": [
+     "Zeile 6: Jonas' Reaktion auf Nex' Wut muss glaubwürdiger sein. Er könnte versuchen, die Situation herunterzuspielen oder eine Ausrede finden, anstatt einfach das Video zu löschen.",
+     "Zeile 10: Ersetze die übertriebene Formulierung durch einen natürlicheren Dialog. Zum Beispiel: 'Das war echt heftig, Jonas. Was ist da passiert?'",
+     "Zeile 21: Gib Jonas einen nachvollziehbaren Grund für seine Weigerung, sich zu entschuldigen. Vielleicht hat er Angst vor Bens Reaktion oder fühlt sich ungerecht behandelt.",
+     "Zeile 27: Zeige Jonas' Unsicherheit durch Körpersprache und Mimik, anstatt nur durch Worte. Er könnte zögern, den Blick abwenden oder nervös mit den Händen spielen.",
+     "Zeile 29: Ersetze die Frage an die Zuschauer durch einen Cliffhanger, der die Spannung erhöht. Zum Beispiel: 'Ben blickt Nex direkt an und sagt: 'Ich weiß, was du getan hast.''",
+     "Zeile 30: Entferne das Outro und lasse die Geschichte mit dem Cliffhanger enden. Das erzeugt mehr Spannung und Neugierde."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 477.1
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.56",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.2",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 4-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 4-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 13,
+    "zitat": "Das ist so fies. Wie konntest du nur?",
+    "kriterium": "dialog",
+    "problem": "Die Frage 'Wie konntest du nur?' ist eine klischeehafte und unoriginelle Art, jemanden zu tadeln.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Ach, jetzt tu nicht so unschuldig! Du hast doch selbst oft genug Mist gebaut.",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt unglaubwürdig, da Jonas' Verhalten schwerwiegender ist als das, was Nex angeblich getan hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Das ist doch alles Quatsch! Ich muss mich für gar nichts entschuldigen.",
+    "kriterium": "konflikt",
+    "problem": "Jonas' Weigerung, sich zu entschuldigen, obwohl er im Unrecht ist, schwächt den Konflikt und macht ihn unglaubwürdig.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "nur ein dummer Streich",
+    "kriterium": "konflikt",
+    "problem": "Verharmlost die Situation und den Konflikt. Ein Streich, der jemanden ausschließt, ist kein harmloser Spaß.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Okay, okay, ich hab das Video gelöscht.",
+    "kriterium": "logik",
+    "problem": "Die Reaktion wirkt unpassend. Das Löschen eines Videos ist eine extreme Reaktion auf eine vermeintliche Rivalität. Es wirkt unlogisch und übertrieben.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Das ist so krass untertrieben, Bruder.",
+    "kriterium": "dialog",
+    "problem": "Die Formulierung ist unnatürlich und wirkt aufgesetzt. Es ist ein billiger Versuch, Slang zu imitieren.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Ach, jetzt tu nicht so unschuldig!",
+    "kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und wenig originell. Die Reaktion wirkt vorhersehbar.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Das ist doch alles Quatsch!",
+    "kriterium": "konflikt",
+    "problem": "Jonas' Weigerung, sich zu entschuldigen, wirkt unplausibel und macht ihn unsympathisch. Es eskaliert den Konflikt unnötig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Ich... ich weiß nicht, ob ich das kann.",
+    "kriterium": "figuren",
+    "problem": "Jonas' plötzliche Unsicherheit wirkt unpassend, nachdem er zuvor so stur war. Es widerspricht seinem Charakter.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 29,
+    "Zitat": "Was wird er sagen?",
+    "kriterium": "ende",
+    "problem": "Die Frage an die Zuschauer ist ein Standard-Outro, aber hier bricht die Geschichte abrupt ab, ohne eine echte Auflösung oder Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat ein Video gelöscht, das Ben beinhaltete, nachdem Ben ihm die Freundin ausgespannt hatte.",
+   "wer_ist_verantwortlich": "Jonas",
+   "motiv": "Rache für eine Beziehungskonkurrenz",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was wird Ben sagen?",
+    "Warum hat Jonas das Video gelöscht, anstatt Ben direkt zu konfrontieren?"
+   ]
+  },
+  "zusammenfassung": "Ein Video von einem Streich taucht auf, das Ben ausschließt. Jonas gesteht, dass er Ben aus Rache für eine Beziehungskonkurrenz herausgedrängt hat und das Video gelöscht hat. Die Gruppe beschließt, mit Ben zu reden und sich zu entschuldigen, aber er steht plötzlich in der Tür.",
+  "anweisungen": [
+   "Entferne das klischeehafte 'Wie konntest du nur?' in Zeile 13 und ersetze es durch eine originellere und treffendere Formulierung.",
+   "Streiche oder überarbeite Jonas' Verteidigung in Zeile 14, um sie glaubwürdiger zu machen.",
+   "Stärke den Konflikt, indem Jonas sich zunächst weigert, sich zu entschuldigen, aber schließlich doch einlenkt, weil er erkennt, dass er im Unrecht ist.",
+   "Zeile 6: Jonas' Reaktion auf Nex' Wut muss glaubwürdiger sein. Er könnte versuchen, die Situation herunterzuspielen oder eine Ausrede finden, anstatt einfach das Video zu löschen.",
+   "Zeile 10: Ersetze die übertriebene Formulierung durch einen natürlicheren Dialog. Zum Beispiel: 'Das war echt heftig, Jonas. Was ist da passiert?'",
+   "Zeile 21: Gib Jonas einen nachvollziehbaren Grund für seine Weigerung, sich zu entschuldigen. Vielleicht hat er Angst vor Bens Reaktion oder fühlt sich ungerecht behandelt.",
+   "Zeile 27: Zeige Jonas' Unsicherheit durch Körpersprache und Mimik, anstatt nur durch Worte. Er könnte zögern, den Blick abwenden oder nervös mit den Händen spielen.",
+   "Zeile 29: Ersetze die Frage an die Zuschauer durch einen Cliffhanger, der die Spannung erhöht. Zum Beispiel: 'Ben blickt Nex direkt an und sagt: 'Ich weiß, was du getan hast.''",
+   "Zeile 30: Entferne das Outro und lasse die Geschichte mit dem Cliffhanger enden. Das erzeugt mehr Spannung und Neugierde."
+  ]
+ },
+ "werkstatt_lauf": "37"
+}

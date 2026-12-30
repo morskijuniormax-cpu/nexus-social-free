@@ -1,0 +1,804 @@
+{
+ "saetze": [
+  "Mias Spind ist wieder voller Geheimnisse.",
+  "Nex, schau mal! Wieder so ein Zettel.",
+  "Folgt dem Pfad der Tränen\"? Bruder, was soll das sein?",
+  "Meine Cousine hat immer gesagt, Jonas ist nicht so harmlos, wie er tut.",
+  "Alter, der Typ ist doch nur ein Großmaul. Was hat er mit dem Zettel zu tun?",
+  "Was macht ihr denn hier?",
+  "Jonas, wo warst du am Tag, als meine Cousine verschwunden ist? Ich mein ja nur, weil... du weißt schon.",
+  "Ich? Ähm, ich war in der Bibliothek, um zu lernen. Warum fragst du?",
+  "Mia hat dich und ihre Cousine streiten sehen! Was war da los?",
+  "Ach das... nur ein kleines Missverständnis. Nichts Wichtiges.",
+  "Warum lügst du? Was hast du mit ihrer Cousine zu tun?",
+  "Warum hat deine Cousine ihr Tagebuch hier versteckt?",
+  "Sie wollte nicht, dass jemand es findet.",
+  "Und was steht drin?",
+  "Jonas hat sie erpresst. Sie ist geflohen, um ihn nicht zu verraten.",
+  "Das... das ist nicht wahr! Ich habe niemanden erpresst!",
+  "Doch, hast du! Sie hat es aufgeschrieben. Du hast sie erpresst, weil sie dich beim Cheaten in einem Test erwischt hat.",
+  "Okay, okay... vielleicht habe ich etwas Druck gemacht. Aber ich wollte nicht, dass sie geht!",
+  "Bruder, das ist ja richtig übel. Was machen wir jetzt?",
+  "Bitte, sagt nichts. Ich... ich mach alles wieder gut.",
+  "Das kannst du nicht. Aber wir finden sie.",
+  "Wer hat noch Geheimnisse? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "nex",
+  "jonas",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "wuetend",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "wuetend",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geheimnis",
+  "Erpressung",
+  "Tagebuch",
+  "Vertrauen",
+  "Flucht"
+ ],
+ "hashtags": [
+  "#Geheimnis",
+  "#Tagebuch",
+  "#Erpressung",
+  "#Vertrauen",
+  "#Flucht",
+  "#Mystery",
+  "#TrueStory",
+  "#NEXUS"
+ ],
+ "titel": "Mias Spind voller Rätsel",
+ "stimmung": "spannung",
+ "beschreibung": "Mia findet Hinweise in ihrem Spind, die zu einem Geheimfach mit dem Tagebuch ihrer verschollenen Cousine führen. Was ist wirklich passiert?",
+ "pruef_fehler": [],
+ "woerter": 232,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Mia findet in ihrem Spind jeden Tag Gegenstände, die zu einer Schatzsuche gehören, aber der letzte Hinweis führt sie zu einem Geheimfach mit einem alten Tagebuch ihrer verschollenen Cousine.",
+ "kategorie": "Geheimnis",
+ "plan": "WAHRHEIT: Mias Cousine hat sich nicht einfach abgesetzt, sondern wurde von Jonas erpresst, weil sie ihn beim Cheaten in einem Test erwischt hat. Sie floh, um ihn nicht zu verraten.\nMOTIVE:\n- Nex: Will das Rätsel lösen, um Mia zu helfen, weil sie seine beste Freundin ist.\n- Mia: Will herausfinden, was mit ihrer Cousine passiert ist, und fürchtet das Schlimmste.\n- Jonas: Will seine Erpressung vertuschen und Mia davon abhalten, die Wahrheit zu finden.\n\nHOOK: \"Mias Spind ist wieder voller Geheimnisse.\"\n\nKONFLIKT: Mia will die Wahrheit über ihre Cousine wissen, Jonas will sie vertuschen.\nHINWEISE:\n- Mia: \"Meine Cousine hat immer gesagt, Jonas ist nicht so harmlos, wie er tut.\"\n- Nex: \"Warum hat deine Cousine ihr Tagebuch hier versteckt?\"\nFALSCHE_FAEHRTE: Zuerst verdächtigt man Mias Eltern, weil sie behaupteten, ihre Cousine sei einfach abgehauen.\nESKALATION: Mia findet heraus, dass Jonas und ihre Cousine am Tag ihres Verschwindens einen schweren Streit hatten.\nWENDUNG: Im Tagebuch steht, dass Jonas ihre Cousine erpresst hat und sie deshalb floh.\nAUFLOESUNG: Mia: \"Jonas, du hast meine Cousine erpresst und sie ist deshalb abgehauen!\"\nENDE: Nex: \"Und was jetzt? Sollen wir das der Schule sagen?\" Mia: \"Nein, ich will meine Cousine erst finden.\"\nSTIMMUNG: spannung\nORTE: schulhof, klassenzimmer",
+ "id": "118658ef7e",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Das... das war nichts. Nur ein Missverständnis.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort klingt unglaubwürdig und unaufrichtig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Ihr spinnt ja komplett! Das ist alles gelogen!",
+     "kriterium": "logik",
+     "problem": "Jonas' Leugnen nach dem Geständnis ist unlogisch.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Ich... ich hab nichts getan, okay? Ihr versteht das falsch.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage klingt unglaubwürdig und passt nicht zu seinem vorherigen Geständnis.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Mias Cousine erpresst, was zu deren Verschwinden führte.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was war der Grund für die Erpressung?",
+     "Wo ist Mias Cousine jetzt?"
+    ]
+   },
+   "zusammenfassung": "Mia findet Zettel in ihrem Spind, die auf Jonas als Verantwortlichen für das Verschwinden ihrer Cousine hinweisen. Nex und Mia konfrontieren Jonas, der schließlich gesteht, ihre Cousine erpresst zu haben. Mia will ihre Cousine finden, während Jonas um Vergebung bittet.",
+   "anweisungen": [
+    "In Zeile 10: Jonas' Antwort sollte glaubwürdiger und aufrichtiger klingen.",
+    "In Zeile 22: Jonas' Leugnen nach dem Geständnis sollte entfernt oder durch eine glaubwürdigere Antwort ersetzt werden.",
+    "In Zeile 25: Jonas' Aussage sollte glaubwürdiger und konsistent mit seinem vorherigen Geständnis sein.",
+    "Das Motiv für die Erpressung sollte klarer kommuniziert werden.",
+    "Die Geschichte sollte mit einer stärkeren Pointe oder einer Entscheidung enden, die nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 423.8
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 4
+   },
+   "gesamt": 5.0,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist ja“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist ja“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Nex, schau mal! Wieder so ein Zettel.",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist unnötig und verlangsamt den Einstieg. Nex' Reaktion ist übertrieben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Alter, der Typ ist doch nur ein Großmaul.",
+     "kriterium": "figuren",
+     "problem": "Nex' Reaktion ist zu schnell und unpassend. Er handelt, ohne Informationen zu haben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Wo warst du am Tag, als meine Cousine verschwunden ist?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist zu direkt und unnatürlich. Mia sollte subtiler vorgehen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Das... das war nichts. Nur ein Missverständnis.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort ist zu schwach und unglaubwürdig. Er sollte sich mehr Mühe geben, die Lüge zu kaschieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Das... das war nicht so gemeint.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Entschuldigung wirkt unaufrichtig und wenig überzeugend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Ihr spinnt ja komplett! Das ist alles gelogen!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Reaktion ist übertrieben und wenig glaubwürdig. Er reagiert zu heftig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 30,
+     "Zitat": "Alter, das ist ja richtig übel. Was machen wir jetzt?",
+     "kriterium": "straffheit",
+     "problem": "Die Zeile ist eine unnötige Wiederholung von Nex' Reaktion und trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Cousine ist verschwunden, nachdem sie von Jonas erpresst wurde.",
+    "wer_ist_verantwortlich": "Jonas hat die Erpressung ausgelöst, die zum Verschwinden der Cousine führte.",
+    "motiv": "Jonas wollte, dass die Cousine den Mund hält, der Grund dafür ist unklar.",
+    "wendung": "Jonas gesteht die Erpressung, nachdem Mia und Nex ihn konfrontieren.",
+    "offene_fragen": [
+     "Warum hat Jonas die Cousine erpresst?",
+     "Was genau hat die Cousine gewusst, das Jonas vertuschen wollte?",
+     "Wo ist die Cousine jetzt und wie werden Mia und Nex sie finden?"
+    ]
+   },
+   "zusammenfassung": "Mia findet einen Zettel, der sie und Nex auf die Spur von Jonas führt, der ihre Cousine erpresst haben soll. Nachdem Jonas zunächst abstreitet, gesteht er schließlich, dass er die Cousine zum Schweigen bringen wollte, woraufhin sie verschwunden ist. Mia will ihre Cousine finden, während Nex vorschlägt, die Schule zu informieren.",
+   "anweisungen": [
+    "Zeile 2: Entferne die Zeile komplett. Nex' Reaktion auf den Zettel sollte subtiler sein.",
+    "Zeile 5: Ändere Nex' Reaktion. Er sollte skeptisch sein, nicht sofort wütend.",
+    "Zeile 7: Formuliere Mias Frage um. Sie sollte eher nach Jonas' Alibi fragen, ohne direkt zu beschuldigen.",
+    "Zeile 10: Gib Jonas eine überzeugendere Lüge. Er sollte versuchen, die Situation herunterzuspielen, anstatt sich zu entschuldigen.",
+    "Zeile 17: Lass Jonas' Entschuldigung weniger schwach wirken. Er könnte versuchen, die Situation zu beschönigen.",
+    "Zeile 22: Reduziere Jonas' Reaktion. Er sollte eher defensiv reagieren, nicht panisch schreien.",
+    "Zeile 30: Entferne die Zeile. Nex' Reaktion ist bereits in vorherigen Zeilen dargestellt worden."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 618.6
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "gesamt": 6.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mias Spind ist wieder voller Geheimnisse.",
+     "kriterium": "hook",
+     "problem": "Zu vage und unklar, was die Geheimnisse sind.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich? Ähm, ich war in der Bibliothek, um zu lernen. Warum fragst du?",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort klingt zu glatt und unaufrichtig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Okay, okay... vielleicht habe ich etwas Druck gemacht. Aber ich wollte nicht, dass sie geht!",
+     "kriterium": "logik",
+     "problem": "Jonas' Aussage ist widersprüchlich zu seinem vorherigen Verhalten.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia findet einen Zettel in ihrem Spind, der sie zu Jonas führt, der ihre Cousine erpresst hat.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Erpresst Cousine, um zu vertuschen, dass er beim Cheaten erwischt wurde",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia findet einen mysteriösen Zettel in ihrem Spind, der sie dazu bringt, Jonas zu verdächtigen, etwas mit dem Verschwinden ihrer Cousine zu tun zu haben. Nex und Mia konfrontieren Jonas, der gesteht, ihre Cousine erpresst zu haben. Mia und Nex beschließen, ihre Cousine zu finden.",
+   "anweisungen": [
+    "Kläre in Zeile 1 auf, welche Geheimnisse im Spind sind.",
+    "Verstärke in Zeile 10 Jonas' Unbehagen und Nervosität, um seine Lüge glaubwürdiger zu machen.",
+    "Kläre in Zeile 18 Jonas' Motiv auf, um den Widerspruch in seinem Verhalten zu beseitigen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 400.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.78,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 4,
+     "Zitat": "Meine Cousine hat immer gesagt,",
+     "kriterium": "logik",
+     "problem": "Warum hat die Cousine Jonas als potenziell gefährlich bezeichnet? Das wird nicht erklärt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ich mein ja nur, weil... du weißt schon.",
+     "kriterium": "dialog",
+     "problem": "Die Formulierung ist umständlich und unpassend für Teenager.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Ach das... nur ein kleines Missverständnis.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Reaktion wirkt unplausibel. Ein 'kleines Missverständnis' kann nicht erklären, warum er verdächtigt wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Das... das ist nicht wahr!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist klischeehaft und wenig originell.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Bruder, das ist ja richtig übel.",
+     "kriterium": "dialog",
+     "problem": "Die Ausdrucksweise ist zu salopp für die Schwere der Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Wer hat noch Geheimnisse?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und bietet keine echte Auflösung. Es ist nur ein Cliffhanger.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Mia (aufgeregt): Nex, schau mal!",
+     "kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und unnatürlich. 'Schau mal!' ist ein schwacher Einstieg.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Cousine ist verschwunden und es wird vermutet, dass Jonas etwas damit zu tun hat.",
+    "wer_ist_verantwortlich": "Jonas hat seine Cousine erpresst und sie hat geflohen.",
+    "motiv": "Jonas wollte seine Cousine zum Schweigen bringen, nachdem sie ihn beim Schummeln erwischt hatte.",
+    "wendung": "Jonas gesteht die Erpressung, nachdem er zunächst abstreitet, etwas mit dem Verschwinden zu tun zu haben.",
+    "offene_fragen": [
+     "Wo ist die Cousine?",
+     "Wie werden Nex und Mia sie finden?",
+     "Warum hat Jonas die Cousine erpresst, wenn er nicht wollte, dass sie geht?"
+    ]
+   },
+   "zusammenfassung": "Mias Cousine ist verschwunden, und Mia vermutet, dass Jonas etwas damit zu tun hat. Nex und Mia konfrontieren Jonas, der schließlich gesteht, seine Cousine erpresst zu haben, weil sie ihn beim Schummeln erwischt hat. Sie beschließen, die Cousine zu finden, obwohl Jonas versucht, die Sache zu vertuschen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Mia (aufgeregt): Nex, schau mal!' durch etwas, das die Spannung besser aufbaut, z.B. 'Mia (besorgt): Nex, das musst du sehen!'",
+    "Zeile 4: Füge eine Zeile hinzu, die erklärt, warum Mias Cousine Jonas als problematisch wahrgenommen hat. Zum Beispiel: 'Meine Cousine hat immer gesagt, Jonas hat ein dunkles Geheimnis.'",
+    "Zeile 7: Formuliere den Dialog um, um ihn natürlicher klingen zu lassen. Zum Beispiel: 'Jonas, wo warst du, als meine Cousine verschwunden ist? Ich hab nur so ein ungutes Gefühl.'",
+    "Zeile 10: Gib Jonas eine überzeugendere Ausrede. Statt 'ein kleines Missverständnis' könnte er etwas vages sagen, das Raum für Zweifel lässt.",
+    "Zeile 16: Lass Jonas' Reaktion nuancierter sein. Statt eines einfachen 'Das ist nicht wahr!', könnte er versuchen, die Situation herunterzuspielen oder eine Gegenfrage stellen.",
+    "Zeile 19: Ersetze 'Bruder, das ist ja richtig übel.' durch eine direktere Reaktion, die Nex' Besorgnis zeigt.",
+    "Zeile 22: Überarbeite das Ende, um eine kleine Pointe oder einen Cliffhanger einzubauen, der die Zuschauer wirklich neugierig macht. Zum Beispiel: 'Nex blickt auf Jonas, der ein unheimliches Lächeln auf den Lippen hat.' oder 'Ein weiterer Zettel fällt aus dem Tagebuch: 'Hilf mir!''"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 635.8
+  }
+ ],
+ "dauer_s": 2204.0,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 329.7,
+  "plan_s": 398.2,
+  "dialog_s": 701.1,
+  "lektorat_s": 473.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1147.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 6.0,
+   "figuren": 6.5,
+   "konflikt": 7.0,
+   "dialog": 5.5,
+   "wendung": 6.5,
+   "ende": 5.0,
+   "straffheit": 7.0
+  },
+  "gesamt": 6.07,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 7,
+     "straffheit": 8
+    },
+    "gesamt": 6.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 6,
+     "ende": 7,
+     "straffheit": 8
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mias Spind ist wieder voller Geheimnisse.",
+      "kriterium": "hook",
+      "problem": "Zu vage und unklar, was die Geheimnisse sind.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich? Ähm, ich war in der Bibliothek, um zu lernen. Warum fragst du?",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort klingt zu glatt und unaufrichtig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Okay, okay... vielleicht habe ich etwas Druck gemacht. Aber ich wollte nicht, dass sie geht!",
+      "kriterium": "logik",
+      "problem": "Jonas' Aussage ist widersprüchlich zu seinem vorherigen Verhalten.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia findet einen Zettel in ihrem Spind, der sie zu Jonas führt, der ihre Cousine erpresst hat.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Erpresst Cousine, um zu vertuschen, dass er beim Cheaten erwischt wurde",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia findet einen mysteriösen Zettel in ihrem Spind, der sie dazu bringt, Jonas zu verdächtigen, etwas mit dem Verschwinden ihrer Cousine zu tun zu haben. Nex und Mia konfrontieren Jonas, der gesteht, ihre Cousine erpresst zu haben. Mia und Nex beschließen, ihre Cousine zu finden.",
+    "anweisungen": [
+     "Kläre in Zeile 1 auf, welche Geheimnisse im Spind sind.",
+     "Verstärke in Zeile 10 Jonas' Unbehagen und Nervosität, um seine Lüge glaubwürdiger zu machen.",
+     "Kläre in Zeile 18 Jonas' Motiv auf, um den Widerspruch in seinem Verhalten zu beseitigen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 400.6
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.78,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 4,
+      "Zitat": "Meine Cousine hat immer gesagt,",
+      "kriterium": "logik",
+      "problem": "Warum hat die Cousine Jonas als potenziell gefährlich bezeichnet? Das wird nicht erklärt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Ich mein ja nur, weil... du weißt schon.",
+      "kriterium": "dialog",
+      "problem": "Die Formulierung ist umständlich und unpassend für Teenager.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Ach das... nur ein kleines Missverständnis.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Reaktion wirkt unplausibel. Ein 'kleines Missverständnis' kann nicht erklären, warum er verdächtigt wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Das... das ist nicht wahr!",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion ist klischeehaft und wenig originell.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Bruder, das ist ja richtig übel.",
+      "kriterium": "dialog",
+      "problem": "Die Ausdrucksweise ist zu salopp für die Schwere der Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Wer hat noch Geheimnisse?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und bietet keine echte Auflösung. Es ist nur ein Cliffhanger.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Mia (aufgeregt): Nex, schau mal!",
+      "kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und unnatürlich. 'Schau mal!' ist ein schwacher Einstieg.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias Cousine ist verschwunden und es wird vermutet, dass Jonas etwas damit zu tun hat.",
+     "wer_ist_verantwortlich": "Jonas hat seine Cousine erpresst und sie hat geflohen.",
+     "motiv": "Jonas wollte seine Cousine zum Schweigen bringen, nachdem sie ihn beim Schummeln erwischt hatte.",
+     "wendung": "Jonas gesteht die Erpressung, nachdem er zunächst abstreitet, etwas mit dem Verschwinden zu tun zu haben.",
+     "offene_fragen": [
+      "Wo ist die Cousine?",
+      "Wie werden Nex und Mia sie finden?",
+      "Warum hat Jonas die Cousine erpresst, wenn er nicht wollte, dass sie geht?"
+     ]
+    },
+    "zusammenfassung": "Mias Cousine ist verschwunden, und Mia vermutet, dass Jonas etwas damit zu tun hat. Nex und Mia konfrontieren Jonas, der schließlich gesteht, seine Cousine erpresst zu haben, weil sie ihn beim Schummeln erwischt hat. Sie beschließen, die Cousine zu finden, obwohl Jonas versucht, die Sache zu vertuschen.",
+    "anweisungen": [
+     "Zeile 2: Ersetze 'Mia (aufgeregt): Nex, schau mal!' durch etwas, das die Spannung besser aufbaut, z.B. 'Mia (besorgt): Nex, das musst du sehen!'",
+     "Zeile 4: Füge eine Zeile hinzu, die erklärt, warum Mias Cousine Jonas als problematisch wahrgenommen hat. Zum Beispiel: 'Meine Cousine hat immer gesagt, Jonas hat ein dunkles Geheimnis.'",
+     "Zeile 7: Formuliere den Dialog um, um ihn natürlicher klingen zu lassen. Zum Beispiel: 'Jonas, wo warst du, als meine Cousine verschwunden ist? Ich hab nur so ein ungutes Gefühl.'",
+     "Zeile 10: Gib Jonas eine überzeugendere Ausrede. Statt 'ein kleines Missverständnis' könnte er etwas vages sagen, das Raum für Zweifel lässt.",
+     "Zeile 16: Lass Jonas' Reaktion nuancierter sein. Statt eines einfachen 'Das ist nicht wahr!', könnte er versuchen, die Situation herunterzuspielen oder eine Gegenfrage stellen.",
+     "Zeile 19: Ersetze 'Bruder, das ist ja richtig übel.' durch eine direktere Reaktion, die Nex' Besorgnis zeigt.",
+     "Zeile 22: Überarbeite das Ende, um eine kleine Pointe oder einen Cliffhanger einzubauen, der die Zuschauer wirklich neugierig macht. Zum Beispiel: 'Nex blickt auf Jonas, der ein unheimliches Lächeln auf den Lippen hat.' oder 'Ein weiterer Zettel fällt aus dem Tagebuch: 'Hilf mir!''"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 635.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.78",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mias Spind ist wieder voller Geheimnisse.",
+    "kriterium": "hook",
+    "problem": "Zu vage und unklar, was die Geheimnisse sind.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich? Ähm, ich war in der Bibliothek, um zu lernen. Warum fragst du?",
+    "kriterium": "dialog",
+    "problem": "Jonas' Antwort klingt zu glatt und unaufrichtig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Okay, okay... vielleicht habe ich etwas Druck gemacht. Aber ich wollte nicht, dass sie geht!",
+    "kriterium": "logik",
+    "problem": "Jonas' Aussage ist widersprüchlich zu seinem vorherigen Verhalten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Meine Cousine hat immer gesagt,",
+    "kriterium": "logik",
+    "problem": "Warum hat die Cousine Jonas als potenziell gefährlich bezeichnet? Das wird nicht erklärt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Ich mein ja nur, weil... du weißt schon.",
+    "kriterium": "dialog",
+    "problem": "Die Formulierung ist umständlich und unpassend für Teenager.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Ach das... nur ein kleines Missverständnis.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Reaktion wirkt unplausibel. Ein 'kleines Missverständnis' kann nicht erklären, warum er verdächtigt wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Das... das ist nicht wahr!",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion ist klischeehaft und wenig originell.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Bruder, das ist ja richtig übel.",
+    "kriterium": "dialog",
+    "problem": "Die Ausdrucksweise ist zu salopp für die Schwere der Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Wer hat noch Geheimnisse?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und bietet keine echte Auflösung. Es ist nur ein Cliffhanger.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mias Cousine ist verschwunden und es wird vermutet, dass Jonas etwas damit zu tun hat.",
+   "wer_ist_verantwortlich": "Jonas hat seine Cousine erpresst und sie hat geflohen.",
+   "motiv": "Jonas wollte seine Cousine zum Schweigen bringen, nachdem sie ihn beim Schummeln erwischt hatte.",
+   "wendung": "Jonas gesteht die Erpressung, nachdem er zunächst abstreitet, etwas mit dem Verschwinden zu tun zu haben.",
+   "offene_fragen": [
+    "Wo ist die Cousine?",
+    "Wie werden Nex und Mia sie finden?",
+    "Warum hat Jonas die Cousine erpresst, wenn er nicht wollte, dass sie geht?"
+   ]
+  },
+  "zusammenfassung": "Mias Cousine ist verschwunden, und Mia vermutet, dass Jonas etwas damit zu tun hat. Nex und Mia konfrontieren Jonas, der schließlich gesteht, seine Cousine erpresst zu haben, weil sie ihn beim Schummeln erwischt hat. Sie beschließen, die Cousine zu finden, obwohl Jonas versucht, die Sache zu vertuschen.",
+  "anweisungen": [
+   "Kläre in Zeile 1 auf, welche Geheimnisse im Spind sind.",
+   "Verstärke in Zeile 10 Jonas' Unbehagen und Nervosität, um seine Lüge glaubwürdiger zu machen.",
+   "Kläre in Zeile 18 Jonas' Motiv auf, um den Widerspruch in seinem Verhalten zu beseitigen.",
+   "Zeile 2: Ersetze 'Mia (aufgeregt): Nex, schau mal!' durch etwas, das die Spannung besser aufbaut, z.B. 'Mia (besorgt): Nex, das musst du sehen!'",
+   "Zeile 4: Füge eine Zeile hinzu, die erklärt, warum Mias Cousine Jonas als problematisch wahrgenommen hat. Zum Beispiel: 'Meine Cousine hat immer gesagt, Jonas hat ein dunkles Geheimnis.'",
+   "Zeile 7: Formuliere den Dialog um, um ihn natürlicher klingen zu lassen. Zum Beispiel: 'Jonas, wo warst du, als meine Cousine verschwunden ist? Ich hab nur so ein ungutes Gefühl.'",
+   "Zeile 10: Gib Jonas eine überzeugendere Ausrede. Statt 'ein kleines Missverständnis' könnte er etwas vages sagen, das Raum für Zweifel lässt.",
+   "Zeile 16: Lass Jonas' Reaktion nuancierter sein. Statt eines einfachen 'Das ist nicht wahr!', könnte er versuchen, die Situation herunterzuspielen oder eine Gegenfrage stellen.",
+   "Zeile 19: Ersetze 'Bruder, das ist ja richtig übel.' durch eine direktere Reaktion, die Nex' Besorgnis zeigt.",
+   "Zeile 22: Überarbeite das Ende, um eine kleine Pointe oder einen Cliffhanger einzubauen, der die Zuschauer wirklich neugierig macht. Zum Beispiel: 'Nex blickt auf Jonas, der ein unheimliches Lächeln auf den Lippen hat.' oder 'Ein weiterer Zettel fällt aus dem Tagebuch: 'Hilf mir!''"
+  ]
+ },
+ "werkstatt_lauf": "37"
+}

@@ -1,0 +1,704 @@
+{
+ "saetze": [
+  "Jonas, du Dieb! Meine Memes gehören dir nicht!",
+  "Digga, was soll das? Meine Memes auf deiner Seite?",
+  "Wallah, Bruder, chill mal. Ist doch nur ein Witz.",
+  "Ein Witz? Jonas, das ist Diebstahl, Alter!",
+  "Ich meine es ernst. Lösch das sofort oder ich melde dich.",
+  "Okay, okay. Aber du musst mir erst etwas versprechen.",
+  "Dass wir dich nicht verprügeln?",
+  "Nein, Digga. Dass ihr mir zuhört.",
+  "Ich wusste, du würdest darauf reagieren, Can.",
+  "Was meinst du?",
+  "Ich hab dein Handy gesucht. Dachte, die Memes locken dich an.",
+  "Alter, das ist ja mal krass!",
+  "Mein Handy ist seit Tagen weg.",
+  "Ich fand’s nicht. Tut mir leid, Bruder.",
+  "Warum die Memes?",
+  "Ich dachte, du klickst darauf und findest mich.",
+  "Und du dachtest, du wirst ein Meme-Star, oder?",
+  "Haha, sehr witzig.",
+  "Wo ist mein Handy?",
+  "In meinem Rucksack. Ich wollte es dir heute geben.",
+  "Also, ich schlage vor, wir machen die Memes zum Running Gag.",
+  "Ja, warum nicht? Jonas, du bist ein Idiot.",
+  "Alter, Can, beruhig dich erstmal. Lass uns hören, was Jonas zu sagen hat.",
+  "Nein, Nex. Das ist mein Zeug. Ich will eine Erklärung, und zwar jetzt.",
+  "Okay, okay. Ich hab’s ja schon gesagt. Ich dachte, die Memes locken dich an.",
+  "Aber warum hast du nicht einfach gefragt, Can?",
+  "Genau! Warum nicht?",
+  "Ich wollte dich überraschen. Dachte, es wäre cool.",
+  "Cool? Jonas, das ist nicht cool. Das ist krass daneben.",
+  "Ich glaub es nicht. Ich vertraue dir, und du machst so einen Scheiß.",
+  "Es tut mir leid, okay? Ich wollte nur helfen.",
+  "Hilfen? Indem du seine Sachen klaut?",
+  "Ja, genau. Das ist kein helfen, das ist Betrug.",
+  "Okay, okay. Ich geb’s zu. Ich wollte auch ein paar mehr Follower. Aber nur ein bisschen.",
+  "Danke, Bruder. Ich liebe dich auch.",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "jonas",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "can",
+  "jonas",
+  "nex",
+  "jonas",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "nex",
+  "can",
+  "jonas",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "provokant",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "lustig",
+  "lustig",
+  "neutral",
+  "lustig",
+  "lustig",
+  "lustig",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "wuetend",
+  "nervoes",
+  "lustig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Memes",
+  "Diebstahl",
+  "Handy",
+  "Freundschaft",
+  "Missverständnis",
+  "Running Gag"
+ ],
+ "hashtags": [
+  "#memes",
+  "#freundschaft",
+  "#missverstaendnis",
+  "#lachen",
+  "#tiktokstory",
+  "#nexus",
+  "#jugend",
+  "#humor"
+ ],
+ "titel": "Memes, Diebstahl und ein großes Missverständnis",
+ "stimmung": "lustig",
+ "beschreibung": "Can findet heraus, dass Jonas seine Memes klaut, doch die Wahrheit ist überraschend. Eine lustige Geschichte über Freundschaft und Missverständnisse.",
+ "pruef_fehler": [],
+ "woerter": 295,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "can"
+ ],
+ "idee": "Can findet heraus, dass sein bester Freund Jonas heimlich seine Meme-Sammlung für seine eigene Instagram-Seite klaut, um mehr Follower zu bekommen. Doch als Can ihn zur Rede stellt, stellt sich heraus, dass Jonas nur versucht hat, Cans verlorenes Handy zu finden und die Memes als Lockmittel genutzt ",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Jonas hat nicht heimlich Cans Memes gestohlen, sondern versuchte, Cans verlorenes Handy zu finden, indem er die Memes als Lockmittel auf seiner eigenen Seite postete, weil er wusste, dass Can oft auf die Memes klickt.\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und die Freundschaft retten.\n- Jonas: Will Cans Handy finden, weil er weiß, wie wichtig es für Can ist.\n- Can: Will wissen, warum seine Memes auf Jonas' Seite sind und ob er betrogen wurde.\n\nHOOK: \"Jonas, du Dieb! Meine Memes gehören dir nicht!\"\n\nKONFLIKT: Can will wissen, warum Jonas seine Memes klaut, und Jonas will Cans Handy finden, ohne die Wahrheit zu verraten.\n\nHINWEISE:\n1. Jonas: \"Ich wusste, du würdest darauf reagieren.\"\n2. Can: \"Mein Handy ist seit Tagen weg.\"\n\nFALSCHE_FAEHRTE: Nex verdächtigt Jonas, weil er denkt, dass Jonas nur mehr Follower will.\n\nESKALATION: Can droht, Jonas' Seite zu melden, wenn er die Memes nicht löscht. Jonas gesteht schließlich, dass er das Handy gesucht hat.\n\nWENDUNG: Jonas hat nicht die Memes gestohlen, sondern versucht, Cans Handy zu finden.\n\nAUFLOESUNG: Jonas: \"Ich wollte nur dein Handy finden, du Idiot!\"\n\nENDE: Can findet sein Handy in Jonas' Rucksack, und alle lachen über die Verwechslung. Nex schlägt vor, die Memes als Running Gag zu nutzen.\n\nSTIMMUNG: lustig\n\nORTE: jugendzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1639.2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 151.5,
+  "plan_s": 294.9,
+  "dialog_s": 508.2,
+  "lektorat_s": 449.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "d40624533f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 7,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jonas, du Dieb! Meine Memes gehören dir nicht!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt wird sehr abrupt eingeführt, ohne dass Jonas' Handlungen vorher erwähnt wurden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Mein Handy ist seit Tagen weg.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Can erst jetzt nach seinem Handy sucht, obwohl es seit Tagen weg ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Ich wollte dich überraschen. Dachte, es wäre cool.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Handlungen sind unlogisch und nicht nachvollziehbar.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Can's Memes gestohlen und sie auf seiner Seite gepostet.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "Er wollte Can anlocken und mehr Follower gewinnen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas stiehlt Can's Memes, um seine Aufmerksamkeit zu erregen und mehr Follower zu gewinnen. Can und Nex sind wütend und Jonas muss sich entschuldigen.",
+   "anweisungen": [
+    "In der Einführung sollte Jonas' Motiv und Handlungen klarer gemacht werden.",
+    "Erklären, warum Can erst jetzt nach seinem Handy sucht.",
+    "Jonas' Handlungen und Motive sollten besser motiviert und nachvollziehbar sein.",
+    "Die Wendung könnte überraschender sein.",
+    "Das Ende sollte eine stärkere Pointe haben."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 288.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 3,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 5,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 4.27,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 3,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 5,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Jonas, du Dieb! Meine Memes",
+     "Kriterium": "hook",
+     "Problem": "Der Einstieg ist zu aggressiv und wenig einladend. Ein subtilerer Einstieg wäre besser.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Wallah, Bruder, chill mal.",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und unnatürlich. Es gibt zu viele 'Bruder' und 'Wallah'.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Ich wusste, du würdest darauf reagieren, Can.",
+     "Kriterium": "logik",
+     "Problem": "Diese Aussage ist unlogisch. Jonas hat Can gerade erst beschuldigt, seine Memes gestohlen zu haben. Warum sollte er erwarten, dass Can wütend reagiert?",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich dachte, du klickst darauf und findest mich.",
+     "Kriterium": "logik",
+     "Problem": "Die Logik hinter Jonas' Plan ist schwach. Warum sollte Can ihn finden, indem er auf Memes klickt?",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Nein, Nex. Das ist mein Zeug.",
+     "Kriterium": "konflikt",
+     "Problem": "Der Konflikt wird schnell und unbefriedigend gelöst. Can wechselt zu schnell von Wut zu Humor.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 34,
+     "Zitat": "Ich wollte auch ein paar mehr Follower.",
+     "Kriterium": "figuren",
+     "Problem": "Diese Enthüllung kommt zu spät und wirkt wie ein nachträglicher Versuch, Jonas' Verhalten zu erklären. Es passt nicht zu seinem bisherigen Charakter.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 35,
+     "Zitat": "Danke, Bruder. Ich liebe dich auch.",
+     "Kriterium": "dialog",
+     "Problem": "Die Zeile ist unpassend und wirkt aufgesetzt. Sie untergräbt die vorherige Spannung und den Konflikt.",
+     "Schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas hat Can's Memes gestohlen und gibt sie dann wieder zurück, nachdem Can ihn damit konfrontiert hat.",
+    "wer_ist_verantwortlich": "Jonas hat das Stehlen der Memes ausgelöst.",
+    "motiv": "Jonas wollte Can auf sich aufmerksam machen, um sein Handy zu finden, das gestohlen wurde, und er hoffte, durch Memes mehr Follower zu gewinnen.",
+    "wendung": "Jonas' Motiv, Can durch Memes auf sich aufmerksam zu machen, ist die Überraschung.",
+    "offene_fragen": [
+     "Wo ist Can's Handy geblieben?",
+     "Wer hat Can's Handy gestohlen?"
+    ]
+   },
+   "zusammenfassung": "Jonas klaut Can's Memes und gibt zu, es getan zu haben, um Can auf sich aufmerksam zu machen und sein Handy zu finden, das gestohlen wurde. Can ist wütend, aber die Situation entschärft sich, als Jonas sein Handy zurückgibt und die Freunde lachen darüber. Die Geschichte endet mit einem Running Gag-Vorschlag und einem humorvollen Streit.",
+   "anweisungen": [
+    "Zeile 1: Ändere den Einstieg, um ihn weniger aggressiv und einladender zu gestalten. Zum Beispiel: 'Can ist stinksauer. Auf Jonas. Und seine Memes.'",
+    "Zeile 3: Reduziere den Slang und mache den Dialog natürlicher. Vermeide übermäßige Wiederholungen von 'Bruder' und 'Wallah'.",
+    "Zeile 9: Lösche diese Zeile. Sie ist unlogisch und trägt nicht zur Geschichte bei.",
+    "Zeile 16: Überarbeite Jonas' Motiv. Erkläre, warum er dachte, Memes könnten Can helfen, sein Handy zu finden, auf glaubwürdigere Weise.",
+    "Zeile 24: Lass den Konflikt länger andauern und entwickle ihn weiter. Can sollte nicht so schnell von Wut zu Humor wechseln.",
+    "Zeile 34: Integriere Jonas' Wunsch nach mehr Followern früher in die Geschichte, um seine Motivation glaubwürdiger zu machen.",
+    "Zeile 35: Entferne diese Zeile. Sie ist unpassend und untergräbt die vorherige Spannung."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 583.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 4.0,
+   "ende": 5.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.82,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 7,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jonas, du Dieb! Meine Memes gehören dir nicht!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt wird sehr abrupt eingeführt, ohne dass Jonas' Handlungen vorher erwähnt wurden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Mein Handy ist seit Tagen weg.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Can erst jetzt nach seinem Handy sucht, obwohl es seit Tagen weg ist.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "zitat": "Ich wollte dich überraschen. Dachte, es wäre cool.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Handlungen sind unlogisch und nicht nachvollziehbar.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Can's Memes gestohlen und sie auf seiner Seite gepostet.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "Er wollte Can anlocken und mehr Follower gewinnen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jonas stiehlt Can's Memes, um seine Aufmerksamkeit zu erregen und mehr Follower zu gewinnen. Can und Nex sind wütend und Jonas muss sich entschuldigen.",
+    "anweisungen": [
+     "In der Einführung sollte Jonas' Motiv und Handlungen klarer gemacht werden.",
+     "Erklären, warum Can erst jetzt nach seinem Handy sucht.",
+     "Jonas' Handlungen und Motive sollten besser motiviert und nachvollziehbar sein.",
+     "Die Wendung könnte überraschender sein.",
+     "Das Ende sollte eine stärkere Pointe haben."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 288.1
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 3,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 5,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 4.27,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 3,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 5,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Jonas, du Dieb! Meine Memes",
+      "Kriterium": "hook",
+      "Problem": "Der Einstieg ist zu aggressiv und wenig einladend. Ein subtilerer Einstieg wäre besser.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Wallah, Bruder, chill mal.",
+      "Kriterium": "dialog",
+      "Problem": "Der Slang wirkt erzwungen und unnatürlich. Es gibt zu viele 'Bruder' und 'Wallah'.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Ich wusste, du würdest darauf reagieren, Can.",
+      "Kriterium": "logik",
+      "Problem": "Diese Aussage ist unlogisch. Jonas hat Can gerade erst beschuldigt, seine Memes gestohlen zu haben. Warum sollte er erwarten, dass Can wütend reagiert?",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Ich dachte, du klickst darauf und findest mich.",
+      "Kriterium": "logik",
+      "Problem": "Die Logik hinter Jonas' Plan ist schwach. Warum sollte Can ihn finden, indem er auf Memes klickt?",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Nein, Nex. Das ist mein Zeug.",
+      "Kriterium": "konflikt",
+      "Problem": "Der Konflikt wird schnell und unbefriedigend gelöst. Can wechselt zu schnell von Wut zu Humor.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 34,
+      "Zitat": "Ich wollte auch ein paar mehr Follower.",
+      "Kriterium": "figuren",
+      "Problem": "Diese Enthüllung kommt zu spät und wirkt wie ein nachträglicher Versuch, Jonas' Verhalten zu erklären. Es passt nicht zu seinem bisherigen Charakter.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 35,
+      "Zitat": "Danke, Bruder. Ich liebe dich auch.",
+      "Kriterium": "dialog",
+      "Problem": "Die Zeile ist unpassend und wirkt aufgesetzt. Sie untergräbt die vorherige Spannung und den Konflikt.",
+      "Schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas hat Can's Memes gestohlen und gibt sie dann wieder zurück, nachdem Can ihn damit konfrontiert hat.",
+     "wer_ist_verantwortlich": "Jonas hat das Stehlen der Memes ausgelöst.",
+     "motiv": "Jonas wollte Can auf sich aufmerksam machen, um sein Handy zu finden, das gestohlen wurde, und er hoffte, durch Memes mehr Follower zu gewinnen.",
+     "wendung": "Jonas' Motiv, Can durch Memes auf sich aufmerksam zu machen, ist die Überraschung.",
+     "offene_fragen": [
+      "Wo ist Can's Handy geblieben?",
+      "Wer hat Can's Handy gestohlen?"
+     ]
+    },
+    "zusammenfassung": "Jonas klaut Can's Memes und gibt zu, es getan zu haben, um Can auf sich aufmerksam zu machen und sein Handy zu finden, das gestohlen wurde. Can ist wütend, aber die Situation entschärft sich, als Jonas sein Handy zurückgibt und die Freunde lachen darüber. Die Geschichte endet mit einem Running Gag-Vorschlag und einem humorvollen Streit.",
+    "anweisungen": [
+     "Zeile 1: Ändere den Einstieg, um ihn weniger aggressiv und einladender zu gestalten. Zum Beispiel: 'Can ist stinksauer. Auf Jonas. Und seine Memes.'",
+     "Zeile 3: Reduziere den Slang und mache den Dialog natürlicher. Vermeide übermäßige Wiederholungen von 'Bruder' und 'Wallah'.",
+     "Zeile 9: Lösche diese Zeile. Sie ist unlogisch und trägt nicht zur Geschichte bei.",
+     "Zeile 16: Überarbeite Jonas' Motiv. Erkläre, warum er dachte, Memes könnten Can helfen, sein Handy zu finden, auf glaubwürdigere Weise.",
+     "Zeile 24: Lass den Konflikt länger andauern und entwickle ihn weiter. Can sollte nicht so schnell von Wut zu Humor wechseln.",
+     "Zeile 34: Integriere Jonas' Wunsch nach mehr Followern früher in die Geschichte, um seine Motivation glaubwürdiger zu machen.",
+     "Zeile 35: Entferne diese Zeile. Sie ist unpassend und untergräbt die vorherige Spannung."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 583.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.27",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jonas, du Dieb! Meine Memes gehören dir nicht!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt wird sehr abrupt eingeführt, ohne dass Jonas' Handlungen vorher erwähnt wurden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Mein Handy ist seit Tagen weg.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Can erst jetzt nach seinem Handy sucht, obwohl es seit Tagen weg ist.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "zitat": "Ich wollte dich überraschen. Dachte, es wäre cool.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Handlungen sind unlogisch und nicht nachvollziehbar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Jonas, du Dieb! Meine Memes",
+    "Kriterium": "hook",
+    "Problem": "Der Einstieg ist zu aggressiv und wenig einladend. Ein subtilerer Einstieg wäre besser.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Wallah, Bruder, chill mal.",
+    "Kriterium": "dialog",
+    "Problem": "Der Slang wirkt erzwungen und unnatürlich. Es gibt zu viele 'Bruder' und 'Wallah'.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Ich wusste, du würdest darauf reagieren, Can.",
+    "Kriterium": "logik",
+    "Problem": "Diese Aussage ist unlogisch. Jonas hat Can gerade erst beschuldigt, seine Memes gestohlen zu haben. Warum sollte er erwarten, dass Can wütend reagiert?",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Ich dachte, du klickst darauf und findest mich.",
+    "Kriterium": "logik",
+    "Problem": "Die Logik hinter Jonas' Plan ist schwach. Warum sollte Can ihn finden, indem er auf Memes klickt?",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Nein, Nex. Das ist mein Zeug.",
+    "Kriterium": "konflikt",
+    "Problem": "Der Konflikt wird schnell und unbefriedigend gelöst. Can wechselt zu schnell von Wut zu Humor.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 34,
+    "Zitat": "Ich wollte auch ein paar mehr Follower.",
+    "Kriterium": "figuren",
+    "Problem": "Diese Enthüllung kommt zu spät und wirkt wie ein nachträglicher Versuch, Jonas' Verhalten zu erklären. Es passt nicht zu seinem bisherigen Charakter.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 35,
+    "Zitat": "Danke, Bruder. Ich liebe dich auch.",
+    "Kriterium": "dialog",
+    "Problem": "Die Zeile ist unpassend und wirkt aufgesetzt. Sie untergräbt die vorherige Spannung und den Konflikt.",
+    "Schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas hat Can's Memes gestohlen und gibt sie dann wieder zurück, nachdem Can ihn damit konfrontiert hat.",
+   "wer_ist_verantwortlich": "Jonas hat das Stehlen der Memes ausgelöst.",
+   "motiv": "Jonas wollte Can auf sich aufmerksam machen, um sein Handy zu finden, das gestohlen wurde, und er hoffte, durch Memes mehr Follower zu gewinnen.",
+   "wendung": "Jonas' Motiv, Can durch Memes auf sich aufmerksam zu machen, ist die Überraschung.",
+   "offene_fragen": [
+    "Wo ist Can's Handy geblieben?",
+    "Wer hat Can's Handy gestohlen?"
+   ]
+  },
+  "zusammenfassung": "Jonas klaut Can's Memes und gibt zu, es getan zu haben, um Can auf sich aufmerksam zu machen und sein Handy zu finden, das gestohlen wurde. Can ist wütend, aber die Situation entschärft sich, als Jonas sein Handy zurückgibt und die Freunde lachen darüber. Die Geschichte endet mit einem Running Gag-Vorschlag und einem humorvollen Streit.",
+  "anweisungen": [
+   "In der Einführung sollte Jonas' Motiv und Handlungen klarer gemacht werden.",
+   "Erklären, warum Can erst jetzt nach seinem Handy sucht.",
+   "Jonas' Handlungen und Motive sollten besser motiviert und nachvollziehbar sein.",
+   "Die Wendung könnte überraschender sein.",
+   "Das Ende sollte eine stärkere Pointe haben.",
+   "Zeile 1: Ändere den Einstieg, um ihn weniger aggressiv und einladender zu gestalten. Zum Beispiel: 'Can ist stinksauer. Auf Jonas. Und seine Memes.'",
+   "Zeile 3: Reduziere den Slang und mache den Dialog natürlicher. Vermeide übermäßige Wiederholungen von 'Bruder' und 'Wallah'.",
+   "Zeile 9: Lösche diese Zeile. Sie ist unlogisch und trägt nicht zur Geschichte bei.",
+   "Zeile 16: Überarbeite Jonas' Motiv. Erkläre, warum er dachte, Memes könnten Can helfen, sein Handy zu finden, auf glaubwürdigere Weise.",
+   "Zeile 24: Lass den Konflikt länger andauern und entwickle ihn weiter. Can sollte nicht so schnell von Wut zu Humor wechseln.",
+   "Zeile 34: Integriere Jonas' Wunsch nach mehr Followern früher in die Geschichte, um seine Motivation glaubwürdiger zu machen.",
+   "Zeile 35: Entferne diese Zeile. Sie ist unpassend und untergräbt die vorherige Spannung."
+  ]
+ },
+ "werkstatt_lauf": "37"
+}

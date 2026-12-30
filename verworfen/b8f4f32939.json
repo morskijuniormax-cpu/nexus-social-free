@@ -1,0 +1,638 @@
+{
+ "saetze": [
+  "Jede Nacht, wenn ich in den Spiegel schaue, tut da noch jemand anderes dasselbe.",
+  "Ohne Spaß jetzt? Der macht genau das, was du machst?",
+  "Zeig mal her. Was schreibt er diesmal?",
+  "Vielleicht ein Einbrecher? Mein Opa hat mal von so einem gehört.",
+  "Dein Zimmer war heute Morgen total durchwühlt, als ob jemand was gesucht hat.",
+  "Okay, das ist echt creepy. Lasst uns lieber abhauen.",
+  "Wart mal. Deine Eltern haben gestern Abend wieder Streit gehabt. Es ging um 'diese eine Entscheidung'.",
+  "Ehrlich jetzt? Die haben 'diese eine Entscheidung' gesagt. Genau so wie damals, als...",
+  "Als dein Bruder geboren wurde. Er ist nicht gestorben, Lena. Sie haben ihn zur Adoption freigegeben.",
+  "Ich mein ja nur. Es passt alles zusammen. Der Typ im Spiegel, die Nachrichten...",
+  "Wallah, das ist heavy. Was machen wir jetzt?",
+  "Vielleicht will er Rache? Ich hab mal so einen Film gesehen...",
+  "Oder er will einfach nur wissen, was mit ihm passiert ist. Stell dir vor, du wachst auf und deine ganze Familie ist weg.",
+  "Okay, okay, aber was machen wir jetzt? Wir können nicht einfach so tun, als wäre nichts passiert.",
+  "Wir müssen mit ihm reden. Vielleicht heute Nacht, wenn er wieder im Spiegel auftaucht.",
+  "Oder er will dich entführen! Ich hab gehört, dass so was passiert. Zwillinge haben eine besondere Verbindung.",
+  "Lena, du musst dich beruhigen. Atme tief durch. Wir finden eine Lösung.",
+  "Zusammen? Ich weiß nicht, ich hab echt Schiss. Was, wenn er uns sieht?",
+  "Er sieht nur Lena. Wir sind sicher. Aber wir müssen vorsichtig sein.",
+  "Was wird Lena im Spiegel entdecken? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "mia",
+  "mia",
+  "mia",
+  "robin",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht",
+  "nacht"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Zwilling",
+  "Spiegel",
+  "Einbrecher",
+  "Geheimnis",
+  "Eltern",
+  "Adoption"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Geheimnis",
+  "#Zwillingsbruder",
+  "#Spiegel",
+  "#Adoption",
+  "#Eltern",
+  "#Freundschaft",
+  "#NEXUS"
+ ],
+ "titel": "Der Fremde im Spiegel",
+ "stimmung": "spannung",
+ "beschreibung": "Lena entdeckt nachts einen Fremden im Spiegel, der dieselben Bewegungen macht. Gemeinsam mit ihren Freunden Robin und Mia findet sie heraus, dass es ihr Zwillingsbruder ist, den ihre Eltern zur Adoption freigegeben haben.",
+ "pruef_fehler": [
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 261,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "mia"
+ ],
+ "idee": "Lena entdeckt nachts im Spiegel einen Fremden, der dieselben Bewegungen macht – doch niemand sonst scheint ihn zu sehen, bis sie herausfindet, dass es ihr Zwillingsbruder ist, der heimlich nachts aus ihrem Zuhause ausbricht.",
+ "kategorie": "Mystery",
+ "plan": "**WAHRHEIT:** Lena hat einen Zwillingsbruder, den ihre Eltern nach einer schweren Krankheit vor Jahren zur Adoption freigaben. Er ist jetzt zurück und nutzt die Nächte, um das Leben zu erkunden, das ihm genommen wurde.\n\n**MOTIVE:**\n- **Nex (Lena):** Will herausfinden, wer der Fremde ist und warum nur sie ihn sieht. Verbirgt ihre Angst, dass sie vielleicht halluziniert.\n- **Robin (Freund von Lena):** Will Lena helfen, ist aber schnell überfordert. Verbirgt, dass er Angst vor Geistern hat.\n- **Mia (Lenas beste Freundin):** Will die Wahrheit herausfinden, egal wie schmerzhaft. Verbirgt, dass sie schon länger Verdacht schöpfte.\n\n**HOOK:** \"Jede Nacht, wenn ich in den Spiegel schaue, tut da noch jemand anderes dasselbe.\"\n\n**KONFLIKT:** Lena will den Fremden identifizieren, bevor sie den Verstand verliert. Persönlich steht ihr Vertrauen in ihre eigene Wahrnehmung auf dem Spiel.\n\n**HINWEISE:**\n- Robin: \"Dein Zimmer war heute Morgen total durchwühlt, als ob jemand was gesucht hat.\"\n- Mia: \"Deine Eltern haben gestern Abend wieder Streit gehabt. Es ging um 'diese eine Entscheidung'.\"\n\n**FALSCHE_FAEHRTE:** Zuerst verdächtigen sie einen Einbrecher, weil Lenas Zimmer durchwühlt wurde und Gegenstände fehlen.\n\n**ESKALATION:** Der Fremde beginnt, Nachrichten auf Lenas Spiegel zu schreiben, und eines Nachts verschwindet ein Familienfoto.\n\n**WENDUNG:** Lena findet heraus, dass der Fremde ihr Zwillingsbruder ist, der heimlich aus ihrem Zuhause ausbricht, um sein verlorenes Leben zu erkunden.\n\n**AUFLOESUNG:** Mia: \"Deine Eltern haben ihn zur Adoption freigegeben, weil sie dachten, er würde sterben. Er ist zurück, um herauszufinden, was er verpasst hat.\"\n\n**ENDE:** Lena beschließt, ihrem Bruder zu helfen, sein Leben zu leben, während sie ihre Eltern langsam mit der Wahrheit konfrontiert. (Cliffhanger: Wie werden ihre Eltern reagieren?)\n\n**STIMMUNG:** spannung\n\n**ORTE:** jugendzimmer, nacht",
+ "versuch": 1,
+ "dauer_s": 1709.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 139.4,
+  "plan_s": 362.0,
+  "dialog_s": 516.6,
+  "lektorat_s": 444.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "b8f4f32939",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.54,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 3,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jede Nacht, wenn ich in den Spiegel schaue, tut da noch jemand anderes dasselbe.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Oder er will einfach nur wissen, was mit ihm passiert ist. Stell dir vor, du wachst auf und deine ganze Familie ist weg.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie der Zwilling im Spiegel erscheint und warum er Nachrichten hinterlässt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Er sieht nur Lena. Wir sind sicher. Aber wir müssen vorsichtig sein.",
+     "kriterium": "konflikt",
+     "problem": "Es gibt keinen Konflikt oder Konfliktpotential zwischen den Figuren.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena und ihre Freunde haben entdeckt, dass jemand in Lenas Spiegel erscheint und Nachrichten hinterlässt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist derjenige, der in Lenas Spiegel erscheint?",
+     "Was will er?",
+     "Ist er wirklich Lenas Zwilling?"
+    ]
+   },
+   "zusammenfassung": "Lena und ihre Freunde Robin und Mia entdecken, dass jemand in Lenas Spiegel erscheint und Nachrichten hinterlässt. Sie vermuten, dass es Lenas Zwilling sein könnte, der adoptiert wurde. Sie beschließen, mit ihm zu sprechen, wenn er wieder im Spiegel erscheint.",
+   "anweisungen": [
+    "Die Einleitung sollte stärker auf die ungewöhnliche Situation im Spiegel hinweisen, um das Interesse der Zuschauer zu wecken.",
+    "Die Motivation des Zwillings im Spiegel und seine Absichten sollten klarer kommuniziert werden.",
+    "Es sollte einen Konflikt zwischen den Figuren geben, der die Geschichte vorantreibt und die Spannung erhöht.",
+    "Die Figur des Zwillings sollte eingeführt werden, um die Geschichte zu vertiefen und die Identität des Spiegelbildes zu klären.",
+    "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse der Zuschauer zu halten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 343.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 5.12,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Der macht genau das, was du machst?",
+     "Kriterium": "dialog",
+     "Problem": "Der Dialog wirkt unnatürlich und übertrieben. Es ist eine zu direkte Aussage.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Vielleicht ein Einbrecher?",
+     "Kriterium": "logik",
+     "Problem": "Die Idee eines Einbrechers ist unpassend und lenkt von der eigentlichen Geschichte ab. Es ist eine billige Erklärung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Es ging um 'diese eine Entscheidung'.",
+     "Kriterium": "straffheit",
+     "Problem": "Die wiederholte Verwendung von 'diese eine Entscheidung' ist unnötig und wirkt repetitiv. Es wird nicht erklärt, was diese Entscheidung war.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Als dein Bruder geboren wurde.",
+     "Kriterium": "logik",
+     "Problem": "Der plötzliche Übergang zur Adoption des Bruders wirkt abrupt und unvorbereitet. Es fehlt eine Vorbereitung oder Andeutung.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Ich hab mal so einen Film gesehen...",
+     "Kriterium": "dialog",
+     "Problem": "Die Aussage ist ein Klischee und trägt nicht zur Geschichte bei. Es wirkt unauthentisch.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Zwillinge haben eine besondere Verbindung.",
+     "Kriterium": "logik",
+     "Problem": "Die Behauptung über Zwillinge ist ein Klischee und dient nur dazu, die Angst von Robin zu verstärken. Es ist nicht notwendig.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Was, wenn er uns sieht?",
+     "Kriterium": "konflikt",
+     "Problem": "Die Angst vor dem Spiegelbild ist zu generisch und wenig bedrohlich. Es fehlt an konkreten Details.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lena sieht im Spiegel ein Spiegelbild, das ihre Handlungen nachahmt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar (vermutlich Rache oder Suche nach der Vergangenheit)",
+    "wendung": "Die Enthüllung der Adoption des Bruders und die Verbindung zum Spiegelbild.",
+    "offene_fragen": [
+     "Wer ist das Spiegelbild?",
+     "Warum taucht das Spiegelbild auf?",
+     "Was ist mit Lenas Bruder passiert?",
+     "Warum wurde er adoptiert?"
+    ]
+   },
+   "zusammenfassung": "Lena entdeckt im Spiegel ein Spiegelbild, das ihre Handlungen nachahmt. Ihre Freundin Mia findet heraus, dass dies mit einer Adoption vor Jahren zusammenhängt, die Lena nicht kannte. Die beiden beschließen, mit dem Spiegelbild zu sprechen, während Robin große Angst hat und vor einer Entführung warnt.",
+   "anweisungen": [
+    "Zeile 4: Entferne die Erwähnung des Einbrechers. Es lenkt ab und ist nicht relevant.",
+    "Zeile 8: Baue eine subtile Andeutung der Adoption vor Zeile 8 ein, um den Übergang glaubwürdiger zu machen (z.B. eine vage Erinnerung der Eltern).",
+    "Zeile 12: Streiche die Aussage über den Film. Es ist ein Klischee und unnötig.",
+    "Zeile 16: Entferne die Aussage über Zwillinge. Es ist ein Klischee und trägt nicht zur Geschichte bei.",
+    "Zeile 7: Ersetze 'diese eine Entscheidung' durch eine konkretere Beschreibung, um die Spannung zu erhöhen.",
+    "Zeile 18: Gib dem Spiegelbild eine konkretere Bedrohung, um den Konflikt zu verstärken (z.B. eine bestimmte Geste oder ein Satz)."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 472.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 6.0,
+   "konflikt": 4.0,
+   "dialog": 5.0,
+   "wendung": 5.0,
+   "ende": 5.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.83,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.54,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 3,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jede Nacht, wenn ich in den Spiegel schaue, tut da noch jemand anderes dasselbe.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Oder er will einfach nur wissen, was mit ihm passiert ist. Stell dir vor, du wachst auf und deine ganze Familie ist weg.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie der Zwilling im Spiegel erscheint und warum er Nachrichten hinterlässt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Er sieht nur Lena. Wir sind sicher. Aber wir müssen vorsichtig sein.",
+      "kriterium": "konflikt",
+      "problem": "Es gibt keinen Konflikt oder Konfliktpotential zwischen den Figuren.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena und ihre Freunde haben entdeckt, dass jemand in Lenas Spiegel erscheint und Nachrichten hinterlässt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist derjenige, der in Lenas Spiegel erscheint?",
+      "Was will er?",
+      "Ist er wirklich Lenas Zwilling?"
+     ]
+    },
+    "zusammenfassung": "Lena und ihre Freunde Robin und Mia entdecken, dass jemand in Lenas Spiegel erscheint und Nachrichten hinterlässt. Sie vermuten, dass es Lenas Zwilling sein könnte, der adoptiert wurde. Sie beschließen, mit ihm zu sprechen, wenn er wieder im Spiegel erscheint.",
+    "anweisungen": [
+     "Die Einleitung sollte stärker auf die ungewöhnliche Situation im Spiegel hinweisen, um das Interesse der Zuschauer zu wecken.",
+     "Die Motivation des Zwillings im Spiegel und seine Absichten sollten klarer kommuniziert werden.",
+     "Es sollte einen Konflikt zwischen den Figuren geben, der die Geschichte vorantreibt und die Spannung erhöht.",
+     "Die Figur des Zwillings sollte eingeführt werden, um die Geschichte zu vertiefen und die Identität des Spiegelbildes zu klären.",
+     "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse der Zuschauer zu halten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 343.1
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 5.12,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Der macht genau das, was du machst?",
+      "Kriterium": "dialog",
+      "Problem": "Der Dialog wirkt unnatürlich und übertrieben. Es ist eine zu direkte Aussage.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Vielleicht ein Einbrecher?",
+      "Kriterium": "logik",
+      "Problem": "Die Idee eines Einbrechers ist unpassend und lenkt von der eigentlichen Geschichte ab. Es ist eine billige Erklärung.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Es ging um 'diese eine Entscheidung'.",
+      "Kriterium": "straffheit",
+      "Problem": "Die wiederholte Verwendung von 'diese eine Entscheidung' ist unnötig und wirkt repetitiv. Es wird nicht erklärt, was diese Entscheidung war.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Als dein Bruder geboren wurde.",
+      "Kriterium": "logik",
+      "Problem": "Der plötzliche Übergang zur Adoption des Bruders wirkt abrupt und unvorbereitet. Es fehlt eine Vorbereitung oder Andeutung.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Ich hab mal so einen Film gesehen...",
+      "Kriterium": "dialog",
+      "Problem": "Die Aussage ist ein Klischee und trägt nicht zur Geschichte bei. Es wirkt unauthentisch.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Zwillinge haben eine besondere Verbindung.",
+      "Kriterium": "logik",
+      "Problem": "Die Behauptung über Zwillinge ist ein Klischee und dient nur dazu, die Angst von Robin zu verstärken. Es ist nicht notwendig.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Was, wenn er uns sieht?",
+      "Kriterium": "konflikt",
+      "Problem": "Die Angst vor dem Spiegelbild ist zu generisch und wenig bedrohlich. Es fehlt an konkreten Details.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lena sieht im Spiegel ein Spiegelbild, das ihre Handlungen nachahmt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar (vermutlich Rache oder Suche nach der Vergangenheit)",
+     "wendung": "Die Enthüllung der Adoption des Bruders und die Verbindung zum Spiegelbild.",
+     "offene_fragen": [
+      "Wer ist das Spiegelbild?",
+      "Warum taucht das Spiegelbild auf?",
+      "Was ist mit Lenas Bruder passiert?",
+      "Warum wurde er adoptiert?"
+     ]
+    },
+    "zusammenfassung": "Lena entdeckt im Spiegel ein Spiegelbild, das ihre Handlungen nachahmt. Ihre Freundin Mia findet heraus, dass dies mit einer Adoption vor Jahren zusammenhängt, die Lena nicht kannte. Die beiden beschließen, mit dem Spiegelbild zu sprechen, während Robin große Angst hat und vor einer Entführung warnt.",
+    "anweisungen": [
+     "Zeile 4: Entferne die Erwähnung des Einbrechers. Es lenkt ab und ist nicht relevant.",
+     "Zeile 8: Baue eine subtile Andeutung der Adoption vor Zeile 8 ein, um den Übergang glaubwürdiger zu machen (z.B. eine vage Erinnerung der Eltern).",
+     "Zeile 12: Streiche die Aussage über den Film. Es ist ein Klischee und unnötig.",
+     "Zeile 16: Entferne die Aussage über Zwillinge. Es ist ein Klischee und trägt nicht zur Geschichte bei.",
+     "Zeile 7: Ersetze 'diese eine Entscheidung' durch eine konkretere Beschreibung, um die Spannung zu erhöhen.",
+     "Zeile 18: Gib dem Spiegelbild eine konkretere Bedrohung, um den Konflikt zu verstärken (z.B. eine bestimmte Geste oder ein Satz)."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 472.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.54",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.12",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jede Nacht, wenn ich in den Spiegel schaue, tut da noch jemand anderes dasselbe.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keinen Anreiz, weiterzulesen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Oder er will einfach nur wissen, was mit ihm passiert ist. Stell dir vor, du wachst auf und deine ganze Familie ist weg.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie der Zwilling im Spiegel erscheint und warum er Nachrichten hinterlässt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Er sieht nur Lena. Wir sind sicher. Aber wir müssen vorsichtig sein.",
+    "kriterium": "konflikt",
+    "problem": "Es gibt keinen Konflikt oder Konfliktpotential zwischen den Figuren.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Der macht genau das, was du machst?",
+    "Kriterium": "dialog",
+    "Problem": "Der Dialog wirkt unnatürlich und übertrieben. Es ist eine zu direkte Aussage.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Vielleicht ein Einbrecher?",
+    "Kriterium": "logik",
+    "Problem": "Die Idee eines Einbrechers ist unpassend und lenkt von der eigentlichen Geschichte ab. Es ist eine billige Erklärung.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Es ging um 'diese eine Entscheidung'.",
+    "Kriterium": "straffheit",
+    "Problem": "Die wiederholte Verwendung von 'diese eine Entscheidung' ist unnötig und wirkt repetitiv. Es wird nicht erklärt, was diese Entscheidung war.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Als dein Bruder geboren wurde.",
+    "Kriterium": "logik",
+    "Problem": "Der plötzliche Übergang zur Adoption des Bruders wirkt abrupt und unvorbereitet. Es fehlt eine Vorbereitung oder Andeutung.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Ich hab mal so einen Film gesehen...",
+    "Kriterium": "dialog",
+    "Problem": "Die Aussage ist ein Klischee und trägt nicht zur Geschichte bei. Es wirkt unauthentisch.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Zwillinge haben eine besondere Verbindung.",
+    "Kriterium": "logik",
+    "Problem": "Die Behauptung über Zwillinge ist ein Klischee und dient nur dazu, die Angst von Robin zu verstärken. Es ist nicht notwendig.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Was, wenn er uns sieht?",
+    "Kriterium": "konflikt",
+    "Problem": "Die Angst vor dem Spiegelbild ist zu generisch und wenig bedrohlich. Es fehlt an konkreten Details.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lena sieht im Spiegel ein Spiegelbild, das ihre Handlungen nachahmt.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar (vermutlich Rache oder Suche nach der Vergangenheit)",
+   "wendung": "Die Enthüllung der Adoption des Bruders und die Verbindung zum Spiegelbild.",
+   "offene_fragen": [
+    "Wer ist das Spiegelbild?",
+    "Warum taucht das Spiegelbild auf?",
+    "Was ist mit Lenas Bruder passiert?",
+    "Warum wurde er adoptiert?"
+   ]
+  },
+  "zusammenfassung": "Lena entdeckt im Spiegel ein Spiegelbild, das ihre Handlungen nachahmt. Ihre Freundin Mia findet heraus, dass dies mit einer Adoption vor Jahren zusammenhängt, die Lena nicht kannte. Die beiden beschließen, mit dem Spiegelbild zu sprechen, während Robin große Angst hat und vor einer Entführung warnt.",
+  "anweisungen": [
+   "Die Einleitung sollte stärker auf die ungewöhnliche Situation im Spiegel hinweisen, um das Interesse der Zuschauer zu wecken.",
+   "Die Motivation des Zwillings im Spiegel und seine Absichten sollten klarer kommuniziert werden.",
+   "Es sollte einen Konflikt zwischen den Figuren geben, der die Geschichte vorantreibt und die Spannung erhöht.",
+   "Die Figur des Zwillings sollte eingeführt werden, um die Geschichte zu vertiefen und die Identität des Spiegelbildes zu klären.",
+   "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse der Zuschauer zu halten.",
+   "Zeile 4: Entferne die Erwähnung des Einbrechers. Es lenkt ab und ist nicht relevant.",
+   "Zeile 8: Baue eine subtile Andeutung der Adoption vor Zeile 8 ein, um den Übergang glaubwürdiger zu machen (z.B. eine vage Erinnerung der Eltern).",
+   "Zeile 12: Streiche die Aussage über den Film. Es ist ein Klischee und unnötig.",
+   "Zeile 16: Entferne die Aussage über Zwillinge. Es ist ein Klischee und trägt nicht zur Geschichte bei.",
+   "Zeile 7: Ersetze 'diese eine Entscheidung' durch eine konkretere Beschreibung, um die Spannung zu erhöhen.",
+   "Zeile 18: Gib dem Spiegelbild eine konkretere Bedrohung, um den Konflikt zu verstärken (z.B. eine bestimmte Geste oder ein Satz)."
+  ]
+ },
+ "werkstatt_lauf": "37"
+}
