@@ -1,0 +1,673 @@
+{
+ "saetze": [
+  "Max hört Stimmen, die über ihn reden – aber nur mit Kopfhörern.",
+  "Was? Lass mal hören!",
+  "Krank! Vielleicht sind es Geister?",
+  "Bruder, die Stimmen kommen nicht von außen.",
+  "Dann von innen? Max, bist du verloren?",
+  "Ich hab gehört, die Kopfhörer sind schon alt.",
+  "Max, lass mich mal schauen.",
+  "Die Kopfhörer sind kaputt, Max. Sie übertragen ein Radio-Interview.",
+  "Nächstes Mal frag einfach, bevor du durchdrehst!",
+  "Ich erzähl's trotzdem allen!",
+  "Bruder, das ist nicht normal. Lass uns rausfinden, wer das ist!",
+  "Vielleicht ist es ein Streich von jemanden aus der Schule?",
+  "Oder es ist ein neues Radio-Programm.",
+  "Okay, okay. Lass uns zu Can gehen. Der hat immer gute Ideen.",
+  "Aber wenn es ein Streich ist, dann sollten wir den Täter stellen!",
+  "Chill. Wir sollten erstmal herausfinden, woher die Stimmen kommen.",
+  "Das ist krass! Vielleicht sollten wir zur Polizei gehen?",
+  "Bruder, hör zu. Lass uns erstmal die Kopfhörer testen.",
+  "Ich finde das total wild! Stell dir vor, alle in der Schule wissen davon!",
+  "Max, gib mir die Kopfhörer.",
+  "Dann wissen wir wenigstens, dass es nicht nur in deinem Kopf ist!",
+  "Und wenn es ein Radio-Interview ist, dann haben wir die Lösung.",
+  "Und du, hast du auch schon mal seltsame Stimmen gehört? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "can",
+  "nex",
+  "lea",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "lea",
+  "can",
+  "nex",
+  "can",
+  "lea",
+  "can",
+  "nex",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "lustig",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Stimmen",
+  "Kopfhörer",
+  "Radio-Interview",
+  "Geheimnis",
+  "Chaos",
+  "Witz"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Mystery",
+  "#Stimmen",
+  "#Kopfhörer",
+  "#Chaos",
+  "#Witz",
+  "#Jugendliche",
+  "#Überraschung"
+ ],
+ "titel": "Max hört Stimmen – wer lacht ihn aus?",
+ "stimmung": "lustig",
+ "beschreibung": "Max hört seltsame Stimmen in seinen Kopfhörern. Wer lacht ihn aus? Und warum? Die Lösung ist überraschend!",
+ "pruef_fehler": [
+  "zu kurz: 203 Wörter, nötig mindestens 215"
+ ],
+ "woerter": 203,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "lea"
+ ],
+ "idee": "Jedes Mal, wenn Max seine Kopfhörer benutzt, hört er plötzlich Stimmen, die über ihn reden – als wären sie wirklich da, doch niemand sonst bemerkt sie.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Max' Kopfhörer sind kaputt und übertragen Radio-Interviews, in denen über ihn gesprochen wird. Can hat es herausgefunden, aber es nicht gleich gesagt, um Max nicht zu blamieren.\n\nMOTIVE:\n- Nex will Max helfen, weil er ihr Freund ist.\n- Can will Max nicht bloßstellen, weil er ihn schützt.\n- Lea will das Geheimnis verbreiten, weil sie Klatsch liebt.\n\nHOOK: Max hört Stimmen, die über ihn reden – aber nur, wenn er seine Kopfhörer aufhat.\n\nKONFLIKT: Max will wissen, wer über ihn redet und warum. Nex will ihm helfen, Can will ihn schützen, Lea will es allen erzählen.\n\nHINWEISE:\n- Can: \"Die Stimmen kommen nicht von außen, Max.\"\n- Lea: \"Ich hab gehört, die Kopfhörer sind schon alt.\"\n\nFALSCHE_FAEHRTE: Man denkt, es sind Geister oder jemand spielt ihm einen Streich.\n\nESKALATION: Die Stimmen werden lauter und spezifischer, Max wird paranoid und denkt, er wird verfolgt.\n\nWENDUNG: Can zeigt Max, dass die Kopfhörer ein Radio-Interview übertragen.\n\nAUFLOESUNG: Can: \"Die Kopfhörer sind kaputt, Max. Sie übertragen ein Radio-Interview.\"\n\nENDE: Max lacht erleichtert, Nex scherzt: \"Nächstes Mal frag einfach, bevor du durchdrehst!\" Lea: \"Ich erzähl's trotzdem allen!\"\n\nSTIMMUNG: lustig|spannung\n\nORTE: jugendzimmer|wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 962.6,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 73.0,
+  "plan_s": 187.4,
+  "dialog_s": 265.0,
+  "lektorat_s": 232.7,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "d363c0d3ff",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.07,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 203 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Max hört Stimmen, die über ihn reden – aber nur mit Kopfhörern.",
+     "kriterium": "hook",
+     "problem": "Die Einstiegsszene ist zu neutral und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich erzähl's trotzdem allen!",
+     "kriterium": "konflikt",
+     "problem": "Lea hat keine Motivation, die Stimmen zu verbreiten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Und du, hast du auch schon mal seltsame Stimmen gehört? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und hat keine Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max hört Stimmen aus seinen kaputten Kopfhörern.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer ist verantwortlich für die Stimmen?",
+     "Was ist das Motiv hinter den Stimmen?"
+    ]
+   },
+   "zusammenfassung": "Max hört seltsame Stimmen über sich, die aus seinen kaputten Kopfhörern kommen. Nex, Can und Lea versuchen herauszufinden, woher die Stimmen kommen und wer dahintersteckt.",
+   "anweisungen": [
+    "Bessere die Einstiegsszene, um das Interesse der Zuschauer zu wecken.",
+    "Gib Lea ein Motiv, warum sie die Stimmen verbreiten will.",
+    "Arbeite an einem überraschenden Ende, das die Geschichte abschließt und nachwirkt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 184.3
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 2,
+    "dialog": 2,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "gesamt": 3.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 2,
+    "dialog": 3,
+    "wendung": 6,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [
+    "zu kurz: 203 Wörter, nötig mindestens 215"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was? Lass mal hören!",
+     "Kriterium": "figuren",
+     "problem": "Nex' Reaktion ist übertrieben und wenig glaubwürdig. Ein Teenager würde eher skeptisch reagieren.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Krank! Vielleicht sind es Geister?",
+     "Kriterium": "dialog",
+     "problem": "Leas Kommentar ist klischeehaft und wenig originell. Der Slang wirkt erzwungen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Dann von innen? Max, bist du verloren?",
+     "Kriterium": "logik",
+     "problem": "Die Frage ist unlogisch, da die Stimmen offensichtlich von den Kopfhörern kommen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Nächstes Mal frag einfach, bevor du durchdrehst!",
+     "Kriterium": "dialog",
+     "problem": "Der Kommentar ist unpassend und wirkt wie eine nachträgliche Rechtfertigung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Vielleicht sollten wir zur Polizei gehen?",
+     "Kriterium": "logik",
+     "problem": "Die Reaktion von Nex ist übertrieben. Die Polizei ist für dieses Problem nicht zuständig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Dann wissen wir wenigstens, dass es nicht nur in deinem Kopf ist!",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist unnötig und wiederholt bereits festgestellte Fakten.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Und du, hast du auch schon mal seltsame Stimmen gehört?",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung oder Pointe. Es ist nur eine Frage an den Zuschauer.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max hört Stimmen, die über ihn reden, und seine Freunde versuchen herauszufinden, woher diese Stimmen kommen.",
+    "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass es sich um einen Streich handelt oder ein defektes Radio-Interview übertragen wird.",
+    "motiv": "Max ist verwirrt und möchte wissen, woher die Stimmen kommen. Nex, Lea und Can wollen ihm helfen und die Ursache finden.",
+    "wendung": "Die Stimmen stammen von einem Radio-Interview, das durch defekte Kopfhörer übertragen wird.",
+    "offene_fragen": [
+     "Wer ist Max?",
+     "Warum reden die Stimmen über Max?",
+     "Was ist das Ziel der Gruppe, nachdem sie herausgefunden haben, dass es sich um ein Radio-Interview handelt?"
+    ]
+   },
+   "zusammenfassung": "Max hört Stimmen, die über ihn reden, und ist zunächst verwirrt. Seine Freunde Nex, Lea und Can vermuten Geister oder einen Streich, stellen aber fest, dass es sich um ein defektes Radio handelt, das ein Interview überträgt. Die Gruppe beschließt, das Problem weiter zu untersuchen.",
+   "anweisungen": [
+    "Zeile 2: Nex' Reaktion sollte realistischer und weniger aufgeregt sein. Ersetze \"Was? Lass mal hören!\" durch etwas wie \"Was ist das denn?\" oder \"Was hörst du da?\"",
+    "Zeile 3: Entferne Leas Kommentar oder ersetze ihn durch etwas Witzigeres und weniger Klischeehaftes.",
+    "Zeile 5: Formuliere Nex' Frage um, um die Unlogik zu vermeiden. Zum Beispiel: \"Max, bist du sicher, dass die Stimmen von den Kopfhörern kommen?\"",
+    "Zeile 9: Entferne den Kommentar von Nex, da er den Moment unnötig verharmlost.",
+    "Zeile 17: Streiche den Vorschlag, die Polizei zu rufen, da er unpassend ist.",
+    "Zeile 21: Entferne den unnötigen Dialog. Can's Aussage in Zeile 22 ist ausreichend.",
+    "Zeile 23: Ersetze das Outro durch eine kurze Pointe oder einen Cliffhanger, der die Geschichte auflöst oder einen Anreiz für die nächste Episode gibt. Zum Beispiel: \"...und dann fing das Radio an, Max' Namen zu nennen.\""
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 359.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.5,
+   "logik": 4.0,
+   "figuren": 5.0,
+   "konflikt": 3.0,
+   "dialog": 3.5,
+   "wendung": 4.5,
+   "ende": 2.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 3.91,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.07,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 203 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Max hört Stimmen, die über ihn reden – aber nur mit Kopfhörern.",
+      "kriterium": "hook",
+      "problem": "Die Einstiegsszene ist zu neutral und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich erzähl's trotzdem allen!",
+      "kriterium": "konflikt",
+      "problem": "Lea hat keine Motivation, die Stimmen zu verbreiten.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Und du, hast du auch schon mal seltsame Stimmen gehört? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und hat keine Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Max hört Stimmen aus seinen kaputten Kopfhörern.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer ist verantwortlich für die Stimmen?",
+      "Was ist das Motiv hinter den Stimmen?"
+     ]
+    },
+    "zusammenfassung": "Max hört seltsame Stimmen über sich, die aus seinen kaputten Kopfhörern kommen. Nex, Can und Lea versuchen herauszufinden, woher die Stimmen kommen und wer dahintersteckt.",
+    "anweisungen": [
+     "Bessere die Einstiegsszene, um das Interesse der Zuschauer zu wecken.",
+     "Gib Lea ein Motiv, warum sie die Stimmen verbreiten will.",
+     "Arbeite an einem überraschenden Ende, das die Geschichte abschließt und nachwirkt."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 184.3
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 4,
+     "konflikt": 2,
+     "dialog": 2,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "gesamt": 3.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 2,
+     "dialog": 3,
+     "wendung": 6,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+     "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [
+     "zu kurz: 203 Wörter, nötig mindestens 215"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Was? Lass mal hören!",
+      "Kriterium": "figuren",
+      "problem": "Nex' Reaktion ist übertrieben und wenig glaubwürdig. Ein Teenager würde eher skeptisch reagieren.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Krank! Vielleicht sind es Geister?",
+      "Kriterium": "dialog",
+      "problem": "Leas Kommentar ist klischeehaft und wenig originell. Der Slang wirkt erzwungen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Dann von innen? Max, bist du verloren?",
+      "Kriterium": "logik",
+      "problem": "Die Frage ist unlogisch, da die Stimmen offensichtlich von den Kopfhörern kommen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Nächstes Mal frag einfach, bevor du durchdrehst!",
+      "Kriterium": "dialog",
+      "problem": "Der Kommentar ist unpassend und wirkt wie eine nachträgliche Rechtfertigung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Vielleicht sollten wir zur Polizei gehen?",
+      "Kriterium": "logik",
+      "problem": "Die Reaktion von Nex ist übertrieben. Die Polizei ist für dieses Problem nicht zuständig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Dann wissen wir wenigstens, dass es nicht nur in deinem Kopf ist!",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist unnötig und wiederholt bereits festgestellte Fakten.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Und du, hast du auch schon mal seltsame Stimmen gehört?",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung oder Pointe. Es ist nur eine Frage an den Zuschauer.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Max hört Stimmen, die über ihn reden, und seine Freunde versuchen herauszufinden, woher diese Stimmen kommen.",
+     "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass es sich um einen Streich handelt oder ein defektes Radio-Interview übertragen wird.",
+     "motiv": "Max ist verwirrt und möchte wissen, woher die Stimmen kommen. Nex, Lea und Can wollen ihm helfen und die Ursache finden.",
+     "wendung": "Die Stimmen stammen von einem Radio-Interview, das durch defekte Kopfhörer übertragen wird.",
+     "offene_fragen": [
+      "Wer ist Max?",
+      "Warum reden die Stimmen über Max?",
+      "Was ist das Ziel der Gruppe, nachdem sie herausgefunden haben, dass es sich um ein Radio-Interview handelt?"
+     ]
+    },
+    "zusammenfassung": "Max hört Stimmen, die über ihn reden, und ist zunächst verwirrt. Seine Freunde Nex, Lea und Can vermuten Geister oder einen Streich, stellen aber fest, dass es sich um ein defektes Radio handelt, das ein Interview überträgt. Die Gruppe beschließt, das Problem weiter zu untersuchen.",
+    "anweisungen": [
+     "Zeile 2: Nex' Reaktion sollte realistischer und weniger aufgeregt sein. Ersetze \"Was? Lass mal hören!\" durch etwas wie \"Was ist das denn?\" oder \"Was hörst du da?\"",
+     "Zeile 3: Entferne Leas Kommentar oder ersetze ihn durch etwas Witzigeres und weniger Klischeehaftes.",
+     "Zeile 5: Formuliere Nex' Frage um, um die Unlogik zu vermeiden. Zum Beispiel: \"Max, bist du sicher, dass die Stimmen von den Kopfhörern kommen?\"",
+     "Zeile 9: Entferne den Kommentar von Nex, da er den Moment unnötig verharmlost.",
+     "Zeile 17: Streiche den Vorschlag, die Polizei zu rufen, da er unpassend ist.",
+     "Zeile 21: Entferne den unnötigen Dialog. Can's Aussage in Zeile 22 ist ausreichend.",
+     "Zeile 23: Ersetze das Outro durch eine kurze Pointe oder einen Cliffhanger, der die Geschichte auflöst oder einen Anreiz für die nächste Episode gibt. Zum Beispiel: \"...und dann fing das Radio an, Max' Namen zu nennen.\""
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 359.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.76",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+   "dialog −1 (Code-Prüfung): „bruder“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [
+   "zu kurz: 203 Wörter, nötig mindestens 215"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Max hört Stimmen, die über ihn reden – aber nur mit Kopfhörern.",
+    "kriterium": "hook",
+    "problem": "Die Einstiegsszene ist zu neutral und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich erzähl's trotzdem allen!",
+    "kriterium": "konflikt",
+    "problem": "Lea hat keine Motivation, die Stimmen zu verbreiten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Und du, hast du auch schon mal seltsame Stimmen gehört? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und hat keine Pointe.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Was? Lass mal hören!",
+    "Kriterium": "figuren",
+    "problem": "Nex' Reaktion ist übertrieben und wenig glaubwürdig. Ein Teenager würde eher skeptisch reagieren.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Krank! Vielleicht sind es Geister?",
+    "Kriterium": "dialog",
+    "problem": "Leas Kommentar ist klischeehaft und wenig originell. Der Slang wirkt erzwungen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Dann von innen? Max, bist du verloren?",
+    "Kriterium": "logik",
+    "problem": "Die Frage ist unlogisch, da die Stimmen offensichtlich von den Kopfhörern kommen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Nächstes Mal frag einfach, bevor du durchdrehst!",
+    "Kriterium": "dialog",
+    "problem": "Der Kommentar ist unpassend und wirkt wie eine nachträgliche Rechtfertigung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Vielleicht sollten wir zur Polizei gehen?",
+    "Kriterium": "logik",
+    "problem": "Die Reaktion von Nex ist übertrieben. Die Polizei ist für dieses Problem nicht zuständig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Dann wissen wir wenigstens, dass es nicht nur in deinem Kopf ist!",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist unnötig und wiederholt bereits festgestellte Fakten.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Und du, hast du auch schon mal seltsame Stimmen gehört?",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist abrupt und bietet keine wirkliche Auflösung oder Pointe. Es ist nur eine Frage an den Zuschauer.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Max hört Stimmen, die über ihn reden, und seine Freunde versuchen herauszufinden, woher diese Stimmen kommen.",
+   "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass es sich um einen Streich handelt oder ein defektes Radio-Interview übertragen wird.",
+   "motiv": "Max ist verwirrt und möchte wissen, woher die Stimmen kommen. Nex, Lea und Can wollen ihm helfen und die Ursache finden.",
+   "wendung": "Die Stimmen stammen von einem Radio-Interview, das durch defekte Kopfhörer übertragen wird.",
+   "offene_fragen": [
+    "Wer ist Max?",
+    "Warum reden die Stimmen über Max?",
+    "Was ist das Ziel der Gruppe, nachdem sie herausgefunden haben, dass es sich um ein Radio-Interview handelt?"
+   ]
+  },
+  "zusammenfassung": "Max hört Stimmen, die über ihn reden, und ist zunächst verwirrt. Seine Freunde Nex, Lea und Can vermuten Geister oder einen Streich, stellen aber fest, dass es sich um ein defektes Radio handelt, das ein Interview überträgt. Die Gruppe beschließt, das Problem weiter zu untersuchen.",
+  "anweisungen": [
+   "Bessere die Einstiegsszene, um das Interesse der Zuschauer zu wecken.",
+   "Gib Lea ein Motiv, warum sie die Stimmen verbreiten will.",
+   "Arbeite an einem überraschenden Ende, das die Geschichte abschließt und nachwirkt.",
+   "Zeile 2: Nex' Reaktion sollte realistischer und weniger aufgeregt sein. Ersetze \"Was? Lass mal hören!\" durch etwas wie \"Was ist das denn?\" oder \"Was hörst du da?\"",
+   "Zeile 3: Entferne Leas Kommentar oder ersetze ihn durch etwas Witzigeres und weniger Klischeehaftes.",
+   "Zeile 5: Formuliere Nex' Frage um, um die Unlogik zu vermeiden. Zum Beispiel: \"Max, bist du sicher, dass die Stimmen von den Kopfhörern kommen?\"",
+   "Zeile 9: Entferne den Kommentar von Nex, da er den Moment unnötig verharmlost.",
+   "Zeile 17: Streiche den Vorschlag, die Polizei zu rufen, da er unpassend ist.",
+   "Zeile 21: Entferne den unnötigen Dialog. Can's Aussage in Zeile 22 ist ausreichend.",
+   "Zeile 23: Ersetze das Outro durch eine kurze Pointe oder einen Cliffhanger, der die Geschichte auflöst oder einen Anreiz für die nächste Episode gibt. Zum Beispiel: \"...und dann fing das Radio an, Max' Namen zu nennen.\""
+  ]
+ },
+ "werkstatt_lauf": "38"
+}

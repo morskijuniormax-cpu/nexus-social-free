@@ -1,0 +1,862 @@
+{
+ "saetze": [
+  "Max' bester Freund hat ihn gerade öffentlich gedemütigt.",
+  "Leon, was ist los mit dir?",
+  "Ich verstehe das nicht. Warum hast du das gemacht?",
+  "Du hast mich in der Schulzeitung als Versager hingestellt!",
+  "Was ist dein Problem, Leon? Bist du eifersüchtig, weil ich in der Mannschaft bin?",
+  "Ich... ich weiß nicht, was ich sagen soll.",
+  "Dann sag mir, wer es war! Oder hast du ihn auch noch gedeckt?",
+  "Mich schützen? Indem du mich öffentlich blamierst?",
+  "Es tut mir leid, Max. Ich wusste nicht, dass Leon das tun würde.",
+  "Und du? Warum hast du nichts gesagt?",
+  "Ich hatte Angst vor den Konsequenzen. Ich bin neu hier und will nicht, dass alle denken, ich bin ein Trottel.",
+  "Ich bin raus aus dem Team, verdammt! Das war mein letzter Jahr!",
+  "Und was ist mit mir? Hast du überhaupt mal an mich gedacht?",
+  "Und jetzt? Was sollen wir jetzt tun?",
+  "Können wir das nicht irgendwie klären, ohne dass alle davon erfahren?",
+  "Zu spät, Leon. Die ganze Schule hat den Artikel gelesen.",
+  "Und was ist mit meiner Ehre, Leon? Huh?",
+  "Cringe. Ihr macht ein Drama aus nichts.",
+  "Ich... ich kann das alles erklären. Ich wollte den Projektor nur reparieren.",
+  "Und ihn dabei in tausend Stücke schlagen?",
+  "Es war ein Unfall! Ich wusste nicht, dass er so empfindlich ist.",
+  "Und ich? Ich bin jetzt der Böse, oder was?",
+  "Digga, beruhig dich. Es ist doch nichts passiert.",
+  "Nichts passiert? Ich bin raus aus dem Team, verdammt!",
+  "Wird Max Leon vergeben? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "nex",
+  "robin",
+  "nex",
+  "nex",
+  "kiki",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "kiki",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "nervös",
+  "wütend",
+  "wütend",
+  "nervös",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "wütend",
+  "nervös",
+  "traurig",
+  "wütend",
+  "neutral",
+  "nervös",
+  "wütend",
+  "wütend",
+  "neutral",
+  "nervös",
+  "wütend",
+  "nervös",
+  "wütend",
+  "neutral",
+  "wütend",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Verrat",
+  "Freundschaft",
+  "Schuld",
+  "Geheimnis",
+  "Schulzeitung",
+  "Projektor",
+  "Eifersucht",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Verrat",
+  "#Schulzeitung",
+  "#Geheimnis",
+  "#NEXUS"
+ ],
+ "titel": "Leon, der heimliche Verräter",
+ "stimmung": "drama",
+ "beschreibung": "Max ist sauer auf Leon, weil dieser ihn in der Schulzeitung bloßgestellt hat. Doch die Wahrheit ist komplizierter als gedacht.",
+ "pruef_fehler": [
+  "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 247,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "robin"
+ ],
+ "idee": "Max findet heraus, dass sein bester Freund Leon heimlich für die Schulzeitung schreibt und ihn in einem Artikel bloßstellt, doch dann stellt sich heraus, dass Leon eigentlich Max vor einem größeren Skandal schützen wollte.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Leon hat im Geheimen einen Artikel über Max' versehentliche Beschädigung des teuren Schulprojektors geschrieben, um zu verhindern, dass die Schuld auf Robin geschoben wird, der eigentlich für den Schaden verantwortlich ist. Leon wollte Max vor dem Rauswurf bewahren, da dieser sonst von der Schulmannschaft ausgeschlossen worden wäre.\n\nMOTIVE:\n- Max: Will Leon zur Rede stellen, weil er sich verraten fühlt.\n- Leon: Will Max schützen und die Wahrheit vertuschen.\n- Robin: Hat Angst, entdeckt zu werden, und will nicht petzen.\n\nHOOK: \"Max' bester Freund hat ihn gerade öffentlich gedemütigt.\"\n\nKONFLIKT: Max will wissen, warum Leon ihn in der Schulzeitung bloßgestellt hat. Persönlich steht seine Freundschaft und sein Ruf auf dem Spiel.\n\nHINWEISE:\n1. Robin: \"Ich habe den Projektor nicht angerührt, ehrlich!\"\n2. Leon: \"Es geht nicht immer nur um dich, Max.\"\n\nFALSCHE_FAEHRTE: Max verdächtigt Leon, aus Eifersucht gehandelt zu haben, weil Leon kürzlich nicht in die Schulmannschaft aufgenommen wurde.\n\nESKALATION: Max konfrontiert Leon öffentlich vor der ganzen Schule, was zu einem großen Streit führt. Die Lehrer greifen ein und drohen mit Konsequenzen.\n\nWENDUNG: Leon gesteht, dass er den Artikel geschrieben hat, um Robin zu decken, der den Projektor tatsächlich zerstört hat.\n\nAUFLOESUNG: Leon: \"Ich wollte nicht, dass du wegen Robin rausfliegst. Er hat den Projektor kaputt gemacht, nicht du.\"\n\nENDE: Max entschuldigt sich bei Leon und verspricht, die Wahrheit zu verteidigen. Robin ist erleichtert, aber nervös, dass die Wahrheit jetzt bekannt ist.\n\nSTIMMUNG: drama\n\nORTE: schulhof, klassenzimmer",
+ "id": "12fdead6a3",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Cringe. Ihr Drama ist anstrengend.",
+     "kriterium": "dialog",
+     "problem": "Kiki's Kommentar trägt nicht zur Handlung bei und ist unnötig sarkastisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Wallah, Leon. Warum hast du das nicht einfach gesagt?",
+     "kriterium": "logik",
+     "problem": "Max' Frage ist unlogisch, da Leon bereits gestanden hat.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Nervös? Ich bin raus aus dem Team, verdammt!",
+     "kriterium": "dialog",
+     "problem": "Max' Antwort ist unangemessen und passt nicht zu seinem Charakter.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max' bester Freund hat ihn in der Schulzeitung als Versager hingestellt.",
+    "wer_ist_verantwortlich": "Leon",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was ist Leons Motiv? Warum hat er Max gedemütigt?"
+    ]
+   },
+   "zusammenfassung": "Max' bester Freund hat ihn öffentlich gedemütigt. Max versucht herauszufinden, wer dahintersteckt und muss sich mit seinen Freunden auseinandersetzen, um eine Lösung zu finden.",
+   "anweisungen": [
+    "Entferne unnötige Dialoge wie den von Kiki in Zeile 5.",
+    "Kläre Leons Motiv auf, um die Handlung verständlicher zu machen.",
+    "Passe Max' Antworten an seinen Charakter an, um sie glaubwürdiger zu gestalten.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+    "Entscheide, ob die Geschichte mit einer klaren Lösung oder einer offenen Frage enden soll."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 291.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.02,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Leon, was soll der Scheiß?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt aufgesetzt und wenig authentisch für die Zielgruppe.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Cringe. Ihr Drama ist anstrengend.",
+     "Kriterium": "figuren",
+     "Problem": "Kikis Kommentar ist überflüssig und trägt nicht zur Handlung bei. Sie wirkt eher wie ein Kommentar des Drehbuchautors als eine Figur.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Ich habe den Projektor nicht angerührt, ehrlich!",
+     "Kriterium": "dialog",
+     "Problem": "Robins Reaktion ist übertrieben und wirkt unnatürlich. Er reagiert zu schnell defensiv.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Dann sag mir, wer es war!",
+     "Kriterium": "konflikt",
+     "Problem": "Nex' Reaktion ist zu aggressiv und unproportional zur Situation. Es fehlt eine Nuance.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Ich wollte nicht, dass du deswegen rausfliegst.",
+     "Kriterium": "logik",
+     "Problem": "Warum sollte Robin Angst haben, dass Max rausfliegt? Das Motiv ist unklar.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Ich war nur nervös.",
+     "Kriterium": "figuren",
+     "Problem": "Robins ständige Nervosität ist ein schwaches Charaktermerkmal und erklärt kaum sein Verhalten.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Ich bin raus aus dem Team, verdammt!",
+     "Kriterium": "ende",
+     "Problem": "Die Konsequenz für Max ist zu schnell abgehandelt. Es fehlt die emotionale Auswirkung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Endlich mal was Klares von dir.",
+     "Kriterium": "dialog",
+     "Problem": "Kikis Kommentar ist sarkastisch und abwertend. Es verstärkt den negativen Ton der Geschichte.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Leon hat einen Artikel in der Schulzeitung veröffentlicht, der Max als Versager darstellt.",
+    "wer_ist_verantwortlich": "Leon hat den Artikel geschrieben, aber Robin wird verdächtigt, beteiligt gewesen zu sein.",
+    "motiv": "Leon scheint aus Eifersucht zu handeln, da Max in der Mannschaft ist. Robins Motiv ist unklar, er behauptet, nervös gewesen zu sein.",
+    "wendung": "Leon gesteht die Wahrheit.",
+    "offene_fragen": [
+     "Warum hat Leon den Artikel geschrieben?",
+     "Welche Rolle spielte Robin wirklich?",
+     "Was genau ist die 'Lösung', die sie finden wollen?"
+    ]
+   },
+   "zusammenfassung": "Max wird von seinem besten Freund Leon öffentlich gedemütigt. Robin, ein weiterer Freund, scheint in die Sache verwickelt zu sein, was zu Spannungen und Misstrauen führt. Am Ende einigen sich Max, Leon und Robin, eine Lösung zu finden, obwohl nicht alles wieder gut ist.",
+   "anweisungen": [
+    "Zeile 2: Ersetze \"Digga, Leon, was soll der Scheiß?\" durch eine direktere, weniger Slang-lastige Reaktion, z.B. \"Leon, was ist los mit dir?\"",
+    "Zeile 4: Entferne Kikis Kommentar. Er ist überflüssig und lenkt ab.",
+    "Zeile 7: Reduziere Robins Reaktion. Er könnte einfach nur verständnislos schauen oder kurz antworten, anstatt sofort zu beteuern, unschuldig zu sein.",
+    "Zeile 9: Mache Nex' Reaktion weniger aggressiv. Lass ihn eher frustriert und enttäuscht wirken.",
+    "Zeile 16: Gib Robin ein stärkeres Motiv für seine Handlungen. Warum wollte er nicht, dass Max rausfliegt? Hat er Angst vor Konsequenzen?",
+    "Zeile 20: Zeige die emotionale Auswirkung von Max' Ausschluss aus dem Team. Lass ihn kurz frustriert oder verzweifelt wirken.",
+    "Zeile 24: Entferne Kikis sarkastischen Kommentar. Er ist unnötig und verstärkt den negativen Ton."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 524.4
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "zitat": "Du hast mich in der Schulzeitung als Versager hingestellt!",
+     "kriterium": "dialog",
+     "problem": "Die Dialoge sind manchmal zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Und was ist mit mir? Hast du überhaupt mal an mich gedacht?",
+     "kriterium": "figuren",
+     "problem": "Max' Wut auf seinen Freund scheint übertrieben und nicht realistisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Cringe. Ihr macht ein Drama aus nichts.",
+     "kriterium": "konflikt",
+     "problem": "Die Figur Kiki unterbricht den Konflikt und nimmt ihm die Spannung.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max' bester Freund hat ihn in der Schulzeitung als Versager hingestellt.",
+    "wer_ist_verantwortlich": "Leons bester Freund",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Leons bester Freund das gemacht?",
+     "Was sollen sie jetzt tun?"
+    ]
+   },
+   "zusammenfassung": "Max' bester Freund hat ihn öffentlich gedemütigt, indem er ihn in der Schulzeitung als Versager hingestellt hat. Max ist wütend und fühlt sich von seinem Freund betrogen. Er will wissen, wer dahinter steckt und warum er das getan hat. Am Ende will er wissen, was sie jetzt tun sollen.",
+   "anweisungen": [
+    "In Zeile 5 sollte der Dialog natürlicher klingen, um realistisch zu sein.",
+    "In Zeile 13 sollte Max' Wut auf seinen Freund etwas abgemildert werden, um realistisch zu bleiben.",
+    "In Zeile 18 sollte Kiki den Konflikt nicht unterbrechen, sondern ihn weiter anheizen, um die Spannung aufrechtzuerhalten.",
+    "Es sollte mehr über das Motiv von Leons bestem Freund herausgefunden werden, um die Geschichte verständlicher zu machen.",
+    "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 314.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.22,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [
+    "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Leon, was ist los mit dir?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und aggressiv. Ein Teenager würde so nicht sprechen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Du hast mich in der Schulzeitung als Versager hingestellt!",
+     "kriterium": "dialog",
+     "problem": "Der Satz ist zu direkt und wenig subtil. Es fehlt die Nuance, die man von Jugendlichen erwarten würde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Oder hast du ihn auch noch gedeckt?",
+     "kriterium": "konflikt",
+     "problem": "Die Anschuldigung kommt abrupt und wirkt übertrieben. Es fehlt eine Vorbereitung oder ein Anzeichen dafür, dass Nex Robin misstraut.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich hatte Angst vor den Konsequenzen.",
+     "kriterium": "figuren",
+     "problem": "Robins Angst wirkt schwach und unglaubwürdig angesichts der Situation. Es fehlt eine Erklärung, warum die Konsequenzen so beängstigend sein sollten.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Können wir das nicht irgendwie klären,",
+     "kriterium": "dialog",
+     "problem": "Robins Vorschlag wirkt naiv und unpassend angesichts der Eskalation der Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Cringe. Ihr macht ein Drama aus nichts.",
+     "kriterium": "figuren",
+     "problem": "Kikis Kommentar ist ein Klischee und trägt wenig zur Geschichte bei. Es wirkt aufgesetzt und unmotiviert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Digga, beruhig dich. Es ist doch nichts passiert.",
+     "kriterium": "dialog",
+     "problem": "Kikis Slang wirkt unnatürlich und deplatziert. Der Kommentar ist außerdem widersprüchlich, da Nex gerade seinen größten Verlust beklagt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Wird Max Leon vergeben?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist banal und bietet keine echte Auflösung. Es ist ein typisches 'Cliffhanger'-Element, das hier aber nicht funktioniert.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Leon hat Nex in der Schulzeitung als Versager dargestellt, was dazu führte, dass Nex vom Team ausgeschlossen wurde.",
+    "wer_ist_verantwortlich": "Leon ist für den Artikel verantwortlich, der Nex' Probleme verursacht hat. Robin hat geschwiegen, obwohl er den Vorfall kannte.",
+    "motiv": "Leons Motiv ist unklar. Nex vermutet Eifersucht. Robins Motiv ist die Angst vor Konsequenzen und der Wunsch, nicht als Trottel abgestempelt zu werden.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Leon Nex in der Zeitung bloßgestellt?",
+     "Was genau hat Robin beim Versuch, den Projektor zu reparieren, angestellt?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil sein bester Freund Leon ihn in der Schulzeitung als Versager dargestellt hat und er dadurch vom Team ausgeschlossen wurde. Robin, der Zeuge des Vorfalls war, gesteht, aus Angst geschwiegen zu haben und versucht, die Situation zu erklären. Kiki kommentiert die Situation sarkastisch, während Nex weiterhin wütend ist und sich ungerecht behandelt fühlt.",
+   "anweisungen": [
+    "Zeile 2 & 4: Überarbeite den Dialog, um ihn natürlicher und weniger aggressiv zu gestalten. Lass Nex' Wut subtiler ausdrücken.",
+    "Zeile 7: Baue eine Vorbereitung für die Anschuldigung gegen Robin ein, um die Szene glaubwürdiger zu machen.",
+    "Zeile 11: Gib Robins Angst vor Konsequenzen eine konkretere Grundlage. Was genau fürchtet er?",
+    "Zeile 18 & 23: Überarbeite Kiki's Rolle. Entweder gib ihr eine sinnvollere Funktion oder streiche sie ganz.",
+    "Zeile 25: Ersetze die Frage durch eine prägnantere Abschlusszeile, die die Emotionen der Geschichte widerspiegelt.",
+    "Zeile 15: Lass Robin einen konkreteren Plan vorschlagen, anstatt nur vage nach einer Klärung zu rufen.",
+    "Füge eine kurze Szene hinzu, die Leons Motiv für die Bloßstellung von Nex andeutet, um die Geschichte komplexer zu machen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 587.5
+  }
+ ],
+ "dauer_s": 1580.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 126.1,
+  "plan_s": 318.7,
+  "dialog_s": 484.9,
+  "lektorat_s": 432.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 871.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.65,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "zitat": "Du hast mich in der Schulzeitung als Versager hingestellt!",
+      "kriterium": "dialog",
+      "problem": "Die Dialoge sind manchmal zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Und was ist mit mir? Hast du überhaupt mal an mich gedacht?",
+      "kriterium": "figuren",
+      "problem": "Max' Wut auf seinen Freund scheint übertrieben und nicht realistisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Cringe. Ihr macht ein Drama aus nichts.",
+      "kriterium": "konflikt",
+      "problem": "Die Figur Kiki unterbricht den Konflikt und nimmt ihm die Spannung.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Max' bester Freund hat ihn in der Schulzeitung als Versager hingestellt.",
+     "wer_ist_verantwortlich": "Leons bester Freund",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Leons bester Freund das gemacht?",
+      "Was sollen sie jetzt tun?"
+     ]
+    },
+    "zusammenfassung": "Max' bester Freund hat ihn öffentlich gedemütigt, indem er ihn in der Schulzeitung als Versager hingestellt hat. Max ist wütend und fühlt sich von seinem Freund betrogen. Er will wissen, wer dahinter steckt und warum er das getan hat. Am Ende will er wissen, was sie jetzt tun sollen.",
+    "anweisungen": [
+     "In Zeile 5 sollte der Dialog natürlicher klingen, um realistisch zu sein.",
+     "In Zeile 13 sollte Max' Wut auf seinen Freund etwas abgemildert werden, um realistisch zu bleiben.",
+     "In Zeile 18 sollte Kiki den Konflikt nicht unterbrechen, sondern ihn weiter anheizen, um die Spannung aufrechtzuerhalten.",
+     "Es sollte mehr über das Motiv von Leons bestem Freund herausgefunden werden, um die Geschichte verständlicher zu machen.",
+     "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 314.1
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.22,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [
+     "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Leon, was ist los mit dir?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und aggressiv. Ein Teenager würde so nicht sprechen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Du hast mich in der Schulzeitung als Versager hingestellt!",
+      "kriterium": "dialog",
+      "problem": "Der Satz ist zu direkt und wenig subtil. Es fehlt die Nuance, die man von Jugendlichen erwarten würde.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Oder hast du ihn auch noch gedeckt?",
+      "kriterium": "konflikt",
+      "problem": "Die Anschuldigung kommt abrupt und wirkt übertrieben. Es fehlt eine Vorbereitung oder ein Anzeichen dafür, dass Nex Robin misstraut.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Ich hatte Angst vor den Konsequenzen.",
+      "kriterium": "figuren",
+      "problem": "Robins Angst wirkt schwach und unglaubwürdig angesichts der Situation. Es fehlt eine Erklärung, warum die Konsequenzen so beängstigend sein sollten.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Können wir das nicht irgendwie klären,",
+      "kriterium": "dialog",
+      "problem": "Robins Vorschlag wirkt naiv und unpassend angesichts der Eskalation der Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Cringe. Ihr macht ein Drama aus nichts.",
+      "kriterium": "figuren",
+      "problem": "Kikis Kommentar ist ein Klischee und trägt wenig zur Geschichte bei. Es wirkt aufgesetzt und unmotiviert.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Digga, beruhig dich. Es ist doch nichts passiert.",
+      "kriterium": "dialog",
+      "problem": "Kikis Slang wirkt unnatürlich und deplatziert. Der Kommentar ist außerdem widersprüchlich, da Nex gerade seinen größten Verlust beklagt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Wird Max Leon vergeben?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist banal und bietet keine echte Auflösung. Es ist ein typisches 'Cliffhanger'-Element, das hier aber nicht funktioniert.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Leon hat Nex in der Schulzeitung als Versager dargestellt, was dazu führte, dass Nex vom Team ausgeschlossen wurde.",
+     "wer_ist_verantwortlich": "Leon ist für den Artikel verantwortlich, der Nex' Probleme verursacht hat. Robin hat geschwiegen, obwohl er den Vorfall kannte.",
+     "motiv": "Leons Motiv ist unklar. Nex vermutet Eifersucht. Robins Motiv ist die Angst vor Konsequenzen und der Wunsch, nicht als Trottel abgestempelt zu werden.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat Leon Nex in der Zeitung bloßgestellt?",
+      "Was genau hat Robin beim Versuch, den Projektor zu reparieren, angestellt?"
+     ]
+    },
+    "zusammenfassung": "Nex ist wütend, weil sein bester Freund Leon ihn in der Schulzeitung als Versager dargestellt hat und er dadurch vom Team ausgeschlossen wurde. Robin, der Zeuge des Vorfalls war, gesteht, aus Angst geschwiegen zu haben und versucht, die Situation zu erklären. Kiki kommentiert die Situation sarkastisch, während Nex weiterhin wütend ist und sich ungerecht behandelt fühlt.",
+    "anweisungen": [
+     "Zeile 2 & 4: Überarbeite den Dialog, um ihn natürlicher und weniger aggressiv zu gestalten. Lass Nex' Wut subtiler ausdrücken.",
+     "Zeile 7: Baue eine Vorbereitung für die Anschuldigung gegen Robin ein, um die Szene glaubwürdiger zu machen.",
+     "Zeile 11: Gib Robins Angst vor Konsequenzen eine konkretere Grundlage. Was genau fürchtet er?",
+     "Zeile 18 & 23: Überarbeite Kiki's Rolle. Entweder gib ihr eine sinnvollere Funktion oder streiche sie ganz.",
+     "Zeile 25: Ersetze die Frage durch eine prägnantere Abschlusszeile, die die Emotionen der Geschichte widerspiegelt.",
+     "Zeile 15: Lass Robin einen konkreteren Plan vorschlagen, anstatt nur vage nach einer Klärung zu rufen.",
+     "Füge eine kurze Szene hinzu, die Leons Motiv für die Bloßstellung von Nex andeutet, um die Geschichte komplexer zu machen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 587.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.22",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [
+   "kiki spricht nur 2 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 5,
+    "zitat": "Du hast mich in der Schulzeitung als Versager hingestellt!",
+    "kriterium": "dialog",
+    "problem": "Die Dialoge sind manchmal zu gestelzt und klingen nicht wie echte 16- bis 18-Jährige.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Und was ist mit mir? Hast du überhaupt mal an mich gedacht?",
+    "kriterium": "figuren",
+    "problem": "Max' Wut auf seinen Freund scheint übertrieben und nicht realistisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Cringe. Ihr macht ein Drama aus nichts.",
+    "kriterium": "konflikt",
+    "problem": "Die Figur Kiki unterbricht den Konflikt und nimmt ihm die Spannung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Leon, was ist los mit dir?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und aggressiv. Ein Teenager würde so nicht sprechen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Du hast mich in der Schulzeitung als Versager hingestellt!",
+    "kriterium": "dialog",
+    "problem": "Der Satz ist zu direkt und wenig subtil. Es fehlt die Nuance, die man von Jugendlichen erwarten würde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Oder hast du ihn auch noch gedeckt?",
+    "kriterium": "konflikt",
+    "problem": "Die Anschuldigung kommt abrupt und wirkt übertrieben. Es fehlt eine Vorbereitung oder ein Anzeichen dafür, dass Nex Robin misstraut.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Ich hatte Angst vor den Konsequenzen.",
+    "kriterium": "figuren",
+    "problem": "Robins Angst wirkt schwach und unglaubwürdig angesichts der Situation. Es fehlt eine Erklärung, warum die Konsequenzen so beängstigend sein sollten.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Können wir das nicht irgendwie klären,",
+    "kriterium": "dialog",
+    "problem": "Robins Vorschlag wirkt naiv und unpassend angesichts der Eskalation der Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Cringe. Ihr macht ein Drama aus nichts.",
+    "kriterium": "figuren",
+    "problem": "Kikis Kommentar ist ein Klischee und trägt wenig zur Geschichte bei. Es wirkt aufgesetzt und unmotiviert.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Digga, beruhig dich. Es ist doch nichts passiert.",
+    "kriterium": "dialog",
+    "problem": "Kikis Slang wirkt unnatürlich und deplatziert. Der Kommentar ist außerdem widersprüchlich, da Nex gerade seinen größten Verlust beklagt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Wird Max Leon vergeben?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist banal und bietet keine echte Auflösung. Es ist ein typisches 'Cliffhanger'-Element, das hier aber nicht funktioniert.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Leon hat Nex in der Schulzeitung als Versager dargestellt, was dazu führte, dass Nex vom Team ausgeschlossen wurde.",
+   "wer_ist_verantwortlich": "Leon ist für den Artikel verantwortlich, der Nex' Probleme verursacht hat. Robin hat geschwiegen, obwohl er den Vorfall kannte.",
+   "motiv": "Leons Motiv ist unklar. Nex vermutet Eifersucht. Robins Motiv ist die Angst vor Konsequenzen und der Wunsch, nicht als Trottel abgestempelt zu werden.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat Leon Nex in der Zeitung bloßgestellt?",
+    "Was genau hat Robin beim Versuch, den Projektor zu reparieren, angestellt?"
+   ]
+  },
+  "zusammenfassung": "Nex ist wütend, weil sein bester Freund Leon ihn in der Schulzeitung als Versager dargestellt hat und er dadurch vom Team ausgeschlossen wurde. Robin, der Zeuge des Vorfalls war, gesteht, aus Angst geschwiegen zu haben und versucht, die Situation zu erklären. Kiki kommentiert die Situation sarkastisch, während Nex weiterhin wütend ist und sich ungerecht behandelt fühlt.",
+  "anweisungen": [
+   "In Zeile 5 sollte der Dialog natürlicher klingen, um realistisch zu sein.",
+   "In Zeile 13 sollte Max' Wut auf seinen Freund etwas abgemildert werden, um realistisch zu bleiben.",
+   "In Zeile 18 sollte Kiki den Konflikt nicht unterbrechen, sondern ihn weiter anheizen, um die Spannung aufrechtzuerhalten.",
+   "Es sollte mehr über das Motiv von Leons bestem Freund herausgefunden werden, um die Geschichte verständlicher zu machen.",
+   "Es sollte eine überraschende Wendung geben, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2 & 4: Überarbeite den Dialog, um ihn natürlicher und weniger aggressiv zu gestalten. Lass Nex' Wut subtiler ausdrücken.",
+   "Zeile 7: Baue eine Vorbereitung für die Anschuldigung gegen Robin ein, um die Szene glaubwürdiger zu machen.",
+   "Zeile 11: Gib Robins Angst vor Konsequenzen eine konkretere Grundlage. Was genau fürchtet er?",
+   "Zeile 18 & 23: Überarbeite Kiki's Rolle. Entweder gib ihr eine sinnvollere Funktion oder streiche sie ganz.",
+   "Zeile 25: Ersetze die Frage durch eine prägnantere Abschlusszeile, die die Emotionen der Geschichte widerspiegelt.",
+   "Zeile 15: Lass Robin einen konkreteren Plan vorschlagen, anstatt nur vage nach einer Klärung zu rufen.",
+   "Füge eine kurze Szene hinzu, die Leons Motiv für die Bloßstellung von Nex andeutet, um die Geschichte komplexer zu machen."
+  ]
+ },
+ "werkstatt_lauf": "38"
+}

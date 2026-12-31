@@ -1,0 +1,757 @@
+{
+ "saetze": [
+  "Mia, dein Schließfach ist voller Geheimnisse!",
+  "Bruder, Mia, was ist das? Videos von Robin beim Breakdance wie'n tollpatschiger Bär?",
+  "Leute, das ist nicht, wie es aussieht.",
+  "Wallah, das ist so peinlich! Wer hat die gedreht?",
+  "Das willst du wissen? Die sind überall in der Schule!",
+  "Ich habe versucht, sie zu schützen. Vor ihren eigenen peinlichen Posts.",
+  "Die Videos sind alle von deinem Handy aus hochgeladen worden.",
+  "Mia, das ist echt daneben! Du hast die gedreht?",
+  "Ja, aber ich wollte nur...",
+  "Warum? Das verstehe ich nicht.",
+  "Robin, du hast letzte Woche dieses Video von Lena beim Mittagsschlaf hochgeladen. Sie war so wütend.",
+  "Ja, und? Das war doch nur ein Witz.",
+  "Aber es war nicht lustig für Lena. Ich dachte, wenn ich euch zeige, wie es sich anfühlt, hört ihr auf damit.",
+  "Und dafür machst du heimlich Videos? Das ist nicht okay, Mia.",
+  "Ich weiß, ich habe einen Fehler gemacht. Ich wollte nur helfen.",
+  "Jetzt sind alle sauer auf dich. Und auf mich, weil ich aussehe wie'n Clown.",
+  "Ich habe nicht nachgedacht. Ich wollte Robin beschützen, aber ich habe alles nur schlimmer gemacht.",
+  "Was machen wir jetzt?",
+  "Ich werde mich bei Robin entschuldigen und versuchen, die Videos zu löschen. Und bei Lena.",
+  "Meinst du, die verzeihen mir?",
+  "Ich hoffe es. Ich werde es versuchen.",
+  "Gut, dann lass uns das in Ordnung bringen.",
+  "Was hättet ihr an Mias Stelle gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "traurig",
+  "neutral",
+  "traurig",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "peinliche Videos",
+  "schützen",
+  "verstehen",
+  "wütend",
+  "entschuldigen",
+  "Fehler"
+ ],
+ "hashtags": [
+  "#geheimnis",
+  "#freunde",
+  "#peinlich",
+  "#mia",
+  "#nex",
+  "#robin"
+ ],
+ "titel": "Mias peinliche Mission",
+ "stimmung": "emotional",
+ "beschreibung": "Mia findet einen USB-Stick mit peinlichen Videos ihrer Freunde. Doch am Ende stellt sich heraus, dass sie die Videos selbst gedreht hat, um sie zu schützen.",
+ "pruef_fehler": [],
+ "woerter": 232,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Mia findet einen geheimnisvollen USB-Stick in ihrem Schließfach, der scheinbar Videos von ihren Freunden zeigt, die sie in peinliche Situationen bringen – doch am Ende stellt sich heraus, dass die Videos von ihr selbst stammen.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Mia hat die Videos selbst gedreht, um ihre Freunde vor peinlichen Social-Media-Posts zu schützen und sie zu sensibilisieren.\nMOTIVE: Nex – will die Wahrheit herausfinden und ihre Freunde beschützen. Mia – will ihre Freunde schützen, aber wird als Täterin verdächtigt. Robin – will helfen, macht aber alles schlimmer.\nHOOK: \"Mia, dein Schließfach ist voller Geheimnisse!\"\nKONFLIKT: Nex will herausfinden, wer die Videos gedreht hat, Mia will ihre Freunde beschützen, Robin will helfen, aber macht alles schlimmer.\nHINWEISE: 1. Mia sagt: \"Ich habe nur versucht, sie zu schützen.\" 2. Robin bemerkt: \"Die Videos sind alle von deinem Handy aus hochgeladen worden.\"\nFALSCHE_FAEHRTE: Robin wird verdächtigt, weil er neugierig und tollpatschig ist.\nESKALATION: Die Videos werden in der Schule geteilt, die Freunde sind wütend, und Mia wird als Täterin geoutet.\nWENDUNG: Mia gesteht, dass sie die Videos selbst gedreht hat, um ihre Freunde zu schützen.\nAUFLOESUNG: Mia erklärt: \"Ich wollte nur, dass sie verstehen, wie peinlich ihre Posts für andere sein können.\"\nENDE: Die Freunde sind zuerst sauer, aber verstehen schließlich Mias Absicht.\nSTIMMUNG: emotional|spannung\nORTE: schulhof|klassenzimmer",
+ "id": "042ba90ac7",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.76,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Ich wollte, dass sie aufhören, peinliche Sachen online zu stellen.",
+     "kriterium": "motiv",
+     "problem": "Mias Motiv ist nicht klar genug und könnte besser erklärt werden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Einen Fehler? Mia, die ganzen Jungs lachen über Robin!",
+     "kriterium": "dialog",
+     "problem": "Nex' Dialog wirkt etwas übertrieben und passt nicht zu seinem Charakter.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Jetzt sind alle sauer auf dich. Das ist doch schlimmer!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Mia und den anderen Charakteren könnte besser ausgebaut werden.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Plan, ihre Mitschüler davon abzuhalten, peinliche Posts zu machen, ist nach hinten losgegangen und hat sie in Schwierigkeiten gebracht.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Sie wollte ihre Mitschüler dazu bringen, über die Auswirkungen ihrer peinlichen Posts nachzudenken.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia versucht, ihre Mitschüler davon abzuhalten, peinliche Posts zu machen, indem sie heimlich Videos von ihnen aufnimmt und im Schließfach versteckt. Als die Videos entdeckt werden, gerät Mia in Schwierigkeiten und muss sich mit Nex und Robin auseinandersetzen.",
+   "anweisungen": [
+    "Erkläre Mias Motiv klarer und detaillierter.",
+    "Passe Nex' Dialog an, um besser zu seinem Charakter zu passen.",
+    "Baue den Konflikt zwischen Mia und den anderen Charakteren weiter aus, um die Geschichte packender zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 298.6
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Videos von Robin beim Tanzen wie'n Pinguin?",
+     "kriterium": "dialog",
+     "problem": "Der Vergleich ist unpassend und wirkt aufgesetzt. 'Wie'n Pinguin' ist übertrieben und wenig witzig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Das willst du wissen?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unnötig und wirkt aufgesetzt. Nex' Reaktion ist zu abrupt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Ich wollte, dass sie verstehen, wie peinlich",
+     "kriterium": "logik",
+     "problem": "Mias Logik ist nicht nachvollziehbar. Das Veröffentlichen peinlicher Videos als Mittel, um jemanden davon abzuhalten, peinliche Dinge zu tun, ist widersprüchlich.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Das ist ja krank!",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion von Nex ist übertrieben und unrealistisch für die Situation. Der Ausdruck ist zu stark.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Hilfe? Das nennst du Hilfe?",
+     "kriterium": "dialog",
+     "problem": "Die Wiederholung und die rhetorische Frage sind unnötig und machen den Dialog holprig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Ich dachte, sie würden es verstehen",
+     "kriterium": "figuren",
+     "problem": "Mia wiederholt ihre Rechtfertigung immer wieder, ohne dass sich ihre Denkweise ändert. Das macht sie eindimensional.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Ich weiß. Aber ich dachte, es wäre das Richtige.",
+     "kriterium": "ende",
+     "problem": "Die Aussage ist schwach und bietet keine echte Reflexion oder Einsicht. Das Ende ist unbefriedigend.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat heimlich Videos von Robin hochgeladen, die ihn beim Tanzen zeigen, und die Videos werden in der Schule verbreitet.",
+    "wer_ist_verantwortlich": "Mia hat die Videos gedreht und hochgeladen.",
+    "motiv": "Mia wollte Robin davon abhalten, peinliche Dinge online zu stellen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat Mia gedacht, dass das Veröffentlichen von Robins Videos ihn davon abhalten würde, peinliche Dinge online zu stellen?",
+     "Warum sind Lena und andere Schüler betroffen?"
+    ]
+   },
+   "zusammenfassung": "Mia hat heimlich Videos von Robin hochgeladen, die ihn beim Tanzen zeigen, in der Hoffnung, ihn dazu zu bringen, peinliche Online-Posts zu unterlassen. Nex und Robin sind wütend, und die ganze Schule macht sich lustig. Mia gesteht, dass sie es getan hat, um Robin zu helfen, aber ihre Aktion hat die Situation nur verschlimmert, und die Gruppe versucht, die Situation zu erklären.",
+   "anweisungen": [
+    "Zeile 11: Mias Motiv muss glaubwürdiger erklärt werden. Warum dachte sie, dass das Veröffentlichen von Videos helfen würde? Zeige, dass sie verzweifelt war und einen Fehler gemacht hat.",
+    "Zeile 15: Ersetze 'Das ist ja krank!' durch eine realistischere Reaktion von Nex, z.B. 'Mia, das ist echt daneben!'",
+    "Zeile 24: Lass Mia eine echte Einsicht zeigen. Zum Beispiel: 'Ich habe nicht nachgedacht und nur versucht, Robin zu beschützen. Aber ich habe alles nur schlimmer gemacht.'",
+    "Zeile 28: Schreibe das Ende um, damit Mia eine konkrete Entscheidung trifft, wie sie die Situation verbessern will. Zum Beispiel: 'Ich werde mich bei Robin entschuldigen und versuchen, die Videos entfernen zu lassen.'",
+    "Zeile 2: Überarbeite den Vergleich 'wie'n Pinguin'. Finde einen passenderen und witzigeren Vergleich.",
+    "Füge eine Szene hinzu, in der Mia ihre Beweggründe genauer erklärt, bevor sie die Videos hochlädt. Das würde ihre Handlungen besser nachvollziehbar machen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 541.9
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.76,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia, dein Schließfach ist voller Geheimnisse!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Robin, du hast letzte Woche dieses Video von Lena beim Mittagsschlaf hochgeladen. Sie war so wütend.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia Robin die Schuld gibt, wenn sie selbst die Videos hochgeladen hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Was machen wir jetzt?",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet mit einer offenen Frage, was das Ende unzufriedenstellend macht.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat heimlich Videos von Robin gemacht und hochgeladen.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Sie wollte Robin und anderen zeigen, wie es sich anfühlt, Opfer von peinlichen Posts zu werden.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Mia hat heimlich Videos von Robin gemacht und hochgeladen, um ihm und anderen zu zeigen, wie es sich anfühlt, wenn man Opfer von peinlichen Posts wird. Nex und Robin sind sauer auf Mia, aber sie will es wiedergutmachen.",
+   "anweisungen": [
+    "Zeile 1: Fügen Sie eine Spannung oder ein Interesse hinzu, um die Aufmerksamkeit der Zuschauer zu erregen.",
+    "Zeile 10: Klären Sie auf, warum Mia Robin die Schuld gibt, wenn sie selbst die Videos hochgeladen hat.",
+    "Zeile 18: Fügen Sie eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um die Geschichte zu beenden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 302.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.29,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "wie'n tollpatschiger Bär?",
+     "Kriterium": "dialog",
+     "Problem": "Der Vergleich ist klischeehaft und unpassend für ein junges Publikum. Es wirkt albern.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Die sind überall in der Schule!",
+     "Kriterium": "logik",
+     "Problem": "Das ist eine Übertreibung, die nicht glaubwürdig ist. Es ist unwahrscheinlich, dass Videos von Robin in der ganzen Schule kursieren.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Robin, du hast letzte Woche...",
+     "Kriterium": "konflikt",
+     "Problem": "Die Enthüllung von Lenas Video wirkt aufgesetzt und dient nur dazu, Mias Handlung zu rechtfertigen. Es lenkt vom eigentlichen Problem ab.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich dachte, wenn ich euch zeige...",
+     "Kriterium": "figuren",
+     "Problem": "Mias Plan ist unrealistisch und naiv. Es ist unwahrscheinlich, dass heimliches Filmen und Hochladen von Videos das Verhalten anderer ändern würde.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich habe nicht nachgedacht.",
+     "Kriterium": "figuren",
+     "Problem": "Diese Aussage ist eine billige Ausrede und vermindert Mias Verantwortung. Sie hätte ihre Handlungen vorher überdenken müssen.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Meinst du, die verzeihen mir?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage wirkt unaufrichtig und wenig emotional. Mia sollte mehr Reue zeigen.",
+     "Schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat heimlich Videos von Robin beim Breakdance gedreht und hochgeladen, was zu einem Konflikt führt.",
+    "wer_ist_verantwortlich": "Mia hat die Videos gedreht und hochgeladen. Robin hat ein Video von Lena hochgeladen.",
+    "motiv": "Mia wollte Robin davon abhalten, peinliche Videos von anderen hochzuladen, indem sie ihm zeigt, wie es sich anfühlt.",
+    "wendung": "Die Videos wurden von Mias Handy hochgeladen, was eine Überraschung ist.",
+    "offene_fragen": [
+     "Warum hat Mia die Videos nicht gelöscht, nachdem sie sie hochgeladen hat?",
+     "Warum hat Lena so wütend reagiert, nachdem Robin das Video hochgeladen hat?"
+    ]
+   },
+   "zusammenfassung": "Ein Video über peinliche Breakdance-Aufnahmen von Robin sorgt für Aufruhr in der Schule. Mia gesteht, die Videos heimlich gedreht zu haben, um Robin dazu zu bringen, keine peinlichen Videos mehr von anderen hochzuladen. Am Ende entschuldigt sich Mia und versucht, die Situation zu kitten.",
+   "anweisungen": [
+    "Zeile 2: Ersetze den Vergleich 'wie'n tollpatschiger Bär?' durch eine präzisere und witzigere Beschreibung von Robins Breakdance-Fähigkeiten.",
+    "Zeile 5: Reduziere die Aussage 'Die sind überall in der Schule!' auf eine glaubwürdigere Anzahl von Orten, an denen die Videos zu finden sind.",
+    "Zeile 11-13: Überdenke die Enthüllung von Lenas Video. Es wirkt aufgesetzt und lenkt vom Hauptkonflikt ab. Vielleicht kann Mia stattdessen eine andere, weniger dramatische Konsequenz von Robins Verhalten hervorheben.",
+    "Zeile 13: Mias Plan muss glaubwürdiger sein. Vielleicht könnte sie Robin direkt ansprechen oder eine andere, konstruktivere Lösung finden.",
+    "Zeile 17: Lass Mia eine ehrlichere und nachdenklichere Entschuldigung formulieren, die ihre Reue und ihr Verständnis für die Situation zeigt.",
+    "Zeile 20: Lass Robin eine stärkere Reaktion zeigen, als nur zu fragen, ob er verziehen wird. Er könnte seine eigene Schuld anerkennen oder eine Lösung vorschlagen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 519.4
+  }
+ ],
+ "dauer_s": 1460.6,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 167.2,
+  "plan_s": 301.3,
+  "dialog_s": 400.8,
+  "lektorat_s": 335.1,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 760.3,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 5.5,
+   "figuren": 5.0,
+   "konflikt": 5.5,
+   "dialog": 5.5,
+   "wendung": 4.5,
+   "ende": 4.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.02,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.76,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mia, dein Schließfach ist voller Geheimnisse!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Robin, du hast letzte Woche dieses Video von Lena beim Mittagsschlaf hochgeladen. Sie war so wütend.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Mia Robin die Schuld gibt, wenn sie selbst die Videos hochgeladen hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Was machen wir jetzt?",
+      "kriterium": "ende",
+      "problem": "Die Geschichte endet mit einer offenen Frage, was das Ende unzufriedenstellend macht.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat heimlich Videos von Robin gemacht und hochgeladen.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Sie wollte Robin und anderen zeigen, wie es sich anfühlt, Opfer von peinlichen Posts zu werden.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Mia hat heimlich Videos von Robin gemacht und hochgeladen, um ihm und anderen zu zeigen, wie es sich anfühlt, wenn man Opfer von peinlichen Posts wird. Nex und Robin sind sauer auf Mia, aber sie will es wiedergutmachen.",
+    "anweisungen": [
+     "Zeile 1: Fügen Sie eine Spannung oder ein Interesse hinzu, um die Aufmerksamkeit der Zuschauer zu erregen.",
+     "Zeile 10: Klären Sie auf, warum Mia Robin die Schuld gibt, wenn sie selbst die Videos hochgeladen hat.",
+     "Zeile 18: Fügen Sie eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um die Geschichte zu beenden."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 302.6
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 5.29,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "wie'n tollpatschiger Bär?",
+      "Kriterium": "dialog",
+      "Problem": "Der Vergleich ist klischeehaft und unpassend für ein junges Publikum. Es wirkt albern.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Die sind überall in der Schule!",
+      "Kriterium": "logik",
+      "Problem": "Das ist eine Übertreibung, die nicht glaubwürdig ist. Es ist unwahrscheinlich, dass Videos von Robin in der ganzen Schule kursieren.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Robin, du hast letzte Woche...",
+      "Kriterium": "konflikt",
+      "Problem": "Die Enthüllung von Lenas Video wirkt aufgesetzt und dient nur dazu, Mias Handlung zu rechtfertigen. Es lenkt vom eigentlichen Problem ab.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich dachte, wenn ich euch zeige...",
+      "Kriterium": "figuren",
+      "Problem": "Mias Plan ist unrealistisch und naiv. Es ist unwahrscheinlich, dass heimliches Filmen und Hochladen von Videos das Verhalten anderer ändern würde.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich habe nicht nachgedacht.",
+      "Kriterium": "figuren",
+      "Problem": "Diese Aussage ist eine billige Ausrede und vermindert Mias Verantwortung. Sie hätte ihre Handlungen vorher überdenken müssen.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Meinst du, die verzeihen mir?",
+      "Kriterium": "dialog",
+      "Problem": "Die Frage wirkt unaufrichtig und wenig emotional. Mia sollte mehr Reue zeigen.",
+      "Schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat heimlich Videos von Robin beim Breakdance gedreht und hochgeladen, was zu einem Konflikt führt.",
+     "wer_ist_verantwortlich": "Mia hat die Videos gedreht und hochgeladen. Robin hat ein Video von Lena hochgeladen.",
+     "motiv": "Mia wollte Robin davon abhalten, peinliche Videos von anderen hochzuladen, indem sie ihm zeigt, wie es sich anfühlt.",
+     "wendung": "Die Videos wurden von Mias Handy hochgeladen, was eine Überraschung ist.",
+     "offene_fragen": [
+      "Warum hat Mia die Videos nicht gelöscht, nachdem sie sie hochgeladen hat?",
+      "Warum hat Lena so wütend reagiert, nachdem Robin das Video hochgeladen hat?"
+     ]
+    },
+    "zusammenfassung": "Ein Video über peinliche Breakdance-Aufnahmen von Robin sorgt für Aufruhr in der Schule. Mia gesteht, die Videos heimlich gedreht zu haben, um Robin dazu zu bringen, keine peinlichen Videos mehr von anderen hochzuladen. Am Ende entschuldigt sich Mia und versucht, die Situation zu kitten.",
+    "anweisungen": [
+     "Zeile 2: Ersetze den Vergleich 'wie'n tollpatschiger Bär?' durch eine präzisere und witzigere Beschreibung von Robins Breakdance-Fähigkeiten.",
+     "Zeile 5: Reduziere die Aussage 'Die sind überall in der Schule!' auf eine glaubwürdigere Anzahl von Orten, an denen die Videos zu finden sind.",
+     "Zeile 11-13: Überdenke die Enthüllung von Lenas Video. Es wirkt aufgesetzt und lenkt vom Hauptkonflikt ab. Vielleicht kann Mia stattdessen eine andere, weniger dramatische Konsequenz von Robins Verhalten hervorheben.",
+     "Zeile 13: Mias Plan muss glaubwürdiger sein. Vielleicht könnte sie Robin direkt ansprechen oder eine andere, konstruktivere Lösung finden.",
+     "Zeile 17: Lass Mia eine ehrlichere und nachdenklichere Entschuldigung formulieren, die ihre Reue und ihr Verständnis für die Situation zeigt.",
+     "Zeile 20: Lass Robin eine stärkere Reaktion zeigen, als nur zu fragen, ob er verziehen wird. Er könnte seine eigene Schuld anerkennen oder eine Lösung vorschlagen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 519.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.76",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.29"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mia, dein Schließfach ist voller Geheimnisse!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Robin, du hast letzte Woche dieses Video von Lena beim Mittagsschlaf hochgeladen. Sie war so wütend.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Mia Robin die Schuld gibt, wenn sie selbst die Videos hochgeladen hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Was machen wir jetzt?",
+    "kriterium": "ende",
+    "problem": "Die Geschichte endet mit einer offenen Frage, was das Ende unzufriedenstellend macht.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "wie'n tollpatschiger Bär?",
+    "Kriterium": "dialog",
+    "Problem": "Der Vergleich ist klischeehaft und unpassend für ein junges Publikum. Es wirkt albern.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Die sind überall in der Schule!",
+    "Kriterium": "logik",
+    "Problem": "Das ist eine Übertreibung, die nicht glaubwürdig ist. Es ist unwahrscheinlich, dass Videos von Robin in der ganzen Schule kursieren.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Robin, du hast letzte Woche...",
+    "Kriterium": "konflikt",
+    "Problem": "Die Enthüllung von Lenas Video wirkt aufgesetzt und dient nur dazu, Mias Handlung zu rechtfertigen. Es lenkt vom eigentlichen Problem ab.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich dachte, wenn ich euch zeige...",
+    "Kriterium": "figuren",
+    "Problem": "Mias Plan ist unrealistisch und naiv. Es ist unwahrscheinlich, dass heimliches Filmen und Hochladen von Videos das Verhalten anderer ändern würde.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich habe nicht nachgedacht.",
+    "Kriterium": "figuren",
+    "Problem": "Diese Aussage ist eine billige Ausrede und vermindert Mias Verantwortung. Sie hätte ihre Handlungen vorher überdenken müssen.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Meinst du, die verzeihen mir?",
+    "Kriterium": "dialog",
+    "Problem": "Die Frage wirkt unaufrichtig und wenig emotional. Mia sollte mehr Reue zeigen.",
+    "Schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia hat heimlich Videos von Robin beim Breakdance gedreht und hochgeladen, was zu einem Konflikt führt.",
+   "wer_ist_verantwortlich": "Mia hat die Videos gedreht und hochgeladen. Robin hat ein Video von Lena hochgeladen.",
+   "motiv": "Mia wollte Robin davon abhalten, peinliche Videos von anderen hochzuladen, indem sie ihm zeigt, wie es sich anfühlt.",
+   "wendung": "Die Videos wurden von Mias Handy hochgeladen, was eine Überraschung ist.",
+   "offene_fragen": [
+    "Warum hat Mia die Videos nicht gelöscht, nachdem sie sie hochgeladen hat?",
+    "Warum hat Lena so wütend reagiert, nachdem Robin das Video hochgeladen hat?"
+   ]
+  },
+  "zusammenfassung": "Ein Video über peinliche Breakdance-Aufnahmen von Robin sorgt für Aufruhr in der Schule. Mia gesteht, die Videos heimlich gedreht zu haben, um Robin dazu zu bringen, keine peinlichen Videos mehr von anderen hochzuladen. Am Ende entschuldigt sich Mia und versucht, die Situation zu kitten.",
+  "anweisungen": [
+   "Zeile 1: Fügen Sie eine Spannung oder ein Interesse hinzu, um die Aufmerksamkeit der Zuschauer zu erregen.",
+   "Zeile 10: Klären Sie auf, warum Mia Robin die Schuld gibt, wenn sie selbst die Videos hochgeladen hat.",
+   "Zeile 18: Fügen Sie eine Pointe oder eine Entscheidung hinzu, die nachwirkt, um die Geschichte zu beenden.",
+   "Zeile 2: Ersetze den Vergleich 'wie'n tollpatschiger Bär?' durch eine präzisere und witzigere Beschreibung von Robins Breakdance-Fähigkeiten.",
+   "Zeile 5: Reduziere die Aussage 'Die sind überall in der Schule!' auf eine glaubwürdigere Anzahl von Orten, an denen die Videos zu finden sind.",
+   "Zeile 11-13: Überdenke die Enthüllung von Lenas Video. Es wirkt aufgesetzt und lenkt vom Hauptkonflikt ab. Vielleicht kann Mia stattdessen eine andere, weniger dramatische Konsequenz von Robins Verhalten hervorheben.",
+   "Zeile 13: Mias Plan muss glaubwürdiger sein. Vielleicht könnte sie Robin direkt ansprechen oder eine andere, konstruktivere Lösung finden.",
+   "Zeile 17: Lass Mia eine ehrlichere und nachdenklichere Entschuldigung formulieren, die ihre Reue und ihr Verständnis für die Situation zeigt.",
+   "Zeile 20: Lass Robin eine stärkere Reaktion zeigen, als nur zu fragen, ob er verziehen wird. Er könnte seine eigene Schuld anerkennen oder eine Lösung vorschlagen."
+  ]
+ },
+ "werkstatt_lauf": "38"
+}

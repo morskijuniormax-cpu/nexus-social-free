@@ -1,0 +1,758 @@
+{
+ "saetze": [
+  "Yo, Nex, check mal, was ich gerade auf dem Schulhof gefunden hab!",
+  "Digga, das ist ja ein dicker Geldbeutel! Wallah, da sind 200 Euro drin!",
+  "Bruder, das ist mein Bruder Geld. Er braucht es dringend.",
+  "Seit wann hat dein Bruder denn so viel Geld, Jonas?",
+  "Was soll das, Kiki? Das geht dich nichts an!",
+  "Alter, ich will nur das Richtige tun. Der Geldbeutel hat den Namen von diesem Mitschüler.",
+  "Der hat nichts damit zu tun! Gib mir das Geld, Nex!",
+  "Nex, ich hab was rausgefunden. Jonas‘ Bruder ist gar nicht in der Stadt.",
+  "Jonas, was läuft hier? Sag die Wahrheit!",
+  "Okay, okay, ich hab’s gestohlen. Aber ich brauchte das Geld!",
+  "Digga, das ist falsch. Wir geben das Geld der Schule zurück.",
+  "Und ich dachte schon, du würdest echt dumm sein, Nex.",
+  "Komm schon, Nex, du kennst mich doch! Ich würde dich nie anlügen.",
+  "Dann beweis es! Ruf deinen Bruder an, damit er das bestätigt.",
+  "Äh, er hat kein Handy. Er ist im Krankenhaus.",
+  "Cringe. Seit wann hat dein Bruder denn Probleme mit den Ohren?",
+  "Halt die Klappe, Kiki! Du verstehst das nicht!",
+  "Bruder, du machst alles nur schlimmer. Sag endlich die Wahrheit!",
+  "Digga, bitte. Es gibt immer eine bessere Lösung als Diebstahl.",
+  "Ja, und jetzt müssen wir das wieder in Ordnung bringen.",
+  "Es tut mir leid, Nex. Ich wollte nicht, dass du in so was reingezogen wirst.",
+  "Huzz, Jonas. Wir kriegen das hin. Aber du musst lernen, dass Lügen keine Lösung sind.",
+  "Was würdet ihr an Nex‘ Stelle tun? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "nex",
+  "jonas",
+  "nex",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "kiki",
+  "nex",
+  "jonas",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "wütend",
+  "neutral",
+  "wütend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "wütend",
+  "wütend",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Geldbeutel",
+  "Diebstahl",
+  "Freundschaft",
+  "Gerechtigkeit",
+  "Lüge",
+  "Konfrontation"
+ ],
+ "hashtags": [
+  "#Geldbeutel",
+  "#Freundschaft",
+  "#Gerechtigkeit",
+  "#Lüge",
+  "#Konfrontation",
+  "#Schulhof",
+  "#Klassenzimmer",
+  "#NEXUS"
+ ],
+ "titel": "Geldbeutel-Drama auf dem Schulhof",
+ "stimmung": "spannung",
+ "beschreibung": "Nex findet einen Geldbeutel mit viel Geld und muss entscheiden, wem er glauben kann. Wer lügt und wer sagt die Wahrheit? Eine spannende Geschichte über Freundschaft und Moral.",
+ "pruef_fehler": [],
+ "woerter": 254,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "jonas"
+ ],
+ "idee": "Max findet auf dem Schulhof einen Geldbeutel mit 200 Euro und dem Namen eines Mitschülers, der bekannt für seine Armut ist – aber sein bester Freund behauptet, das Geld gehöre seinem Bruder.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: Jonas hat den Geldbeutel gestohlen, um sich selbst zu bereichern, und hat ihn auf dem Schulhof verloren. Nex‘ Mitschüler, der als arm bekannt ist, ist unschuldig.\n\nMOTIVE:\n- Nex: Will das Richtige tun und ist loyal, aber wird von Jonas manipuliert.\n- Kiki: Will die Wahrheit herausfinden und durchschaut Jonas‘ Lügen.\n- Jonas: Will das Geld für sich behalten und lügt, um Nex zu täuschen.\n\nHOOK: \"Yo, Nex, check mal, was ich gerade auf dem Schulhof gefunden hab!\"\n\nKONFLIKT: Nex will das Geld dem echten Besitzer zurückgeben, aber Jonas behauptet, es gehöre seinem Bruder, und Nex muss entscheiden, wem er glauben soll. Persönlich steht Nex‘ Loyalität zu Jonas und sein Gerechtigkeitssinn auf dem Spiel.\n\nHINWEISE:\n1. Jonas: \"Mein Bruder braucht das Geld dringend, Alter.\"\n2. Kiki: \"Seit wann hat dein Bruder denn so viel Geld, Jonas?\"\n\nFALSCHE_FAEHRTE: Nex verdächtigt zunächst den Mitschüler, der als arm bekannt ist, weil der Name im Geldbeutel steht.\n\nESKALATION: Jonas wird aggressiv, als Nex Zweifel äußert, und droht, ihre Freundschaft zu beenden, wenn Nex das Geld nicht ihm gibt.\n\nWENDUNG: Kiki findet heraus, dass Jonas‘ Bruder gar nicht in der Stadt ist und konfrontiert Jonas damit.\n\nAUFLOESUNG: Jonas gesteht: \"Okay, okay, ich hab’s gestohlen. Aber ich brauchte das Geld!\"\n\nENDE: Nex entscheidet, das Geld der Schule zu spenden und Jonas klarzumachen, dass Diebstahl keine Lösung ist. Kiki grinst: \"Und ich dachte schon, du würdest echt dumm sein, Nex.\"\n\nSTIMMUNG: spannung\n\nORTE: schulhof, klassenzimmer",
+ "versuch": 1,
+ "dauer_s": 2196.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 345.4,
+  "plan_s": 462.1,
+  "dialog_s": 704.4,
+  "lektorat_s": 454.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "70eed9e167",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 2,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.98,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 11 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 11 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Okay, okay, ich hab’s gestohlen. Aber ich brauchte das Geld!",
+     "kriterium": "motiv",
+     "problem": "Das Motiv von Jonas ist unklar und wird nicht erklärt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Er ist im Krankenhaus.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Jonas' Bruder im Krankenhaus ist und wie das mit dem gestohlenen Geld zusammenhängt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Es tut mir leid, Nex. Ich wollte nicht, dass du in so was reingezogen wirst.",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht wie etwas, das ein 17-jähriger Junge sagen würde.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet einen Geldbeutel und will ihn zurückgeben, Jonas versucht, ihn zu stehlen, und gibt schließlich zu, dass er das Geld gestohlen hat.",
+    "wer_ist_verantwortlich": "Jonas",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "warum wollte Jonas das Geld stehlen?"
+    ],
+    "unklar": "unklar"
+   },
+   "zusammenfassung": "Nex findet einen Geldbeutel mit 200 Euro auf dem Schulhof und will ihn seinem Besitzer zurückgeben. Jonas versucht, den Geldbeutel zu stehlen, indem er behauptet, er gehöre seinem Bruder. Kiki durchschaut Jonas' Lüge und Nex zwingt Jonas, die Wahrheit zu sagen. Jonas gibt zu, dass er das Geld gestohlen hat, und Nex und Kiki helfen ihm, es zurückzugeben.",
+   "anweisungen": [
+    "Erkläre Jonas' Motiv für den Diebstahl klarer.",
+    "Erkläre, warum Jonas' Bruder im Krankenhaus ist und wie das mit dem gestohlenen Geld zusammenhängt.",
+    "Passe den Dialog an, damit er natürlicher klingt und wie etwas klingt, das 17-jährige Jungen sagen würden.",
+    "Füge eine überraschende Wendung ein, um das Ende interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 460.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 1,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.39,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 11 von 21 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+    "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 11 von 21 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "Zitat": "Yo, Nex, check mal, was",
+     "Kriterium": "straffheit",
+     "problem": "Unnötiger, unmoderner Erzähler-Intro. Wir kennen Nex nicht, das ist kein Grund, es zu erklären.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 2,
+     "Zitat": "Digga, das ist ja ein dicker Geldbeutel!",
+     "Kriterium": "dialog",
+     "problem": "Slang wirkt erzwungen und unnatürlich. 'Wallah' passt nicht zum Rest.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Bruder, das ist mein Bruder Geld.",
+     "Kriterium": "dialog",
+     "problem": "Wieder zu viel Slang, wirkt unnatürlich und repetitiv.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Seit wann hat dein Bruder denn so viel Geld, Jonas?",
+     "Kriterium": "figuren",
+     "problem": "Kiki's Kommentar ist zu harsch und unpassend für den Kontext. Sie wirkt hier unnötig aggressiv.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Der hat nichts damit zu tun!",
+     "Kriterium": "konflikt",
+     "problem": "Der Konflikt ist zu schnell und wenig nuanciert. Jonas' Wut wirkt übertrieben.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Komm schon, Nex, du kennst mich doch!",
+     "Kriterium": "dialog",
+     "problem": "Klischeehafter Dialog, der wenig über Jonas' Charakter aussagt.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Äh, er hat kein Handy. Er ist im Krankenhaus.",
+     "Kriterium": "logik",
+     "problem": "Die Ausrede mit dem Krankenhaus ist schwach und unglaubwürdig. Es wirkt wie ein billiger Trick.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Halt die Klappe, Kiki!",
+     "Kriterium": "dialog",
+     "problem": "Aggressiver Dialog, der Kiki's Charakter nicht unterstützt. Wirkt unnötig.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Es tut mir leid, Nex. Ich wollte nicht, dass",
+     "Kriterium": "ende",
+     "problem": "Die Entschuldigung wirkt erzwungen und wenig überzeugend. Es fehlt eine echte Reflexion von Jonas.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet einen Geldbeutel mit 200 Euro, der Jonas’ Bruder angeblich gehört, aber Jonas stiehlt das Geld.",
+    "wer_ist_verantwortlich": "Jonas hat den Diebstahl begangen.",
+    "motiv": "Jonas brauchte das Geld (unklar, wofür).",
+    "wendung": "Kiki enthüllt, dass Jonas’ Bruder nicht in der Stadt ist.",
+    "offene_fragen": [
+     "Wofür brauchte Jonas das Geld?",
+     "Warum ist Jonas’ Bruder im Krankenhaus?",
+     "Warum hat Jonas gelogen, dass sein Bruder das Geld benötigt?"
+    ]
+   },
+   "zusammenfassung": "Nex findet mit einem Erzähler einen Geldbeutel mit 200 Euro auf dem Schulhof. Jonas behauptet, der Geldbeutel gehöre seinem Bruder, doch Kiki enthüllt, dass dieser nicht in der Stadt ist. Jonas gesteht den Diebstahl und Nex will das Geld der Schule zurückgeben, woraufhin Jonas um Gnade bittet und Nex ihm eine Lektion in Ehrlichkeit erteilt.",
+   "anweisungen": [
+    "Zeile 1: Entferne den Erzähler-Intro. Lass Nex und Kiki direkt miteinander sprechen.",
+    "Zeile 2 & 3: Reduziere den Slang deutlich. Lass den Dialog natürlicher und weniger klischeehaft klingen.",
+    "Zeile 4: Formuliere Kiki's Kommentar um, um ihn weniger aggressiv und eher ironisch zu gestalten.",
+    "Zeile 7: Entwickle den Konflikt zwischen Nex und Jonas weiter. Lass Jonas' Wut nachvollziehbarer wirken.",
+    "Zeile 15: Ersetze die Ausrede mit dem Krankenhaus durch eine glaubwürdigere Begründung für Jonas' Lüge. Vielleicht schuldet er jemandem Geld?",
+    "Zeile 21: Lass Jonas eine aufrichtigere Entschuldigung abgeben und zeige, dass er die Konsequenzen seines Handelns versteht.",
+    "Zeile 22: Nex's letzte Zeile ist zu moralisierend. Lass ihn stattdessen eine konkrete Lösung vorschlagen oder Jonas unterstützen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 668.7
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 6.0,
+   "konflikt": 5.5,
+   "dialog": 1.5,
+   "wendung": 4.5,
+   "ende": 5.0,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.68,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 2,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.98,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 11 von 21 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 11 von 21 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Okay, okay, ich hab’s gestohlen. Aber ich brauchte das Geld!",
+      "kriterium": "motiv",
+      "problem": "Das Motiv von Jonas ist unklar und wird nicht erklärt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Er ist im Krankenhaus.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Jonas' Bruder im Krankenhaus ist und wie das mit dem gestohlenen Geld zusammenhängt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Es tut mir leid, Nex. Ich wollte nicht, dass du in so was reingezogen wirst.",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt nicht wie etwas, das ein 17-jähriger Junge sagen würde.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex findet einen Geldbeutel und will ihn zurückgeben, Jonas versucht, ihn zu stehlen, und gibt schließlich zu, dass er das Geld gestohlen hat.",
+     "wer_ist_verantwortlich": "Jonas",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "warum wollte Jonas das Geld stehlen?"
+     ],
+     "unklar": "unklar"
+    },
+    "zusammenfassung": "Nex findet einen Geldbeutel mit 200 Euro auf dem Schulhof und will ihn seinem Besitzer zurückgeben. Jonas versucht, den Geldbeutel zu stehlen, indem er behauptet, er gehöre seinem Bruder. Kiki durchschaut Jonas' Lüge und Nex zwingt Jonas, die Wahrheit zu sagen. Jonas gibt zu, dass er das Geld gestohlen hat, und Nex und Kiki helfen ihm, es zurückzugeben.",
+    "anweisungen": [
+     "Erkläre Jonas' Motiv für den Diebstahl klarer.",
+     "Erkläre, warum Jonas' Bruder im Krankenhaus ist und wie das mit dem gestohlenen Geld zusammenhängt.",
+     "Passe den Dialog an, damit er natürlicher klingt und wie etwas klingt, das 17-jährige Jungen sagen würden.",
+     "Füge eine überraschende Wendung ein, um das Ende interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 460.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 1,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.39,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 11 von 21 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+     "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 11 von 21 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "Zitat": "Yo, Nex, check mal, was",
+      "Kriterium": "straffheit",
+      "problem": "Unnötiger, unmoderner Erzähler-Intro. Wir kennen Nex nicht, das ist kein Grund, es zu erklären.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 2,
+      "Zitat": "Digga, das ist ja ein dicker Geldbeutel!",
+      "Kriterium": "dialog",
+      "problem": "Slang wirkt erzwungen und unnatürlich. 'Wallah' passt nicht zum Rest.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Bruder, das ist mein Bruder Geld.",
+      "Kriterium": "dialog",
+      "problem": "Wieder zu viel Slang, wirkt unnatürlich und repetitiv.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Seit wann hat dein Bruder denn so viel Geld, Jonas?",
+      "Kriterium": "figuren",
+      "problem": "Kiki's Kommentar ist zu harsch und unpassend für den Kontext. Sie wirkt hier unnötig aggressiv.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Der hat nichts damit zu tun!",
+      "Kriterium": "konflikt",
+      "problem": "Der Konflikt ist zu schnell und wenig nuanciert. Jonas' Wut wirkt übertrieben.",
+      "Schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Komm schon, Nex, du kennst mich doch!",
+      "Kriterium": "dialog",
+      "problem": "Klischeehafter Dialog, der wenig über Jonas' Charakter aussagt.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Äh, er hat kein Handy. Er ist im Krankenhaus.",
+      "Kriterium": "logik",
+      "problem": "Die Ausrede mit dem Krankenhaus ist schwach und unglaubwürdig. Es wirkt wie ein billiger Trick.",
+      "Schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Halt die Klappe, Kiki!",
+      "Kriterium": "dialog",
+      "problem": "Aggressiver Dialog, der Kiki's Charakter nicht unterstützt. Wirkt unnötig.",
+      "Schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Es tut mir leid, Nex. Ich wollte nicht, dass",
+      "Kriterium": "ende",
+      "problem": "Die Entschuldigung wirkt erzwungen und wenig überzeugend. Es fehlt eine echte Reflexion von Jonas.",
+      "Schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex findet einen Geldbeutel mit 200 Euro, der Jonas’ Bruder angeblich gehört, aber Jonas stiehlt das Geld.",
+     "wer_ist_verantwortlich": "Jonas hat den Diebstahl begangen.",
+     "motiv": "Jonas brauchte das Geld (unklar, wofür).",
+     "wendung": "Kiki enthüllt, dass Jonas’ Bruder nicht in der Stadt ist.",
+     "offene_fragen": [
+      "Wofür brauchte Jonas das Geld?",
+      "Warum ist Jonas’ Bruder im Krankenhaus?",
+      "Warum hat Jonas gelogen, dass sein Bruder das Geld benötigt?"
+     ]
+    },
+    "zusammenfassung": "Nex findet mit einem Erzähler einen Geldbeutel mit 200 Euro auf dem Schulhof. Jonas behauptet, der Geldbeutel gehöre seinem Bruder, doch Kiki enthüllt, dass dieser nicht in der Stadt ist. Jonas gesteht den Diebstahl und Nex will das Geld der Schule zurückgeben, woraufhin Jonas um Gnade bittet und Nex ihm eine Lektion in Ehrlichkeit erteilt.",
+    "anweisungen": [
+     "Zeile 1: Entferne den Erzähler-Intro. Lass Nex und Kiki direkt miteinander sprechen.",
+     "Zeile 2 & 3: Reduziere den Slang deutlich. Lass den Dialog natürlicher und weniger klischeehaft klingen.",
+     "Zeile 4: Formuliere Kiki's Kommentar um, um ihn weniger aggressiv und eher ironisch zu gestalten.",
+     "Zeile 7: Entwickle den Konflikt zwischen Nex und Jonas weiter. Lass Jonas' Wut nachvollziehbarer wirken.",
+     "Zeile 15: Ersetze die Ausrede mit dem Krankenhaus durch eine glaubwürdigere Begründung für Jonas' Lüge. Vielleicht schuldet er jemandem Geld?",
+     "Zeile 21: Lass Jonas eine aufrichtigere Entschuldigung abgeben und zeige, dass er die Konsequenzen seines Handelns versteht.",
+     "Zeile 22: Nex's letzte Zeile ist zu moralisierend. Lass ihn stattdessen eine konkrete Lösung vorschlagen oder Jonas unterstützen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 668.7
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.98",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.39",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 11 von 21 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 11 von 21 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): „bruder“ 6-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 11 von 21 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 6-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Okay, okay, ich hab’s gestohlen. Aber ich brauchte das Geld!",
+    "kriterium": "motiv",
+    "problem": "Das Motiv von Jonas ist unklar und wird nicht erklärt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Er ist im Krankenhaus.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Jonas' Bruder im Krankenhaus ist und wie das mit dem gestohlenen Geld zusammenhängt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Es tut mir leid, Nex. Ich wollte nicht, dass du in so was reingezogen wirst.",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt nicht wie etwas, das ein 17-jähriger Junge sagen würde.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 1,
+    "Zitat": "Yo, Nex, check mal, was",
+    "Kriterium": "straffheit",
+    "problem": "Unnötiger, unmoderner Erzähler-Intro. Wir kennen Nex nicht, das ist kein Grund, es zu erklären.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, das ist ja ein dicker Geldbeutel!",
+    "Kriterium": "dialog",
+    "problem": "Slang wirkt erzwungen und unnatürlich. 'Wallah' passt nicht zum Rest.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Bruder, das ist mein Bruder Geld.",
+    "Kriterium": "dialog",
+    "problem": "Wieder zu viel Slang, wirkt unnatürlich und repetitiv.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Seit wann hat dein Bruder denn so viel Geld, Jonas?",
+    "Kriterium": "figuren",
+    "problem": "Kiki's Kommentar ist zu harsch und unpassend für den Kontext. Sie wirkt hier unnötig aggressiv.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Der hat nichts damit zu tun!",
+    "Kriterium": "konflikt",
+    "problem": "Der Konflikt ist zu schnell und wenig nuanciert. Jonas' Wut wirkt übertrieben.",
+    "Schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Komm schon, Nex, du kennst mich doch!",
+    "Kriterium": "dialog",
+    "problem": "Klischeehafter Dialog, der wenig über Jonas' Charakter aussagt.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Äh, er hat kein Handy. Er ist im Krankenhaus.",
+    "Kriterium": "logik",
+    "problem": "Die Ausrede mit dem Krankenhaus ist schwach und unglaubwürdig. Es wirkt wie ein billiger Trick.",
+    "Schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Halt die Klappe, Kiki!",
+    "Kriterium": "dialog",
+    "problem": "Aggressiver Dialog, der Kiki's Charakter nicht unterstützt. Wirkt unnötig.",
+    "Schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Es tut mir leid, Nex. Ich wollte nicht, dass",
+    "Kriterium": "ende",
+    "problem": "Die Entschuldigung wirkt erzwungen und wenig überzeugend. Es fehlt eine echte Reflexion von Jonas.",
+    "Schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex findet einen Geldbeutel mit 200 Euro, der Jonas’ Bruder angeblich gehört, aber Jonas stiehlt das Geld.",
+   "wer_ist_verantwortlich": "Jonas hat den Diebstahl begangen.",
+   "motiv": "Jonas brauchte das Geld (unklar, wofür).",
+   "wendung": "Kiki enthüllt, dass Jonas’ Bruder nicht in der Stadt ist.",
+   "offene_fragen": [
+    "Wofür brauchte Jonas das Geld?",
+    "Warum ist Jonas’ Bruder im Krankenhaus?",
+    "Warum hat Jonas gelogen, dass sein Bruder das Geld benötigt?"
+   ]
+  },
+  "zusammenfassung": "Nex findet mit einem Erzähler einen Geldbeutel mit 200 Euro auf dem Schulhof. Jonas behauptet, der Geldbeutel gehöre seinem Bruder, doch Kiki enthüllt, dass dieser nicht in der Stadt ist. Jonas gesteht den Diebstahl und Nex will das Geld der Schule zurückgeben, woraufhin Jonas um Gnade bittet und Nex ihm eine Lektion in Ehrlichkeit erteilt.",
+  "anweisungen": [
+   "Erkläre Jonas' Motiv für den Diebstahl klarer.",
+   "Erkläre, warum Jonas' Bruder im Krankenhaus ist und wie das mit dem gestohlenen Geld zusammenhängt.",
+   "Passe den Dialog an, damit er natürlicher klingt und wie etwas klingt, das 17-jährige Jungen sagen würden.",
+   "Füge eine überraschende Wendung ein, um das Ende interessanter zu gestalten.",
+   "Zeile 1: Entferne den Erzähler-Intro. Lass Nex und Kiki direkt miteinander sprechen.",
+   "Zeile 2 & 3: Reduziere den Slang deutlich. Lass den Dialog natürlicher und weniger klischeehaft klingen.",
+   "Zeile 4: Formuliere Kiki's Kommentar um, um ihn weniger aggressiv und eher ironisch zu gestalten.",
+   "Zeile 7: Entwickle den Konflikt zwischen Nex und Jonas weiter. Lass Jonas' Wut nachvollziehbarer wirken.",
+   "Zeile 15: Ersetze die Ausrede mit dem Krankenhaus durch eine glaubwürdigere Begründung für Jonas' Lüge. Vielleicht schuldet er jemandem Geld?",
+   "Zeile 21: Lass Jonas eine aufrichtigere Entschuldigung abgeben und zeige, dass er die Konsequenzen seines Handelns versteht.",
+   "Zeile 22: Nex's letzte Zeile ist zu moralisierend. Lass ihn stattdessen eine konkrete Lösung vorschlagen oder Jonas unterstützen."
+  ]
+ },
+ "werkstatt_lauf": "38"
+}

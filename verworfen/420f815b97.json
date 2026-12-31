@@ -1,0 +1,609 @@
+{
+ "saetze": [
+  "Max postet plötzlich nur noch mit Jonas – hat er mich ersetzt?",
+  "Kein Stress, Lina. Max hat einfach coolere Sachen vor als mit dir.",
+  "Ja, ja. Aber Max hat echt was Gutes für jemanden getan. Frag ihn selbst.",
+  "Wow, Lina. Das war not necessary.",
+  "Es ist okay, Lina. Hauptsache, du verstehst jetzt, was los ist.",
+  "Lina, es geht nicht um dich. Max wollte einfach helfen.",
+  "Ich mische mich ein? Du bist diejenige, die hier Drama macht!",
+  "Genau. Und du hast sofort das Schlimmste angenommen.",
+  "Ich? Nichts. Ich habe nur die Wahrheit gesagt.",
+  "Eifersüchtig? Das ist albern.",
+  "Entschuldigung angenommen. Aber nur, weil Max es will.",
+  "Danke, Lina. Das bedeutet mir viel.",
+  "Und manchmal ist die Wahrheit viel besser als die Lügen, die wir uns einreden. Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Freundschaft",
+  "Eifersucht",
+  "Spendenaktion",
+  "Geheimnis",
+  "Entschuldigung"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Eifersucht",
+  "#Spendenaktion",
+  "#Geheimnis",
+  "#Entschuldigung",
+  "#Drama",
+  "#Jugend",
+  "#Storytime"
+ ],
+ "titel": "Lina gegen Jonas – Max' Geheimnis",
+ "stimmung": "emotional",
+ "beschreibung": "Lina denkt, Max ersetzt sie mit Jonas, bis sie herausfindet, dass er heimlich eine Spendenaktion organisiert. Ein emotionales Drama über Freundschaft und Missverständnisse.",
+ "pruef_fehler": [
+  "zu kurz: 129 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4",
+  "mia spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 129,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "mia"
+ ],
+ "idee": "Linas bester Freund Max postet plötzlich viel mit einem anderen Typen, und Lina verdächtigt ihn, sie zu ersetzen, bis sie herausfindet, dass Max heimlich für ihn eine Spendenaktion organisiert.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Max organisiert heimlich eine Spendenaktion für Jonas' kranken Bruder. Er hat Lina nichts davon erzählt, weil er sie überraschen wollte und wusste, dass sie selbst gerade mit ihren eigenen Problemen beschäftigt ist.\nMOTIVE: Nex (Lina) – will Max zurückgewinnen, fühlt sich ersetzt; Jonas – weiß von der Spendenaktion, spielt mit, um Lina zu provozieren; Max – will Jonas helfen, ohne Aufmerksamkeit zu erregen.\nHOOK: \"Max postet plötzlich nur noch mit Jonas – hat er mich ersetzt?\"\nKONFLIKT: Lina will Max zurück, Max will Jonas helfen; Lina fühlt sich ausgeschlossen.\nHINWEISE: Jonas: \"Max hat echt was Gutes für jemanden getan.\" Max: \"Das ist eine Überraschung, Lina.\"\nFALSCHE_FAEHRTE: Lina verdächtigt Jonas, Max gegen sie aufzubringen, weil er eifersüchtig auf ihre Freundschaft ist.\nESKALATION: Lina konfrontiert Max, der wird wütend und sagt, sie versteht ihn nicht; Lina postet einen sarkastischen Kommentar über Max und Jonas.\nWENDUNG: Lina entdeckt zufällig einen Flyer für eine Spendenaktion mit Max' Namen und Jonas' Bruder als Empfänger.\nAUFLOESUNG: Max erklärt: \"Ich wollte das für Jonas' Bruder tun, ohne dass es alle wissen. Und ich dachte, du hast gerade genug mit deinen eigenen Sachen zu tun.\"\nENDE: Lina entschuldigt sich bei Max und Jonas und bietet an, die Spendenaktion gemeinsam zu bewerben.\nSTIMMUNG: emotional\nORTE: jugendzimmer, schulhof",
+ "versuch": 1,
+ "dauer_s": 1988.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 133.0,
+  "plan_s": 277.4,
+  "dialog_s": 595.3,
+  "lektorat_s": 593.5,
+  "lektorat_verworfen": true,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "420f815b97",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.37,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu kurz: 129 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4",
+    "mia spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Kein Stress, Lina. Max hat einfach coolere Sachen vor als mit dir.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort ist zu vage und gibt keine klare Information.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Ich mische mich ein? Du bist diejenige, die hier Drama macht!",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Jonas und Lina wird zu schnell eskaliert und nicht ausreichend aufgebaut.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Eifersüchtig? Das ist albern.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Antwort ist zu abwertend und passt nicht zu seinem Charakter als selbstbewusster, aber nicht hinterhältiger Freund.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina ist eifersüchtig auf Jonas' Beziehung zu Max.",
+    "wer_ist_verantwortlich": "Lina",
+    "motiv": "Eifersucht",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Max postet plötzlich nur noch mit Jonas, was Lina eifersüchtig macht. Jonas erklärt, dass Max ihm nur helfen wollte und Lina sich zu sehr in ihre Gedanken verrennt.",
+   "anweisungen": [
+    "In Zeile 2: Jonas sollte eine klare Information geben, warum Max plötzlich nur noch mit ihm postet.",
+    "In Zeile 7: Der Konflikt zwischen Jonas und Lina sollte langsamer aufgebaut werden, um die Geschichte spannender zu gestalten.",
+    "In Zeile 10: Jonas sollte seine Antwort weniger abwertend formulieren, um seinem Charakter treuer zu bleiben."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 266.4
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.17,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu kurz: 129 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4",
+    "mia spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Max postet plötzlich nur noch mit Jonas",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist zu passiv und wenig fesselnd. Es fehlt eine konkrete Situation oder ein spannendes Detail, das den Zuschauer neugierig macht.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 2,
+     "zitat": "Max hat einfach coolere Sachen vor",
+     "kriterium": "figuren",
+     "problem": "Jonas' Aussage wirkt abweisend und wenig einfühlsam. Es fehlt an Empathie und einer Erklärung, warum Max sich anders verhält.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Es ist okay, Lina. Hauptsache, du verstehst jetzt",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt aufgesetzt und unnatürlich. Die Sätze sind zu lang und kompliziert für eine TikTok-Geschichte.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Ich mische mich ein? Du bist diejenige",
+     "kriterium": "konflikt",
+     "problem": "Der Streit zwischen Lina und Jonas ist abrupt und wenig überzeugend. Es fehlt an einer Eskalation und einer klaren Begründung für Jonas' Reaktion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Entschuldigung angenommen. Aber nur, weil Max es will",
+     "kriterium": "figuren",
+     "problem": "Linas Entschuldigung wirkt gezwungen und unaufrichtig. Es fehlt an einer inneren Auseinandersetzung und einer persönlichen Entscheidung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Und manchmal ist die Wahrheit viel besser",
+     "kriterium": "ende",
+     "problem": "Die Moral ist klischeehaft und wenig überraschend. Das Ende bietet keine neue Erkenntnis oder einen bleibenden Eindruck.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina vermutet, dass Max sie durch Jonas ersetzt hat, nachdem er plötzlich öfter mit ihm interagiert hat.",
+    "wer_ist_verantwortlich": "Jonas versucht, die Situation zu erklären und Lina zu beruhigen. Max hat etwas Gutes getan, was zu Linas Eifersucht geführt hat.",
+    "motiv": "Jonas möchte Lina beruhigen und ihr erklären, dass Max' Verhalten nichts mit ihr zu tun hat. Max wollte jemandem helfen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Was genau hat Max für jemanden Gutes getan?",
+     "Wer ist die Person, der Max geholfen hat?",
+     "Warum hat Max plötzlich angefangen, öfter mit Jonas abzuhängen?"
+    ]
+   },
+   "zusammenfassung": "Lina ist eifersüchtig, weil Max plötzlich öfter mit Jonas abhängt und vermeintlich etwas Gutes für jemanden getan hat. Jonas versucht, Lina zu beruhigen und erklärt, dass es nichts mit ihr zu tun habe und Max einfach nur helfen wollte. Am Ende akzeptiert Lina widerwillig Jonas' Entschuldigung und der Erzähler fasst zusammen, dass die Wahrheit besser ist als Lügen.",
+   "anweisungen": [
+    "Zeile 0: Ersetze den passiven Einstieg durch eine konkrete Szene, in der Lina Max' Verhalten entdeckt (z.B. ein Screenshot eines Posts).",
+    "Zeile 2: Lass Jonas einfühlsamer reagieren und erklären, warum Max sich anders verhält (z.B. 'Max hilft gerade einem Freund, der in Schwierigkeiten steckt').",
+    "Zeile 5: Vereinfache den Dialog und vermeide lange, komplizierte Sätze. Lass Jonas direkter und authentischer sprechen.",
+    "Zeile 7: Baue den Konflikt langsam auf und zeige, wie Lina's Eifersucht wächst. Lass Jonas' Reaktion nachvollziehbarer wirken.",
+    "Zeile 11: Lass Lina eine persönliche Entscheidung treffen, um ihre Eifersucht zu überwinden (z.B. 'Ich versuche, es zu akzeptieren, weil ich weiß, dass Max ein guter Mensch ist').",
+    "Zeile 13: Ersetze die klischeehafte Moral durch eine subtile Andeutung oder eine offene Frage, die zum Nachdenken anregt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 448.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 6.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 3.5,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.77,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 5.37,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu kurz: 129 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4",
+     "mia spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "zitat": "Kein Stress, Lina. Max hat einfach coolere Sachen vor als mit dir.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort ist zu vage und gibt keine klare Information.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Ich mische mich ein? Du bist diejenige, die hier Drama macht!",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Jonas und Lina wird zu schnell eskaliert und nicht ausreichend aufgebaut.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Eifersüchtig? Das ist albern.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Antwort ist zu abwertend und passt nicht zu seinem Charakter als selbstbewusster, aber nicht hinterhältiger Freund.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina ist eifersüchtig auf Jonas' Beziehung zu Max.",
+     "wer_ist_verantwortlich": "Lina",
+     "motiv": "Eifersucht",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Max postet plötzlich nur noch mit Jonas, was Lina eifersüchtig macht. Jonas erklärt, dass Max ihm nur helfen wollte und Lina sich zu sehr in ihre Gedanken verrennt.",
+    "anweisungen": [
+     "In Zeile 2: Jonas sollte eine klare Information geben, warum Max plötzlich nur noch mit ihm postet.",
+     "In Zeile 7: Der Konflikt zwischen Jonas und Lina sollte langsamer aufgebaut werden, um die Geschichte spannender zu gestalten.",
+     "In Zeile 10: Jonas sollte seine Antwort weniger abwertend formulieren, um seinem Charakter treuer zu bleiben."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 266.4
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.17,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu kurz: 129 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4",
+     "mia spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Max postet plötzlich nur noch mit Jonas",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist zu passiv und wenig fesselnd. Es fehlt eine konkrete Situation oder ein spannendes Detail, das den Zuschauer neugierig macht.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 2,
+      "zitat": "Max hat einfach coolere Sachen vor",
+      "kriterium": "figuren",
+      "problem": "Jonas' Aussage wirkt abweisend und wenig einfühlsam. Es fehlt an Empathie und einer Erklärung, warum Max sich anders verhält.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Es ist okay, Lina. Hauptsache, du verstehst jetzt",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt aufgesetzt und unnatürlich. Die Sätze sind zu lang und kompliziert für eine TikTok-Geschichte.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Ich mische mich ein? Du bist diejenige",
+      "kriterium": "konflikt",
+      "problem": "Der Streit zwischen Lina und Jonas ist abrupt und wenig überzeugend. Es fehlt an einer Eskalation und einer klaren Begründung für Jonas' Reaktion.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Entschuldigung angenommen. Aber nur, weil Max es will",
+      "kriterium": "figuren",
+      "problem": "Linas Entschuldigung wirkt gezwungen und unaufrichtig. Es fehlt an einer inneren Auseinandersetzung und einer persönlichen Entscheidung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Und manchmal ist die Wahrheit viel besser",
+      "kriterium": "ende",
+      "problem": "Die Moral ist klischeehaft und wenig überraschend. Das Ende bietet keine neue Erkenntnis oder einen bleibenden Eindruck.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina vermutet, dass Max sie durch Jonas ersetzt hat, nachdem er plötzlich öfter mit ihm interagiert hat.",
+     "wer_ist_verantwortlich": "Jonas versucht, die Situation zu erklären und Lina zu beruhigen. Max hat etwas Gutes getan, was zu Linas Eifersucht geführt hat.",
+     "motiv": "Jonas möchte Lina beruhigen und ihr erklären, dass Max' Verhalten nichts mit ihr zu tun hat. Max wollte jemandem helfen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Was genau hat Max für jemanden Gutes getan?",
+      "Wer ist die Person, der Max geholfen hat?",
+      "Warum hat Max plötzlich angefangen, öfter mit Jonas abzuhängen?"
+     ]
+    },
+    "zusammenfassung": "Lina ist eifersüchtig, weil Max plötzlich öfter mit Jonas abhängt und vermeintlich etwas Gutes für jemanden getan hat. Jonas versucht, Lina zu beruhigen und erklärt, dass es nichts mit ihr zu tun habe und Max einfach nur helfen wollte. Am Ende akzeptiert Lina widerwillig Jonas' Entschuldigung und der Erzähler fasst zusammen, dass die Wahrheit besser ist als Lügen.",
+    "anweisungen": [
+     "Zeile 0: Ersetze den passiven Einstieg durch eine konkrete Szene, in der Lina Max' Verhalten entdeckt (z.B. ein Screenshot eines Posts).",
+     "Zeile 2: Lass Jonas einfühlsamer reagieren und erklären, warum Max sich anders verhält (z.B. 'Max hilft gerade einem Freund, der in Schwierigkeiten steckt').",
+     "Zeile 5: Vereinfache den Dialog und vermeide lange, komplizierte Sätze. Lass Jonas direkter und authentischer sprechen.",
+     "Zeile 7: Baue den Konflikt langsam auf und zeige, wie Lina's Eifersucht wächst. Lass Jonas' Reaktion nachvollziehbarer wirken.",
+     "Zeile 11: Lass Lina eine persönliche Entscheidung treffen, um ihre Eifersucht zu überwinden (z.B. 'Ich versuche, es zu akzeptieren, weil ich weiß, dass Max ein guter Mensch ist').",
+     "Zeile 13: Ersetze die klischeehafte Moral durch eine subtile Andeutung oder eine offene Frage, die zum Nachdenken anregt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 448.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.37",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.17",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [
+   "zu kurz: 129 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4",
+   "mia spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 2,
+    "zitat": "Kein Stress, Lina. Max hat einfach coolere Sachen vor als mit dir.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Antwort ist zu vage und gibt keine klare Information.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Ich mische mich ein? Du bist diejenige, die hier Drama macht!",
+    "kriterium": "konflikt",
+    "problem": "Der Konflikt zwischen Jonas und Lina wird zu schnell eskaliert und nicht ausreichend aufgebaut.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Eifersüchtig? Das ist albern.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Antwort ist zu abwertend und passt nicht zu seinem Charakter als selbstbewusster, aber nicht hinterhältiger Freund.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Max postet plötzlich nur noch mit Jonas",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist zu passiv und wenig fesselnd. Es fehlt eine konkrete Situation oder ein spannendes Detail, das den Zuschauer neugierig macht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "zitat": "Max hat einfach coolere Sachen vor",
+    "kriterium": "figuren",
+    "problem": "Jonas' Aussage wirkt abweisend und wenig einfühlsam. Es fehlt an Empathie und einer Erklärung, warum Max sich anders verhält.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Es ist okay, Lina. Hauptsache, du verstehst jetzt",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt aufgesetzt und unnatürlich. Die Sätze sind zu lang und kompliziert für eine TikTok-Geschichte.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Ich mische mich ein? Du bist diejenige",
+    "kriterium": "konflikt",
+    "problem": "Der Streit zwischen Lina und Jonas ist abrupt und wenig überzeugend. Es fehlt an einer Eskalation und einer klaren Begründung für Jonas' Reaktion.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Entschuldigung angenommen. Aber nur, weil Max es will",
+    "kriterium": "figuren",
+    "problem": "Linas Entschuldigung wirkt gezwungen und unaufrichtig. Es fehlt an einer inneren Auseinandersetzung und einer persönlichen Entscheidung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Und manchmal ist die Wahrheit viel besser",
+    "kriterium": "ende",
+    "problem": "Die Moral ist klischeehaft und wenig überraschend. Das Ende bietet keine neue Erkenntnis oder einen bleibenden Eindruck.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Lina vermutet, dass Max sie durch Jonas ersetzt hat, nachdem er plötzlich öfter mit ihm interagiert hat.",
+   "wer_ist_verantwortlich": "Jonas versucht, die Situation zu erklären und Lina zu beruhigen. Max hat etwas Gutes getan, was zu Linas Eifersucht geführt hat.",
+   "motiv": "Jonas möchte Lina beruhigen und ihr erklären, dass Max' Verhalten nichts mit ihr zu tun hat. Max wollte jemandem helfen.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Was genau hat Max für jemanden Gutes getan?",
+    "Wer ist die Person, der Max geholfen hat?",
+    "Warum hat Max plötzlich angefangen, öfter mit Jonas abzuhängen?"
+   ]
+  },
+  "zusammenfassung": "Lina ist eifersüchtig, weil Max plötzlich öfter mit Jonas abhängt und vermeintlich etwas Gutes für jemanden getan hat. Jonas versucht, Lina zu beruhigen und erklärt, dass es nichts mit ihr zu tun habe und Max einfach nur helfen wollte. Am Ende akzeptiert Lina widerwillig Jonas' Entschuldigung und der Erzähler fasst zusammen, dass die Wahrheit besser ist als Lügen.",
+  "anweisungen": [
+   "In Zeile 2: Jonas sollte eine klare Information geben, warum Max plötzlich nur noch mit ihm postet.",
+   "In Zeile 7: Der Konflikt zwischen Jonas und Lina sollte langsamer aufgebaut werden, um die Geschichte spannender zu gestalten.",
+   "In Zeile 10: Jonas sollte seine Antwort weniger abwertend formulieren, um seinem Charakter treuer zu bleiben.",
+   "Zeile 0: Ersetze den passiven Einstieg durch eine konkrete Szene, in der Lina Max' Verhalten entdeckt (z.B. ein Screenshot eines Posts).",
+   "Zeile 2: Lass Jonas einfühlsamer reagieren und erklären, warum Max sich anders verhält (z.B. 'Max hilft gerade einem Freund, der in Schwierigkeiten steckt').",
+   "Zeile 5: Vereinfache den Dialog und vermeide lange, komplizierte Sätze. Lass Jonas direkter und authentischer sprechen.",
+   "Zeile 7: Baue den Konflikt langsam auf und zeige, wie Lina's Eifersucht wächst. Lass Jonas' Reaktion nachvollziehbarer wirken.",
+   "Zeile 11: Lass Lina eine persönliche Entscheidung treffen, um ihre Eifersucht zu überwinden (z.B. 'Ich versuche, es zu akzeptieren, weil ich weiß, dass Max ein guter Mensch ist').",
+   "Zeile 13: Ersetze die klischeehafte Moral durch eine subtile Andeutung oder eine offene Frage, die zum Nachdenken anregt."
+  ]
+ },
+ "werkstatt_lauf": "38"
+}
