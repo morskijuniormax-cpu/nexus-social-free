@@ -1,0 +1,875 @@
+{
+ "saetze": [
+  "Kiki hat im Lotto gewonnen - doch die Wahrheit ist anders.",
+  "Leute, ich hab im Lotto gewonnen. 10.000 Euro!",
+  "Digga, wild! Was hast du damit vor?",
+  "Ich brauche einfach ein bisschen mehr Zeit für mich.",
+  "Es ist nicht so einfach, wie es aussieht.",
+  "Leute, habt ihr gehört? Kiki hat im Lotto gewonnen! Krank, oder?",
+  "Vielleicht hat sie das Geld verspielt.",
+  "Ich wollte nicht, dass jemand erfährt, dass meine Mutter krank ist. Ich habe Angst, dass ihr Mitleid habt.",
+  "Letztes Jahr, als ich Probleme hatte, habt ihr mich anders behandelt.",
+  "Bruder, was soll der Scheiß? Warum lügst du uns an?",
+  "Ich hab nicht gelogen. Ich hab das Geld für die Behandlung meiner Mutter gebraucht.",
+  "Wallah, warum hast du nicht einfach was gesagt?",
+  "Ich hatte Angst, dass ihr mich anders behandelt.",
+  "Kiki, das wäre nie passiert. Wir sind doch Freunde.",
+  "Wir können zusammen was unternehmen, um Geld zu sammeln. Ein Benefiz-Ding oder so.",
+  "Meint ihr das ernst?",
+  "Natürlich! Wir können eine Spendenaktion starten.",
+  "Danke, Leute. Das bedeutet mir viel.",
+  "Aber ich kann nicht zulassen, dass ihr eure Zeit und Energie für mich opfert.",
+  "Digga, das ist nicht deine Entscheidung! Wir sind ein Team!",
+  "Ja, genau! Wir lassen dich nicht allein damit klarkommen.",
+  "Aber was ist mit der Schule und euren eigenen Plänen?",
+  "School kann warten. Deine Mum ist wichtiger.",
+  "Und wir haben doch genug Zeit, alles zu managen.",
+  "Ich weiß nicht, was ich sagen soll.",
+  "Sag einfach \"Danke, ihr seid die Besten\".",
+  "Danke, ihr seid die Besten.",
+  "Würdest du auch lügen, um jemanden zu schützen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "kiki",
+  "lea",
+  "kiki",
+  "kiki",
+  "lea",
+  "lea",
+  "kiki",
+  "kiki",
+  "nex",
+  "kiki",
+  "nex",
+  "kiki",
+  "lea",
+  "nex",
+  "kiki",
+  "lea",
+  "kiki",
+  "kiki",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "lea",
+  "kiki",
+  "nex",
+  "kiki",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus",
+  "hochhaus"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "traurig",
+  "wütend",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "traurig",
+  "wütend",
+  "aufgeregt",
+  "nervoes",
+  "wütend",
+  "aufgeregt",
+  "traurig",
+  "wütend",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Lüge",
+  "Freundschaft",
+  "Lottogewinn",
+  "Krankheit",
+  "Mutter",
+  "Unterstützung",
+  "Geheimnis",
+  "Spendenaktion"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Lüge",
+  "#Unterstützung",
+  "#Kiki",
+  "#NEX",
+  "#Lea",
+  "#NEXUS"
+ ],
+ "titel": "Kikis Lottogewinn - die Wahrheit",
+ "stimmung": "emotional",
+ "beschreibung": "Kiki behauptet, im Lotto gewonnen zu haben, doch die Wahrheit ist anders. Eine emotionale Geschichte über Freundschaft und Unterstützung.",
+ "pruef_fehler": [],
+ "woerter": 258,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "lea"
+ ],
+ "idee": "Linas beste Freundin Kiki behauptet, sie habe im Lotto gewonnen, aber als Lina herausfindet, dass Kiki eigentlich heimlich Babysittingsjobs annimmt, um ihrer kranken Mutter zu helfen, versteht Lina, warum Kiki gelogen hat.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: Kiki hat nicht im Lotto gewonnen, sondern nimmt heimlich Babysittingsjobs an, um die Behandlung ihrer kranken Mutter zu bezahlen.\n\nMOTIVE:\n- Kiki: Will ihre Mutter unterstützen, verheimlicht die Jobs aus Scham.\n- Lina: Will ihrer besten Freundin helfen, verdächtigt sie anfangs der Lüge.\n- Lea: Will die sensationelle Story verbreiten, ohne die Hintergründe zu kennen.\n\nHOOK: \"Kiki, du hast was gemacht?! Das gibt's doch nicht!\"\n\nKONFLIKT: Lina will die Wahrheit über Kikis Lottogewinn wissen, während Kiki ihre Lüge aufrechterhalten muss, um ihre Familie zu schützen.\n\nHINWEISE:\n- Kiki: \"Ich brauche einfach ein bisschen mehr Zeit für mich.\" (Andeutung, dass sie beschäftigt ist)\n- Kiki: \"Es ist nicht so einfach, wie es aussieht.\" (Hinweis, dass die Situation komplizierter ist)\n\nFALSCHE_FAEHRTE: Lina verdächtigt Kiki, das Geld für teure Klamotten auszugeben, weil Kiki plötzlich neue Sachen trägt.\n\nESKALATION: Lea verbreitet das Gerücht, Kiki hätte das Geld verspielt, und die Klasse beginnt, Kiki zu mobben.\n\nWENDUNG: Lina entdeckt zufällig einen Flyer für Babysittingsjobs in Kikis Schulheft.\n\nAUFLOESUNG: Kiki: \"Ich habe gelogen, weil ich nicht wollte, dass jemand erfährt, dass meine Mutter krank ist und ich das Geld für ihre Behandlung brauche.\"\n\nENDE: Lina und Lea entschuldigen sich bei Kiki und bieten an, gemeinsam zu babysitten, um Kiki zu unterstützen.\n\nSTIMMUNG: emotional\n\nORTE: klassenzimmer, hochhaus",
+ "id": "2000dbd39f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.56,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 187 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "zitat": "Was meinst du, Lina?",
+     "kriterium": "dialog",
+     "problem": "Die Frage an Lina ist unklar, da der Kontext fehlt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich habe gelogen, weil ich nicht wollte, dass jemand erfährt, dass meine Mutter krank ist und ich das Geld für ihre Behandlung brauche.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Kiki nicht wollte, dass jemand von der Krankheit ihrer Mutter erfährt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Lina, du hast kein Recht, in meinen Sachen zu wühlen!",
+     "kriterium": "figuren",
+     "problem": "Kikis Reaktion auf Lina erscheint unangemessen, da Lina ihr helfen wollte.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki hat im Lotto gewonnen und lügt über den Grund, warum sie das Geld braucht.",
+    "wer_ist_verantwortlich": "Kiki",
+    "motiv": "Kiki will das Geld für die Behandlung ihrer kranken Mutter verwenden und lügt, um es zu verstecken.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki hat im Lotto gewonnen, aber das Geld braucht sie für die Behandlung ihrer kranken Mutter. Sie lügt, um das Geld zu verstecken, und ihre Freunde finden heraus, dass sie in Schwierigkeiten ist.",
+   "anweisungen": [
+    "Füge mehr Kontext hinzu, um Kikis Frage an Lina in Zeile 3 zu klären.",
+    "Kläre in Zeile 10 auf, warum Kiki nicht wollte, dass jemand von der Krankheit ihrer Mutter erfährt.",
+    "Passe Kikis Reaktion in Zeile 13 an, um ihre Dankbarkeit gegenüber Lina auszudrücken.",
+    "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+    "Arbeite an der Straffheit der Geschichte, um sicherzustellen, dass jede Zeile die Handlung vorantreibt."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 308.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 4
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 4
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [
+    "zu kurz: 187 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was meinst du, Lina?",
+     "Kriterium": "dialog",
+     "problem": "Der Name Lina fällt ohne Vorwarnung. Wer ist Lina?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Leute, habt ihr gehört?",
+     "Kriterium": "straffheit",
+     "problem": "Die Geschichte beginnt mit einem Gerücht, das die Handlung verzögert. Es ist besser, mit Kiki's Aussage zu beginnen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Lea, halt die Klappe.",
+     "Kriterium": "dialog",
+     "problem": "Die Reaktion wirkt übertrieben und unpassend. Es ist ein einfacher Kommentar, der nicht so stark ist.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Lina, du hast kein Recht...",
+     "Kriterium": "logik",
+     "problem": "Warum wühlt Lina in Kiki's Sachen? Das wird nicht erklärt und ist ein unnötiger Konfliktpunkt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Leute, bitte streitet nicht.",
+     "Kriterium": "straffheit",
+     "problem": "Diese Zeile ist eine unnötige Unterbrechung und trägt nichts zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich hatte Angst, dass ihr mich anders behandelt.",
+     "Kriterium": "figuren",
+     "problem": "Kiki's Angst wirkt unbegründet. Ihre Freunde sind bisher positiv auf sie reagiert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Wir können zusammen babysitten und dir helfen.",
+     "Kriterium": "logik",
+     "problem": "Die Lösung ist zu einfach und unrealistisch. Babysitting wird nicht als ausreichende finanzielle Hilfe dargestellt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki gibt vor, im Lotto gewonnen zu haben, und ihre Freunde reagieren darauf.",
+    "wer_ist_verantwortlich": "Kiki hat die Lüge gestartet, Lea hat das Gerücht verbreitet.",
+    "motiv": "Kiki wollte ihre Freunde nicht mit der Krankheit ihrer Mutter belasten und Angst vor Mitleid haben.",
+    "wendung": "Kiki gesteht, dass sie gelogen hat, weil ihre Mutter krank ist und sie das Geld für die Behandlung benötigt.",
+    "offene_fragen": [
+     "Wie genau ist Kiki's Mutter krank?",
+     "Wie viel Geld benötigt Kiki's Mutter für die Behandlung?",
+     "Wie genau werden Lea und die anderen Kiki helfen?"
+    ]
+   },
+   "zusammenfassung": "Kiki gibt vor, im Lotto gewonnen zu haben, um ihre Freunde nicht über die finanzielle Notlage ihrer kranken Mutter zu beunruhigen. Lea verbreitet das Gerücht, woraufhin Kiki sich verteidigt und ihre Lüge enthüllt. Die Freunde bieten Kiki ihre Hilfe an, um die Behandlung ihrer Mutter zu finanzieren.",
+   "anweisungen": [
+    "Zeile 2: Entferne die Zeile. Der Name Lina ist irrelevant und verwirrend.",
+    "Zeile 5: Beginne die Geschichte mit Kiki's Aussage, dass sie im Lotto gewonnen hat.",
+    "Zeile 7: Ändere die Zeile zu einer subtileren Reaktion von Kiki auf Lea's Gerücht.",
+    "Zeile 13: Entferne die Zeile komplett. Die Motivation für Lina's Handlungen ist unklar und lenkt von der Hauptgeschichte ab.",
+    "Zeile 17: Zeige, dass Kiki's Freunde in der Vergangenheit ihr Misstrauen gezeigt haben, um ihre Angst glaubwürdiger zu machen.",
+    "Zeile 20: Ersetze die Lösung mit einer realistischeren Darstellung, wie die Freunde Kiki finanziell unterstützen können (z.B. Spenden sammeln, einen Job suchen)."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 474.0
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 8,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 8,
+    "ende": 7,
+    "straffheit": 6
+   },
+   "gesamt": 6.8,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 8,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 8,
+    "ende": 7,
+    "straffheit": 8
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „im lotto gewonnen“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „im lotto gewonnen“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "zitat": "Leute, ich hab im Lotto gewonnen. 10.000 Euro!",
+     "kriterium": "dialog",
+     "problem": "Zu direkt und unglaubwürdig",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Bruder, was soll der Scheiß? Warum lügst du uns an?",
+     "kriterium": "dialog",
+     "problem": "Zu aggressiv und unhöflich",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Aber was ist mit der Schule und euren eigenen Plänen?",
+     "kriterium": "logik",
+     "problem": "Unlogische Frage, da die Schule und eigenen Pläne nebensächlich sind",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki hat im Lotto gewonnen und braucht das Geld für die Behandlung ihrer kranken Mutter.",
+    "wer_ist_verantwortlich": "Kiki",
+    "motiv": "Angst vor Mitleid und anders behandelt zu werden",
+    "wendung": "Nex und Lea bieten Kiki ihre Hilfe an",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Kiki hat im Lotto gewonnen, aber das Geld braucht sie für die Behandlung ihrer kranken Mutter. Sie lügt ihre Freunde an, um ihr Mitleid zu vermeiden, aber Nex und Lea finden heraus, dass sie in Schwierigkeiten steckt und bieten ihr ihre Hilfe an.",
+   "anweisungen": [
+    "Zeile 2: Kiki sollte ihre Lotto-Gewinn-Meldung weniger direkt und glaubwürdiger gestalten.",
+    "Zeile 10: Nex sollte seine Frage weniger aggressiv und unhöflich formulieren.",
+    "Zeile 22: Kiki sollte ihre Frage anpassen, um die Wichtigkeit der Situation zu betonen.",
+    "Dialoge insgesamt: Mehr Alltags- und weniger Slang-Sprache verwenden, um glaubwürdiger zu sein."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 302.7
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 4
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „im lotto gewonnen“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“"
+    },
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „im lotto gewonnen“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Kiki hat im Lotto gewonnen - doch die Wahrheit ist anders.",
+     "kriterium": "hook",
+     "problem": "Der Erzähler-Intro ist zu allgemein und wenig aufregend. Es verspricht eine Wendung, liefert aber keine Spannung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Ich brauche einfach ein bisschen mehr Zeit für mich.",
+     "kriterium": "dialog",
+     "problem": "Die Aussage ist unpassend und wirkt unmotiviert. Warum braucht sie plötzlich mehr Zeit für sich, nachdem sie angeblich im Lotto gewonnen hat?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Vielleicht hat sie das Geld verspielt.",
+     "kriterium": "dialog",
+     "problem": "Diese Vermutung von Lea wirkt unpassend und unnötig dramatisch, da es keinen Hinweis darauf gibt, dass Kiki überhaupt unvorsichtig mit Geld umgehen würde.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Bruder, was soll der Scheiß? Warum lügst du uns an?",
+     "kriterium": "dialog",
+     "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig. Die Sprache ist zwar jugendlich, aber die Wut kommt abrupt und ohne erkennbaren Grund.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "School kann warten. Deine Mum ist wichtiger.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage ist unrealistisch. Schulische Verpflichtungen sind für 17-Jährige wichtig, und die Freunde sollten nicht einfach so ihre Prioritäten ignorieren.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Und wir haben doch genug Zeit, alles zu managen.",
+     "kriterium": "logik",
+     "problem": "Diese Aussage ist eine unlogische Folge der vorherigen. Wenn die Schule warten kann, ist es unwahrscheinlich, dass sie auch noch genug Zeit haben, eine Spendenaktion zu organisieren.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 26,
+     "Zitat": "Sag einfach 'Danke, ihr seid die Besten'.",
+     "kriterium": "figuren",
+     "problem": "Nex' Anweisung an Kiki wirkt aufgesetzt und wenig authentisch. Es widerspricht Nex' vorheriger Wut und wirkt wie eine billige Lösung für den Konflikt.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Kiki gibt vor, im Lotto gewonnen zu haben, um ihre finanzielle Notlage aufgrund der Krankheit ihrer Mutter zu verbergen.",
+    "wer_ist_verantwortlich": "Kiki",
+    "motiv": "Angst vor Mitleid und die Sorge, anders behandelt zu werden, wenn die Wahrheit über ihre finanzielle Situation und die Krankheit ihrer Mutter bekannt wird.",
+    "wendung": "Die Enthüllung, dass Kiki gelogen hat, um die Krankheit ihrer Mutter zu verbergen, und die darauf folgende Reaktion ihrer Freunde.",
+    "offene_fragen": [
+     "Wie genau ist die Mutter krank?",
+     "Welche 'Probleme' hatte Kiki letztes Jahr, die sie so ängstigen?"
+    ]
+   },
+   "zusammenfassung": "Kiki gibt vor, im Lotto gewonnen zu haben, um ihre Freunde nicht um Hilfe zu bitten, da ihre Mutter krank ist. Als die Wahrheit ans Licht kommt, bieten Nex und Lea an, ihr zu helfen und eine Spendenaktion zu starten. Kiki ist zunächst zögerlich, akzeptiert die Hilfe dann aber dankbar.",
+   "anweisungen": [
+    "Zeile 0: Ersetze den Erzähler-Intro durch eine spannendere Eröffnung, die direkt in die Handlung einzieht (z.B. Kiki prahlt mit dem Gewinn, Lea ist skeptisch).",
+    "Zeile 4: Lösche diese Zeile. Sie ist unnötig und lenkt von der eigentlichen Problematik ab.",
+    "Zeile 7: Entferne Leas Vermutung, dass Kiki das Geld verspielt hat. Es ist unnötig dramatisch und trägt nicht zur Geschichte bei.",
+    "Zeile 10: Reduziere Nex' Reaktion. Er sollte besorgt sein, aber nicht wütend. Formuliere seine Frage nachdenklicher.",
+    "Zeile 23 & 24: Überarbeite diese Zeilen komplett. Die Freunde sollten realistischere Kompromisse finden, die sowohl die Gesundheit der Mutter als auch die schulischen Verpflichtungen berücksichtigen.",
+    "Zeile 26: Entferne Nex' Anweisung an Kiki. Lass Kiki ihre Dankbarkeit auf eigene Faust ausdrücken."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 585.4
+  }
+ ],
+ "dauer_s": 1744.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 136.9,
+  "plan_s": 314.1,
+  "dialog_s": 546.1,
+  "lektorat_s": 491.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 822.1,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 5.5,
+   "figuren": 6.5,
+   "konflikt": 6.5,
+   "dialog": 5.0,
+   "wendung": 7.5,
+   "ende": 6.5,
+   "straffheit": 5.0
+  },
+  "gesamt": 5.94,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 8,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 8,
+     "ende": 7,
+     "straffheit": 6
+    },
+    "gesamt": 6.8,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 8,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 8,
+     "ende": 7,
+     "straffheit": 8
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „im lotto gewonnen“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „im lotto gewonnen“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "zitat": "Leute, ich hab im Lotto gewonnen. 10.000 Euro!",
+      "kriterium": "dialog",
+      "problem": "Zu direkt und unglaubwürdig",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Bruder, was soll der Scheiß? Warum lügst du uns an?",
+      "kriterium": "dialog",
+      "problem": "Zu aggressiv und unhöflich",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Aber was ist mit der Schule und euren eigenen Plänen?",
+      "kriterium": "logik",
+      "problem": "Unlogische Frage, da die Schule und eigenen Pläne nebensächlich sind",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki hat im Lotto gewonnen und braucht das Geld für die Behandlung ihrer kranken Mutter.",
+     "wer_ist_verantwortlich": "Kiki",
+     "motiv": "Angst vor Mitleid und anders behandelt zu werden",
+     "wendung": "Nex und Lea bieten Kiki ihre Hilfe an",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Kiki hat im Lotto gewonnen, aber das Geld braucht sie für die Behandlung ihrer kranken Mutter. Sie lügt ihre Freunde an, um ihr Mitleid zu vermeiden, aber Nex und Lea finden heraus, dass sie in Schwierigkeiten steckt und bieten ihr ihre Hilfe an.",
+    "anweisungen": [
+     "Zeile 2: Kiki sollte ihre Lotto-Gewinn-Meldung weniger direkt und glaubwürdiger gestalten.",
+     "Zeile 10: Nex sollte seine Frage weniger aggressiv und unhöflich formulieren.",
+     "Zeile 22: Kiki sollte ihre Frage anpassen, um die Wichtigkeit der Situation zu betonen.",
+     "Dialoge insgesamt: Mehr Alltags- und weniger Slang-Sprache verwenden, um glaubwürdiger zu sein."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 302.7
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 4
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „im lotto gewonnen“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“"
+     },
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „im lotto gewonnen“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "Zitat": "Kiki hat im Lotto gewonnen - doch die Wahrheit ist anders.",
+      "kriterium": "hook",
+      "problem": "Der Erzähler-Intro ist zu allgemein und wenig aufregend. Es verspricht eine Wendung, liefert aber keine Spannung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Ich brauche einfach ein bisschen mehr Zeit für mich.",
+      "kriterium": "dialog",
+      "problem": "Die Aussage ist unpassend und wirkt unmotiviert. Warum braucht sie plötzlich mehr Zeit für sich, nachdem sie angeblich im Lotto gewonnen hat?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Vielleicht hat sie das Geld verspielt.",
+      "kriterium": "dialog",
+      "problem": "Diese Vermutung von Lea wirkt unpassend und unnötig dramatisch, da es keinen Hinweis darauf gibt, dass Kiki überhaupt unvorsichtig mit Geld umgehen würde.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Bruder, was soll der Scheiß? Warum lügst du uns an?",
+      "kriterium": "dialog",
+      "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig. Die Sprache ist zwar jugendlich, aber die Wut kommt abrupt und ohne erkennbaren Grund.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "School kann warten. Deine Mum ist wichtiger.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage ist unrealistisch. Schulische Verpflichtungen sind für 17-Jährige wichtig, und die Freunde sollten nicht einfach so ihre Prioritäten ignorieren.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "Zitat": "Und wir haben doch genug Zeit, alles zu managen.",
+      "kriterium": "logik",
+      "problem": "Diese Aussage ist eine unlogische Folge der vorherigen. Wenn die Schule warten kann, ist es unwahrscheinlich, dass sie auch noch genug Zeit haben, eine Spendenaktion zu organisieren.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 26,
+      "Zitat": "Sag einfach 'Danke, ihr seid die Besten'.",
+      "kriterium": "figuren",
+      "problem": "Nex' Anweisung an Kiki wirkt aufgesetzt und wenig authentisch. Es widerspricht Nex' vorheriger Wut und wirkt wie eine billige Lösung für den Konflikt.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Kiki gibt vor, im Lotto gewonnen zu haben, um ihre finanzielle Notlage aufgrund der Krankheit ihrer Mutter zu verbergen.",
+     "wer_ist_verantwortlich": "Kiki",
+     "motiv": "Angst vor Mitleid und die Sorge, anders behandelt zu werden, wenn die Wahrheit über ihre finanzielle Situation und die Krankheit ihrer Mutter bekannt wird.",
+     "wendung": "Die Enthüllung, dass Kiki gelogen hat, um die Krankheit ihrer Mutter zu verbergen, und die darauf folgende Reaktion ihrer Freunde.",
+     "offene_fragen": [
+      "Wie genau ist die Mutter krank?",
+      "Welche 'Probleme' hatte Kiki letztes Jahr, die sie so ängstigen?"
+     ]
+    },
+    "zusammenfassung": "Kiki gibt vor, im Lotto gewonnen zu haben, um ihre Freunde nicht um Hilfe zu bitten, da ihre Mutter krank ist. Als die Wahrheit ans Licht kommt, bieten Nex und Lea an, ihr zu helfen und eine Spendenaktion zu starten. Kiki ist zunächst zögerlich, akzeptiert die Hilfe dann aber dankbar.",
+    "anweisungen": [
+     "Zeile 0: Ersetze den Erzähler-Intro durch eine spannendere Eröffnung, die direkt in die Handlung einzieht (z.B. Kiki prahlt mit dem Gewinn, Lea ist skeptisch).",
+     "Zeile 4: Lösche diese Zeile. Sie ist unnötig und lenkt von der eigentlichen Problematik ab.",
+     "Zeile 7: Entferne Leas Vermutung, dass Kiki das Geld verspielt hat. Es ist unnötig dramatisch und trägt nicht zur Geschichte bei.",
+     "Zeile 10: Reduziere Nex' Reaktion. Er sollte besorgt sein, aber nicht wütend. Formuliere seine Frage nachdenklicher.",
+     "Zeile 23 & 24: Überarbeite diese Zeilen komplett. Die Freunde sollten realistischere Kompromisse finden, die sowohl die Gesundheit der Mutter als auch die schulischen Verpflichtungen berücksichtigen.",
+     "Zeile 26: Entferne Nex' Anweisung an Kiki. Lass Kiki ihre Dankbarkeit auf eigene Faust ausdrücken."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 585.4
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.07",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „im lotto gewonnen“",
+   "straffheit −1 (Code-Prüfung): 1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „im lotto gewonnen“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "1 fast gleiche Zeilen, z. B. „Sag einfach \"Danke, ihr seid die Besten\".“ / „Danke, ihr seid die Besten.“"
+   },
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „im lotto gewonnen“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 2,
+    "zitat": "Leute, ich hab im Lotto gewonnen. 10.000 Euro!",
+    "kriterium": "dialog",
+    "problem": "Zu direkt und unglaubwürdig",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Bruder, was soll der Scheiß? Warum lügst du uns an?",
+    "kriterium": "dialog",
+    "problem": "Zu aggressiv und unhöflich",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Aber was ist mit der Schule und euren eigenen Plänen?",
+    "kriterium": "logik",
+    "problem": "Unlogische Frage, da die Schule und eigenen Pläne nebensächlich sind",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "Zitat": "Kiki hat im Lotto gewonnen - doch die Wahrheit ist anders.",
+    "kriterium": "hook",
+    "problem": "Der Erzähler-Intro ist zu allgemein und wenig aufregend. Es verspricht eine Wendung, liefert aber keine Spannung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Ich brauche einfach ein bisschen mehr Zeit für mich.",
+    "kriterium": "dialog",
+    "problem": "Die Aussage ist unpassend und wirkt unmotiviert. Warum braucht sie plötzlich mehr Zeit für sich, nachdem sie angeblich im Lotto gewonnen hat?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Vielleicht hat sie das Geld verspielt.",
+    "kriterium": "dialog",
+    "problem": "Diese Vermutung von Lea wirkt unpassend und unnötig dramatisch, da es keinen Hinweis darauf gibt, dass Kiki überhaupt unvorsichtig mit Geld umgehen würde.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Bruder, was soll der Scheiß? Warum lügst du uns an?",
+    "kriterium": "dialog",
+    "problem": "Nex' Reaktion wirkt übertrieben und wenig glaubwürdig. Die Sprache ist zwar jugendlich, aber die Wut kommt abrupt und ohne erkennbaren Grund.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "School kann warten. Deine Mum ist wichtiger.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage ist unrealistisch. Schulische Verpflichtungen sind für 17-Jährige wichtig, und die Freunde sollten nicht einfach so ihre Prioritäten ignorieren.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "Zitat": "Und wir haben doch genug Zeit, alles zu managen.",
+    "kriterium": "logik",
+    "problem": "Diese Aussage ist eine unlogische Folge der vorherigen. Wenn die Schule warten kann, ist es unwahrscheinlich, dass sie auch noch genug Zeit haben, eine Spendenaktion zu organisieren.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 26,
+    "Zitat": "Sag einfach 'Danke, ihr seid die Besten'.",
+    "kriterium": "figuren",
+    "problem": "Nex' Anweisung an Kiki wirkt aufgesetzt und wenig authentisch. Es widerspricht Nex' vorheriger Wut und wirkt wie eine billige Lösung für den Konflikt.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Kiki gibt vor, im Lotto gewonnen zu haben, um ihre finanzielle Notlage aufgrund der Krankheit ihrer Mutter zu verbergen.",
+   "wer_ist_verantwortlich": "Kiki",
+   "motiv": "Angst vor Mitleid und die Sorge, anders behandelt zu werden, wenn die Wahrheit über ihre finanzielle Situation und die Krankheit ihrer Mutter bekannt wird.",
+   "wendung": "Die Enthüllung, dass Kiki gelogen hat, um die Krankheit ihrer Mutter zu verbergen, und die darauf folgende Reaktion ihrer Freunde.",
+   "offene_fragen": [
+    "Wie genau ist die Mutter krank?",
+    "Welche 'Probleme' hatte Kiki letztes Jahr, die sie so ängstigen?"
+   ]
+  },
+  "zusammenfassung": "Kiki gibt vor, im Lotto gewonnen zu haben, um ihre Freunde nicht um Hilfe zu bitten, da ihre Mutter krank ist. Als die Wahrheit ans Licht kommt, bieten Nex und Lea an, ihr zu helfen und eine Spendenaktion zu starten. Kiki ist zunächst zögerlich, akzeptiert die Hilfe dann aber dankbar.",
+  "anweisungen": [
+   "Zeile 2: Kiki sollte ihre Lotto-Gewinn-Meldung weniger direkt und glaubwürdiger gestalten.",
+   "Zeile 10: Nex sollte seine Frage weniger aggressiv und unhöflich formulieren.",
+   "Zeile 22: Kiki sollte ihre Frage anpassen, um die Wichtigkeit der Situation zu betonen.",
+   "Dialoge insgesamt: Mehr Alltags- und weniger Slang-Sprache verwenden, um glaubwürdiger zu sein.",
+   "Zeile 0: Ersetze den Erzähler-Intro durch eine spannendere Eröffnung, die direkt in die Handlung einzieht (z.B. Kiki prahlt mit dem Gewinn, Lea ist skeptisch).",
+   "Zeile 4: Lösche diese Zeile. Sie ist unnötig und lenkt von der eigentlichen Problematik ab.",
+   "Zeile 7: Entferne Leas Vermutung, dass Kiki das Geld verspielt hat. Es ist unnötig dramatisch und trägt nicht zur Geschichte bei.",
+   "Zeile 10: Reduziere Nex' Reaktion. Er sollte besorgt sein, aber nicht wütend. Formuliere seine Frage nachdenklicher.",
+   "Zeile 23 & 24: Überarbeite diese Zeilen komplett. Die Freunde sollten realistischere Kompromisse finden, die sowohl die Gesundheit der Mutter als auch die schulischen Verpflichtungen berücksichtigen.",
+   "Zeile 26: Entferne Nex' Anweisung an Kiki. Lass Kiki ihre Dankbarkeit auf eigene Faust ausdrücken."
+  ]
+ },
+ "werkstatt_lauf": "39"
+}

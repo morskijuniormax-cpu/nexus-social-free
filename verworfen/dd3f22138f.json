@@ -1,0 +1,666 @@
+{
+ "saetze": [
+  "Mia, deine Notizen sind kein Tagebuch mehr – sie sind Beweismaterial!",
+  "Nex, das ist kein Witz. Meine Notizen waren immer sicher verwahrt.",
+  "Ich war’s nicht, Bruder. Aber wer sonst...",
+  "Du bist die Einzige, die ständig in meinem Zimmer ist.",
+  "Wallah, ich schwöre, ich war das nicht. Mia, beruhig dich.",
+  "Wir finden das raus.",
+  "Lina, weißt du, wer meine Notizen gelesen hat?",
+  "Meine Notizen sind privat! Wer hat sie gelesen?",
+  "Deine Mutter? Warum?",
+  "Ich brauche Hilfe, aber ich will, dass man mich fragt.",
+  "Okay, dann reden wir mit deiner Mutter. Zusammen.",
+  "Vielleicht hast du recht.",
+  "Das ist so ein Verrat! Ich dachte, ich kann dir vertrauen.",
+  "Digga, Lina, das ist richtig scheiße gelaufen.",
+  "Lina, warum hast du nichts gesagt?",
+  "Aber du hast es getan! Du und deine Mutter!",
+  "Und was ist mit meiner Loyalität? Ich dachte, wir sind ein Team.",
+  "Ich kann nicht glauben, dass du das zugelassen hast, Lina.",
+  "Mia, vielleicht solltest du erstmal tief durchatmen.",
+  "Nein, Can, das ist zu viel. Ich fühle mich verraten.",
+  "Und was ist mit mir? Ich bin auch sauer, Lina.",
+  "Hilfe? Indem du meine Privatsphäre verletzt?",
+  "Okay, Leute, wir müssen das klären. Aber nicht so.",
+  "Lina, du musst Mia Zeit geben.",
+  "Vielleicht... vielleicht brauche ich wirklich Hilfe. Aber nicht so.",
+  "Und was würdest du tun, wenn jemand deine Gedanken liest? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "mia",
+  "mia",
+  "mia",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "traurig",
+  "wütend",
+  "wütend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "wütend",
+  "wütend",
+  "neutral",
+  "wütend",
+  "wütend",
+  "traurig",
+  "neutral",
+  "wütend",
+  "wütend",
+  "traurig",
+  "neutral",
+  "neutral",
+  "traurig",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Notizen",
+  "Vertrauen",
+  "Geheimnis",
+  "Mutter",
+  "Hilfe",
+  "Freundschaft",
+  "Wahrheit",
+  "Konfrontation"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Freundschaft",
+  "#Vertrauen",
+  "#Geheimnis",
+  "#Drama",
+  "#Jugend",
+  "#TikTok",
+  "#Storytime"
+ ],
+ "titel": "Wer liest meine Gedanken?",
+ "stimmung": "emotional",
+ "beschreibung": "Mia entdeckt, dass ihre privaten Notizen gelesen wurden. Wer hat sie gelesen und warum? Eine emotionale Geschichte über Vertrauen und Freundschaft.",
+ "pruef_fehler": [],
+ "woerter": 221,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Linas beste Freundin Mia findet heraus, dass Linas Mutter heimlich Mias private Notizen liest, um ihr bei Problemen zu helfen, aber Linas Mutter verrät es aus Versehen, als Mia sie zur Rede stellt.",
+ "kategorie": "Verrat",
+ "plan": "WAHRHEIT: Linas Mutter hat Mias Notizen gelesen, um ihr bei ihren Problemen mit den Eltern zu helfen, weil sie Mias verzweifelte Situation nicht ignorieren konnte.\n\nMOTIVE:\n- Nex: Will Mia unterstützen und Lina zur Rede stellen, verbirgt ihre eigene Neugier auf die Wahrheit.\n- Mia: Will wissen, wer ihre Privatsphäre verletzt hat, verbirgt ihre Angst vor weiteren Konfrontationen mit ihren Eltern.\n- Can: Will den Streit schlichten und die Wahrheit herausfinden, verbirgt seine Sorge um die Freundschaft der beiden.\n\nHOOK: \"Mia, deine Notizen sind kein Tagebuch mehr – sie sind Beweismaterial!\"\n\nKONFLIKT: Mia will wissen, wer ihre privaten Notizen liest, während Lina ihre Mutter schützen will. Persönlich steht die Freundschaft der beiden auf dem Spiel.\n\nHINWEISE:\n- Lina: \"Meine Mutter weiß, wie man mit Problemen umgeht.\"\n- Mia: \"Meine Notizen waren immer an einem sicheren Ort.\"\n\nFALSCHE_FAEHRTE: Zunächst verdächtigt Mia Nex, weil sie oft in Mias Zimmer ist und neugierig ist.\n\nESKALATION: Mia konfrontiert Lina direkt, Lina weicht aus, die Spannung steigt.\n\nWENDUNG: Lina verrät aus Versehen, dass ihre Mutter die Notizen gelesen hat.\n\nAUFLOESUNG: Mia: \"Deine Mutter hat meine Notizen gelesen? Warum?\"\n\nENDE: Mia ist wütend, aber versteht die Motivation von Linas Mutter. Nex schlägt vor, gemeinsam mit Linas Mutter über die Situation zu reden. Mia sagt: \"Vielleicht brauche ich wirklich Hilfe, aber ich will, dass man mich fragt.\"\n\nSTIMMUNG: emotional\n\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1629.1,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 141.6,
+  "plan_s": 330.9,
+  "dialog_s": 462.8,
+  "lektorat_s": 384.4,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "dd3f22138f",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.8,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Du bist die Einzige, die ständig in meinem Zimmer ist.",
+     "kriterium": "logik",
+     "problem": "Nex wird zu schnell beschuldigt, ohne Beweise.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Ich brauche Hilfe, aber ich will, dass man mich fragt.",
+     "kriterium": "dialog",
+     "problem": "Mias Aussagen sind etwas holprig und unnatürlich.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Lina, du musst Mia Zeit geben.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist unklar und es bleibt offen, wie die Situation gelöst wird.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Notizen wurden gelesen und sie fühlt sich von Nex verraten.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Mias Notizen gelesen?",
+     "Warum wurden sie gelesen?"
+    ]
+   },
+   "zusammenfassung": "Mia beschuldigt Nex, ihre privaten Notizen gelesen zu haben. Mia fühlt sich verraten und braucht Hilfe, will aber nicht auf diese Weise unterstützt werden. Nex und Can versuchen, die Situation zu klären.",
+   "anweisungen": [
+    "In Zeile 4: Nex sollte nicht zu schnell beschuldigt werden. Es sollte mehr Beweise geben oder eine andere Person in Betracht gezogen werden.",
+    "In Zeile 10: Mia sollte natürlicher sprechen. Ihre Aussagen sollten überarbeitet werden, um glaubwürdiger zu sein.",
+    "In Zeile 24: Das Ende sollte klarer sein und eine Lösung für den Konflikt bieten.",
+    "Die Identität der Person, die Mias Notizen gelesen hat, sollte frühzeitig geklärt werden, um die Spannung aufrechtzuerhalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 352.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.61,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 5,
+     "Zitat": "Wallah, ich schwöre, ich war das nicht.",
+     "Kriterium": "dialog",
+     "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und unpassend für den Kontext. Es wirkt, als ob der Autor versucht, Slang zu imitieren, was nicht authentisch wirkt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Deine Mutter? Warum?",
+     "Kriterium": "logik",
+     "problem": "Die Frage kommt abrupt und ohne Vorbereitung. Es fehlt eine logische Brücke, die zu dieser Anschuldigung führt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Das ist so ein Verrat! Ich dachte, ich kann dir vertrauen.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist klischeehaft und übertrieben emotional. Es fehlt die Nuance und Subtilität, die eine glaubwürdige Reaktion ausmachen würden.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Digga, Lina, das ist richtig scheiße gelaufen.",
+     "Kriterium": "dialog",
+     "problem": "Wie in Zeile 5 wirkt auch hier die Slang-Verwendung unnatürlich und aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Aber du hast es getan! Du und deine Mutter!",
+     "Kriterium": "konflikt",
+     "problem": "Die Anschuldigung ist platt und ohne Grundlage. Es fehlt die Spannung und das Drama, die einen solchen Konflikt tragen würden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Hilfe? Indem du meine Privatsphäre verletzt?",
+     "Kriterium": "dialog",
+     "problem": "Die Frage ist rhetorisch und wenig zielführend. Sie trägt nicht zur Lösung des Problems bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Vielleicht... vielleicht brauche ich wirklich Hilfe.",
+     "Kriterium": "ende",
+     "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine Auflösung oder Perspektive.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 2,
+     "Zitat": "Mia, das ist kein Witz.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und unnatürlich. Es wirkt wie eine Erklärung statt einer Reaktion.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Notizen wurden gelesen.",
+    "wer_ist_verantwortlich": "Lina, die Mutter einer der Figuren.",
+    "motiv": "unklar",
+    "wendung": "Die Enthüllung, dass Lina die Notizen gelesen hat.",
+    "offene_fragen": [
+     "Warum hat Lina Mias Notizen gelesen?",
+     "Welchen Inhalt enthielten die Notizen, der so vertraulich war, dass er einen Vertrauensbruch darstellt?",
+     "Welche Rolle spielt Lina in der Gruppe oder der Geschichte insgesamt?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt, dass jemand ihre privaten Notizen gelesen hat und beschuldigt Nex. Die Gruppe versucht herauszufinden, wer für den Vertrauensbruch verantwortlich ist, wobei sich herausstellt, dass es Lina, die Mutter einer der Figuren, war. Mia fühlt sich verraten und braucht Hilfe, ist aber unsicher, wie sie diese bekommen soll.",
+   "anweisungen": [
+    "Zeile 5: Ersetze 'Wallah, ich schwöre, ich war das nicht' durch eine natürlichere Reaktion, die Nex's Nervosität zeigt, ohne Slang zu verwenden.",
+    "Zeile 9: Baue eine subtile Andeutung ein, die Mias Verdacht auf Linas Beteiligung begründet. Zeige, dass Mia bereits Hinweise hatte, die sie übersehen hat.",
+    "Zeile 13: Überarbeite den Dialog, um die Emotionen authentischer darzustellen. Vermeide Klischees und übertriebene Formulierungen.",
+    "Zeile 16: Gib der Anschuldigung gegen Lina mehr Gewicht, indem du die Beziehung zwischen Mia und Lina besser ausarbeitest.",
+    "Zeile 25: Gib Mia eine aktivere Rolle im Abschluss. Lasse sie eine Entscheidung treffen oder einen Schritt in Richtung Lösung unternehmen.",
+    "Zeile 26: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Motivation von Lina zu erfahren.",
+    "Gesamt: Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßige Slang-Ausdrücke. Konzentriere dich auf die Entwicklung der Charaktere und die logische Entwicklung der Handlung."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 594.5
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 5.0,
+   "ende": 3.0,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.71,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.8,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 4,
+      "zitat": "Du bist die Einzige, die ständig in meinem Zimmer ist.",
+      "kriterium": "logik",
+      "problem": "Nex wird zu schnell beschuldigt, ohne Beweise.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Ich brauche Hilfe, aber ich will, dass man mich fragt.",
+      "kriterium": "dialog",
+      "problem": "Mias Aussagen sind etwas holprig und unnatürlich.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Lina, du musst Mia Zeit geben.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist unklar und es bleibt offen, wie die Situation gelöst wird.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias Notizen wurden gelesen und sie fühlt sich von Nex verraten.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Mias Notizen gelesen?",
+      "Warum wurden sie gelesen?"
+     ]
+    },
+    "zusammenfassung": "Mia beschuldigt Nex, ihre privaten Notizen gelesen zu haben. Mia fühlt sich verraten und braucht Hilfe, will aber nicht auf diese Weise unterstützt werden. Nex und Can versuchen, die Situation zu klären.",
+    "anweisungen": [
+     "In Zeile 4: Nex sollte nicht zu schnell beschuldigt werden. Es sollte mehr Beweise geben oder eine andere Person in Betracht gezogen werden.",
+     "In Zeile 10: Mia sollte natürlicher sprechen. Ihre Aussagen sollten überarbeitet werden, um glaubwürdiger zu sein.",
+     "In Zeile 24: Das Ende sollte klarer sein und eine Lösung für den Konflikt bieten.",
+     "Die Identität der Person, die Mias Notizen gelesen hat, sollte frühzeitig geklärt werden, um die Spannung aufrechtzuerhalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 352.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.61,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 5,
+      "Zitat": "Wallah, ich schwöre, ich war das nicht.",
+      "Kriterium": "dialog",
+      "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und unpassend für den Kontext. Es wirkt, als ob der Autor versucht, Slang zu imitieren, was nicht authentisch wirkt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Deine Mutter? Warum?",
+      "Kriterium": "logik",
+      "problem": "Die Frage kommt abrupt und ohne Vorbereitung. Es fehlt eine logische Brücke, die zu dieser Anschuldigung führt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Das ist so ein Verrat! Ich dachte, ich kann dir vertrauen.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist klischeehaft und übertrieben emotional. Es fehlt die Nuance und Subtilität, die eine glaubwürdige Reaktion ausmachen würden.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Digga, Lina, das ist richtig scheiße gelaufen.",
+      "Kriterium": "dialog",
+      "problem": "Wie in Zeile 5 wirkt auch hier die Slang-Verwendung unnatürlich und aufgesetzt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Aber du hast es getan! Du und deine Mutter!",
+      "Kriterium": "konflikt",
+      "problem": "Die Anschuldigung ist platt und ohne Grundlage. Es fehlt die Spannung und das Drama, die einen solchen Konflikt tragen würden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Hilfe? Indem du meine Privatsphäre verletzt?",
+      "Kriterium": "dialog",
+      "problem": "Die Frage ist rhetorisch und wenig zielführend. Sie trägt nicht zur Lösung des Problems bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Vielleicht... vielleicht brauche ich wirklich Hilfe.",
+      "Kriterium": "ende",
+      "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine Auflösung oder Perspektive.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 2,
+      "Zitat": "Mia, das ist kein Witz.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und unnatürlich. Es wirkt wie eine Erklärung statt einer Reaktion.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias Notizen wurden gelesen.",
+     "wer_ist_verantwortlich": "Lina, die Mutter einer der Figuren.",
+     "motiv": "unklar",
+     "wendung": "Die Enthüllung, dass Lina die Notizen gelesen hat.",
+     "offene_fragen": [
+      "Warum hat Lina Mias Notizen gelesen?",
+      "Welchen Inhalt enthielten die Notizen, der so vertraulich war, dass er einen Vertrauensbruch darstellt?",
+      "Welche Rolle spielt Lina in der Gruppe oder der Geschichte insgesamt?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt, dass jemand ihre privaten Notizen gelesen hat und beschuldigt Nex. Die Gruppe versucht herauszufinden, wer für den Vertrauensbruch verantwortlich ist, wobei sich herausstellt, dass es Lina, die Mutter einer der Figuren, war. Mia fühlt sich verraten und braucht Hilfe, ist aber unsicher, wie sie diese bekommen soll.",
+    "anweisungen": [
+     "Zeile 5: Ersetze 'Wallah, ich schwöre, ich war das nicht' durch eine natürlichere Reaktion, die Nex's Nervosität zeigt, ohne Slang zu verwenden.",
+     "Zeile 9: Baue eine subtile Andeutung ein, die Mias Verdacht auf Linas Beteiligung begründet. Zeige, dass Mia bereits Hinweise hatte, die sie übersehen hat.",
+     "Zeile 13: Überarbeite den Dialog, um die Emotionen authentischer darzustellen. Vermeide Klischees und übertriebene Formulierungen.",
+     "Zeile 16: Gib der Anschuldigung gegen Lina mehr Gewicht, indem du die Beziehung zwischen Mia und Lina besser ausarbeitest.",
+     "Zeile 25: Gib Mia eine aktivere Rolle im Abschluss. Lasse sie eine Entscheidung treffen oder einen Schritt in Richtung Lösung unternehmen.",
+     "Zeile 26: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Motivation von Lina zu erfahren.",
+     "Gesamt: Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßige Slang-Ausdrücke. Konzentriere dich auf die Entwicklung der Charaktere und die logische Entwicklung der Handlung."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 594.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.8",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.61",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 4,
+    "zitat": "Du bist die Einzige, die ständig in meinem Zimmer ist.",
+    "kriterium": "logik",
+    "problem": "Nex wird zu schnell beschuldigt, ohne Beweise.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Ich brauche Hilfe, aber ich will, dass man mich fragt.",
+    "kriterium": "dialog",
+    "problem": "Mias Aussagen sind etwas holprig und unnatürlich.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Lina, du musst Mia Zeit geben.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist unklar und es bleibt offen, wie die Situation gelöst wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Wallah, ich schwöre, ich war das nicht.",
+    "Kriterium": "dialog",
+    "problem": "Die Verwendung von 'Wallah' wirkt aufgesetzt und unpassend für den Kontext. Es wirkt, als ob der Autor versucht, Slang zu imitieren, was nicht authentisch wirkt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Deine Mutter? Warum?",
+    "Kriterium": "logik",
+    "problem": "Die Frage kommt abrupt und ohne Vorbereitung. Es fehlt eine logische Brücke, die zu dieser Anschuldigung führt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Das ist so ein Verrat! Ich dachte, ich kann dir vertrauen.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist klischeehaft und übertrieben emotional. Es fehlt die Nuance und Subtilität, die eine glaubwürdige Reaktion ausmachen würden.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Digga, Lina, das ist richtig scheiße gelaufen.",
+    "Kriterium": "dialog",
+    "problem": "Wie in Zeile 5 wirkt auch hier die Slang-Verwendung unnatürlich und aufgesetzt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Aber du hast es getan! Du und deine Mutter!",
+    "Kriterium": "konflikt",
+    "problem": "Die Anschuldigung ist platt und ohne Grundlage. Es fehlt die Spannung und das Drama, die einen solchen Konflikt tragen würden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Hilfe? Indem du meine Privatsphäre verletzt?",
+    "Kriterium": "dialog",
+    "problem": "Die Frage ist rhetorisch und wenig zielführend. Sie trägt nicht zur Lösung des Problems bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Vielleicht... vielleicht brauche ich wirklich Hilfe.",
+    "Kriterium": "ende",
+    "problem": "Das Ende ist schwach und unbefriedigend. Es bietet keine Auflösung oder Perspektive.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mias Notizen wurden gelesen.",
+   "wer_ist_verantwortlich": "Lina, die Mutter einer der Figuren.",
+   "motiv": "unklar",
+   "wendung": "Die Enthüllung, dass Lina die Notizen gelesen hat.",
+   "offene_fragen": [
+    "Warum hat Lina Mias Notizen gelesen?",
+    "Welchen Inhalt enthielten die Notizen, der so vertraulich war, dass er einen Vertrauensbruch darstellt?",
+    "Welche Rolle spielt Lina in der Gruppe oder der Geschichte insgesamt?"
+   ]
+  },
+  "zusammenfassung": "Mia entdeckt, dass jemand ihre privaten Notizen gelesen hat und beschuldigt Nex. Die Gruppe versucht herauszufinden, wer für den Vertrauensbruch verantwortlich ist, wobei sich herausstellt, dass es Lina, die Mutter einer der Figuren, war. Mia fühlt sich verraten und braucht Hilfe, ist aber unsicher, wie sie diese bekommen soll.",
+  "anweisungen": [
+   "In Zeile 4: Nex sollte nicht zu schnell beschuldigt werden. Es sollte mehr Beweise geben oder eine andere Person in Betracht gezogen werden.",
+   "In Zeile 10: Mia sollte natürlicher sprechen. Ihre Aussagen sollten überarbeitet werden, um glaubwürdiger zu sein.",
+   "In Zeile 24: Das Ende sollte klarer sein und eine Lösung für den Konflikt bieten.",
+   "Die Identität der Person, die Mias Notizen gelesen hat, sollte frühzeitig geklärt werden, um die Spannung aufrechtzuerhalten.",
+   "Zeile 5: Ersetze 'Wallah, ich schwöre, ich war das nicht' durch eine natürlichere Reaktion, die Nex's Nervosität zeigt, ohne Slang zu verwenden.",
+   "Zeile 9: Baue eine subtile Andeutung ein, die Mias Verdacht auf Linas Beteiligung begründet. Zeige, dass Mia bereits Hinweise hatte, die sie übersehen hat.",
+   "Zeile 13: Überarbeite den Dialog, um die Emotionen authentischer darzustellen. Vermeide Klischees und übertriebene Formulierungen.",
+   "Zeile 16: Gib der Anschuldigung gegen Lina mehr Gewicht, indem du die Beziehung zwischen Mia und Lina besser ausarbeitest.",
+   "Zeile 25: Gib Mia eine aktivere Rolle im Abschluss. Lasse sie eine Entscheidung treffen oder einen Schritt in Richtung Lösung unternehmen.",
+   "Zeile 26: Ersetze das Outro durch einen Cliffhanger, der die Zuschauer dazu anregt, die Motivation von Lina zu erfahren.",
+   "Gesamt: Überprüfe den gesamten Dialog auf Authentizität und vermeide übermäßige Slang-Ausdrücke. Konzentriere dich auf die Entwicklung der Charaktere und die logische Entwicklung der Handlung."
+  ]
+ },
+ "werkstatt_lauf": "39"
+}

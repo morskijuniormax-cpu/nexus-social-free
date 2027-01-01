@@ -1,0 +1,737 @@
+{
+ "saetze": [
+  "Jonas kriegt jede Nacht um Mitternacht eine Nachricht – ohne Absender.",
+  "Digga, wieder so eine mysteriöse Nachricht.",
+  "Alter, wer schickt dir die denn? Das ist doch gruselig!",
+  "Cringe. Irgendwer will dich verarschen.",
+  "Das ist doch nur ein dummer Scherz. Ich ignorier die einfach.",
+  "Aber die Nachrichten hören nicht auf.",
+  "Bruder, die kommen pünktlich um Mitternacht. Das kann kein Zufall sein.",
+  "Ach, lass mich in Ruhe. Ich weiß, was ich tue.",
+  "Warum triffst du dich immer allein mit dir selbst?",
+  "Was? Das bin ich doch gar nicht!",
+  "Jonas trifft sein zukünftiges Ich.",
+  "Ich... ich verstehe nicht.",
+  "Wallah, das war knapp. Aber jetzt weißt du, was passiert.",
+  "Wild. Aber wenigstens hast du’s noch rechtzeitig kapiert.",
+  "Ja, danke. Ich nehme die Warnungen jetzt ernst.",
+  "Nein, das kann nicht sein! Ich träum das nur.",
+  "Digga, das ist kein Traum! Guck dich doch an! Du siehst aus wie... wie ich!",
+  "Oder wie du in ein paar Jahren aussiehst. Cringe, oder?",
+  "Okay, okay, aber was willst du von mir?",
+  "Wallah, Jonas, das ist ernst! Du musst zuhören!",
+  "Ich kann doch nichts ändern, was noch nicht passiert ist!",
+  "Digga, bitte. Hör auf, dich wie ein Kleinkind zu benehmen.",
+  "Okay, okay, ich mach’s. Aber wie weiß ich, dass das wirklich ich bin?",
+  "Endlich, Bruder. Jetzt können wir den Unfall verhindern.",
+  "Wild. Und ich dachte, ich hätte schon alles gesehen.",
+  "Jonas muss jetzt mit den Konsequenzen leben. Wirst du auf die Warnungen deines zukünftigen Ichs hören?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "jonas",
+  "nex",
+  "kiki",
+  "jonas",
+  "erzaehler",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "erzaehler",
+  "jonas",
+  "nex",
+  "kiki",
+  "jonas",
+  "jonas",
+  "nex",
+  "kiki",
+  "jonas",
+  "nex",
+  "jonas",
+  "kiki",
+  "jonas",
+  "nex",
+  "kiki",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "erleichtert",
+  "neutral",
+  "neutral",
+  "wütend",
+  "wütend",
+  "neutral",
+  "nervoes",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "nervoes",
+  "erleichtert",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Mitternachtsnachrichten",
+  "zukünftiges Ich",
+  "Unfall",
+  "Warnung",
+  "Geheimnis"
+ ],
+ "hashtags": [
+  "#Mitternachtsgeheimnis",
+  "#ZukünftigesIch",
+  "#Warnung",
+  "#GeheimnisvolleNachrichten"
+ ],
+ "titel": "Mitternachtsbotschaften",
+ "stimmung": "spannung",
+ "beschreibung": "Jonas bekommt geheimnisvolle Nachrichten und muss herausfinden, wer sie schickt. Eine unerwartete Begegnung verändert alles.",
+ "pruef_fehler": [],
+ "woerter": 246,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "kiki"
+ ],
+ "idee": "Jonas bekommt jeden Tag um Mitternacht eine Nachricht mit einem Ort und einer Uhrzeit – wer ihn dort erwartet, bleibt ein Rätsel, bis er herausfindet, dass es sein eigenes zukünftiges Ich ist.",
+ "kategorie": "Geheimnis",
+ "plan": "**WAHRHEIT:** Jonas' zukünftiges Ich warnt ihn vor einem Unfall, den er durch seine Leichtsinnigkeit verursachen wird. Die Nachrichten sind echte, aber aus der Zukunft manipulierte Erinnerungen.\n\n**MOTIVE:**\n- Nex: Will Jonas helfen, versteht aber die Dringlichkeit nicht.\n- Jonas: Will die Nachrichten ignorieren, weil er denkt, es sei ein Scherz.\n- Kiki: Will wissen, was los ist, weil sie Jonas' Verhalten ändern sieht.\n\n**HOOK:** \"Jonas kriegt jede Nacht um Mitternacht eine Nachricht – ohne Absender.\"\n\n**KONFLIKT:** Jonas will die Nachrichten ignorieren, Nex will ihm helfen, Kiki will die Wahrheit wissen. Jonas riskiert, den Unfall nicht zu verhindern.\n\n**HINWEISE:**\n- Jonas sagt: \"Das ist doch nur ein dummer Scherz.\"\n- Kiki fragt: \"Warum triffst du dich immer allein mit dir selbst?\"\n\n**FALSCHE_FAEHRTE:** Man denkt zuerst, es sei ein Stalker oder Cybermobbing, weil Jonas denkt, es sei ein Scherz.\n\n**ESKALATION:** Jonas ignoriert die Nachrichten, bis er fast den Unfall hat, den sein zukünftiges Ich verhindern wollte.\n\n**WENDUNG:** Jonas trifft sein zukünftiges Ich, das ihm erklärt, dass er die Nachrichten ignoriert hat und deshalb den Unfall fast verursacht hat.\n\n**AUFLOESUNG:** Jonas' zukünftiges Ich sagt: \"Ich habe dich gewarnt, aber du hast nicht zugehört.\"\n\n**ENDE:** Jonas entschuldigt sich und verspricht, die Warnungen ernst zu nehmen. Nex und Kiki sind erleichtert, aber Jonas muss jetzt mit den Konsequenzen leben.\n\n**STIMMUNG:** spannung\n\n**ORTE:** stadt, jugendzimmer",
+ "versuch": 1,
+ "dauer_s": 1458.3,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 132.6,
+  "plan_s": 294.3,
+  "dialog_s": 439.2,
+  "lektorat_s": 378.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "9a34a161d3",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.63,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+    "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Jonas kriegt jede Nacht um Mitternacht eine Nachricht – ohne Absender.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Jonas trifft sein zukünftiges Ich.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Jonas auf sein zukünftiges Ich trifft.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ich kann doch nichts ändern, was noch nicht passiert ist!",
+     "kriterium": "dialog",
+     "problem": "Dieser Satz klingt nicht wie eine echte Reaktion eines 17-Jährigen.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas erhält Warnungen von seinem zukünftigen Ich vor einem bevorstehenden Unfall.",
+    "wer_ist_verantwortlich": "Das zukünftige Ich von Jonas",
+    "motiv": "Unklar",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Jonas erhält mysteriöse Nachrichten von seinem zukünftigen Ich, das ihn vor einem Unfall warnt. Zunächst skeptisch, glaubt er schließlich an die Warnungen und muss mit den Konsequenzen leben.",
+   "anweisungen": [
+    "Besser machen Sie den Einstieg, um das Interesse der Zuschauer zu wecken.",
+    "Klären Sie auf, wie Jonas auf sein zukünftiges Ich trifft.",
+    "Passen Sie den Dialog an, um ihn realistischer zu gestalten.",
+    "Fügen Sie eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+    "Stärken Sie das Ende, um eine nachhaltige Wirkung zu erzielen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 290.6
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 2,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.37,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+    "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+    },
+    {
+     "kriterium": "dialog",
+     "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Jonas kriegt jede Nacht um Mitternacht",
+     "kriterium": "hook",
+     "problem": "Der Beginn ist zu passiv und wenig aufregend. Es fehlt ein Haken, der die Zuschauer sofort fesselt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "zitat": "Alter, wer schickt dir die denn?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und übertrieben. Die Anrede 'Alter' und die allgemeine Ausdrucksweise sind nicht authentisch für die Zielgruppe.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Das ist doch nur ein dummer Scherz.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Reaktion wirkt unlogisch. Er reagiert zu schnell mit Ablehnung, ohne die Situation weiter zu hinterfragen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "zitat": "Bruder, die kommen pünktlich um Mitternacht.",
+     "kriterium": "dialog",
+     "problem": "Wiederholungen von Slangwörtern ('Bruder') machen den Dialog holprig und wenig ansprechend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Wallah, das war knapp.",
+     "kriterium": "dialog",
+     "problem": "Die Verwendung von 'Wallah' wirkt deplatziert und wenig organisch im Kontext der Geschichte. Es wirkt erzwungen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Digga, das ist kein Traum!",
+     "kriterium": "dialog",
+     "problem": "Wiederholte Verwendung von Slangwörtern ('Digga') beeinträchtigt die Glaubwürdigkeit des Dialogs.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ich kann doch nichts ändern, was noch nicht passiert ist!",
+     "kriterium": "logik",
+     "problem": "Diese Aussage widerspricht der Prämisse der Zeitreise/Warnung aus der Zukunft. Wenn er die Warnung erhält, kann er etwas ändern.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Endlich, Bruder. Jetzt können wir den Unfall verhindern.",
+     "kriterium": "dialog",
+     "problem": "Die wiederholte Verwendung von Slangwörtern ('Bruder') wirkt repetitiv und wenig authentisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 26,
+     "zitat": "Wirst du auf die Warnungen deines zukünftigen Ichs hören?",
+     "kriterium": "ende",
+     "problem": "Die Frage ist zu generisch und bietet keine echte Auflösung oder Pointe. Es ist eine Standardfrage, die in vielen Geschichten verwendet wird.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jonas trifft sein zukünftiges Ich, das ihn vor einem Unfall warnt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "Jonas trifft sein zukünftiges Ich.",
+    "offene_fragen": [
+     "Wer schickt Jonas die Nachrichten?",
+     "Was für einen Unfall wird Jonas gewarnt?",
+     "Warum warnt das zukünftige Ich Jonas?",
+     "Welche Konsequenzen muss Jonas leben?"
+    ]
+   },
+   "zusammenfassung": "Jonas erhält mysteriöse Nachrichten und trifft plötzlich sein zukünftiges Ich, das ihn vor einem Unfall warnt. Zuerst skeptisch, beginnt Jonas, den Warnungen zu folgen, um die Katastrophe zu verhindern. Die Geschichte endet mit der Frage, ob Jonas die Konsequenzen seines Handelns akzeptieren wird.",
+   "anweisungen": [
+    "Zeile 0: Ersetze den passiven Beginn durch eine spannende Szene, die den Leser direkt in die mysteriöse Situation eintauchen lässt (z.B. Jonas, der von einer verstörenden Nachricht geweckt wird).",
+    "Zeile 3-5: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übertriebene Slangausdrücke und achte auf eine altersgerechte Sprache.",
+    "Zeile 21: Lösche diese Zeile komplett. Sie ist logisch inkonsistent und lenkt von der Handlung ab.",
+    "Zeile 24: Ersetze 'Bruder' durch eine passendere Anrede, die die Beziehung zwischen Nex und Jonas besser widerspiegelt.",
+    "Zeile 26: Formuliere die Frage am Ende um, um eine spezifischere und interessantere Frage zu stellen, die auf die Handlung der Geschichte Bezug nimmt (z.B. 'Wird Jonas den Unfall wirklich verhindern können?').",
+    "Füge eine Erklärung hinzu, wer die Nachrichten schickt und warum das zukünftige Ich Jonas warnt. Dies erhöht die Spannung und gibt der Geschichte mehr Tiefe."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 520.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 3.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.5,
+   "dialog": 3.0,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 6.5
+  },
+  "gesamt": 4.5,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.63,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+     "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Jonas kriegt jede Nacht um Mitternacht eine Nachricht – ohne Absender.",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 12,
+      "zitat": "Jonas trifft sein zukünftiges Ich.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Jonas auf sein zukünftiges Ich trifft.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Ich kann doch nichts ändern, was noch nicht passiert ist!",
+      "kriterium": "dialog",
+      "problem": "Dieser Satz klingt nicht wie eine echte Reaktion eines 17-Jährigen.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas erhält Warnungen von seinem zukünftigen Ich vor einem bevorstehenden Unfall.",
+     "wer_ist_verantwortlich": "Das zukünftige Ich von Jonas",
+     "motiv": "Unklar",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Jonas erhält mysteriöse Nachrichten von seinem zukünftigen Ich, das ihn vor einem Unfall warnt. Zunächst skeptisch, glaubt er schließlich an die Warnungen und muss mit den Konsequenzen leben.",
+    "anweisungen": [
+     "Besser machen Sie den Einstieg, um das Interesse der Zuschauer zu wecken.",
+     "Klären Sie auf, wie Jonas auf sein zukünftiges Ich trifft.",
+     "Passen Sie den Dialog an, um ihn realistischer zu gestalten.",
+     "Fügen Sie eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+     "Stärken Sie das Ende, um eine nachhaltige Wirkung zu erzielen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 290.6
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 2,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.37,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+     "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+     },
+     {
+      "kriterium": "dialog",
+      "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "zitat": "Jonas kriegt jede Nacht um Mitternacht",
+      "kriterium": "hook",
+      "problem": "Der Beginn ist zu passiv und wenig aufregend. Es fehlt ein Haken, der die Zuschauer sofort fesselt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "zitat": "Alter, wer schickt dir die denn?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und übertrieben. Die Anrede 'Alter' und die allgemeine Ausdrucksweise sind nicht authentisch für die Zielgruppe.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "zitat": "Das ist doch nur ein dummer Scherz.",
+      "kriterium": "figuren",
+      "problem": "Jonas' Reaktion wirkt unlogisch. Er reagiert zu schnell mit Ablehnung, ohne die Situation weiter zu hinterfragen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "zitat": "Bruder, die kommen pünktlich um Mitternacht.",
+      "kriterium": "dialog",
+      "problem": "Wiederholungen von Slangwörtern ('Bruder') machen den Dialog holprig und wenig ansprechend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Wallah, das war knapp.",
+      "kriterium": "dialog",
+      "problem": "Die Verwendung von 'Wallah' wirkt deplatziert und wenig organisch im Kontext der Geschichte. Es wirkt erzwungen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Digga, das ist kein Traum!",
+      "kriterium": "dialog",
+      "problem": "Wiederholte Verwendung von Slangwörtern ('Digga') beeinträchtigt die Glaubwürdigkeit des Dialogs.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Ich kann doch nichts ändern, was noch nicht passiert ist!",
+      "kriterium": "logik",
+      "problem": "Diese Aussage widerspricht der Prämisse der Zeitreise/Warnung aus der Zukunft. Wenn er die Warnung erhält, kann er etwas ändern.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Endlich, Bruder. Jetzt können wir den Unfall verhindern.",
+      "kriterium": "dialog",
+      "problem": "Die wiederholte Verwendung von Slangwörtern ('Bruder') wirkt repetitiv und wenig authentisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 26,
+      "zitat": "Wirst du auf die Warnungen deines zukünftigen Ichs hören?",
+      "kriterium": "ende",
+      "problem": "Die Frage ist zu generisch und bietet keine echte Auflösung oder Pointe. Es ist eine Standardfrage, die in vielen Geschichten verwendet wird.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jonas trifft sein zukünftiges Ich, das ihn vor einem Unfall warnt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "Jonas trifft sein zukünftiges Ich.",
+     "offene_fragen": [
+      "Wer schickt Jonas die Nachrichten?",
+      "Was für einen Unfall wird Jonas gewarnt?",
+      "Warum warnt das zukünftige Ich Jonas?",
+      "Welche Konsequenzen muss Jonas leben?"
+     ]
+    },
+    "zusammenfassung": "Jonas erhält mysteriöse Nachrichten und trifft plötzlich sein zukünftiges Ich, das ihn vor einem Unfall warnt. Zuerst skeptisch, beginnt Jonas, den Warnungen zu folgen, um die Katastrophe zu verhindern. Die Geschichte endet mit der Frage, ob Jonas die Konsequenzen seines Handelns akzeptieren wird.",
+    "anweisungen": [
+     "Zeile 0: Ersetze den passiven Beginn durch eine spannende Szene, die den Leser direkt in die mysteriöse Situation eintauchen lässt (z.B. Jonas, der von einer verstörenden Nachricht geweckt wird).",
+     "Zeile 3-5: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übertriebene Slangausdrücke und achte auf eine altersgerechte Sprache.",
+     "Zeile 21: Lösche diese Zeile komplett. Sie ist logisch inkonsistent und lenkt von der Handlung ab.",
+     "Zeile 24: Ersetze 'Bruder' durch eine passendere Anrede, die die Beziehung zwischen Nex und Jonas besser widerspiegelt.",
+     "Zeile 26: Formuliere die Frage am Ende um, um eine spezifischere und interessantere Frage zu stellen, die auf die Handlung der Geschichte Bezug nimmt (z.B. 'Wird Jonas den Unfall wirklich verhindern können?').",
+     "Füge eine Erklärung hinzu, wer die Nachrichten schickt und warum das zukünftige Ich Jonas warnt. Dies erhöht die Spannung und gibt der Geschichte mehr Tiefe."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 520.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.63",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.37",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: motiv",
+   "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort",
+   "dialog −1 (Code-Prüfung): Slang in 12 von 22 Zeilen – wirkt aufgesetzt",
+   "dialog −1 (Code-Prüfung): „digga“ 3-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "Slang in 12 von 22 Zeilen – wirkt aufgesetzt"
+   },
+   {
+    "kriterium": "dialog",
+    "problem": "„digga“ 3-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Jonas kriegt jede Nacht um Mitternacht eine Nachricht – ohne Absender.",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 12,
+    "zitat": "Jonas trifft sein zukünftiges Ich.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Jonas auf sein zukünftiges Ich trifft.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Ich kann doch nichts ändern, was noch nicht passiert ist!",
+    "kriterium": "dialog",
+    "problem": "Dieser Satz klingt nicht wie eine echte Reaktion eines 17-Jährigen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 0,
+    "zitat": "Jonas kriegt jede Nacht um Mitternacht",
+    "kriterium": "hook",
+    "problem": "Der Beginn ist zu passiv und wenig aufregend. Es fehlt ein Haken, der die Zuschauer sofort fesselt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "zitat": "Alter, wer schickt dir die denn?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und übertrieben. Die Anrede 'Alter' und die allgemeine Ausdrucksweise sind nicht authentisch für die Zielgruppe.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "zitat": "Das ist doch nur ein dummer Scherz.",
+    "kriterium": "figuren",
+    "problem": "Jonas' Reaktion wirkt unlogisch. Er reagiert zu schnell mit Ablehnung, ohne die Situation weiter zu hinterfragen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "zitat": "Bruder, die kommen pünktlich um Mitternacht.",
+    "kriterium": "dialog",
+    "problem": "Wiederholungen von Slangwörtern ('Bruder') machen den Dialog holprig und wenig ansprechend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Wallah, das war knapp.",
+    "kriterium": "dialog",
+    "problem": "Die Verwendung von 'Wallah' wirkt deplatziert und wenig organisch im Kontext der Geschichte. Es wirkt erzwungen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Digga, das ist kein Traum!",
+    "kriterium": "dialog",
+    "problem": "Wiederholte Verwendung von Slangwörtern ('Digga') beeinträchtigt die Glaubwürdigkeit des Dialogs.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Ich kann doch nichts ändern, was noch nicht passiert ist!",
+    "kriterium": "logik",
+    "problem": "Diese Aussage widerspricht der Prämisse der Zeitreise/Warnung aus der Zukunft. Wenn er die Warnung erhält, kann er etwas ändern.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Endlich, Bruder. Jetzt können wir den Unfall verhindern.",
+    "kriterium": "dialog",
+    "problem": "Die wiederholte Verwendung von Slangwörtern ('Bruder') wirkt repetitiv und wenig authentisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 26,
+    "zitat": "Wirst du auf die Warnungen deines zukünftigen Ichs hören?",
+    "kriterium": "ende",
+    "problem": "Die Frage ist zu generisch und bietet keine echte Auflösung oder Pointe. Es ist eine Standardfrage, die in vielen Geschichten verwendet wird.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jonas trifft sein zukünftiges Ich, das ihn vor einem Unfall warnt.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "Jonas trifft sein zukünftiges Ich.",
+   "offene_fragen": [
+    "Wer schickt Jonas die Nachrichten?",
+    "Was für einen Unfall wird Jonas gewarnt?",
+    "Warum warnt das zukünftige Ich Jonas?",
+    "Welche Konsequenzen muss Jonas leben?"
+   ]
+  },
+  "zusammenfassung": "Jonas erhält mysteriöse Nachrichten und trifft plötzlich sein zukünftiges Ich, das ihn vor einem Unfall warnt. Zuerst skeptisch, beginnt Jonas, den Warnungen zu folgen, um die Katastrophe zu verhindern. Die Geschichte endet mit der Frage, ob Jonas die Konsequenzen seines Handelns akzeptieren wird.",
+  "anweisungen": [
+   "Besser machen Sie den Einstieg, um das Interesse der Zuschauer zu wecken.",
+   "Klären Sie auf, wie Jonas auf sein zukünftiges Ich trifft.",
+   "Passen Sie den Dialog an, um ihn realistischer zu gestalten.",
+   "Fügen Sie eine überraschende Wendung ein, um die Geschichte interessanter zu machen.",
+   "Stärken Sie das Ende, um eine nachhaltige Wirkung zu erzielen.",
+   "Zeile 0: Ersetze den passiven Beginn durch eine spannende Szene, die den Leser direkt in die mysteriöse Situation eintauchen lässt (z.B. Jonas, der von einer verstörenden Nachricht geweckt wird).",
+   "Zeile 3-5: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übertriebene Slangausdrücke und achte auf eine altersgerechte Sprache.",
+   "Zeile 21: Lösche diese Zeile komplett. Sie ist logisch inkonsistent und lenkt von der Handlung ab.",
+   "Zeile 24: Ersetze 'Bruder' durch eine passendere Anrede, die die Beziehung zwischen Nex und Jonas besser widerspiegelt.",
+   "Zeile 26: Formuliere die Frage am Ende um, um eine spezifischere und interessantere Frage zu stellen, die auf die Handlung der Geschichte Bezug nimmt (z.B. 'Wird Jonas den Unfall wirklich verhindern können?').",
+   "Füge eine Erklärung hinzu, wer die Nachrichten schickt und warum das zukünftige Ich Jonas warnt. Dies erhöht die Spannung und gibt der Geschichte mehr Tiefe."
+  ]
+ },
+ "werkstatt_lauf": "39"
+}

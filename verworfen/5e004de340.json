@@ -1,0 +1,868 @@
+{
+ "saetze": [
+  "Eine mysteriöse Website enthüllt die geheimen Hobbys der ganzen Klasse – doch etwas stimmt nicht.",
+  "Robin, schau mal hier! Linas PC zeigt eine Website mit den Geheimnissen von allen.",
+  "Das ist ja verrückt! Wie ist das möglich?",
+  "Lass mal sehen.",
+  "Die schreiben hier, dass Linas Hobby Steine sammeln ist. Wer macht denn so einen Quatsch?",
+  "Die Hobbys klingen irgendwie ... zu perfekt.",
+  "Vielleicht ein Scherz.",
+  "Ein Scherz? Linas Ruf ist im Eimer!",
+  "Okay, wir müssen den Spinner finden, der das gemacht hat.",
+  "Vielleicht war es... ich weiß nicht!",
+  "Robin, du hast doch nichts damit zu tun, oder?",
+  "Nein, natürlich nicht! Aber ich habe die Website mal gesehen.",
+  "Und? Wer hat sie gemacht?",
+  "Ich weiß es nicht. Aber die Seite ist richtig gut gemacht.",
+  "Ich habe gehört, dass Linas Freund mit ihr Schluss gemacht hat, weil er dachte, sie sammelt Steine.",
+  "Was? Das ist ja unfair!",
+  "Und die anderen Schüler lachen über Linas. Sie denken, sie ist komisch.",
+  "Das ist nicht fair. Wir müssen das in Ordnung bringen.",
+  "Ja, aber wie? Wir wissen nicht, wer die Website gemacht hat.",
+  "Ich habe eine Idee. Ich kann die Website hacken und die Wahrheit herausfinden.",
+  "Bist du sicher? Das ist illegal.",
+  "Keine Sorge, ich bin gut. Ich mache es schnell.",
+  "Okay, aber beeil dich. Linas leidet.",
+  "Ich habe es geschafft. Die Website wurde von jemandem erstellt, der sich als Lina ausgegeben hat.",
+  "Wer war das?",
+  "Es war ich.",
+  "Was? Warum?",
+  "Ich wollte zeigen, dass ich mehr kann als nur der coole Typ zu sein. Ich wollte Aufmerksamkeit bekommen.",
+  "Und dafür ruinierst du Linas Ruf? Das ist nicht cool, Can.",
+  "Es tut mir leid. Ich dachte nicht, dass es so weit geht.",
+  "Was machen wir jetzt?",
+  "Can, du musst dich bei Lina entschuldigen und die Wahrheit sagen. Und wir helfen dir, die Falschinformationen zu löschen.",
+  "Okay, ich mache es.",
+  "Es tut mir leid, Lina. Ich wollte Aufmerksamkeit bekommen und habe nicht nachgedacht.",
+  "Versprochen.",
+  "Wer hätte gedacht, dass Can der heimliche Meister der Täuschung ist? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "robin",
+  "can",
+  "nex",
+  "can",
+  "robin",
+  "can",
+  "nex",
+  "can",
+  "nex",
+  "can",
+  "robin",
+  "can",
+  "nex",
+  "can",
+  "robin",
+  "nex",
+  "can",
+  "can",
+  "can",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "aufgeregt",
+  "neutral",
+  "amüsiert",
+  "nervoes",
+  "neutral",
+  "amüsiert",
+  "aufgeregt",
+  "nervoes",
+  "amüsiert",
+  "traurig",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "wütend",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "wütend",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Website",
+  "Geheimnisse",
+  "Hobbys",
+  "Can",
+  "Nex",
+  "Robin",
+  "Schule",
+  "Chaos"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Schule",
+  "#Geheimnisse",
+  "#TikTok",
+  "#Animation",
+  "#Jugend",
+  "#Chaos",
+  "#NEXUS"
+ ],
+ "titel": "Gefälschte Geheimnisse – wer lügt hier?",
+ "stimmung": "spannung",
+ "beschreibung": "Nex und seine Freunde entdecken eine mysteriöse Website mit den Geheimnissen ihrer Mitschüler. Doch nichts ist, wie es scheint.",
+ "pruef_fehler": [
+  "zu lang: 334 Wörter"
+ ],
+ "woerter": 334,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "can",
+  "robin"
+ ],
+ "idee": "Linas Schul-PC zeigt plötzlich eine mysteriöse Website mit den Namen aller Mitschüler und ihren \"geheimen\" Hobbys, doch als sie die Seite weiter untersucht, stellt sich heraus, dass die Hobbys alle erfunden sind – von jemandem, der sich als sie ausgibt.",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Can hat die Website erstellt, um Aufmerksamkeit zu bekommen und zu beweisen, dass er mehr kann als nur der \"coole Typ\" zu sein. Die Hobbys sind erfunden, um die Mitschüler zu überraschen und zu zeigen, dass er sie wirklich kennt.\nMOTIVE:\n- Nex: Will den Urheber der Website entlarven, um ihren Ruf zu retten.\n- Can: Will Anerkennung für seine Fähigkeiten und Kreativität erhalten.\n- Robin: Will helfen und die Wahrheit herausfinden, ohne jemandem zu schaden.\n\nHOOK: \"Linas PC zeigt plötzlich alle Geheimnisse unserer Klasse – doch nichts ist echt.\"\n\nKONFLIKT: Nex will den Betrüger stoppen, um ihren Ruf zu retten. Can will seine Identität geheim halten, um seine Kreativität zu schützen. Robin will helfen, ohne jemandem wehzutun.\n\nHINWEISE:\n- Can: \"Manchmal muss man die Leute überraschen, damit sie einen ernst nehmen.\"\n- Robin: \"Die Hobbys klingen irgendwie ... zu perfekt.\"\n\nFALSCHE_FAEHRTE: Robin wird zuerst verdächtigt, weil er neugierig und tollpatschig ist und versehentlich Hinweise auf die Website fallen lässt.\n\nESKALATION: Die Website verbreitet sich im gesamten Schulnetzwerk, und die Mitschüler beginnen, Nex mit den erfundenen Hobbys zu konfrontieren.\n\nWENDUNG: Can gesteht, dass er die Website erstellt hat, um Aufmerksamkeit zu bekommen und seine Fähigkeiten zu zeigen.\n\nAUFLOESUNG: Can: \"Ich wollte einfach zeigen, dass ich mehr kann als nur der coole Typ zu sein.\"\n\nENDE: Nex: \"Okay, aber das nächste Mal sagst du uns Bescheid, bevor du die ganze Schule in Chaos stürzt, okay?\"\n\nSTIMMUNG: lustig | spannung\n\nORTE: klassenzimmer | jugendzimmer",
+ "id": "5e004de340",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "gesamt": 5.2,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 6,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "konflikt auf 5 gedeckelt (schwerer Mangel)"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Linas PC zeigt plötzlich alle Geheimnisse unserer Klasse – doch nichts ist echt.",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Okay, ich war's. Ich wollte einfach zeigen, dass ich mehr kann als nur der coole Typ zu sein.",
+     "kriterium": "logik",
+     "problem": "Cans Motiv für seine Handlung ist schwach und wenig überzeugend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Und wenn es zu spät ist? Wenn die Gerüchte schon zu weit verbreitet sind?",
+     "kriterium": "konflikt",
+     "problem": "Die Geschichte endet mit einer offenen Frage, die keine Auflösung findet und den Konflikt nicht löst.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine Website enthüllt angeblich die Geheimnisse der Klassenkameraden und löst Chaos aus.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte zeigen, dass er mehr kann als nur der 'coole Typ' zu sein.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Die Hauptfiguren Nex, Robin und Can entdecken eine Website, die angeblich die Geheimnisse ihrer Klassenkameraden enthüllt. Nex ist empört und will den Verantwortlichen finden, während Robin nervös ist und Can schließlich gesteht, dass er der Urheber ist. Can möchte die Seite löschen und sich entschuldigen, doch Robin sorgt sich, dass es zu spät sein könnte.",
+   "anweisungen": [
+    "Die Einleitung sollte überarbeitet werden, um mehr Spannung und Neugierde zu erzeugen.",
+    "Cans Motiv sollte klarer und überzeugender dargestellt werden.",
+    "Die Geschichte sollte mit einer Auflösung des Konflikts enden, um die Spannung aufzulösen.",
+    "Die Dialoge sollten überarbeitet werden, um natürlicher und echter zu klingen.",
+    "Die Wendung sollte überraschender und im Rückblick logisch angedeutet werden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 441.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.1,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Robin, checkt mal das hier!",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. 'Digga' ist überstrapaziert.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Die schreiben hier, dass Linas Hobby Steine sammeln ist.",
+     "kriterium": "logik",
+     "problem": "Die Reaktion auf dieses Hobby ist übertrieben. Es ist ein Hobby, kein Verbrechen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Manchmal muss man die Leute überraschen...",
+     "kriterium": "dialog",
+     "problem": "Cans Rat ist unpassend und unlogisch. Es ist keine plausible Erklärung für seine Tat.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Aber Can, die Leute glauben das doch!",
+     "kriterium": "konflikt",
+     "problem": "Die Konsequenzen von Cans Tat werden nicht ausreichend dargestellt. Die Reaktion der anderen Schüler fehlt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "Zitat": "Dann müssen wir zusammenhalten und beweisen...",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es fehlt eine klare Auflösung des Konflikts und eine Konsequenz für Can.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein PC zeigt angebliche Geheimnisse der Klasse an, was zu Verwirrung und Misstrauen führt.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte zeigen, dass er mehr kann als nur der 'coole Typ' zu sein.",
+    "wendung": "Can gesteht, die Seite erstellt zu haben.",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Ein mysteriöser PC zeigt angebliche Geheimnisse der Klassenkameraden an. Nex, Robin und Can versuchen herauszufinden, wer die Seite erstellt hat, und stellen fest, dass Can selbst dahinter steckt, um Aufmerksamkeit zu erlangen. Nachdem Can seine Tat bereut und die Seite löscht, müssen sie zusammenarbeiten, um Linas Ruf zu retten und Can zur Rede zu stellen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Digga' durch eine natürlichere Anrede. Zum Beispiel: 'Robin, schau mal hier!'.",
+    "Zeile 5: Reduziere die Reaktion auf Linas Hobby. Es sollte eher ein amüsiertes Kopfschütteln sein, nicht Wut.",
+    "Zeile 13: Lösche diese Zeile komplett. Cans Begründung ist unglaubwürdig und lenkt von der eigentlichen Problematik ab.",
+    "Zeile 20: Füge eine Szene hinzu, in der die Schüler auf die gefälschten Geheimnisse reagieren und Linas Ruf tatsächlich beschädigt wird. Zeige die Konsequenzen deutlicher.",
+    "Zeile 24: Erweitere das Ende. Zeige, wie die Gruppe die Falschinformationen entlarvt und wie Can sich bei Linas entschuldigt. Lass Linas Freund zurückkommen.",
+    "Zeile 25: Das Outro ist in Ordnung, aber die Geschichte selbst braucht mehr Substanz und eine überzeugendere Auflösung."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 589.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "gesamt": 5.83,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu lang: 334 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Robin, du hast doch nichts damit zu tun, oder?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unnötig und lenkt von der eigentlichen Handlung ab",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ich habe gehört, dass Linas Freund mit ihr Schluss gemacht hat, weil er dachte, sie sammelt Steine.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie dieser Teil der Handlung zur Lösung des Problems beitragen soll",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 34,
+     "zitat": "Es tut mir leid, Lina. Ich wollte Aufmerksamkeit bekommen und habe nicht nachgedacht.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu schnell und unüberlegt",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine Website hat die geheimen Hobbys der Schüler veröffentlicht, was zu Mobbing und Verletzung der Gefühle geführt hat.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Aufmerksamkeit bekommen",
+    "wendung": "Can entschuldigt sich und verspricht, die Falschinformationen zu löschen",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Eine mysteriöse Website enthüllt die geheimen Hobbys der ganzen Klasse, was zu Chaos und Verletzung der Gefühle führt. Nex und ihre Freunde versuchen herauszufinden, wer dahinter steckt, und stellen fest, dass Can der Schuldige ist. Can entschuldigt sich und verspricht, die Falschinformationen zu löschen.",
+   "anweisungen": [
+    "Entferne unnötige Dialoge, um die Handlung zu straffen",
+    "Kläre die Logik der Handlung auf, um Verwirrungen zu vermeiden",
+    "Arbeite an einem stärkeren Ende, das die Geschichte abschließt und nachwirkt"
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 434.6
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.41,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 4,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 7,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   ],
+   "code_fehler": [
+    "zu lang: 334 Wörter"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Robin, schau mal hier! Linas PC",
+     "kriterium": "logik",
+     "problem": "Warum zeigt Linas PC die Website? Das ist unlogisch, da Lina selbst das Opfer ist.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Vielleicht ein Scherz.",
+     "kriterium": "dialog",
+     "problem": "Die Reaktion ist zu schwach. Bei so einem Skandal wäre die erste Reaktion eher Besorgnis oder Unglaube.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Robin, du hast doch nichts damit zu tun, oder?",
+     "kriterium": "figuren",
+     "problem": "Nex's Unterstellung wirkt unbegründet und unnötig. Robin ist bis dahin nicht verdächtig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Ich habe gehört, dass Linas Freund...",
+     "kriterium": "straffheit",
+     "problem": "Diese Information kommt aus dem Nichts und lenkt von der Hauptgeschichte ab. Sie ist nicht notwendig, um die Handlung voranzutreiben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Ich kann die Website hacken",
+     "kriterium": "logik",
+     "problem": "Can's Fähigkeit, die Website zu hacken, wird ohne Erklärung eingeführt. Das wirkt unglaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 28,
+     "Zitat": "Ich wollte Aufmerksamkeit bekommen.",
+     "kriterium": "figuren",
+     "problem": "Can's Motiv ist schwach und wenig überzeugend. Es ist nicht nachvollziehbar, warum er so drastische Maßnahmen ergreift, um Aufmerksamkeit zu bekommen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 34,
+     "Zitat": "Es tut mir leid, Lina. Ich wollte Aufmerksamkeit",
+     "kriterium": "dialog",
+     "problem": "Die Entschuldigung wirkt hölzern und unaufrichtig. Es fehlt an echter Reue und Verständnis für Linas Gefühle.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Eine Website wird erstellt, die falsche Hobbys der Schüler preisgibt, was zu Misstrauen und Konflikten führt. Can gesteht, die Seite erstellt zu haben, entschuldigt sich und die Freunde helfen ihm, die Situation zu bereinigen.",
+    "wer_ist_verantwortlich": "Can",
+    "motiv": "Can wollte Aufmerksamkeit bekommen, weil er sich als 'cooler Typ' definieren wollte und zeigen wollte, dass er mehr kann.",
+    "wendung": "Can gesteht, die Website erstellt zu haben.",
+    "offene_fragen": [
+     "Warum hat Can sich als Lina ausgegeben?",
+     "Wie hat Can die Website gehackt, um die Wahrheit herauszufinden?"
+    ]
+   },
+   "zusammenfassung": "Eine mysteriöse Website enthüllt angebliche Geheimhobbys der Klassenkameraden, was zu Verdächtigungen und Aufregung führt. Can gesteht, die Website erstellt zu haben, um Aufmerksamkeit zu erlangen, und entschuldigt sich schließlich bei Lina. Die Freunde helfen Can, die Falschinformationen zu beseitigen und Linas Ruf wiederherzustellen.",
+   "anweisungen": [
+    "Zeile 2: Ändere die Formulierung, um zu erklären, wie die Website auf Linas PC angezeigt wird (z.B. 'Robin hat mir gerade einen Link geschickt, der auf Linas PC angezeigt wird').",
+    "Zeile 15: Entferne die Information über Linas Freund. Sie ist irrelevant für die Handlung.",
+    "Zeile 20: Füge eine kurze Erklärung hinzu, warum Can hacken kann (z.B. 'Ich bin ziemlich gut im Programmieren...').",
+    "Zeile 28: Gib Can ein stärkeres Motiv. Vielleicht fühlt er sich von den anderen übersehen und will beweisen, dass er auch etwas Besonderes kann.",
+    "Zeile 34: Schreibe die Entschuldigung um, um sie glaubwürdiger zu machen. Lass Can zeigen, dass er Linas Situation wirklich versteht.",
+    "Zeile 26: Füge eine kurze Szene hinzu, in der Can die Website hackt, um die Spannung zu erhöhen und Can's Fähigkeiten zu demonstrieren."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 717.6
+  }
+ ],
+ "dauer_s": 2056.5,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 212.1,
+  "plan_s": 430.8,
+  "dialog_s": 671.2,
+  "lektorat_s": 547.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 1241.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 5.0,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 7.0,
+   "ende": 5.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.62,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "gesamt": 5.83,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 7,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 7,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu lang: 334 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 11,
+      "zitat": "Robin, du hast doch nichts damit zu tun, oder?",
+      "kriterium": "dialog",
+      "problem": "Die Frage ist unnötig und lenkt von der eigentlichen Handlung ab",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Ich habe gehört, dass Linas Freund mit ihr Schluss gemacht hat, weil er dachte, sie sammelt Steine.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie dieser Teil der Handlung zur Lösung des Problems beitragen soll",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 34,
+      "zitat": "Es tut mir leid, Lina. Ich wollte Aufmerksamkeit bekommen und habe nicht nachgedacht.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu schnell und unüberlegt",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Eine Website hat die geheimen Hobbys der Schüler veröffentlicht, was zu Mobbing und Verletzung der Gefühle geführt hat.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can wollte Aufmerksamkeit bekommen",
+     "wendung": "Can entschuldigt sich und verspricht, die Falschinformationen zu löschen",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Eine mysteriöse Website enthüllt die geheimen Hobbys der ganzen Klasse, was zu Chaos und Verletzung der Gefühle führt. Nex und ihre Freunde versuchen herauszufinden, wer dahinter steckt, und stellen fest, dass Can der Schuldige ist. Can entschuldigt sich und verspricht, die Falschinformationen zu löschen.",
+    "anweisungen": [
+     "Entferne unnötige Dialoge, um die Handlung zu straffen",
+     "Kläre die Logik der Handlung auf, um Verwirrungen zu vermeiden",
+     "Arbeite an einem stärkeren Ende, das die Geschichte abschließt und nachwirkt"
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 434.6
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.41,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 4,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 7,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+    ],
+    "code_fehler": [
+     "zu lang: 334 Wörter"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Robin, schau mal hier! Linas PC",
+      "kriterium": "logik",
+      "problem": "Warum zeigt Linas PC die Website? Das ist unlogisch, da Lina selbst das Opfer ist.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Vielleicht ein Scherz.",
+      "kriterium": "dialog",
+      "problem": "Die Reaktion ist zu schwach. Bei so einem Skandal wäre die erste Reaktion eher Besorgnis oder Unglaube.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Robin, du hast doch nichts damit zu tun, oder?",
+      "kriterium": "figuren",
+      "problem": "Nex's Unterstellung wirkt unbegründet und unnötig. Robin ist bis dahin nicht verdächtig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Ich habe gehört, dass Linas Freund...",
+      "kriterium": "straffheit",
+      "problem": "Diese Information kommt aus dem Nichts und lenkt von der Hauptgeschichte ab. Sie ist nicht notwendig, um die Handlung voranzutreiben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Ich kann die Website hacken",
+      "kriterium": "logik",
+      "problem": "Can's Fähigkeit, die Website zu hacken, wird ohne Erklärung eingeführt. Das wirkt unglaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 28,
+      "Zitat": "Ich wollte Aufmerksamkeit bekommen.",
+      "kriterium": "figuren",
+      "problem": "Can's Motiv ist schwach und wenig überzeugend. Es ist nicht nachvollziehbar, warum er so drastische Maßnahmen ergreift, um Aufmerksamkeit zu bekommen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 34,
+      "Zitat": "Es tut mir leid, Lina. Ich wollte Aufmerksamkeit",
+      "kriterium": "dialog",
+      "problem": "Die Entschuldigung wirkt hölzern und unaufrichtig. Es fehlt an echter Reue und Verständnis für Linas Gefühle.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Eine Website wird erstellt, die falsche Hobbys der Schüler preisgibt, was zu Misstrauen und Konflikten führt. Can gesteht, die Seite erstellt zu haben, entschuldigt sich und die Freunde helfen ihm, die Situation zu bereinigen.",
+     "wer_ist_verantwortlich": "Can",
+     "motiv": "Can wollte Aufmerksamkeit bekommen, weil er sich als 'cooler Typ' definieren wollte und zeigen wollte, dass er mehr kann.",
+     "wendung": "Can gesteht, die Website erstellt zu haben.",
+     "offene_fragen": [
+      "Warum hat Can sich als Lina ausgegeben?",
+      "Wie hat Can die Website gehackt, um die Wahrheit herauszufinden?"
+     ]
+    },
+    "zusammenfassung": "Eine mysteriöse Website enthüllt angebliche Geheimhobbys der Klassenkameraden, was zu Verdächtigungen und Aufregung führt. Can gesteht, die Website erstellt zu haben, um Aufmerksamkeit zu erlangen, und entschuldigt sich schließlich bei Lina. Die Freunde helfen Can, die Falschinformationen zu beseitigen und Linas Ruf wiederherzustellen.",
+    "anweisungen": [
+     "Zeile 2: Ändere die Formulierung, um zu erklären, wie die Website auf Linas PC angezeigt wird (z.B. 'Robin hat mir gerade einen Link geschickt, der auf Linas PC angezeigt wird').",
+     "Zeile 15: Entferne die Information über Linas Freund. Sie ist irrelevant für die Handlung.",
+     "Zeile 20: Füge eine kurze Erklärung hinzu, warum Can hacken kann (z.B. 'Ich bin ziemlich gut im Programmieren...').",
+     "Zeile 28: Gib Can ein stärkeres Motiv. Vielleicht fühlt er sich von den anderen übersehen und will beweisen, dass er auch etwas Besonderes kann.",
+     "Zeile 34: Schreibe die Entschuldigung um, um sie glaubwürdiger zu machen. Lass Can zeigen, dass er Linas Situation wirklich versteht.",
+     "Zeile 26: Füge eine kurze Szene hinzu, in der Can die Website hackt, um die Spannung zu erhöhen und Can's Fähigkeiten zu demonstrieren."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 717.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.83",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.41",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen",
+   "dialog −1 (Code-Prüfung): keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+  ],
+  "code_fehler": [
+   "zu lang: 334 Wörter"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "keinerlei Jugendsprache – klingt nicht nach 16- bis 18-Jährigen"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 11,
+    "zitat": "Robin, du hast doch nichts damit zu tun, oder?",
+    "kriterium": "dialog",
+    "problem": "Die Frage ist unnötig und lenkt von der eigentlichen Handlung ab",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Ich habe gehört, dass Linas Freund mit ihr Schluss gemacht hat, weil er dachte, sie sammelt Steine.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie dieser Teil der Handlung zur Lösung des Problems beitragen soll",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 34,
+    "zitat": "Es tut mir leid, Lina. Ich wollte Aufmerksamkeit bekommen und habe nicht nachgedacht.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu schnell und unüberlegt",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Robin, schau mal hier! Linas PC",
+    "kriterium": "logik",
+    "problem": "Warum zeigt Linas PC die Website? Das ist unlogisch, da Lina selbst das Opfer ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Vielleicht ein Scherz.",
+    "kriterium": "dialog",
+    "problem": "Die Reaktion ist zu schwach. Bei so einem Skandal wäre die erste Reaktion eher Besorgnis oder Unglaube.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Robin, du hast doch nichts damit zu tun, oder?",
+    "kriterium": "figuren",
+    "problem": "Nex's Unterstellung wirkt unbegründet und unnötig. Robin ist bis dahin nicht verdächtig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Ich habe gehört, dass Linas Freund...",
+    "kriterium": "straffheit",
+    "problem": "Diese Information kommt aus dem Nichts und lenkt von der Hauptgeschichte ab. Sie ist nicht notwendig, um die Handlung voranzutreiben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Ich kann die Website hacken",
+    "kriterium": "logik",
+    "problem": "Can's Fähigkeit, die Website zu hacken, wird ohne Erklärung eingeführt. Das wirkt unglaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 28,
+    "Zitat": "Ich wollte Aufmerksamkeit bekommen.",
+    "kriterium": "figuren",
+    "problem": "Can's Motiv ist schwach und wenig überzeugend. Es ist nicht nachvollziehbar, warum er so drastische Maßnahmen ergreift, um Aufmerksamkeit zu bekommen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 34,
+    "Zitat": "Es tut mir leid, Lina. Ich wollte Aufmerksamkeit",
+    "kriterium": "dialog",
+    "problem": "Die Entschuldigung wirkt hölzern und unaufrichtig. Es fehlt an echter Reue und Verständnis für Linas Gefühle.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Eine Website wird erstellt, die falsche Hobbys der Schüler preisgibt, was zu Misstrauen und Konflikten führt. Can gesteht, die Seite erstellt zu haben, entschuldigt sich und die Freunde helfen ihm, die Situation zu bereinigen.",
+   "wer_ist_verantwortlich": "Can",
+   "motiv": "Can wollte Aufmerksamkeit bekommen, weil er sich als 'cooler Typ' definieren wollte und zeigen wollte, dass er mehr kann.",
+   "wendung": "Can gesteht, die Website erstellt zu haben.",
+   "offene_fragen": [
+    "Warum hat Can sich als Lina ausgegeben?",
+    "Wie hat Can die Website gehackt, um die Wahrheit herauszufinden?"
+   ]
+  },
+  "zusammenfassung": "Eine mysteriöse Website enthüllt angebliche Geheimhobbys der Klassenkameraden, was zu Verdächtigungen und Aufregung führt. Can gesteht, die Website erstellt zu haben, um Aufmerksamkeit zu erlangen, und entschuldigt sich schließlich bei Lina. Die Freunde helfen Can, die Falschinformationen zu beseitigen und Linas Ruf wiederherzustellen.",
+  "anweisungen": [
+   "Entferne unnötige Dialoge, um die Handlung zu straffen",
+   "Kläre die Logik der Handlung auf, um Verwirrungen zu vermeiden",
+   "Arbeite an einem stärkeren Ende, das die Geschichte abschließt und nachwirkt",
+   "Zeile 2: Ändere die Formulierung, um zu erklären, wie die Website auf Linas PC angezeigt wird (z.B. 'Robin hat mir gerade einen Link geschickt, der auf Linas PC angezeigt wird').",
+   "Zeile 15: Entferne die Information über Linas Freund. Sie ist irrelevant für die Handlung.",
+   "Zeile 20: Füge eine kurze Erklärung hinzu, warum Can hacken kann (z.B. 'Ich bin ziemlich gut im Programmieren...').",
+   "Zeile 28: Gib Can ein stärkeres Motiv. Vielleicht fühlt er sich von den anderen übersehen und will beweisen, dass er auch etwas Besonderes kann.",
+   "Zeile 34: Schreibe die Entschuldigung um, um sie glaubwürdiger zu machen. Lass Can zeigen, dass er Linas Situation wirklich versteht.",
+   "Zeile 26: Füge eine kurze Szene hinzu, in der Can die Website hackt, um die Spannung zu erhöhen und Can's Fähigkeiten zu demonstrieren."
+  ]
+ },
+ "werkstatt_lauf": "39"
+}

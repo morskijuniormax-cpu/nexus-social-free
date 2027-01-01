@@ -1,0 +1,661 @@
+{
+ "saetze": [
+  "Lina, ich habe deine alten Posts – und ich werde sie veröffentlichen!",
+  "Lina, bleib mal cool. Die Stimme kommt mir bekannt vor.",
+  "Klingt nach 'nem Erpressungsversuch, Bruder.",
+  "Ich? Wallah, ich hab nichts damit zu tun.",
+  "Lina, denk nach. Wer kennt dich gut genug, um das zu machen?",
+  "Ehrlich jetzt? Das war dein Plan?",
+  "Und ich dachte, ich bin der Böse hier.",
+  "Jonas, ich habe dich beobachtet. Du wolltest Lina wirklich erpressen, oder?",
+  "Ich schwöre, ich war das nicht!",
+  "Lina, hör doch zu. Sie hat es nur gut gemeint.",
+  "Okay, okay, jetzt chill mal, Lina.",
+  "Ich mein ja nur, Bruder.",
+  "Lina, du weißt, dass Sammie recht hat.",
+  "Lina, bitte. Sie ist deine Schwester.",
+  "Okay, Leute, ich geh dann mal.",
+  "Jonas, bleib hier. Du warst doch auch beteiligt, oder?",
+  "Was? Nein, ich war das nicht!",
+  "Doch, warst du. Ich habe dich gesehen.",
+  "Mia, du spinnst doch!",
+  "Nein, tue ich nicht. Ich habe dich beobachtet.",
+  "Nein, Lina, ich schwöre!",
+  "Wer hat jetzt eigentlich gelogen?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "jonas",
+  "jonas",
+  "mia",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "jonas",
+  "mia",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "mia",
+  "jonas",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "neutral",
+  "frech",
+  "neutral",
+  "neutral",
+  "neutral",
+  "frech",
+  "neutral",
+  "neutral",
+  "neutral",
+  "frech",
+  "frech",
+  "neutral",
+  "neutral",
+  "frech",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Lina",
+  "peinliche Posts",
+  "Erpressung",
+  "Sammie",
+  "Jonas",
+  "Mia",
+  "Internet",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#erpressung",
+  "#internet",
+  "#geheimnisse",
+  "#familie",
+  "#wahrheit",
+  "#schule",
+  "#tiktokstory",
+  "#nexus"
+ ],
+ "titel": "Lina's peinliche Geheimnisse",
+ "stimmung": "spannung",
+ "beschreibung": "Lina wird erpresst, weil jemand ihre alten, peinlichen Social-Media-Posts hat. Doch die Erpresserin stellt sich als ihre eigene Schwester heraus, die ihr mit einer Lektion helfen will.",
+ "pruef_fehler": [
+  "zu kurz: 170 Wörter, nötig mindestens 215",
+  "nex spricht nur 0 Zeilen, nötig mindestens 4"
+ ],
+ "woerter": 170,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Lina entdeckt, dass jemand heimlich ihre alten, peinlichen Social-Media-Posts sammelt und droht, sie zu veröffentlichen – doch die Erpresserin stellt sich als ihre eigene Schwester heraus, die ihr mit einer Lektion helfen will.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: <Linas Schwester Sammie hat die peinlichen Posts gesammelt, um Lina eine Lektion zu erteilen. Sie will, dass Lina versteht, wie leicht man im Internet kompromittiert werden kann.>\nMOTIVE: <Lina: Will ihre peinlichen Posts schützen, verbirgt ihre Angst vor Bloßstellung. Sammie: Will Lina warnen, verbirgt ihre Identität als Erpresserin. Jonas: Will Lina erpressen, verbirgt seine Hinterlist. Mia: Will die Wahrheit herausfinden, verbirgt ihre Beobachtungen.>\nHOOK: <\"Lina, ich habe deine alten Posts – und ich werde sie veröffentlichen!\">\nKONFLIKT: <Lina will ihre peinlichen Posts schützen, ihre Reputation steht auf dem Spiel. Sammie will Lina warnen, riskiert dabei ihre Beziehung zu ihr. Jonas will Lina erpressen, verbirgt seine eigene Beteiligung.>\nHINWEISE: <1. Sammie kennt die peinlichen Posts auswendig. 2. Sammie ist die Einzige, die Lina wirklich gut kennt.>\nFALSCHE_FAEHRTE: <Jonas wird zuerst verdächtigt, weil er bekannt dafür ist, Leute zu erpressen.>\nESKALATION: <Die Erpresserin droht, die Posts zu veröffentlichen, wenn Lina nicht 100 Euro zahlt. Lina ist verzweifelt und willigt ein.>\nWENDUNG: <Als Lina das Geld übergeben will, stellt sich heraus, dass die Erpresserin ihre Schwester Sammie ist.>\nAUFLOESUNG: <Sammie erklärt: \"Ich wollte dir nur zeigen, wie leicht man im Internet erpresst werden kann. Bitte sei vorsichtiger mit dem, was du postest.\">\nENDE: <Lina versteht die Lektion und verspricht, vorsichtiger zu sein. Sammie und Lina versöhnen sich. Jonas wird von Mia entlarvt, die seine Beteiligung an der Erpressung beobachtet hat.>\nSTIMMUNG: <spannung>\nORTE: <stadt, wohnzimmer>",
+ "versuch": 1,
+ "dauer_s": 2481.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 334.7,
+  "plan_s": 473.6,
+  "dialog_s": 716.7,
+  "lektorat_s": 556.6,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "2299285021",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.51,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich habe dich“"
+   ],
+   "code_fehler": [
+    "zu kurz: 170 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich habe dich“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 4,
+     "zitat": "Ich? Wallah, ich hab nichts damit zu tun.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort klingt zu glatt und unaufrichtig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Was? Nein, ich war das nicht!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Antwort klingt zu übertrieben und unglaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Wer hat jetzt eigentlich gelogen?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und lässt zu viele Fragen offen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Lina wird erpresst und Jonas wird verdächtigt, aber Mia findet heraus, dass er doch beteiligt war.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Lina erpresst? Warum hat Jonas gelogen? Was waren das für Posts?"
+    ]
+   },
+   "zusammenfassung": "Lina wird von einer anonymen Stimme erpresst, die alte Posts von ihr veröffentlichen will. Mia und Jonas verdächtigen Jonas, aber er streitet alles ab. Mia deckt schließlich auf, dass Jonas doch beteiligt war.",
+   "anweisungen": [
+    "Entscheide dich für ein klares Motiv und eine Identität für den Erpresser.",
+    "Entwickle Jonas' Charakter weiter, um seine Lügen glaubwürdiger zu machen.",
+    "Füge mehr Interaktionen zwischen den Figuren ein, um den Konflikt zu vertiefen.",
+    "Entscheide dich für ein Ende, das entweder eine klare Auflösung oder eine interessante Frage für die Zuschauer stellt.",
+    "Vermeide es, zu viele Fragen offen zu lassen, um das Publikum nicht zu verwirren."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 376.3
+  },
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 3,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 4
+   },
+   "gesamt": 3.22,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 3,
+    "figuren": 4,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 2,
+    "ende": 2,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich habe dich“"
+   ],
+   "code_fehler": [
+    "zu kurz: 170 Wörter, nötig mindestens 215",
+    "nex spricht nur 0 Zeilen, nötig mindestens 4"
+   ],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich habe dich“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Lina, ich habe deine alten Posts",
+     "kriterium": "hook",
+     "problem": "Der Einstieg ist zu abrupt und wenig fesselnd. Es fehlt eine Erklärung, warum diese Posts so wichtig sind.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Klingt nach 'nem Erpressungsversuch, Bruder.",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. Die Figuren sprechen nicht authentisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Jonas, ich habe dich beobachtet.",
+     "kriterium": "logik",
+     "problem": "Mias Behauptung, Jonas beobachtet zu haben, ohne dass dies vorher angedeutet wurde, ist unlogisch. Wie lange hat sie ihn beobachtet und warum?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Okay, Leute, ich geh dann mal.",
+     "kriterium": "straffheit",
+     "problem": "Jonas' plötzlicher Abgang ist unmotiviert und unterbricht den Spannungsbogen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Doch, warst du. Ich habe dich gesehen.",
+     "kriterium": "figuren",
+     "problem": "Mias plötzliche Entschlossenheit und die Behauptung, Jonas gesehen zu haben, wirken unglaubwürdig, da es keine Vorbereitung gab.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Wer hat jetzt eigentlich gelogen?",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung und lässt den Zuschauer frustriert zurück.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Jemand droht, alte Posts von Lina zu veröffentlichen, was zu Verdächtigungen und Anschuldigungen führt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Drohung ausgesprochen?",
+     "Warum sollte jemand Lina erpressen?",
+     "Welche alten Posts sind gemeint?",
+     "Warum glaubt Mia Jonas?"
+    ]
+   },
+   "zusammenfassung": "Jemand droht, alte Posts von Lina zu veröffentlichen. Mia beobachtet Jonas und beschuldigt ihn der Erpressung, während Jonas sich wehrt und unschuldig erscheint. Am Ende bleibt unklar, wer wirklich gelogen hat.",
+   "anweisungen": [
+    "Zeile 0: Ersetze die erste Zeile durch einen fesselnden Einstieg, der die Bedeutung der alten Posts erklärt und die Spannung aufbaut.",
+    "Zeile 3-12: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übertriebenen Slang.",
+    "Zeile 8: Füge eine Szene hinzu, in der Mia Jonas beobachtet, bevor sie ihn beschuldigt. Dies erhöht die Glaubwürdigkeit.",
+    "Zeile 15: Gib Jonas einen stärkeren Grund für seinen Abgang, der mit der Handlung zusammenhängt.",
+    "Zeile 18: Zeige, wie Mia Jonas beobachtet hat, anstatt es nur zu behaupten.",
+    "Zeile 22: Schreibe ein Ende, das entweder die Wahrheit aufdeckt oder einen Cliffhanger erzeugt, der zum Weitersehen anregt. Vermeide eine bloße Frage an den Zuschauer."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 537.6
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 3.5,
+   "figuren": 4.5,
+   "konflikt": 5.5,
+   "dialog": 4.5,
+   "wendung": 2.5,
+   "ende": 2.5,
+   "straffheit": 4.5
+  },
+  "gesamt": 3.87,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.51,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich habe dich“"
+    ],
+    "code_fehler": [
+     "zu kurz: 170 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich habe dich“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 4,
+      "zitat": "Ich? Wallah, ich hab nichts damit zu tun.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort klingt zu glatt und unaufrichtig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Was? Nein, ich war das nicht!",
+      "kriterium": "dialog",
+      "problem": "Jonas' Antwort klingt zu übertrieben und unglaubwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Wer hat jetzt eigentlich gelogen?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und lässt zu viele Fragen offen.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Lina wird erpresst und Jonas wird verdächtigt, aber Mia findet heraus, dass er doch beteiligt war.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Lina erpresst? Warum hat Jonas gelogen? Was waren das für Posts?"
+     ]
+    },
+    "zusammenfassung": "Lina wird von einer anonymen Stimme erpresst, die alte Posts von ihr veröffentlichen will. Mia und Jonas verdächtigen Jonas, aber er streitet alles ab. Mia deckt schließlich auf, dass Jonas doch beteiligt war.",
+    "anweisungen": [
+     "Entscheide dich für ein klares Motiv und eine Identität für den Erpresser.",
+     "Entwickle Jonas' Charakter weiter, um seine Lügen glaubwürdiger zu machen.",
+     "Füge mehr Interaktionen zwischen den Figuren ein, um den Konflikt zu vertiefen.",
+     "Entscheide dich für ein Ende, das entweder eine klare Auflösung oder eine interessante Frage für die Zuschauer stellt.",
+     "Vermeide es, zu viele Fragen offen zu lassen, um das Publikum nicht zu verwirren."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 376.3
+   },
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 3,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 4
+    },
+    "gesamt": 3.22,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 3,
+     "figuren": 4,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 2,
+     "ende": 2,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich habe dich“"
+    ],
+    "code_fehler": [
+     "zu kurz: 170 Wörter, nötig mindestens 215",
+     "nex spricht nur 0 Zeilen, nötig mindestens 4"
+    ],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich habe dich“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "Zitat": "Lina, ich habe deine alten Posts",
+      "kriterium": "hook",
+      "problem": "Der Einstieg ist zu abrupt und wenig fesselnd. Es fehlt eine Erklärung, warum diese Posts so wichtig sind.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Klingt nach 'nem Erpressungsversuch, Bruder.",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben. Die Figuren sprechen nicht authentisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Jonas, ich habe dich beobachtet.",
+      "kriterium": "logik",
+      "problem": "Mias Behauptung, Jonas beobachtet zu haben, ohne dass dies vorher angedeutet wurde, ist unlogisch. Wie lange hat sie ihn beobachtet und warum?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Okay, Leute, ich geh dann mal.",
+      "kriterium": "straffheit",
+      "problem": "Jonas' plötzlicher Abgang ist unmotiviert und unterbricht den Spannungsbogen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "Zitat": "Doch, warst du. Ich habe dich gesehen.",
+      "kriterium": "figuren",
+      "problem": "Mias plötzliche Entschlossenheit und die Behauptung, Jonas gesehen zu haben, wirken unglaubwürdig, da es keine Vorbereitung gab.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Wer hat jetzt eigentlich gelogen?",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung und lässt den Zuschauer frustriert zurück.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Jemand droht, alte Posts von Lina zu veröffentlichen, was zu Verdächtigungen und Anschuldigungen führt.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Drohung ausgesprochen?",
+      "Warum sollte jemand Lina erpressen?",
+      "Welche alten Posts sind gemeint?",
+      "Warum glaubt Mia Jonas?"
+     ]
+    },
+    "zusammenfassung": "Jemand droht, alte Posts von Lina zu veröffentlichen. Mia beobachtet Jonas und beschuldigt ihn der Erpressung, während Jonas sich wehrt und unschuldig erscheint. Am Ende bleibt unklar, wer wirklich gelogen hat.",
+    "anweisungen": [
+     "Zeile 0: Ersetze die erste Zeile durch einen fesselnden Einstieg, der die Bedeutung der alten Posts erklärt und die Spannung aufbaut.",
+     "Zeile 3-12: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übertriebenen Slang.",
+     "Zeile 8: Füge eine Szene hinzu, in der Mia Jonas beobachtet, bevor sie ihn beschuldigt. Dies erhöht die Glaubwürdigkeit.",
+     "Zeile 15: Gib Jonas einen stärkeren Grund für seinen Abgang, der mit der Handlung zusammenhängt.",
+     "Zeile 18: Zeige, wie Mia Jonas beobachtet hat, anstatt es nur zu behaupten.",
+     "Zeile 22: Schreibe ein Ende, das entweder die Wahrheit aufdeckt oder einen Cliffhanger erzeugt, der zum Weitersehen anregt. Vermeide eine bloße Frage an den Zuschauer."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 537.6
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.51",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.22",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich habe dich“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich habe dich“"
+  ],
+  "code_fehler": [
+   "zu kurz: 170 Wörter, nötig mindestens 215",
+   "nex spricht nur 0 Zeilen, nötig mindestens 4"
+  ],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich habe dich“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 4,
+    "zitat": "Ich? Wallah, ich hab nichts damit zu tun.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Antwort klingt zu glatt und unaufrichtig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Was? Nein, ich war das nicht!",
+    "kriterium": "dialog",
+    "problem": "Jonas' Antwort klingt zu übertrieben und unglaubwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Wer hat jetzt eigentlich gelogen?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und lässt zu viele Fragen offen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 0,
+    "Zitat": "Lina, ich habe deine alten Posts",
+    "kriterium": "hook",
+    "problem": "Der Einstieg ist zu abrupt und wenig fesselnd. Es fehlt eine Erklärung, warum diese Posts so wichtig sind.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Klingt nach 'nem Erpressungsversuch, Bruder.",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und übertrieben. Die Figuren sprechen nicht authentisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Jonas, ich habe dich beobachtet.",
+    "kriterium": "logik",
+    "problem": "Mias Behauptung, Jonas beobachtet zu haben, ohne dass dies vorher angedeutet wurde, ist unlogisch. Wie lange hat sie ihn beobachtet und warum?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Okay, Leute, ich geh dann mal.",
+    "kriterium": "straffheit",
+    "problem": "Jonas' plötzlicher Abgang ist unmotiviert und unterbricht den Spannungsbogen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "Zitat": "Doch, warst du. Ich habe dich gesehen.",
+    "kriterium": "figuren",
+    "problem": "Mias plötzliche Entschlossenheit und die Behauptung, Jonas gesehen zu haben, wirken unglaubwürdig, da es keine Vorbereitung gab.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Wer hat jetzt eigentlich gelogen?",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es bietet keine Auflösung und lässt den Zuschauer frustriert zurück.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Jemand droht, alte Posts von Lina zu veröffentlichen, was zu Verdächtigungen und Anschuldigungen führt.",
+   "wer_ist_verantwortlich": "unklar",
+   "motiv": "unklar",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat die Drohung ausgesprochen?",
+    "Warum sollte jemand Lina erpressen?",
+    "Welche alten Posts sind gemeint?",
+    "Warum glaubt Mia Jonas?"
+   ]
+  },
+  "zusammenfassung": "Jemand droht, alte Posts von Lina zu veröffentlichen. Mia beobachtet Jonas und beschuldigt ihn der Erpressung, während Jonas sich wehrt und unschuldig erscheint. Am Ende bleibt unklar, wer wirklich gelogen hat.",
+  "anweisungen": [
+   "Entscheide dich für ein klares Motiv und eine Identität für den Erpresser.",
+   "Entwickle Jonas' Charakter weiter, um seine Lügen glaubwürdiger zu machen.",
+   "Füge mehr Interaktionen zwischen den Figuren ein, um den Konflikt zu vertiefen.",
+   "Entscheide dich für ein Ende, das entweder eine klare Auflösung oder eine interessante Frage für die Zuschauer stellt.",
+   "Vermeide es, zu viele Fragen offen zu lassen, um das Publikum nicht zu verwirren.",
+   "Zeile 0: Ersetze die erste Zeile durch einen fesselnden Einstieg, der die Bedeutung der alten Posts erklärt und die Spannung aufbaut.",
+   "Zeile 3-12: Überarbeite den Dialog, um ihn natürlicher und authentischer klingen zu lassen. Vermeide übertriebenen Slang.",
+   "Zeile 8: Füge eine Szene hinzu, in der Mia Jonas beobachtet, bevor sie ihn beschuldigt. Dies erhöht die Glaubwürdigkeit.",
+   "Zeile 15: Gib Jonas einen stärkeren Grund für seinen Abgang, der mit der Handlung zusammenhängt.",
+   "Zeile 18: Zeige, wie Mia Jonas beobachtet hat, anstatt es nur zu behaupten.",
+   "Zeile 22: Schreibe ein Ende, das entweder die Wahrheit aufdeckt oder einen Cliffhanger erzeugt, der zum Weitersehen anregt. Vermeide eine bloße Frage an den Zuschauer."
+  ]
+ },
+ "werkstatt_lauf": "39"
+}

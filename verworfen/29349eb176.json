@@ -1,0 +1,699 @@
+{
+ "saetze": [
+  "Ich schwöre, ich hab die Videos gelöscht, aber sie kommen einfach zurück!",
+  "Mia, du musst mir helfen! Diese Videos dürfen nie ans Licht!",
+  "Robin, wer wusste noch von dem USB-Stick?",
+  "Alter, was ist los? Du siehst aus wie ein Zombie.",
+  "Nex, das ist kein Witz. Da sind Videos von mir als Baby, die einfach nicht verschwinden!",
+  "Ich hab den Stick gefunden und die Videos gesehen. Sie sind wirklich peinlich.",
+  "Mia, warum hast du nicht gleich Bescheid gesagt?",
+  "Ich wollte erst verstehen, warum sie so wichtig sind.",
+  "Hey, dein Bruder hat vorhin an deinem Laptop rumgespielt.",
+  "Was? Warum?",
+  "Vielleicht weiß er etwas.",
+  "Kleiner Bruder, hast du an meinem Laptop gespielt?",
+  "Was genau hast du gemacht?",
+  "Typisch Technik-Chaos! Aber wenigstens wissen wir jetzt, wer der wahre Held ist – der kleine Bruder!",
+  "Mia, du hast die Videos gezeigt, stimmt's? Wer sonst sollte sie immer wiederherstellen?",
+  "Robin, ich würde nie so etwas tun. Ich wollte nur verstehen, warum sie so wichtig sind.",
+  "Bruder, jetzt chill mal. Mia ist doch nicht blöd genug, um so was zu machen.",
+  "Aber wer dann? Die Videos tauchen doch nicht von alleine auf!",
+  "Vielleicht sollten wir nochmal mit deinem Bruder reden. Er könnte mehr wissen, als er sagt.",
+  "Aber warum hast du mir nichts gesagt? Jetzt sind die Videos überall!",
+  "Vielleicht sollten wir erstmal schauen, ob wir die Videos wirklich komplett löschen können.",
+  "Ich schau mal, ob ich was machen kann. Ich bin zwar kein Tech-Genie, aber ich kann's versuchen.",
+  "Beeil dich, Nex. Ich kann nicht mehr in die Schule gehen, wenn die Videos rumgehen.",
+  "Wir kriegen das hin, Robin. Vertrau uns einfach.",
+  "Und wer hat schon mal versucht, Dateien zu löschen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "lustig",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "USB-Stick",
+  "peinliche Videos",
+  "kleiner Bruder",
+  "Technik-Chaos",
+  "Geheimnis",
+  "Jugendzimmer",
+  "Wohnzimmer",
+  "Wahrheit"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#TikTokStory",
+  "#PeinlicheMomente",
+  "#TechnikChaos",
+  "#Geschwister",
+  "#Jugendzimmer",
+  "#Wohnzimmer",
+  "#LustigeMissverständnisse"
+ ],
+ "titel": "Der USB-Stick-Albtraum",
+ "stimmung": "lustig",
+ "beschreibung": "Mia findet einen USB-Stick mit peinlichen Videos von Robin. Die Dateien lassen sich nicht löschen, bis sich herausstellt, dass Mias kleiner Bruder sie unabsichtlich sichert. Eine lustige Verwechslung mit überraschender Wendung!",
+ "pruef_fehler": [],
+ "woerter": 279,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "robin",
+  "mia"
+ ],
+ "idee": "Mia findet einen alten USB-Stick, auf dem peinliche Videos von Robin aus ihrer Kindheit sind, die er unbedingt löschen will, doch die Dateien tauchen immer wieder auf, bis sich herausstellt, dass Mias kleiner Bruder sie unabsichtlich sichert.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: Mias kleiner Bruder hat die Videos unabsichtlich immer wieder gesichert, weil er dachte, er hilft Robin, indem er die Dateien \"sichert\".\nMOTIVE:\n- Nex: Will helfen, die Videos zu löschen und Robin retten.\n- Robin: Will die peinlichen Videos loswerden und sein Image retten.\n- Mia: Will die Wahrheit ans Licht bringen und verstehen, warum die Videos nicht verschwinden.\nHOOK: \"Ich schwöre, ich hab die Videos gelöscht, aber sie kommen einfach zurück!\"\nKONFLIKT: Robin will die peinlichen Videos loswerden, Mia will die Wahrheit herausfinden, und Nex will beide unterstützen.\nHINWEISE:\n- Mia: \"Robin, wer wusste noch von dem USB-Stick?\"\n- Nex: \"Hey, dein Bruder hat vorhin an deinem Laptop rumgespielt.\"\nFALSCHE_FAEHRTE: Anfangs verdächtigt man Mia, weil sie die Videos zuerst entdeckt hat und nicht sofort Robin informiert.\nESKALATION: Die Videos tauchen immer wieder auf, sogar nach Formatierung des Sticks. Robin wird immer verzweifelter, Mia immer neugieriger.\nWENDUNG: Mias kleiner Bruder gesteht, dass er die Videos immer wieder gesichert hat, weil er dachte, er hilft Robin.\nAUFLOESUNG: Bruder: \"Ich wollte doch nur helfen, Robin. Ich dachte, du brauchst die Videos sicher.\"\nENDE: Nex lacht und sagt: \"Typisch Technik-Chaos! Aber wenigstens wissen wir jetzt, wer der wahre Held ist – der kleine Bruder!\"\nSTIMMUNG: lustig\nORTE: jugendzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 2018.4,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 189.1,
+  "plan_s": 360.2,
+  "dialog_s": 615.8,
+  "lektorat_s": 547.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "29349eb176",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.07,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Ich schwöre, ich hab die Videos gelöscht, aber sie kommen einfach zurück!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Mia, du hast die Videos gezeigt, stimmt's? Wer sonst sollte sie immer wiederherstellen?",
+     "kriterium": "logik",
+     "problem": "Robin beschuldigt Mia ohne Beweise und ohne nach anderen Möglichkeiten zu suchen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 24,
+     "zitat": "Wir kriegen das hin, Robin. Vertrau uns einfach.",
+     "kriterium": "konflikt",
+     "problem": "Die Geschichte endet mit einer zuversichtlichen Aussage, ohne dass der Konflikt gelöst wurde.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Peinliche Babyvideos von Robin tauchen immer wieder auf seinem Laptop auf.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Videos wiederhergestellt? Warum tun sie das? Was will derjenige damit erreichen?"
+    ]
+   },
+   "zusammenfassung": "Robin hat peinliche Babyvideos auf seinem Laptop, die immer wieder auftauchen. Er verdächtigt Mia, die Videos gezeigt zu haben, aber sie leugnet es. Sie versuchen herauszufinden, wer die Videos wiederherstellt.",
+   "anweisungen": [
+    "In der Einleitung sollte mehr Spannung und Neugierde erzeugt werden.",
+    "Robin sollte seine Beschuldigungen gegen Mia überdenken und nach anderen Möglichkeiten suchen.",
+    "Die Geschichte sollte mit einer Auflösung des Konflikts enden, um die Spannung aufzulösen.",
+    "Es wäre hilfreich, mehr Informationen über die Videos und warum sie so wichtig sind, zu geben.",
+    "Die Figuren sollten mehr Tiefe und Motivation erhalten, um ihre Entscheidungen nachvollziehbar zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 388.5
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.22,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "dialog",
+     "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Diese Videos dürfen nie ans Licht!",
+     "Kriterium": "dialog",
+     "problem": "Übertrieben dramatischer Dialog, wirkt unnatürlich für Teenager.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 6,
+     "Zitat": "Sie sind wirklich peinlich.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist zu direkt und erklärt zu viel. Zeige, nicht erzähle.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Mia, warum hast du nicht gleich Bescheid gesagt?",
+     "Kriterium": "konflikt",
+     "problem": "Der Konflikt ist zu schnell und oberflächlich. Es fehlt an Spannung und Tiefe.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 9,
+     "Zitat": "Hey, dein Bruder hat vorhin an deinem Laptop rumgespielt.",
+     "Kriterium": "logik",
+     "problem": "Die Information kommt ohne Vorwarnung und wirkt konstruiert. Wie wusste Nex das?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Aber wenigstens wissen wir jetzt, wer der wahre Held ist – der kleine Bruder!",
+     "Kriterium": "figuren",
+     "problem": "Nex' Kommentar ist unpassend und trivialisiert die Situation. Er wirkt hier uncharakteristisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 15,
+     "Zitat": "Mia, du hast die Videos gezeigt, stimmt's?",
+     "Kriterium": "konflikt",
+     "problem": "Die Anschuldigung kommt abrupt und ohne Beweise. Es fehlt an einer glaubwürdigen Eskalation.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Aber warum hast du mir nichts gesagt?",
+     "Kriterium": "dialog",
+     "problem": "Wiederholung des Vorwurfs, ohne neue Informationen. Der Dialog dreht sich im Kreis.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "Zitat": "Beeil dich, Nex. Ich kann nicht mehr in die Schule gehen, wenn die Videos rumgehen.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist zu dramatisch und wiederholt die Angst des Charakters. Wirkt unnatürlich.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Peinliche Babyvideos von Robin tauchen auf und verbreiten sich.",
+    "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass es der kleine Bruder von Robin oder Mia war, aber es ist nicht bewiesen.",
+    "motiv": "Der kleine Bruder spielte angeblich an Robins Laptop herum. Mias Motiv ist unklar, sie sagt, sie wollte nur verstehen, warum die Videos wichtig sind.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Warum hat der kleine Bruder an Robins Laptop gespielt?",
+     "Warum sind die Videos so wichtig für Robin?",
+     "Wer hat die Videos tatsächlich verbreitet?"
+    ]
+   },
+   "zusammenfassung": "Robin ist in Panik, weil peinliche Babyvideos von ihm auftauchen. Er vermutet Mia, aber Nex vermutet seinen kleinen Bruder. Sie versuchen, die Videos zu löschen, während Robin sich Sorgen macht, dass sie an die Öffentlichkeit gelangen.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um ihn weniger dramatisch und natürlicher klingen zu lassen. Vermeide übertriebene Ausrufe.",
+    "Zeile 6: Lass Mia die Peinlichkeit der Videos durch ihre Reaktion zeigen, anstatt es direkt zu sagen.",
+    "Zeile 7-15: Baue den Konflikt langsam auf. Lass Mia ihre Beweggründe deutlicher erklären und Nex' Enthüllung über den Bruder glaubwürdiger machen (z.B. durch einen Hinweis von Robin).",
+    "Zeile 14: Entferne Nex' Kommentar über den \"Helden\". Er lenkt von der eigentlichen Problematik ab.",
+    "Zeile 15: Gib Mia eine stärkere Verteidigung gegen die Anschuldigung. Lass sie ihre Perspektive erklären.",
+    "Zeile 20: Vermeide die Wiederholung des Vorwurfs. Konzentriere dich stattdessen auf die Suche nach einer Lösung.",
+    "Zeile 23: Reduziere die Dramatik des Dialogs. Konzentriere dich auf die Handlung (das Löschen der Videos).",
+    "Füge eine Wendung hinzu: Lass den kleinen Bruder einen entscheidenden Hinweis geben, der die Ermittlungen voranbringt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 618.0
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.0,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.0,
+   "dialog": 4.0,
+   "wendung": 3.0,
+   "ende": 4.0,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.15,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.07,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Ich schwöre, ich hab die Videos gelöscht, aber sie kommen einfach zurück!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Mia, du hast die Videos gezeigt, stimmt's? Wer sonst sollte sie immer wiederherstellen?",
+      "kriterium": "logik",
+      "problem": "Robin beschuldigt Mia ohne Beweise und ohne nach anderen Möglichkeiten zu suchen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 24,
+      "zitat": "Wir kriegen das hin, Robin. Vertrau uns einfach.",
+      "kriterium": "konflikt",
+      "problem": "Die Geschichte endet mit einer zuversichtlichen Aussage, ohne dass der Konflikt gelöst wurde.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Peinliche Babyvideos von Robin tauchen immer wieder auf seinem Laptop auf.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Videos wiederhergestellt? Warum tun sie das? Was will derjenige damit erreichen?"
+     ]
+    },
+    "zusammenfassung": "Robin hat peinliche Babyvideos auf seinem Laptop, die immer wieder auftauchen. Er verdächtigt Mia, die Videos gezeigt zu haben, aber sie leugnet es. Sie versuchen herauszufinden, wer die Videos wiederherstellt.",
+    "anweisungen": [
+     "In der Einleitung sollte mehr Spannung und Neugierde erzeugt werden.",
+     "Robin sollte seine Beschuldigungen gegen Mia überdenken und nach anderen Möglichkeiten suchen.",
+     "Die Geschichte sollte mit einer Auflösung des Konflikts enden, um die Spannung aufzulösen.",
+     "Es wäre hilfreich, mehr Informationen über die Videos und warum sie so wichtig sind, zu geben.",
+     "Die Figuren sollten mehr Tiefe und Motivation erhalten, um ihre Entscheidungen nachvollziehbar zu machen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 388.5
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.22,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "dialog",
+      "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Diese Videos dürfen nie ans Licht!",
+      "Kriterium": "dialog",
+      "problem": "Übertrieben dramatischer Dialog, wirkt unnatürlich für Teenager.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 6,
+      "Zitat": "Sie sind wirklich peinlich.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist zu direkt und erklärt zu viel. Zeige, nicht erzähle.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Mia, warum hast du nicht gleich Bescheid gesagt?",
+      "Kriterium": "konflikt",
+      "problem": "Der Konflikt ist zu schnell und oberflächlich. Es fehlt an Spannung und Tiefe.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 9,
+      "Zitat": "Hey, dein Bruder hat vorhin an deinem Laptop rumgespielt.",
+      "Kriterium": "logik",
+      "problem": "Die Information kommt ohne Vorwarnung und wirkt konstruiert. Wie wusste Nex das?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Aber wenigstens wissen wir jetzt, wer der wahre Held ist – der kleine Bruder!",
+      "Kriterium": "figuren",
+      "problem": "Nex' Kommentar ist unpassend und trivialisiert die Situation. Er wirkt hier uncharakteristisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 15,
+      "Zitat": "Mia, du hast die Videos gezeigt, stimmt's?",
+      "Kriterium": "konflikt",
+      "problem": "Die Anschuldigung kommt abrupt und ohne Beweise. Es fehlt an einer glaubwürdigen Eskalation.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Aber warum hast du mir nichts gesagt?",
+      "Kriterium": "dialog",
+      "problem": "Wiederholung des Vorwurfs, ohne neue Informationen. Der Dialog dreht sich im Kreis.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "Zitat": "Beeil dich, Nex. Ich kann nicht mehr in die Schule gehen, wenn die Videos rumgehen.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist zu dramatisch und wiederholt die Angst des Charakters. Wirkt unnatürlich.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Peinliche Babyvideos von Robin tauchen auf und verbreiten sich.",
+     "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass es der kleine Bruder von Robin oder Mia war, aber es ist nicht bewiesen.",
+     "motiv": "Der kleine Bruder spielte angeblich an Robins Laptop herum. Mias Motiv ist unklar, sie sagt, sie wollte nur verstehen, warum die Videos wichtig sind.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Warum hat der kleine Bruder an Robins Laptop gespielt?",
+      "Warum sind die Videos so wichtig für Robin?",
+      "Wer hat die Videos tatsächlich verbreitet?"
+     ]
+    },
+    "zusammenfassung": "Robin ist in Panik, weil peinliche Babyvideos von ihm auftauchen. Er vermutet Mia, aber Nex vermutet seinen kleinen Bruder. Sie versuchen, die Videos zu löschen, während Robin sich Sorgen macht, dass sie an die Öffentlichkeit gelangen.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog, um ihn weniger dramatisch und natürlicher klingen zu lassen. Vermeide übertriebene Ausrufe.",
+     "Zeile 6: Lass Mia die Peinlichkeit der Videos durch ihre Reaktion zeigen, anstatt es direkt zu sagen.",
+     "Zeile 7-15: Baue den Konflikt langsam auf. Lass Mia ihre Beweggründe deutlicher erklären und Nex' Enthüllung über den Bruder glaubwürdiger machen (z.B. durch einen Hinweis von Robin).",
+     "Zeile 14: Entferne Nex' Kommentar über den \"Helden\". Er lenkt von der eigentlichen Problematik ab.",
+     "Zeile 15: Gib Mia eine stärkere Verteidigung gegen die Anschuldigung. Lass sie ihre Perspektive erklären.",
+     "Zeile 20: Vermeide die Wiederholung des Vorwurfs. Konzentriere dich stattdessen auf die Suche nach einer Lösung.",
+     "Zeile 23: Reduziere die Dramatik des Dialogs. Konzentriere dich auf die Handlung (das Löschen der Videos).",
+     "Füge eine Wendung hinzu: Lass den kleinen Bruder einen entscheidenden Hinweis geben, der die Ermittlungen voranbringt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 618.0
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.22",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "dialog −1 (Code-Prüfung): „bruder“ 5-mal – wirkt wie Füllwort"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "dialog",
+    "problem": "„bruder“ 5-mal – wirkt wie Füllwort"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Ich schwöre, ich hab die Videos gelöscht, aber sie kommen einfach zurück!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu neutral und gibt keine Spannung oder Neugierde.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Mia, du hast die Videos gezeigt, stimmt's? Wer sonst sollte sie immer wiederherstellen?",
+    "kriterium": "logik",
+    "problem": "Robin beschuldigt Mia ohne Beweise und ohne nach anderen Möglichkeiten zu suchen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 24,
+    "zitat": "Wir kriegen das hin, Robin. Vertrau uns einfach.",
+    "kriterium": "konflikt",
+    "problem": "Die Geschichte endet mit einer zuversichtlichen Aussage, ohne dass der Konflikt gelöst wurde.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Diese Videos dürfen nie ans Licht!",
+    "Kriterium": "dialog",
+    "problem": "Übertrieben dramatischer Dialog, wirkt unnatürlich für Teenager.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 6,
+    "Zitat": "Sie sind wirklich peinlich.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist zu direkt und erklärt zu viel. Zeige, nicht erzähle.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Mia, warum hast du nicht gleich Bescheid gesagt?",
+    "Kriterium": "konflikt",
+    "problem": "Der Konflikt ist zu schnell und oberflächlich. Es fehlt an Spannung und Tiefe.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 9,
+    "Zitat": "Hey, dein Bruder hat vorhin an deinem Laptop rumgespielt.",
+    "Kriterium": "logik",
+    "problem": "Die Information kommt ohne Vorwarnung und wirkt konstruiert. Wie wusste Nex das?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Aber wenigstens wissen wir jetzt, wer der wahre Held ist – der kleine Bruder!",
+    "Kriterium": "figuren",
+    "problem": "Nex' Kommentar ist unpassend und trivialisiert die Situation. Er wirkt hier uncharakteristisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 15,
+    "Zitat": "Mia, du hast die Videos gezeigt, stimmt's?",
+    "Kriterium": "konflikt",
+    "problem": "Die Anschuldigung kommt abrupt und ohne Beweise. Es fehlt an einer glaubwürdigen Eskalation.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Aber warum hast du mir nichts gesagt?",
+    "Kriterium": "dialog",
+    "problem": "Wiederholung des Vorwurfs, ohne neue Informationen. Der Dialog dreht sich im Kreis.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "Zitat": "Beeil dich, Nex. Ich kann nicht mehr in die Schule gehen, wenn die Videos rumgehen.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist zu dramatisch und wiederholt die Angst des Charakters. Wirkt unnatürlich.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Peinliche Babyvideos von Robin tauchen auf und verbreiten sich.",
+   "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass es der kleine Bruder von Robin oder Mia war, aber es ist nicht bewiesen.",
+   "motiv": "Der kleine Bruder spielte angeblich an Robins Laptop herum. Mias Motiv ist unklar, sie sagt, sie wollte nur verstehen, warum die Videos wichtig sind.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Warum hat der kleine Bruder an Robins Laptop gespielt?",
+    "Warum sind die Videos so wichtig für Robin?",
+    "Wer hat die Videos tatsächlich verbreitet?"
+   ]
+  },
+  "zusammenfassung": "Robin ist in Panik, weil peinliche Babyvideos von ihm auftauchen. Er vermutet Mia, aber Nex vermutet seinen kleinen Bruder. Sie versuchen, die Videos zu löschen, während Robin sich Sorgen macht, dass sie an die Öffentlichkeit gelangen.",
+  "anweisungen": [
+   "In der Einleitung sollte mehr Spannung und Neugierde erzeugt werden.",
+   "Robin sollte seine Beschuldigungen gegen Mia überdenken und nach anderen Möglichkeiten suchen.",
+   "Die Geschichte sollte mit einer Auflösung des Konflikts enden, um die Spannung aufzulösen.",
+   "Es wäre hilfreich, mehr Informationen über die Videos und warum sie so wichtig sind, zu geben.",
+   "Die Figuren sollten mehr Tiefe und Motivation erhalten, um ihre Entscheidungen nachvollziehbar zu machen.",
+   "Zeile 2: Überarbeite den Dialog, um ihn weniger dramatisch und natürlicher klingen zu lassen. Vermeide übertriebene Ausrufe.",
+   "Zeile 6: Lass Mia die Peinlichkeit der Videos durch ihre Reaktion zeigen, anstatt es direkt zu sagen.",
+   "Zeile 7-15: Baue den Konflikt langsam auf. Lass Mia ihre Beweggründe deutlicher erklären und Nex' Enthüllung über den Bruder glaubwürdiger machen (z.B. durch einen Hinweis von Robin).",
+   "Zeile 14: Entferne Nex' Kommentar über den \"Helden\". Er lenkt von der eigentlichen Problematik ab.",
+   "Zeile 15: Gib Mia eine stärkere Verteidigung gegen die Anschuldigung. Lass sie ihre Perspektive erklären.",
+   "Zeile 20: Vermeide die Wiederholung des Vorwurfs. Konzentriere dich stattdessen auf die Suche nach einer Lösung.",
+   "Zeile 23: Reduziere die Dramatik des Dialogs. Konzentriere dich auf die Handlung (das Löschen der Videos).",
+   "Füge eine Wendung hinzu: Lass den kleinen Bruder einen entscheidenden Hinweis geben, der die Ermittlungen voranbringt."
+  ]
+ },
+ "werkstatt_lauf": "39"
+}

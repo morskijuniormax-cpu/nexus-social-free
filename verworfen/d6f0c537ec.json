@@ -1,0 +1,782 @@
+{
+ "saetze": [
+  "Mia, warum schreibst du mit meiner Ex?",
+  "Mia, was läuft da zwischen dir und Sarah? Ich dachte, wir sind Freunde.",
+  "Nex, es ist nicht so, wie du denkst. Ehrlich jetzt?",
+  "Nex, deine beste Freundin schreibt mit deiner Ex. Das ist doch mal ein starkes Stück.",
+  "Starkes Stück? Das ist Verrat, Mia! Ich dachte, wir vertrauen uns.",
+  "Ich wollte Lina helfen. Sie hat genug durchgemacht.",
+  "Klar, Mia. Und ich bin der Weihnachtsmann. Gib’s zu, du willst dich nur wichtig machen.",
+  "Mia, du bist doch immer so ehrlich. Warum versteckst du das vor mir?",
+  "Ich hatte Angst, dass du es falsch verstehst. Ich wollte nicht, dass Lina noch mehr leiden muss.",
+  "Und was habt ihr geschrieben?",
+  "Ich habe Sarah gesagt, dass sie aufhören soll, Lina zu mobben. Ich wollte, dass sie sich entschuldigt.",
+  "Nex, du bist so naiv. Mia hat dich die ganze Zeit hintergangen.",
+  "Halt die Klappe, Jonas. Das geht dich nichts an.",
+  "Nex, es tut mir leid, dass ich es dir nicht gesagt habe. Ich wollte nur das Richtige tun.",
+  "Ich weiß, Mia. Es tut mir leid, dass ich so ausgeflippt bin. Danke, dass du Lina helfen willst.",
+  "Wir müssen Lina gemeinsam unterstützen. Sie braucht uns. Und ich brauche dich als Freund.",
+  "Ich auch. Ich war nur so überrascht. Aber ich verstehe, warum du das getan hast.",
+  "Lina hat so viel durchgemacht. Ich wollte nicht, dass sie noch mehr leiden muss.",
+  "Wir werden ihr helfen. Gemeinsam.",
+  "Na toll, jetzt wird’s kitschig.",
+  "Werden Lina und Nex verstehen, was Mia für sie getan hat? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "jonas",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "nervoes",
+  "frech",
+  "wuetend",
+  "traurig",
+  "provokant",
+  "traurig",
+  "traurig",
+  "traurig",
+  "ruhig",
+  "frech",
+  "traurig",
+  "traurig",
+  "traurig",
+  "ruhig",
+  "traurig",
+  "ruhig",
+  "traurig",
+  "frech",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Eifersucht",
+  "Freundschaft",
+  "Geheimnis",
+  "Mobbing",
+  "Entschuldigung",
+  "Vertrauen"
+ ],
+ "hashtags": [
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Mobbing",
+  "#Eifersucht",
+  "#Jugend",
+  "#Drama",
+  "#Vertrauen",
+  "#Unterstützung"
+ ],
+ "titel": "Mias geheimes Dilemma",
+ "stimmung": "emotional",
+ "beschreibung": "Lina entdeckt, dass ihre beste Freundin Mia heimlich mit ihrer Ex-Freundin Sarah schreibt. Doch die Wahrheit ist überraschend und emotional. Werden sie Lina die Wahrheit sagen?",
+ "pruef_fehler": [],
+ "woerter": 257,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "jonas"
+ ],
+ "idee": "Lina entdeckt, dass ihre beste Freundin Mia heimlich mit ihrer Ex-Freundin Sarah schreibt, nachdem sie Lina vor der ganzen Klasse bloßgestellt hatte. Doch die Wahrheit ist, dass Mia nur versucht, Linas Ruf zu retten.",
+ "kategorie": "Eifersucht",
+ "plan": "WAHRHEIT: Mia hat heimlich mit Sarah geschrieben, um Lina zu helfen, nachdem Sarah Lina öffentlich bloßgestellt hatte. Mia wollte, dass Sarah aufhört, Lina zu mobben.\n\nMOTIVE:\n- Nex: Will Mia und Lina helfen, gerät in Eifersucht und Chaos.\n- Mia: Will Lina retten, verheimlicht ihre Aktionen aus Angst vor Misstrauen.\n- Jonas: Will sich wichtig machen, nutzt die Situation aus.\n\nHOOK: \"Mia, warum schreibst du mit meiner Ex?\"\n\nKONFLIKT: Nex will wissen, was Mia und Sarah schreiben, während Mia versucht, Lina zu schützen und Jonas die Situation ausnutzt.\n\nHINWEISE:\n- Nex: \"Mia, du bist doch immer so ehrlich.\"\n- Mia: \"Ich wollte nicht, dass Lina noch mehr leiden muss.\"\n\nFALSCHE_FAEHRTE: Nex verdächtigt Mia, mit Sarah gegen Lina zu intrigieren.\n\nESKALATION: Nex konfrontiert Sarah öffentlich, was die Situation verschlimmert.\n\nWENDUNG: Mia gesteht, dass sie mit Sarah schrieb, um Lina zu schützen.\n\nAUFLOESUNG: Mia: \"Ich wollte, dass Sarah aufhört, Lina zu mobben.\"\n\nENDE: Nex entschuldigt sich bei Mia und sie planen, Lina gemeinsam zu unterstützen.\n\nSTIMMUNG: emotional\n\nORTE: schulhof, jugendzimmer",
+ "id": "d6f0c537ec",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 5.66,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia, warum schreibst du mit meiner Ex?",
+     "kriterium": "dialog",
+     "problem": "Die Frage des Erzählers ist etwas unnatürlich, da er nicht Teil der Geschichte zu sein scheint.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Nex, es tut mir leid. Ich wollte nur helfen.",
+     "kriterium": "konflikt",
+     "problem": "Mias Entschuldigung kommt zu früh und mindert den Konflikt zwischen ihr und Nex.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Alter, Nex, du bist so naiv. Mia hat dich die ganze Zeit hintergangen.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Aussage ist übertrieben und passt nicht zu seinem Charakter als selbstbewusster und frecher Teenager.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat herausgefunden, dass Mia mit seiner Ex-Freundin Sarah geschrieben hat.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Lina helfen, die von Sarah gemobbt wird.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt, dass Mia mit seiner Ex-Freundin Sarah schreibt, und ist wütend. Mia erklärt, dass sie Lina helfen wollte, die von Sarah gemobbt wird. Nex ist traurig und enttäuscht, dass Mia ihm nichts gesagt hat, aber sie versprechen, Lina gemeinsam zu unterstützen.",
+   "anweisungen": [
+    "Entferne die Frage des Erzählers in Zeile 1, da sie unnatürlich ist.",
+    "Verschiebe Mias Entschuldigung in Zeile 14, um den Konflikt zwischen ihr und Nex zu stärken.",
+    "Passe Jonas' Aussage in Zeile 19 an, um sie zu seinem Charakter als selbstbewusster und frecher Teenager passend zu machen.",
+    "Füge eine überraschende Wendung hinzu, um die Geschichte interessanter zu gestalten.",
+    "Arbeite an den Dialogen, um sie natürlicher und passender für Teenager zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 236.6
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 5.61,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 6 gedeckelt: 2 offene Frage(n)"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Wallah, du kannst doch nicht",
+     "kriterium": "dialog",
+     "problem": "Der Gebrauch von 'Wallah' wirkt unnatürlich und erzwungen in diesem Kontext. Es passt nicht zum Charakter von Nex und wirkt eher wie ein Stereotyp.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Das ist doch mal proper fies.",
+     "kriterium": "dialog",
+     "problem": "Der Slang ist unpassend und wirkt aufgesetzt. Jonas' Sprüche wirken unauthentisch und wenig überzeugend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Und ich bin der Papst.",
+     "kriterium": "dialog",
+     "problem": "Der Vergleich ist platt und uninspiriert. Es lenkt von der eigentlichen Problematik ab.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Alter, Nex, das ist ja mal so was",
+     "kriterium": "straffheit",
+     "problem": "Wiederholung von 'Alter, Nex' und unnötige Füllwörter. Die Zeile bringt keine neue Information.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und warum hast du mir nichts gesagt?",
+     "kriterium": "konflikt",
+     "problem": "Nex' Reaktion wirkt nach der Erklärung von Mia etwas übertrieben. Der Konflikt wird dadurch weniger glaubwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Mia hat dich die ganze Zeit hintergangen.",
+     "kriterium": "figuren",
+     "problem": "Jonas' Aussage ist übertrieben und unangebracht. Sie verstärkt den negativen Eindruck von Jonas und trägt nicht zur Lösung des Konflikts bei.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Nex, bitte glaub mir.",
+     "kriterium": "ende",
+     "problem": "Die Geschichte endet abrupt mit einer einfachen Bitte. Es fehlt eine stärkere Auflösung oder ein nachdenklicher Moment.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat mit Sarah geschrieben, um sie aufzufordern, Lina nicht mehr zu mobben.",
+    "wer_ist_verantwortlich": "Mia hat die Kommunikation mit Sarah initiiert.",
+    "motiv": "Mia wollte Lina helfen und die Mobbing-Situation beenden.",
+    "wendung": "Die Wendung ist, dass Mia nicht aus Eifersucht, sondern aus dem Wunsch heraus gehandelt hat, Lina zu schützen.",
+    "offene_fragen": [
+     "Warum hat Lina die Mobbing-Situation ausgelöst?",
+     "Warum hat Mia Nex nicht von ihren Aktionen erzählt?"
+    ]
+   },
+   "zusammenfassung": "Nex ist wütend, weil er entdeckt hat, dass seine Freundin Mia mit seiner Ex-Freundin Sarah geschrieben hat. Es stellt sich heraus, dass Mia Sarah gebeten hat, Lina, eine gemeinsame Freundin, nicht mehr zu mobben. Am Ende versöhnen sich Nex und Mia und beschließen, Lina gemeinsam zu unterstützen.",
+   "anweisungen": [
+    "Zeile 2: Ersetze 'Wallah, du kannst doch nicht' durch eine natürlichere Formulierung, die Nex' Wut ausdrückt, ohne Klischees zu bedienen.",
+    "Zeile 4 & 12: Entferne oder überarbeite Jonas' Slang-Ausdrücke. Lass ihn subtiler und weniger aufdringlich wirken.",
+    "Zeile 7: Ersetze den Vergleich 'Und ich bin der Papst' durch eine andere, witzigere und passendere Formulierung.",
+    "Zeile 17: Reduziere Nex' Reaktion auf Mias Erklärung. Zeige mehr Verständnis und weniger sofortigen Zorn.",
+    "Zeile 19: Lass Jonas' Aussage weniger drastisch klingen. Er sollte eher Zweifel säen, nicht eine pauschale Anschuldigung vorbringen.",
+    "Zeile 21 & 22: Erweitere das Ende. Lass Nex und Mia einen Moment der Reflexion haben, in dem sie die Bedeutung ihrer Freundschaft und die Notwendigkeit, Lina zu unterstützen, betonen. Vermeide das abrupte Ende mit nur einer Bitte."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 396.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "gesamt": 6.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 7,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 12,
+     "zitat": "Nex, du bist so naiv.",
+     "kriterium": "dialog",
+     "problem": "Jonas' Kommentar ist unhöflich und unnötig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "zitat": "Na toll, jetzt wird’s kitschig.",
+     "kriterium": "ende",
+     "problem": "Dieser Kommentar bricht das ernste Thema und schwächt das Ende der Geschichte.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 5,
+     "zitat": "starkes Stück",
+     "kriterium": "dialog",
+     "problem": "Jonas' Kommentar ist unnötig provokant und passt nicht zu seiner sonstigen Art.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex hat herausgefunden, dass Mia mit seiner Exfreundin Sarah schreibt.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Sarah dazu bringen, ihre Mobbingattacken gegen Lina einzustellen.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Nex entdeckt, dass Mia mit seiner Exfreundin Sarah schreibt, und ist initially wütend, da er denkt, dass Mia ihn hintergangen hat. Mia erklärt, dass sie Sarah dazu bringen wollte, ihre Mobbingattacken gegen Linas einzustellen, da Lina bereits genug durchgemacht hat. Nex ist zunächst skeptisch, aber am Ende verstehen sie sich wieder und beschließen, Lina gemeinsam zu unterstützen.",
+   "anweisungen": [
+    "Entferne Jonas' unhöflichen Kommentar in Zeile 12.",
+    "Entferne Jonas' unnötig provokanten Kommentar in Zeile 5.",
+    "Entferne Jonas' Kommentar in Zeile 20, um das Ende der Geschichte nicht zu schwächen.",
+    "Füge mehr Emotionen und Konflikte zwischen Nex und Mia hinzu, um die Geschichte packender zu gestalten.",
+    "Klarere Motivation für Mia und Jonas' Handlungen geben, um die Logik der Geschichte zu verbessern."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 217.3
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 5.51,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Mia, was läuft da zwischen dir und Sarah?",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und überdramatisiert. Die Frage ist zu direkt und aggressiv für eine erste Reaktion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Das ist doch mal ein starkes Stück.",
+     "Kriterium": "dialog",
+     "problem": "Jonas' Kommentar ist klischeehaft und wenig originell. Er trägt wenig zur Geschichte bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Das ist Verrat, Mia!",
+     "Kriterium": "figuren",
+     "problem": "Nex' Reaktion ist übertrieben. Ein Freundschaftsverrat, der aus gutem Grund geschieht, rechtfertigt keine so heftige Reaktion.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Gib’s zu, du willst dich nur wichtig machen.",
+     "Kriterium": "dialog",
+     "problem": "Jonas' Kommentar ist unnötig und abwertend. Er trägt nichts zur Handlung bei und macht ihn unsympathisch.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Mia hat dich die ganze Zeit hintergangen.",
+     "Kriterium": "dialog",
+     "problem": "Diese Aussage ist zu stark und unpassend. Mia hat gehandelt, um jemandem zu helfen, nicht um Nex zu hintergehen.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich war nur so überrascht.",
+     "Kriterium": "straffheit",
+     "problem": "Wiederholung von Nex' Gefühlen. Die vorherigen Zeilen haben bereits seine Überraschung deutlich gemacht.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Na toll, jetzt wird’s kitschig.",
+     "Kriterium": "ende",
+     "problem": "Jonas' Kommentar ist ein billiger Versuch, Humor einzubauen und unterbricht den emotionalen Fluss der Geschichte.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat mit Sarah geschrieben, um sie dazu zu bringen, Lina nicht mehr zu mobben.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte Lina helfen und verhindern, dass sie noch mehr leiden muss.",
+    "wendung": "Nex' anfänglicher Zorn wandelt sich in Verständnis und Versöhnung.",
+    "offene_fragen": [
+     "Warum hat Lina so viel durchgemacht?",
+     "Was genau haben Mia und Sarah geschrieben?"
+    ]
+   },
+   "zusammenfassung": "Mia hat heimlich mit Sarah geschrieben, der Ex von Nex, um sie davon zu überzeugen, Lina nicht mehr zu mobben. Nex ist zunächst wütend und fühlt sich verraten, versteht aber dann, warum Mia so gehandelt hat und entschließt sich, Lina gemeinsam zu unterstützen. Jonas versucht, die Situation zu verkomplizieren, aber am Ende versöhnen sich Nex und Mia.",
+   "anweisungen": [
+    "Zeile 2: Formuliere Nex' Frage um, um sie weniger aggressiv und natürlicher klingen zu lassen (z.B. 'Mia, ich bin verwirrt. Was genau hast du mit Sarah geschrieben?').",
+    "Zeile 4 & 7: Entferne Jonas' Kommentare komplett. Sie sind unnötig und tragen nichts zur Geschichte bei.",
+    "Zeile 5: Reduziere Nex' Reaktion. Er könnte stattdessen sagen: 'Ich bin echt überrascht, Mia. Kannst du mir das erklären?'",
+    "Zeile 12: Entferne diese Zeile. Sie ist übertrieben und verzerrt die Situation.",
+    "Zeile 17: Streiche die Zeile 'Ich war nur so überrascht.'",
+    "Zeile 20: Entferne Jonas' Kommentar. Er unterbricht den emotionalen Fluss und wirkt unpassend."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 345.9
+  }
+ ],
+ "dauer_s": 1049.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 83.7,
+  "plan_s": 176.5,
+  "dialog_s": 360.6,
+  "lektorat_s": 339.5,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 503.0,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 6.0,
+   "logik": 6.5,
+   "figuren": 6.0,
+   "konflikt": 6.5,
+   "dialog": 4.5,
+   "wendung": 6.5,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.89,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "gesamt": 6.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 7,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 12,
+      "zitat": "Nex, du bist so naiv.",
+      "kriterium": "dialog",
+      "problem": "Jonas' Kommentar ist unhöflich und unnötig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "zitat": "Na toll, jetzt wird’s kitschig.",
+      "kriterium": "ende",
+      "problem": "Dieser Kommentar bricht das ernste Thema und schwächt das Ende der Geschichte.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 5,
+      "zitat": "starkes Stück",
+      "kriterium": "dialog",
+      "problem": "Jonas' Kommentar ist unnötig provokant und passt nicht zu seiner sonstigen Art.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex hat herausgefunden, dass Mia mit seiner Exfreundin Sarah schreibt.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte Sarah dazu bringen, ihre Mobbingattacken gegen Lina einzustellen.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Nex entdeckt, dass Mia mit seiner Exfreundin Sarah schreibt, und ist initially wütend, da er denkt, dass Mia ihn hintergangen hat. Mia erklärt, dass sie Sarah dazu bringen wollte, ihre Mobbingattacken gegen Linas einzustellen, da Lina bereits genug durchgemacht hat. Nex ist zunächst skeptisch, aber am Ende verstehen sie sich wieder und beschließen, Lina gemeinsam zu unterstützen.",
+    "anweisungen": [
+     "Entferne Jonas' unhöflichen Kommentar in Zeile 12.",
+     "Entferne Jonas' unnötig provokanten Kommentar in Zeile 5.",
+     "Entferne Jonas' Kommentar in Zeile 20, um das Ende der Geschichte nicht zu schwächen.",
+     "Füge mehr Emotionen und Konflikte zwischen Nex und Mia hinzu, um die Geschichte packender zu gestalten.",
+     "Klarere Motivation für Mia und Jonas' Handlungen geben, um die Logik der Geschichte zu verbessern."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 217.3
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "gesamt": 5.51,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 6,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Mia, was läuft da zwischen dir und Sarah?",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und überdramatisiert. Die Frage ist zu direkt und aggressiv für eine erste Reaktion.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Das ist doch mal ein starkes Stück.",
+      "Kriterium": "dialog",
+      "problem": "Jonas' Kommentar ist klischeehaft und wenig originell. Er trägt wenig zur Geschichte bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Das ist Verrat, Mia!",
+      "Kriterium": "figuren",
+      "problem": "Nex' Reaktion ist übertrieben. Ein Freundschaftsverrat, der aus gutem Grund geschieht, rechtfertigt keine so heftige Reaktion.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Gib’s zu, du willst dich nur wichtig machen.",
+      "Kriterium": "dialog",
+      "problem": "Jonas' Kommentar ist unnötig und abwertend. Er trägt nichts zur Handlung bei und macht ihn unsympathisch.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Mia hat dich die ganze Zeit hintergangen.",
+      "Kriterium": "dialog",
+      "problem": "Diese Aussage ist zu stark und unpassend. Mia hat gehandelt, um jemandem zu helfen, nicht um Nex zu hintergehen.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich war nur so überrascht.",
+      "Kriterium": "straffheit",
+      "problem": "Wiederholung von Nex' Gefühlen. Die vorherigen Zeilen haben bereits seine Überraschung deutlich gemacht.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Na toll, jetzt wird’s kitschig.",
+      "Kriterium": "ende",
+      "problem": "Jonas' Kommentar ist ein billiger Versuch, Humor einzubauen und unterbricht den emotionalen Fluss der Geschichte.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat mit Sarah geschrieben, um sie dazu zu bringen, Lina nicht mehr zu mobben.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte Lina helfen und verhindern, dass sie noch mehr leiden muss.",
+     "wendung": "Nex' anfänglicher Zorn wandelt sich in Verständnis und Versöhnung.",
+     "offene_fragen": [
+      "Warum hat Lina so viel durchgemacht?",
+      "Was genau haben Mia und Sarah geschrieben?"
+     ]
+    },
+    "zusammenfassung": "Mia hat heimlich mit Sarah geschrieben, der Ex von Nex, um sie davon zu überzeugen, Lina nicht mehr zu mobben. Nex ist zunächst wütend und fühlt sich verraten, versteht aber dann, warum Mia so gehandelt hat und entschließt sich, Lina gemeinsam zu unterstützen. Jonas versucht, die Situation zu verkomplizieren, aber am Ende versöhnen sich Nex und Mia.",
+    "anweisungen": [
+     "Zeile 2: Formuliere Nex' Frage um, um sie weniger aggressiv und natürlicher klingen zu lassen (z.B. 'Mia, ich bin verwirrt. Was genau hast du mit Sarah geschrieben?').",
+     "Zeile 4 & 7: Entferne Jonas' Kommentare komplett. Sie sind unnötig und tragen nichts zur Geschichte bei.",
+     "Zeile 5: Reduziere Nex' Reaktion. Er könnte stattdessen sagen: 'Ich bin echt überrascht, Mia. Kannst du mir das erklären?'",
+     "Zeile 12: Entferne diese Zeile. Sie ist übertrieben und verzerrt die Situation.",
+     "Zeile 17: Streiche die Zeile 'Ich war nur so überrascht.'",
+     "Zeile 20: Entferne Jonas' Kommentar. Er unterbricht den emotionalen Fluss und wirkt unpassend."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 345.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 6.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 5.51",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 12,
+    "zitat": "Nex, du bist so naiv.",
+    "kriterium": "dialog",
+    "problem": "Jonas' Kommentar ist unhöflich und unnötig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "zitat": "Na toll, jetzt wird’s kitschig.",
+    "kriterium": "ende",
+    "problem": "Dieser Kommentar bricht das ernste Thema und schwächt das Ende der Geschichte.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Mia, was läuft da zwischen dir und Sarah?",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und überdramatisiert. Die Frage ist zu direkt und aggressiv für eine erste Reaktion.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Das ist doch mal ein starkes Stück.",
+    "Kriterium": "dialog",
+    "problem": "Jonas' Kommentar ist klischeehaft und wenig originell. Er trägt wenig zur Geschichte bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Das ist Verrat, Mia!",
+    "Kriterium": "figuren",
+    "problem": "Nex' Reaktion ist übertrieben. Ein Freundschaftsverrat, der aus gutem Grund geschieht, rechtfertigt keine so heftige Reaktion.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Gib’s zu, du willst dich nur wichtig machen.",
+    "Kriterium": "dialog",
+    "problem": "Jonas' Kommentar ist unnötig und abwertend. Er trägt nichts zur Handlung bei und macht ihn unsympathisch.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Mia hat dich die ganze Zeit hintergangen.",
+    "Kriterium": "dialog",
+    "problem": "Diese Aussage ist zu stark und unpassend. Mia hat gehandelt, um jemandem zu helfen, nicht um Nex zu hintergehen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich war nur so überrascht.",
+    "Kriterium": "straffheit",
+    "problem": "Wiederholung von Nex' Gefühlen. Die vorherigen Zeilen haben bereits seine Überraschung deutlich gemacht.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Na toll, jetzt wird’s kitschig.",
+    "Kriterium": "ende",
+    "problem": "Jonas' Kommentar ist ein billiger Versuch, Humor einzubauen und unterbricht den emotionalen Fluss der Geschichte.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia hat mit Sarah geschrieben, um sie dazu zu bringen, Lina nicht mehr zu mobben.",
+   "wer_ist_verantwortlich": "Mia",
+   "motiv": "Mia wollte Lina helfen und verhindern, dass sie noch mehr leiden muss.",
+   "wendung": "Nex' anfänglicher Zorn wandelt sich in Verständnis und Versöhnung.",
+   "offene_fragen": [
+    "Warum hat Lina so viel durchgemacht?",
+    "Was genau haben Mia und Sarah geschrieben?"
+   ]
+  },
+  "zusammenfassung": "Mia hat heimlich mit Sarah geschrieben, der Ex von Nex, um sie davon zu überzeugen, Lina nicht mehr zu mobben. Nex ist zunächst wütend und fühlt sich verraten, versteht aber dann, warum Mia so gehandelt hat und entschließt sich, Lina gemeinsam zu unterstützen. Jonas versucht, die Situation zu verkomplizieren, aber am Ende versöhnen sich Nex und Mia.",
+  "anweisungen": [
+   "Entferne Jonas' unhöflichen Kommentar in Zeile 12.",
+   "Entferne Jonas' unnötig provokanten Kommentar in Zeile 5.",
+   "Entferne Jonas' Kommentar in Zeile 20, um das Ende der Geschichte nicht zu schwächen.",
+   "Füge mehr Emotionen und Konflikte zwischen Nex und Mia hinzu, um die Geschichte packender zu gestalten.",
+   "Klarere Motivation für Mia und Jonas' Handlungen geben, um die Logik der Geschichte zu verbessern.",
+   "Zeile 2: Formuliere Nex' Frage um, um sie weniger aggressiv und natürlicher klingen zu lassen (z.B. 'Mia, ich bin verwirrt. Was genau hast du mit Sarah geschrieben?').",
+   "Zeile 4 & 7: Entferne Jonas' Kommentare komplett. Sie sind unnötig und tragen nichts zur Geschichte bei.",
+   "Zeile 5: Reduziere Nex' Reaktion. Er könnte stattdessen sagen: 'Ich bin echt überrascht, Mia. Kannst du mir das erklären?'",
+   "Zeile 12: Entferne diese Zeile. Sie ist übertrieben und verzerrt die Situation.",
+   "Zeile 17: Streiche die Zeile 'Ich war nur so überrascht.'",
+   "Zeile 20: Entferne Jonas' Kommentar. Er unterbricht den emotionalen Fluss und wirkt unpassend."
+  ]
+ },
+ "werkstatt_lauf": "39"
+}
