@@ -1,0 +1,841 @@
+{
+ "saetze": [
+  "Max' Schließfach ist zugeklebt – und das ist erst der Anfang!",
+  "Was soll der Unsinn, Max? Dein Schließfach ist komplett zugeklebt!",
+  "Bruder, ich schwöre, ich war's nicht! Aber wer auch immer das war, hat Max' peinliche Fotos gesehen.",
+  "Mia hat diese Fotos gefunden, kurz bevor Max' Schließfach zugeklebt wurde. Interessant.",
+  "Max hat diese Fotos von mir verbreitet. Ich wollte nur, dass er bestraft wird.",
+  "Max, du hast Mias Fotos verbreitet? Das ist richtig krank, Mann!",
+  "Ich schwöre, ich war's nicht! Aber Max, du bist immer so ein Arsch!",
+  "Mia, du hast das Geständnis gefälscht, oder?",
+  "Ja, ich habe es gefälscht. Ich wollte, dass Max bestraft wird.",
+  "Brudah, wer soll dir das denn glauben? Du bist doch der Einzige, der so was macht!",
+  "Mia, du hast doch sicherlich etwas damit zu tun, oder?",
+  "Ich habe nur getan, was nötig war. Max hat es verdient.",
+  "Okay, Leute, jetzt beruhigt euch mal. Wir finden einen Weg, das zu klären. Max, du hast Mist gebaut, aber Mia, du hättest auch anders reagieren können.",
+  "Ich wollte nur, dass Max bestraft wird. Ich habe nicht nachgedacht.",
+  "Okay, Leute, lasst uns die Fotos löschen und das Ganze vergessen. Max, du musst dich bei Mia entschuldigen. Und Mia, du musst lernen, mit solchen Situationen anders umzugehen.",
+  "Digga, Max, du bist so was von erledigt! Alle wissen jetzt, was du gemacht hast!",
+  "Ich wollte nicht, dass es so weit kommt. Ich wollte nur Gerechtigkeit.",
+  "Gerechtigkeit? Mia, du hast gelogen. Das ist nicht besser als das, was Max gemacht hat.",
+  "Kiki, halt dich da raus. Das ist nicht fair. Mia hat nur versucht, sich zu verteidigen.",
+  "Was hättet ihr gemacht?",
+  "Was hättet ihr gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "jonas",
+  "kiki",
+  "mia",
+  "nex",
+  "jonas",
+  "kiki",
+  "mia",
+  "jonas",
+  "kiki",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "jonas",
+  "mia",
+  "kiki",
+  "nex",
+  "erzaehler",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "wuetend",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Rache",
+  "peinliche Fotos",
+  "Superkleber",
+  "Klassenchat",
+  "Geständnis",
+  "Versöhnung"
+ ],
+ "hashtags": [
+  "#Rache,",
+  "#Klassenchat,",
+  "#Geständnis,",
+  "#Superkleber,",
+  "#Schließfach,",
+  "#Versöhnung,",
+  "#Drama,",
+  "#Schule"
+ ],
+ "titel": "Rache im Klassenchat",
+ "stimmung": "drama",
+ "beschreibung": "Nex, Jonas und Kiki entdecken, dass Max' Schließfach mit Superkleber zugeklebt wurde. Doch die Wahrheit kommt heraus und führt zu einer unerwarteten Versöhnung.",
+ "pruef_fehler": [],
+ "woerter": 279,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "jonas",
+  "kiki"
+ ],
+ "idee": "Max hat heimlich Mias peinliche Fotos in der Schule verteilt und wird von ihr mit einem gefälschten anonymen Geständnis in den Klassenchat gestellt, das ihn als die Person entlarvt, die die Schließfachtür mit Superkleber zugemacht hat.",
+ "kategorie": "Rache",
+ "plan": "WAHRHEIT: Max hat die Schließfachtür mit Superkleber zugemacht, weil er Mias peinliche Fotos weiterverbreitet hat und sie ihn damit erpressen wollte.\nMOTIVE:\n- Nex: Will Gerechtigkeit und schützt Mia, verbirgt aber, dass sie Max' Geheimnis kennt.\n- Jonas: Will den Ruhm, Max entlarvt zu haben, verbirgt aber, dass er die Fotos auch gesehen hat.\n- Kiki: Will die Wahrheit herausfinden, verbirgt aber, dass sie Mia geholfen hat, das gefälschte Geständnis zu erstellen.\n- Max: Will sich herausreden, verbirgt aber, dass er die Fotos wirklich verbreitet hat.\n- Mia: Will Rache für die peinlichen Fotos, verbirgt aber, dass sie das gefälschte Geständnis erstellt hat.\nHOOK: \"Max' Schließfach ist zugeklebt – und das ist erst der Anfang!\"\nKONFLIKT: Nex will beweisen, dass Max der Täter ist, während Jonas die Aufmerksamkeit genießt und Kiki die Wahrheit kennt.\nHINWEISE:\n- Kiki: \"Interessant, dass ausgerechnet Max' Schließfach klebt – kurz nachdem Mia diese Fotos gefunden hat.\"\n- Mia: \"Manchmal ist es besser, die Wahrheit zu kennen, als im Dunkeln zu tappen.\"\nFALSCHE_FAEHRTE: Jonas wird verdächtigt, weil er immer große Sprüche klopft und die Situation genießt.\nESKALATION: Das gefälschte Geständnis wird im Klassenchat geteilt, und Max wird von allen gemieden.\nWENDUNG: Mia gesteht, dass sie das gefälschte Geständnis erstellt hat, um Rache zu nehmen.\nAUFLOESUNG: \"Ich habe das Geständnis gefälscht, weil Max diese Fotos von mir verteilt hat – und ich wollte, dass er bestraft wird.\" – Mia\nENDE: Nex entscheidet, dass beide, Max und Mia, einen Fehler gemacht haben, und schlägt vor, dass sie sich versöhnen und gemeinsam die Fotos löschen.\nSTIMMUNG: drama|spannung\nORTE: schulhof|klassenzimmer",
+ "id": "6afc9de9e8",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.71,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 11,
+     "zitat": "Brudah, wer soll dir das denn glauben? Du bist doch der Einzige, der so was macht!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Aussage ist unglaubwürdig, da er selbst als frech und hinterhältig beschrieben wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "zitat": "Mia, du hast doch sicherlich etwas damit zu tun, oder?",
+     "kriterium": "dialog",
+     "problem": "Kiki stellt eine Frage, die bereits beantwortet wurde, was die Geschichte unnötig in die Länge zieht.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "zitat": "Okay, Leute, das war wohl beide nicht die hellste Idee. Lasst uns die Fotos löschen und das Ganze vergessen.",
+     "kriterium": "ende",
+     "problem": "Das Ende der Geschichte ist zu abrupt und lässt viele Fragen offen.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max' Schließfach wurde mit Superkleber zugeklebt und Mia hat ein gefälschtes Geständnis veröffentlicht.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "Mia wollte Max bestrafen, weil er Fotos von ihr verbreitet hat.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Max' Schließfach zugeklebt?",
+     "War Mia allein verantwortlich für das gefälschte Geständnis?"
+    ]
+   },
+   "zusammenfassung": "Max' Schließfach wird mit Superkleber zugeklebt, was Nex und Jonas aufregt. Kiki vermutet, dass Mia dahintersteckt, die kürzlich Fotos von sich gefunden hat. Mia gibt zu, das Geständnis gefälscht zu haben, weil Max die Fotos von ihr verbreitet hat. Nex versucht, die Situation zu beruhigen und die Fotos zu löschen.",
+   "anweisungen": [
+    "Klarstellen, wer Max' Schließfach zugeklebt hat.",
+    "Entwickeln, warum Jonas Max beschuldigt, obwohl er selbst hinterhältig sein kann.",
+    "Entfernen von unnötigen Fragen, die bereits beantwortet wurden.",
+    "Entwickeln eines befriedigenderen Endes, das die offenen Fragen beantwortet.",
+    "Verbessern des Dialogs, um natürlicher und glaubwürdiger zu klingen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 401.3
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.32,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, wer hat Max' Schließfach",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt aufgesetzt und unnatürlich.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Ich schwöre, Bruder, das war ich nicht!",
+     "Kriterium": "dialog",
+     "Problem": "Wiederholter Slang, wirkt unauthentisch.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Brudah, wer soll dir das denn glauben?",
+     "Kriterium": "dialog",
+     "Problem": "Übermäßiger Gebrauch von 'Brudah' und ähnlichem Slang macht den Dialog steif und wenig glaubwürdig.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Mia, du hast doch sicherlich etwas damit zu tun, oder?",
+     "Kriterium": "dialog",
+     "Problem": "Die Frage ist unnötig, da Mia kurz darauf ihre Tat gesteht.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "Zitat": "Okay, Leute, jetzt beruhigt euch mal.",
+     "Kriterium": "figuren",
+     "Problem": "Nex' plötzlicher Wechsel von Wut zu Besonnenheit wirkt unmotiviert und wenig überzeugend.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Okay, Leute, das war wohl beide nicht die hellste Idee.",
+     "Kriterium": "ende",
+     "Problem": "Das Ende ist abrupt und unbefriedigend. Die Lösung des Konflikts (Fotos löschen) ist zu einfach und wenig dramatisch.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Was hättet ihr gemacht? Folg NEXUS",
+     "Kriterium": "ende",
+     "Problem": "Das Outro ist ein Standard-TikTok-Element und stört den Fluss der Geschichte. Es ist kein Abschluss.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 6,
+     "Zitat": "Max, du bist so ein Idiot!",
+     "Kriterium": "dialog",
+     "Problem": "Der Ausdruck ist zu direkt und wenig nuanciert für eine Teenager-Konfliktsituation.",
+     "Schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Max' Schließfach wurde mit Superkleber zugeklebt.",
+    "wer_ist_verantwortlich": "Mia hat das Geständnis gefälscht, dass Max es getan hat, obwohl Max selbst die Tür mit Superkleber zugeklebt hat.",
+    "motiv": "Mia wollte Max bestrafen, weil er Fotos von ihr verbreitet hat.",
+    "wendung": "Die Wendung ist, dass Max selbst das Schließfach zugeklebt hat, aber Mia das Geständnis gefälscht hat, um ihn zu bestrafen.",
+    "offene_fragen": [
+     "Warum hat Max das Schließfach zugeklebt?",
+     "Warum hat Mia die Fotos verbreitet?"
+    ]
+   },
+   "zusammenfassung": "Max' Schließfach ist mit Superkleber zugeklebt, was zu Anschuldigungen und Streit führt. Es stellt sich heraus, dass Mia das Geständnis gefälscht hat, weil Max Fotos von ihr verbreitet hat. Am Ende einigen sich alle, die Fotos zu löschen und die Sache zu vergessen.",
+   "anweisungen": [
+    "Zeile 2-3: Reduziere den Slang drastisch. Verwende natürlichere Formulierungen, die Teenager tatsächlich verwenden würden.",
+    "Zeile 6: Ersetze 'du bist so ein Idiot!' durch einen Ausdruck, der dem Charakter von Nex und der Situation angemessener ist (z.B. 'Was soll der Unsinn, Max?!').",
+    "Zeile 18: Gib Nex einen stärkeren Grund für seinen plötzlichen Wechsel zu Besonnenheit. Vielleicht erkennt er, dass die Situation eskaliert, oder dass die Lösung nicht darin besteht, sich gegenseitig zu beschuldigen.",
+    "Zeile 19: Entwickle das Ende weiter. Statt einfach nur die Fotos zu löschen, zeige die Konsequenzen ihrer Handlungen und wie sie als Gruppe daraus lernen. Vielleicht müssen sie sich entschuldigen oder eine andere Lösung finden.",
+    "Zeile 20: Entferne das Outro. Lass die Geschichte mit einem Cliffhanger oder einer Pointe enden, die zum Nachdenken anregt.",
+    "Zeile 1: Füge eine kurze Erläuterung hinzu, warum Max' Schließfach ein wichtiges Ziel für eine Racheaktion ist."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 600.5
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Brudah, wer soll dir das denn glauben? Du bist doch der Einzige, der so was macht!",
+     "kriterium": "dialog",
+     "problem": "Jonas' Dialog wirkt unecht und übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Okay, Leute, lasst uns die Fotos löschen und das Ganze vergessen. Max, du musst dich bei Mia entschuldigen. Und Mia, du musst lernen, mit solchen Situationen anders umzugehen.",
+     "kriterium": "logik",
+     "problem": "Nex' Lösung des Problems erscheint zu einfach und unzureichend.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 18,
+     "zitat": "Gerechtigkeit? Mia, du hast gelogen. Das ist nicht besser als das, was Max gemacht hat.",
+     "kriterium": "konflikt",
+     "problem": "Kiki mischt sich zu spät in den Konflikt ein und ihre Aussage trägt nicht zur Lösung bei.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Max' Schließfach wurde zugeklebt und seine peinlichen Fotos von Mia wurden verbreitet.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "Mia wollte Max bestrafen, weil er ihre Fotos verbreitet hatte.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Max' Schließfach zugeklebt?"
+    ]
+   },
+   "zusammenfassung": "Max' Schließfach wird zugeklebt und seine peinlichen Fotos von Mia werden verbreitet. Nex und Jonas versuchen, den Täter zu finden und das Chaos zu beseitigen. Mia gibt zu, die Fotos gefunden und das Geständnis gefälscht zu haben, um Max zu bestrafen.",
+   "anweisungen": [
+    "Entscheide, wer Max' Schließfach zugeklebt hat und füge dies in den Text ein.",
+    "Entwickle Jonas' Charakter weiter, um seinen Dialog natürlicher zu gestalten.",
+    "Erkläre, warum Nex' Lösung des Problems unzureichend ist und lasse die Charaktere damit kämpfen.",
+    "Lasse Kiki früher in den Konflikt eingreifen und ihre Aussage sollte zur Lösung beitragen.",
+    "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 400.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Was soll der Unsinn, Max?",
+     "kriterium": "dialog",
+     "problem": "Der Dialog klingt unnatürlich und zu direkt. Nex' Reaktion ist übertrieben.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Bruder, ich schwöre, ich war's nicht!",
+     "kriterium": "dialog",
+     "problem": "Der Slang ist erzwungen und wirkt unauthentisch. Der Dialog wirkt insgesamt hölzern und wenig überzeugend.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Mia, du hast doch sicherlich etwas damit zu tun, oder?",
+     "kriterium": "dialog",
+     "problem": "Kikis Dialog ist zu direkt und konfrontativ. Ihre trockene, sarkastische Natur wird nicht angemessen dargestellt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Wir finden einen Weg, das zu klären.",
+     "kriterium": "ende",
+     "problem": "Die Auflösung ist zu schnell und oberflächlich. Nex' Vermittlung wirkt unglaubwürdig und löst das Problem nicht wirklich.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich wollte nur Gerechtigkeit.",
+     "kriterium": "figuren",
+     "problem": "Mias Aussage ist widersprüchlich, da sie durch Lügen und Fälschung vorgegangen ist. Ihre Motivation bleibt unklar.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Mia hat nur versucht, sich zu verteidigen.",
+     "kriterium": "logik",
+     "problem": "Nex' Aussage ist unlogisch, da Mia durch Falschaussagen und Manipulationen vorgegangen ist. Das rechtfertigt ihr Handeln nicht.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 5,
+     "Zitat": "Ich wollte, dass er bestraft wird.",
+     "kriterium": "figuren",
+     "problem": "Mias Motiv ist zu simpel und ihre Reaktion übertrieben. Das Verbreiten von Fotos ist ein schwerwiegendes Vergehen, aber ihre Reaktion wirkt unverhältnismäßig.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Max' Schließfach wurde mit peinlichen Fotos zugeklebt.",
+    "wer_ist_verantwortlich": "Mia hat das Schließfach zugeklebt, nachdem Max ihre Fotos verbreitet haben soll. Sie hat jedoch ein gefälschtes Geständnis fabriziert.",
+    "motiv": "Mia wollte Max für das Verbreiten ihrer Fotos bestrafen.",
+    "wendung": "Mia gesteht, das Geständnis gefälscht zu haben.",
+    "offene_fragen": [
+     "Wie hat Mia die Fotos von Max bekommen?",
+     "Warum hat Max die Fotos von Mia verbreitet?",
+     "Warum hat Mia die Fotos verbreitet, obwohl sie sagte, Max hätte es getan?"
+    ]
+   },
+   "zusammenfassung": "Max' Schließfach wird mit peinlichen Fotos zugeklebt, was zu Anschuldigungen und Verdächtigungen führt. Mia gesteht, das Geständnis gefälscht zu haben, um Max zu bestrafen, nachdem er ihre Fotos verbreitet haben soll. Nex versucht, die Situation zu beruhigen und eine Lösung zu finden, indem er die Fotos löschen und Max zur Entschuldigung zwingt.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite Nex' erste Reaktion, um sie weniger direkt und glaubwürdiger zu gestalten. Vermeide den direkten Vorwurf.",
+    "Zeile 3-7: Überarbeite den Dialog, um den Slang zu reduzieren und die Gespräche natürlicher klingen zu lassen. Vermeide übertriebene Reaktionen.",
+    "Zeile 5: Gib Mias Motiv mehr Tiefe. Warum hat Max die Fotos verbreitet? Was hat Mia erlebt, das ihre Reaktion so heftig macht?",
+    "Zeile 8-11: Entwickle Kiki's Charakter weiter. Lass sie subtiler und sarkastischer sein, anstatt direkt zu konfrontieren.",
+    "Zeile 13-15: Überarbeite die Auflösung. Lass die Charaktere die Konsequenzen ihrer Handlungen tragen und zeige, dass Gerechtigkeit nicht durch Lügen und Manipulationen erreicht werden kann.",
+    "Zeile 17: Stelle Mias Aussage in einen logischen Kontext. Erkläre, warum sie zu solchen Mitteln gegriffen hat, ohne ihre Taten zu rechtfertigen.",
+    "Zeile 19: Entferne Nex' Aussage, da sie die Handlung untergräbt und die moralische Botschaft verwischt."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 648.2
+  }
+ ],
+ "dauer_s": 1699.7,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 150.5,
+  "plan_s": 402.5,
+  "dialog_s": 501.2,
+  "lektorat_s": 427.9,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 905.5,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 5.5,
+   "konflikt": 6.0,
+   "dialog": 4.5,
+   "wendung": 5.0,
+   "ende": 4.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 4.99,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Brudah, wer soll dir das denn glauben? Du bist doch der Einzige, der so was macht!",
+      "kriterium": "dialog",
+      "problem": "Jonas' Dialog wirkt unecht und übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Okay, Leute, lasst uns die Fotos löschen und das Ganze vergessen. Max, du musst dich bei Mia entschuldigen. Und Mia, du musst lernen, mit solchen Situationen anders umzugehen.",
+      "kriterium": "logik",
+      "problem": "Nex' Lösung des Problems erscheint zu einfach und unzureichend.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 18,
+      "zitat": "Gerechtigkeit? Mia, du hast gelogen. Das ist nicht besser als das, was Max gemacht hat.",
+      "kriterium": "konflikt",
+      "problem": "Kiki mischt sich zu spät in den Konflikt ein und ihre Aussage trägt nicht zur Lösung bei.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Max' Schließfach wurde zugeklebt und seine peinlichen Fotos von Mia wurden verbreitet.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "Mia wollte Max bestrafen, weil er ihre Fotos verbreitet hatte.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Max' Schließfach zugeklebt?"
+     ]
+    },
+    "zusammenfassung": "Max' Schließfach wird zugeklebt und seine peinlichen Fotos von Mia werden verbreitet. Nex und Jonas versuchen, den Täter zu finden und das Chaos zu beseitigen. Mia gibt zu, die Fotos gefunden und das Geständnis gefälscht zu haben, um Max zu bestrafen.",
+    "anweisungen": [
+     "Entscheide, wer Max' Schließfach zugeklebt hat und füge dies in den Text ein.",
+     "Entwickle Jonas' Charakter weiter, um seinen Dialog natürlicher zu gestalten.",
+     "Erkläre, warum Nex' Lösung des Problems unzureichend ist und lasse die Charaktere damit kämpfen.",
+     "Lasse Kiki früher in den Konflikt eingreifen und ihre Aussage sollte zur Lösung beitragen.",
+     "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 400.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.9,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 4,
+     "wendung": 7,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Was soll der Unsinn, Max?",
+      "kriterium": "dialog",
+      "problem": "Der Dialog klingt unnatürlich und zu direkt. Nex' Reaktion ist übertrieben.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Bruder, ich schwöre, ich war's nicht!",
+      "kriterium": "dialog",
+      "problem": "Der Slang ist erzwungen und wirkt unauthentisch. Der Dialog wirkt insgesamt hölzern und wenig überzeugend.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Mia, du hast doch sicherlich etwas damit zu tun, oder?",
+      "kriterium": "dialog",
+      "problem": "Kikis Dialog ist zu direkt und konfrontativ. Ihre trockene, sarkastische Natur wird nicht angemessen dargestellt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Wir finden einen Weg, das zu klären.",
+      "kriterium": "ende",
+      "problem": "Die Auflösung ist zu schnell und oberflächlich. Nex' Vermittlung wirkt unglaubwürdig und löst das Problem nicht wirklich.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich wollte nur Gerechtigkeit.",
+      "kriterium": "figuren",
+      "problem": "Mias Aussage ist widersprüchlich, da sie durch Lügen und Fälschung vorgegangen ist. Ihre Motivation bleibt unklar.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Mia hat nur versucht, sich zu verteidigen.",
+      "kriterium": "logik",
+      "problem": "Nex' Aussage ist unlogisch, da Mia durch Falschaussagen und Manipulationen vorgegangen ist. Das rechtfertigt ihr Handeln nicht.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 5,
+      "Zitat": "Ich wollte, dass er bestraft wird.",
+      "kriterium": "figuren",
+      "problem": "Mias Motiv ist zu simpel und ihre Reaktion übertrieben. Das Verbreiten von Fotos ist ein schwerwiegendes Vergehen, aber ihre Reaktion wirkt unverhältnismäßig.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Max' Schließfach wurde mit peinlichen Fotos zugeklebt.",
+     "wer_ist_verantwortlich": "Mia hat das Schließfach zugeklebt, nachdem Max ihre Fotos verbreitet haben soll. Sie hat jedoch ein gefälschtes Geständnis fabriziert.",
+     "motiv": "Mia wollte Max für das Verbreiten ihrer Fotos bestrafen.",
+     "wendung": "Mia gesteht, das Geständnis gefälscht zu haben.",
+     "offene_fragen": [
+      "Wie hat Mia die Fotos von Max bekommen?",
+      "Warum hat Max die Fotos von Mia verbreitet?",
+      "Warum hat Mia die Fotos verbreitet, obwohl sie sagte, Max hätte es getan?"
+     ]
+    },
+    "zusammenfassung": "Max' Schließfach wird mit peinlichen Fotos zugeklebt, was zu Anschuldigungen und Verdächtigungen führt. Mia gesteht, das Geständnis gefälscht zu haben, um Max zu bestrafen, nachdem er ihre Fotos verbreitet haben soll. Nex versucht, die Situation zu beruhigen und eine Lösung zu finden, indem er die Fotos löschen und Max zur Entschuldigung zwingt.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite Nex' erste Reaktion, um sie weniger direkt und glaubwürdiger zu gestalten. Vermeide den direkten Vorwurf.",
+     "Zeile 3-7: Überarbeite den Dialog, um den Slang zu reduzieren und die Gespräche natürlicher klingen zu lassen. Vermeide übertriebene Reaktionen.",
+     "Zeile 5: Gib Mias Motiv mehr Tiefe. Warum hat Max die Fotos verbreitet? Was hat Mia erlebt, das ihre Reaktion so heftig macht?",
+     "Zeile 8-11: Entwickle Kiki's Charakter weiter. Lass sie subtiler und sarkastischer sein, anstatt direkt zu konfrontieren.",
+     "Zeile 13-15: Überarbeite die Auflösung. Lass die Charaktere die Konsequenzen ihrer Handlungen tragen und zeige, dass Gerechtigkeit nicht durch Lügen und Manipulationen erreicht werden kann.",
+     "Zeile 17: Stelle Mias Aussage in einen logischen Kontext. Erkläre, warum sie zu solchen Mitteln gegriffen hat, ohne ihre Taten zu rechtfertigen.",
+     "Zeile 19: Entferne Nex' Aussage, da sie die Handlung untergräbt und die moralische Botschaft verwischt."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 648.2
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“, „mia du hast“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „ich wollte nur“, „mia du hast“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Brudah, wer soll dir das denn glauben? Du bist doch der Einzige, der so was macht!",
+    "kriterium": "dialog",
+    "problem": "Jonas' Dialog wirkt unecht und übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Okay, Leute, lasst uns die Fotos löschen und das Ganze vergessen. Max, du musst dich bei Mia entschuldigen. Und Mia, du musst lernen, mit solchen Situationen anders umzugehen.",
+    "kriterium": "logik",
+    "problem": "Nex' Lösung des Problems erscheint zu einfach und unzureichend.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 18,
+    "zitat": "Gerechtigkeit? Mia, du hast gelogen. Das ist nicht besser als das, was Max gemacht hat.",
+    "kriterium": "konflikt",
+    "problem": "Kiki mischt sich zu spät in den Konflikt ein und ihre Aussage trägt nicht zur Lösung bei.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Was soll der Unsinn, Max?",
+    "kriterium": "dialog",
+    "problem": "Der Dialog klingt unnatürlich und zu direkt. Nex' Reaktion ist übertrieben.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Bruder, ich schwöre, ich war's nicht!",
+    "kriterium": "dialog",
+    "problem": "Der Slang ist erzwungen und wirkt unauthentisch. Der Dialog wirkt insgesamt hölzern und wenig überzeugend.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Mia, du hast doch sicherlich etwas damit zu tun, oder?",
+    "kriterium": "dialog",
+    "problem": "Kikis Dialog ist zu direkt und konfrontativ. Ihre trockene, sarkastische Natur wird nicht angemessen dargestellt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Wir finden einen Weg, das zu klären.",
+    "kriterium": "ende",
+    "problem": "Die Auflösung ist zu schnell und oberflächlich. Nex' Vermittlung wirkt unglaubwürdig und löst das Problem nicht wirklich.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich wollte nur Gerechtigkeit.",
+    "kriterium": "figuren",
+    "problem": "Mias Aussage ist widersprüchlich, da sie durch Lügen und Fälschung vorgegangen ist. Ihre Motivation bleibt unklar.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Mia hat nur versucht, sich zu verteidigen.",
+    "kriterium": "logik",
+    "problem": "Nex' Aussage ist unlogisch, da Mia durch Falschaussagen und Manipulationen vorgegangen ist. Das rechtfertigt ihr Handeln nicht.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Max' Schließfach wurde mit peinlichen Fotos zugeklebt.",
+   "wer_ist_verantwortlich": "Mia hat das Schließfach zugeklebt, nachdem Max ihre Fotos verbreitet haben soll. Sie hat jedoch ein gefälschtes Geständnis fabriziert.",
+   "motiv": "Mia wollte Max für das Verbreiten ihrer Fotos bestrafen.",
+   "wendung": "Mia gesteht, das Geständnis gefälscht zu haben.",
+   "offene_fragen": [
+    "Wie hat Mia die Fotos von Max bekommen?",
+    "Warum hat Max die Fotos von Mia verbreitet?",
+    "Warum hat Mia die Fotos verbreitet, obwohl sie sagte, Max hätte es getan?"
+   ]
+  },
+  "zusammenfassung": "Max' Schließfach wird mit peinlichen Fotos zugeklebt, was zu Anschuldigungen und Verdächtigungen führt. Mia gesteht, das Geständnis gefälscht zu haben, um Max zu bestrafen, nachdem er ihre Fotos verbreitet haben soll. Nex versucht, die Situation zu beruhigen und eine Lösung zu finden, indem er die Fotos löschen und Max zur Entschuldigung zwingt.",
+  "anweisungen": [
+   "Entscheide, wer Max' Schließfach zugeklebt hat und füge dies in den Text ein.",
+   "Entwickle Jonas' Charakter weiter, um seinen Dialog natürlicher zu gestalten.",
+   "Erkläre, warum Nex' Lösung des Problems unzureichend ist und lasse die Charaktere damit kämpfen.",
+   "Lasse Kiki früher in den Konflikt eingreifen und ihre Aussage sollte zur Lösung beitragen.",
+   "Füge eine überraschende Wendung ein, um die Geschichte interessanter zu gestalten.",
+   "Zeile 2: Überarbeite Nex' erste Reaktion, um sie weniger direkt und glaubwürdiger zu gestalten. Vermeide den direkten Vorwurf.",
+   "Zeile 3-7: Überarbeite den Dialog, um den Slang zu reduzieren und die Gespräche natürlicher klingen zu lassen. Vermeide übertriebene Reaktionen.",
+   "Zeile 5: Gib Mias Motiv mehr Tiefe. Warum hat Max die Fotos verbreitet? Was hat Mia erlebt, das ihre Reaktion so heftig macht?",
+   "Zeile 8-11: Entwickle Kiki's Charakter weiter. Lass sie subtiler und sarkastischer sein, anstatt direkt zu konfrontieren.",
+   "Zeile 13-15: Überarbeite die Auflösung. Lass die Charaktere die Konsequenzen ihrer Handlungen tragen und zeige, dass Gerechtigkeit nicht durch Lügen und Manipulationen erreicht werden kann.",
+   "Zeile 17: Stelle Mias Aussage in einen logischen Kontext. Erkläre, warum sie zu solchen Mitteln gegriffen hat, ohne ihre Taten zu rechtfertigen.",
+   "Zeile 19: Entferne Nex' Aussage, da sie die Handlung untergräbt und die moralische Botschaft verwischt."
+  ]
+ },
+ "werkstatt_lauf": "40"
+}

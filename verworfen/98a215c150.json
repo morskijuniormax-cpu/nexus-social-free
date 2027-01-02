@@ -1,0 +1,598 @@
+{
+ "saetze": [
+  "Mia, dein letzter Post ist weg – wieder!",
+  "Alter, das ist schon das dritte Mal diese Woche!",
+  "Wallah, da hat jemand was gegen dich. Wer hat Zugang zu deinen Accounts?",
+  "Nur ich und Lisa. Aber die würde so was nie machen.",
+  "Vielleicht war es Tim? Der war doch total sauer nach eurer Trennung.",
+  "Ich hab nichts gelöscht. Das ist doch privat!",
+  "Okay, wir finden das raus. Lisa, wo bist du?",
+  "Mias Posts werden gelöscht, und du bist die Einzige, die Zugang hat!",
+  "Lisa, was meinst du damit?",
+  "Lisa, das war lieb, aber das musst du nicht machen. Ich kann selbst auf mich aufpassen.",
+  "Okay, aber zusammen können wir gegen diese Mobber vorgehen. Was meint ihr?",
+  "Vielleicht ist es ja jemand aus der Schule? Die sind doch auch immer so gemein zu dir, Mia.",
+  "Aber warum löschen die meine Posts? Das ergibt doch keinen Sinn!",
+  "Wir müssen Lisas Laptop überprüfen. Vielleicht finden wir da was.",
+  "Lisa, wenn du unschuldig bist, dann hast du doch nichts zu verbergen, oder?",
+  "Vielleicht hat Lisa ja doch nichts damit zu tun. Wir sollten nicht einfach ihre Sachen durchwühlen.",
+  "Und was sollen wir sonst machen? Mia wird gemobbt, und wir stehen einfach rum?",
+  "Ich will einfach nur wissen, wer das ist. Warum macht jemand so was?",
+  "Lisa, das ist lieb von dir, aber ich muss das selbst in die Hand nehmen. Wir finden eine Lösung, zusammen.",
+  "Okay, aber wie? Wir können doch nicht einfach zulassen, dass die das weiter machen.",
+  "Wir blockieren die Accounts und melden die Mobber. Und wenn Lisa uns hilft, umso besser.",
+  "Und wisst ihr, wie sie die Mobber stoppen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "mia",
+  "nex",
+  "robin",
+  "mia",
+  "nex",
+  "mia",
+  "robin",
+  "nex",
+  "mia",
+  "mia",
+  "robin",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "jugendzimmer",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche",
+  "kueche"
+ ],
+ "emotionen": [
+  "neutral",
+  "wütend",
+  "aufgeregt",
+  "nervös",
+  "nervös",
+  "traurig",
+  "entschlossen",
+  "wütend",
+  "verwirrt",
+  "emotional",
+  "ernst",
+  "nervös",
+  "wütend",
+  "entschlossen",
+  "verwirrt",
+  "nervös",
+  "wütend",
+  "traurig",
+  "emotional",
+  "aufgeregt",
+  "entschlossen",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Social-Media",
+  "Cybermobbing",
+  "Schwester",
+  "Geheimnis",
+  "Beschützen",
+  "Wahrheit",
+  "together",
+  "Strategie>"
+ ],
+ "hashtags": [
+  "#Schwesternliebe",
+  "#SocialMedia",
+  "#Geheimnis",
+  "#Zusammenhalt",
+  "#NEXUS>"
+ ],
+ "titel": "<Wer löscht Mias Posts?>",
+ "stimmung": "emotional",
+ "beschreibung": "Mia entdeckt, dass jemand ihre Social-Media-Posts löscht. Als sie herausfindet, dass es ihre Schwester Lisa war, die sie beschützen wollte, müssen sie gemeinsam eine Lösung finden.",
+ "pruef_fehler": [],
+ "woerter": 272,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "robin"
+ ],
+ "idee": "Mia entdeckt, dass jemand heimlich ihre Social-Media-Accounts verwaltet und Postings löscht – bis sie herausfindet, dass es ihre jüngere Schwester war, die damit versuchen wollte, Mia vor Cybermobbing zu schützen.",
+ "kategorie": "Freundschaft",
+ "plan": "WAHRHEIT: <Mias jüngere Schwester, Lisa (15), hat heimlich Mias Social-Media-Accounts verwaltet, weil sie gemerkt hat, dass Mia cybergemobbt wird, und sie beschützen wollte.>\n\nMOTIVE:\n- Mia: <Will verstehen, wer ihre Posts löscht, und schützt ihre Privatsphäre.>\n- Nex: <Will Mia helfen und den Übeltäter zur Rede stellen.>\n- Robin: <Will vermuten, dass es ein Ex-Freund oder eine rivalisierende Clique ist.>\n- Lisa: <Will Mia vor dem Cybermobbing bewahren, ohne dass Mia es merkt.>\n\nHOOK: <\"Mia, dein letzter Post ist weg – wieder!\">\n\nKONFLIKT: <Mia will herausfinden, wer ihre Social-Media-Accounts hackt und ihre Posts löscht. Sie fürchtet um ihre Privatsphäre und ihren guten Ruf.>\n\nHINWEISE:\n- <Mia: \"Ich schwöre, ich habe diesen Post nie gelöscht.\" (zeigt, dass Mia nichts davon weiß)>\n- <Lisa: \"Manchmal muss man Dinge einfach löschen, um anderen zu helfen.\" (unbewusster Hinweis auf ihre Motivation)>\n\nFALSCHE_FAEHRTE: <Mia und Nex verdächtigen zuerst Mias Ex-Freund, weil er nach der Trennung wütend war.>\n\nESKALATION: <Immer mehr Posts werden gelöscht, sogar private Nachrichten. Mia bekommt Angst, dass jemand ihre gesamten Accounts übernehmen könnte.>\n\nWENDUNG: <Als Mia und Nex Lisas Laptop durchsuchen, finden sie die Login-Daten zu Mias Accounts und verstehen, dass Lisa dahintersteckt.>\n\nAUFLOESUNG: <Lisa: \"Ich wollte dich nur beschützen, Mia. Diese gemeinen Kommentare... ich konnte nicht zulassen, dass sie dich weiter runterziehen.\">\n\nENDE: <Mia umarmt Lisa und verspricht, selbst mit dem Cybermobbing umzugehen, aber sie ist dankbar für Lisas Fürsorge. Nex schlägt vor, zusammen eine Strategie gegen die Mobber zu entwickeln.>\n\nSTIMMUNG: <emotional>\n\nORTE: <jugendzimmer, kueche>",
+ "versuch": 1,
+ "dauer_s": 1065.6,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 77.9,
+  "plan_s": 247.0,
+  "dialog_s": 312.1,
+  "lektorat_s": 254.0,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "98a215c150",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "gesamt": 4.73,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 6,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Mia, dein letzter Post ist weg – wieder!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist langweilig und uninteressant.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "zitat": "Lisa, das war lieb, aber das musst du nicht machen. Ich kann selbst auf mich aufpassen.",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, warum Mia denkt, dass Lisa ihre Posts löscht.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 18,
+     "zitat": "Ich will einfach nur wissen, warum jemand so was macht.",
+     "kriterium": "konflikt",
+     "problem": "Der Konflikt zwischen Mia und dem Mobber ist nicht ausreichend entwickelt.",
+     "schwere": "leicht"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Social-Media-Posts werden gelöscht.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat Mias Posts gelöscht? Warum? Was werden Mia und ihre Freunde als nächstes tun?"
+    ]
+   },
+   "zusammenfassung": "Mias Social-Media-Posts werden gelöscht, was sie und ihre Freunde Nex und Robin dazu veranlasst, den Verantwortlichen zu finden. Sie verdächtigen Lisas Laptop, aber Mia will die Sache selbst in die Hand nehmen und die Mobber blockieren und melden.",
+   "anweisungen": [
+    "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
+    "Die Motivation und das Verhalten der Figuren sollten klarer kommuniziert werden, um Verwirrung zu vermeiden.",
+    "Der Konflikt zwischen Mia und dem Mobber sollte weiterentwickelt werden, um das Publikum mehr zu involvieren.",
+    "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse des Publikums zu halten.",
+    "Die Dialoge sollten natürlicher und authentischer klingen, um die Glaubwürdigkeit der Figuren zu erhöhen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 194.1
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "gesamt": 4.22,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 4,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 3,
+     "Zitat": "Wallah, da hat jemand",
+     "kriterium": "dialog",
+     "problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 8,
+     "Zitat": "Mias Posts werden gelöscht",
+     "kriterium": "logik",
+     "problem": "Die Beschuldigung von Lisa erfolgt abrupt und ohne weitere Beweise.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Wir müssen Lisas Laptop",
+     "kriterium": "logik",
+     "problem": "Das Durchsuchen von Lisas Laptop ohne Zustimmung ist ein großer Schritt, der nicht ausreichend begründet wird.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und was sollen wir sonst",
+     "kriterium": "konflikt",
+     "problem": "Die Reaktion von Nex wirkt übertrieben und unlogisch. Warum ist er so wütend?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Wir blockieren die Accounts",
+     "kriterium": "ende",
+     "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts und keine Konsequenzen.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Und wisst ihr, wie sie",
+     "kriterium": "straffheit",
+     "problem": "Das Outro ist ein Fremdkörper und unterbricht den Fluss der Geschichte.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias Social-Media-Posts werden wiederholt gelöscht.",
+    "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass Lisa oder ein anderer Mobb gemacht hat.",
+    "motiv": "Unklar. Mia vermutet Mobbing, aber der genaue Grund wird nicht genannt.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer löscht die Posts wirklich?",
+     "Warum werden die Posts gelöscht?",
+     "Welche Rolle spielt Lisa wirklich?"
+    ]
+   },
+   "zusammenfassung": "Mias Social-Media-Posts werden gelöscht, was sie und ihre Freunde Nex und Robin beunruhigt. Sie vermuten zunächst Lisa, die Zugang zu Mias Accounts hat, und beschließen, Lisas Laptop zu überprüfen. Schließlich beschließen sie, die Mobber zu blockieren und zu melden, wobei sie hoffen, dass Lisa ihnen dabei hilft.",
+   "anweisungen": [
+    "Zeile 3: Ersetze 'Wallah' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+    "Zeile 8: Füge eine Szene hinzu, die die Vermutung gegen Lisa glaubwürdiger macht (z.B. eine verdächtige Nachricht oder ein fehlendes Passwort).",
+    "Zeile 14: Zeige die Konsequenzen des Durchsuchens von Lisas Laptop. Wie reagiert Lisa? Gibt es rechtliche Aspekte?",
+    "Zeile 17: Entwickle Nex' Wut besser. Was ist der Auslöser? Warum reagiert er so heftig?",
+    "Zeile 21: Zeige, wie die Blockierung und Meldung der Accounts abläuft. Gibt es Widerstand? Wie reagieren die Mobber?",
+    "Zeile 22: Das Outro ist unpassend. Ersetze es durch ein Cliffhanger-Ende, das die Zuschauer dazu anregt, die Fortsetzung zu verfolgen."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 281.5
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 4.5,
+   "dialog": 5.0,
+   "wendung": 3.0,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.48,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 3,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "gesamt": 4.73,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 3,
+     "logik": 6,
+     "figuren": 6,
+     "konflikt": 5,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Mia, dein letzter Post ist weg – wieder!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist langweilig und uninteressant.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "zitat": "Lisa, das war lieb, aber das musst du nicht machen. Ich kann selbst auf mich aufpassen.",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, warum Mia denkt, dass Lisa ihre Posts löscht.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 18,
+      "zitat": "Ich will einfach nur wissen, warum jemand so was macht.",
+      "kriterium": "konflikt",
+      "problem": "Der Konflikt zwischen Mia und dem Mobber ist nicht ausreichend entwickelt.",
+      "schwere": "leicht"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias Social-Media-Posts werden gelöscht.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat Mias Posts gelöscht? Warum? Was werden Mia und ihre Freunde als nächstes tun?"
+     ]
+    },
+    "zusammenfassung": "Mias Social-Media-Posts werden gelöscht, was sie und ihre Freunde Nex und Robin dazu veranlasst, den Verantwortlichen zu finden. Sie verdächtigen Lisas Laptop, aber Mia will die Sache selbst in die Hand nehmen und die Mobber blockieren und melden.",
+    "anweisungen": [
+     "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
+     "Die Motivation und das Verhalten der Figuren sollten klarer kommuniziert werden, um Verwirrung zu vermeiden.",
+     "Der Konflikt zwischen Mia und dem Mobber sollte weiterentwickelt werden, um das Publikum mehr zu involvieren.",
+     "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse des Publikums zu halten.",
+     "Die Dialoge sollten natürlicher und authentischer klingen, um die Glaubwürdigkeit der Figuren zu erhöhen."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 194.1
+   },
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "gesamt": 4.22,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 4,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 3,
+      "Zitat": "Wallah, da hat jemand",
+      "kriterium": "dialog",
+      "problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 8,
+      "Zitat": "Mias Posts werden gelöscht",
+      "kriterium": "logik",
+      "problem": "Die Beschuldigung von Lisa erfolgt abrupt und ohne weitere Beweise.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Wir müssen Lisas Laptop",
+      "kriterium": "logik",
+      "problem": "Das Durchsuchen von Lisas Laptop ohne Zustimmung ist ein großer Schritt, der nicht ausreichend begründet wird.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Und was sollen wir sonst",
+      "kriterium": "konflikt",
+      "problem": "Die Reaktion von Nex wirkt übertrieben und unlogisch. Warum ist er so wütend?",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Wir blockieren die Accounts",
+      "kriterium": "ende",
+      "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts und keine Konsequenzen.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Und wisst ihr, wie sie",
+      "kriterium": "straffheit",
+      "problem": "Das Outro ist ein Fremdkörper und unterbricht den Fluss der Geschichte.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias Social-Media-Posts werden wiederholt gelöscht.",
+     "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass Lisa oder ein anderer Mobb gemacht hat.",
+     "motiv": "Unklar. Mia vermutet Mobbing, aber der genaue Grund wird nicht genannt.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer löscht die Posts wirklich?",
+      "Warum werden die Posts gelöscht?",
+      "Welche Rolle spielt Lisa wirklich?"
+     ]
+    },
+    "zusammenfassung": "Mias Social-Media-Posts werden gelöscht, was sie und ihre Freunde Nex und Robin beunruhigt. Sie vermuten zunächst Lisa, die Zugang zu Mias Accounts hat, und beschließen, Lisas Laptop zu überprüfen. Schließlich beschließen sie, die Mobber zu blockieren und zu melden, wobei sie hoffen, dass Lisa ihnen dabei hilft.",
+    "anweisungen": [
+     "Zeile 3: Ersetze 'Wallah' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+     "Zeile 8: Füge eine Szene hinzu, die die Vermutung gegen Lisa glaubwürdiger macht (z.B. eine verdächtige Nachricht oder ein fehlendes Passwort).",
+     "Zeile 14: Zeige die Konsequenzen des Durchsuchens von Lisas Laptop. Wie reagiert Lisa? Gibt es rechtliche Aspekte?",
+     "Zeile 17: Entwickle Nex' Wut besser. Was ist der Auslöser? Warum reagiert er so heftig?",
+     "Zeile 21: Zeige, wie die Blockierung und Meldung der Accounts abläuft. Gibt es Widerstand? Wie reagieren die Mobber?",
+     "Zeile 22: Das Outro ist unpassend. Ersetze es durch ein Cliffhanger-Ende, das die Zuschauer dazu anregt, die Fortsetzung zu verfolgen."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 281.5
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 4.73",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.22",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Mia, dein letzter Post ist weg – wieder!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist langweilig und uninteressant.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "zitat": "Lisa, das war lieb, aber das musst du nicht machen. Ich kann selbst auf mich aufpassen.",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, warum Mia denkt, dass Lisa ihre Posts löscht.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Wallah, da hat jemand",
+    "kriterium": "dialog",
+    "problem": "Unnatürlicher Slang, wirkt aufgesetzt.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 8,
+    "Zitat": "Mias Posts werden gelöscht",
+    "kriterium": "logik",
+    "problem": "Die Beschuldigung von Lisa erfolgt abrupt und ohne weitere Beweise.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Wir müssen Lisas Laptop",
+    "kriterium": "logik",
+    "problem": "Das Durchsuchen von Lisas Laptop ohne Zustimmung ist ein großer Schritt, der nicht ausreichend begründet wird.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Und was sollen wir sonst",
+    "kriterium": "konflikt",
+    "problem": "Die Reaktion von Nex wirkt übertrieben und unlogisch. Warum ist er so wütend?",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Wir blockieren die Accounts",
+    "kriterium": "ende",
+    "problem": "Das Ende ist abrupt und unbefriedigend. Es gibt keine Auflösung des Konflikts und keine Konsequenzen.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Und wisst ihr, wie sie",
+    "kriterium": "straffheit",
+    "problem": "Das Outro ist ein Fremdkörper und unterbricht den Fluss der Geschichte.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mias Social-Media-Posts werden wiederholt gelöscht.",
+   "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass Lisa oder ein anderer Mobb gemacht hat.",
+   "motiv": "Unklar. Mia vermutet Mobbing, aber der genaue Grund wird nicht genannt.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer löscht die Posts wirklich?",
+    "Warum werden die Posts gelöscht?",
+    "Welche Rolle spielt Lisa wirklich?"
+   ]
+  },
+  "zusammenfassung": "Mias Social-Media-Posts werden gelöscht, was sie und ihre Freunde Nex und Robin beunruhigt. Sie vermuten zunächst Lisa, die Zugang zu Mias Accounts hat, und beschließen, Lisas Laptop zu überprüfen. Schließlich beschließen sie, die Mobber zu blockieren und zu melden, wobei sie hoffen, dass Lisa ihnen dabei hilft.",
+  "anweisungen": [
+   "Die Einleitung sollte interessanter gestaltet werden, um das Publikum von Anfang an zu fesseln.",
+   "Die Motivation und das Verhalten der Figuren sollten klarer kommuniziert werden, um Verwirrung zu vermeiden.",
+   "Der Konflikt zwischen Mia und dem Mobber sollte weiterentwickelt werden, um das Publikum mehr zu involvieren.",
+   "Die Geschichte sollte eine überraschende Wendung haben, um das Interesse des Publikums zu halten.",
+   "Die Dialoge sollten natürlicher und authentischer klingen, um die Glaubwürdigkeit der Figuren zu erhöhen.",
+   "Zeile 3: Ersetze 'Wallah' durch eine natürlichere Formulierung, die zum Charakter von Nex passt.",
+   "Zeile 8: Füge eine Szene hinzu, die die Vermutung gegen Lisa glaubwürdiger macht (z.B. eine verdächtige Nachricht oder ein fehlendes Passwort).",
+   "Zeile 14: Zeige die Konsequenzen des Durchsuchens von Lisas Laptop. Wie reagiert Lisa? Gibt es rechtliche Aspekte?",
+   "Zeile 17: Entwickle Nex' Wut besser. Was ist der Auslöser? Warum reagiert er so heftig?",
+   "Zeile 21: Zeige, wie die Blockierung und Meldung der Accounts abläuft. Gibt es Widerstand? Wie reagieren die Mobber?",
+   "Zeile 22: Das Outro ist unpassend. Ersetze es durch ein Cliffhanger-Ende, das die Zuschauer dazu anregt, die Fortsetzung zu verfolgen."
+  ]
+ },
+ "werkstatt_lauf": "40"
+}

@@ -1,0 +1,814 @@
+{
+ "saetze": [
+  "Unser Papagei ist plötzlich zum größten Klatschmaul der Stadt geworden!",
+  "Altes Haus, der Vogel spinnt komplett! Erst labert er über Cans geheime Lieblingsserie, und jetzt...",
+  "Und jetzt weiß er, dass du heimlich Kiki-Katzenvideos guckst.",
+  "Chill. Jemand muss ihm die Infos geben.",
+  "Das... das ist doch verrückt. Vögel können nicht einfach Gespräche wiederholen.",
+  "Mia, du warst gestern im Technikladen. Hast du was gekauft, das wie ein Smart-Home-Gerät aussah?",
+  "Und wenn schon! Ich brauchte was für zu Hause.",
+  "Klar, und zufällig fängt der Vogel an, unsere Geheimnisse auszuplaudern.",
+  "Mia, der Vogel kennt alles! Cans peinliche Lieblingsserie, Kikis Katzenvideos, und jetzt...",
+  "Jetzt weiß er, dass Mia mich erpresst hat.",
+  "Can, bitte nicht!",
+  "Sie hat Drohungen gegen mich verwendet, um mich zum Schweigen zu bringen.",
+  "Mia, was hast du getan? Du hast uns alle abgehört!",
+  "Ich... ich wollte nur sichergehen, dass niemand unsere Gruppe verlässt. Ich dachte, wenn ich alles weiß, kann ich verhindern, dass jemand uns verlässt.",
+  "Mia, das ist nicht okay. Wir vertrauen uns. Oder zumindest sollten wir das.",
+  "Bruder, hör zu. Wir müssen das klären. Mia, was du gemacht hast, ist falsch.",
+  "Ich weiß. Ich habe einen Fehler gemacht. Ich wollte nur sichergehen, dass wir zusammenbleiben. Aber ich hätte nicht so handeln dürfen.",
+  "Huzz, dann lass uns wie eine Familie reden. Ohne Spionage.",
+  "Und ohne Erpressung. Das ist doch klar, oder?",
+  "Safe. Wir fangen neu an. Ohne Geheimnisse.",
+  "Okay. Ich... ich entschuldige mich. Ich werde es wieder gutmachen.",
+  "Was hättet ihr an Mias Stelle gemacht? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "kiki",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "kiki",
+  "nex",
+  "can",
+  "mia",
+  "can",
+  "kiki",
+  "mia",
+  "nex",
+  "can",
+  "mia",
+  "nex",
+  "kiki",
+  "can",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt",
+  "stadt"
+ ],
+ "emotionen": [
+  "aufgeregt",
+  "aufgeregt",
+  "sarkastisch",
+  "neutral",
+  "nervös",
+  "wütend",
+  "wütend",
+  "sarkastisch",
+  "wütend",
+  "wütend",
+  "verzweifelt",
+  "neutral",
+  "sarkastisch",
+  "traurig",
+  "verletzt",
+  "neutral",
+  "reflektiert",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Papagei",
+  "Spion",
+  "Geheimnisse",
+  "Smart-Home",
+  "Erpressung",
+  "Clique",
+  "peinlich",
+  "Wohnzimmer"
+ ],
+ "hashtags": [
+  "#Papagei",
+  "#Geheimnisse",
+  "#Clique",
+  "#SmartHome",
+  "#Erpressung",
+  "#Freunde",
+  "#Chaos",
+  "#NEXUS"
+ ],
+ "titel": "Papagei-Panik im Wohnzimmer",
+ "stimmung": "lustig",
+ "beschreibung": "Ein Papagei enthüllt ungewollt die peinlichen Geheimnisse der Clique. Doch wer hat ihn mit den Informationen gefüttert?",
+ "pruef_fehler": [],
+ "woerter": 249,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "kiki",
+  "can"
+ ],
+ "idee": "Linas Papagei wiederholt plötzlich Sätze aus geheimen Chats und enthüllt thereby ungewollt die peinlichen Geheimnisse der ganzen Clique, bis herauskommt, dass der Vogel heimlich Sprachaufnahmen von Mias Smart-Home-Gerät abspielt.",
+ "kategorie": "Lustig und absurd",
+ "plan": "WAHRHEIT: <Mia hat heimlich Sprachaufnahmen von ihren Smart-Home-Geräten gemacht, um ihre Freunde zu erpressen. Der Papagei hat diese Aufnahmen kopiert und wiederholt sie nun zufällig.>\n\nMOTIVE:\n- Nex: <Will die Wahrheit herausfinden und die Clique retten, verbirgt aber seine Angst, dass seine eigenen Geheimnisse ans Licht kommen.>\n- Kiki: <Will wissen, wie der Papagei an die Informationen kommt, und verbirgt ihre Abneigung gegen Technologie.>\n- Can: <Will die Situation beruhigen und verbirgt, dass er selbst einmal von Mia erpresst wurde.>\n- Mia: <Will die Kontrolle über die Gruppe behalten und verbirgt ihre Erpressung.>\n\nHOOK: <\"Leute, unser Papagei ist ein Spion!\">\n\nKONFLIKT: <Die Clique will verhindern, dass ihre peinlichen Geheimnisse öffentlich werden, während Mia versucht, ihre Erpressung zu vertuschen. Jeder hat etwas zu verlieren, wenn die Wahrheit ans Licht kommt.>\n\nHINWEISE:\n- <Kiki: \"Der Vogel wiederholt nicht nur Sätze, sondern ganze Gespräche. Woher weiß er das alles?\">\n- <Can: \"Ich hab' gestern Mia im Technikladen gesehen. Sie hat was gekauft, das aussah wie ein Smart-Home-Gerät.\">\n\nFALSCHE_FAEHRTE: <Zuerst verdächtigt die Gruppe Nex, weil er oft mit dem Papagei spielt und vielleicht unabsichtlich die Informationen preisgegeben hat.>\n\nESKALATION: <Der Papagei wiederholt immer peinlichere Geheimnisse, bis schließlich Cans erpresstes Geständnis ans Licht kommt. Die Clique ist kurz davor, sich zu zerstreiten.>\n\nWENDUNG: <Kiki entdeckt Mias Smart-Home-Gerät im Wohnzimmer, das weiterhin Aufnahmen macht.>\n\nAUFLOESUNG: <Can: \"Mia, was hast du getan? Du hast uns alle abgehört!\" Mia: \"Ich wollte nur sichergehen, dass niemand unsere Gruppe verlässt.\">\n\nENDE: <Nex beschließt, den Papagei zu behalten, um sicherzustellen, dass keine weiteren Geheimnisse ans Licht kommen. Die Clique verspricht, ehrlicher miteinander umzugehen.>\n\nSTIMMUNG: <lustig>\n\nORTE: <wohnzimmer, stadt>",
+ "id": "447d225729",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "gesamt": 4.95,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 3,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Leute, unser Papagei ist ein Spion!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist neutral und gibt keine Spannung oder Interesse.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Ich... ich wollte nur sichergehen, dass niemand unsere Gruppe verlässt.",
+     "kriterium": "logik",
+     "problem": "Mias Motiv ist nicht klar, warum sie die Gruppe abhören wollte.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 29,
+     "zitat": "Was hättet ihr gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist nicht befriedigend und bricht abrupt ab.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Der Papagei hat die Geheimnisse der Gruppe verraten, was zu einem Konflikt geführt hat.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Sie wollte sicherstellen, dass niemand die Gruppe verlässt.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Ein Papagei verrät die Geheimnisse der Gruppe, was zu einem Konflikt zwischen den Freunden führt. Mia gibt zu, dass sie die Gruppe abgehört hat, um sicherzustellen, dass niemand geht. Die Freunde entscheiden sich, neu anzufangen und ohne Geheimnisse zu leben.",
+   "anweisungen": [
+    "Bearbeite die Einleitung, um mehr Spannung und Interesse zu erzeugen.",
+    "Kläre Mias Motiv, warum sie die Gruppe abhören wollte.",
+    "Arbeite an einem befriedigenderen Ende, das den Konflikt lösen oder zumindest eine Pointe enthält.",
+    "Entwickle die Konflikte zwischen den Figuren weiter, um sie persönlicher und packender zu machen.",
+    "Füge mehr Dialoge ein, die wie echte 16- bis 18-Jährige klingen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 207.2
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 5.41,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 4,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, was labert der Vogel da?",
+     "Kriterium": "dialog",
+     "Problem": "Der Slang wirkt erzwungen und unnatürlich für den Kontext.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Cringe. Der kennt unsere peinlichsten Geheimnisse.",
+     "Kriterium": "dialog",
+     "Problem": "Der Ausdruck 'Cringe' wirkt unpassend und veraltet für die Zielgruppe.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Chill. Da steckt mehr dahinter.",
+     "Kriterium": "dialog",
+     "Problem": "Der Ausdruck 'Chill' wirkt unpassend und veraltet für die Zielgruppe.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Mia, du warst gestern im Technikladen, oder?",
+     "Kriterium": "logik",
+     "Problem": "Der Sprung von dem Papagei, der Geheimnisse ausplaudert, zu der direkten Anschuldigung an Mia ist abrupt und unlogisch. Es fehlt eine Überleitung.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Leute, der Vogel spuckt gerade Cans größtes Geheimnis aus!",
+     "Kriterium": "straffheit",
+     "Problem": "Die Zeile ist unnötig und wiederholt das bereits Etablierte. Sie trägt nicht zur Handlung bei.",
+     "Schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und du, Can, hast dich von ihr erpressen lassen? Wie peinlich.",
+     "Kriterium": "figuren",
+     "Problem": "Die Erpressung von Can durch Mia ist unklar und wird nicht weiter ausgeführt. Es fehlt eine Erklärung dafür, warum Can sich erpressen lässt.",
+     "Schwere": "schwer"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Zusammenhalten? Indem du uns ausspionierst? Das ist doch krank!",
+     "Kriterium": "dialog",
+     "Problem": "Die Reaktion von Nex wirkt übertrieben und wenig nuanciert. Es fehlt eine subtilere Reaktion auf Mias Handlungen.",
+     "Schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Okay. Ich... ich entschuldige mich.",
+     "Kriterium": "ende",
+     "Problem": "Die Entschuldigung von Mia wirkt schwach und unbefriedigend. Es fehlt eine tiefere Reflexion über ihre Handlungen und deren Konsequenzen.",
+     "Schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Papagei wiederholt Gespräche und plaudert Geheimnisse der Gruppe aus.",
+    "wer_ist_verantwortlich": "Mia hat die Gruppe ausspioniert, indem sie Smart-Home-Geräte verwendet hat.",
+    "motiv": "Mia wollte verhindern, dass jemand die Gruppe verlässt und die Freundschaft beendet.",
+    "wendung": "Die Enthüllung, dass Mia die Gruppe ausspioniert hat, um die Gruppe zusammenzuhalten.",
+    "offene_fragen": [
+     "Wie genau hat Mia die Gespräche aufgezeichnet und wiedergegeben?",
+     "Warum hat Can sich von Mia erpressen lassen?"
+    ]
+   },
+   "zusammenfassung": "Die Gruppe entdeckt, dass ihr Papagei Gespräche wiederholt und Geheimnisse ausplaudert. Es stellt sich heraus, dass Mia heimlich die Gruppe ausspioniert hat, um zu verhindern, dass jemand geht. Nachdem die Situation geklärt ist, entschuldigen sie sich und beschließen, neu anzufangen, ohne Geheimnisse.",
+   "anweisungen": [
+    "Zeile 2, 3, 4: Überarbeite den Dialog, um den Slang zu entfernen und ihn natürlicher klingen zu lassen. Verwende altersgerechte Ausdrücke.",
+    "Zeile 7: Füge eine Überleitung hinzu, die erklärt, wie Nex auf die Idee kommt, Mia zu verdächtigen. Zeige, wie die Informationen des Papageis zu dieser Vermutung führen.",
+    "Zeile 17: Erkläre die Erpressung von Can durch Mia. Warum hat er sich erpressen lassen? Was hat Mia ihm angedroht?",
+    "Zeile 20: Lass Nex eine nuanciertere Reaktion zeigen. Zeige, dass er verletzt und enttäuscht ist, aber nicht nur wütend.",
+    "Zeile 27: Gib Mia eine stärkere Entschuldigung. Lass sie ihre Handlungen reflektieren und die Konsequenzen verstehen.",
+    "Zeile 28: Die Zeile mit dem Käfig ist unnötig und lenkt vom eigentlichen Thema ab. Streiche sie."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 396.5
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 5.24,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 6,
+    "figuren": 7,
+    "konflikt": 7,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 1,
+     "zitat": "Unser Papagei ist plötzlich zum größten Klatschmaul der Stadt geworden!",
+     "kriterium": "hook",
+     "problem": "Die Einleitung ist zu vage und gibt keine klaren Informationen über das Problem.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Mia, was hast du getan? Du hast uns alle abgehört!",
+     "kriterium": "logik",
+     "problem": "Es ist unklar, wie Mia den Papagei dazu gebracht hat, die Geheimnisse zu verraten.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 22,
+     "zitat": "Was hättet ihr an Mias Stelle gemacht? Folg NEXUS für mehr Storys.",
+     "kriterium": "ende",
+     "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Der Papagei hat Geheimnisse der Freunde verraten.",
+    "wer_ist_verantwortlich": "Mia",
+    "motiv": "Mia wollte die Gruppe zusammenhalten.",
+    "wendung": "keine",
+    "offene_fragen": []
+   },
+   "zusammenfassung": "Ein Papagei verrät die Geheimnisse der Freunde, was zu einem Konflikt führt, als herauskommt, dass Mia den Vogel abgehört hat, um die Gruppe zusammenzuhalten. Am Ende entschuldigt sich Mia und alle versprechen, ohne Geheimnisse neu anzufangen.",
+   "anweisungen": [
+    "Beschreiben Sie das Problem im Hook klarer.",
+    "Erklären Sie, wie Mia den Papagei dazu gebracht hat, die Geheimnisse zu verraten.",
+    "Fügen Sie eine Auflösung des Konflikts am Ende hinzu.",
+    "Entwickeln Sie die Charaktere weiter, um die Konflikte glaubwürdiger zu machen.",
+    "Verwenden Sie mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog realistischer zu gestalten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 200.1
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "gesamt": 4.88,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 4,
+    "wendung": 6,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Unser Papagei ist plötzlich zum größten",
+     "Kriterium": "hook",
+     "problem": "Der Einstieg ist zu generisch und wenig aufregend. Ein sprechender Papagei ist zwar skurril, aber die Formulierung ist langweilig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 3,
+     "Zitat": "Und jetzt weiß er, dass du",
+     "Kriterium": "logik",
+     "problem": "Es ist unlogisch, dass ein Papagei so detaillierte Informationen über persönliche Vorlieben und Erpressungsversuche wiederholt. Die Erklärung mit dem Technikladen ist schwach.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Chill. Jemand muss ihm die Infos geben.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist unnatürlich und wirkt aufgesetzt. 'Chill' passt nicht zum Ton der Situation.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Und wenn schon! Ich brauchte",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog wirkt unnatürlich und wenig überzeugend. Die Reaktion von Mia ist übertrieben.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 12,
+     "Zitat": "Sie hat Drohungen gegen mich verwendet",
+     "Kriterium": "konflikt",
+     "problem": "Die Erpressung wird nur erwähnt, aber nicht gezeigt. Das nimmt dem Konflikt die Dringlichkeit und Glaubwürdigkeit.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "Zitat": "Ich wollte nur sichergehen, dass",
+     "Kriterium": "figuren",
+     "problem": "Mias Motiv ist schwach und unglaubwürdig. Die Idee, eine Gruppe durch heimliches Abhören zusammenzuhalten, ist unlogisch und moralisch fragwürdig.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Ich weiß. Ich habe einen Fehler",
+     "Kriterium": "ende",
+     "problem": "Die Entschuldigung und der Neustart wirken gezwungen und unbefriedigend. Der Konflikt wird zu schnell und ohne echte Konsequenzen gelöst.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 20,
+     "Zitat": "Safe. Wir fangen neu an.",
+     "Kriterium": "dialog",
+     "problem": "Der Dialog ist platt und uninspiriert. 'Safe' ist ein unpassender Slangausdruck in diesem Kontext.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Papagei wiederholt die Geheimnisse der Gruppe, was zu einem Konflikt führt.",
+    "wer_ist_verantwortlich": "Mia hat die Gespräche heimlich aufgezeichnet.",
+    "motiv": "Mia wollte verhindern, dass die Gruppe auseinandergeht.",
+    "wendung": "Die Enthüllung, dass Mia die Gruppe heimlich abgehört hat, um sie zusammenzuhalten.",
+    "offene_fragen": [
+     "Wie genau hat Mia die Gespräche aufgezeichnet? (Technikladen-Kauf wird nur erwähnt)",
+     "Warum hat Can Mia erpresst?"
+    ]
+   },
+   "zusammenfassung": "Ein Papagei plappert die Geheimnisse einer Gruppe von Teenagern aus, was zu einem Streit führt. Mia gibt zu, die Gruppe heimlich abgehört zu haben, um sie zusammenzuhalten. Am Ende entschuldigt sich Mia und die Gruppe beschließt, mit einem Neustart ohne Geheimnisse zu beginnen.",
+   "anweisungen": [
+    "Zeile 0: Schreibe einen packenderen Einstieg, der die Neugier weckt. Zum Beispiel: 'Nex hatte einen Albtraum: Unser Papagei sprach... und er kannte ALLE unsere Geheimnisse!'",
+    "Zeile 3: Erkläre, wie der Papagei die Informationen erhalten hat, oder lass die Idee fallen und konzentriere dich auf Mias Abhöraktion.",
+    "Zeile 12: Zeige die Erpressungsszene. Lass Can und Mia einen kurzen Dialog führen, der die Situation verdeutlicht.",
+    "Zeile 14: Gib Mia ein nachvollziehbareres Motiv. Vielleicht hat sie Angst, die Gruppe zu verlieren, weil sie selbst ein Geheimnis hat, das sie schützen will.",
+    "Zeile 17: Lass Mia eine glaubwürdigere Entschuldigung abgeben, die ihre Reue und ihr Verständnis für den Fehler zeigt.",
+    "Zeile 20: Vermeide Slang und schreibe einen Dialog, der die Versöhnung der Gruppe glaubwürdig darstellt. Zum Beispiel: 'Okay, dann machen wir einen Schnitt. Keine Geheimnisse mehr, versprochen?'"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 365.3
+  }
+ ],
+ "dauer_s": 1061.0,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 84.1,
+  "plan_s": 275.8,
+  "dialog_s": 294.0,
+  "lektorat_s": 254.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 484.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 4.5,
+   "logik": 5.5,
+   "figuren": 6.0,
+   "konflikt": 6.0,
+   "dialog": 5.0,
+   "wendung": 4.5,
+   "ende": 3.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 5.06,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 5.24,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 6,
+     "figuren": 7,
+     "konflikt": 7,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 1,
+      "zitat": "Unser Papagei ist plötzlich zum größten Klatschmaul der Stadt geworden!",
+      "kriterium": "hook",
+      "problem": "Die Einleitung ist zu vage und gibt keine klaren Informationen über das Problem.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "zitat": "Mia, was hast du getan? Du hast uns alle abgehört!",
+      "kriterium": "logik",
+      "problem": "Es ist unklar, wie Mia den Papagei dazu gebracht hat, die Geheimnisse zu verraten.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 22,
+      "zitat": "Was hättet ihr an Mias Stelle gemacht? Folg NEXUS für mehr Storys.",
+      "kriterium": "ende",
+      "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Der Papagei hat Geheimnisse der Freunde verraten.",
+     "wer_ist_verantwortlich": "Mia",
+     "motiv": "Mia wollte die Gruppe zusammenhalten.",
+     "wendung": "keine",
+     "offene_fragen": []
+    },
+    "zusammenfassung": "Ein Papagei verrät die Geheimnisse der Freunde, was zu einem Konflikt führt, als herauskommt, dass Mia den Vogel abgehört hat, um die Gruppe zusammenzuhalten. Am Ende entschuldigt sich Mia und alle versprechen, ohne Geheimnisse neu anzufangen.",
+    "anweisungen": [
+     "Beschreiben Sie das Problem im Hook klarer.",
+     "Erklären Sie, wie Mia den Papagei dazu gebracht hat, die Geheimnisse zu verraten.",
+     "Fügen Sie eine Auflösung des Konflikts am Ende hinzu.",
+     "Entwickeln Sie die Charaktere weiter, um die Konflikte glaubwürdiger zu machen.",
+     "Verwenden Sie mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog realistischer zu gestalten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 200.1
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "gesamt": 4.88,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 5,
+     "dialog": 4,
+     "wendung": 6,
+     "ende": 4,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 0,
+      "Zitat": "Unser Papagei ist plötzlich zum größten",
+      "Kriterium": "hook",
+      "problem": "Der Einstieg ist zu generisch und wenig aufregend. Ein sprechender Papagei ist zwar skurril, aber die Formulierung ist langweilig.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 3,
+      "Zitat": "Und jetzt weiß er, dass du",
+      "Kriterium": "logik",
+      "problem": "Es ist unlogisch, dass ein Papagei so detaillierte Informationen über persönliche Vorlieben und Erpressungsversuche wiederholt. Die Erklärung mit dem Technikladen ist schwach.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Chill. Jemand muss ihm die Infos geben.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist unnatürlich und wirkt aufgesetzt. 'Chill' passt nicht zum Ton der Situation.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Und wenn schon! Ich brauchte",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog wirkt unnatürlich und wenig überzeugend. Die Reaktion von Mia ist übertrieben.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 12,
+      "Zitat": "Sie hat Drohungen gegen mich verwendet",
+      "Kriterium": "konflikt",
+      "problem": "Die Erpressung wird nur erwähnt, aber nicht gezeigt. Das nimmt dem Konflikt die Dringlichkeit und Glaubwürdigkeit.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 14,
+      "Zitat": "Ich wollte nur sichergehen, dass",
+      "Kriterium": "figuren",
+      "problem": "Mias Motiv ist schwach und unglaubwürdig. Die Idee, eine Gruppe durch heimliches Abhören zusammenzuhalten, ist unlogisch und moralisch fragwürdig.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Ich weiß. Ich habe einen Fehler",
+      "Kriterium": "ende",
+      "problem": "Die Entschuldigung und der Neustart wirken gezwungen und unbefriedigend. Der Konflikt wird zu schnell und ohne echte Konsequenzen gelöst.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 20,
+      "Zitat": "Safe. Wir fangen neu an.",
+      "Kriterium": "dialog",
+      "problem": "Der Dialog ist platt und uninspiriert. 'Safe' ist ein unpassender Slangausdruck in diesem Kontext.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Ein Papagei wiederholt die Geheimnisse der Gruppe, was zu einem Konflikt führt.",
+     "wer_ist_verantwortlich": "Mia hat die Gespräche heimlich aufgezeichnet.",
+     "motiv": "Mia wollte verhindern, dass die Gruppe auseinandergeht.",
+     "wendung": "Die Enthüllung, dass Mia die Gruppe heimlich abgehört hat, um sie zusammenzuhalten.",
+     "offene_fragen": [
+      "Wie genau hat Mia die Gespräche aufgezeichnet? (Technikladen-Kauf wird nur erwähnt)",
+      "Warum hat Can Mia erpresst?"
+     ]
+    },
+    "zusammenfassung": "Ein Papagei plappert die Geheimnisse einer Gruppe von Teenagern aus, was zu einem Streit führt. Mia gibt zu, die Gruppe heimlich abgehört zu haben, um sie zusammenzuhalten. Am Ende entschuldigt sich Mia und die Gruppe beschließt, mit einem Neustart ohne Geheimnisse zu beginnen.",
+    "anweisungen": [
+     "Zeile 0: Schreibe einen packenderen Einstieg, der die Neugier weckt. Zum Beispiel: 'Nex hatte einen Albtraum: Unser Papagei sprach... und er kannte ALLE unsere Geheimnisse!'",
+     "Zeile 3: Erkläre, wie der Papagei die Informationen erhalten hat, oder lass die Idee fallen und konzentriere dich auf Mias Abhöraktion.",
+     "Zeile 12: Zeige die Erpressungsszene. Lass Can und Mia einen kurzen Dialog führen, der die Situation verdeutlicht.",
+     "Zeile 14: Gib Mia ein nachvollziehbareres Motiv. Vielleicht hat sie Angst, die Gruppe zu verlieren, weil sie selbst ein Geheimnis hat, das sie schützen will.",
+     "Zeile 17: Lass Mia eine glaubwürdigere Entschuldigung abgeben, die ihre Reue und ihr Verständnis für den Fehler zeigt.",
+     "Zeile 20: Vermeide Slang und schreibe einen Dialog, der die Versöhnung der Gruppe glaubwürdig darstellt. Zum Beispiel: 'Okay, dann machen wir einen Schnitt. Keine Geheimnisse mehr, versprochen?'"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 365.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.24",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.88"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 1,
+    "zitat": "Unser Papagei ist plötzlich zum größten Klatschmaul der Stadt geworden!",
+    "kriterium": "hook",
+    "problem": "Die Einleitung ist zu vage und gibt keine klaren Informationen über das Problem.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "zitat": "Mia, was hast du getan? Du hast uns alle abgehört!",
+    "kriterium": "logik",
+    "problem": "Es ist unklar, wie Mia den Papagei dazu gebracht hat, die Geheimnisse zu verraten.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 22,
+    "zitat": "Was hättet ihr an Mias Stelle gemacht? Folg NEXUS für mehr Storys.",
+    "kriterium": "ende",
+    "problem": "Das Ende ist zu abrupt und gibt keine Auflösung des Konflikts.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 0,
+    "Zitat": "Unser Papagei ist plötzlich zum größten",
+    "Kriterium": "hook",
+    "problem": "Der Einstieg ist zu generisch und wenig aufregend. Ein sprechender Papagei ist zwar skurril, aber die Formulierung ist langweilig.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 3,
+    "Zitat": "Und jetzt weiß er, dass du",
+    "Kriterium": "logik",
+    "problem": "Es ist unlogisch, dass ein Papagei so detaillierte Informationen über persönliche Vorlieben und Erpressungsversuche wiederholt. Die Erklärung mit dem Technikladen ist schwach.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Chill. Jemand muss ihm die Infos geben.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist unnatürlich und wirkt aufgesetzt. 'Chill' passt nicht zum Ton der Situation.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Und wenn schon! Ich brauchte",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog wirkt unnatürlich und wenig überzeugend. Die Reaktion von Mia ist übertrieben.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 12,
+    "Zitat": "Sie hat Drohungen gegen mich verwendet",
+    "Kriterium": "konflikt",
+    "problem": "Die Erpressung wird nur erwähnt, aber nicht gezeigt. Das nimmt dem Konflikt die Dringlichkeit und Glaubwürdigkeit.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 14,
+    "Zitat": "Ich wollte nur sichergehen, dass",
+    "Kriterium": "figuren",
+    "problem": "Mias Motiv ist schwach und unglaubwürdig. Die Idee, eine Gruppe durch heimliches Abhören zusammenzuhalten, ist unlogisch und moralisch fragwürdig.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Ich weiß. Ich habe einen Fehler",
+    "Kriterium": "ende",
+    "problem": "Die Entschuldigung und der Neustart wirken gezwungen und unbefriedigend. Der Konflikt wird zu schnell und ohne echte Konsequenzen gelöst.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 20,
+    "Zitat": "Safe. Wir fangen neu an.",
+    "Kriterium": "dialog",
+    "problem": "Der Dialog ist platt und uninspiriert. 'Safe' ist ein unpassender Slangausdruck in diesem Kontext.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Ein Papagei wiederholt die Geheimnisse der Gruppe, was zu einem Konflikt führt.",
+   "wer_ist_verantwortlich": "Mia hat die Gespräche heimlich aufgezeichnet.",
+   "motiv": "Mia wollte verhindern, dass die Gruppe auseinandergeht.",
+   "wendung": "Die Enthüllung, dass Mia die Gruppe heimlich abgehört hat, um sie zusammenzuhalten.",
+   "offene_fragen": [
+    "Wie genau hat Mia die Gespräche aufgezeichnet? (Technikladen-Kauf wird nur erwähnt)",
+    "Warum hat Can Mia erpresst?"
+   ]
+  },
+  "zusammenfassung": "Ein Papagei plappert die Geheimnisse einer Gruppe von Teenagern aus, was zu einem Streit führt. Mia gibt zu, die Gruppe heimlich abgehört zu haben, um sie zusammenzuhalten. Am Ende entschuldigt sich Mia und die Gruppe beschließt, mit einem Neustart ohne Geheimnisse zu beginnen.",
+  "anweisungen": [
+   "Beschreiben Sie das Problem im Hook klarer.",
+   "Erklären Sie, wie Mia den Papagei dazu gebracht hat, die Geheimnisse zu verraten.",
+   "Fügen Sie eine Auflösung des Konflikts am Ende hinzu.",
+   "Entwickeln Sie die Charaktere weiter, um die Konflikte glaubwürdiger zu machen.",
+   "Verwenden Sie mehr Slang oder umgangssprachliche Ausdrücke, um den Dialog realistischer zu gestalten.",
+   "Zeile 0: Schreibe einen packenderen Einstieg, der die Neugier weckt. Zum Beispiel: 'Nex hatte einen Albtraum: Unser Papagei sprach... und er kannte ALLE unsere Geheimnisse!'",
+   "Zeile 3: Erkläre, wie der Papagei die Informationen erhalten hat, oder lass die Idee fallen und konzentriere dich auf Mias Abhöraktion.",
+   "Zeile 12: Zeige die Erpressungsszene. Lass Can und Mia einen kurzen Dialog führen, der die Situation verdeutlicht.",
+   "Zeile 14: Gib Mia ein nachvollziehbareres Motiv. Vielleicht hat sie Angst, die Gruppe zu verlieren, weil sie selbst ein Geheimnis hat, das sie schützen will.",
+   "Zeile 17: Lass Mia eine glaubwürdigere Entschuldigung abgeben, die ihre Reue und ihr Verständnis für den Fehler zeigt.",
+   "Zeile 20: Vermeide Slang und schreibe einen Dialog, der die Versöhnung der Gruppe glaubwürdig darstellt. Zum Beispiel: 'Okay, dann machen wir einen Schnitt. Keine Geheimnisse mehr, versprochen?'"
+  ]
+ },
+ "werkstatt_lauf": "40"
+}

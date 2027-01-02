@@ -1,0 +1,649 @@
+{
+ "saetze": [
+  "Mia, deine peinlichsten Fotos sind überall – und ich bin unschuldig!",
+  "Digga, Lea, was soll der Mist?",
+  "Wallah, ich war das nicht! Ich schwöre, jemand hat mich erpresst.",
+  "Wait, die Fotos sind von uns allen. Das ist kein Zufall.",
+  "Ehrlich jetzt? Das ist richtig krank.",
+  "Ihr denkt echt, ich war das? Ich hätte nie...",
+  "Wer sonst sollte das tun? Du bist doch die Königin der Gerüchte.",
+  "Wir müssen herausfinden, wer das war. Sofort.",
+  "Schaut mal, die Fotos sind überall. Das wird immer schlimmer.",
+  "Lea, gibt es jemanden, der dich erpressen könnte?",
+  "Ich habe versucht, illegale Aktivitäten in der Schule zu melden. Vielleicht ist es das.",
+  "Bruder, das passt! Jemand will dich zum Schweigen bringen.",
+  "Wir müssen das melden. Die Wahrheit muss raus.",
+  "Danke, ihr seid die besten. Ich hatte solche Angst.",
+  "Aber wie finden wir den Hacker? Der ist doch anonym.",
+  "Wir müssen die Fotos zurückverfolgen. Irgendwo muss ein Hinweis sein.",
+  "Und was, wenn die Fotos schon überall sind? Das kann nicht rückgängig gemacht werden.",
+  "Ihr denkt, es ist meine Schuld, oder? Ich kann nichts dafür.",
+  "Nein, aber du hast uns in diese Scheiße reingeritten. Was, wenn die Fotos jetzt bei allen sind?",
+  "Beruhige dich, Nex. Wir finden eine Lösung.",
+  "Ich kann nicht zur Schule gehen, wenn die Fotos rumgehen. Alle werden mich auslachen.",
+  "Vielleicht können wir die IT-Abteilung der Schule um Hilfe bitten. Die könnten den Hacker finden.",
+  "Aber was, wenn sie uns nicht glauben? Wir haben keine Beweise.",
+  "Ich habe so eine Angst. Was, wenn die illegalen Aktivitäten bekannt werden und ich deswegen Ärger bekomme?",
+  "Wir stehen das zusammen durch. Versprochen.",
+  "Ja, wir lassen dich nicht allein.",
+  "Wer hätte gedacht, dass die peinlichen Fotos eine viel größere Geschichte verbergen? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "wuetend",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "aufgeregt",
+  "neutral",
+  "erleichtert",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "wuetend",
+  "neutral",
+  "aufgeregt",
+  "neutral",
+  "nervoes",
+  "traurig",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "<Fotos",
+  "Hacker",
+  "Erpressung",
+  "Wahrheit",
+  "Schulhof",
+  "Klassenzimmer",
+  "Freunde",
+  "Enthüllung>"
+ ],
+ "hashtags": [
+  "#TikTokStory",
+  "#PeinlicheFotos",
+  "#Hackerangriff",
+  "#Wahrheit",
+  "#Freunde",
+  "#Spannung",
+  "#Enthüllung>"
+ ],
+ "titel": "<Peinliche Fotos - Wer lügt hier?>",
+ "stimmung": "spannung",
+ "beschreibung": "In dieser spannenden Folge entdecken Mia und Nex, dass peinliche Fotos von ihnen und ihren Freunden von einem anonymen Hacker stammen. Die Wahrheit kommt ans Licht, als sie herausfinden, dass der Hacker Lea erpresst hat, um sie zum Schweigen zu bringen.",
+ "pruef_fehler": [],
+ "woerter": 286,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Mia findet einen USB-Stick mit peinlichen Fotos von sich und ihren Freunden, der angeblich von Lea stammt, aber als sie die Wahrheit herausfindet, stellt sich heraus, dass es ein Hackerangriff ist.",
+ "kategorie": "Moralische Entscheidung",
+ "plan": "WAHRHEIT: <Lea wurde von einem anonymen Hacker erpresst, der die peinlichen Fotos veröffentlicht hat, um sie zum Schweigen zu bringen, weil sie über illegale Aktivitäten in der Schule sprach.>\n\nMOTIVE: <Nex will die Wahrheit herausfinden und die Fotos zurückholen; Mia will verhindern, dass die Fotos verbreitet werden; Lea will ihren Ruf retten und hat Angst vor den Konsequenzen.>\n\nHOOK: <\"Mia, deine peinlichsten Fotos sind überall – und ich bin unschuldig!\">\n\nKONFLIKT: <Lea wird beschuldigt, die Fotos verbreitet zu haben, und riskiert ihren Ruf; Mia will die Wahrheit herausfinden, um Lea zu entlasten; Nex will die Fotos zurückholen und den Schuldigen finden.>\n\nHINWEISE: <1. Lea sagt: \"Ich würde nie so etwas tun, ich habe selbst genug zu verlieren.\" 2. Nex bemerkt: \"Warte mal, die Fotos sind nicht nur von Mia, sondern von uns allen.\">\n\nFALSCHE_FAEHRTE: <Mia und Nex verdächtigen zunächst Lea, weil sie für ihre dramatischen Auftritte und Gerüchte bekannt ist.>\n\nESKALATION: <Die Fotos beginnen sich in der ganzen Schule zu verbreiten, und Lea wird immer mehr ausgegrenzt. Mia und Nex finden heraus, dass die Fotos von einem anonymen Hacker stammen, der Lea erpresst hat.>\n\nWENDUNG: <Die Fotos sind nicht von Lea, sondern von einem anonymen Hacker, der Lea erpresst hat, um sie zum Schweigen zu bringen.>\n\nAUFLOESUNG: <Lea erklärt: \"Ich habe versucht, illegale Aktivitäten in der Schule zu melden, aber dieser Hacker hat mich erpresst, um mich zum Schweigen zu bringen.\">\n\nENDE: <Mia und Nex entscheiden, die Wahrheit über die illegalen Aktivitäten in der Schule zu enthüllen und den Hacker zu entlarven. Lea ist erleichtert, dass die Wahrheit ans Licht kommt und ihr Ruf wiederhergestellt wird.>\n\nSTIMMUNG: <spannung>\n\nORTE: <schulhof, klassenzimmer>",
+ "versuch": 1,
+ "dauer_s": 2383.9,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 330.0,
+  "plan_s": 471.6,
+  "dialog_s": 779.1,
+  "lektorat_s": 479.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "9e56bb5cfa",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 7,
+     "zitat": "Wer sonst sollte das tun? Du bist doch die Königin der Gerüchte.",
+     "kriterium": "konflikt",
+     "problem": "Die Anschuldigung gegen Lea basiert auf einem Vorurteil und nicht auf Fakten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 13,
+     "zitat": "Wir müssen das melden. Die Wahrheit muss raus.",
+     "kriterium": "logik",
+     "problem": "Es wird nicht erklärt, an wen sie die Wahrheit melden wollen oder was das ändern würde.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 23,
+     "zitat": "Aber was, wenn sie uns nicht glauben? Wir haben keine Beweise.",
+     "kriterium": "logik",
+     "problem": "Es wird nicht erklärt, wie sie Beweise finden könnten oder warum sie nicht glauben würden, dass Lea unschuldig ist.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mias peinliche Fotos sind online aufgetaucht.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Fotos hochgeladen? Warum wurden sie hochgeladen? Was sind die illegalen Aktivitäten, von denen Lea gesprochen hat?"
+    ]
+   },
+   "zusammenfassung": "Mias peinliche Fotos sind online aufgetaucht und sie verdächtigt Lea, dahinterzustecken. Nex und Mia versuchen herauszufinden, wer wirklich verantwortlich ist.",
+   "anweisungen": [
+    "In Zeile 7: Nex sollte Beweise für seine Anschuldigung gegen Lea vorlegen.",
+    "In Zeile 13: Mia sollte erklären, an wen sie die Wahrheit melden wollen und was das ändern würde.",
+    "In Zeile 23: Es sollte klar werden, wie sie Beweise finden könnten oder warum sie nicht glauben würden, dass Lea unschuldig ist."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 406.5
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 4,
+    "straffheit": 4
+   },
+   "gesamt": 3.85,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 2,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, Lea, was soll der Mist?",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt unnatürlich und übertrieben. Es ist nicht glaubwürdig, dass Jugendliche so sprechen würden.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 7,
+     "Zitat": "Du bist doch die Königin der Gerüchte.",
+     "kriterium": "figuren",
+     "problem": "Die Anschuldigung kommt ohne Vorbereitung und wirkt unverdient. Lea wird als 'Königin der Gerüchte' dargestellt, ohne dass dies im Drehbuch etabliert wird.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "Zitat": "Vielleicht ist es das.",
+     "kriterium": "logik",
+     "problem": "Die Verbindung zwischen dem Melden illegaler Aktivitäten und der Erpressung ist schwach und unlogisch. Warum sollte das Melden zu Erpressung führen?",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und was, wenn die Fotos schon überall sind?",
+     "kriterium": "straffheit",
+     "problem": "Die Frage ist redundant und wiederholt die vorherige Aussage. Sie trägt nicht zur Handlung bei.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "Zitat": "Ich kann nicht zur Schule gehen",
+     "kriterium": "konflikt",
+     "problem": "Die Reaktion ist übertrieben und wenig originell. Es fehlt eine tiefere Auseinandersetzung mit den Konsequenzen.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "Zitat": "Wir stehen das zusammen durch.",
+     "kriterium": "dialog",
+     "problem": "Der Satz ist klischeehaft und wenig aussagekräftig. Er wirkt aufgesetzt und wenig authentisch.",
+     "schwere": "leicht"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Peinliche Fotos von Mia, Lea und Nex tauchen auf und werden online verbreitet.",
+    "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass jemand Lea erpresst, aber der Hacker/Verbreiter bleibt unbekannt.",
+    "motiv": "Jemand will Lea zum Schweigen bringen, weil sie versucht hat, illegale Aktivitäten in der Schule zu melden.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Fotos verbreitet?",
+     "Welche illegalen Aktivitäten hat Lea gemeldet?",
+     "Wer steckt hinter der Erpressung?"
+    ]
+   },
+   "zusammenfassung": "Peinliche Fotos tauchen auf und Mia, Lea und Nex vermuten zunächst einen Scherz. Lea gesteht, dass sie versucht hat, illegale Aktivitäten in der Schule zu melden und befürchtet, deswegen erpresst zu werden. Die Freunde beschließen, der Sache auf den Grund zu gehen und Lea zu unterstützen.",
+   "anweisungen": [
+    "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und glaubwürdiger zu gestalten. Vermeide übertriebenen Slang.",
+    "Zeile 7: Entferne die Anschuldigung, dass Lea die 'Königin der Gerüchte' ist, oder etabliere diesen Aspekt vorher im Drehbuch.",
+    "Zeile 11: Entwickle die Verbindung zwischen dem Melden illegaler Aktivitäten und der Erpressung logischer aus. Zeige, wie die Erpressung konkret aussieht.",
+    "Zeile 17: Entferne die redundante Frage. Konzentriere dich stattdessen auf die Suche nach dem Hacker.",
+    "Zeile 21: Zeige Leas Angst durch Handlungen und Körpersprache, anstatt nur durch eine Aussage.",
+    "Zeile 25: Ersetze den klischeehaften Satz durch einen spezifischeren und aussagekräftigeren Dialog."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 583.3
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.0,
+   "figuren": 5.5,
+   "konflikt": 5.0,
+   "dialog": 4.5,
+   "wendung": 2.5,
+   "ende": 5.0,
+   "straffheit": 5.0
+  },
+  "gesamt": 4.51,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.17,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 7,
+      "zitat": "Wer sonst sollte das tun? Du bist doch die Königin der Gerüchte.",
+      "kriterium": "konflikt",
+      "problem": "Die Anschuldigung gegen Lea basiert auf einem Vorurteil und nicht auf Fakten.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 13,
+      "zitat": "Wir müssen das melden. Die Wahrheit muss raus.",
+      "kriterium": "logik",
+      "problem": "Es wird nicht erklärt, an wen sie die Wahrheit melden wollen oder was das ändern würde.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 23,
+      "zitat": "Aber was, wenn sie uns nicht glauben? Wir haben keine Beweise.",
+      "kriterium": "logik",
+      "problem": "Es wird nicht erklärt, wie sie Beweise finden könnten oder warum sie nicht glauben würden, dass Lea unschuldig ist.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mias peinliche Fotos sind online aufgetaucht.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Fotos hochgeladen? Warum wurden sie hochgeladen? Was sind die illegalen Aktivitäten, von denen Lea gesprochen hat?"
+     ]
+    },
+    "zusammenfassung": "Mias peinliche Fotos sind online aufgetaucht und sie verdächtigt Lea, dahinterzustecken. Nex und Mia versuchen herauszufinden, wer wirklich verantwortlich ist.",
+    "anweisungen": [
+     "In Zeile 7: Nex sollte Beweise für seine Anschuldigung gegen Lea vorlegen.",
+     "In Zeile 13: Mia sollte erklären, an wen sie die Wahrheit melden wollen und was das ändern würde.",
+     "In Zeile 23: Es sollte klar werden, wie sie Beweise finden könnten oder warum sie nicht glauben würden, dass Lea unschuldig ist."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 406.5
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 4,
+     "straffheit": 4
+    },
+    "gesamt": 3.85,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 2,
+     "ende": 4,
+     "straffheit": 5
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, Lea, was soll der Mist?",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt unnatürlich und übertrieben. Es ist nicht glaubwürdig, dass Jugendliche so sprechen würden.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 7,
+      "Zitat": "Du bist doch die Königin der Gerüchte.",
+      "kriterium": "figuren",
+      "problem": "Die Anschuldigung kommt ohne Vorbereitung und wirkt unverdient. Lea wird als 'Königin der Gerüchte' dargestellt, ohne dass dies im Drehbuch etabliert wird.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "Zitat": "Vielleicht ist es das.",
+      "kriterium": "logik",
+      "problem": "Die Verbindung zwischen dem Melden illegaler Aktivitäten und der Erpressung ist schwach und unlogisch. Warum sollte das Melden zu Erpressung führen?",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Und was, wenn die Fotos schon überall sind?",
+      "kriterium": "straffheit",
+      "problem": "Die Frage ist redundant und wiederholt die vorherige Aussage. Sie trägt nicht zur Handlung bei.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 21,
+      "Zitat": "Ich kann nicht zur Schule gehen",
+      "kriterium": "konflikt",
+      "problem": "Die Reaktion ist übertrieben und wenig originell. Es fehlt eine tiefere Auseinandersetzung mit den Konsequenzen.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 25,
+      "Zitat": "Wir stehen das zusammen durch.",
+      "kriterium": "dialog",
+      "problem": "Der Satz ist klischeehaft und wenig aussagekräftig. Er wirkt aufgesetzt und wenig authentisch.",
+      "schwere": "leicht"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Peinliche Fotos von Mia, Lea und Nex tauchen auf und werden online verbreitet.",
+     "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass jemand Lea erpresst, aber der Hacker/Verbreiter bleibt unbekannt.",
+     "motiv": "Jemand will Lea zum Schweigen bringen, weil sie versucht hat, illegale Aktivitäten in der Schule zu melden.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Fotos verbreitet?",
+      "Welche illegalen Aktivitäten hat Lea gemeldet?",
+      "Wer steckt hinter der Erpressung?"
+     ]
+    },
+    "zusammenfassung": "Peinliche Fotos tauchen auf und Mia, Lea und Nex vermuten zunächst einen Scherz. Lea gesteht, dass sie versucht hat, illegale Aktivitäten in der Schule zu melden und befürchtet, deswegen erpresst zu werden. Die Freunde beschließen, der Sache auf den Grund zu gehen und Lea zu unterstützen.",
+    "anweisungen": [
+     "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und glaubwürdiger zu gestalten. Vermeide übertriebenen Slang.",
+     "Zeile 7: Entferne die Anschuldigung, dass Lea die 'Königin der Gerüchte' ist, oder etabliere diesen Aspekt vorher im Drehbuch.",
+     "Zeile 11: Entwickle die Verbindung zwischen dem Melden illegaler Aktivitäten und der Erpressung logischer aus. Zeige, wie die Erpressung konkret aussieht.",
+     "Zeile 17: Entferne die redundante Frage. Konzentriere dich stattdessen auf die Suche nach dem Hacker.",
+     "Zeile 21: Zeige Leas Angst durch Handlungen und Körpersprache, anstatt nur durch eine Aussage.",
+     "Zeile 25: Ersetze den klischeehaften Satz durch einen spezifischeren und aussagekräftigeren Dialog."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 583.3
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.17",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 3.85",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was wenn die“, „wenn die fotos“",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „was wenn die“, „wenn die fotos“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 7,
+    "zitat": "Wer sonst sollte das tun? Du bist doch die Königin der Gerüchte.",
+    "kriterium": "konflikt",
+    "problem": "Die Anschuldigung gegen Lea basiert auf einem Vorurteil und nicht auf Fakten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 13,
+    "zitat": "Wir müssen das melden. Die Wahrheit muss raus.",
+    "kriterium": "logik",
+    "problem": "Es wird nicht erklärt, an wen sie die Wahrheit melden wollen oder was das ändern würde.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 23,
+    "zitat": "Aber was, wenn sie uns nicht glauben? Wir haben keine Beweise.",
+    "kriterium": "logik",
+    "problem": "Es wird nicht erklärt, wie sie Beweise finden könnten oder warum sie nicht glauben würden, dass Lea unschuldig ist.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, Lea, was soll der Mist?",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt unnatürlich und übertrieben. Es ist nicht glaubwürdig, dass Jugendliche so sprechen würden.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 7,
+    "Zitat": "Du bist doch die Königin der Gerüchte.",
+    "kriterium": "figuren",
+    "problem": "Die Anschuldigung kommt ohne Vorbereitung und wirkt unverdient. Lea wird als 'Königin der Gerüchte' dargestellt, ohne dass dies im Drehbuch etabliert wird.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "Zitat": "Vielleicht ist es das.",
+    "kriterium": "logik",
+    "problem": "Die Verbindung zwischen dem Melden illegaler Aktivitäten und der Erpressung ist schwach und unlogisch. Warum sollte das Melden zu Erpressung führen?",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Und was, wenn die Fotos schon überall sind?",
+    "kriterium": "straffheit",
+    "problem": "Die Frage ist redundant und wiederholt die vorherige Aussage. Sie trägt nicht zur Handlung bei.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 21,
+    "Zitat": "Ich kann nicht zur Schule gehen",
+    "kriterium": "konflikt",
+    "problem": "Die Reaktion ist übertrieben und wenig originell. Es fehlt eine tiefere Auseinandersetzung mit den Konsequenzen.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 25,
+    "Zitat": "Wir stehen das zusammen durch.",
+    "kriterium": "dialog",
+    "problem": "Der Satz ist klischeehaft und wenig aussagekräftig. Er wirkt aufgesetzt und wenig authentisch.",
+    "schwere": "leicht"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Peinliche Fotos von Mia, Lea und Nex tauchen auf und werden online verbreitet.",
+   "wer_ist_verantwortlich": "Unklar. Es wird vermutet, dass jemand Lea erpresst, aber der Hacker/Verbreiter bleibt unbekannt.",
+   "motiv": "Jemand will Lea zum Schweigen bringen, weil sie versucht hat, illegale Aktivitäten in der Schule zu melden.",
+   "wendung": "keine",
+   "offene_fragen": [
+    "Wer hat die Fotos verbreitet?",
+    "Welche illegalen Aktivitäten hat Lea gemeldet?",
+    "Wer steckt hinter der Erpressung?"
+   ]
+  },
+  "zusammenfassung": "Peinliche Fotos tauchen auf und Mia, Lea und Nex vermuten zunächst einen Scherz. Lea gesteht, dass sie versucht hat, illegale Aktivitäten in der Schule zu melden und befürchtet, deswegen erpresst zu werden. Die Freunde beschließen, der Sache auf den Grund zu gehen und Lea zu unterstützen.",
+  "anweisungen": [
+   "In Zeile 7: Nex sollte Beweise für seine Anschuldigung gegen Lea vorlegen.",
+   "In Zeile 13: Mia sollte erklären, an wen sie die Wahrheit melden wollen und was das ändern würde.",
+   "In Zeile 23: Es sollte klar werden, wie sie Beweise finden könnten oder warum sie nicht glauben würden, dass Lea unschuldig ist.",
+   "Zeile 2: Überarbeite den Dialog, um ihn natürlicher und glaubwürdiger zu gestalten. Vermeide übertriebenen Slang.",
+   "Zeile 7: Entferne die Anschuldigung, dass Lea die 'Königin der Gerüchte' ist, oder etabliere diesen Aspekt vorher im Drehbuch.",
+   "Zeile 11: Entwickle die Verbindung zwischen dem Melden illegaler Aktivitäten und der Erpressung logischer aus. Zeige, wie die Erpressung konkret aussieht.",
+   "Zeile 17: Entferne die redundante Frage. Konzentriere dich stattdessen auf die Suche nach dem Hacker.",
+   "Zeile 21: Zeige Leas Angst durch Handlungen und Körpersprache, anstatt nur durch eine Aussage.",
+   "Zeile 25: Ersetze den klischeehaften Satz durch einen spezifischeren und aussagekräftigeren Dialog."
+  ]
+ },
+ "werkstatt_lauf": "40"
+}

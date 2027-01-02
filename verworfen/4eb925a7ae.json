@@ -1,0 +1,829 @@
+{
+ "saetze": [
+  "Mia, du hast etwas gesehen, das alles verändern wird.",
+  "Mia, du musst das sehen. Ich hab da so ein Video auf deinem USB-Stick gefunden.",
+  "Was? Was ist darauf?",
+  "Nex, was soll das? Warum zeigst du ihr das?",
+  "Bruder, sie muss wissen, was los ist. Da ist so ein Video von Mia und Can, wie sie sich küssen.",
+  "Was? Das kann nicht sein! Ich erinnere mich an nichts dergleichen.",
+  "Mia, ich kann das erklären.",
+  "Warum hast du mir nichts davon gesagt? Du hast es gewusst, oder?",
+  "Ich wollte dich nicht beunruhigen. Aber ich wusste nicht, wie ich es dir sagen sollte.",
+  "Aber warum hast du es nicht gelöscht, als du es gefunden hast?",
+  "Ich habe versucht, es zu löschen, aber es gibt schon Kopien. Ich wollte nicht, dass es noch mehr Leute sehen.",
+  "Can, du hast mich angelogen. Das ist unfair. Ich dachte, wir vertrauen einander.",
+  "Es tut mir leid, Mia. Ich wollte dich nur beschützen. Jemand hat private Fotos von mir gestohlen. Ich dachte, wenn ich das Video lösche, würde alles wieder gut.",
+  "Warum hast du mir nicht vertraut? Ich hätte dir geholfen.",
+  "Ich hatte Angst, dass du mich anders sehen würdest. Ich wollte nicht, dass du denkst, ich hätte etwas falsch gemacht.",
+  "Can, ich verstehe, warum du das getan hast. Aber wir müssen das in Ordnung bringen. Zusammen.",
+  "Und ich hab schon die ganze Crew informiert. Wir finden den Dieb!",
+  "Aber wer hat das Video gemacht? Und warum?",
+  "Ich glaube, es war dieser Typ, der mich letzte Woche erpresst hat. Er hat die Fotos gestohlen und gedroht, sie zu veröffentlichen, wenn ich nicht tue, was er sagt.",
+  "Das ist krank. Wir müssen ihn stoppen.",
+  "Ich weiß. Aber ich wollte nicht, dass du da mit reingezogen wirst.",
+  "Can, ich bin deine Freundin. Ich will dir helfen.",
+  "Und was hättest du an Mias Stelle getan? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "can",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "nex",
+  "mia",
+  "can",
+  "mia",
+  "can",
+  "mia",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof",
+  "schulhof"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "wütend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "wütend",
+  "neutral",
+  "traurig",
+  "neutral",
+  "neutral",
+  "aufgeregt",
+  "wütend",
+  "neutral",
+  "wütend",
+  "neutral",
+  "neutral",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Video",
+  "Vertrauen",
+  "Geheimnis",
+  "Diebstahl",
+  "Freundschaft",
+  "Wahrheit",
+  "Lösung",
+  "Teamwork"
+ ],
+ "hashtags": [
+  "#NEXUS",
+  "#Geschichten",
+  "#Missverständnis",
+  "#Freundschaft",
+  "#Geheimnis",
+  "#Lösung",
+  "#Teamwork",
+  "#TikTok"
+ ],
+ "titel": "Das gefälschte Video",
+ "stimmung": "spannung",
+ "beschreibung": "In dieser Folge entdeckt Mia ein gefälschtes Video, das sie und Can in eine peinliche Situation bringt. Doch die Wahrheit ist viel komplizierter.",
+ "pruef_fehler": [],
+ "woerter": 309,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "can"
+ ],
+ "idee": "Mia findet einen USB-Stick mit einem Video, auf dem sie angeblich Can küsst, doch sie erinnert sich an nichts – und Can auch nicht.",
+ "kategorie": "Missverständnis",
+ "plan": "WAHRHEIT: <Mia hat das Video nicht gesehen, weil Can sie mit einem Fake-Video ablenken wollte, um sie vor einem echten Problem zu schützen: Ein Mitschüler hat private Fotos von Can gestohlen.>\n\nMOTIVE:\n- Nex: Will die Wahrheit herausfinden und Mia helfen, auch wenn sie dabei Unordnung stiftet.\n- Mia: Will verstehen, was passiert ist, und kann nicht akzeptieren, dass Can sie anlügt.\n- Can: Will Mia beschützen und das echte Problem geheim halten, auch wenn es ihr Misstrauen weckt.\n\nHOOK: <\"Mia, du hast was verpasst – und das ist nicht gut!\">\n\nKONFLIKT: <Mia will wissen, was auf dem Video ist, Can will sie davon abhalten, Nex will beide zusammenbringen. Mia steht ihr Vertrauensverhältnis zu Can auf dem Spiel, Can riskiert, dass Mia ihm nie wieder vertraut.>\n\nHINWEISE:\n- Can sagt: \"Das ist nicht das, wonach es aussieht.\"\n- Mia bemerkt: \"Du bist komisch seit heute Morgen.\"\n\nFALSCHE_FAEHRTE: <Man verdächtigt zuerst einen Mitschüler, der Mia nicht leiden kann, weil er sie oft ärgert.>\n\nESKALATION: <Mia konfrontiert Can öffentlich, Nex verbreitet das Gerücht, Can versucht, das Video zu löschen, doch es gibt bereits Kopien.>\n\nWENDUNG: <Can gesteht, dass das Video gefälscht ist, und zeigt Mia die echten Fotos, die gestohlen wurden.>\n\nAUFLOESUNG: <\"Ich wollte dich nur schützen, Mia. Aber ich hätte dir vertrauen sollen.\" – Can>\n\nENDE: <Mia entschuldigt sich bei Can und verspricht, ihm beim Lösen des echten Problems zu helfen. Nex hat schon die ganze Gruppe mobilisiert, um den Dieb zu finden.>\n\nSTIMMUNG: <spannung>\n\nORTE: <klassenzimmer, schulhof>",
+ "id": "4eb925a7ae",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.17,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „warum hast du“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“, „warum hast du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Du lügst mich an, Can! Warum?",
+     "kriterium": "dialog",
+     "problem": "Mia wirft Can vor zu lügen, ohne dass er eine Chance hatte, sich zu erklären.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 14,
+     "zitat": "Nein, das kann nicht sein.",
+     "kriterium": "logik",
+     "problem": "Mia behauptet, dass das Video nicht von dem Typen sein kann, der sie angepöbelt hat, ohne dass eine Begründung dafür gegeben wird.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Aber warum hast du das Video nicht einfach gelöscht?",
+     "kriterium": "logik",
+     "problem": "Es wird nicht erklärt, warum Can das Video nicht gelöscht hat.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia erfährt von einem Video, das Can in Schwierigkeiten zeigt.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Video erstellt?",
+     "Was zeigt das Video?",
+     "Wer hat die privaten Fotos von Can gestohlen?"
+    ]
+   },
+   "zusammenfassung": "Mia erfährt durch Nex von einem Video auf ihrem USB-Stick, das Can in Schwierigkeiten zeigt. Can gibt zu, dass er Mia nicht vertraut hat und private Fotos gestohlen wurden. Mia und Nex beschließen, Can zu helfen und den Dieb zu finden.",
+   "anweisungen": [
+    "Erklären Sie, wer das Video erstellt hat und was darauf zu sehen ist.",
+    "Erklären Sie, warum Can das Video nicht gelöscht hat.",
+    "Geben Sie Can die Möglichkeit, sich zu erklären, bevor Mia ihm vorwirft zu lügen.",
+    "Entwickeln Sie den Konflikt zwischen Mia und Can weiter, um ihn packender zu gestalten.",
+    "Fügen Sie mehr Dialoge zwischen den Figuren ein, um die Charaktere glaubwürdiger zu machen."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 218.5
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 5
+   },
+   "gesamt": 4.93,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 5,
+    "dialog": 6,
+    "wendung": 7,
+    "ende": 4,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „das ist nicht“, „warum hast du“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „das ist nicht“, „warum hast du“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "zitat": "Mia, du hast was verpasst – und das ist nicht gut!",
+     "kriterium": "hook",
+     "problem": "Der Erzähler-Intro ist zu allgemein und wenig spannend. Es gibt keinen direkten Hinweis auf das Problem.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 5,
+     "zitat": "Nex, was soll das?",
+     "kriterium": "figuren",
+     "problem": "Cans Reaktion auf Nex' Verhalten ist übertrieben und unmotiviert. Warum ist er wütend?",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 12,
+     "zitat": "Vielleicht war er das.",
+     "kriterium": "logik",
+     "problem": "Nex' Vermutung, dass der Pöbler das Video aufgenommen hat, ist schwach und unbegründet. Es gibt keinen Hinweis darauf, dass der Pöbler Zugriff auf Can's USB-Stick hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Aber warum hast du das Video nicht einfach gelöscht?",
+     "kriterium": "dialog",
+     "problem": "Die Frage ist unlogisch, da Can bereits erklärt hat, dass er es versucht hat. Die Wiederholung der Frage durch Nex wirkt unnötig.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 25,
+     "zitat": "Das ist nicht fair, Can.",
+     "kriterium": "konflikt",
+     "problem": "Mias Vorwurf an Can ist vage und wenig überzeugend. Was genau ist unfair?",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 29,
+     "zitat": "Und was hättest du an Mias Stelle getan?",
+     "kriterium": "ende",
+     "problem": "Die Frage an die Zuschauer ist ein Standard-Outro, aber es bietet keine echte Auflösung oder Pointe. Das Ende ist abrupt und unbefriedigend.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Ein Video, das Mia in Verlegenheit bringt, wird auf Can's USB-Stick gefunden.",
+    "wer_ist_verantwortlich": "Unklar, wer das Video aufgenommen/gestohlen hat. Jemand hat private Fotos von Can gestohlen.",
+    "motiv": "Can wollte Mia vor der Belastung durch die gestohlenen Fotos schützen.",
+    "wendung": "Can hat private Fotos gestohlen bekommen, nicht Mia.",
+    "offene_fragen": [
+     "Wer hat die Fotos gestohlen?",
+     "Was genau zeigt das Video?",
+     "Warum wurde Mia ausgegrenzt?",
+     "Wie genau hat Can versucht, das Video zu löschen?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt ein Video auf Can's USB-Stick, das sie in Verlegenheit bringt. Can gesteht, dass private Fotos von ihm gestohlen wurden und er Mia nicht belasten wollte. Nex mobilisiert die Gruppe, um den Dieb zu finden, während Mia und Can ihre Beziehung wiederherstellen wollen.",
+   "anweisungen": [
+    "Zeile 0: Ersetze den Erzähler-Intro durch eine direktere Andeutung des Problems, z.B. 'Mia, du hast etwas gesehen, das alles verändern wird.'",
+    "Zeile 5: Entferne Cans Wutausbruch oder begründe ihn besser. Warum reagiert er so heftig?",
+    "Zeile 12: Lass Nex' Vermutung fallen, dass der Pöbler das Video aufgenommen hat. Es lenkt von der eigentlichen Problematik ab.",
+    "Zeile 21: Entferne Nex' Frage oder formuliere sie um, um die Situation klarer zu machen. Zum Beispiel: 'Warum hast du es nicht sofort gelöscht, als du es gefunden hast?'",
+    "Zeile 25: Gib Mias Vorwurf mehr Substanz. Was genau hat Can getan, das Mia als unfair empfindet?",
+    "Zeile 29: Überarbeite das Ende, um eine klarere Auflösung oder Pointe zu bieten. Zum Beispiel: 'Mia: 'Wir werden den Dieb finden, und dann werden wir sicherstellen, dass so etwas nie wieder passiert.''"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 360.7
+  },
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.27,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 6,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 7
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 10,
+     "zitat": "Warum hast du es nicht gelöscht, als du es gefunden hast?",
+     "kriterium": "dialog",
+     "problem": "Mia stellt eine Frage, die Can bereits beantwortet hat.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 15,
+     "zitat": "Ich hatte Angst, dass du mich anders sehen würdest.",
+     "kriterium": "figuren",
+     "problem": "Cans Handeln ist nicht nachvollziehbar, da er Mia nicht vertraut hat.",
+     "schwere": "schwer"
+    },
+    {
+     "zeile": 21,
+     "zitat": "Ich weiß. Aber ich wollte nicht, dass du da mit reingezogen wirst.",
+     "kriterium": "konflikt",
+     "problem": "Can will Mia nicht in die Sache mit einbeziehen, obwohl sie seine Freundin ist und helfen will.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia hat ein Video von sich und Can gefunden, das sie nicht erinnert.",
+    "wer_ist_verantwortlich": "Can hat das Video gefunden und Mia gezeigt, aber er hat es nicht gelöscht.",
+    "motiv": "Can wollte Mia beschützen und nicht beunruhigen.",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat das Video gemacht?",
+     "Warum wurde das Video gemacht?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt ein Video von sich und Can, das sie nicht erinnert, auf dem sie sich küssen. Can gibt zu, dass es echt ist, aber er wollte sie nicht beunruhigen. Sie beschließen, den Dieb zu finden, der das Video gemacht hat.",
+   "anweisungen": [
+    "In Zeile 10: Mia sollte Cans Antwort in Zeile 11 berücksichtigen.",
+    "In Zeile 15: Cans Motiv sollte klarer gemacht werden.",
+    "In Zeile 21: Can sollte Mias Hilfe annehmen und gemeinsam mit ihr einen Plan machen.",
+    "Mehr Informationen über den Dieb und seine Motivationen sollten bereits in dieser Geschichte enthalten sein.",
+    "Die Geschichte sollte mit einer klaren Wendung oder einem Cliffhanger enden, um die Zuschauer neugierig zu halten."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 223.6
+  },
+  {
+   "noten": {
+    "hook": 4,
+    "logik": 4,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 5
+   },
+   "gesamt": 4.9,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 4,
+    "logik": 5,
+    "figuren": 5,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 6,
+    "ende": 5,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+    "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [
+    {
+     "kriterium": "straffheit",
+     "problem": "Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+    }
+   ],
+   "maengel": [
+    {
+     "zeile": 0,
+     "Zitat": "Mia, du hast etwas gesehen",
+     "kriterium": "dialog",
+     "problem": "Der Erzähler-Auftakt ist unnatürlich und sticht heraus. TikTok-Geschichten sollten direkt ins Geschehen starten.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Da ist so ein Video von Mia und Can",
+     "kriterium": "dialog",
+     "problem": "Die Formulierung ist umständlich und wenig spannend. 'Da ist ein Video...' ist zu passiv.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 13,
+     "Zitat": "Ich wollte dich nur beschützen.",
+     "kriterium": "figuren",
+     "problem": "Cans Begründung wirkt schwach und unlogisch. Das Verheimlichen des Videos ist keine angemessene Schutzmaßnahme.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 17,
+     "Zitat": "Und ich hab schon die ganze Crew informiert.",
+     "kriterium": "logik",
+     "problem": "Wie und wann hat Nex die Crew informiert? Das ist ein unplausibler Zeitsprung.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 19,
+     "Zitat": "Ich glaube, es war dieser Typ",
+     "kriterium": "logik",
+     "problem": "Can weiß, wer der Erpresser ist, aber es wird nicht erklärt, wie er das weiß. Das ist ein unlogischer Sprung.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [
+    {
+     "zeile": 0,
+     "Zitat": "Erzähler (neutral): Mia, du hast etwas gesehen",
+     "kriterium": "straffheit",
+     "problem": "Die Erzählerstimme ist unnötig und unterbricht den Fluss der Geschichte. TikTok-Geschichten sollten ohne Erzähler auskommen.",
+     "schwere": "mittel"
+    }
+   ],
+   "verstaendnis": {
+    "was_ist_passiert": "Mia entdeckt ein Video von sich und Can beim Küssen.",
+    "wer_ist_verantwortlich": "Ein unbekannter Erpresser hat private Fotos von Can gestohlen und das Video heimlich aufgenommen.",
+    "motiv": "Der Erpresser wollte Can erpressen, um ihn zu zwingen, etwas zu tun.",
+    "wendung": "Can hat das Video nicht gelöscht, weil er Angst hatte, Mia anders zu sehen und weil er befürchtete, dass das Löschen nicht helfen würde, da es bereits Kopien gab.",
+    "offene_fragen": [
+     "Wer ist der Erpresser genau und was wollte er von Can?",
+     "Wie hat der Erpresser die Fotos von Can bekommen?",
+     "Wie wird die Gruppe den Erpresser stoppen?"
+    ]
+   },
+   "zusammenfassung": "Mia entdeckt ein Video auf einem USB-Stick, das sie und Can beim Küssen zeigt. Can gesteht, dass er das Video heimlich aufgenommen hat, weil er von jemandem erpresst wurde, der private Fotos von ihm gestohlen hat. Mia will Can helfen, den Erpresser zu finden, und die Gruppe plant, ihn zu stoppen.",
+   "anweisungen": [
+    "Zeile 0: Entferne den Erzähler-Auftakt komplett. Lass Mia direkt sagen, was sie entdeckt hat.",
+    "Zeile 5: Formuliere den Satz 'Da ist so ein Video von Mia und Can' um. Zum Beispiel: 'Ich hab da was gefunden... ein Video von uns beiden.'",
+    "Zeile 13: Überarbeite Cans Begründung. Er muss eine stärkere, glaubwürdigere Motivation haben, das Video zu verheimlichen.",
+    "Zeile 17: Füge eine kurze Szene ein, die zeigt, wie Nex die Crew informiert, um den Zeitsprung zu erklären.",
+    "Zeile 19: Zeige, wie Can weiß, wer der Erpresser ist. Ein kurzer Dialog oder eine Rückblende wären möglich.",
+    "Zeile 23: Das Outro ist zu generisch. Ersetze es durch etwas, das spezifischer auf die Geschichte Bezug nimmt und einen Cliffhanger für die nächste Episode andeutet."
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 376.8
+  }
+ ],
+ "dauer_s": 1065.9,
+ "versuch": 2,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 72.7,
+  "plan_s": 231.8,
+  "dialog_s": 340.4,
+  "lektorat_s": 323.3,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true,
+  "ueberarbeitung_s": 531.7,
+  "ueberarbeitet_von": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf"
+ },
+ "bewertung": {
+  "noten": {
+   "hook": 5.0,
+   "logik": 4.5,
+   "figuren": 5.0,
+   "konflikt": 6.0,
+   "dialog": 5.5,
+   "wendung": 4.5,
+   "ende": 5.5,
+   "straffheit": 5.5
+  },
+  "gesamt": 5.09,
+  "bestanden": false,
+  "entscheidung": "ueberarbeiten",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.27,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 6,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 7
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 10,
+      "zitat": "Warum hast du es nicht gelöscht, als du es gefunden hast?",
+      "kriterium": "dialog",
+      "problem": "Mia stellt eine Frage, die Can bereits beantwortet hat.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 15,
+      "zitat": "Ich hatte Angst, dass du mich anders sehen würdest.",
+      "kriterium": "figuren",
+      "problem": "Cans Handeln ist nicht nachvollziehbar, da er Mia nicht vertraut hat.",
+      "schwere": "schwer"
+     },
+     {
+      "zeile": 21,
+      "zitat": "Ich weiß. Aber ich wollte nicht, dass du da mit reingezogen wirst.",
+      "kriterium": "konflikt",
+      "problem": "Can will Mia nicht in die Sache mit einbeziehen, obwohl sie seine Freundin ist und helfen will.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia hat ein Video von sich und Can gefunden, das sie nicht erinnert.",
+     "wer_ist_verantwortlich": "Can hat das Video gefunden und Mia gezeigt, aber er hat es nicht gelöscht.",
+     "motiv": "Can wollte Mia beschützen und nicht beunruhigen.",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat das Video gemacht?",
+      "Warum wurde das Video gemacht?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt ein Video von sich und Can, das sie nicht erinnert, auf dem sie sich küssen. Can gibt zu, dass es echt ist, aber er wollte sie nicht beunruhigen. Sie beschließen, den Dieb zu finden, der das Video gemacht hat.",
+    "anweisungen": [
+     "In Zeile 10: Mia sollte Cans Antwort in Zeile 11 berücksichtigen.",
+     "In Zeile 15: Cans Motiv sollte klarer gemacht werden.",
+     "In Zeile 21: Can sollte Mias Hilfe annehmen und gemeinsam mit ihr einen Plan machen.",
+     "Mehr Informationen über den Dieb und seine Motivationen sollten bereits in dieser Geschichte enthalten sein.",
+     "Die Geschichte sollte mit einer klaren Wendung oder einem Cliffhanger enden, um die Zuschauer neugierig zu halten."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 223.6
+   },
+   {
+    "noten": {
+     "hook": 4,
+     "logik": 4,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 5
+    },
+    "gesamt": 4.9,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 4,
+     "logik": 5,
+     "figuren": 5,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 6,
+     "ende": 5,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+     "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [
+     {
+      "kriterium": "straffheit",
+      "problem": "Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+     }
+    ],
+    "maengel": [
+     {
+      "zeile": 0,
+      "Zitat": "Mia, du hast etwas gesehen",
+      "kriterium": "dialog",
+      "problem": "Der Erzähler-Auftakt ist unnatürlich und sticht heraus. TikTok-Geschichten sollten direkt ins Geschehen starten.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Da ist so ein Video von Mia und Can",
+      "kriterium": "dialog",
+      "problem": "Die Formulierung ist umständlich und wenig spannend. 'Da ist ein Video...' ist zu passiv.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 13,
+      "Zitat": "Ich wollte dich nur beschützen.",
+      "kriterium": "figuren",
+      "problem": "Cans Begründung wirkt schwach und unlogisch. Das Verheimlichen des Videos ist keine angemessene Schutzmaßnahme.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 17,
+      "Zitat": "Und ich hab schon die ganze Crew informiert.",
+      "kriterium": "logik",
+      "problem": "Wie und wann hat Nex die Crew informiert? Das ist ein unplausibler Zeitsprung.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 19,
+      "Zitat": "Ich glaube, es war dieser Typ",
+      "kriterium": "logik",
+      "problem": "Can weiß, wer der Erpresser ist, aber es wird nicht erklärt, wie er das weiß. Das ist ein unlogischer Sprung.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [
+     {
+      "zeile": 0,
+      "Zitat": "Erzähler (neutral): Mia, du hast etwas gesehen",
+      "kriterium": "straffheit",
+      "problem": "Die Erzählerstimme ist unnötig und unterbricht den Fluss der Geschichte. TikTok-Geschichten sollten ohne Erzähler auskommen.",
+      "schwere": "mittel"
+     }
+    ],
+    "verstaendnis": {
+     "was_ist_passiert": "Mia entdeckt ein Video von sich und Can beim Küssen.",
+     "wer_ist_verantwortlich": "Ein unbekannter Erpresser hat private Fotos von Can gestohlen und das Video heimlich aufgenommen.",
+     "motiv": "Der Erpresser wollte Can erpressen, um ihn zu zwingen, etwas zu tun.",
+     "wendung": "Can hat das Video nicht gelöscht, weil er Angst hatte, Mia anders zu sehen und weil er befürchtete, dass das Löschen nicht helfen würde, da es bereits Kopien gab.",
+     "offene_fragen": [
+      "Wer ist der Erpresser genau und was wollte er von Can?",
+      "Wie hat der Erpresser die Fotos von Can bekommen?",
+      "Wie wird die Gruppe den Erpresser stoppen?"
+     ]
+    },
+    "zusammenfassung": "Mia entdeckt ein Video auf einem USB-Stick, das sie und Can beim Küssen zeigt. Can gesteht, dass er das Video heimlich aufgenommen hat, weil er von jemandem erpresst wurde, der private Fotos von ihm gestohlen hat. Mia will Can helfen, den Erpresser zu finden, und die Gruppe plant, ihn zu stoppen.",
+    "anweisungen": [
+     "Zeile 0: Entferne den Erzähler-Auftakt komplett. Lass Mia direkt sagen, was sie entdeckt hat.",
+     "Zeile 5: Formuliere den Satz 'Da ist so ein Video von Mia und Can' um. Zum Beispiel: 'Ich hab da was gefunden... ein Video von uns beiden.'",
+     "Zeile 13: Überarbeite Cans Begründung. Er muss eine stärkere, glaubwürdigere Motivation haben, das Video zu verheimlichen.",
+     "Zeile 17: Füge eine kurze Szene ein, die zeigt, wie Nex die Crew informiert, um den Zeitsprung zu erklären.",
+     "Zeile 19: Zeige, wie Can weiß, wer der Erpresser ist. Ein kurzer Dialog oder eine Rückblende wären möglich.",
+     "Zeile 23: Das Outro ist zu generisch. Ersetze es durch etwas, das spezifischer auf die Geschichte Bezug nimmt und einen Cliffhanger für die nächste Episode andeutet."
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 376.8
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.27",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.9",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“",
+   "1 Mangel/Mängel ohne wörtliches Zitat gestrichen",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich",
+   "straffheit −1 (Code-Prüfung): Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [
+   {
+    "kriterium": "straffheit",
+    "problem": "Floskel wiederholt: „warum hast du“, „ich wollte nicht“, „wollte nicht dass“"
+   }
+  ],
+  "maengel": [
+   {
+    "zeile": 10,
+    "zitat": "Warum hast du es nicht gelöscht, als du es gefunden hast?",
+    "kriterium": "dialog",
+    "problem": "Mia stellt eine Frage, die Can bereits beantwortet hat.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 15,
+    "zitat": "Ich hatte Angst, dass du mich anders sehen würdest.",
+    "kriterium": "figuren",
+    "problem": "Cans Handeln ist nicht nachvollziehbar, da er Mia nicht vertraut hat.",
+    "schwere": "schwer"
+   },
+   {
+    "zeile": 21,
+    "zitat": "Ich weiß. Aber ich wollte nicht, dass du da mit reingezogen wirst.",
+    "kriterium": "konflikt",
+    "problem": "Can will Mia nicht in die Sache mit einbeziehen, obwohl sie seine Freundin ist und helfen will.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 0,
+    "Zitat": "Mia, du hast etwas gesehen",
+    "kriterium": "dialog",
+    "problem": "Der Erzähler-Auftakt ist unnatürlich und sticht heraus. TikTok-Geschichten sollten direkt ins Geschehen starten.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Da ist so ein Video von Mia und Can",
+    "kriterium": "dialog",
+    "problem": "Die Formulierung ist umständlich und wenig spannend. 'Da ist ein Video...' ist zu passiv.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 13,
+    "Zitat": "Ich wollte dich nur beschützen.",
+    "kriterium": "figuren",
+    "problem": "Cans Begründung wirkt schwach und unlogisch. Das Verheimlichen des Videos ist keine angemessene Schutzmaßnahme.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 17,
+    "Zitat": "Und ich hab schon die ganze Crew informiert.",
+    "kriterium": "logik",
+    "problem": "Wie und wann hat Nex die Crew informiert? Das ist ein unplausibler Zeitsprung.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 19,
+    "Zitat": "Ich glaube, es war dieser Typ",
+    "kriterium": "logik",
+    "problem": "Can weiß, wer der Erpresser ist, aber es wird nicht erklärt, wie er das weiß. Das ist ein unlogischer Sprung.",
+    "schwere": "mittel"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Mia entdeckt ein Video von sich und Can beim Küssen.",
+   "wer_ist_verantwortlich": "Ein unbekannter Erpresser hat private Fotos von Can gestohlen und das Video heimlich aufgenommen.",
+   "motiv": "Der Erpresser wollte Can erpressen, um ihn zu zwingen, etwas zu tun.",
+   "wendung": "Can hat das Video nicht gelöscht, weil er Angst hatte, Mia anders zu sehen und weil er befürchtete, dass das Löschen nicht helfen würde, da es bereits Kopien gab.",
+   "offene_fragen": [
+    "Wer ist der Erpresser genau und was wollte er von Can?",
+    "Wie hat der Erpresser die Fotos von Can bekommen?",
+    "Wie wird die Gruppe den Erpresser stoppen?"
+   ]
+  },
+  "zusammenfassung": "Mia entdeckt ein Video auf einem USB-Stick, das sie und Can beim Küssen zeigt. Can gesteht, dass er das Video heimlich aufgenommen hat, weil er von jemandem erpresst wurde, der private Fotos von ihm gestohlen hat. Mia will Can helfen, den Erpresser zu finden, und die Gruppe plant, ihn zu stoppen.",
+  "anweisungen": [
+   "In Zeile 10: Mia sollte Cans Antwort in Zeile 11 berücksichtigen.",
+   "In Zeile 15: Cans Motiv sollte klarer gemacht werden.",
+   "In Zeile 21: Can sollte Mias Hilfe annehmen und gemeinsam mit ihr einen Plan machen.",
+   "Mehr Informationen über den Dieb und seine Motivationen sollten bereits in dieser Geschichte enthalten sein.",
+   "Die Geschichte sollte mit einer klaren Wendung oder einem Cliffhanger enden, um die Zuschauer neugierig zu halten.",
+   "Zeile 0: Entferne den Erzähler-Auftakt komplett. Lass Mia direkt sagen, was sie entdeckt hat.",
+   "Zeile 5: Formuliere den Satz 'Da ist so ein Video von Mia und Can' um. Zum Beispiel: 'Ich hab da was gefunden... ein Video von uns beiden.'",
+   "Zeile 13: Überarbeite Cans Begründung. Er muss eine stärkere, glaubwürdigere Motivation haben, das Video zu verheimlichen.",
+   "Zeile 17: Füge eine kurze Szene ein, die zeigt, wie Nex die Crew informiert, um den Zeitsprung zu erklären.",
+   "Zeile 19: Zeige, wie Can weiß, wer der Erpresser ist. Ein kurzer Dialog oder eine Rückblende wären möglich.",
+   "Zeile 23: Das Outro ist zu generisch. Ersetze es durch etwas, das spezifischer auf die Geschichte Bezug nimmt und einen Cliffhanger für die nächste Episode andeutet."
+  ]
+ },
+ "werkstatt_lauf": "40"
+}

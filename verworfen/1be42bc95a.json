@@ -1,0 +1,643 @@
+{
+ "saetze": [
+  "Finn, deine Tasche ist wieder voller Geheimnisse!",
+  "Digga, checkt das! Schon wieder diese kryptischen Zahlen in meiner Tasche.",
+  "Finn, lass das lieber sein. Das könnte Ärger geben.",
+  "Alter, das ist doch mega! Ein anonymes Rätsel oder so!",
+  "Wallah, das klingt nach nem Abenteuer! Ich find das schon raus.",
+  "Hey Mia, was bedeutet das? 52.5038, 13.4096?",
+  "Finn, bitte hör auf. Du solltest das nicht weiterverfolgen.",
+  "Bruder, das sind Koordinaten! Lass uns das checken!",
+  "Komm, wir hauen ab! Ich will wissen, was da ist.",
+  "Finn, bitte. Manchmal sind die wichtigsten Dinge direkt vor unseren Augen versteckt.",
+  "Mia, was weißt du? Raus mit der Sprache!",
+  "Es war meine kleine Schwester. Sie hat ihre Ohrringe in der Schule verloren.",
+  "Warum hast du nicht einfach gefragt?",
+  "Ich wollte nicht, dass du denkst, ich nutze dich aus.",
+  "Das nächste Mal, Kleine, frag einfach deinen großen Bruder.",
+  "Alter, Mia, du musst mir mehr verraten! Wer hat die Notizen geschrieben?",
+  "Ich kann nicht, Finn. Bitte versteh das.",
+  "Komm schon, Mia! Du weißt doch was! Spuck's aus!",
+  "Es ist nicht so einfach. Meine Schwester hat Angst.",
+  "Angst? Wovor denn? Vor mir?",
+  "Nein, vor den Gerüchten. Sie wollte nicht, dass jemand davon erfährt.",
+  "Gerüchte? Was für Gerüchte? Ich versteh nur Bahnhof.",
+  "Mia, du musst mir vertrauen. Ich will nur helfen.",
+  "Ich weiß, Finn. Aber sie ist erst 12. Sie hat Angst, dass die anderen sie auslachen.",
+  "Alter, das ist ja krass! Also hat deine Schwester die Notizen geschrieben?",
+  "Ja, aber sie wusste nicht, wen sie sonst fragen sollte.",
+  "Warum hast du nicht einfach gesagt, dass du Hilfe brauchst?",
+  "Wer steckt wohl als Nächstes in einem Mystery? Folg NEXUS für mehr Storys."
+ ],
+ "sprecher": [
+  "erzaehler",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "mia",
+  "nex",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "mia",
+  "lea",
+  "nex",
+  "mia",
+  "lea",
+  "mia",
+  "nex",
+  "erzaehler"
+ ],
+ "orte": [
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "klassenzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer",
+  "wohnzimmer"
+ ],
+ "emotionen": [
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "neutral",
+  "traurig",
+  "neutral",
+  "aufgeregt",
+  "nervoes",
+  "aufgeregt",
+  "traurig",
+  "wuetend",
+  "traurig",
+  "aufgeregt",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "traurig",
+  "aufgeregt",
+  "neutral"
+ ],
+ "schluesselwoerter": [
+  "Finn",
+  "Schatzsuche",
+  "geheimnisvolle Notizen",
+  "Mia",
+  "Ohrringe",
+  "Wahrheit",
+  "Abenteuer"
+ ],
+ "hashtags": [
+  "#Mystery",
+  "#Abenteuer",
+  "#Geheimnis",
+  "#Schule",
+  "#Freunde",
+  "#Truth"
+ ],
+ "titel": "Finns geheime Schatzsuche",
+ "stimmung": "emotional",
+ "beschreibung": "Finn findet mysteriöse Notizen in seinem Rucksack, die ihn auf eine ungewöhnliche Suche schicken. Wer steckt dahinter und was will die Person wirklich?",
+ "pruef_fehler": [],
+ "woerter": 271,
+ "modus": "story",
+ "besetzung": [
+  "nex",
+  "mia",
+  "lea"
+ ],
+ "idee": "Jeden Morgen findet Finn eine unbekannte Notiz in seinem Schulrucksack mit rätselhaften Zahlen, die sich als Koordinaten eines Ortes entpuppen, an dem er etwas Verlorenes oder Verstecktes findet – bis er herausfindet, dass die Notizen von seiner jüngeren Schwester stammen, die heimlich seine Hilfe s",
+ "kategorie": "Mystery",
+ "plan": "WAHRHEIT: Mias jüngere Schwester hat heimlich Finns Hilfe gesucht, um ihre verlorenen Ohrringe wiederzufinden, die sie aus Versehen in der Schule liegen ließ.\n\nMOTIVE:\n- Nex: Will das Rätsel lösen und sieht es als Abenteuer.\n- Mia: Weiß von den Notizen, will aber Finn nicht verraten und beschützt ihre Schwester.\n- Lea: Will als Erste die Wahrheit herausfinden, um sie weiterzuerzählen.\n\nHOOK: \"Finn, deine Tasche ist wieder voller Geheimnisse!\"\n\nKONFLIKT: Finn will die Quelle der Notizen finden, während Mia versucht, ihre Schwester zu schützen, und Lea die Wahrheit ausplaudern will.\n\nHINWEISE:\n- Mia: \"Manchmal sind die wichtigsten Dinge direkt vor unseren Augen versteckt.\"\n- Lea: \"Ich habe gesehen, wie Mia letzte Woche diese Ohrringe trug.\"\n\nFALSCHE_FAEHRTE: Die Schüler vermuten einen geheimnisvollen anonymen Helfer, der Finn auf eine Schatzsuche schickt.\n\nESKALATION: Die Notizen werden immer rätselhafter, und Finn findet jedes Mal etwas, das jemand verloren hat. Die Gerüchte in der Schule werden wilder.\n\nWENDUNG: Finn findet die Ohrringe in Mias Schublade und konfrontiert sie.\n\nAUFLOESUNG: Mia: \"Es war meine kleine Schwester. Sie hat die Ohrringe in der Schule verloren und wusste nicht, wie sie sie zurückbekommen sollte.\"\n\nENDE: Finn lächelt und sagt: \"Das nächste Mal, Kleine, frag einfach deinen großen Bruder.\"\n\nSTIMMUNG: spannung|emotional\n\nORTE: klassenzimmer, wohnzimmer",
+ "versuch": 1,
+ "dauer_s": 1636.0,
+ "werkstatt": {
+  "modell": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF/mistralai_Mistral-Small-3.2-24B-Instruct-2506-IQ4_XS.gguf",
+  "idee_s": 147.3,
+  "plan_s": 293.2,
+  "dialog_s": 523.6,
+  "lektorat_s": 414.8,
+  "wiederholungen_entfernt": 0,
+  "erweitert": true
+ },
+ "id": "1be42bc95a",
+ "bewertungen": [
+  {
+   "noten": {
+    "hook": 6,
+    "logik": 4,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "gesamt": 5.07,
+   "bestanden": false,
+   "entscheidung": "ueberarbeiten",
+   "modell_noten": {
+    "hook": 6,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 6,
+    "dialog": 5,
+    "wendung": 3,
+    "ende": 6,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [
+    "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+   ],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 7,
+     "zitat": "Finn, bitte hör auf. Du solltest das nicht weiterverfolgen.",
+     "kriterium": "dialog",
+     "problem": "Mias Antworten sind zu vage und geben keine klare Richtung.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 11,
+     "zitat": "Mia, was weißt du? Raus mit der Sprache!",
+     "kriterium": "dialog",
+     "problem": "Nex' Frage ist unhöflich und passt nicht zu seinem Charakter.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 17,
+     "zitat": "Ich kann nicht, Finn. Bitte versteh das.",
+     "kriterium": "logik",
+     "problem": "Mias Antworten sind unklar und geben keine Informationen.",
+     "schwere": "mittel"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet mysteriöse Koordinaten und will sie aufklären.",
+    "wer_ist_verantwortlich": "unklar",
+    "motiv": "unklar",
+    "wendung": "keine",
+    "offene_fragen": [
+     "Wer hat die Notizen geschrieben?",
+     "Was sind die Koordinaten?",
+     "Was hat Mias Schwester verloren?"
+    ]
+   },
+   "zusammenfassung": "Nex findet mysteriöse Koordinaten in seiner Tasche und will sie zusammen mit Mia und Lea aufklären. Mia weiß mehr, als sie sagt, und ist besorgt, dass ihre Schwester in Schwierigkeiten steckt. Am Ende stellt sich heraus, dass Mias Schwester die Notizen geschrieben hat, weil sie Hilfe brauchte.",
+   "anweisungen": [
+    "In Zeile 7: Mia sollte eine klarere Richtung geben, um die Spannung aufrechtzuerhalten.",
+    "In Zeile 11: Nex sollte seine Frage höflicher formulieren, um seinem Charakter treuer zu bleiben.",
+    "In Zeile 17: Mia sollte mehr Informationen geben, um die Geschichte voranzutreiben.",
+    "Die Geschichte braucht eine überraschende Wendung, um interessanter zu sein.",
+    "Die offenen Fragen sollten im Laufe der Geschichte geklärt werden."
+   ],
+   "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "dauer_s": 321.1
+  },
+  {
+   "noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 4,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "gesamt": 4.51,
+   "bestanden": false,
+   "entscheidung": "verworfen",
+   "modell_noten": {
+    "hook": 5,
+    "logik": 5,
+    "figuren": 6,
+    "konflikt": 4,
+    "dialog": 3,
+    "wendung": 4,
+    "ende": 3,
+    "straffheit": 6
+   },
+   "modell_urteil": "ueberarbeiten",
+   "abzuege": [],
+   "code_fehler": [],
+   "code_hinweise": [],
+   "maengel": [
+    {
+     "zeile": 2,
+     "Zitat": "Digga, checkt das! Schon wieder",
+     "kriterium": "dialog",
+     "problem": "Der Slang wirkt erzwungen und unnatürlich. Es ist zu viel Slang in jedem Satz.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 4,
+     "Zitat": "Alter, das ist doch mega!",
+     "kriterium": "dialog",
+     "problem": "Wieder zu viel Slang, wirkt unauthentisch.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 5,
+     "Zitat": "Wallah, das klingt nach nem Abenteuer!",
+     "kriterium": "dialog",
+     "problem": "Der Slang ist hier unpassend und wirkt aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 10,
+     "Zitat": "Manchmal sind die wichtigsten Dinge",
+     "kriterium": "logik",
+     "problem": "Die Aussage ist klischeehaft und wenig zielführend. Sie kommt zu spät und löst das Problem nicht.",
+     "schwere": "leicht"
+    },
+    {
+     "zeile": 16,
+     "Zitat": "Alter, Mia, du musst mir mehr verraten!",
+     "kriterium": "dialog",
+     "problem": "Wieder zu viel Slang, wirkt unnatürlich.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 22,
+     "Zitat": "Alter, das ist ja krass!",
+     "kriterium": "dialog",
+     "problem": "Der Slang ist hier unpassend und wirkt aufgesetzt.",
+     "schwere": "mittel"
+    },
+    {
+     "zeile": 27,
+     "Zitat": "Warum hast du nicht einfach gesagt",
+     "kriterium": "ende",
+     "problem": "Das Ende ist antiklimaktisch und unbefriedigend. Es löst das Rätsel, aber es gibt keine echte Auflösung oder Pointe.",
+     "schwere": "schwer"
+    }
+   ],
+   "maengel_unbelegt": [],
+   "verstaendnis": {
+    "was_ist_passiert": "Nex findet Koordinaten in seiner Tasche, die sich als der Ort herausstellen, an dem die kleine Schwester von Mia ihre Ohrringe verloren hat.",
+    "wer_ist_verantwortlich": "Die kleine Schwester von Mia hat die Koordinaten geschrieben.",
+    "motiv": "Die kleine Schwester wollte ihre verlorenen Ohrringe wiederfinden und hatte Angst, um Hilfe zu bitten.",
+    "wendung": "Die Koordinaten führen nicht zu einem spannenden Geheimnis, sondern zu einem harmlosen Verlust von Ohrringen.",
+    "offene_fragen": [
+     "Warum hatte die Schwester die Koordinaten in Nex' Tasche gelegt?"
+    ]
+   },
+   "zusammenfassung": "Nex findet kryptische Zahlen in seiner Tasche und vermutet ein Abenteuer. Mia enthüllt, dass die Zahlen Koordinaten sind, die ihre kleine Schwester geschrieben hat, weil sie Ohrringe verloren hat und Angst vor Hänseleien hatte. Nex ermutigt Mia, in Zukunft einfach um Hilfe zu bitten, und die Geschichte endet mit einer Frage nach dem nächsten Mystery.",
+   "anweisungen": [
+    "Zeile 2, 4, 5, 16, 22: Reduziere den Slang drastisch. Lass die Figuren wie echte Teenager sprechen, nicht wie Slang-Roboter.",
+    "Zeile 10: Streiche diese Zeile. Sie fügt nichts zur Handlung hinzu und wirkt wie eine billige Moral.",
+    "Zeile 27: Überarbeite das Ende. Gib der Geschichte eine Pointe oder eine überraschende Wendung, die über das bloße Auffinden der Ohrringe hinausgeht. Vielleicht hat die Schwester die Koordinaten in Nex' Tasche gelegt, um ihn zu ärgern oder um etwas zu verbergen.",
+    "Zeile 17: Gib Mia einen stärkeren Grund, warum sie nicht sprechen kann. Angst vor den Gerüchten ist schwach. Vielleicht hat sie eine Vereinbarung mit jemandem getroffen.",
+    "Zeile 1: Ersetze den Erzähler durch Nex, der die Geschichte aus seiner Perspektive erzählt. Das macht die Geschichte persönlicher.",
+    "Zeile 26: Gib der Schwester einen konkreteren Grund, warum sie Nex' Tasche benutzt hat. War es ein Unfall? War es geplant?"
+   ],
+   "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+   "dauer_s": 531.9
+  }
+ ],
+ "bewertung": {
+  "noten": {
+   "hook": 5.5,
+   "logik": 4.5,
+   "figuren": 6.0,
+   "konflikt": 5.0,
+   "dialog": 4.0,
+   "wendung": 3.5,
+   "ende": 4.5,
+   "straffheit": 6.0
+  },
+  "gesamt": 4.79,
+  "bestanden": false,
+  "entscheidung": "verworfen",
+  "kombiniert": true,
+  "modell": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf + google_gemma-3-12b-it-Q4_K_M.gguf",
+  "einzeln": [
+   {
+    "noten": {
+     "hook": 6,
+     "logik": 4,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "gesamt": 5.07,
+    "bestanden": false,
+    "entscheidung": "ueberarbeiten",
+    "modell_noten": {
+     "hook": 6,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 6,
+     "dialog": 5,
+     "wendung": 3,
+     "ende": 6,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [
+     "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+    ],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 7,
+      "zitat": "Finn, bitte hör auf. Du solltest das nicht weiterverfolgen.",
+      "kriterium": "dialog",
+      "problem": "Mias Antworten sind zu vage und geben keine klare Richtung.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 11,
+      "zitat": "Mia, was weißt du? Raus mit der Sprache!",
+      "kriterium": "dialog",
+      "problem": "Nex' Frage ist unhöflich und passt nicht zu seinem Charakter.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 17,
+      "zitat": "Ich kann nicht, Finn. Bitte versteh das.",
+      "kriterium": "logik",
+      "problem": "Mias Antworten sind unklar und geben keine Informationen.",
+      "schwere": "mittel"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex findet mysteriöse Koordinaten und will sie aufklären.",
+     "wer_ist_verantwortlich": "unklar",
+     "motiv": "unklar",
+     "wendung": "keine",
+     "offene_fragen": [
+      "Wer hat die Notizen geschrieben?",
+      "Was sind die Koordinaten?",
+      "Was hat Mias Schwester verloren?"
+     ]
+    },
+    "zusammenfassung": "Nex findet mysteriöse Koordinaten in seiner Tasche und will sie zusammen mit Mia und Lea aufklären. Mia weiß mehr, als sie sagt, und ist besorgt, dass ihre Schwester in Schwierigkeiten steckt. Am Ende stellt sich heraus, dass Mias Schwester die Notizen geschrieben hat, weil sie Hilfe brauchte.",
+    "anweisungen": [
+     "In Zeile 7: Mia sollte eine klarere Richtung geben, um die Spannung aufrechtzuerhalten.",
+     "In Zeile 11: Nex sollte seine Frage höflicher formulieren, um seinem Charakter treuer zu bleiben.",
+     "In Zeile 17: Mia sollte mehr Informationen geben, um die Geschichte voranzutreiben.",
+     "Die Geschichte braucht eine überraschende Wendung, um interessanter zu sein.",
+     "Die offenen Fragen sollten im Laufe der Geschichte geklärt werden."
+    ],
+    "modell": "bartowski/Mistral-Nemo-Instruct-2407-GGUF/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "dauer_s": 321.1
+   },
+   {
+    "noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 4,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "gesamt": 4.51,
+    "bestanden": false,
+    "entscheidung": "verworfen",
+    "modell_noten": {
+     "hook": 5,
+     "logik": 5,
+     "figuren": 6,
+     "konflikt": 4,
+     "dialog": 3,
+     "wendung": 4,
+     "ende": 3,
+     "straffheit": 6
+    },
+    "modell_urteil": "ueberarbeiten",
+    "abzuege": [],
+    "code_fehler": [],
+    "code_hinweise": [],
+    "maengel": [
+     {
+      "zeile": 2,
+      "Zitat": "Digga, checkt das! Schon wieder",
+      "kriterium": "dialog",
+      "problem": "Der Slang wirkt erzwungen und unnatürlich. Es ist zu viel Slang in jedem Satz.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 4,
+      "Zitat": "Alter, das ist doch mega!",
+      "kriterium": "dialog",
+      "problem": "Wieder zu viel Slang, wirkt unauthentisch.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 5,
+      "Zitat": "Wallah, das klingt nach nem Abenteuer!",
+      "kriterium": "dialog",
+      "problem": "Der Slang ist hier unpassend und wirkt aufgesetzt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 10,
+      "Zitat": "Manchmal sind die wichtigsten Dinge",
+      "kriterium": "logik",
+      "problem": "Die Aussage ist klischeehaft und wenig zielführend. Sie kommt zu spät und löst das Problem nicht.",
+      "schwere": "leicht"
+     },
+     {
+      "zeile": 16,
+      "Zitat": "Alter, Mia, du musst mir mehr verraten!",
+      "kriterium": "dialog",
+      "problem": "Wieder zu viel Slang, wirkt unnatürlich.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 22,
+      "Zitat": "Alter, das ist ja krass!",
+      "kriterium": "dialog",
+      "problem": "Der Slang ist hier unpassend und wirkt aufgesetzt.",
+      "schwere": "mittel"
+     },
+     {
+      "zeile": 27,
+      "Zitat": "Warum hast du nicht einfach gesagt",
+      "kriterium": "ende",
+      "problem": "Das Ende ist antiklimaktisch und unbefriedigend. Es löst das Rätsel, aber es gibt keine echte Auflösung oder Pointe.",
+      "schwere": "schwer"
+     }
+    ],
+    "maengel_unbelegt": [],
+    "verstaendnis": {
+     "was_ist_passiert": "Nex findet Koordinaten in seiner Tasche, die sich als der Ort herausstellen, an dem die kleine Schwester von Mia ihre Ohrringe verloren hat.",
+     "wer_ist_verantwortlich": "Die kleine Schwester von Mia hat die Koordinaten geschrieben.",
+     "motiv": "Die kleine Schwester wollte ihre verlorenen Ohrringe wiederfinden und hatte Angst, um Hilfe zu bitten.",
+     "wendung": "Die Koordinaten führen nicht zu einem spannenden Geheimnis, sondern zu einem harmlosen Verlust von Ohrringen.",
+     "offene_fragen": [
+      "Warum hatte die Schwester die Koordinaten in Nex' Tasche gelegt?"
+     ]
+    },
+    "zusammenfassung": "Nex findet kryptische Zahlen in seiner Tasche und vermutet ein Abenteuer. Mia enthüllt, dass die Zahlen Koordinaten sind, die ihre kleine Schwester geschrieben hat, weil sie Ohrringe verloren hat und Angst vor Hänseleien hatte. Nex ermutigt Mia, in Zukunft einfach um Hilfe zu bitten, und die Geschichte endet mit einer Frage nach dem nächsten Mystery.",
+    "anweisungen": [
+     "Zeile 2, 4, 5, 16, 22: Reduziere den Slang drastisch. Lass die Figuren wie echte Teenager sprechen, nicht wie Slang-Roboter.",
+     "Zeile 10: Streiche diese Zeile. Sie fügt nichts zur Handlung hinzu und wirkt wie eine billige Moral.",
+     "Zeile 27: Überarbeite das Ende. Gib der Geschichte eine Pointe oder eine überraschende Wendung, die über das bloße Auffinden der Ohrringe hinausgeht. Vielleicht hat die Schwester die Koordinaten in Nex' Tasche gelegt, um ihn zu ärgern oder um etwas zu verbergen.",
+     "Zeile 17: Gib Mia einen stärkeren Grund, warum sie nicht sprechen kann. Angst vor den Gerüchten ist schwach. Vielleicht hat sie eine Vereinbarung mit jemandem getroffen.",
+     "Zeile 1: Ersetze den Erzähler durch Nex, der die Geschichte aus seiner Perspektive erzählt. Das macht die Geschichte persönlicher.",
+     "Zeile 26: Gib der Schwester einen konkreteren Grund, warum sie Nex' Tasche benutzt hat. War es ein Unfall? War es geplant?"
+    ],
+    "modell": "bartowski/google_gemma-3-12b-it-GGUF/google_gemma-3-12b-it-Q4_K_M.gguf",
+    "dauer_s": 531.9
+   }
+  ],
+  "abzuege": [
+   "Richter 1 (Mistral-Nemo-Instruct-2407-Q4_K_M.gguf): 5.07",
+   "Richter 2 (google_gemma-3-12b-it-Q4_K_M.gguf): 4.51",
+   "logik auf 4 gedeckelt: Bewerter kann nicht sagen: wer_ist_verantwortlich, motiv"
+  ],
+  "code_fehler": [],
+  "code_hinweise": [],
+  "maengel": [
+   {
+    "zeile": 7,
+    "zitat": "Finn, bitte hör auf. Du solltest das nicht weiterverfolgen.",
+    "kriterium": "dialog",
+    "problem": "Mias Antworten sind zu vage und geben keine klare Richtung.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 11,
+    "zitat": "Mia, was weißt du? Raus mit der Sprache!",
+    "kriterium": "dialog",
+    "problem": "Nex' Frage ist unhöflich und passt nicht zu seinem Charakter.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 17,
+    "zitat": "Ich kann nicht, Finn. Bitte versteh das.",
+    "kriterium": "logik",
+    "problem": "Mias Antworten sind unklar und geben keine Informationen.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 2,
+    "Zitat": "Digga, checkt das! Schon wieder",
+    "kriterium": "dialog",
+    "problem": "Der Slang wirkt erzwungen und unnatürlich. Es ist zu viel Slang in jedem Satz.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 4,
+    "Zitat": "Alter, das ist doch mega!",
+    "kriterium": "dialog",
+    "problem": "Wieder zu viel Slang, wirkt unauthentisch.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 5,
+    "Zitat": "Wallah, das klingt nach nem Abenteuer!",
+    "kriterium": "dialog",
+    "problem": "Der Slang ist hier unpassend und wirkt aufgesetzt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 10,
+    "Zitat": "Manchmal sind die wichtigsten Dinge",
+    "kriterium": "logik",
+    "problem": "Die Aussage ist klischeehaft und wenig zielführend. Sie kommt zu spät und löst das Problem nicht.",
+    "schwere": "leicht"
+   },
+   {
+    "zeile": 16,
+    "Zitat": "Alter, Mia, du musst mir mehr verraten!",
+    "kriterium": "dialog",
+    "problem": "Wieder zu viel Slang, wirkt unnatürlich.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 22,
+    "Zitat": "Alter, das ist ja krass!",
+    "kriterium": "dialog",
+    "problem": "Der Slang ist hier unpassend und wirkt aufgesetzt.",
+    "schwere": "mittel"
+   },
+   {
+    "zeile": 27,
+    "Zitat": "Warum hast du nicht einfach gesagt",
+    "kriterium": "ende",
+    "problem": "Das Ende ist antiklimaktisch und unbefriedigend. Es löst das Rätsel, aber es gibt keine echte Auflösung oder Pointe.",
+    "schwere": "schwer"
+   }
+  ],
+  "verstaendnis": {
+   "was_ist_passiert": "Nex findet Koordinaten in seiner Tasche, die sich als der Ort herausstellen, an dem die kleine Schwester von Mia ihre Ohrringe verloren hat.",
+   "wer_ist_verantwortlich": "Die kleine Schwester von Mia hat die Koordinaten geschrieben.",
+   "motiv": "Die kleine Schwester wollte ihre verlorenen Ohrringe wiederfinden und hatte Angst, um Hilfe zu bitten.",
+   "wendung": "Die Koordinaten führen nicht zu einem spannenden Geheimnis, sondern zu einem harmlosen Verlust von Ohrringen.",
+   "offene_fragen": [
+    "Warum hatte die Schwester die Koordinaten in Nex' Tasche gelegt?"
+   ]
+  },
+  "zusammenfassung": "Nex findet kryptische Zahlen in seiner Tasche und vermutet ein Abenteuer. Mia enthüllt, dass die Zahlen Koordinaten sind, die ihre kleine Schwester geschrieben hat, weil sie Ohrringe verloren hat und Angst vor Hänseleien hatte. Nex ermutigt Mia, in Zukunft einfach um Hilfe zu bitten, und die Geschichte endet mit einer Frage nach dem nächsten Mystery.",
+  "anweisungen": [
+   "In Zeile 7: Mia sollte eine klarere Richtung geben, um die Spannung aufrechtzuerhalten.",
+   "In Zeile 11: Nex sollte seine Frage höflicher formulieren, um seinem Charakter treuer zu bleiben.",
+   "In Zeile 17: Mia sollte mehr Informationen geben, um die Geschichte voranzutreiben.",
+   "Die Geschichte braucht eine überraschende Wendung, um interessanter zu sein.",
+   "Die offenen Fragen sollten im Laufe der Geschichte geklärt werden.",
+   "Zeile 2, 4, 5, 16, 22: Reduziere den Slang drastisch. Lass die Figuren wie echte Teenager sprechen, nicht wie Slang-Roboter.",
+   "Zeile 10: Streiche diese Zeile. Sie fügt nichts zur Handlung hinzu und wirkt wie eine billige Moral.",
+   "Zeile 27: Überarbeite das Ende. Gib der Geschichte eine Pointe oder eine überraschende Wendung, die über das bloße Auffinden der Ohrringe hinausgeht. Vielleicht hat die Schwester die Koordinaten in Nex' Tasche gelegt, um ihn zu ärgern oder um etwas zu verbergen.",
+   "Zeile 17: Gib Mia einen stärkeren Grund, warum sie nicht sprechen kann. Angst vor den Gerüchten ist schwach. Vielleicht hat sie eine Vereinbarung mit jemandem getroffen.",
+   "Zeile 1: Ersetze den Erzähler durch Nex, der die Geschichte aus seiner Perspektive erzählt. Das macht die Geschichte persönlicher.",
+   "Zeile 26: Gib der Schwester einen konkreteren Grund, warum sie Nex' Tasche benutzt hat. War es ein Unfall? War es geplant?"
+  ]
+ },
+ "werkstatt_lauf": "40"
+}
